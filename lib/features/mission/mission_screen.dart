@@ -40,6 +40,7 @@ import '../../data/models/workshop_puzzles.dart';
 import '../../data/models/dialogue.dart';
 import '../../data/models/investigation.dart';
 import '../../data/mock/season1/season1_sounds.dart';
+import '../../widgets/banner_ad_area.dart';
 import '../../widgets/clue_card.dart';
 import '../../widgets/coin_balance.dart';
 import '../../widgets/detective_character.dart';
@@ -1791,6 +1792,10 @@ class _MissionScreenState extends ConsumerState<MissionScreen> {
         // A talk around the puzzle, on its own dark page too.
         (talkBefore && !solved && _stage == MissionStage.puzzle) ||
         talkAfter;
+    // The quiet steps, read rather than handled, have a banner under them:
+    // the place page and the solved page. Never the letter, a search, a
+    // talk, a puzzle or what is found after one.
+    final quiet = body is _SolvedStage || (!solved && _stage == MissionStage.story);
     final searching = dark && scene != null && _stage == MissionStage.puzzle;
     final talking = dark && talk != null && _stage == MissionStage.puzzle;
     // The puzzle's hint link offers the answer once every hint is read,
@@ -1874,32 +1879,35 @@ class _MissionScreenState extends ConsumerState<MissionScreen> {
             const SizedBox(width: AppSpace.xs),
           ],
         ),
-        body: dark
-            // The panel under the search keeps clear of the system bar itself.
-            ? InkSurface(
-                night: true,
-                child: withRecall(
-                  SafeArea(
-                    top: false,
-                    bottom: !searching && !talking && !recalling,
-                    child: content,
+        body: BannerAdArea(
+          enabled: quiet,
+          child: dark
+              // The panel under the search keeps clear of the system bar itself.
+              ? InkSurface(
+                  night: true,
+                  child: withRecall(
+                    SafeArea(
+                      top: false,
+                      bottom: !searching && !talking && !recalling,
+                      child: content,
+                    ),
                   ),
-                ),
-              )
-            : PaperBackground(
-                child: withRecall(
-                  SafeArea(
-                    top: false,
-                    bottom: !recalling,
-                    child: Center(
-                      child: ConstrainedBox(
-                        constraints: const BoxConstraints(maxWidth: 560),
-                        child: content,
+                )
+              : PaperBackground(
+                  child: withRecall(
+                    SafeArea(
+                      top: false,
+                      bottom: !recalling,
+                      child: Center(
+                        child: ConstrainedBox(
+                          constraints: const BoxConstraints(maxWidth: 560),
+                          child: content,
+                        ),
                       ),
                     ),
                   ),
                 ),
-              ),
+        ),
       ),
     );
   }
