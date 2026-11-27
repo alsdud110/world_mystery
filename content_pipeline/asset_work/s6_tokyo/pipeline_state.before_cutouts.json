@@ -1,0 +1,5034 @@
+{
+  "schemaVersion": 1,
+  "seasonId": "s6_tokyo",
+  "counts": {
+    "validated": 97
+  },
+  "assets": {
+    "s6_tokyo.asset.back_alley": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:7a6b9e897944723ec8a9482fef78c9867cb769c13aa1a6f10687d4cc2810107c",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/locations/back_alley.png",
+        "sha256": "sha256:994b84f5fee8b7d0cf3b5ed178bcaf02eb31ecf663725afbae7784431ce5d810",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/locations/back_alley.webp",
+        "sha256": "sha256:74abd92442624bc352e399f3818b0f86fda4eaef491e1a88e14d4683c5a05805",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "scene",
+        "format": "webp",
+        "setting": "-q 88 -sharp_yuv",
+        "quality": {
+          "psnr": 37.4,
+          "ssim": 0.98004,
+          "alphaMaxDiff": 0
+        },
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false,
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.048205,
+        "conservativeUsd": 0.072307,
+        "fromUsageUsd": 0.042205
+      },
+      "updatedAt": "2026-11-27T09:03:57.218567Z"
+    },
+    "s6_tokyo.asset.c01_shop_closing": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:3363831d100c69cd98b53b33b5d5957220195ee2d3f0dae7cf76ad63ebab6e51",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/cases/case_01/shop_closing.png",
+        "sha256": "sha256:a9c178b3ea2dde2ea6e732588a64e7972f6689bb4827d85a4a8abb1b33ffd59c",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/cases/case_01/shop_closing.webp",
+        "sha256": "sha256:9a09568ea748bd561dbaaccffff9fefa965480f66ac316512b6a1f21b755eca3",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "evidence",
+        "format": "webp",
+        "setting": "-q 95 -sharp_yuv",
+        "quality": {
+          "psnr": 38.14,
+          "ssim": 0.99333,
+          "alphaMaxDiff": 0
+        },
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false,
+        "tried": [
+          "-q 92 -sharp_yuv: PSNR 37.39 / SSIM 0.9896 under 35.0 / 0.99"
+        ],
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.113385,
+        "conservativeUsd": 0.170077,
+        "fromUsageUsd": 0.055653
+      },
+      "updatedAt": "2026-11-27T09:25:21.274119Z"
+    },
+    "s6_tokyo.asset.c01_shop_morning": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:b9df67125d0a5e99715c4626249d0016b4196b71452cf1159f3b57f7a2c3113c",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/cases/case_01/shop_morning.png",
+        "sha256": "sha256:1793c95dbcba35cc8b18809d7f0d4e3049647e42529105bfece21b5d642aeb20",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/cases/case_01/shop_morning.webp",
+        "sha256": "sha256:1643597c9eb3d3a9282a5f99211189603bd99dac156a457e842cc41a557e3434",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "evidence",
+        "format": "webp",
+        "setting": "-q 95 -sharp_yuv",
+        "quality": {
+          "psnr": 38.91,
+          "ssim": 0.99292,
+          "alphaMaxDiff": 0
+        },
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false,
+        "tried": [
+          "-q 92 -sharp_yuv: PSNR 37.95 / SSIM 0.9888 under 35.0 / 0.99"
+        ],
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.11287,
+        "conservativeUsd": 0.169305,
+        "fromUsageUsd": 0.055103
+      },
+      "updatedAt": "2026-11-27T09:25:55.440630Z"
+    },
+    "s6_tokyo.asset.c01_tube_moon_cap": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:b098b496b251d939436a572a71036e0bc545d26571ef9476594e3fabf5785d4c",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/cases/case_01/tube_moon_cap.png",
+        "sha256": "sha256:16e5277b0fd12e3dd7a447e224a3b685eba7c911748bb031e8f01eb65dea229a",
+        "width": 1024,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/cases/case_01/tube_moon_cap.webp",
+        "sha256": "sha256:48f0ee671dce4d4c525401a3d5608f920a2bc4caeecae7120af547712b8be5bd",
+        "width": 1024,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "puzzle",
+        "format": "webp",
+        "setting": "lossless",
+        "quality": {
+          "psnr": 99.0,
+          "ssim": 1.0,
+          "alphaMaxDiff": 0
+        },
+        "width": 1024,
+        "height": 1024,
+        "hasAlpha": false,
+        "tried": [
+          "-near_lossless 60: PSNR 47.87 / SSIM 0.9939 under 42.0 / 0.997"
+        ],
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.11778,
+        "conservativeUsd": 0.17667,
+        "fromUsageUsd": 0.061837
+      },
+      "updatedAt": "2026-11-27T09:28:07.316906Z"
+    },
+    "s6_tokyo.asset.c01_tube_star_side": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:0d224dfa88d9084c4ac49394ee50d982ca3fbec135d42f2e593ee6b505c9f2b7",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/cases/case_01/tube_star_side.png",
+        "sha256": "sha256:820a1300701e323060c64d24577ee0ae295aa01a221f38d194748404779e9ebd",
+        "width": 1024,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/cases/case_01/tube_star_side.webp",
+        "sha256": "sha256:47328689e060e5657505e3715bb49d8db7939edeade66c09a121d7dcfca49901",
+        "width": 1024,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "puzzle",
+        "format": "webp",
+        "setting": "lossless",
+        "quality": {
+          "psnr": 99.0,
+          "ssim": 1.0,
+          "alphaMaxDiff": 0
+        },
+        "width": 1024,
+        "height": 1024,
+        "hasAlpha": false,
+        "tried": [
+          "-near_lossless 60: PSNR 47.79 / SSIM 0.9937 under 42.0 / 0.997"
+        ],
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.11777,
+        "conservativeUsd": 0.176655,
+        "fromUsageUsd": 0.061827
+      },
+      "updatedAt": "2026-11-27T09:29:02.719129Z"
+    },
+    "s6_tokyo.asset.c02_alley_search": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:c7708fef5838f4bc3b5da6fde60d6e543c818594f83090db8023a4ca1b22fe83",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/cases/case_02/alley_search.png",
+        "sha256": "sha256:d3c98b1fa47c5c4c37bd8caced530ad08486fcb7d0e3f0e9b7ac1afa1e987487",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/cases/case_02/alley_search.webp",
+        "sha256": "sha256:fc93ebba4f9b65ae84987848062ac2324b462474992587c477d66c3c13ba0766",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "evidence",
+        "format": "webp",
+        "setting": "-q 95 -sharp_yuv",
+        "quality": {
+          "psnr": 41.51,
+          "ssim": 0.99364,
+          "alphaMaxDiff": 0
+        },
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false,
+        "tried": [
+          "-q 92 -sharp_yuv: PSNR 40.11 / SSIM 0.9897 under 35.0 / 0.99"
+        ],
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.113745,
+        "conservativeUsd": 0.170618,
+        "fromUsageUsd": 0.056008
+      },
+      "updatedAt": "2026-11-27T09:29:41.013416Z"
+    },
+    "s6_tokyo.asset.c02_alley_traces": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:3e665a2d810c348028d61d0f5a41ede9f7db1c99e37c97f82ff039e9155eb4bd",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/cases/case_02/alley_traces.png",
+        "sha256": "sha256:67d0097233ae5be8d1012f0f6d62db8c80fa345d614ba00bc1a846c169bac5eb",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/cases/case_02/alley_traces.webp",
+        "sha256": "sha256:8c759e7cb8763fce5cabee357139930651d2d946a778a518b2a8313e4a669eec",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "evidence",
+        "format": "webp",
+        "setting": "-q 95 -sharp_yuv",
+        "quality": {
+          "psnr": 42.29,
+          "ssim": 0.99317,
+          "alphaMaxDiff": 0
+        },
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false,
+        "tried": [
+          "-q 92 -sharp_yuv: PSNR 40.63 / SSIM 0.9889 under 35.0 / 0.99"
+        ],
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.112795,
+        "conservativeUsd": 0.169193,
+        "fromUsageUsd": 0.055058
+      },
+      "updatedAt": "2026-11-27T09:30:15.719206Z"
+    },
+    "s6_tokyo.asset.c02_find_flour": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:e45642a215755a54208f326f61379901288dd5956db44d3be40e021830c7bf19",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/cases/case_02/find_flour.png",
+        "sha256": "sha256:0d11a81b3970292951adeab13d9e10392badd26358427f79c4dffc703ff21031",
+        "width": 1024,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/cases/case_02/find_flour.webp",
+        "sha256": "sha256:6b0c1d4cb83865aca21416879809aa82ac8b15477fb61f371a151c6130cb7a31",
+        "width": 1024,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "puzzle",
+        "format": "webp",
+        "setting": "-near_lossless 60",
+        "quality": {
+          "psnr": 51.17,
+          "ssim": 0.99942,
+          "alphaMaxDiff": 0
+        },
+        "width": 1024,
+        "height": 1024,
+        "hasAlpha": false,
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.05358,
+        "conservativeUsd": 0.08037,
+        "fromUsageUsd": 0.05346
+      },
+      "updatedAt": "2026-11-27T09:31:57.999487Z"
+    },
+    "s6_tokyo.asset.c02_find_prints": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:372d45dd1a051b2fad0cbd944c3c152b72c49c47fbf6c14251875b2d0c0b35b1",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/cases/case_02/find_prints.png",
+        "sha256": "sha256:0a9708ad1200470d6affb799a62338161de40065a2e3879ad72bcd63f4f83c56",
+        "width": 1024,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/cases/case_02/find_prints.webp",
+        "sha256": "sha256:6115863f06c88839d942d124708c56881063a0a4be0de603eee265843998de3b",
+        "width": 1024,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "puzzle",
+        "format": "webp",
+        "setting": "-near_lossless 60",
+        "quality": {
+          "psnr": 57.79,
+          "ssim": 0.99995,
+          "alphaMaxDiff": 0
+        },
+        "width": 1024,
+        "height": 1024,
+        "hasAlpha": false,
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.053895,
+        "conservativeUsd": 0.080842,
+        "fromUsageUsd": 0.05376
+      },
+      "updatedAt": "2026-11-27T09:35:06.157823Z"
+    },
+    "s6_tokyo.asset.c02_find_tape_roll": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:d1141e87a6f2d0ba160610d9a2b35cb72ebdcbdc1521452400c96ea90aad2d64",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/cases/case_02/find_tape_roll.png",
+        "sha256": "sha256:0d02998e6ce48ced0317e81a52b51e5905256f3d4a3040d36b10450e3c103ab8",
+        "width": 1024,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/cases/case_02/find_tape_roll.webp",
+        "sha256": "sha256:cac2581f0bc3cd0c49d954d0fdddc37b2837b113fc3f1171f6e1981ae339d42b",
+        "width": 1024,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "puzzle",
+        "format": "webp",
+        "setting": "-near_lossless 60",
+        "quality": {
+          "psnr": 51.25,
+          "ssim": 0.99891,
+          "alphaMaxDiff": 0
+        },
+        "width": 1024,
+        "height": 1024,
+        "hasAlpha": false,
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.053855,
+        "conservativeUsd": 0.080783,
+        "fromUsageUsd": 0.053705
+      },
+      "updatedAt": "2026-11-27T09:30:47.912032Z"
+    },
+    "s6_tokyo.asset.c03_kubo_base": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:ab9207468cf6b3395d321cd13dd72ec92fcf5453e21f6cdabb5d231bdd2d6177",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/characters/kubo_base.png",
+        "sha256": "sha256:2c10d1a9e5404d8d21674d822811ca49fa87cfa931b74a0f69d6ff7f253e46aa",
+        "width": 1024,
+        "height": 1536,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/characters/kubo_base.webp",
+        "sha256": "sha256:527805bf5af90133559790f110e17b1171a4809d02431129be858543d5769ac8",
+        "width": 1024,
+        "height": 1536,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "character",
+        "format": "webp",
+        "setting": "-q 94 -sharp_yuv",
+        "quality": {
+          "psnr": 40.55,
+          "ssim": 0.98941,
+          "alphaMaxDiff": 0
+        },
+        "width": 1024,
+        "height": 1536,
+        "hasAlpha": false,
+        "tried": [
+          "-q 90 -sharp_yuv: PSNR 38.80 / SSIM 0.9795 under 32.0 / 0.985"
+        ],
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.048455,
+        "conservativeUsd": 0.072682,
+        "fromUsageUsd": 0.041995
+      },
+      "updatedAt": "2026-11-27T09:36:48.214012Z"
+    },
+    "s6_tokyo.asset.c03_nabeya_counter": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:f72e0ca8ec3426f87efdaa6fec0e794392d32b4483ba08d01108bdd3aeb8122a",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/cases/case_03/nabeya_counter.png",
+        "sha256": "sha256:3e4d343cc278ba7b6f3caee04d640d01eb777940117b72ecc42d45f5bcba6eed",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/cases/case_03/nabeya_counter.webp",
+        "sha256": "sha256:a9c271682381f369d6bd5886854a176e61197e91dcca9f05e254d2b326d960eb",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "evidence",
+        "format": "webp",
+        "setting": "-q 92 -sharp_yuv",
+        "quality": {
+          "psnr": 38.84,
+          "ssim": 0.9904,
+          "alphaMaxDiff": 0
+        },
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false,
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.11305,
+        "conservativeUsd": 0.169575,
+        "fromUsageUsd": 0.051267
+      },
+      "updatedAt": "2026-11-27T09:37:22.445840Z"
+    },
+    "s6_tokyo.asset.c03_shop_kettle": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:75ac9ee896412ecd6efac93fc1d2201b0e7b460e4206086e519cb13198e9a96c",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/cases/case_03/shop_kettle.png",
+        "sha256": "sha256:f0bddf3340161c5ac0523a33eb8c0983c6d54549c27a8b7e3abd9abe3bb13531",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/cases/case_03/shop_kettle.webp",
+        "sha256": "sha256:796bac7816df3d857cfb96d10854d75e6ccfac9f617131bd09b212cfdc2f0ac9",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "evidence",
+        "format": "webp",
+        "setting": "-q 92 -sharp_yuv",
+        "quality": {
+          "psnr": 38.65,
+          "ssim": 0.99113,
+          "alphaMaxDiff": 0
+        },
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false,
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.112395,
+        "conservativeUsd": 0.168592,
+        "fromUsageUsd": 0.054658
+      },
+      "updatedAt": "2026-11-27T09:36:15.977193Z"
+    },
+    "s6_tokyo.asset.c03_shop_pan": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:f7af801200d8c45ae9b6093693e4a60a5fcb572fa106ef60076ee24dc00e8ade",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/cases/case_03/shop_pan.png",
+        "sha256": "sha256:de694c9acb210c4cd9f0dbee806332abece2663876be6ec337cbbeb51dcf10a9",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/cases/case_03/shop_pan.webp",
+        "sha256": "sha256:3b01e5856b1b8c3d4cf33543795612825d880704c75f115954ac0748ef04c92c",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "evidence",
+        "format": "webp",
+        "setting": "-q 92 -sharp_yuv",
+        "quality": {
+          "psnr": 38.85,
+          "ssim": 0.99156,
+          "alphaMaxDiff": 0
+        },
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false,
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.112385,
+        "conservativeUsd": 0.168577,
+        "fromUsageUsd": 0.054638
+      },
+      "updatedAt": "2026-11-27T09:35:40.166284Z"
+    },
+    "s6_tokyo.asset.c03_shop_pot": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:4865a74732a6d43609d77056a6308a6612709ca2e1a4ccc409cb4e56d451590c",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/cases/case_03/shop_pot.png",
+        "sha256": "sha256:b8c30d2b4624e335069b04807eb36facdba0d9d7cd3bbbd80b9fc8608fc93948",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/cases/case_03/shop_pot.webp",
+        "sha256": "sha256:ea4a0051a386b04705e270d279dead11172dede643420b0c5640a6329bb96bc4",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "evidence",
+        "format": "webp",
+        "setting": "-q 92 -sharp_yuv",
+        "quality": {
+          "psnr": 38.08,
+          "ssim": 0.99245,
+          "alphaMaxDiff": 0
+        },
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false,
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.112555,
+        "conservativeUsd": 0.168832,
+        "fromUsageUsd": 0.050717
+      },
+      "updatedAt": "2026-11-27T09:33:06.874402Z"
+    },
+    "s6_tokyo.asset.c03_street_explore": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:1e9a2b20cfffee91bef598291e891def4b802081b41c299228a05d8b5b618758",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/cases/case_03/street_explore.png",
+        "sha256": "sha256:fcdd661183d01d185e34c1b7b50f241c15b4297c8ef88640f8f988f747b8ad7d",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/cases/case_03/street_explore.webp",
+        "sha256": "sha256:b42d7bed9f6e8159ad7884a878c2a26640bbb40931525e6f8531309f80dab4d5",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "evidence",
+        "format": "webp",
+        "setting": "-q 92 -sharp_yuv",
+        "quality": {
+          "psnr": 37.05,
+          "ssim": 0.99079,
+          "alphaMaxDiff": 0
+        },
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false,
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.177545,
+        "conservativeUsd": 0.266317,
+        "fromUsageUsd": 0.068076
+      },
+      "updatedAt": "2026-11-27T09:32:32.086815Z"
+    },
+    "s6_tokyo.asset.c04_door_clock_bag": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:5d936d72fdb115487f92330a6005e5aae6aed65c906b056e37177cb0d7b851f8",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/cases/case_04/door_clock_bag.png",
+        "sha256": "sha256:de0cfc2651d1272951085b277ba41e0aabb712997b18634b9584d5416b5893e9",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/cases/case_04/door_clock_bag.webp",
+        "sha256": "sha256:b4135f2ef531a44c67a3eb8a60ceccd5cb21771aead70442e3ec8263e6ffa052",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "evidence",
+        "format": "webp",
+        "setting": "-q 95 -sharp_yuv",
+        "quality": {
+          "psnr": 40.6,
+          "ssim": 0.99171,
+          "alphaMaxDiff": 0
+        },
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false,
+        "tried": [
+          "-q 92 -sharp_yuv: PSNR 39.38 / SSIM 0.9866 under 35.0 / 0.99"
+        ],
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.11237,
+        "conservativeUsd": 0.168555,
+        "fromUsageUsd": 0.054608
+      },
+      "updatedAt": "2026-11-27T09:39:41.350706Z"
+    },
+    "s6_tokyo.asset.c04_door_clock_umbrella": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:d95148ac09208896662666eae78617c7faddf6970355616f7f74febc370fb483",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/cases/case_04/door_clock_umbrella.png",
+        "sha256": "sha256:2b3b0f5ca8b3335b31af7e6a3c9e72d947aaf594f9f56b17de719e8d46089456",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/cases/case_04/door_clock_umbrella.webp",
+        "sha256": "sha256:934e0dff0b9d1b83bd2c34da3f781354290cd7883a1a34fab51cf6ab0b7e1792",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "evidence",
+        "format": "webp",
+        "setting": "-q 95 -sharp_yuv",
+        "quality": {
+          "psnr": 39.25,
+          "ssim": 0.99257,
+          "alphaMaxDiff": 0
+        },
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false,
+        "tried": [
+          "-q 92 -sharp_yuv: PSNR 38.24 / SSIM 0.9878 under 35.0 / 0.99"
+        ],
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.04837,
+        "conservativeUsd": 0.072555,
+        "fromUsageUsd": 0.042335
+      },
+      "updatedAt": "2026-11-27T09:38:38.131895Z"
+    },
+    "s6_tokyo.asset.c04_door_lamp_umbrella": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:5fb6e34df4917a5854f98a6c796ec0b8daab38165c382ba27132b7fadcc26616",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/cases/case_04/door_lamp_umbrella.png",
+        "sha256": "sha256:012085948798f32df2fe5b382d64de8b53a1d3bae5d798da871f2163c506170c",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/cases/case_04/door_lamp_umbrella.webp",
+        "sha256": "sha256:1336721b59a3610c0ac67c23db8c36752c7f5c8b7cb66c453006918cc3916525",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "evidence",
+        "format": "webp",
+        "setting": "-q 95 -sharp_yuv",
+        "quality": {
+          "psnr": 40.74,
+          "ssim": 0.99173,
+          "alphaMaxDiff": 0
+        },
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false,
+        "tried": [
+          "-q 92 -sharp_yuv: PSNR 39.48 / SSIM 0.9867 under 35.0 / 0.99"
+        ],
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.11234,
+        "conservativeUsd": 0.16851,
+        "fromUsageUsd": 0.054593
+      },
+      "updatedAt": "2026-11-27T09:39:07.145995Z"
+    },
+    "s6_tokyo.asset.c04_find_grey_tube": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:7cd3db014e2dd9cdc4d41f319218299cd08384f3db848cddb0564dddfbe4588c",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/cases/case_04/find_grey_tube.png",
+        "sha256": "sha256:ee20e7b17397abf9aa04c2057d12307f3916b399e6f11593edbbd1dba7b88f35",
+        "width": 1024,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/cases/case_04/find_grey_tube.webp",
+        "sha256": "sha256:88fbff1a7a2c69041c3acb12da81f0c3d4fca1e9edd24a518bb700a8b3904050",
+        "width": 1024,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "puzzle",
+        "format": "webp",
+        "setting": "-near_lossless 60",
+        "quality": {
+          "psnr": 55.67,
+          "ssim": 0.99921,
+          "alphaMaxDiff": 0
+        },
+        "width": 1024,
+        "height": 1024,
+        "hasAlpha": false,
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.05378,
+        "conservativeUsd": 0.08067,
+        "fromUsageUsd": 0.05364
+      },
+      "updatedAt": "2026-11-27T09:41:36.053202Z"
+    },
+    "s6_tokyo.asset.c04_find_star_tube": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:0de5ba30c785a3c0c97cd2822ef411ca7483c90d10db46428874e6af61c1c9fe",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/cases/case_04/find_star_tube.png",
+        "sha256": "sha256:f95d59bdcbc66c60436877516bdcbcd87ba8419b0c3cfcd6c49908dfcd20375c",
+        "width": 1024,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/cases/case_04/find_star_tube.webp",
+        "sha256": "sha256:d916c634ad23a2096663fdae9e7cee8f34d1444c3fdc80652abf81fe847ee8aa",
+        "width": 1024,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "puzzle",
+        "format": "webp",
+        "setting": "-near_lossless 60",
+        "quality": {
+          "psnr": 54.8,
+          "ssim": 0.99956,
+          "alphaMaxDiff": 0
+        },
+        "width": 1024,
+        "height": 1024,
+        "hasAlpha": false,
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.11801,
+        "conservativeUsd": 0.177015,
+        "fromUsageUsd": 0.062042
+      },
+      "updatedAt": "2026-11-27T09:42:34.771697Z"
+    },
+    "s6_tokyo.asset.c04_find_umbrella": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:0c748a8d097eb752a7243679e3209da37c3dd237a22e0cd288ef9c70ca972e0a",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/cases/case_04/find_umbrella.png",
+        "sha256": "sha256:1f60e16326f735afc427b2de431688c70068197e03e9e8c0dccfa83e47015898",
+        "width": 1024,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/cases/case_04/find_umbrella.webp",
+        "sha256": "sha256:05402a15586d010b67da7e4204b30a1db6d1ab333cd0752ada76b7b7ebd65d1d",
+        "width": 1024,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "puzzle",
+        "format": "webp",
+        "setting": "-near_lossless 60",
+        "quality": {
+          "psnr": 58.9,
+          "ssim": 0.99992,
+          "alphaMaxDiff": 0
+        },
+        "width": 1024,
+        "height": 1024,
+        "hasAlpha": false,
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.053795,
+        "conservativeUsd": 0.080693,
+        "fromUsageUsd": 0.053635
+      },
+      "updatedAt": "2026-11-27T09:42:05.224910Z"
+    },
+    "s6_tokyo.asset.c04_lost_found_shelves": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:2f99a89806e466b3dc863a0bc2fb0916dbce73027fff76fb60bbd221c4be745e",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/cases/case_04/lost_found_shelves.png",
+        "sha256": "sha256:f78f088a1fd9fab5ab3095f0051c3d37609d0102dac9ca41ac4aad4835f4fa5b",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/cases/case_04/lost_found_shelves.webp",
+        "sha256": "sha256:dea781571889e5c7bb72e20733d81160ea1ac9120fabda298e97e9310b4552d4",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "evidence",
+        "format": "webp",
+        "setting": "-q 95 -sharp_yuv",
+        "quality": {
+          "psnr": 41.04,
+          "ssim": 0.99251,
+          "alphaMaxDiff": 0
+        },
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false,
+        "tried": [
+          "-q 92 -sharp_yuv: PSNR 39.71 / SSIM 0.9878 under 35.0 / 0.99"
+        ],
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.113075,
+        "conservativeUsd": 0.169612,
+        "fromUsageUsd": 0.055258
+      },
+      "updatedAt": "2026-11-27T09:41:08.769031Z"
+    },
+    "s6_tokyo.asset.c04_scroll_photo": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:a1d65250c8dbba7073051609492c91d2a33f7a90a11d8e8e25640941956f6891",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/cases/case_04/scroll_photo.png",
+        "sha256": "sha256:42e59a00c78f5ee83688569560541e3aa5ad237734a80dc3d4af84f444a94b14",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/cases/case_04/scroll_photo.webp",
+        "sha256": "sha256:984bde83726e168aeb54256f7b7b9e6394f50f2c93c7d85f9cbd22bd6ede7d1a",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "evidence",
+        "format": "webp",
+        "setting": "-q 95 -sharp_yuv",
+        "quality": {
+          "psnr": 41.0,
+          "ssim": 0.99027,
+          "alphaMaxDiff": 0
+        },
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false,
+        "tried": [
+          "-q 92 -sharp_yuv: PSNR 39.65 / SSIM 0.9841 under 35.0 / 0.99"
+        ],
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.113165,
+        "conservativeUsd": 0.169747,
+        "fromUsageUsd": 0.051222
+      },
+      "updatedAt": "2026-11-27T09:43:05.128614Z"
+    },
+    "s6_tokyo.asset.c04_scroll_today": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:1f6656c6710b87f04ae6ebf72da81c3cc0765ba8e3e8a0455edb88e6ccc5c359",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/cases/case_04/scroll_today.png",
+        "sha256": "sha256:2e120ae53c728a3866c4e450362d7e3e1821bc3db2820546eced42785b871ada",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/cases/case_04/scroll_today.webp",
+        "sha256": "sha256:0a0954f4019a567461f5b83d303f1c5be6042694f7a98b859ff0a13ec7d3e073",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "evidence",
+        "format": "webp",
+        "setting": "-q 95 -sharp_yuv",
+        "quality": {
+          "psnr": 41.92,
+          "ssim": 0.99002,
+          "alphaMaxDiff": 0
+        },
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false,
+        "tried": [
+          "-q 92 -sharp_yuv: PSNR 40.45 / SSIM 0.9846 under 35.0 / 0.99"
+        ],
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.11277,
+        "conservativeUsd": 0.169155,
+        "fromUsageUsd": 0.054973
+      },
+      "updatedAt": "2026-11-27T09:47:24.468224Z"
+    },
+    "s6_tokyo.asset.c04_station_lockers": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:58b915153643c212a11d4155fcb651052feb5ecb0e342217791b7730b01a62dd",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/cases/case_04/station_lockers.png",
+        "sha256": "sha256:9fb93ec517bc33fb5021574c7498b79daf0bbd58ef03346271f4f7b6307b9738",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/cases/case_04/station_lockers.webp",
+        "sha256": "sha256:b2af6cbfdd3264b141469a1a7d7125465189d9fd9c6341eb1de8aa0a37d409da",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "evidence",
+        "format": "webp",
+        "setting": "-q 92 -sharp_yuv",
+        "quality": {
+          "psnr": 38.72,
+          "ssim": 0.99296,
+          "alphaMaxDiff": 0
+        },
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false,
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.113195,
+        "conservativeUsd": 0.169792,
+        "fromUsageUsd": 0.055378
+      },
+      "updatedAt": "2026-11-27T09:37:53.636204Z"
+    },
+    "s6_tokyo.asset.c05_bar_bowl_six": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:1df7ae5cd80932ba7ad9e5892a83b507454e9a1e2998a00fda62e276da308116",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/cases/case_05/bar_bowl_six.png",
+        "sha256": "sha256:26a4cc7aa5d8abfb17f4907da33183554369a0b79a2e3876e806dd2c2f33cd71",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/cases/case_05/bar_bowl_six.webp",
+        "sha256": "sha256:f13eb2042355ce5abc9afb3138f3e7bcc2b89424da07c9210c4ad8f1ce6c7204",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "evidence",
+        "format": "webp",
+        "setting": "-q 95 -sharp_yuv",
+        "quality": {
+          "psnr": 36.82,
+          "ssim": 0.99327,
+          "alphaMaxDiff": 0
+        },
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false,
+        "tried": [
+          "-q 92 -sharp_yuv: PSNR 36.22 / SSIM 0.9894 under 35.0 / 0.99"
+        ],
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.11267,
+        "conservativeUsd": 0.169005,
+        "fromUsageUsd": 0.054918
+      },
+      "updatedAt": "2026-11-27T09:48:37.269755Z"
+    },
+    "s6_tokyo.asset.c05_bar_bowl_three": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:bfcc6cf345c0003066b92b6808cfb528c8878a481a5df4a6f836c6d814982d5d",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/cases/case_05/bar_bowl_three.png",
+        "sha256": "sha256:08961dbe5e5a29ac2894a5a27b8389472030ebbbe98fe7783abbf1e4e8748a93",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/cases/case_05/bar_bowl_three.webp",
+        "sha256": "sha256:4dbba06404e467c6d1c6fca39fece1e589ddea17ab3526f248835b01e145f32e",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "evidence",
+        "format": "webp",
+        "setting": "-q 95 -sharp_yuv",
+        "quality": {
+          "psnr": 37.3,
+          "ssim": 0.99261,
+          "alphaMaxDiff": 0
+        },
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false,
+        "tried": [
+          "-q 92 -sharp_yuv: PSNR 36.61 / SSIM 0.9883 under 35.0 / 0.99"
+        ],
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.11231,
+        "conservativeUsd": 0.168465,
+        "fromUsageUsd": 0.054568
+      },
+      "updatedAt": "2026-11-27T09:49:42.955173Z"
+    },
+    "s6_tokyo.asset.c05_bar_fish_six": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:7dd7a4edae7fcb235420be2cf636cb9356ae920767f23b6c6ca6d796ddd6ad08",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/cases/case_05/bar_fish_six.png",
+        "sha256": "sha256:78101793a1ec2560968b3714b234dec788f8d6cfbc179c3ab32f7f5f15c61549",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/cases/case_05/bar_fish_six.webp",
+        "sha256": "sha256:b53e41a9172e1dcae4798d3e5f124ca9ab379599c6c2fcca95d716fa4c3e1c50",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "evidence",
+        "format": "webp",
+        "setting": "-q 95 -sharp_yuv",
+        "quality": {
+          "psnr": 37.28,
+          "ssim": 0.99267,
+          "alphaMaxDiff": 0
+        },
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false,
+        "tried": [
+          "-q 92 -sharp_yuv: PSNR 36.59 / SSIM 0.9883 under 35.0 / 0.99"
+        ],
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.11229,
+        "conservativeUsd": 0.168435,
+        "fromUsageUsd": 0.054568
+      },
+      "updatedAt": "2026-11-27T09:49:07.521230Z"
+    },
+    "s6_tokyo.asset.c05_cup_gate_rickshaw": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:2dbb6ad09d8c749b1fb703755c2b7a39c644308c5eca378842b65d2d14c567b6",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/cases/case_05/cup_gate_rickshaw.png",
+        "sha256": "sha256:19946d7a8cce04b7d7edc592d6200a42bae7c51fbd5e93b635ad4b48e60ea1d1",
+        "width": 1024,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/cases/case_05/cup_gate_rickshaw.webp",
+        "sha256": "sha256:099fd77a690f5cedc9fe7c56b84424487c9cd6ca28af00ba7ddcf251c9299d07",
+        "width": 1024,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "puzzle",
+        "format": "webp",
+        "setting": "lossless",
+        "quality": {
+          "psnr": 99.0,
+          "ssim": 1.0,
+          "alphaMaxDiff": 0
+        },
+        "width": 1024,
+        "height": 1024,
+        "hasAlpha": false,
+        "tried": [
+          "-near_lossless 60: PSNR 46.76 / SSIM 0.9930 under 42.0 / 0.997"
+        ],
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.053615,
+        "conservativeUsd": 0.080422,
+        "fromUsageUsd": 0.05351
+      },
+      "updatedAt": "2026-11-27T09:44:53.080345Z"
+    },
+    "s6_tokyo.asset.c05_cup_gate_train": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:c3bc1053d29dd5cab65eab38e3185c5ce2bd29eeabd2b5e1ddcf724cbe3187a9",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/cases/case_05/cup_gate_train.png",
+        "sha256": "sha256:13cb4c8692fe1e9fc302463a193742df4e94b80248e2d857045b96f8968456fc",
+        "width": 1024,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/cases/case_05/cup_gate_train.webp",
+        "sha256": "sha256:aad364f834465fb858b5edc595f92f77b0811ca15c54c78622cdc4ee014a4ccd",
+        "width": 1024,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "puzzle",
+        "format": "webp",
+        "setting": "lossless",
+        "quality": {
+          "psnr": 99.0,
+          "ssim": 1.0,
+          "alphaMaxDiff": 0
+        },
+        "width": 1024,
+        "height": 1024,
+        "hasAlpha": false,
+        "tried": [
+          "-near_lossless 60: PSNR 46.95 / SSIM 0.9931 under 42.0 / 0.997"
+        ],
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.117665,
+        "conservativeUsd": 0.176497,
+        "fromUsageUsd": 0.061752
+      },
+      "updatedAt": "2026-11-27T09:45:30.282532Z"
+    },
+    "s6_tokyo.asset.c05_cup_tower_rickshaw": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:a63c06b735c9c5373b04d70f593514ba2683abd42aebb9f3081bb9ad64829768",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/cases/case_05/cup_tower_rickshaw.png",
+        "sha256": "sha256:9787589904b021ab0cbad18a0608e592914a0ec8178509868ab19358f4b606dc",
+        "width": 1024,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/cases/case_05/cup_tower_rickshaw.webp",
+        "sha256": "sha256:3b4a8f386ed80e60368152e4f0be848a99046b6f12197ea235aeb3dc7da4d2c9",
+        "width": 1024,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "puzzle",
+        "format": "webp",
+        "setting": "lossless",
+        "quality": {
+          "psnr": 99.0,
+          "ssim": 1.0,
+          "alphaMaxDiff": 0
+        },
+        "width": 1024,
+        "height": 1024,
+        "hasAlpha": false,
+        "tried": [
+          "-near_lossless 60: PSNR 47.03 / SSIM 0.9925 under 42.0 / 0.997"
+        ],
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.117685,
+        "conservativeUsd": 0.176528,
+        "fromUsageUsd": 0.061762
+      },
+      "updatedAt": "2026-11-27T09:48:01.602635Z"
+    },
+    "s6_tokyo.asset.c05_tasting_corner": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:3f2907115fb345ef2928ef9cded7a2c74d9049ef6338079f8902065582de26d7",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/cases/case_05/tasting_corner.png",
+        "sha256": "sha256:529593f5e1266043c79154d63a70a9720ac0c40fa5d00fa6e7381e83ef39d21f",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/cases/case_05/tasting_corner.webp",
+        "sha256": "sha256:9f61cb4b180ad2c9b7ab287b9d26613083c40b9a702157883eadd18d70aa5fb0",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "evidence",
+        "format": "webp",
+        "setting": "-near_lossless 60",
+        "quality": {
+          "psnr": 46.87,
+          "ssim": 0.99523,
+          "alphaMaxDiff": 0
+        },
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false,
+        "tried": [
+          "-q 92 -sharp_yuv: PSNR 39.07 / SSIM 0.9829 under 35.0 / 0.99",
+          "-q 95 -sharp_yuv: PSNR 40.17 / SSIM 0.9889 under 35.0 / 0.99"
+        ],
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.113155,
+        "conservativeUsd": 0.169733,
+        "fromUsageUsd": 0.055318
+      },
+      "updatedAt": "2026-11-27T09:44:14.078435Z"
+    },
+    "s6_tokyo.asset.c06_bath_owner": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:6f28277b9c9a3d9696c9660edf9a421eb769ccba57d2f997d36bb767bacc5efc",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/characters/bath_owner.png",
+        "sha256": "sha256:4dbc245f75d405808b9edd3375aea2f3c6a078cd8e469d0bc6b2f045ccfa7d76",
+        "width": 1024,
+        "height": 1536,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/characters/bath_owner.webp",
+        "sha256": "sha256:cd00413500e7be310089f9658cbaaa81cc746bc84c08a6c9a8ef44e6dc1d7083",
+        "width": 1024,
+        "height": 1536,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "character",
+        "format": "webp",
+        "setting": "-q 94 -sharp_yuv",
+        "quality": {
+          "psnr": 39.72,
+          "ssim": 0.99113,
+          "alphaMaxDiff": 0
+        },
+        "width": 1024,
+        "height": 1536,
+        "hasAlpha": false,
+        "tried": [
+          "-q 90 -sharp_yuv: PSNR 38.12 / SSIM 0.9822 under 32.0 / 0.985"
+        ],
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.04846,
+        "conservativeUsd": 0.07269,
+        "fromUsageUsd": 0.04199
+      },
+      "updatedAt": "2026-11-27T09:50:51.960859Z"
+    },
+    "s6_tokyo.asset.c06_ono_wall": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:dda53f288b67f8d0f92b5c01fdebfda8dcd03464dbedd3cebe19fd6bf92b0da6",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/cases/case_06/ono_wall.png",
+        "sha256": "sha256:955f06bb832f20fb60c51c2e95997f57356b07622a088fd5d918b462dcb05ec8",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/cases/case_06/ono_wall.webp",
+        "sha256": "sha256:adf634ad3c3364d61a38e09c1af9fb92ce64e8ec3c903f78a3ce8b5c6f29fdec",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "evidence",
+        "format": "webp",
+        "setting": "-q 95 -sharp_yuv",
+        "quality": {
+          "psnr": 39.91,
+          "ssim": 0.99171,
+          "alphaMaxDiff": 0
+        },
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false,
+        "tried": [
+          "-q 92 -sharp_yuv: PSNR 38.79 / SSIM 0.9867 under 35.0 / 0.99"
+        ],
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.24111,
+        "conservativeUsd": 0.361665,
+        "fromUsageUsd": 0.079909
+      },
+      "updatedAt": "2026-11-27T09:50:22.066123Z"
+    },
+    "s6_tokyo.asset.c07_apron_moon_headband": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:5258a673148535cc2b223a52e1617a10c0f86b201f467f41fed7356651718637",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/cases/case_07/apron_moon_headband.png",
+        "sha256": "sha256:a8d1e1a49ee6aa7e77cc8256338ae61485480d11bfca8dcf5bbda02209570d6c",
+        "width": 1024,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/cases/case_07/apron_moon_headband.webp",
+        "sha256": "sha256:3839dc0ea99d045371372f2cbc5c9594c98061d67881917bf5b0a424a6a079b4",
+        "width": 1024,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "puzzle",
+        "format": "webp",
+        "setting": "lossless",
+        "quality": {
+          "psnr": 99.0,
+          "ssim": 1.0,
+          "alphaMaxDiff": 0
+        },
+        "width": 1024,
+        "height": 1024,
+        "hasAlpha": false,
+        "tried": [
+          "-near_lossless 60: PSNR 46.67 / SSIM 0.9943 under 42.0 / 0.997"
+        ],
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.117695,
+        "conservativeUsd": 0.176542,
+        "fromUsageUsd": 0.061777
+      },
+      "updatedAt": "2026-11-27T09:55:12.782698Z"
+    },
+    "s6_tokyo.asset.c07_apron_star_cap": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:ccf688171f469bb7fed15ccb8eb5badfe83b5b4b687ef5050276d59af27ff663",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/cases/case_07/apron_star_cap.png",
+        "sha256": "sha256:e6d7a47f11f7ae315eca5393b381936ea54bc95b9e32e30e75b9852faed534b8",
+        "width": 1024,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/cases/case_07/apron_star_cap.webp",
+        "sha256": "sha256:67ae92c8d5b26dd738cad0982f445edc34810738cbd114acd0a200cb5c3672c6",
+        "width": 1024,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "puzzle",
+        "format": "webp",
+        "setting": "lossless",
+        "quality": {
+          "psnr": 99.0,
+          "ssim": 1.0,
+          "alphaMaxDiff": 0
+        },
+        "width": 1024,
+        "height": 1024,
+        "hasAlpha": false,
+        "tried": [
+          "-near_lossless 60: PSNR 46.65 / SSIM 0.9945 under 42.0 / 0.997"
+        ],
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.11771,
+        "conservativeUsd": 0.176565,
+        "fromUsageUsd": 0.061782
+      },
+      "updatedAt": "2026-11-27T09:55:50.675217Z"
+    },
+    "s6_tokyo.asset.c07_apron_star_headband": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:8666e73cb7e7ba2ade4f5142a75669bb94294eff7e81c702e9eb07544f4a28ea",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/cases/case_07/apron_star_headband.png",
+        "sha256": "sha256:6fc9282695ce5d3ec7f481869baa48bbece99d95aa3b2517266f08df9e974f20",
+        "width": 1024,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/cases/case_07/apron_star_headband.webp",
+        "sha256": "sha256:149cb9f4cc3ae731b2c826c23c0c3bc757562b6f83a357b08a77eddf5bb62d28",
+        "width": 1024,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "puzzle",
+        "format": "webp",
+        "setting": "lossless",
+        "quality": {
+          "psnr": 99.0,
+          "ssim": 1.0,
+          "alphaMaxDiff": 0
+        },
+        "width": 1024,
+        "height": 1024,
+        "hasAlpha": false,
+        "tried": [
+          "-near_lossless 60: PSNR 46.51 / SSIM 0.9946 under 42.0 / 0.997"
+        ],
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.117795,
+        "conservativeUsd": 0.176693,
+        "fromUsageUsd": 0.065953
+      },
+      "updatedAt": "2026-11-27T09:54:38.785750Z"
+    },
+    "s6_tokyo.asset.c07_endo_taxi": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:1e8fa55f4da14ae18e0b6999fcb2ea99c1425651239e127a7e5738adb2358657",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/characters/endo_taxi.png",
+        "sha256": "sha256:16d0dbbcdefec1a1a50158a75341acb058fa8c5e2d90194a3022018613a341c1",
+        "width": 1024,
+        "height": 1536,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/characters/endo_taxi.webp",
+        "sha256": "sha256:fdc28a3d7a03ace7a2af57e51e6a14f2d88118d07b5cf6a43d3c0b15601ba2f4",
+        "width": 1024,
+        "height": 1536,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "character",
+        "format": "webp",
+        "setting": "-q 94 -sharp_yuv",
+        "quality": {
+          "psnr": 41.43,
+          "ssim": 0.98885,
+          "alphaMaxDiff": 0
+        },
+        "width": 1024,
+        "height": 1536,
+        "hasAlpha": false,
+        "tried": [
+          "-q 90 -sharp_yuv: PSNR 39.50 / SSIM 0.9782 under 32.0 / 0.985"
+        ],
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.048355,
+        "conservativeUsd": 0.072532,
+        "fromUsageUsd": 0.041875
+      },
+      "updatedAt": "2026-11-27T09:51:51.190496Z"
+    },
+    "s6_tokyo.asset.c07_mori_flower": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:8bf41f09269346eb96c8c743e949e02b4b305fa6e2885b068af16b1227ee0d1e",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/characters/mori_flower.png",
+        "sha256": "sha256:02b4463d2e91a436d47d6d689ce415ce25678583369ba516cf8c85b79fd97995",
+        "width": 1024,
+        "height": 1536,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/characters/mori_flower.webp",
+        "sha256": "sha256:9c4309f42519b953ce6df9535c0be2431cc7c6642ac4c3de94f08fb9ed89185d",
+        "width": 1024,
+        "height": 1536,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "character",
+        "format": "webp",
+        "setting": "-q 94 -sharp_yuv",
+        "quality": {
+          "psnr": 39.22,
+          "ssim": 0.9913,
+          "alphaMaxDiff": 0
+        },
+        "width": 1024,
+        "height": 1536,
+        "hasAlpha": false,
+        "tried": [
+          "-q 90 -sharp_yuv: PSNR 37.73 / SSIM 0.9818 under 32.0 / 0.985"
+        ],
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.048415,
+        "conservativeUsd": 0.072623,
+        "fromUsageUsd": 0.04194
+      },
+      "updatedAt": "2026-11-27T09:51:21.524528Z"
+    },
+    "s6_tokyo.asset.c07_phone_corner": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:81dc4638417783f67d674b67eeb146af8ceec6703438a5634761443b52fb53b3",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/cases/case_07/phone_corner.png",
+        "sha256": "sha256:c6aabfae235d8b548b1037e92c77ad7a1fe095a14e3a0cfec593eaf602e92812",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/cases/case_07/phone_corner.webp",
+        "sha256": "sha256:6578f4996b2b28936be0f1e357575a2d820eea7136463f263efd4249c71213bd",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "evidence",
+        "format": "webp",
+        "setting": "-q 92 -sharp_yuv",
+        "quality": {
+          "psnr": 36.36,
+          "ssim": 0.99285,
+          "alphaMaxDiff": 0
+        },
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false,
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.113745,
+        "conservativeUsd": 0.170618,
+        "fromUsageUsd": 0.056263
+      },
+      "updatedAt": "2026-11-27T09:54:00.165481Z"
+    },
+    "s6_tokyo.asset.c07_yui_student": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:7011cd44a5527969d194ab53641953327a756bb77355c1fcb0b60483100004f2",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/characters/yui_student.png",
+        "sha256": "sha256:21970a41edd3d0166e4faa62a1484b539121cdb549f07992b9b54a2f8a2eef4e",
+        "width": 1024,
+        "height": 1536,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/characters/yui_student.webp",
+        "sha256": "sha256:f303713ed4cf2791ff4f147e0637c832b23b9c3ef54b3a73748218855262441a",
+        "width": 1024,
+        "height": 1536,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "character",
+        "format": "webp",
+        "setting": "-q 94 -sharp_yuv",
+        "quality": {
+          "psnr": 41.11,
+          "ssim": 0.98811,
+          "alphaMaxDiff": 0
+        },
+        "width": 1024,
+        "height": 1536,
+        "hasAlpha": false,
+        "tried": [
+          "-q 90 -sharp_yuv: PSNR 39.22 / SSIM 0.9766 under 32.0 / 0.985"
+        ],
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.048315,
+        "conservativeUsd": 0.072472,
+        "fromUsageUsd": 0.04185
+      },
+      "updatedAt": "2026-11-27T09:53:26.944700Z"
+    },
+    "s6_tokyo.asset.c08_notebook_pages": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:17f4929a5e727854741b89f41d488a43ef071955d9c46e416a1c56dcc57cf0a8",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/cases/case_08/notebook_pages.png",
+        "sha256": "sha256:57d641d079178f15c9f76bc2f916a0ec4be5b697f63c4ff7ef8f07a8d8d8bf4d",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/cases/case_08/notebook_pages.webp",
+        "sha256": "sha256:159192025b3eee64fbb216f289e63169ccf606921bd446887791412c473e0948",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "evidence",
+        "format": "webp",
+        "setting": "-q 95 -sharp_yuv",
+        "quality": {
+          "psnr": 41.37,
+          "ssim": 0.99114,
+          "alphaMaxDiff": 0
+        },
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false,
+        "tried": [
+          "-q 92 -sharp_yuv: PSNR 39.97 / SSIM 0.9857 under 35.0 / 0.99"
+        ],
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.049095,
+        "conservativeUsd": 0.073642,
+        "fromUsageUsd": 0.043255
+      },
+      "updatedAt": "2026-11-27T09:59:49.900404Z"
+    },
+    "s6_tokyo.asset.c08_plaque_moon_bowl": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:562fb66312ae2a5b6597cc79b880629c155f7ce847cfcc1eac4c3e37d7b84ba7",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/cases/case_08/plaque_moon_bowl.png",
+        "sha256": "sha256:4f9609df7200363c2f558a1194c67075ebe901aa6927117c2785062efeddd39e",
+        "width": 1024,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/cases/case_08/plaque_moon_bowl.webp",
+        "sha256": "sha256:11bcf4450f7da0391a94d7b932fd429dfc4baa35f1fc0377df990f0a6ef6be66",
+        "width": 1024,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "puzzle",
+        "format": "webp",
+        "setting": "lossless",
+        "quality": {
+          "psnr": 99.0,
+          "ssim": 1.0,
+          "alphaMaxDiff": 0
+        },
+        "width": 1024,
+        "height": 1024,
+        "hasAlpha": false,
+        "tried": [
+          "-near_lossless 60: PSNR 48.57 / SSIM 0.9946 under 42.0 / 0.997"
+        ],
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.11768,
+        "conservativeUsd": 0.17652,
+        "fromUsageUsd": 0.061757
+      },
+      "updatedAt": "2026-11-27T09:58:13.142685Z"
+    },
+    "s6_tokyo.asset.c08_plaque_rack": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:e6d4e8da7816ad05ed8094aa08f0ef8a3f6212f7b83a3a30a7285c7a9ea476fe",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/cases/case_08/plaque_rack.png",
+        "sha256": "sha256:4df30d5e34f0c7857dd5e2ea78318827d497fdbb63eb82b69ce502ca3e05ec97",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/cases/case_08/plaque_rack.webp",
+        "sha256": "sha256:5b9d2afce13230518e4b42fe0051077ad37c72db930ec242d974f3903ac148f8",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "evidence",
+        "format": "webp",
+        "setting": "-q 92 -sharp_yuv",
+        "quality": {
+          "psnr": 36.76,
+          "ssim": 0.9952,
+          "alphaMaxDiff": 0
+        },
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false,
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.112955,
+        "conservativeUsd": 0.169432,
+        "fromUsageUsd": 0.055338
+      },
+      "updatedAt": "2026-11-27T09:56:23.507878Z"
+    },
+    "s6_tokyo.asset.c08_plaque_star_bowl": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:f535e27f142c7c6ad306f71f189cb68ec12d741cd4baa0fe24636dd437f5693b",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/cases/case_08/plaque_star_bowl.png",
+        "sha256": "sha256:9f0651623b78934cb266aacce17b046cc048f62632cbf98d34103b1820a03bda",
+        "width": 1024,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/cases/case_08/plaque_star_bowl.webp",
+        "sha256": "sha256:80eed3438bc744a5d11b91e0db65d252eb4b809d8913e2ea5748fd00c09f5273",
+        "width": 1024,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "puzzle",
+        "format": "webp",
+        "setting": "lossless",
+        "quality": {
+          "psnr": 99.0,
+          "ssim": 1.0,
+          "alphaMaxDiff": 0
+        },
+        "width": 1024,
+        "height": 1024,
+        "hasAlpha": false,
+        "tried": [
+          "-near_lossless 60: PSNR 48.09 / SSIM 0.9938 under 42.0 / 0.997"
+        ],
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.053595,
+        "conservativeUsd": 0.080392,
+        "fromUsageUsd": 0.05348
+      },
+      "updatedAt": "2026-11-27T09:57:01.564504Z"
+    },
+    "s6_tokyo.asset.c08_plaque_star_fish": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:6e6caa63383719b61fec404bb35c75976f08f14da40c514f66732666129a2f0a",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/cases/case_08/plaque_star_fish.png",
+        "sha256": "sha256:49113e8199767f04e76df0d2fe9a5172d9bcdec0df71a6e991a6e5a429930200",
+        "width": 1024,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/cases/case_08/plaque_star_fish.webp",
+        "sha256": "sha256:c80fc11078c5679b194f9bcaa4d1cef78fe784a75c0d46e3a3f73b323da20dc3",
+        "width": 1024,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "puzzle",
+        "format": "webp",
+        "setting": "lossless",
+        "quality": {
+          "psnr": 99.0,
+          "ssim": 1.0,
+          "alphaMaxDiff": 0
+        },
+        "width": 1024,
+        "height": 1024,
+        "hasAlpha": false,
+        "tried": [
+          "-near_lossless 60: PSNR 48.31 / SSIM 0.9941 under 42.0 / 0.997"
+        ],
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.11767,
+        "conservativeUsd": 0.176505,
+        "fromUsageUsd": 0.061757
+      },
+      "updatedAt": "2026-11-27T09:57:35.837581Z"
+    },
+    "s6_tokyo.asset.c09_hana_note": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:a9cb870afa16371de939e9a91ff2ece1ba705bbd8ab8ce66acee553c2f8af6f6",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/cases/case_09/hana_note.png",
+        "sha256": "sha256:1257258848d38765356c6a21768e61aa75c917049084724e2e30cbb8fb8a5e84",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/cases/case_09/hana_note.webp",
+        "sha256": "sha256:e52f5fd18c14274dd2669d02d38f30da4371d42e2652a9d537940bb1d179b8eb",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "document",
+        "format": "webp",
+        "setting": "-near_lossless 60",
+        "quality": {
+          "psnr": 47.03,
+          "ssim": 0.99486,
+          "alphaMaxDiff": 0
+        },
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false,
+        "tried": [
+          "-q 94 -sharp_yuv: PSNR 40.89 / SSIM 0.9844 under 37.0 / 0.993"
+        ],
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.048125,
+        "conservativeUsd": 0.072188,
+        "fromUsageUsd": 0.04213
+      },
+      "updatedAt": "2026-11-27T10:02:06.194814Z"
+    },
+    "s6_tokyo.asset.c09_hirano_ticket": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:13bca24b850550a24881378cd252e307b43dc5544ebdc3b04f33990a3194a04d",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/characters/hirano_ticket.png",
+        "sha256": "sha256:6b3fd75338841cdc35173857c0f9030683e8004780096f3aaa31aeb5ef68b03e",
+        "width": 1024,
+        "height": 1536,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/characters/hirano_ticket.webp",
+        "sha256": "sha256:b79ab1274ea88dd571aac51f65b79267b1a73e364f0e8cac4783020a2ece8e12",
+        "width": 1024,
+        "height": 1536,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "character",
+        "format": "webp",
+        "setting": "-q 94 -sharp_yuv",
+        "quality": {
+          "psnr": 40.95,
+          "ssim": 0.98903,
+          "alphaMaxDiff": 0
+        },
+        "width": 1024,
+        "height": 1536,
+        "hasAlpha": false,
+        "tried": [
+          "-q 90 -sharp_yuv: PSNR 38.96 / SSIM 0.9775 under 32.0 / 0.985"
+        ],
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.04844,
+        "conservativeUsd": 0.07266,
+        "fromUsageUsd": 0.04197
+      },
+      "updatedAt": "2026-11-27T10:00:53.844047Z"
+    },
+    "s6_tokyo.asset.c09_pier_boards": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:cd585bdfd99cbeec0f8046af9d69d2e630af776ec36a421348defee8c7860299",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/cases/case_09/pier_boards.png",
+        "sha256": "sha256:9948033d033bebe0230b27c95e3f09549f5010076b4696429b52d289db2a1b83",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/cases/case_09/pier_boards.webp",
+        "sha256": "sha256:8407b2b00af672dc03440bc1f92e0b4f85f3b0bcc478327bb43c78bb756f54a4",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "evidence",
+        "format": "webp",
+        "setting": "-q 92 -sharp_yuv",
+        "quality": {
+          "psnr": 36.59,
+          "ssim": 0.99022,
+          "alphaMaxDiff": 0
+        },
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false,
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.1133,
+        "conservativeUsd": 0.16995,
+        "fromUsageUsd": 0.055823
+      },
+      "updatedAt": "2026-11-27T10:00:22.208211Z"
+    },
+    "s6_tokyo.asset.c09_ticket_stub": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:5642e622c8254f6451d30c251cad46c2acd04bae133584da16383c6cdc1f28fc",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/cases/case_09/ticket_stub.png",
+        "sha256": "sha256:b5d7f03ce83703f55c54f16d41d0be9f5ad91f042852dc0843fae1e5c588408a",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/cases/case_09/ticket_stub.webp",
+        "sha256": "sha256:b011f3e1b7d9f800b18001bca2d610c9e6b3edfa8d52f076bc9236636c56a784",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "document",
+        "format": "webp",
+        "setting": "-near_lossless 60",
+        "quality": {
+          "psnr": 46.42,
+          "ssim": 0.99674,
+          "alphaMaxDiff": 0
+        },
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false,
+        "tried": [
+          "-q 94 -sharp_yuv: PSNR 39.57 / SSIM 0.9916 under 37.0 / 0.993"
+        ],
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.04819,
+        "conservativeUsd": 0.072285,
+        "fromUsageUsd": 0.04219
+      },
+      "updatedAt": "2026-11-27T10:02:38.605344Z"
+    },
+    "s6_tokyo.asset.c10_find_cap": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:e40985973502a9263d25c7b78305600aa3880af6e8503f00684e3956d593c285",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/cases/case_10/find_cap.png",
+        "sha256": "sha256:0409de24fb4ebe8ce12308280310349b715dc53aeaf131b78004600ddb08a09c",
+        "width": 1024,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/cases/case_10/find_cap.webp",
+        "sha256": "sha256:bae14514152b06c2d20cfa97d606be749df70f5f0b1569cdea76b036d52aa431",
+        "width": 1024,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "puzzle",
+        "format": "webp",
+        "setting": "-near_lossless 60",
+        "quality": {
+          "psnr": 51.16,
+          "ssim": 0.99969,
+          "alphaMaxDiff": 0
+        },
+        "width": 1024,
+        "height": 1024,
+        "hasAlpha": false,
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.05384,
+        "conservativeUsd": 0.08076,
+        "fromUsageUsd": 0.05373
+      },
+      "updatedAt": "2026-11-27T10:03:07.996056Z"
+    },
+    "s6_tokyo.asset.c10_find_plan": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:90bb740c2ca581295a090408290ad969b4daf768fd32a893de171f798343d1a5",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/cases/case_10/find_plan.png",
+        "sha256": "sha256:54076181d62bb0116c7df4c14b95c91510c99924dea2c68a717c5ec0e2aea920",
+        "width": 1024,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/cases/case_10/find_plan.webp",
+        "sha256": "sha256:f2a79afb2ab28191bca35ccbc60506a313e70ad51740c642c14af179942645c4",
+        "width": 1024,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "puzzle",
+        "format": "webp",
+        "setting": "-near_lossless 60",
+        "quality": {
+          "psnr": 50.05,
+          "ssim": 0.99708,
+          "alphaMaxDiff": 0
+        },
+        "width": 1024,
+        "height": 1024,
+        "hasAlpha": false,
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.118185,
+        "conservativeUsd": 0.177278,
+        "fromUsageUsd": 0.066298
+      },
+      "updatedAt": "2026-11-27T10:04:49.179210Z"
+    },
+    "s6_tokyo.asset.c10_find_receipt": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:c26ac1ef3ca439e88ae5ba225bff53c36334934c60025e66bc9aee4a34d34828",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/cases/case_10/find_receipt.png",
+        "sha256": "sha256:ee40f5cd417186818f90b6d491bcff5446653be960f5c9e71376a37b2bbcd69b",
+        "width": 1024,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/cases/case_10/find_receipt.webp",
+        "sha256": "sha256:47f1d89157a319318a9332c0a4f42b1809d9a1c03eeb5e0c949e1e737f05c4a6",
+        "width": 1024,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "puzzle",
+        "format": "webp",
+        "setting": "-near_lossless 60",
+        "quality": {
+          "psnr": 52.43,
+          "ssim": 0.99831,
+          "alphaMaxDiff": 0
+        },
+        "width": 1024,
+        "height": 1024,
+        "hasAlpha": false,
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.117995,
+        "conservativeUsd": 0.176992,
+        "fromUsageUsd": 0.062027
+      },
+      "updatedAt": "2026-11-27T10:03:47.203124Z"
+    },
+    "s6_tokyo.asset.c10_plan_board": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:d3ef3d01750dc36c6dfb9dd8463316258ac160e149a5fdcd98a64e3896977925",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/cases/case_10/plan_board.png",
+        "sha256": "sha256:7e79227f7f4291900c14176d0d20d84531eb3cbe96c18f104696d763b3f54800",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/cases/case_10/plan_board.webp",
+        "sha256": "sha256:fa1dac69f094ca84b6b65d1a645c84805875024cb153893f2d92bcdc1c38a901",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "evidence",
+        "format": "webp",
+        "setting": "-q 92 -sharp_yuv",
+        "quality": {
+          "psnr": 36.92,
+          "ssim": 0.99121,
+          "alphaMaxDiff": 0
+        },
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false,
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.048965,
+        "conservativeUsd": 0.073447,
+        "fromUsageUsd": 0.04291
+      },
+      "updatedAt": "2026-11-27T10:04:15.420839Z"
+    },
+    "s6_tokyo.asset.c11_strip_blue_words": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:75e9e45cc23ee1e5d63f1ded290fbaf5922443b222698b9dd4622385ee5ca7b5",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/cases/case_11/strip_blue_words.png",
+        "sha256": "sha256:906452a66e7a570b9536930f3ee332af35e86cf70058130f7b0ec76a638091c1",
+        "width": 1024,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/cases/case_11/strip_blue_words.webp",
+        "sha256": "sha256:e217d72554774d0846acb22d74c03c9fdfd47944fa795ee72aab79b9c2d06d06",
+        "width": 1024,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "puzzle",
+        "format": "webp",
+        "setting": "lossless",
+        "quality": {
+          "psnr": 99.0,
+          "ssim": 1.0,
+          "alphaMaxDiff": 0
+        },
+        "width": 1024,
+        "height": 1024,
+        "hasAlpha": false,
+        "tried": [
+          "-near_lossless 60: PSNR 47.18 / SSIM 0.9921 under 42.0 / 0.997"
+        ],
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.117665,
+        "conservativeUsd": 0.176497,
+        "fromUsageUsd": 0.061727
+      },
+      "updatedAt": "2026-11-27T10:09:10.122055Z"
+    },
+    "s6_tokyo.asset.c11_strip_white_blank": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:3d13dc3cebcef9f477a36af85cf5248c504f4698845424d478c9249335f0c37c",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/cases/case_11/strip_white_blank.png",
+        "sha256": "sha256:239b044b1ca66085ed3d2b952806653bbda214f60a55cd3230df593e8654356f",
+        "width": 1024,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/cases/case_11/strip_white_blank.webp",
+        "sha256": "sha256:0ac8d96da29d5b8aa44221e867c03d94391baf5723cd4d3914a56c63d2c6ed9f",
+        "width": 1024,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "puzzle",
+        "format": "webp",
+        "setting": "lossless",
+        "quality": {
+          "psnr": 99.0,
+          "ssim": 1.0,
+          "alphaMaxDiff": 0
+        },
+        "width": 1024,
+        "height": 1024,
+        "hasAlpha": false,
+        "tried": [
+          "-near_lossless 60: PSNR 47.30 / SSIM 0.9916 under 42.0 / 0.997"
+        ],
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.117565,
+        "conservativeUsd": 0.176347,
+        "fromUsageUsd": 0.061642
+      },
+      "updatedAt": "2026-11-27T10:09:41.735282Z"
+    },
+    "s6_tokyo.asset.c11_strip_white_words": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:dd31ff72042e38c54eded6ef31d3d2a65f318ec187eac9ba1d0568b46d5b17c0",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/cases/case_11/strip_white_words.png",
+        "sha256": "sha256:c1f4cb7eb34723acd8abc79e69c1c75f8874e225b796ca0403e0e3f7daca56b7",
+        "width": 1024,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/cases/case_11/strip_white_words.webp",
+        "sha256": "sha256:c25e03ea7c8b49e3b0c5cb4b901ccdc6a0e71b63f3136693d35653aa2148b62a",
+        "width": 1024,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "puzzle",
+        "format": "webp",
+        "setting": "lossless",
+        "quality": {
+          "psnr": 99.0,
+          "ssim": 1.0,
+          "alphaMaxDiff": 0
+        },
+        "width": 1024,
+        "height": 1024,
+        "hasAlpha": false,
+        "tried": [
+          "-near_lossless 60: PSNR 46.92 / SSIM 0.9914 under 42.0 / 0.997"
+        ],
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.05351,
+        "conservativeUsd": 0.080265,
+        "fromUsageUsd": 0.05338
+      },
+      "updatedAt": "2026-11-27T10:08:32.374256Z"
+    },
+    "s6_tokyo.asset.c11_wait_bench_near": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:fd3d8386370dbfa5ab3be6ca1fbbfccdae06fc77022c4ec36d20ab1b55dbe39c",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/cases/case_11/wait_bench_near.png",
+        "sha256": "sha256:2b1d7ed801ec0a64328b87b14cfa9f4293c271b6cc21eec9ad25c683c85d109d",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/cases/case_11/wait_bench_near.webp",
+        "sha256": "sha256:d2062660f0a3acca7a61d22d8033e0d235a1f027827cf4481a66182cc4c01b07",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "evidence",
+        "format": "webp",
+        "setting": "-q 95 -sharp_yuv",
+        "quality": {
+          "psnr": 41.38,
+          "ssim": 0.9931,
+          "alphaMaxDiff": 0
+        },
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false,
+        "tried": [
+          "-q 92 -sharp_yuv: PSNR 39.83 / SSIM 0.9892 under 35.0 / 0.99"
+        ],
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.11239,
+        "conservativeUsd": 0.168585,
+        "fromUsageUsd": 0.054648
+      },
+      "updatedAt": "2026-11-27T10:07:23.959089Z"
+    },
+    "s6_tokyo.asset.c11_wait_pillar_far": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:39b57dde82fe38cc52ffa393668f1b9629bdb833f84b06684126facc3a5d9e40",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/cases/case_11/wait_pillar_far.png",
+        "sha256": "sha256:a12d68c52d2931db184341ae55014828f35b2c12d1c5862a805d28740e430da5",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/cases/case_11/wait_pillar_far.webp",
+        "sha256": "sha256:cea93142b5e2ca3592ee48a50e4fc4c6736cc88ca3764cd031208ce1597aa5f4",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "evidence",
+        "format": "webp",
+        "setting": "-q 95 -sharp_yuv",
+        "quality": {
+          "psnr": 40.14,
+          "ssim": 0.99226,
+          "alphaMaxDiff": 0
+        },
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false,
+        "tried": [
+          "-q 92 -sharp_yuv: PSNR 39.04 / SSIM 0.9875 under 35.0 / 0.99"
+        ],
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.112375,
+        "conservativeUsd": 0.168563,
+        "fromUsageUsd": 0.054648
+      },
+      "updatedAt": "2026-11-27T10:07:56.086232Z"
+    },
+    "s6_tokyo.asset.c11_wait_pillar_near": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:ef7ecc6455e2bf4468767c5422079cd152ffc3fab50bb0f8c9016e52806a0fe6",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/cases/case_11/wait_pillar_near.png",
+        "sha256": "sha256:d934182d46b5d16d949c74fa6d3e595adca1851535a8e4d712baf9e3fc718434",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/cases/case_11/wait_pillar_near.webp",
+        "sha256": "sha256:36ab394f57498fceb844304cf547bf14e20373ab0b630c741acd043edfc59ec8",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "evidence",
+        "format": "webp",
+        "setting": "-q 95 -sharp_yuv",
+        "quality": {
+          "psnr": 40.98,
+          "ssim": 0.99239,
+          "alphaMaxDiff": 0
+        },
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false,
+        "tried": [
+          "-q 92 -sharp_yuv: PSNR 39.56 / SSIM 0.9880 under 35.0 / 0.99"
+        ],
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.112495,
+        "conservativeUsd": 0.168742,
+        "fromUsageUsd": 0.054743
+      },
+      "updatedAt": "2026-11-27T10:05:40.991927Z"
+    },
+    "s6_tokyo.asset.c12_basket_dried_sardines": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:24d123f2d74d193794728c4a9e19e10a39e237e7653d4ce6e232c308cb9491c6",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/cases/case_12/basket_dried_sardines.png",
+        "sha256": "sha256:e76534fc77ce092dea6b290d49f6b84224ecf6dc400795209e94e0e527aba311",
+        "width": 1024,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/cases/case_12/basket_dried_sardines.webp",
+        "sha256": "sha256:8114dfa5c12ddae4b5d3f33fcc1461e4c86d5e44ac6eef1762c37a5f3975ef91",
+        "width": 1024,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "puzzle",
+        "format": "webp",
+        "setting": "lossless",
+        "quality": {
+          "psnr": 99.0,
+          "ssim": 1.0,
+          "alphaMaxDiff": 0
+        },
+        "width": 1024,
+        "height": 1024,
+        "hasAlpha": false,
+        "tried": [
+          "-near_lossless 60: PSNR 46.51 / SSIM 0.9955 under 42.0 / 0.997"
+        ],
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.053485,
+        "conservativeUsd": 0.080227,
+        "fromUsageUsd": 0.05339
+      },
+      "updatedAt": "2026-11-27T10:10:16.731168Z"
+    },
+    "s6_tokyo.asset.c12_basket_dried_shrimp": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:67033361b2eedf90fa2789d2f4001c47beba5c545f0cd1b0e1824294c85235aa",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/cases/case_12/basket_dried_shrimp.png",
+        "sha256": "sha256:3115e0252a3f2136bc922b0ece32185598e657cacaa0a59c70661754bf65aeaf",
+        "width": 1024,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/cases/case_12/basket_dried_shrimp.webp",
+        "sha256": "sha256:4efdc2d66610fbf094b75902851492d0c80655e107f36d93c617d69d76277185",
+        "width": 1024,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "puzzle",
+        "format": "webp",
+        "setting": "lossless",
+        "quality": {
+          "psnr": 99.0,
+          "ssim": 1.0,
+          "alphaMaxDiff": 0
+        },
+        "width": 1024,
+        "height": 1024,
+        "hasAlpha": false,
+        "tried": [
+          "-near_lossless 60: PSNR 46.61 / SSIM 0.9954 under 42.0 / 0.997"
+        ],
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.11763,
+        "conservativeUsd": 0.176445,
+        "fromUsageUsd": 0.061707
+      },
+      "updatedAt": "2026-11-27T10:12:33.624431Z"
+    },
+    "s6_tokyo.asset.c12_basket_fresh_sardines": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:1e3da1b410c6cee5efc143f0b3646ca58ebfb302da998114d23451a3c22a13e5",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/cases/case_12/basket_fresh_sardines.png",
+        "sha256": "sha256:aff979d5c9cea1c872695764ebd8d4f4bc78a4c4dff1993315ca0faa1f0353a0",
+        "width": 1024,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/cases/case_12/basket_fresh_sardines.webp",
+        "sha256": "sha256:bc2b36fcba9951f6783a1062e3bdf3ebb3b5defea6754593b9435a5f7b68954b",
+        "width": 1024,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "puzzle",
+        "format": "webp",
+        "setting": "lossless",
+        "quality": {
+          "psnr": 99.0,
+          "ssim": 1.0,
+          "alphaMaxDiff": 0
+        },
+        "width": 1024,
+        "height": 1024,
+        "hasAlpha": false,
+        "tried": [
+          "-near_lossless 60: PSNR 46.58 / SSIM 0.9954 under 42.0 / 0.997"
+        ],
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.11769,
+        "conservativeUsd": 0.176535,
+        "fromUsageUsd": 0.061762
+      },
+      "updatedAt": "2026-11-27T10:11:58.960384Z"
+    },
+    "s6_tokyo.asset.c12_stage_now": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:f0e53e5848b6de67cf5124ae362f667506c0f0c4a5631aba5da3a38761d5cfb8",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/cases/case_12/stage_now.png",
+        "sha256": "sha256:2a337950d5d647920d9415d2145f35b096b71e86dd949edc147f452212d6192e",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/cases/case_12/stage_now.webp",
+        "sha256": "sha256:4cae174cdd50eec695b5de2c49e96c5f12c045fe239e724a81d3c39f7cf1d085",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "evidence",
+        "format": "webp",
+        "setting": "-q 92 -sharp_yuv",
+        "quality": {
+          "psnr": 39.29,
+          "ssim": 0.99154,
+          "alphaMaxDiff": 0
+        },
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false,
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.11256,
+        "conservativeUsd": 0.16884,
+        "fromUsageUsd": 0.054813
+      },
+      "updatedAt": "2026-11-27T10:13:36.594706Z"
+    },
+    "s6_tokyo.asset.c12_stage_setup": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:081b43aa0079204e8ff70362aa908813b40bc4a293f0ce3c525af9a90f5a04e6",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/cases/case_12/stage_setup.png",
+        "sha256": "sha256:b58ef5b83a7c1da353bfd349c65703dd6ff1a77d0ddde9dea72dca2a602a4946",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/cases/case_12/stage_setup.webp",
+        "sha256": "sha256:4d9f054c8b9614a01cc45b2193f5ca80ddf049f163e9eb1640496d103baf3251",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "evidence",
+        "format": "webp",
+        "setting": "-q 92 -sharp_yuv",
+        "quality": {
+          "psnr": 38.78,
+          "ssim": 0.99275,
+          "alphaMaxDiff": 0
+        },
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false,
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.112905,
+        "conservativeUsd": 0.169357,
+        "fromUsageUsd": 0.055143
+      },
+      "updatedAt": "2026-11-27T10:13:05.464365Z"
+    },
+    "s6_tokyo.asset.char_chiyo_base": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:d9d44274782fa5bc8d5214fe531ac36e53f87a82529089fe196c53f141c1c8bd",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/characters/chiyo_base.png",
+        "sha256": "sha256:b5d3b91d810565c92ca07aacfd7388b2da5b99f0815f239eb8d44ea5dc8970b9",
+        "width": 1024,
+        "height": 1536,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/characters/chiyo_base.webp",
+        "sha256": "sha256:40e578e78a76e904d43b34ab6a6515edd51a60ddace75bf081e267b322428dd7",
+        "width": 1024,
+        "height": 1536,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "character",
+        "format": "webp",
+        "setting": "-q 94 -sharp_yuv",
+        "quality": {
+          "psnr": 40.59,
+          "ssim": 0.99119,
+          "alphaMaxDiff": 0
+        },
+        "width": 1024,
+        "height": 1536,
+        "hasAlpha": false,
+        "tried": [
+          "-q 90 -sharp_yuv: PSNR 38.78 / SSIM 0.9824 under 32.0 / 0.985"
+        ],
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.04837,
+        "conservativeUsd": 0.072555,
+        "fromUsageUsd": 0.04192
+      },
+      "updatedAt": "2026-11-27T09:15:37.813775Z"
+    },
+    "s6_tokyo.asset.char_goro_base": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:2e8e18ae28ed1670466b8754710f07372aaaa85cd18ac0ee7c0d804f8dd73ee4",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/characters/goro_base.png",
+        "sha256": "sha256:25fd9b6acdfcf862919bb039c46142c510ad4908d3bd7ce5845cbc717913a1ee",
+        "width": 1024,
+        "height": 1536,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/characters/goro_base.webp",
+        "sha256": "sha256:87a2ccb51e7cb9d460d9074c33426c156201b528ddd43519277ba403f1561f71",
+        "width": 1024,
+        "height": 1536,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "character",
+        "format": "webp",
+        "setting": "-q 94 -sharp_yuv",
+        "quality": {
+          "psnr": 41.05,
+          "ssim": 0.98826,
+          "alphaMaxDiff": 0
+        },
+        "width": 1024,
+        "height": 1536,
+        "hasAlpha": false,
+        "tried": [
+          "-q 90 -sharp_yuv: PSNR 39.12 / SSIM 0.9769 under 32.0 / 0.985"
+        ],
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.04828,
+        "conservativeUsd": 0.07242,
+        "fromUsageUsd": 0.041845
+      },
+      "updatedAt": "2026-11-27T09:19:31.554887Z"
+    },
+    "s6_tokyo.asset.char_hana_base": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:f8e9ee1531f87d0d6ad1faca26564d97e342ae23b9922f29b3071d71137676d6",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/characters/hana_base.png",
+        "sha256": "sha256:921676bb892d4ea4f4cb7268ecb8df62ed289751a8869e7c913dc2f19325213f",
+        "width": 1024,
+        "height": 1536,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/characters/hana_base.webp",
+        "sha256": "sha256:7d3a34831bb5f806add7dd425fc2e3488e89ec26082790ce992ae342fb4831b6",
+        "width": 1024,
+        "height": 1536,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "character",
+        "format": "webp",
+        "setting": "-q 94 -sharp_yuv",
+        "quality": {
+          "psnr": 40.05,
+          "ssim": 0.98975,
+          "alphaMaxDiff": 0
+        },
+        "width": 1024,
+        "height": 1536,
+        "hasAlpha": false,
+        "tried": [
+          "-q 90 -sharp_yuv: PSNR 38.40 / SSIM 0.9788 under 32.0 / 0.985"
+        ],
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.048375,
+        "conservativeUsd": 0.072563,
+        "fromUsageUsd": 0.0419
+      },
+      "updatedAt": "2026-11-27T09:15:04.856288Z"
+    },
+    "s6_tokyo.asset.char_ken_base": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:555ffded9cded70109335c3eb4228ef011566e8b615bbf0aa32f294f5de53f27",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/characters/ken_base.png",
+        "sha256": "sha256:0074648733f67e55e1cd421bd221dc13bcd4ccd7bf37540d73329cb3bfb29c32",
+        "width": 1024,
+        "height": 1536,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/characters/ken_base.webp",
+        "sha256": "sha256:9716c5c0e6ebc3317f46b0ae79058ab02b1fe06ca4b92c5dcdd072a7fab06d89",
+        "width": 1024,
+        "height": 1536,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "character",
+        "format": "webp",
+        "setting": "-q 94 -sharp_yuv",
+        "quality": {
+          "psnr": 41.25,
+          "ssim": 0.98849,
+          "alphaMaxDiff": 0
+        },
+        "width": 1024,
+        "height": 1536,
+        "hasAlpha": false,
+        "tried": [
+          "-q 90 -sharp_yuv: PSNR 39.34 / SSIM 0.9774 under 32.0 / 0.985"
+        ],
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.04832,
+        "conservativeUsd": 0.07248,
+        "fromUsageUsd": 0.04184
+      },
+      "updatedAt": "2026-11-27T09:17:15.166099Z"
+    },
+    "s6_tokyo.asset.char_kenji_base": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:88493ebf9aec27e7bbbef3b488f3732f271022e2e83a998221d7a92b1aaa1055",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/characters/kenji_base.png",
+        "sha256": "sha256:bcedff47b0ae19f9c4379cd5d6f1c4341412039c127a8e889ce4ef467c5db6d1",
+        "width": 1024,
+        "height": 1536,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/characters/kenji_base.webp",
+        "sha256": "sha256:6710f6a7ce0bc9e5d024c34aa1f071b4407b711eec7e63c7603ea1ae5207c476",
+        "width": 1024,
+        "height": 1536,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "character",
+        "format": "webp",
+        "setting": "-q 94 -sharp_yuv",
+        "quality": {
+          "psnr": 40.45,
+          "ssim": 0.9903,
+          "alphaMaxDiff": 0
+        },
+        "width": 1024,
+        "height": 1536,
+        "hasAlpha": false,
+        "tried": [
+          "-q 90 -sharp_yuv: PSNR 38.72 / SSIM 0.9797 under 32.0 / 0.985"
+        ],
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.04834,
+        "conservativeUsd": 0.07251,
+        "fromUsageUsd": 0.04189
+      },
+      "updatedAt": "2026-11-27T09:21:53.009447Z"
+    },
+    "s6_tokyo.asset.char_mika_base": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:5cea0e1d4a6be9dca7772ff35dd132665a01458e9887176e521b39cb060fe2e1",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/characters/mika_base.png",
+        "sha256": "sha256:62a29f1dee9333d7736ef6926833f895672175fb0a67394dbfe9d251710a74e8",
+        "width": 1024,
+        "height": 1536,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/characters/mika_base.webp",
+        "sha256": "sha256:e7fa764702ea89bd5faab9e70904b34b7b4dc2060872284a6d18934e4ab6ee2c",
+        "width": 1024,
+        "height": 1536,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "character",
+        "format": "webp",
+        "setting": "-q 94 -sharp_yuv",
+        "quality": {
+          "psnr": 40.26,
+          "ssim": 0.98906,
+          "alphaMaxDiff": 0
+        },
+        "width": 1024,
+        "height": 1536,
+        "hasAlpha": false,
+        "tried": [
+          "-q 90 -sharp_yuv: PSNR 38.67 / SSIM 0.9803 under 32.0 / 0.985"
+        ],
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.048305,
+        "conservativeUsd": 0.072458,
+        "fromUsageUsd": 0.04185
+      },
+      "updatedAt": "2026-11-27T09:16:43.591133Z"
+    },
+    "s6_tokyo.asset.char_riku_base": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:6118f0c28522a49b3b0e710ec66c76a58ffa15abe237f7b29b19a94f3a194669",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/characters/riku_base.png",
+        "sha256": "sha256:22b8c2739834ce44348daf8b83d1c01cea946ac0022dc62218eae897925026fc",
+        "width": 1024,
+        "height": 1536,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/characters/riku_base.webp",
+        "sha256": "sha256:2c447357e5054cb27be770be330bb6ecc543f71062bc012b532390e840a52892",
+        "width": 1024,
+        "height": 1536,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "character",
+        "format": "webp",
+        "setting": "-q 94 -sharp_yuv",
+        "quality": {
+          "psnr": 39.13,
+          "ssim": 0.99146,
+          "alphaMaxDiff": 0
+        },
+        "width": 1024,
+        "height": 1536,
+        "hasAlpha": false,
+        "tried": [
+          "-q 90 -sharp_yuv: PSNR 37.77 / SSIM 0.9831 under 32.0 / 0.985"
+        ],
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.048315,
+        "conservativeUsd": 0.072472,
+        "fromUsageUsd": 0.041885
+      },
+      "updatedAt": "2026-11-27T09:21:20.392138Z"
+    },
+    "s6_tokyo.asset.char_taiga_base": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:75ecc1ff2e0ad5c9d2f6badec006361ea83b3256755c5390f973650c158830e0",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/characters/taiga_base.png",
+        "sha256": "sha256:8b551484fbf11724fd6322d263787741231825767da3439c8b1d83834117484a",
+        "width": 1024,
+        "height": 1536,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/characters/taiga_base.webp",
+        "sha256": "sha256:375101d630fcfeca2e710d078296de4a59e74492cead071bbae6d6899344cae3",
+        "width": 1024,
+        "height": 1536,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "character",
+        "format": "webp",
+        "setting": "-q 94 -sharp_yuv",
+        "quality": {
+          "psnr": 40.92,
+          "ssim": 0.98814,
+          "alphaMaxDiff": 0
+        },
+        "width": 1024,
+        "height": 1536,
+        "hasAlpha": false,
+        "tried": [
+          "-q 90 -sharp_yuv: PSNR 39.02 / SSIM 0.9766 under 32.0 / 0.985"
+        ],
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.048395,
+        "conservativeUsd": 0.072593,
+        "fromUsageUsd": 0.041925
+      },
+      "updatedAt": "2026-11-27T09:16:10.083422Z"
+    },
+    "s6_tokyo.asset.city_map": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:38483aa686e958060567262e67a335b7ac994d7031e17728719985cc64b258ca",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/locations/map/tokyo_map.png",
+        "sha256": "sha256:5d59d4636bd37e1b595575735c54bb3c76d1cb6208b1c8e49088eb7b589ea774",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/locations/map/tokyo_map.webp",
+        "sha256": "sha256:306ee087f2184341ab46fc91dbbf0990bc2d737c34b857b13862629c3044dbc7",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "scene",
+        "format": "webp",
+        "setting": "-q 88 -sharp_yuv",
+        "quality": {
+          "psnr": 34.61,
+          "ssim": 0.99312,
+          "alphaMaxDiff": 0
+        },
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false,
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.04947,
+        "conservativeUsd": 0.074205,
+        "fromUsageUsd": 0.043325
+      },
+      "updatedAt": "2026-11-27T08:55:31.972102Z"
+    },
+    "s6_tokyo.asset.cover": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:052df9aadb3656f6ee1e38a6cac15bb90abd8ec21d0926cd453124fa78492338",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/cover/season6_cover_tokyo.png",
+        "sha256": "sha256:3a77f775301c4a06659dc23c9b2d7b2695803edaef0ebcc469627830895e0aed",
+        "width": 1024,
+        "height": 1536,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/cover/season6_cover_tokyo.webp",
+        "sha256": "sha256:88264a6e4e77e466699b6ea60339ae5efaed95ae361aa0f37e3f54485216e70c",
+        "width": 1024,
+        "height": 1536,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "scene",
+        "format": "webp",
+        "setting": "-q 92 -sharp_yuv",
+        "quality": {
+          "psnr": 37.9,
+          "ssim": 0.98703,
+          "alphaMaxDiff": 0
+        },
+        "width": 1024,
+        "height": 1536,
+        "hasAlpha": false,
+        "tried": [
+          "-q 88 -sharp_yuv: PSNR 36.56 / SSIM 0.9746 under 30.0 / 0.975"
+        ],
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.0494,
+        "conservativeUsd": 0.0741,
+        "fromUsageUsd": 0.042825
+      },
+      "updatedAt": "2026-11-27T08:54:50.142781Z"
+    },
+    "s6_tokyo.asset.ev_lacquer_box": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:f7812b9404dbde3aa68055a4f92643e80d26fb84c2482694278a4403df9e2532",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/objects/lacquer_box.png",
+        "sha256": "sha256:be049bbb157c77f7c7a186bfbe9df037ba2d9458bcd5b7ed253f8b26860e3cff",
+        "width": 1024,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/objects/lacquer_box.webp",
+        "sha256": "sha256:1ca826860a0171209d12517434ff5761464bd85c7f9ee6a99d97a85369009f52",
+        "width": 1024,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "puzzle",
+        "format": "webp",
+        "setting": "lossless",
+        "quality": {
+          "psnr": 99.0,
+          "ssim": 1.0,
+          "alphaMaxDiff": 0
+        },
+        "width": 1024,
+        "height": 1024,
+        "hasAlpha": false,
+        "tried": [
+          "-near_lossless 60: PSNR 47.13 / SSIM 0.9927 under 42.0 / 0.997"
+        ],
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.05345,
+        "conservativeUsd": 0.080175,
+        "fromUsageUsd": 0.053345
+      },
+      "updatedAt": "2026-11-27T09:22:31.644355Z"
+    },
+    "s6_tokyo.asset.ev_locker_card": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:5187d2a619c44813a5d57effe8337eddeff5b6552423982f84b9fa3393e75577",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/objects/locker_card.png",
+        "sha256": "sha256:0d67c0d9c1689674fa5ab19d47d04181901d91dd7a583dbb57c83b6eae2899f3",
+        "width": 1024,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/objects/locker_card.webp",
+        "sha256": "sha256:108d6f7f31d1bc6a9d68be81ac734981a434a19006f9fcb7510911b4ddb71cef",
+        "width": 1024,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "document",
+        "format": "webp",
+        "setting": "-near_lossless 60",
+        "quality": {
+          "psnr": 47.53,
+          "ssim": 0.99339,
+          "alphaMaxDiff": 0
+        },
+        "width": 1024,
+        "height": 1024,
+        "hasAlpha": false,
+        "tried": [
+          "-q 94 -sharp_yuv: PSNR 42.40 / SSIM 0.9788 under 37.0 / 0.993"
+        ],
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.053375,
+        "conservativeUsd": 0.080062,
+        "fromUsageUsd": 0.053275
+      },
+      "updatedAt": "2026-11-27T09:24:48.392314Z"
+    },
+    "s6_tokyo.asset.ev_rain_cover_receipt": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:f6b783af0e0826bc46fe642a457fc48b407a87696c16148534cf4b7d779be304",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/objects/rain_cover_receipt.png",
+        "sha256": "sha256:798a8f3a48a4bd17f5dc35f3ea121b39c79662f7eb63a6a776c19e7adb50cea8",
+        "width": 1024,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/objects/rain_cover_receipt.webp",
+        "sha256": "sha256:390b20935311574c2fc0f7df51c9a18c8628650dd963541542fa48301afd986a",
+        "width": 1024,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "document",
+        "format": "webp",
+        "setting": "lossless",
+        "quality": {
+          "psnr": 99.0,
+          "ssim": 1.0,
+          "alphaMaxDiff": 0
+        },
+        "width": 1024,
+        "height": 1024,
+        "hasAlpha": false,
+        "tried": [
+          "-q 94 -sharp_yuv: PSNR 42.20 / SSIM 0.9836 under 37.0 / 0.993",
+          "-near_lossless 60: PSNR 46.71 / SSIM 0.9930 under 37.0 / 0.993"
+        ],
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.053385,
+        "conservativeUsd": 0.080077,
+        "fromUsageUsd": 0.05329
+      },
+      "updatedAt": "2026-11-27T09:24:15.321571Z"
+    },
+    "s6_tokyo.asset.ev_recipe_scroll": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:d4b761834f4b2dc325fb74bdd51ae204dc694b8d900939f2ce9eb2caa4b99f01",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/objects/recipe_scroll.png",
+        "sha256": "sha256:e8120842feb9962e9461081f4651b517e22abd3a4aebf3cd6c3966d41b3d9bf0",
+        "width": 1024,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/objects/recipe_scroll.webp",
+        "sha256": "sha256:58d52c69b76c6135bf1278a3fd24a5222619a6e316cfa1d859d78b8dae961301",
+        "width": 1024,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "puzzle",
+        "format": "webp",
+        "setting": "lossless",
+        "quality": {
+          "psnr": 99.0,
+          "ssim": 1.0,
+          "alphaMaxDiff": 0
+        },
+        "width": 1024,
+        "height": 1024,
+        "hasAlpha": false,
+        "tried": [
+          "-near_lossless 60: PSNR 47.35 / SSIM 0.9931 under 42.0 / 0.997"
+        ],
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.0535,
+        "conservativeUsd": 0.08025,
+        "fromUsageUsd": 0.053385
+      },
+      "updatedAt": "2026-11-27T09:23:07.022970Z"
+    },
+    "s6_tokyo.asset.ev_taped_latch": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:5d8ed403842100e97a0f14ab64dcd25f8d72ebd3ad0d45bd5e4887cc1dfffa3d",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/objects/taped_latch.png",
+        "sha256": "sha256:9f0d428df95d38ea69db5cb689352677bb49c83e85d538f5750ae39e4f22f683",
+        "width": 1024,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/objects/taped_latch.webp",
+        "sha256": "sha256:c3370a7fab03aa63605c80ac2ab02e7f937dc373c192ff001f51fdc4ae611d50",
+        "width": 1024,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "puzzle",
+        "format": "webp",
+        "setting": "lossless",
+        "quality": {
+          "psnr": 99.0,
+          "ssim": 1.0,
+          "alphaMaxDiff": 0
+        },
+        "width": 1024,
+        "height": 1024,
+        "hasAlpha": false,
+        "tried": [
+          "-near_lossless 60: PSNR 46.42 / SSIM 0.9959 under 42.0 / 0.997"
+        ],
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.053385,
+        "conservativeUsd": 0.080077,
+        "fromUsageUsd": 0.053305
+      },
+      "updatedAt": "2026-11-27T09:23:41.264148Z"
+    },
+    "s6_tokyo.asset.hoshiya_shop": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:b1f091f1d31235219447629165b82b073363520effa888895363cb648e42eb08",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/locations/hoshiya_shop.png",
+        "sha256": "sha256:f1aac9ab1e15a4fd371d4eefda2619a5184d48664153c8327a7c88b3b69b9b08",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/locations/hoshiya_shop.webp",
+        "sha256": "sha256:1cc51d2300fd88513721225dc8562dc8963d7540d7493148db505af78f0c82ee",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "scene",
+        "format": "webp",
+        "setting": "-q 88 -sharp_yuv",
+        "quality": {
+          "psnr": 37.11,
+          "ssim": 0.98187,
+          "alphaMaxDiff": 0
+        },
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false,
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.048375,
+        "conservativeUsd": 0.072563,
+        "fromUsageUsd": 0.042345
+      },
+      "updatedAt": "2026-11-27T08:56:34.712912Z"
+    },
+    "s6_tokyo.asset.kaneda_office": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:ef736c3e6613976c8e7ee108dcaabb3874afda14078e1b65cc1f4cf173cd2511",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/locations/kaneda_office.png",
+        "sha256": "sha256:e73187ba009ca20fec2b07ee73a00bf22eba4770c615a69e46349c3fc5e1ddc2",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/locations/kaneda_office.webp",
+        "sha256": "sha256:54a49a935f842d2344248de6859cc9ec1bffac4f429fedf00f968cf5f51ce1f6",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "scene",
+        "format": "webp",
+        "setting": "-q 88 -sharp_yuv",
+        "quality": {
+          "psnr": 37.3,
+          "ssim": 0.97638,
+          "alphaMaxDiff": 0
+        },
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false,
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.04823,
+        "conservativeUsd": 0.072345,
+        "fromUsageUsd": 0.042225
+      },
+      "updatedAt": "2026-11-27T09:08:19.008038Z"
+    },
+    "s6_tokyo.asset.kappabashi_street": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:ae9442efad0ff4e5a1b4e30e615c6e99a50a2350fb004378a5c201827c9a1f15",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/locations/kappabashi_street.png",
+        "sha256": "sha256:a6dd43cdc318e450235a8828f58972d0d6a081dabec03516854578e7a756b844",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/locations/kappabashi_street.webp",
+        "sha256": "sha256:901a599aff70007bb429d9d96872100742b8c708dfa9a32685b7393bd3bc91f7",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "scene",
+        "format": "webp",
+        "setting": "-q 88 -sharp_yuv",
+        "quality": {
+          "psnr": 35.65,
+          "ssim": 0.98845,
+          "alphaMaxDiff": 0
+        },
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false,
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.04823,
+        "conservativeUsd": 0.072345,
+        "fromUsageUsd": 0.04223
+      },
+      "updatedAt": "2026-11-27T09:04:58.130316Z"
+    },
+    "s6_tokyo.asset.lost_and_found": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:3e362953c58270155a2ab230ea037b7cf743c7d5f51e9500a7303649d639f2b1",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/locations/lost_and_found.png",
+        "sha256": "sha256:423e0aceafe6dab921e29647d84ed019a829fefa891853b15c97df7c930b5f70",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/locations/lost_and_found.webp",
+        "sha256": "sha256:4cc0c4f0fe37a65fad83b090aefec5641caef3c9b29e8fd8f7882292734691fe",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "scene",
+        "format": "webp",
+        "setting": "-q 88 -sharp_yuv",
+        "quality": {
+          "psnr": 37.62,
+          "ssim": 0.98006,
+          "alphaMaxDiff": 0
+        },
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false,
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.0482,
+        "conservativeUsd": 0.0723,
+        "fromUsageUsd": 0.04219
+      },
+      "updatedAt": "2026-11-27T09:07:07.605518Z"
+    },
+    "s6_tokyo.asset.meiji_shrine": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:1b1ed3760cbc86ded072c1d064d9a87a157baf7c82816be74b3cd8df4d9aad11",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/locations/meiji_shrine.png",
+        "sha256": "sha256:e42765d4e5eda1103ba54bd2286f41558d440e4d16e5f01e7a0ac1108f0c748d",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/locations/meiji_shrine.webp",
+        "sha256": "sha256:b45b409dee73509ff947dd1f7f4fa7e738de55a2353c297496532833b677bce2",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "scene",
+        "format": "webp",
+        "setting": "-q 88 -sharp_yuv",
+        "quality": {
+          "psnr": 35.74,
+          "ssim": 0.9912,
+          "alphaMaxDiff": 0
+        },
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false,
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.048195,
+        "conservativeUsd": 0.072293,
+        "fromUsageUsd": 0.04218
+      },
+      "updatedAt": "2026-11-27T09:10:26.597141Z"
+    },
+    "s6_tokyo.asset.noodle_showroom": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:586e11224cd0406f156e39742d15613b69874341227dc6711903a6c7189661f0",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/locations/noodle_showroom.png",
+        "sha256": "sha256:7e4a02199dc24965b952610b6644dcfee3b1deb09ad7262cbfe8682dfd316f5a",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/locations/noodle_showroom.webp",
+        "sha256": "sha256:a795d0d52accf22cc689700ecc3f9933d0381eebc7b51f32807d4ccb7eedcfc1",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "scene",
+        "format": "webp",
+        "setting": "-q 92 -sharp_yuv",
+        "quality": {
+          "psnr": 39.3,
+          "ssim": 0.98507,
+          "alphaMaxDiff": 0
+        },
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false,
+        "tried": [
+          "-q 88 -sharp_yuv: PSNR 37.68 / SSIM 0.9726 under 30.0 / 0.975"
+        ],
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.0482,
+        "conservativeUsd": 0.0723,
+        "fromUsageUsd": 0.04219
+      },
+      "updatedAt": "2026-11-27T09:07:43.619691Z"
+    },
+    "s6_tokyo.asset.ono_ramen": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:7fac3b050f57d19b438bf457b278ae5c0bf0d21f3a14a824f53182c43aca11d4",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/locations/ono_ramen.png",
+        "sha256": "sha256:535e3f68e23403fa99b62f3309e885b740606893a5cfc5b3af7466079527939e",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/locations/ono_ramen.webp",
+        "sha256": "sha256:91948cee564ae8005d171e561cb0d63ed29a5cd250c59bb4d86965459dffeb1a",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "scene",
+        "format": "webp",
+        "setting": "-q 88 -sharp_yuv",
+        "quality": {
+          "psnr": 36.68,
+          "ssim": 0.98044,
+          "alphaMaxDiff": 0
+        },
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false,
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.04835,
+        "conservativeUsd": 0.072525,
+        "fromUsageUsd": 0.04237
+      },
+      "updatedAt": "2026-11-27T09:08:50.830378Z"
+    },
+    "s6_tokyo.asset.police_box": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:f432397da6960de61b85503f4bc5b1768651e8720f3da1b13ea5882ec9e8a1dc",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/locations/police_box.png",
+        "sha256": "sha256:8c8d28321872d6ad4b7ca31ab663e9c9ac6587352dd6a0e950cdf13982a7ffd4",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/locations/police_box.webp",
+        "sha256": "sha256:05437bfdfe4df4d001a6eac390bfecf5ec9d85dafe5f2e83cb44a3a1410a29de",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "scene",
+        "format": "webp",
+        "setting": "-q 88 -sharp_yuv",
+        "quality": {
+          "psnr": 37.84,
+          "ssim": 0.97949,
+          "alphaMaxDiff": 0
+        },
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false,
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.048205,
+        "conservativeUsd": 0.072307,
+        "fromUsageUsd": 0.042215
+      },
+      "updatedAt": "2026-11-27T09:04:26.340127Z"
+    },
+    "s6_tokyo.asset.prologue": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:ba2e345178cd2771ddfbf8777722ac32d57e49582a08a4e05c226fb50dc1c7bd",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/cover/season6_prologue_night.png",
+        "sha256": "sha256:46b90eaeff8e316756f82222eb4ca4e6c346121af9d1ac8bd6c2c6e4462001d2",
+        "width": 1024,
+        "height": 1536,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/cover/season6_prologue_night.webp",
+        "sha256": "sha256:e604265d2a90c3c8580c81e1616edeaecca196ba2b5c661a7337ad30aae16a6f",
+        "width": 1024,
+        "height": 1536,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "scene",
+        "format": "webp",
+        "setting": "-q 92 -sharp_yuv",
+        "quality": {
+          "psnr": 38.35,
+          "ssim": 0.98518,
+          "alphaMaxDiff": 0
+        },
+        "width": 1024,
+        "height": 1536,
+        "hasAlpha": false,
+        "tried": [
+          "-q 88 -sharp_yuv: PSNR 37.00 / SSIM 0.9744 under 30.0 / 0.975"
+        ],
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.049375,
+        "conservativeUsd": 0.074063,
+        "fromUsageUsd": 0.04282
+      },
+      "updatedAt": "2026-11-27T08:56:04.774806Z"
+    },
+    "s6_tokyo.asset.public_bath": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:63848fc33e439f789365eca0dad34af9a2f0a97823948437eff763a61aa899bf",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/locations/public_bath.png",
+        "sha256": "sha256:0e95143c3481f63a60a4c077d95f770e1ca2c7c18705e8a0ec7ee91cdd820f5b",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/locations/public_bath.webp",
+        "sha256": "sha256:52f0e448ddfbddb8505db90b34efec65ce8865224a4638261334d31d181eba82",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "scene",
+        "format": "webp",
+        "setting": "-q 88 -sharp_yuv",
+        "quality": {
+          "psnr": 36.45,
+          "ssim": 0.97975,
+          "alphaMaxDiff": 0
+        },
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false,
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.048235,
+        "conservativeUsd": 0.072353,
+        "fromUsageUsd": 0.04223
+      },
+      "updatedAt": "2026-11-27T09:09:18.249129Z"
+    },
+    "s6_tokyo.asset.ramen_cup": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:8c502c90d0fdae6351c1e79b7cfe0f28125b73937ba4dee5a587dd5d18b041cd",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/locations/ramen_cup.png",
+        "sha256": "sha256:c2ee9119057868f591dfb991356264a3b99e640cce5df3df2a5e0473fdda503d",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/locations/ramen_cup.webp",
+        "sha256": "sha256:009fcd6d87da64a936855c29f2560faa948acf295c8672ca20260590e5ba7a7a",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "scene",
+        "format": "webp",
+        "setting": "-q 88 -sharp_yuv",
+        "quality": {
+          "psnr": 36.33,
+          "ssim": 0.98896,
+          "alphaMaxDiff": 0
+        },
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false,
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.048195,
+        "conservativeUsd": 0.072293,
+        "fromUsageUsd": 0.04217
+      },
+      "updatedAt": "2026-11-27T09:14:33.233803Z"
+    },
+    "s6_tokyo.asset.shibuya_crossing": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:52840c45a1b1be522e2b3e60a61a1d1955f5f5d81279a3a94fe8bb6933b1373d",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/locations/shibuya_crossing.png",
+        "sha256": "sha256:d4ff02ed5895b02a9cbf0e50788090d6cb685ebfa8c9e9cca6b6d9fecc7f981f",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/locations/shibuya_crossing.webp",
+        "sha256": "sha256:a3c6728e5f7e15f08e0ad62d03a19073663ec59dbe67db6fee31ec3d5edf2f54",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "scene",
+        "format": "webp",
+        "setting": "-q 88 -sharp_yuv",
+        "quality": {
+          "psnr": 36.68,
+          "ssim": 0.98552,
+          "alphaMaxDiff": 0
+        },
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false,
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.04822,
+        "conservativeUsd": 0.07233,
+        "fromUsageUsd": 0.042175
+      },
+      "updatedAt": "2026-11-27T09:09:51.801438Z"
+    },
+    "s6_tokyo.asset.skytree_deck": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:d3ad8ebd989625e1ca6ab127374f85a24b77c92234dea19cfb61aa125e80d614",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/locations/skytree_deck.png",
+        "sha256": "sha256:6923e96903a3aa2572ca81a2fe1615a4606b632c78d052600dc90f9a203f5682",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/locations/skytree_deck.webp",
+        "sha256": "sha256:3516ae966358d7a5fa58447a4a7d6b5567b94a407f208280f10796f73797d358",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "scene",
+        "format": "webp",
+        "setting": "-q 88 -sharp_yuv",
+        "quality": {
+          "psnr": 37.26,
+          "ssim": 0.98143,
+          "alphaMaxDiff": 0
+        },
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false,
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.04863,
+        "conservativeUsd": 0.072945,
+        "fromUsageUsd": 0.04259
+      },
+      "updatedAt": "2026-11-27T09:13:25.766224Z"
+    },
+    "s6_tokyo.asset.station_dome": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:98c2ec5172409980b88bc0a6538494e15cb5f07b7c6f464978199f7c43c7acb3",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/locations/station_dome.png",
+        "sha256": "sha256:f81e89260c134413b149dfca589e1a152f804e48314a27a289cf0391e005ebf9",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/locations/station_dome.webp",
+        "sha256": "sha256:68ba64823c7b7e6d780184b50e0d8e1402bdeb048cf1e08e52a4a2f2205425e6",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "scene",
+        "format": "webp",
+        "setting": "-q 88 -sharp_yuv",
+        "quality": {
+          "psnr": 37.21,
+          "ssim": 0.98651,
+          "alphaMaxDiff": 0
+        },
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false,
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.0482,
+        "conservativeUsd": 0.0723,
+        "fromUsageUsd": 0.0422
+      },
+      "updatedAt": "2026-11-27T09:05:35.457017Z"
+    },
+    "s6_tokyo.asset.sumida_pier": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:9dfdcff904cdf42c82af91786e2cdbdff6490327b100223edd04035d8d8572ac",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/locations/sumida_pier.png",
+        "sha256": "sha256:5675d27c1b2a36ebc1b1973055270158bfa335e66f7cdce63aa4b17d141af576",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/locations/sumida_pier.webp",
+        "sha256": "sha256:46135c96a7b9eeb3bbec58c60e94312e113f578199676986e735e6e14813d9c8",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "scene",
+        "format": "webp",
+        "setting": "-q 88 -sharp_yuv",
+        "quality": {
+          "psnr": 36.46,
+          "ssim": 0.98164,
+          "alphaMaxDiff": 0
+        },
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false,
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.0482,
+        "conservativeUsd": 0.0723,
+        "fromUsageUsd": 0.042235
+      },
+      "updatedAt": "2026-11-27T09:10:58.877301Z"
+    },
+    "s6_tokyo.asset.tsukiji_stalls": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:20b6802a9c634c9d824bfa0e74e3f848b13d32bd96ae5848c19e186e01a5b8fc",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/locations/tsukiji_stalls.png",
+        "sha256": "sha256:dbc3b2dcf8c4cfc959fdbc70f3638c2c826a19c1d39a1518dab0908ed5c1163e",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/locations/tsukiji_stalls.webp",
+        "sha256": "sha256:5532f171e5522f8902032059dc8cce6d5f31170ed6eb302dbc35a026abd2a2a8",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "scene",
+        "format": "webp",
+        "setting": "-q 88 -sharp_yuv",
+        "quality": {
+          "psnr": 36.88,
+          "ssim": 0.98482,
+          "alphaMaxDiff": 0
+        },
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false,
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.11305,
+        "conservativeUsd": 0.169575,
+        "fromUsageUsd": 0.055268
+      },
+      "updatedAt": "2026-11-27T10:28:54.685961Z"
+    }
+  },
+  "runs": [
+    {
+      "startedAt": "2026-11-27T08:54:13.253320Z",
+      "endedAt": "2026-11-27T08:56:34.716907Z",
+      "maxBudgetUsd": 12.0,
+      "maxCalls": 4,
+      "only": [
+        "s6_tokyo.asset.back_alley",
+        "s6_tokyo.asset.c01_shop_closing",
+        "s6_tokyo.asset.c01_shop_morning",
+        "s6_tokyo.asset.c01_tube_moon_cap",
+        "s6_tokyo.asset.c01_tube_star_side",
+        "s6_tokyo.asset.c02_alley_search",
+        "s6_tokyo.asset.c02_alley_traces",
+        "s6_tokyo.asset.c02_find_flour",
+        "s6_tokyo.asset.c02_find_prints",
+        "s6_tokyo.asset.c02_find_tape_roll",
+        "s6_tokyo.asset.c03_kubo_base",
+        "s6_tokyo.asset.c03_nabeya_counter",
+        "s6_tokyo.asset.c03_shop_kettle",
+        "s6_tokyo.asset.c03_shop_pan",
+        "s6_tokyo.asset.c03_shop_pot",
+        "s6_tokyo.asset.c03_street_explore",
+        "s6_tokyo.asset.c04_door_clock_bag",
+        "s6_tokyo.asset.c04_door_clock_umbrella",
+        "s6_tokyo.asset.c04_door_lamp_umbrella",
+        "s6_tokyo.asset.c04_find_grey_tube",
+        "s6_tokyo.asset.c04_find_star_tube",
+        "s6_tokyo.asset.c04_find_umbrella",
+        "s6_tokyo.asset.c04_lost_found_shelves",
+        "s6_tokyo.asset.c04_scroll_photo",
+        "s6_tokyo.asset.c04_scroll_today",
+        "s6_tokyo.asset.c04_station_lockers",
+        "s6_tokyo.asset.c05_bar_bowl_six",
+        "s6_tokyo.asset.c05_bar_bowl_three",
+        "s6_tokyo.asset.c05_bar_fish_six",
+        "s6_tokyo.asset.c05_cup_gate_rickshaw",
+        "s6_tokyo.asset.c05_cup_gate_train",
+        "s6_tokyo.asset.c05_cup_tower_rickshaw",
+        "s6_tokyo.asset.c05_tasting_corner",
+        "s6_tokyo.asset.c06_bath_owner",
+        "s6_tokyo.asset.c06_ono_wall",
+        "s6_tokyo.asset.c07_apron_moon_headband",
+        "s6_tokyo.asset.c07_apron_star_cap",
+        "s6_tokyo.asset.c07_apron_star_headband",
+        "s6_tokyo.asset.c07_endo_taxi",
+        "s6_tokyo.asset.c07_mori_flower",
+        "s6_tokyo.asset.c07_phone_corner",
+        "s6_tokyo.asset.c07_yui_student",
+        "s6_tokyo.asset.c08_notebook_pages",
+        "s6_tokyo.asset.c08_plaque_moon_bowl",
+        "s6_tokyo.asset.c08_plaque_rack",
+        "s6_tokyo.asset.c08_plaque_star_bowl",
+        "s6_tokyo.asset.c08_plaque_star_fish",
+        "s6_tokyo.asset.c09_hana_note",
+        "s6_tokyo.asset.c09_hirano_ticket",
+        "s6_tokyo.asset.c09_pier_boards",
+        "s6_tokyo.asset.c09_ticket_stub",
+        "s6_tokyo.asset.c10_find_cap",
+        "s6_tokyo.asset.c10_find_plan",
+        "s6_tokyo.asset.c10_find_receipt",
+        "s6_tokyo.asset.c10_plan_board",
+        "s6_tokyo.asset.c11_strip_blue_words",
+        "s6_tokyo.asset.c11_strip_white_blank",
+        "s6_tokyo.asset.c11_strip_white_words",
+        "s6_tokyo.asset.c11_wait_bench_near",
+        "s6_tokyo.asset.c11_wait_pillar_far",
+        "s6_tokyo.asset.c11_wait_pillar_near",
+        "s6_tokyo.asset.c12_basket_dried_sardines",
+        "s6_tokyo.asset.c12_basket_dried_shrimp",
+        "s6_tokyo.asset.c12_basket_fresh_sardines",
+        "s6_tokyo.asset.c12_stage_now",
+        "s6_tokyo.asset.c12_stage_setup",
+        "s6_tokyo.asset.char_chiyo_base",
+        "s6_tokyo.asset.char_goro_base",
+        "s6_tokyo.asset.char_hana_base",
+        "s6_tokyo.asset.char_ken_base",
+        "s6_tokyo.asset.char_kenji_base",
+        "s6_tokyo.asset.char_mika_base",
+        "s6_tokyo.asset.char_riku_base",
+        "s6_tokyo.asset.char_taiga_base",
+        "s6_tokyo.asset.city_map",
+        "s6_tokyo.asset.cover",
+        "s6_tokyo.asset.ev_lacquer_box",
+        "s6_tokyo.asset.ev_locker_card",
+        "s6_tokyo.asset.ev_rain_cover_receipt",
+        "s6_tokyo.asset.ev_recipe_scroll",
+        "s6_tokyo.asset.ev_taped_latch",
+        "s6_tokyo.asset.hoshiya_shop",
+        "s6_tokyo.asset.kaneda_office",
+        "s6_tokyo.asset.kappabashi_street",
+        "s6_tokyo.asset.lost_and_found",
+        "s6_tokyo.asset.meiji_shrine",
+        "s6_tokyo.asset.noodle_showroom",
+        "s6_tokyo.asset.ono_ramen",
+        "s6_tokyo.asset.police_box",
+        "s6_tokyo.asset.prologue",
+        "s6_tokyo.asset.public_bath",
+        "s6_tokyo.asset.ramen_cup",
+        "s6_tokyo.asset.shibuya_crossing",
+        "s6_tokyo.asset.skytree_deck",
+        "s6_tokyo.asset.station_dome",
+        "s6_tokyo.asset.sumida_pier",
+        "s6_tokyo.asset.tsukiji_stalls"
+      ],
+      "apiCalls": 4,
+      "spentUsd": 0.171315,
+      "spentNote": "usage at list prices; a call with no usage, or a failed one, at its conservative estimate. The bill is OpenAI's.",
+      "stopped": "the run's 4 call(s) are made (--max-calls)"
+    },
+    {
+      "startedAt": "2026-11-27T09:03:21.105642Z",
+      "endedAt": "2026-11-27T09:05:35.462005Z",
+      "maxBudgetUsd": 11.828685,
+      "maxCalls": 4,
+      "only": [
+        "s6_tokyo.asset.back_alley",
+        "s6_tokyo.asset.c01_shop_closing",
+        "s6_tokyo.asset.c01_shop_morning",
+        "s6_tokyo.asset.c01_tube_moon_cap",
+        "s6_tokyo.asset.c01_tube_star_side",
+        "s6_tokyo.asset.c02_alley_search",
+        "s6_tokyo.asset.c02_alley_traces",
+        "s6_tokyo.asset.c02_find_flour",
+        "s6_tokyo.asset.c02_find_prints",
+        "s6_tokyo.asset.c02_find_tape_roll",
+        "s6_tokyo.asset.c03_kubo_base",
+        "s6_tokyo.asset.c03_nabeya_counter",
+        "s6_tokyo.asset.c03_shop_kettle",
+        "s6_tokyo.asset.c03_shop_pan",
+        "s6_tokyo.asset.c03_shop_pot",
+        "s6_tokyo.asset.c03_street_explore",
+        "s6_tokyo.asset.c04_door_clock_bag",
+        "s6_tokyo.asset.c04_door_clock_umbrella",
+        "s6_tokyo.asset.c04_door_lamp_umbrella",
+        "s6_tokyo.asset.c04_find_grey_tube",
+        "s6_tokyo.asset.c04_find_star_tube",
+        "s6_tokyo.asset.c04_find_umbrella",
+        "s6_tokyo.asset.c04_lost_found_shelves",
+        "s6_tokyo.asset.c04_scroll_photo",
+        "s6_tokyo.asset.c04_scroll_today",
+        "s6_tokyo.asset.c04_station_lockers",
+        "s6_tokyo.asset.c05_bar_bowl_six",
+        "s6_tokyo.asset.c05_bar_bowl_three",
+        "s6_tokyo.asset.c05_bar_fish_six",
+        "s6_tokyo.asset.c05_cup_gate_rickshaw",
+        "s6_tokyo.asset.c05_cup_gate_train",
+        "s6_tokyo.asset.c05_cup_tower_rickshaw",
+        "s6_tokyo.asset.c05_tasting_corner",
+        "s6_tokyo.asset.c06_bath_owner",
+        "s6_tokyo.asset.c06_ono_wall",
+        "s6_tokyo.asset.c07_apron_moon_headband",
+        "s6_tokyo.asset.c07_apron_star_cap",
+        "s6_tokyo.asset.c07_apron_star_headband",
+        "s6_tokyo.asset.c07_endo_taxi",
+        "s6_tokyo.asset.c07_mori_flower",
+        "s6_tokyo.asset.c07_phone_corner",
+        "s6_tokyo.asset.c07_yui_student",
+        "s6_tokyo.asset.c08_notebook_pages",
+        "s6_tokyo.asset.c08_plaque_moon_bowl",
+        "s6_tokyo.asset.c08_plaque_rack",
+        "s6_tokyo.asset.c08_plaque_star_bowl",
+        "s6_tokyo.asset.c08_plaque_star_fish",
+        "s6_tokyo.asset.c09_hana_note",
+        "s6_tokyo.asset.c09_hirano_ticket",
+        "s6_tokyo.asset.c09_pier_boards",
+        "s6_tokyo.asset.c09_ticket_stub",
+        "s6_tokyo.asset.c10_find_cap",
+        "s6_tokyo.asset.c10_find_plan",
+        "s6_tokyo.asset.c10_find_receipt",
+        "s6_tokyo.asset.c10_plan_board",
+        "s6_tokyo.asset.c11_strip_blue_words",
+        "s6_tokyo.asset.c11_strip_white_blank",
+        "s6_tokyo.asset.c11_strip_white_words",
+        "s6_tokyo.asset.c11_wait_bench_near",
+        "s6_tokyo.asset.c11_wait_pillar_far",
+        "s6_tokyo.asset.c11_wait_pillar_near",
+        "s6_tokyo.asset.c12_basket_dried_sardines",
+        "s6_tokyo.asset.c12_basket_dried_shrimp",
+        "s6_tokyo.asset.c12_basket_fresh_sardines",
+        "s6_tokyo.asset.c12_stage_now",
+        "s6_tokyo.asset.c12_stage_setup",
+        "s6_tokyo.asset.char_chiyo_base",
+        "s6_tokyo.asset.char_goro_base",
+        "s6_tokyo.asset.char_hana_base",
+        "s6_tokyo.asset.char_ken_base",
+        "s6_tokyo.asset.char_kenji_base",
+        "s6_tokyo.asset.char_mika_base",
+        "s6_tokyo.asset.char_riku_base",
+        "s6_tokyo.asset.char_taiga_base",
+        "s6_tokyo.asset.ev_lacquer_box",
+        "s6_tokyo.asset.ev_locker_card",
+        "s6_tokyo.asset.ev_rain_cover_receipt",
+        "s6_tokyo.asset.ev_recipe_scroll",
+        "s6_tokyo.asset.ev_taped_latch",
+        "s6_tokyo.asset.kaneda_office",
+        "s6_tokyo.asset.kappabashi_street",
+        "s6_tokyo.asset.lost_and_found",
+        "s6_tokyo.asset.meiji_shrine",
+        "s6_tokyo.asset.noodle_showroom",
+        "s6_tokyo.asset.ono_ramen",
+        "s6_tokyo.asset.police_box",
+        "s6_tokyo.asset.public_bath",
+        "s6_tokyo.asset.ramen_cup",
+        "s6_tokyo.asset.shibuya_crossing",
+        "s6_tokyo.asset.skytree_deck",
+        "s6_tokyo.asset.station_dome",
+        "s6_tokyo.asset.sumida_pier",
+        "s6_tokyo.asset.tsukiji_stalls"
+      ],
+      "apiCalls": 4,
+      "spentUsd": 0.16885,
+      "spentNote": "usage at list prices; a call with no usage, or a failed one, at its conservative estimate. The bill is OpenAI's.",
+      "stopped": "the run's 4 call(s) are made (--max-calls)"
+    },
+    {
+      "startedAt": "2026-11-27T09:06:19.990Z",
+      "endedAt": "2026-11-27T09:11:31.098477Z",
+      "maxBudgetUsd": 11.659835,
+      "maxCalls": 9,
+      "only": [
+        "s6_tokyo.asset.c01_shop_closing",
+        "s6_tokyo.asset.c01_shop_morning",
+        "s6_tokyo.asset.c01_tube_moon_cap",
+        "s6_tokyo.asset.c01_tube_star_side",
+        "s6_tokyo.asset.c02_alley_search",
+        "s6_tokyo.asset.c02_alley_traces",
+        "s6_tokyo.asset.c02_find_flour",
+        "s6_tokyo.asset.c02_find_prints",
+        "s6_tokyo.asset.c02_find_tape_roll",
+        "s6_tokyo.asset.c03_kubo_base",
+        "s6_tokyo.asset.c03_nabeya_counter",
+        "s6_tokyo.asset.c03_shop_kettle",
+        "s6_tokyo.asset.c03_shop_pan",
+        "s6_tokyo.asset.c03_shop_pot",
+        "s6_tokyo.asset.c03_street_explore",
+        "s6_tokyo.asset.c04_door_clock_bag",
+        "s6_tokyo.asset.c04_door_clock_umbrella",
+        "s6_tokyo.asset.c04_door_lamp_umbrella",
+        "s6_tokyo.asset.c04_find_grey_tube",
+        "s6_tokyo.asset.c04_find_star_tube",
+        "s6_tokyo.asset.c04_find_umbrella",
+        "s6_tokyo.asset.c04_lost_found_shelves",
+        "s6_tokyo.asset.c04_scroll_photo",
+        "s6_tokyo.asset.c04_scroll_today",
+        "s6_tokyo.asset.c04_station_lockers",
+        "s6_tokyo.asset.c05_bar_bowl_six",
+        "s6_tokyo.asset.c05_bar_bowl_three",
+        "s6_tokyo.asset.c05_bar_fish_six",
+        "s6_tokyo.asset.c05_cup_gate_rickshaw",
+        "s6_tokyo.asset.c05_cup_gate_train",
+        "s6_tokyo.asset.c05_cup_tower_rickshaw",
+        "s6_tokyo.asset.c05_tasting_corner",
+        "s6_tokyo.asset.c06_bath_owner",
+        "s6_tokyo.asset.c06_ono_wall",
+        "s6_tokyo.asset.c07_apron_moon_headband",
+        "s6_tokyo.asset.c07_apron_star_cap",
+        "s6_tokyo.asset.c07_apron_star_headband",
+        "s6_tokyo.asset.c07_endo_taxi",
+        "s6_tokyo.asset.c07_mori_flower",
+        "s6_tokyo.asset.c07_phone_corner",
+        "s6_tokyo.asset.c07_yui_student",
+        "s6_tokyo.asset.c08_notebook_pages",
+        "s6_tokyo.asset.c08_plaque_moon_bowl",
+        "s6_tokyo.asset.c08_plaque_rack",
+        "s6_tokyo.asset.c08_plaque_star_bowl",
+        "s6_tokyo.asset.c08_plaque_star_fish",
+        "s6_tokyo.asset.c09_hana_note",
+        "s6_tokyo.asset.c09_hirano_ticket",
+        "s6_tokyo.asset.c09_pier_boards",
+        "s6_tokyo.asset.c09_ticket_stub",
+        "s6_tokyo.asset.c10_find_cap",
+        "s6_tokyo.asset.c10_find_plan",
+        "s6_tokyo.asset.c10_find_receipt",
+        "s6_tokyo.asset.c10_plan_board",
+        "s6_tokyo.asset.c11_strip_blue_words",
+        "s6_tokyo.asset.c11_strip_white_blank",
+        "s6_tokyo.asset.c11_strip_white_words",
+        "s6_tokyo.asset.c11_wait_bench_near",
+        "s6_tokyo.asset.c11_wait_pillar_far",
+        "s6_tokyo.asset.c11_wait_pillar_near",
+        "s6_tokyo.asset.c12_basket_dried_sardines",
+        "s6_tokyo.asset.c12_basket_dried_shrimp",
+        "s6_tokyo.asset.c12_basket_fresh_sardines",
+        "s6_tokyo.asset.c12_stage_now",
+        "s6_tokyo.asset.c12_stage_setup",
+        "s6_tokyo.asset.char_chiyo_base",
+        "s6_tokyo.asset.char_goro_base",
+        "s6_tokyo.asset.char_hana_base",
+        "s6_tokyo.asset.char_ken_base",
+        "s6_tokyo.asset.char_kenji_base",
+        "s6_tokyo.asset.char_mika_base",
+        "s6_tokyo.asset.char_riku_base",
+        "s6_tokyo.asset.char_taiga_base",
+        "s6_tokyo.asset.ev_lacquer_box",
+        "s6_tokyo.asset.ev_locker_card",
+        "s6_tokyo.asset.ev_rain_cover_receipt",
+        "s6_tokyo.asset.ev_recipe_scroll",
+        "s6_tokyo.asset.ev_taped_latch",
+        "s6_tokyo.asset.kaneda_office",
+        "s6_tokyo.asset.lost_and_found",
+        "s6_tokyo.asset.meiji_shrine",
+        "s6_tokyo.asset.noodle_showroom",
+        "s6_tokyo.asset.ono_ramen",
+        "s6_tokyo.asset.public_bath",
+        "s6_tokyo.asset.ramen_cup",
+        "s6_tokyo.asset.shibuya_crossing",
+        "s6_tokyo.asset.skytree_deck",
+        "s6_tokyo.asset.sumida_pier",
+        "s6_tokyo.asset.tsukiji_stalls"
+      ],
+      "apiCalls": 9,
+      "spentUsd": 0.38017,
+      "spentNote": "usage at list prices; a call with no usage, or a failed one, at its conservative estimate. The bill is OpenAI's.",
+      "stopped": "the run's 9 call(s) are made (--max-calls)"
+    },
+    {
+      "startedAt": "2026-11-27T09:12:55.483933Z",
+      "endedAt": "2026-11-27T09:19:31.563890Z",
+      "maxBudgetUsd": 11.279665,
+      "maxCalls": 9,
+      "only": [
+        "s6_tokyo.asset.c01_shop_closing",
+        "s6_tokyo.asset.c01_shop_morning",
+        "s6_tokyo.asset.c01_tube_moon_cap",
+        "s6_tokyo.asset.c01_tube_star_side",
+        "s6_tokyo.asset.c02_alley_search",
+        "s6_tokyo.asset.c02_alley_traces",
+        "s6_tokyo.asset.c02_find_flour",
+        "s6_tokyo.asset.c02_find_prints",
+        "s6_tokyo.asset.c02_find_tape_roll",
+        "s6_tokyo.asset.c03_kubo_base",
+        "s6_tokyo.asset.c03_nabeya_counter",
+        "s6_tokyo.asset.c03_shop_kettle",
+        "s6_tokyo.asset.c03_shop_pan",
+        "s6_tokyo.asset.c03_shop_pot",
+        "s6_tokyo.asset.c03_street_explore",
+        "s6_tokyo.asset.c04_door_clock_bag",
+        "s6_tokyo.asset.c04_door_clock_umbrella",
+        "s6_tokyo.asset.c04_door_lamp_umbrella",
+        "s6_tokyo.asset.c04_find_grey_tube",
+        "s6_tokyo.asset.c04_find_star_tube",
+        "s6_tokyo.asset.c04_find_umbrella",
+        "s6_tokyo.asset.c04_lost_found_shelves",
+        "s6_tokyo.asset.c04_scroll_photo",
+        "s6_tokyo.asset.c04_scroll_today",
+        "s6_tokyo.asset.c04_station_lockers",
+        "s6_tokyo.asset.c05_bar_bowl_six",
+        "s6_tokyo.asset.c05_bar_bowl_three",
+        "s6_tokyo.asset.c05_bar_fish_six",
+        "s6_tokyo.asset.c05_cup_gate_rickshaw",
+        "s6_tokyo.asset.c05_cup_gate_train",
+        "s6_tokyo.asset.c05_cup_tower_rickshaw",
+        "s6_tokyo.asset.c05_tasting_corner",
+        "s6_tokyo.asset.c06_bath_owner",
+        "s6_tokyo.asset.c06_ono_wall",
+        "s6_tokyo.asset.c07_apron_moon_headband",
+        "s6_tokyo.asset.c07_apron_star_cap",
+        "s6_tokyo.asset.c07_apron_star_headband",
+        "s6_tokyo.asset.c07_endo_taxi",
+        "s6_tokyo.asset.c07_mori_flower",
+        "s6_tokyo.asset.c07_phone_corner",
+        "s6_tokyo.asset.c07_yui_student",
+        "s6_tokyo.asset.c08_notebook_pages",
+        "s6_tokyo.asset.c08_plaque_moon_bowl",
+        "s6_tokyo.asset.c08_plaque_rack",
+        "s6_tokyo.asset.c08_plaque_star_bowl",
+        "s6_tokyo.asset.c08_plaque_star_fish",
+        "s6_tokyo.asset.c09_hana_note",
+        "s6_tokyo.asset.c09_hirano_ticket",
+        "s6_tokyo.asset.c09_pier_boards",
+        "s6_tokyo.asset.c09_ticket_stub",
+        "s6_tokyo.asset.c10_find_cap",
+        "s6_tokyo.asset.c10_find_plan",
+        "s6_tokyo.asset.c10_find_receipt",
+        "s6_tokyo.asset.c10_plan_board",
+        "s6_tokyo.asset.c11_strip_blue_words",
+        "s6_tokyo.asset.c11_strip_white_blank",
+        "s6_tokyo.asset.c11_strip_white_words",
+        "s6_tokyo.asset.c11_wait_bench_near",
+        "s6_tokyo.asset.c11_wait_pillar_far",
+        "s6_tokyo.asset.c11_wait_pillar_near",
+        "s6_tokyo.asset.c12_basket_dried_sardines",
+        "s6_tokyo.asset.c12_basket_dried_shrimp",
+        "s6_tokyo.asset.c12_basket_fresh_sardines",
+        "s6_tokyo.asset.c12_stage_now",
+        "s6_tokyo.asset.c12_stage_setup",
+        "s6_tokyo.asset.char_chiyo_base",
+        "s6_tokyo.asset.char_goro_base",
+        "s6_tokyo.asset.char_hana_base",
+        "s6_tokyo.asset.char_ken_base",
+        "s6_tokyo.asset.char_kenji_base",
+        "s6_tokyo.asset.char_mika_base",
+        "s6_tokyo.asset.char_riku_base",
+        "s6_tokyo.asset.char_taiga_base",
+        "s6_tokyo.asset.ev_lacquer_box",
+        "s6_tokyo.asset.ev_locker_card",
+        "s6_tokyo.asset.ev_rain_cover_receipt",
+        "s6_tokyo.asset.ev_recipe_scroll",
+        "s6_tokyo.asset.ev_taped_latch",
+        "s6_tokyo.asset.ramen_cup",
+        "s6_tokyo.asset.skytree_deck",
+        "s6_tokyo.asset.tsukiji_stalls"
+      ],
+      "apiCalls": 9,
+      "spentUsd": 0.378405,
+      "spentNote": "usage at list prices; a call with no usage, or a failed one, at its conservative estimate. The bill is OpenAI's.",
+      "stopped": "the run's 9 call(s) are made (--max-calls)"
+    },
+    {
+      "startedAt": "2026-11-27T09:20:46.118797Z",
+      "endedAt": "2026-11-27T09:25:55.445630Z",
+      "maxBudgetUsd": 10.90126,
+      "maxCalls": 9,
+      "only": [
+        "s6_tokyo.asset.c01_shop_closing",
+        "s6_tokyo.asset.c01_shop_morning",
+        "s6_tokyo.asset.c01_tube_moon_cap",
+        "s6_tokyo.asset.c01_tube_star_side",
+        "s6_tokyo.asset.c02_alley_search",
+        "s6_tokyo.asset.c02_alley_traces",
+        "s6_tokyo.asset.c02_find_flour",
+        "s6_tokyo.asset.c02_find_prints",
+        "s6_tokyo.asset.c02_find_tape_roll",
+        "s6_tokyo.asset.c03_kubo_base",
+        "s6_tokyo.asset.c03_nabeya_counter",
+        "s6_tokyo.asset.c03_shop_kettle",
+        "s6_tokyo.asset.c03_shop_pan",
+        "s6_tokyo.asset.c03_shop_pot",
+        "s6_tokyo.asset.c03_street_explore",
+        "s6_tokyo.asset.c04_door_clock_bag",
+        "s6_tokyo.asset.c04_door_clock_umbrella",
+        "s6_tokyo.asset.c04_door_lamp_umbrella",
+        "s6_tokyo.asset.c04_find_grey_tube",
+        "s6_tokyo.asset.c04_find_star_tube",
+        "s6_tokyo.asset.c04_find_umbrella",
+        "s6_tokyo.asset.c04_lost_found_shelves",
+        "s6_tokyo.asset.c04_scroll_photo",
+        "s6_tokyo.asset.c04_scroll_today",
+        "s6_tokyo.asset.c04_station_lockers",
+        "s6_tokyo.asset.c05_bar_bowl_six",
+        "s6_tokyo.asset.c05_bar_bowl_three",
+        "s6_tokyo.asset.c05_bar_fish_six",
+        "s6_tokyo.asset.c05_cup_gate_rickshaw",
+        "s6_tokyo.asset.c05_cup_gate_train",
+        "s6_tokyo.asset.c05_cup_tower_rickshaw",
+        "s6_tokyo.asset.c05_tasting_corner",
+        "s6_tokyo.asset.c06_bath_owner",
+        "s6_tokyo.asset.c06_ono_wall",
+        "s6_tokyo.asset.c07_apron_moon_headband",
+        "s6_tokyo.asset.c07_apron_star_cap",
+        "s6_tokyo.asset.c07_apron_star_headband",
+        "s6_tokyo.asset.c07_endo_taxi",
+        "s6_tokyo.asset.c07_mori_flower",
+        "s6_tokyo.asset.c07_phone_corner",
+        "s6_tokyo.asset.c07_yui_student",
+        "s6_tokyo.asset.c08_notebook_pages",
+        "s6_tokyo.asset.c08_plaque_moon_bowl",
+        "s6_tokyo.asset.c08_plaque_rack",
+        "s6_tokyo.asset.c08_plaque_star_bowl",
+        "s6_tokyo.asset.c08_plaque_star_fish",
+        "s6_tokyo.asset.c09_hana_note",
+        "s6_tokyo.asset.c09_hirano_ticket",
+        "s6_tokyo.asset.c09_pier_boards",
+        "s6_tokyo.asset.c09_ticket_stub",
+        "s6_tokyo.asset.c10_find_cap",
+        "s6_tokyo.asset.c10_find_plan",
+        "s6_tokyo.asset.c10_find_receipt",
+        "s6_tokyo.asset.c10_plan_board",
+        "s6_tokyo.asset.c11_strip_blue_words",
+        "s6_tokyo.asset.c11_strip_white_blank",
+        "s6_tokyo.asset.c11_strip_white_words",
+        "s6_tokyo.asset.c11_wait_bench_near",
+        "s6_tokyo.asset.c11_wait_pillar_far",
+        "s6_tokyo.asset.c11_wait_pillar_near",
+        "s6_tokyo.asset.c12_basket_dried_sardines",
+        "s6_tokyo.asset.c12_basket_dried_shrimp",
+        "s6_tokyo.asset.c12_basket_fresh_sardines",
+        "s6_tokyo.asset.c12_stage_now",
+        "s6_tokyo.asset.c12_stage_setup",
+        "s6_tokyo.asset.char_kenji_base",
+        "s6_tokyo.asset.char_riku_base",
+        "s6_tokyo.asset.ev_lacquer_box",
+        "s6_tokyo.asset.ev_locker_card",
+        "s6_tokyo.asset.ev_rain_cover_receipt",
+        "s6_tokyo.asset.ev_recipe_scroll",
+        "s6_tokyo.asset.ev_taped_latch"
+      ],
+      "apiCalls": 9,
+      "spentUsd": 0.461131,
+      "spentNote": "usage at list prices; a call with no usage, or a failed one, at its conservative estimate. The bill is OpenAI's.",
+      "stopped": "the run's 9 call(s) are made (--max-calls)"
+    },
+    {
+      "startedAt": "2026-11-27T09:27:28.805405Z",
+      "endedAt": "2026-11-27T09:33:06.879402Z",
+      "maxBudgetUsd": 10.440129,
+      "maxCalls": 9,
+      "only": [
+        "s6_tokyo.asset.c01_tube_moon_cap",
+        "s6_tokyo.asset.c01_tube_star_side",
+        "s6_tokyo.asset.c02_alley_search",
+        "s6_tokyo.asset.c02_alley_traces",
+        "s6_tokyo.asset.c02_find_flour",
+        "s6_tokyo.asset.c02_find_prints",
+        "s6_tokyo.asset.c02_find_tape_roll",
+        "s6_tokyo.asset.c03_kubo_base",
+        "s6_tokyo.asset.c03_nabeya_counter",
+        "s6_tokyo.asset.c03_shop_kettle",
+        "s6_tokyo.asset.c03_shop_pan",
+        "s6_tokyo.asset.c03_shop_pot",
+        "s6_tokyo.asset.c03_street_explore",
+        "s6_tokyo.asset.c04_door_clock_bag",
+        "s6_tokyo.asset.c04_door_clock_umbrella",
+        "s6_tokyo.asset.c04_door_lamp_umbrella",
+        "s6_tokyo.asset.c04_find_grey_tube",
+        "s6_tokyo.asset.c04_find_star_tube",
+        "s6_tokyo.asset.c04_find_umbrella",
+        "s6_tokyo.asset.c04_lost_found_shelves",
+        "s6_tokyo.asset.c04_scroll_photo",
+        "s6_tokyo.asset.c04_scroll_today",
+        "s6_tokyo.asset.c04_station_lockers",
+        "s6_tokyo.asset.c05_bar_bowl_six",
+        "s6_tokyo.asset.c05_bar_bowl_three",
+        "s6_tokyo.asset.c05_bar_fish_six",
+        "s6_tokyo.asset.c05_cup_gate_rickshaw",
+        "s6_tokyo.asset.c05_cup_gate_train",
+        "s6_tokyo.asset.c05_cup_tower_rickshaw",
+        "s6_tokyo.asset.c05_tasting_corner",
+        "s6_tokyo.asset.c06_bath_owner",
+        "s6_tokyo.asset.c06_ono_wall",
+        "s6_tokyo.asset.c07_apron_moon_headband",
+        "s6_tokyo.asset.c07_apron_star_cap",
+        "s6_tokyo.asset.c07_apron_star_headband",
+        "s6_tokyo.asset.c07_endo_taxi",
+        "s6_tokyo.asset.c07_mori_flower",
+        "s6_tokyo.asset.c07_phone_corner",
+        "s6_tokyo.asset.c07_yui_student",
+        "s6_tokyo.asset.c08_notebook_pages",
+        "s6_tokyo.asset.c08_plaque_moon_bowl",
+        "s6_tokyo.asset.c08_plaque_rack",
+        "s6_tokyo.asset.c08_plaque_star_bowl",
+        "s6_tokyo.asset.c08_plaque_star_fish",
+        "s6_tokyo.asset.c09_hana_note",
+        "s6_tokyo.asset.c09_hirano_ticket",
+        "s6_tokyo.asset.c09_pier_boards",
+        "s6_tokyo.asset.c09_ticket_stub",
+        "s6_tokyo.asset.c10_find_cap",
+        "s6_tokyo.asset.c10_find_plan",
+        "s6_tokyo.asset.c10_find_receipt",
+        "s6_tokyo.asset.c10_plan_board",
+        "s6_tokyo.asset.c11_strip_blue_words",
+        "s6_tokyo.asset.c11_strip_white_blank",
+        "s6_tokyo.asset.c11_strip_white_words",
+        "s6_tokyo.asset.c11_wait_bench_near",
+        "s6_tokyo.asset.c11_wait_pillar_far",
+        "s6_tokyo.asset.c11_wait_pillar_near",
+        "s6_tokyo.asset.c12_basket_dried_sardines",
+        "s6_tokyo.asset.c12_basket_dried_shrimp",
+        "s6_tokyo.asset.c12_basket_fresh_sardines",
+        "s6_tokyo.asset.c12_stage_now",
+        "s6_tokyo.asset.c12_stage_setup"
+      ],
+      "apiCalls": 9,
+      "spentUsd": 0.514223,
+      "spentNote": "usage at list prices; a call with no usage, or a failed one, at its conservative estimate. The bill is OpenAI's.",
+      "stopped": "the run's 9 call(s) are made (--max-calls)"
+    },
+    {
+      "startedAt": "2026-11-27T09:34:38.955176Z",
+      "endedAt": "2026-11-27T09:39:41.354701Z",
+      "maxBudgetUsd": 9.925906000000001,
+      "maxCalls": 9,
+      "only": [
+        "s6_tokyo.asset.c02_find_prints",
+        "s6_tokyo.asset.c03_kubo_base",
+        "s6_tokyo.asset.c03_nabeya_counter",
+        "s6_tokyo.asset.c03_shop_kettle",
+        "s6_tokyo.asset.c03_shop_pan",
+        "s6_tokyo.asset.c04_door_clock_bag",
+        "s6_tokyo.asset.c04_door_clock_umbrella",
+        "s6_tokyo.asset.c04_door_lamp_umbrella",
+        "s6_tokyo.asset.c04_find_grey_tube",
+        "s6_tokyo.asset.c04_find_star_tube",
+        "s6_tokyo.asset.c04_find_umbrella",
+        "s6_tokyo.asset.c04_lost_found_shelves",
+        "s6_tokyo.asset.c04_scroll_photo",
+        "s6_tokyo.asset.c04_scroll_today",
+        "s6_tokyo.asset.c04_station_lockers",
+        "s6_tokyo.asset.c05_bar_bowl_six",
+        "s6_tokyo.asset.c05_bar_bowl_three",
+        "s6_tokyo.asset.c05_bar_fish_six",
+        "s6_tokyo.asset.c05_cup_gate_rickshaw",
+        "s6_tokyo.asset.c05_cup_gate_train",
+        "s6_tokyo.asset.c05_cup_tower_rickshaw",
+        "s6_tokyo.asset.c05_tasting_corner",
+        "s6_tokyo.asset.c06_bath_owner",
+        "s6_tokyo.asset.c06_ono_wall",
+        "s6_tokyo.asset.c07_apron_moon_headband",
+        "s6_tokyo.asset.c07_apron_star_cap",
+        "s6_tokyo.asset.c07_apron_star_headband",
+        "s6_tokyo.asset.c07_endo_taxi",
+        "s6_tokyo.asset.c07_mori_flower",
+        "s6_tokyo.asset.c07_phone_corner",
+        "s6_tokyo.asset.c07_yui_student",
+        "s6_tokyo.asset.c08_notebook_pages",
+        "s6_tokyo.asset.c08_plaque_moon_bowl",
+        "s6_tokyo.asset.c08_plaque_rack",
+        "s6_tokyo.asset.c08_plaque_star_bowl",
+        "s6_tokyo.asset.c08_plaque_star_fish",
+        "s6_tokyo.asset.c09_hana_note",
+        "s6_tokyo.asset.c09_hirano_ticket",
+        "s6_tokyo.asset.c09_pier_boards",
+        "s6_tokyo.asset.c09_ticket_stub",
+        "s6_tokyo.asset.c10_find_cap",
+        "s6_tokyo.asset.c10_find_plan",
+        "s6_tokyo.asset.c10_find_receipt",
+        "s6_tokyo.asset.c10_plan_board",
+        "s6_tokyo.asset.c11_strip_blue_words",
+        "s6_tokyo.asset.c11_strip_white_blank",
+        "s6_tokyo.asset.c11_strip_white_words",
+        "s6_tokyo.asset.c11_wait_bench_near",
+        "s6_tokyo.asset.c11_wait_pillar_far",
+        "s6_tokyo.asset.c11_wait_pillar_near",
+        "s6_tokyo.asset.c12_basket_dried_sardines",
+        "s6_tokyo.asset.c12_basket_dried_shrimp",
+        "s6_tokyo.asset.c12_basket_fresh_sardines",
+        "s6_tokyo.asset.c12_stage_now",
+        "s6_tokyo.asset.c12_stage_setup"
+      ],
+      "apiCalls": 9,
+      "spentUsd": 0.463232,
+      "spentNote": "usage at list prices; a call with no usage, or a failed one, at its conservative estimate. The bill is OpenAI's.",
+      "stopped": "the run's 9 call(s) are made (--max-calls)"
+    },
+    {
+      "startedAt": "2026-11-27T09:40:37.504111Z",
+      "endedAt": "2026-11-27T09:45:30.289533Z",
+      "maxBudgetUsd": 9.462674,
+      "maxCalls": 9,
+      "only": [
+        "s6_tokyo.asset.c04_find_grey_tube",
+        "s6_tokyo.asset.c04_find_star_tube",
+        "s6_tokyo.asset.c04_find_umbrella",
+        "s6_tokyo.asset.c04_lost_found_shelves",
+        "s6_tokyo.asset.c04_scroll_photo",
+        "s6_tokyo.asset.c04_scroll_today",
+        "s6_tokyo.asset.c05_bar_bowl_six",
+        "s6_tokyo.asset.c05_bar_bowl_three",
+        "s6_tokyo.asset.c05_bar_fish_six",
+        "s6_tokyo.asset.c05_cup_gate_rickshaw",
+        "s6_tokyo.asset.c05_cup_gate_train",
+        "s6_tokyo.asset.c05_cup_tower_rickshaw",
+        "s6_tokyo.asset.c05_tasting_corner",
+        "s6_tokyo.asset.c06_bath_owner",
+        "s6_tokyo.asset.c06_ono_wall",
+        "s6_tokyo.asset.c07_apron_moon_headband",
+        "s6_tokyo.asset.c07_apron_star_cap",
+        "s6_tokyo.asset.c07_apron_star_headband",
+        "s6_tokyo.asset.c07_endo_taxi",
+        "s6_tokyo.asset.c07_mori_flower",
+        "s6_tokyo.asset.c07_phone_corner",
+        "s6_tokyo.asset.c07_yui_student",
+        "s6_tokyo.asset.c08_notebook_pages",
+        "s6_tokyo.asset.c08_plaque_moon_bowl",
+        "s6_tokyo.asset.c08_plaque_rack",
+        "s6_tokyo.asset.c08_plaque_star_bowl",
+        "s6_tokyo.asset.c08_plaque_star_fish",
+        "s6_tokyo.asset.c09_hana_note",
+        "s6_tokyo.asset.c09_hirano_ticket",
+        "s6_tokyo.asset.c09_pier_boards",
+        "s6_tokyo.asset.c09_ticket_stub",
+        "s6_tokyo.asset.c10_find_cap",
+        "s6_tokyo.asset.c10_find_plan",
+        "s6_tokyo.asset.c10_find_receipt",
+        "s6_tokyo.asset.c10_plan_board",
+        "s6_tokyo.asset.c11_strip_blue_words",
+        "s6_tokyo.asset.c11_strip_white_blank",
+        "s6_tokyo.asset.c11_strip_white_words",
+        "s6_tokyo.asset.c11_wait_bench_near",
+        "s6_tokyo.asset.c11_wait_pillar_far",
+        "s6_tokyo.asset.c11_wait_pillar_near",
+        "s6_tokyo.asset.c12_basket_dried_sardines",
+        "s6_tokyo.asset.c12_basket_dried_shrimp",
+        "s6_tokyo.asset.c12_basket_fresh_sardines",
+        "s6_tokyo.asset.c12_stage_now",
+        "s6_tokyo.asset.c12_stage_setup"
+      ],
+      "apiCalls": 9,
+      "spentUsd": 0.50121,
+      "spentNote": "usage at list prices; a call with no usage, or a failed one, at its conservative estimate. The bill is OpenAI's.",
+      "stopped": "the run's 9 call(s) are made (--max-calls)"
+    },
+    {
+      "startedAt": "2026-11-27T09:46:52.949991Z",
+      "endedAt": "2026-11-27T09:51:51.194555Z",
+      "maxBudgetUsd": 8.961464,
+      "maxCalls": 9,
+      "only": [
+        "s6_tokyo.asset.c04_scroll_today",
+        "s6_tokyo.asset.c05_bar_bowl_six",
+        "s6_tokyo.asset.c05_bar_bowl_three",
+        "s6_tokyo.asset.c05_bar_fish_six",
+        "s6_tokyo.asset.c05_cup_tower_rickshaw",
+        "s6_tokyo.asset.c06_bath_owner",
+        "s6_tokyo.asset.c06_ono_wall",
+        "s6_tokyo.asset.c07_apron_moon_headband",
+        "s6_tokyo.asset.c07_apron_star_cap",
+        "s6_tokyo.asset.c07_apron_star_headband",
+        "s6_tokyo.asset.c07_endo_taxi",
+        "s6_tokyo.asset.c07_mori_flower",
+        "s6_tokyo.asset.c07_phone_corner",
+        "s6_tokyo.asset.c07_yui_student",
+        "s6_tokyo.asset.c08_notebook_pages",
+        "s6_tokyo.asset.c08_plaque_moon_bowl",
+        "s6_tokyo.asset.c08_plaque_rack",
+        "s6_tokyo.asset.c08_plaque_star_bowl",
+        "s6_tokyo.asset.c08_plaque_star_fish",
+        "s6_tokyo.asset.c09_hana_note",
+        "s6_tokyo.asset.c09_hirano_ticket",
+        "s6_tokyo.asset.c09_pier_boards",
+        "s6_tokyo.asset.c09_ticket_stub",
+        "s6_tokyo.asset.c10_find_cap",
+        "s6_tokyo.asset.c10_find_plan",
+        "s6_tokyo.asset.c10_find_receipt",
+        "s6_tokyo.asset.c10_plan_board",
+        "s6_tokyo.asset.c11_strip_blue_words",
+        "s6_tokyo.asset.c11_strip_white_blank",
+        "s6_tokyo.asset.c11_strip_white_words",
+        "s6_tokyo.asset.c11_wait_bench_near",
+        "s6_tokyo.asset.c11_wait_pillar_far",
+        "s6_tokyo.asset.c11_wait_pillar_near",
+        "s6_tokyo.asset.c12_basket_dried_sardines",
+        "s6_tokyo.asset.c12_basket_dried_shrimp",
+        "s6_tokyo.asset.c12_basket_fresh_sardines",
+        "s6_tokyo.asset.c12_stage_now",
+        "s6_tokyo.asset.c12_stage_setup"
+      ],
+      "apiCalls": 9,
+      "spentUsd": 0.486503,
+      "spentNote": "usage at list prices; a call with no usage, or a failed one, at its conservative estimate. The bill is OpenAI's.",
+      "stopped": "the run's 9 call(s) are made (--max-calls)"
+    },
+    {
+      "startedAt": "2026-11-27T09:52:56.143520Z",
+      "endedAt": "2026-11-27T09:58:13.148680Z",
+      "maxBudgetUsd": 8.474961,
+      "maxCalls": 9,
+      "only": [
+        "s6_tokyo.asset.c07_apron_moon_headband",
+        "s6_tokyo.asset.c07_apron_star_cap",
+        "s6_tokyo.asset.c07_apron_star_headband",
+        "s6_tokyo.asset.c07_phone_corner",
+        "s6_tokyo.asset.c07_yui_student",
+        "s6_tokyo.asset.c08_notebook_pages",
+        "s6_tokyo.asset.c08_plaque_moon_bowl",
+        "s6_tokyo.asset.c08_plaque_rack",
+        "s6_tokyo.asset.c08_plaque_star_bowl",
+        "s6_tokyo.asset.c08_plaque_star_fish",
+        "s6_tokyo.asset.c09_hana_note",
+        "s6_tokyo.asset.c09_hirano_ticket",
+        "s6_tokyo.asset.c09_pier_boards",
+        "s6_tokyo.asset.c09_ticket_stub",
+        "s6_tokyo.asset.c10_find_cap",
+        "s6_tokyo.asset.c10_find_plan",
+        "s6_tokyo.asset.c10_find_receipt",
+        "s6_tokyo.asset.c10_plan_board",
+        "s6_tokyo.asset.c11_strip_blue_words",
+        "s6_tokyo.asset.c11_strip_white_blank",
+        "s6_tokyo.asset.c11_strip_white_words",
+        "s6_tokyo.asset.c11_wait_bench_near",
+        "s6_tokyo.asset.c11_wait_pillar_far",
+        "s6_tokyo.asset.c11_wait_pillar_near",
+        "s6_tokyo.asset.c12_basket_dried_sardines",
+        "s6_tokyo.asset.c12_basket_dried_shrimp",
+        "s6_tokyo.asset.c12_basket_fresh_sardines",
+        "s6_tokyo.asset.c12_stage_now",
+        "s6_tokyo.asset.c12_stage_setup"
+      ],
+      "apiCalls": 9,
+      "spentUsd": 0.519957,
+      "spentNote": "usage at list prices; a call with no usage, or a failed one, at its conservative estimate. The bill is OpenAI's.",
+      "stopped": "the run's 9 call(s) are made (--max-calls)"
+    },
+    {
+      "startedAt": "2026-11-27T09:59:14.832715Z",
+      "endedAt": "2026-11-27T10:05:40.997442Z",
+      "maxBudgetUsd": 7.955004000000001,
+      "maxCalls": 10,
+      "only": [
+        "s6_tokyo.asset.c08_notebook_pages",
+        "s6_tokyo.asset.c09_hana_note",
+        "s6_tokyo.asset.c09_hirano_ticket",
+        "s6_tokyo.asset.c09_pier_boards",
+        "s6_tokyo.asset.c09_ticket_stub",
+        "s6_tokyo.asset.c10_find_cap",
+        "s6_tokyo.asset.c10_find_plan",
+        "s6_tokyo.asset.c10_find_receipt",
+        "s6_tokyo.asset.c10_plan_board",
+        "s6_tokyo.asset.c11_strip_blue_words",
+        "s6_tokyo.asset.c11_strip_white_blank",
+        "s6_tokyo.asset.c11_strip_white_words",
+        "s6_tokyo.asset.c11_wait_bench_near",
+        "s6_tokyo.asset.c11_wait_pillar_far",
+        "s6_tokyo.asset.c11_wait_pillar_near",
+        "s6_tokyo.asset.c12_basket_dried_sardines",
+        "s6_tokyo.asset.c12_basket_dried_shrimp",
+        "s6_tokyo.asset.c12_basket_fresh_sardines",
+        "s6_tokyo.asset.c12_stage_now",
+        "s6_tokyo.asset.c12_stage_setup"
+      ],
+      "apiCalls": 10,
+      "spentUsd": 0.505076,
+      "spentNote": "usage at list prices; a call with no usage, or a failed one, at its conservative estimate. The bill is OpenAI's.",
+      "stopped": "the run's 10 call(s) are made (--max-calls)"
+    },
+    {
+      "startedAt": "2026-11-27T10:06:50.446902Z",
+      "endedAt": "2026-11-27T10:10:16.737177Z",
+      "maxBudgetUsd": 7.449928000000001,
+      "maxCalls": 6,
+      "only": [
+        "s6_tokyo.asset.c11_strip_blue_words",
+        "s6_tokyo.asset.c11_strip_white_blank",
+        "s6_tokyo.asset.c11_strip_white_words",
+        "s6_tokyo.asset.c11_wait_bench_near",
+        "s6_tokyo.asset.c11_wait_pillar_far",
+        "s6_tokyo.asset.c12_basket_dried_sardines",
+        "s6_tokyo.asset.c12_basket_dried_shrimp",
+        "s6_tokyo.asset.c12_basket_fresh_sardines",
+        "s6_tokyo.asset.c12_stage_now",
+        "s6_tokyo.asset.c12_stage_setup"
+      ],
+      "apiCalls": 6,
+      "spentUsd": 0.339435,
+      "spentNote": "usage at list prices; a call with no usage, or a failed one, at its conservative estimate. The bill is OpenAI's.",
+      "stopped": "the run's 6 call(s) are made (--max-calls)"
+    },
+    {
+      "startedAt": "2026-11-27T10:11:20.632851Z",
+      "endedAt": "2026-11-27T10:13:36.600699Z",
+      "maxBudgetUsd": 7.110493000000001,
+      "maxCalls": 6,
+      "only": [
+        "s6_tokyo.asset.c12_basket_dried_shrimp",
+        "s6_tokyo.asset.c12_basket_fresh_sardines",
+        "s6_tokyo.asset.c12_stage_now",
+        "s6_tokyo.asset.c12_stage_setup"
+      ],
+      "apiCalls": 4,
+      "spentUsd": 0.233425,
+      "spentNote": "usage at list prices; a call with no usage, or a failed one, at its conservative estimate. The bill is OpenAI's."
+    },
+    {
+      "startedAt": "2026-11-27T10:28:10.889348Z",
+      "endedAt": "2026-11-27T10:28:54.691477Z",
+      "maxBudgetUsd": 6.877068000000001,
+      "maxCalls": 4,
+      "only": [
+        "s6_tokyo.asset.tsukiji_stalls"
+      ],
+      "apiCalls": 1,
+      "spentUsd": 0.055268,
+      "spentNote": "usage at list prices; a call with no usage, or a failed one, at its conservative estimate. The bill is OpenAI's."
+    }
+  ]
+}

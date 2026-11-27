@@ -1,0 +1,45 @@
+{
+  "assetId": "s6_tokyo.asset.skytree_deck",
+  "record": {
+    "status": "validated",
+    "attempts": 1,
+    "requestKey": "sha256:0ddfa479b4f702a84227a79bf80c7d039b25cc544adb8850a0c20871e9d3ccb6",
+    "raw": {
+      "path": "content_pipeline/asset_work/s6_tokyo/raw/locations/skytree_deck.png",
+      "sha256": "sha256:af229062d6568437f6f6d2bf270f7c8b72120b12014c096f0f00ca80436399ff",
+      "width": 1536,
+      "height": 1024,
+      "hasAlpha": false
+    },
+    "game": {
+      "path": "content_pipeline/asset_work/s6_tokyo/game/locations/skytree_deck.webp",
+      "sha256": "sha256:520e900dbb9a8005a987774ba89bff2d6f59ea6b2113742f78fcc53ea6ec2427",
+      "width": 1536,
+      "height": 1024,
+      "hasAlpha": false
+    },
+    "transformed": false,
+    "optimized": {
+      "kind": "scene",
+      "format": "webp",
+      "setting": "-q 88 -sharp_yuv",
+      "quality": {
+        "psnr": 37.73,
+        "ssim": 0.97644,
+        "alphaMaxDiff": 0
+      },
+      "width": 1536,
+      "height": 1024,
+      "hasAlpha": false,
+      "encoder": "cwebp 1.6.0",
+      "policyVersion": 2
+    },
+    "cost": {
+      "estimatedUsd": 0.04841,
+      "conservativeUsd": 0.072615,
+      "fromUsageUsd": 0.042375
+    },
+    "updatedAt": "2026-11-27T09:11:31.094476Z"
+  },
+  "why": "The Skytree stands in the view from its own deck; the prompt now says no tall tower on the skyline."
+}
