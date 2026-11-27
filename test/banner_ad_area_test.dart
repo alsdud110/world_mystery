@@ -15,7 +15,10 @@ import 'package:world_mystery/core/utils/ad_service.dart';
 import 'package:world_mystery/data/models/game_progress.dart';
 import 'package:world_mystery/data/models/season_progress.dart';
 import 'package:world_mystery/data/repositories/episode_repository.dart';
+import 'package:world_mystery/data/mock/season1/season1_discoveries.dart';
 import 'package:world_mystery/features/game/game_providers.dart';
+import 'package:world_mystery/features/game/scoring.dart';
+import 'package:world_mystery/features/mission/widgets/answer_feedback.dart';
 import 'package:world_mystery/widgets/banner_ad_area.dart';
 
 import 'fake_consent_sdk.dart';
@@ -98,7 +101,10 @@ void main() {
     data: const MediaQueryData(size: Size(360, 640), padding: EdgeInsets.only(bottom: 24)),
     child: Directionality(
       textDirection: TextDirection.ltr,
-      child: BannerAdArea(key: key, child: const SizedBox.expand(key: page)),
+      child: BannerAdArea(
+        key: key,
+        child: const SizedBox.expand(key: page),
+      ),
     ),
   );
 
@@ -247,10 +253,47 @@ void main() {
     });
   });
 
+  group('turned off and on', () {
+    Widget switched(bool enabled) => MediaQuery(
+      data: const MediaQueryData(size: Size(360, 640), padding: EdgeInsets.only(bottom: 24)),
+      child: Directionality(
+        textDirection: TextDirection.ltr,
+        child: BannerAdArea(
+          enabled: enabled,
+          child: const _Counter(key: page),
+        ),
+      ),
+    );
+
+    testWidgets('asks for nothing while off, then for one when turned on, the page kept', (t) async {
+      await pumpArea(t, child: switched(false));
+      expect(sdk.calls, isEmpty, reason: 'the SDK is not even started');
+      expect(strip, findsNothing);
+      expect(pageBottomPadding(t), 24, reason: 'the page keeps the navigation bar clear');
+      final state = t.state<_CounterState>(find.byKey(page));
+
+      final ad = _FakeBanner();
+      sdk.banners.add(ad);
+      await pumpArea(t, child: switched(true));
+      expect(sdk.bannerLoads, 1);
+      expect(strip, findsOneWidget);
+      expect(t.state<_CounterState>(find.byKey(page)), same(state), reason: 'never rebuilt from scratch');
+
+      await pumpArea(t, child: switched(false));
+      expect(strip, findsNothing);
+      expect(ad.disposed, 1, reason: 'released when turned off');
+      expect(pageBottomPadding(t), 24);
+      expect(t.state<_CounterState>(find.byKey(page)), same(state));
+    });
+  });
+
   group('the pages', () {
-    /// Season 1 with Case 01 solved and Case 02 under way.
+    final catalog = MockEpisodeRepository.bundled();
+    final ep02 = catalog.firstWhere((e) => e.id == 'ep02');
+
+    /// Season 1 with Case 01 solved and Case 02 under way (its first
+    /// mission solved).
     Map<String, Object> saves() {
-      final catalog = MockEpisodeRepository.bundled();
       final ep01 = catalog.firstWhere((e) => e.id == 'ep01');
       return {
         AppConstants.progressStorageKey: jsonEncode(
@@ -264,8 +307,13 @@ void main() {
           ).toJson(),
         ),
         AppConstants.progressKeyFor('ep02'): jsonEncode(
-          GameProgress(detectiveName: 'MINYOUNG', introSeen: true, startedAt: DateTime(2026, 9, 29, 11), playMillis: 0)
-              .toJson(),
+          GameProgress(
+            detectiveName: 'MINYOUNG',
+            introSeen: true,
+            completedMissionIds: [ep02.missions.first.id],
+            startedAt: DateTime(2026, 9, 29, 11),
+            playMillis: 0,
+          ).toJson(),
         ),
         AppConstants.seasonStorageKey: jsonEncode(
           const SeasonProgress(activeEpisodeId: 'ep02', solvedEpisodeIds: ['ep01'], prologueSeen: true).toJson(),
@@ -279,13 +327,20 @@ void main() {
       t.view.physicalSize = const Size(360, 640) * 3;
       t.view.devicePixelRatio = 3;
       addTearDown(t.view.reset);
-      await t.pumpWidget(ProviderScope(
-        overrides: [...await testOverrides(prefs: saves(), adsOff: false), ...adOverrides()],
-        child: Consumer(builder: (context, ref, _) {
-          appRef = ref;
-          return const WorldMysteryApp();
-        }),
-      ));
+      await t.pumpWidget(
+        ProviderScope(
+          overrides: [
+            ...await testOverrides(prefs: saves(), adsOff: false),
+            ...adOverrides(),
+          ],
+          child: Consumer(
+            builder: (context, ref, _) {
+              appRef = ref;
+              return const WorldMysteryApp();
+            },
+          ),
+        ),
+      );
       await wait(t, const Duration(milliseconds: 300));
     }
 
@@ -325,8 +380,92 @@ void main() {
       });
     }
 
+    group('a mission', () {
+      testWidgets('has a banner on its place page, and none once the investigation starts', (t) async {
+        await pumpApp(t);
+        await go(t, Routes.mission(ep02.missions[1].id));
+        expect(find.byType(BannerAdArea), findsOneWidget);
+        expect(strip, findsOneWidget, reason: 'the place page is read, not handled');
+        expect(sdk.bannerLoads, 1);
+
+        final investigate = find.text('INVESTIGATE');
+        await t.ensureVisible(investigate);
+        await t.tap(investigate);
+        await wait(t, const Duration(milliseconds: 800));
+        expect(find.text('INVESTIGATE'), findsNothing, reason: 'on to the next step');
+        expect(strip, findsNothing, reason: 'nothing the player handles sits beside an ad');
+        expect(find.byType(BannerAdArea), findsOneWidget, reason: 'the page keeps its shape');
+        expect(sdk.bannerLoads, 1, reason: 'none asked for on the step');
+        await wait(t, const Duration(seconds: 3));
+      });
+
+      testWidgets('has a banner on its solved page', (t) async {
+        await pumpApp(t);
+        await go(t, Routes.mission(ep02.missions.first.id));
+        expect(find.byKey(const ValueKey('solved')), findsOneWidget);
+        expect(strip, findsOneWidget);
+        await wait(t, const Duration(seconds: 3));
+      });
+
+      testWidgets('the Discovery Moment has its own, outside the tap that hurries it; the page under it has none', (t) async {
+        t.view.physicalSize = const Size(360, 640) * 3;
+        t.view.devicePixelRatio = 3;
+        addTearDown(t.view.reset);
+        final pageAd = _FakeBanner();
+        sdk.banners.add(pageAd);
+        late BuildContext context;
+        await t.pumpWidget(ProviderScope(
+          overrides: [...await testOverrides(adsOff: false), ...adOverrides()],
+          child: MaterialApp(
+            home: Scaffold(
+              body: BannerAdArea(child: Builder(builder: (c) {
+                context = c;
+                return const SizedBox.expand();
+              })),
+            ),
+          ),
+        ));
+        await wait(t, const Duration(milliseconds: 300));
+        expect(strip, findsOneWidget, reason: 'the page has its banner');
+
+        final m = ep02.missions.first;
+        final closed = showDiscoveryMoment(context,
+            mission: m, discovery: discoveryOf(m), xp: const XpBreakdown(base: 100, noHintBonus: 30, speedBonus: 15));
+        await wait(t, const Duration(milliseconds: 2600));
+        expect(pageAd.disposed, 1, reason: 'no ad left out of sight under the moment');
+        expect(sdk.bannerLoads, 2);
+        expect(strip, findsOneWidget, reason: "the moment's own, the only one");
+        final moment = find.byKey(const ValueKey('discovery-moment'));
+        expect(find.descendant(of: moment, matching: strip), findsOneWidget);
+        expect(
+          find.descendant(of: find.byType(GestureDetector).first, matching: strip),
+          findsNothing,
+          reason: 'the strip is apart from the tap that hurries the moment',
+        );
+
+        final cta = find.text('CONTINUE INVESTIGATION');
+        await t.scrollUntilVisible(cta, 200, scrollable: find.byType(Scrollable).last);
+        expect(t.getRect(cta).bottom, lessThanOrEqualTo(t.getRect(strip).top), reason: 'the way on above the ad');
+        await t.tap(cta);
+        await wait(t, const Duration(milliseconds: 600));
+        await closed;
+        expect(sdk.bannerLoads, 3, reason: 'the page asks again once it is on top');
+        expect(strip, findsOneWidget);
+        await wait(t, const Duration(seconds: 3));
+      });
+
+      testWidgets('the final has none, and asks for none', (t) async {
+        await pumpApp(t);
+        await go(t, Routes.finalMission);
+        expect(find.byType(BannerAdArea), findsNothing);
+        expect(sdk.bannerLoads, 0);
+        await wait(t, const Duration(seconds: 3));
+      });
+    });
+
     test('only the pages allowed a banner have one', () {
-      // Never a common Scaffold, a story, a scene, a puzzle or a mission.
+      // Never a common Scaffold, a story scene, a puzzle or a final; a
+      // mission only on its quiet steps (see BannerAdArea.enabled).
       final using = [
         for (final f in Directory('lib').listSync(recursive: true).whereType<File>())
           if (f.path.endsWith('.dart') &&
@@ -335,10 +474,25 @@ void main() {
             f.path.replaceAll(r'\', '/'),
       ]..sort();
       expect(using, [
+        'lib/features/mission/mission_screen.dart',
+        'lib/features/mission/widgets/answer_feedback.dart',
         'lib/features/onboarding/episode_select_screen.dart',
         'lib/features/season/season_screen.dart',
         'lib/features/season/world_archive_screen.dart',
       ]);
     });
   });
+}
+
+/// A page with state of its own, to see that it is kept.
+class _Counter extends StatefulWidget {
+  const _Counter({super.key});
+
+  @override
+  State<_Counter> createState() => _CounterState();
+}
+
+class _CounterState extends State<_Counter> {
+  @override
+  Widget build(BuildContext context) => const SizedBox.expand();
 }

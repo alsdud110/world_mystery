@@ -7,6 +7,7 @@ import '../../../core/theme/app_tokens.dart';
 import '../../../core/utils/audio_service.dart';
 import '../../../data/models/discovery.dart';
 import '../../../data/models/mission.dart';
+import '../../../widgets/banner_ad_area.dart';
 import '../../../widgets/detective_character.dart';
 import '../../../widgets/evidence_card.dart';
 import '../../../widgets/game_button.dart';
@@ -196,7 +197,10 @@ class _DiscoveryMomentState extends State<_DiscoveryMoment> with SingleTickerPro
     return Material(
       key: const ValueKey('discovery-moment'),
       type: MaterialType.transparency,
-      child: GestureDetector(
+      // A banner under the moment, on its own strip: a tap to hurry the
+      // moment along never lands on the ad, nor one on the ad on the moment.
+      child: BannerAdArea(
+        child: GestureDetector(
         behavior: HitTestBehavior.opaque,
         onTap: _finishNow,
         child: Stack(
@@ -331,6 +335,7 @@ class _DiscoveryMomentState extends State<_DiscoveryMoment> with SingleTickerPro
               ),
             ),
           ],
+        ),
         ),
       ),
     );

@@ -12,9 +12,19 @@ import '../features/game/game_providers.dart';
 final bannerAdViewProvider = Provider<Widget Function(BannerAd ad)>((ref) => (ad) => AdWidget(ad: ad));
 
 /// A page with a banner ad under it, only on the pages allowed one (the
-/// archives, the investigation board, the case files): never a story,
-/// a scene, a puzzle or a mission. Each page that shows one wraps its own
-/// body; there is no app-wide banner.
+/// archives, the investigation board, the case files, a mission's quiet
+/// steps (its place page and its solved page) and the Discovery Moment
+/// after a solve). Never a story scene, a letter being opened, a search, a
+/// talk or a puzzle: nothing the player handles sits beside an ad. Each
+/// page that shows one wraps its own body; there is no app-wide banner.
+///
+/// A page whose steps differ wraps itself once and turns the banner on and
+/// off with [enabled], so the page itself is never rebuilt when it comes
+/// or goes.
+///
+/// A page covered by another (a dialog, a sheet, the next page) gives its
+/// banner up, so no ad is ever left out of sight under something else, and
+/// asks for a new one when it is on top again.
 ///
 /// The page is [child], as it was. Only once an ad has loaded does a strip
 /// for it open below the page (which then gives up its bottom inset to the
@@ -30,9 +40,13 @@ final bannerAdViewProvider = Provider<Widget Function(BannerAd ad)>((ref) => (ad
 /// released when the page goes, and asked for afresh when the page comes
 /// back, or when the page grows wide enough for it again.
 class BannerAdArea extends ConsumerStatefulWidget {
-  const BannerAdArea({super.key, required this.child});
+  const BannerAdArea({super.key, required this.child, this.enabled = true});
 
   final Widget child;
+
+  /// Whether this step of the page has a banner: off, none is asked for
+  /// and one shown is released.
+  final bool enabled;
 
   /// The banner's size: AdMob's standard banner.
   static const size = AdSize.banner;
@@ -44,8 +58,14 @@ class BannerAdArea extends ConsumerStatefulWidget {
 class _BannerAdAreaState extends ConsumerState<BannerAdArea> {
   BannerSlot? _slot;
 
-  /// Whether the page was wide enough for the banner, when last measured.
-  bool? _fits;
+  /// Whether the page is wide enough for the banner, when last measured.
+  bool _fits = false;
+
+  /// Whether the page is on top (no route over it), when last looked at.
+  bool _onTop = true;
+
+  /// Whether the page wanted a banner (on, wide enough and on top), when last settled.
+  bool? _wants;
 
   /// Counts the asks: an answer to an earlier one is dropped.
   int _asked = 0;
@@ -55,12 +75,26 @@ class _BannerAdAreaState extends ConsumerState<BannerAdArea> {
     super.didChangeDependencies();
     final size = MediaQuery.sizeOf(context);
     final pad = MediaQuery.paddingOf(context);
-    final fits = size.width - pad.left - pad.right >= BannerAdArea.size.width;
-    if (fits == _fits) return;
-    _fits = fits;
+    _fits = size.width - pad.left - pad.right >= BannerAdArea.size.width;
+    // Outside any route (a bare widget), it is on top.
+    _onTop = ModalRoute.isCurrentOf(context) ?? true;
+    _settle();
+  }
+
+  @override
+  void didUpdateWidget(BannerAdArea oldWidget) {
+    super.didUpdateWidget(oldWidget);
+    if (oldWidget.enabled != widget.enabled) _settle();
+  }
+
+  /// Asks for a banner when one is now wanted, releases it when not.
+  void _settle() {
+    final wants = widget.enabled && _fits && _onTop;
+    if (wants == _wants) return;
+    _wants = wants;
     _asked++;
     _drop();
-    if (fits) _load();
+    if (wants) _load();
   }
 
   Future<void> _load() async {

@@ -8,6 +8,7 @@ import 'package:world_mystery/data/models/episode.dart';
 import 'package:world_mystery/data/models/mission.dart';
 import 'package:world_mystery/features/game/scoring.dart';
 import 'package:world_mystery/features/mission/widgets/answer_feedback.dart';
+import 'helpers.dart' show adsOffOverride;
 import 'reading_finders.dart';
 
 /// The Discovery Moment's title: a name (Season 1's "THE ROSETTA STONE")
@@ -19,6 +20,8 @@ void main() {
   Future<void> open(WidgetTester t, Mission m, String title) async {
     await t.pumpWidget(
       ProviderScope(
+        // The moment has a banner under it: no ads plugin in a test.
+        overrides: [adsOffOverride()],
         child: MaterialApp(
           home: Builder(
             builder: (context) => Scaffold(
