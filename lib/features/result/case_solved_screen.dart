@@ -86,12 +86,25 @@ class _CaseSolvedScreenState extends ConsumerState<CaseSolvedScreen> with Single
   void initState() {
     super.initState();
     _seasonId; // the season it shows, fixed now
+    _episodeId; // and the case
     if (widget.settled) {
       _stamped = true; // the stamp came down when the case was solved
       _c.value = 1;
     } else {
+      // The store review (iOS, the first cases closed), once the file is
+      // down: never over the stamp, never on a file come back to.
+      _c.addStatusListener(_askForReview);
       _c.forward();
     }
+  }
+
+  /// The case this file closes, fixed now (as [_seasonId]).
+  late final String _episodeId = ref.read(currentEpisodeProvider).id;
+
+  void _askForReview(AnimationStatus status) {
+    if (status != AnimationStatus.completed) return;
+    _c.removeStatusListener(_askForReview);
+    ref.read(reviewPromptProvider).afterCaseClosed(_episodeId);
   }
 
   @override
