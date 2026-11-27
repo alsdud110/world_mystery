@@ -1,0 +1,994 @@
+{
+  "schemaVersion": 1,
+  "caseId": "s6_ep04",
+  "seasonId": "s6_tokyo",
+  "number": 4,
+  "actId": "act1",
+  "title": "The Lost and Found",
+  "synopsis": [
+    "Tuesday morning at Tokyo Station.",
+    "Things stay in a locker for 3 days. Then they go to the Lost and Found.",
+    "Is Hoshi-ya's scroll here? And is it whole?"
+  ],
+  "goal": "Find the star tube at Tokyo Station, and check the scroll inside it.",
+  "characters": [
+    "hana_sato",
+    "chiyo_hoshi"
+  ],
+  "locations": [
+    "tokyo_station"
+  ],
+  "missions": [
+    {
+      "missionId": "s6_ep04_m1",
+      "slot": "m1",
+      "placeId": "s6_tokyo.station_dome",
+      "puzzle": {
+        "paletteId": "scene_explore_choose",
+        "surface": "mission",
+        "engineTable": "explores",
+        "missionType": "multipleChoice",
+        "answerSpec": {
+          "answer": "clock_umbrella",
+          "options": [
+            {
+              "id": "lamp_umbrella",
+              "label": "The door with an umbrella sign and a lamp",
+              "feedback": "The umbrella sign is right. But is a big clock over this door?"
+            },
+            {
+              "id": "clock_umbrella",
+              "label": "The door with an umbrella sign under a clock"
+            },
+            {
+              "id": "clock_bag",
+              "label": "The door with a bag sign under a clock",
+              "feedback": "A big clock, yes. But read the board again. Which sign is on the door?"
+            }
+          ]
+        },
+        "assetNeeds": [
+          "s6_tokyo.asset.c04_station_lockers",
+          "s6_tokyo.asset.c04_door_lamp_umbrella",
+          "s6_tokyo.asset.c04_door_clock_umbrella",
+          "s6_tokyo.asset.c04_door_clock_bag"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "Played as a look round (ExploreScene) in the domed hall: the board by the lockers is the letter; once it is read, the arch to the north side opens the choice of three doors. The doors are told apart only by the two things the board names (an umbrella sign, a big clock): the lamp door lacks the clock, the bag door lacks the umbrella sign.",
+          "Areas, marks and guideAt read off the made picture on its 50-pixel grid sheet (2026-11-27)."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s6_ep03_c2",
+          "use": "textMention",
+          "note": "At Nabe-ya the man asked where to keep the tube safe: the coin lockers at Tokyo Station."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s6_ep04_c1",
+        "evidence": "s6_ep04_e1"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "application",
+        "objective": "보관함 옆 안내판의 'an umbrella sign', 'a big round clock is over that door'를 읽고, 분실물 센터로 가는 문 그림을 고른다.",
+        "skill": "sentenceMeaning",
+        "expressions": [
+          "After 3 days, staff open the locker.",
+          "Look for the door with an umbrella sign.",
+          "A big round clock is over that door."
+        ]
+      },
+      "play": {
+        "title": "The Locker Board",
+        "location": "THE DOMED HALL",
+        "story": [
+          "Tuesday, 10:30 AM. You stand under the big dome.",
+          "Grandma Chiyo and Hana are with you.",
+          "On Friday night, the man asked about lockers here."
+        ],
+        "letterIntro": "The board by the lockers says:",
+        "letter": "COIN LOCKERS\nThings can stay here for 3 days.\nAfter 3 days, staff open the locker.\nThen the things go to the Lost and Found.\nLOST AND FOUND: Go to the north side.\nLook for the door with an umbrella sign.\nA big round clock is over that door.",
+        "question": "Which door goes to the Lost and Found?",
+        "hints": [
+          "Find the board next to the lockers. Read its last two lines.",
+          "Look at each door. Is there an umbrella sign? Is there a big clock?"
+        ],
+        "successMessage": "You found the way to the Lost and Found!",
+        "transition": [
+          "The door under the clock opens.",
+          "Behind it are long shelves of lost things.",
+          "A clerk looks up. \"Lockers? We opened some today.\""
+        ],
+        "mapX": 0.58,
+        "mapY": 0.52,
+        "clue": {
+          "title": "The Way to the Lost and Found",
+          "value": "UMBRELLA SIGN · BIG CLOCK",
+          "note": "The Lost and Found door has an umbrella sign. A big clock is over it.",
+          "symbol": "umbrella"
+        },
+        "evidence": {
+          "name": "The Locker Board",
+          "icon": "key",
+          "description": "The board by the coin lockers in Tokyo Station's domed hall.",
+          "inscription": "3 days in a locker, then the Lost and Found."
+        },
+        "explore": {
+          "picture": {
+            "file": "assets/seasons/season_06_tokyo/cases/case_04/station_lockers.webp",
+            "pixels": {
+              "width": 1536,
+              "height": 1024
+            },
+            "measuredOn": "sha256:b2af6cbfdd3264b141469a1a7d7125465189d9fd9c6341eb1de8aa0a37d409da"
+          },
+          "place": "The domed hall",
+          "task": "Look around the hall. Find the board by the lockers.",
+          "nextTask": "Which door goes to the Lost and Found? Check the way north.",
+          "missLine": "Nothing here. Look near the lockers.",
+          "guideAt": [
+            450,
+            600
+          ],
+          "spots": [
+            {
+              "id": "board",
+              "kind": "document",
+              "title": "THE LOCKER BOARD",
+              "label": "A white board on the wall, next to the lockers",
+              "areas": [
+                [
+                  1085,
+                  555,
+                  1170,
+                  750
+                ]
+              ],
+              "mark": [
+                1128,
+                580
+              ]
+            },
+            {
+              "id": "lockers",
+              "kind": "note",
+              "title": "THE LOCKERS",
+              "label": "Rows of grey coin lockers",
+              "areas": [
+                [
+                  1180,
+                  470,
+                  1536,
+                  880
+                ]
+              ],
+              "mark": [
+                1380,
+                520
+              ],
+              "line": "Grey lockers. Some have no key. Things are inside."
+            },
+            {
+              "id": "cart",
+              "kind": "note",
+              "title": "THE STAFF CART",
+              "label": "A small grey cart with lost umbrellas and bags",
+              "areas": [
+                [
+                  455,
+                  765,
+                  600,
+                  960
+                ]
+              ],
+              "mark": [
+                527,
+                790
+              ],
+              "line": "A staff cart. It takes lost things away."
+            },
+            {
+              "id": "arch",
+              "kind": "choice",
+              "title": "THE WAY NORTH",
+              "label": "A big brick arch to the north side",
+              "areas": [
+                [
+                  40,
+                  230,
+                  300,
+                  780
+                ]
+              ],
+              "mark": [
+                170,
+                300
+              ],
+              "requires": "board",
+              "lockedLine": "The way to the north side. But which door? Find a clue first.",
+              "unreadLine": "Read the board by the lockers first."
+            }
+          ],
+          "others": [
+            {
+              "label": "The big dome",
+              "areas": [
+                [
+                  400,
+                  0,
+                  1100,
+                  220
+                ]
+              ],
+              "line": "The big dome. It is very high and very old."
+            },
+            {
+              "label": "The stone floor",
+              "areas": [
+                [
+                  640,
+                  810,
+                  1150,
+                  1024
+                ]
+              ],
+              "line": "Only footsteps here. Look at the walls."
+            }
+          ],
+          "choiceTitle": "THE NORTH SIDE",
+          "choiceHow": "Which door has an umbrella sign and a big clock? Tap one picture.",
+          "choicePixels": {
+            "width": 1536,
+            "height": 1024
+          },
+          "choices": [
+            {
+              "optionId": "lamp_umbrella",
+              "picture": "assets/seasons/season_06_tokyo/cases/case_04/door_lamp_umbrella.webp",
+              "description": "a wooden door with an umbrella sign, a round lamp over it"
+            },
+            {
+              "optionId": "clock_umbrella",
+              "picture": "assets/seasons/season_06_tokyo/cases/case_04/door_clock_umbrella.webp",
+              "description": "a wooden door with an umbrella sign, a big round clock over it"
+            },
+            {
+              "optionId": "clock_bag",
+              "picture": "assets/seasons/season_06_tokyo/cases/case_04/door_clock_bag.webp",
+              "description": "a wooden door with a suitcase sign, a big round clock over it"
+            }
+          ],
+          "opening": [
+            20,
+            20,
+            1516,
+            1004
+          ]
+        },
+        "talk": {
+          "speaker": "hana_sato",
+          "portrait": "assets/seasons/season_06_tokyo/characters/hana_base.webp",
+          "goal": "Find the way to the Lost and Found.",
+          "before": {
+            "lines": [
+              {
+                "by": "speaker",
+                "text": "Tokyo Station has a hundred doors!"
+              },
+              {
+                "by": "detective",
+                "text": "The man asked about the lockers."
+              },
+              {
+                "by": "speaker",
+                "text": "Then let's start at the lockers!"
+              }
+            ],
+            "finishLabel": "LOOK AROUND THE HALL"
+          }
+        },
+        "discovery": {
+          "type": "newLead",
+          "title": "THE DOOR UNDER THE CLOCK",
+          "detail": "After 3 days, locker things go here. Did the star tube come here too?"
+        }
+      }
+    },
+    {
+      "missionId": "s6_ep04_m2",
+      "slot": "m2",
+      "placeId": "s6_tokyo.lost_and_found",
+      "puzzle": {
+        "paletteId": "dark_room_search",
+        "surface": "mission",
+        "engineTable": "investigations",
+        "missionType": "multipleChoice",
+        "answerSpec": {
+          "answer": "star_tube",
+          "options": [
+            {
+              "id": "grey_tube",
+              "label": "The grey tube",
+              "feedback": "Open the scroll card. What colour is Hoshi-ya's tube?"
+            },
+            {
+              "id": "umbrella",
+              "label": "The black umbrella",
+              "feedback": "It is black. But is it a tube? Look at the scroll card again."
+            },
+            {
+              "id": "star_tube",
+              "label": "The black tube"
+            }
+          ]
+        },
+        "assetNeeds": [
+          "s6_tokyo.asset.c04_lost_found_shelves",
+          "s6_tokyo.asset.c04_find_grey_tube",
+          "s6_tokyo.asset.c04_find_umbrella",
+          "s6_tokyo.asset.c04_find_star_tube"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "Played as a search (InvestigationScene): the clerk's three lines say where each long thing is (on, next to, behind). The question asks which is Hoshi-ya's tube: Grandma's scroll card (recalled) says a black tube with a gold star; only one find is a black tube, and its cut-out shows the gold star once found. Options listed grey, umbrella, star (never the answer first).",
+          "The three finds are cut-outs on transparency laid by the app where the lines say; the shelves picture leaves those places plain. The search picture is a dedicated scene (c04_lost_found_shelves) of the office's back room, drawn from the place picture lost_and_found. UNMEASURED: areas, at and width follow the prompt and are to be measured on the made pictures."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s6_ep01_e3",
+          "use": "recall",
+          "note": "Grandma's scroll card: a black tube with a gold star on its cap."
+        },
+        {
+          "ref": "s6_ep04_c1",
+          "use": "textMention",
+          "note": "Through the door with the umbrella sign, under the clock."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s6_ep04_c2",
+        "evidence": "s6_ep04_e2"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "application",
+        "objective": "직원의 목록에서 on, next to, behind를 읽고 선반에서 세 물건을 찾은 뒤, 할머니의 두루마리 카드(검은 통, 금색 별)와 맞는 통을 고른다.",
+        "skill": "grammarInContext",
+        "expressions": [
+          "A grey tube is on the bottom shelf.",
+          "A black umbrella is next to the window.",
+          "A black tube is behind the teddy bear."
+        ]
+      },
+      "play": {
+        "title": "Long Lost Things",
+        "location": "THE LOST AND FOUND",
+        "story": [
+          "The Lost and Found keeps lost things for people.",
+          "\"We opened the old lockers at 10:05 AM,\" says the clerk.",
+          "Grandma Chiyo looks at the shelves. Her hands shake."
+        ],
+        "letterIntro": "The clerk's list says:",
+        "letter": "LONG THINGS FROM THE LOCKERS, TODAY\nA grey tube is on the bottom shelf.\nA black umbrella is next to the window.\nA black tube is behind the teddy bear.",
+        "question": "Which one is Hoshi-ya's tube?",
+        "hints": [
+          "Read the list. Each line says where one thing is.",
+          "Open the scroll card. What colour is the tube? What is on its cap?"
+        ],
+        "successMessage": "The star tube is here!",
+        "transition": [
+          "The black tube has a gold star on its cap.",
+          "Grandma Chiyo holds it close. \"My tube!\"",
+          "\"Open it,\" Hana says. \"Is the scroll all there?\""
+        ],
+        "mapX": 0.58,
+        "mapY": 0.52,
+        "clue": {
+          "title": "The Star Tube Is Found",
+          "value": "BLACK TUBE · GOLD STAR",
+          "note": "Hoshi-ya's black tube with the gold star was behind the teddy bear.",
+          "symbol": "seal"
+        },
+        "evidence": {
+          "name": "The Star Tube",
+          "icon": "seal",
+          "description": "Hoshi-ya's black tube, with a gold star on its cap. It came from a locker.",
+          "inscription": "A gold star on the cap."
+        },
+        "recall": {
+          "title": "Grandma's Scroll Card",
+          "prompt": "Which thing in your Notebook shows Hoshi-ya's tube?",
+          "miss": "That is not about the tube. Find Grandma's card about the scroll."
+        },
+        "search": {
+          "picture": {
+            "file": "assets/seasons/season_06_tokyo/cases/case_04/lost_found_shelves.webp",
+            "pixels": {
+              "width": 1536,
+              "height": 1024
+            },
+            "measuredOn": "sha256:dea781571889e5c7bb72e20733d81160ea1ac9120fabda298e97e9310b4552d4"
+          },
+          "task": "Find the three long things on the list.",
+          "documentTitle": "THE CLERK'S LIST",
+          "missLine": "Nothing here. Read the list: where is each thing?",
+          "doneLine": "All three long things are found!",
+          "arrival": [
+            "The back room is full of shelves.",
+            "The clerk gives you her list."
+          ],
+          "guideAt": [
+            700,
+            660
+          ],
+          "finds": [
+            {
+              "id": "grey_tube",
+              "name": "The grey tube",
+              "title": "GREY TUBE",
+              "reportLine": "A grey tube is on the bottom shelf.",
+              "spot": "On the bottom shelf",
+              "areas": [
+                [
+                  200,
+                  640,
+                  560,
+                  740
+                ]
+              ],
+              "foundLine": "A grey tube on the bottom shelf. It has no star.",
+              "picture": {
+                "file": "assets/seasons/season_06_tokyo/cases/case_04/find_grey_tube.webp",
+                "pixels": {
+                  "width": 915,
+                  "height": 163
+                }
+              },
+              "at": [
+                380,
+                705
+              ],
+              "width": 330
+            },
+            {
+              "id": "umbrella",
+              "name": "The black umbrella",
+              "title": "BLACK UMBRELLA",
+              "reportLine": "A black umbrella is next to the window.",
+              "spot": "Next to the window",
+              "areas": [
+                [
+                  1070,
+                  250,
+                  1200,
+                  640
+                ]
+              ],
+              "foundLine": "A long black umbrella next to the window.",
+              "picture": {
+                "file": "assets/seasons/season_06_tokyo/cases/case_04/find_umbrella.webp",
+                "pixels": {
+                  "width": 160,
+                  "height": 942
+                }
+              },
+              "at": [
+                1135,
+                450
+              ],
+              "width": 60
+            },
+            {
+              "id": "star_tube",
+              "name": "The black tube",
+              "title": "BLACK TUBE",
+              "reportLine": "A black tube is behind the teddy bear.",
+              "spot": "Behind the teddy bear",
+              "areas": [
+                [
+                  750,
+                  430,
+                  960,
+                  530
+                ]
+              ],
+              "foundLine": "A black tube behind the teddy bear. A gold star is on its cap!",
+              "picture": {
+                "file": "assets/seasons/season_06_tokyo/cases/case_04/find_star_tube.webp",
+                "pixels": {
+                  "width": 886,
+                  "height": 296
+                }
+              },
+              "at": [
+                855,
+                490
+              ],
+              "width": 200
+            }
+          ],
+          "spots": [
+            {
+              "label": "The teddy bear",
+              "areas": [
+                [
+                  600,
+                  365,
+                  745,
+                  525
+                ]
+              ],
+              "line": "A big teddy bear. The list says BEHIND it."
+            },
+            {
+              "label": "The window",
+              "areas": [
+                [
+                  1215,
+                  100,
+                  1536,
+                  550
+                ]
+              ],
+              "line": "A window onto the trains. The list says NEXT TO it."
+            },
+            {
+              "label": "The top shelf",
+              "areas": [
+                [
+                  130,
+                  110,
+                  1000,
+                  300
+                ]
+              ],
+              "line": "Hats and bags on the top shelf. Nothing long here."
+            },
+            {
+              "label": "Boxes of gloves",
+              "areas": [
+                [
+                  120,
+                  370,
+                  560,
+                  525
+                ]
+              ],
+              "line": "Boxes of lost gloves. No tubes here."
+            },
+            {
+              "label": "The clerk's desk",
+              "areas": [
+                [
+                  965,
+                  645,
+                  1536,
+                  960
+                ]
+              ],
+              "line": "The clerk's desk. Only papers here."
+            }
+          ],
+          "opening": [
+            40,
+            60,
+            1496,
+            990
+          ],
+          "startLabel": "SEARCH THE SHELVES"
+        },
+        "discovery": {
+          "type": "evidenceFound",
+          "title": "THE STAR TUBE",
+          "detail": "It came out of a locker at 10:05 AM today. Is the scroll inside?",
+          "showEvidence": true
+        }
+      }
+    },
+    {
+      "missionId": "s6_ep04_m3",
+      "slot": "m3",
+      "placeId": "s6_tokyo.lost_and_found",
+      "puzzle": {
+        "paletteId": "spot_difference",
+        "surface": "mission",
+        "engineTable": "compares",
+        "missionType": "spotDifferences",
+        "answerSpec": {
+          "answer": "strip,slot,cover,cord",
+          "options": [
+            {
+              "id": "strip",
+              "label": "The blue strip is gone."
+            },
+            {
+              "id": "slot",
+              "label": "The slot in the roller is empty."
+            },
+            {
+              "id": "cover",
+              "label": "A rain cover is on the tube."
+            },
+            {
+              "id": "cord",
+              "label": "The red cord is untied."
+            }
+          ]
+        },
+        "assetNeeds": [
+          "s6_tokyo.asset.c04_scroll_photo",
+          "s6_tokyo.asset.c04_scroll_today"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "Played as spot the difference (Paris Case 02 M1's SpotDifferences / CompareScene, table compares), planned as CASE_CONTRACT.md says: the generator does not make it yet; the lead adds that before the pictures are made.",
+          "Four real changes: the blue strip (its tab above the roller) is gone; the slot down the roller is empty, clean wood, no tear; the tube now wears the clear rain cover from Nabe-ya; the red cord is untied (the staff opened the tube). The first two are the clue; the rain cover and the cord are harmless.",
+          "The four areas were read off the two made pictures (the same view, 1536x1024) on 2026-11-27."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s6_ep04_c2",
+          "use": "textMention",
+          "note": "The found star tube holds the scroll."
+        },
+        {
+          "ref": "s6_ep01_e3",
+          "use": "textMention",
+          "note": "The scroll card: step 7 is on a blue strip in the roller."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s6_ep04_c3",
+        "evidence": "s6_ep04_e3"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "comprehension",
+        "objective": "할머니의 옛 사진과 오늘의 두루마리를 비교해 달라진 곳을 모두 찾고, gone, empty, untied로 무엇이 바뀌었는지 이해한다.",
+        "skill": "vocabulary",
+        "expressions": [
+          "The blue strip is gone.",
+          "The slot is empty and clean.",
+          "There is no tear."
+        ]
+      },
+      "play": {
+        "title": "Six Steps, Not Seven",
+        "location": "THE LOST AND FOUND",
+        "story": [
+          "The clerk lays the scroll on the counter.",
+          "Grandma Chiyo takes out an old photo.",
+          "\"This is my scroll, open, many years ago.\""
+        ],
+        "letterIntro": "Grandma Chiyo says:",
+        "letter": "Look at my photo. Then look at the scroll today.\nFind every change. Tap each one.",
+        "question": "What is different on the scroll today?",
+        "hints": [
+          "Look at the wooden roller on the right first.",
+          "Now look at the tube and the cord. There are four changes."
+        ],
+        "successMessage": "You found every change!",
+        "transition": [
+          "Step 7 is gone. But nobody tore it out.",
+          "Grandma Chiyo puts the scroll back in its tube.",
+          "\"Now we take it home,\" she says. The clerk opens her record book."
+        ],
+        "mapX": 0.58,
+        "mapY": 0.52,
+        "clue": {
+          "title": "The Seventh Step Was Taken Out Neatly",
+          "value": "SLOT EMPTY · NO TEAR · BEFORE THE THEFT",
+          "note": "The blue strip of step 7 was slid out with care, before the theft. The team will tell nobody.",
+          "symbol": "seal"
+        },
+        "evidence": {
+          "name": "Grandma's Old Photo",
+          "icon": "frame",
+          "description": "Grandma Chiyo's old photo of the open scroll, with the blue strip in the roller.",
+          "inscription": "Seven steps. The blue strip is in the roller."
+        },
+        "compare": {
+          "before": {
+            "file": "assets/seasons/season_06_tokyo/cases/case_04/scroll_photo.webp",
+            "measuredOn": "sha256:984bde83726e168aeb54256f7b7b9e6394f50f2c93c7d85f9cbd22bd6ede7d1a"
+          },
+          "after": {
+            "file": "assets/seasons/season_06_tokyo/cases/case_04/scroll_today.webp",
+            "measuredOn": "sha256:0a0954f4019a567461f5b83d303f1c5be6042694f7a98b859ff0a13ec7d3e073"
+          },
+          "pixels": {
+            "width": 1536,
+            "height": 1024
+          },
+          "beforeLabel": "GRANDMA'S PHOTO",
+          "afterLabel": "TODAY",
+          "task": "Find every change on the scroll today. Tap each one.",
+          "missLine": "That is the same in the photo. Look again.",
+          "changes": [
+            {
+              "optionId": "strip",
+              "area": [
+                1150,
+                165,
+                1280,
+                300
+              ],
+              "found": "The blue strip is gone! Step 7 is not here.",
+              "checklist": "The blue strip: gone"
+            },
+            {
+              "optionId": "slot",
+              "area": [
+                1160,
+                320,
+                1280,
+                815
+              ],
+              "found": "The slot is empty and clean. No tear, no cut.",
+              "checklist": "The slot: empty and clean"
+            },
+            {
+              "optionId": "cover",
+              "area": [
+                105,
+                755,
+                790,
+                980
+              ],
+              "found": "A clear rain cover, like the one from Nabe-ya.",
+              "checklist": "The tube: a rain cover"
+            },
+            {
+              "optionId": "cord",
+              "area": [
+                270,
+                375,
+                370,
+                670
+              ],
+              "found": "The red cord is untied. The staff opened it.",
+              "checklist": "The red cord: untied"
+            }
+          ]
+        },
+        "talk": {
+          "speaker": "chiyo_hoshi",
+          "portrait": "assets/seasons/season_06_tokyo/characters/chiyo_base.webp",
+          "goal": "Think about the missing step.",
+          "after": {
+            "lines": [
+              {
+                "by": "speaker",
+                "text": "Step seven is gone!"
+              },
+              {
+                "by": "detective",
+                "text": "But look. No tear, no cut."
+              },
+              {
+                "by": "speaker",
+                "text": "Someone slid it out with care."
+              },
+              {
+                "by": "detective",
+                "text": "The thief came at night, in a hurry."
+              },
+              {
+                "by": "speaker",
+                "text": "A thief in a hurry tears paper."
+              },
+              {
+                "by": "detective",
+                "text": "And why leave the scroll in a locker?"
+              },
+              {
+                "by": "speaker",
+                "text": "Because step seven was gone before he came!"
+              },
+              {
+                "by": "speaker",
+                "text": "We tell nobody. Not one person."
+              },
+              {
+                "by": "detective",
+                "text": "Not one person. I promise."
+              }
+            ]
+          }
+        },
+        "discovery": {
+          "type": "deduction",
+          "title": "GONE BEFORE THE THEFT",
+          "detail": "The strip came out with care, before Friday night. Nobody must know it is missing."
+        }
+      }
+    }
+  ],
+  "final": {
+    "missionId": "s6_ep04_final",
+    "slot": "final",
+    "placeId": "s6_tokyo.lost_and_found",
+    "puzzle": {
+      "paletteId": "combo_dial_lock",
+      "surface": "finalMission",
+      "engineTable": null,
+      "missionType": "finalCode",
+      "answerSpec": {
+        "answer": "0815",
+        "codeLength": 4,
+        "dialSymbols": [
+          "key",
+          "train",
+          "clock",
+          "ticket"
+        ]
+      },
+      "assetNeeds": [],
+      "status": "ready",
+      "notes": [
+        "The claim box opens with the locker number the tube came from. Two lines of the record say 'a black tube': the Locker Rule Card (Case 03, 3 days) shows the Monday one cannot be here yet, so the tube found behind the teddy bear came from locker 0815 (locked Saturday 9:58 AM). The grey tube and the umbrella are the other finds of M2."
+      ]
+    },
+    "clueInputs": [
+      {
+        "ref": "s6_ep03_e4",
+        "use": "answerDerivation",
+        "note": "Things stay 3 days: the tube locked on Monday is still in its locker."
+      },
+      {
+        "ref": "s6_ep04_c2",
+        "use": "answerDerivation",
+        "note": "Hoshi-ya's tube is black; the grey tube and the umbrella are not it."
+      }
+    ],
+    "clueOutputs": {
+      "evidence": "s6_ep04_e4"
+    },
+    "learning": {
+      "dependency": "essential",
+      "level": "application",
+      "objective": "보관함 기록의 요일과 '3일' 규칙을 비교해, 오늘 분실물 센터에 온 검은 통의 보관함 번호를 맞춘다.",
+      "skill": "sentenceMeaning",
+      "expressions": [
+        "Locked Saturday, 9:58 AM.",
+        "Things can stay here for 3 days."
+      ]
+    },
+    "play": {
+      "title": "The Claim Box",
+      "location": "THE LOST AND FOUND",
+      "story": [
+        "The star tube is here. But step 7 is not.",
+        "Grandma Chiyo wants to take the tube home.",
+        "\"First, the claim box needs its locker number,\" says the clerk."
+      ],
+      "letterIntro": "The clerk's record book says:",
+      "letter": "LOCKER RECORD — NORTH SIDE\nLocker 0402: a grey tube. Locked Saturday, 7:30 AM.\nLocker 0815: a black tube. Locked Saturday, 9:58 AM.\nLocker 0921: a black tube. Locked Monday, 4:10 PM.\nLocker 1130: a black umbrella. Locked Saturday, 11:45 AM.",
+      "question": "Which locker did the star tube come from? Turn the dials.",
+      "hints": [
+        "Two lines say a black tube. Read their days.",
+        "Open the Locker Rule Card. Things stay 3 days. Which tube is here today?"
+      ],
+      "successMessage": "The claim box opens!",
+      "transition": [
+        "Locker 0815. Locked on Saturday at 9:58 AM.",
+        "Opened today at 10:05 AM, after 3 days.",
+        "Then Grandma Chiyo's phone rings."
+      ],
+      "feedback": {
+        "1130": "Locker 1130 had an umbrella, not a tube.",
+        "0921": "Locker 0921 was locked on Monday. Is 3 days over yet?",
+        "0402": "Locker 0402 had a grey tube. Hoshi-ya's tube is black."
+      },
+      "orderFeedback": "The right numbers, but not in this order. Read the locker number again.",
+      "mapX": 0.58,
+      "mapY": 0.52,
+      "evidence": {
+        "name": "The Locker Record",
+        "icon": "key",
+        "description": "The station's record for the locker of the star tube.",
+        "inscription": "Locker 0815: locked Saturday 9:58 AM. Opened Tuesday 10:05 AM."
+      },
+      "ending": [
+        {
+          "by": "narrator",
+          "text": "The claim box clicks open. Grandma Chiyo signs the form."
+        },
+        {
+          "by": "speaker",
+          "text": "My scroll is going home.",
+          "speaker": "chiyo_hoshi",
+          "portrait": "assets/seasons/season_06_tokyo/characters/chiyo_base.webp"
+        },
+        {
+          "by": "detective",
+          "text": "Locked on Saturday at 9:58 AM.",
+          "evidence": "s6_ep04_e4"
+        },
+        {
+          "by": "speaker",
+          "text": "So the man came here on Saturday morning!",
+          "speaker": "hana_sato",
+          "portrait": "assets/seasons/season_06_tokyo/characters/hana_base.webp"
+        },
+        {
+          "by": "narrator",
+          "text": "Grandma Chiyo's phone rings. She listens."
+        },
+        {
+          "by": "speaker",
+          "text": "That was Mr. Kaneda, the Ramen Cup sponsor.",
+          "speaker": "chiyo_hoshi",
+          "portrait": "assets/seasons/season_06_tokyo/characters/chiyo_base.webp"
+        },
+        {
+          "by": "speaker",
+          "text": "He heard the scroll was found. He wants to help.",
+          "speaker": "chiyo_hoshi",
+          "portrait": "assets/seasons/season_06_tokyo/characters/chiyo_base.webp"
+        },
+        {
+          "by": "speaker",
+          "text": "We go to his showroom in Ginza. Tomorrow at 10.",
+          "speaker": "chiyo_hoshi",
+          "portrait": "assets/seasons/season_06_tokyo/characters/chiyo_base.webp"
+        }
+      ]
+    }
+  },
+  "hook": "Who slid the seventh step out of the scroll, and where is it now?",
+  "learningGoal": {
+    "title": "Signs, places and days: next to, behind, after 3 days",
+    "titleKo": "표지판·위치·요일: next to, behind, after 3 days"
+  },
+  "play": {
+    "objectives": [
+      "Read the board by the lockers.",
+      "Find the star tube on the shelves.",
+      "Compare the scroll with Grandma's photo.",
+      "Open the claim box."
+    ],
+    "intro": [
+      "Tuesday, 10:30 AM. Tokyo Station is big and busy.",
+      "A locker is a small cupboard with a key.",
+      "Things stay in a locker for 3 days.",
+      "After that, staff take them to the Lost and Found.",
+      "Grandma Chiyo holds her bag tight. \"Is my scroll here?\""
+    ],
+    "caseSummary": "The board by the lockers led to the door under the big clock. Behind the teddy bear was Hoshi-ya's star tube. It came from locker 0815. Someone locked it on Saturday at 9:58 AM. But the blue strip of step 7 was gone. The slot was clean. There was no tear. Someone slid the strip out with care, before the theft. The team will tell nobody. Then Mr. Kaneda phoned. He wants to help.",
+    "place": "TOKYO STATION",
+    "keyWords": [
+      "locker",
+      "behind",
+      "next to",
+      "gone",
+      "record"
+    ],
+    "glossary": {
+      "locker": "물품 보관함",
+      "clerk": "직원",
+      "dome": "둥근 지붕",
+      "scroll": "두루마리",
+      "roller": "두루마리를 감는 나무 막대",
+      "slot": "가늘고 긴 홈",
+      "strip": "가늘고 긴 종이 조각",
+      "tear": "찢어진 곳",
+      "cord": "끈",
+      "untied": "풀린",
+      "claim": "(맡긴 물건을) 찾아가기",
+      "record": "기록",
+      "sponsor": "후원자"
+    }
+  },
+  "notes": [
+    "Season 6 Case 04, written to planning/CASE_CONTRACT.md and LEVELS_AND_FLOW.md: opens Tuesday 10:30 AM in the domed hall (03 → 04) and ends about noon at the Lost and Found with Mr. Kaneda's call: 'Come to my showroom in Ginza tomorrow at 10' (04 → 05).",
+    "Act 1's turning point: the scroll is found, but step 7's blue strip was slid out neatly before the theft (s6_ep04_c3); the team agrees to tell nobody, the fact Kaneda gives himself away with in Case 11.",
+    "Kaneda is only a friendly voice on the phone here. Hana's 'the man came here on Saturday morning' is paid off in Case 10 (transit card: Tokyo 9:52, six minutes before 9:58).",
+    "The Lost and Found clerk is a non-character: she speaks only in story lines and her list, never as a talk speaker, so no portrait is planned for her."
+  ]
+}

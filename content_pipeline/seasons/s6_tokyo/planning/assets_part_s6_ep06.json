@@ -1,0 +1,50 @@
+[
+  {
+    "assetId": "s6_tokyo.asset.c06_ono_wall",
+    "type": "scene",
+    "use": "puzzle",
+    "subject": "s6_tokyo.c06_ono_wall",
+    "caseIds": [
+      "s6_ep06"
+    ],
+    "description": "Case 06 M1's lens picture: the wall behind the counter of Ono's bar, with a Ramen Cup photo, a black frame holding a small card and its little label, a red-framed bowl photo and a wooden menu board.",
+    "prompt": "The wall behind the counter of a tiny old ramen bar in Omoide Yokocho, Shinjuku, Tokyo, seen straight on in warm evening light with a little steam. The dark wooden wall fills the upper two thirds of the picture. On the left, from a sixth to a half of the height, a framed photo of a ramen contest: a small old woman with white hair holding up a gold cup, and beside her a short bald man with bushy grey eyebrows, frowning. A little left of the centre, higher up, a small plain black frame holding one small white card, and right under it a tiny brass label plate, blank. Right of the centre, a red frame holding a photo of a steaming bowl of ramen. At the far right, a tall narrow wooden menu board hanging on the wall, blank. Below, across the bottom third, the wooden counter edge and the top of a huge steaming pot. Nobody there. No writing, letters or numbers anywhere: the card, the label and the menu are blank.",
+    "stylePreset": "tokyo_scene",
+    "width": 1536,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_06_tokyo/cases/case_06/ono_wall.webp",
+    "references": [
+      "s6_tokyo.asset.ono_ramen",
+      "s6_tokyo.asset.char_chiyo_base",
+      "s6_tokyo.asset.char_goro_base"
+    ],
+    "status": "planned",
+    "notes": [
+      "UNMEASURED: the contest photo [150,180,420,480], the black frame [560,220,720,400], its label [570,420,710,480], the bowl photo [880,180,1120,430] and the menu [1200,150,1450,600] are where the prompt puts them; measure on the made picture. The label must be at least 60 px tall: enlarge its area when measuring if it is drawn smaller."
+    ]
+  },
+  {
+    "assetId": "s6_tokyo.asset.c06_bath_owner",
+    "type": "character",
+    "use": "puzzle",
+    "subject": "s6_tokyo.matsu",
+    "pose": "base",
+    "caseIds": [
+      "s6_ep06"
+    ],
+    "description": "Mrs. Matsu, the old owner of the Matsu-yu public bath in Shinjuku: a witness of Case 06 M2 (not a season character).",
+    "prompt": "Mrs. Matsu, a kind old Japanese woman in her seventies, small and round, grey hair in a short neat cut, round glasses, a plain blue apron over a grey kimono-style top, a small towel over one shoulder, sitting behind the raised wooden front desk of an old public bath with a little brass bell beside her, a warm, sure smile.",
+    "stylePreset": "character",
+    "width": 1024,
+    "height": 1536,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_06_tokyo/characters/bath_owner.webp",
+    "references": [],
+    "status": "planned",
+    "notes": [
+      "A witness portrait for the Case 06 talk (DialogueScene).",
+      "A person of one case: type character, subject s6_tokyo.<name>, drawn in the character style."
+    ]
+  }
+]

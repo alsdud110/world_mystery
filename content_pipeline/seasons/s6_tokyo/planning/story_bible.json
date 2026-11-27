@@ -1,0 +1,954 @@
+{
+  "schemaVersion": 1,
+  "seasonId": "s6_tokyo",
+  "city": "Tokyo",
+  "title": "The Secret Recipe of Tokyo",
+  "tagline": "FOLLOW THE TASTE",
+  "logline": "A week before the Tokyo Ramen Cup, the hundred-year-old broth recipe of a tiny Asakusa ramen shop vanishes. When the scroll turns up in a station locker, its last and secret step is gone. Who took the scroll, who took the last step, and why?",
+  "coreMystery": {
+    "question": "Who took Hoshi-ya's recipe scroll, where is its secret seventh step, and why?",
+    "truth": "Noodle-company boss Kenji Kaneda, the Ramen Cup's smiling sponsor, wanted Hoshi-ya's 1925 broth for his new cup noodle, Old Tokyo, which tastes flat. Grandma Chiyo Hoshi had said no to his money. On Thursday at 6:30 PM, in the alley behind the shop, he said on the phone: 'Get the scroll on Friday night. Our new cup noodle needs its secret.' Taiga Hoshi, taking out the rubbish, heard the voice but saw only a grey cap from behind. At 11 PM he slid the blue strip of the seventh step out of the scroll's wooden roller and hid it. On Friday at 8 PM Kaneda ate at the table by the back door, signed the guest book 'K.' and put tape over the door latch. At 11:10 PM, after closing, he came back in a grey cap and took the scroll in its black star tube. At home he found only six steps. On Saturday at 9:58 AM he put the scroll in coin locker 0815 at Tokyo Station, so it would be found and the search would end.",
+    "culprit": "Kenji Kaneda, president of Kaneda Noodles and sponsor of the Tokyo Ramen Cup.",
+    "motive": "His new cup noodle tastes flat and his company is losing money. He wanted the secret of Hoshi-ya's broth without paying for it or asking again.",
+    "method": "Tape on the back-door latch at dinner, a visit after closing, the scroll carried off in its tube, left in a station locker once he saw the last step was gone, and a water-bus 'alibi' that the timetable breaks.",
+    "revealCase": "s6_ep11",
+    "resolvedCase": "s6_ep12"
+  },
+  "themes": [
+    "Evidence over guesses: every suspect is cleared or caught by something written down or seen.",
+    "Sharing, not stealing: a recipe is a gift you give, not a thing you take.",
+    "Trust: Taiga keeps the last step safe alone, then learns to trust the team.",
+    "Old and new Tokyo side by side: a tiny ramen shop and a big noodle company, temples and screens."
+  ],
+  "startingSituation": "Saturday, 6 AM, at Hoshi-ya, a tiny ramen shop near Senso-ji in Asakusa. Fish seller Mika Sasaki brings the morning fish and finds Grandma Chiyo staring at an empty black lacquer box: the 1925 recipe scroll and its tube are gone. The Tokyo Ramen Cup is next Sunday, eight days away, and Hoshi-ya cannot cook its broth without the recipe.",
+  "ending": "At the Ramen Cup in Ueno Park, Taiga and Grandma Chiyo cook the broth with all seven steps, the seventh a handful of Mika's dried sardines cooked slowly. Kaneda says sorry. Grandma gives every child at the Cup a simple 'family recipe' card, and the five letters found in the last case spell SHARE.",
+  "characters": [
+    {
+      "charId": "hana_sato",
+      "name": "Hana Sato",
+      "role": "University student, food lover and the detective's partner in Tokyo",
+      "personality": "Cheerful, quick, always hungry; knows every train line and every noodle shop; says 'Let's go!' a lot.",
+      "purpose": "The player's companion: explains Tokyo and its food words, reads signs and timetables with the player, keeps the team moving.",
+      "appearance": "A Japanese university student, about twenty, a short black bob with a yellow hair clip, a navy windbreaker over a white T-shirt, a small red backpack with a folded train map and a pair of chopsticks in a case.",
+      "relationships": [
+        {
+          "charId": "chiyo_hoshi",
+          "relation": "A regular at Hoshi-ya since she was small; calls her Grandma Chiyo."
+        },
+        {
+          "charId": "taiga_hoshi",
+          "relation": "An old school friend; becomes the one he trusts."
+        }
+      ],
+      "cases": [
+        "s6_ep01",
+        "s6_ep02",
+        "s6_ep03",
+        "s6_ep04",
+        "s6_ep05",
+        "s6_ep06",
+        "s6_ep07",
+        "s6_ep08",
+        "s6_ep09",
+        "s6_ep10",
+        "s6_ep11",
+        "s6_ep12"
+      ]
+    },
+    {
+      "charId": "chiyo_hoshi",
+      "name": "Grandma Chiyo Hoshi",
+      "role": "Owner of Hoshi-ya, a hundred-year-old ramen shop in Asakusa",
+      "personality": "Sharp, funny, proud; never wastes a word or a noodle; kind under the grumble.",
+      "purpose": "Gives the case and the facts of the scroll: its seven steps, its tube, who ate in the shop.",
+      "appearance": "A small Japanese woman in her eighties, white hair in a tight bun, a dark blue cook's jacket with a white star sewn on the chest, a white headscarf, strong hands, bright eyes.",
+      "relationships": [
+        {
+          "charId": "taiga_hoshi",
+          "relation": "Her grandson and apprentice."
+        },
+        {
+          "charId": "kenji_kaneda",
+          "relation": "Said no to his money for the recipe last month."
+        }
+      ],
+      "cases": [
+        "s6_ep01",
+        "s6_ep04",
+        "s6_ep05",
+        "s6_ep07",
+        "s6_ep08",
+        "s6_ep11",
+        "s6_ep12"
+      ]
+    },
+    {
+      "charId": "taiga_hoshi",
+      "name": "Taiga Hoshi",
+      "role": "Grandma Chiyo's grandson and apprentice cook, secretly the one who hid the seventh step",
+      "personality": "Quiet, careful, brave; keeps promises; finds it hard to ask for help.",
+      "purpose": "The helper with a secret: he took the seventh step out on Thursday night to keep it safe, and heard the culprit's voice.",
+      "appearance": "A Japanese teenage boy, about seventeen, short spiky black hair under a white cook's headband, a dark blue apron with a white star badge, a small notebook in the apron pocket, a little flour on his sleeves.",
+      "relationships": [
+        {
+          "charId": "chiyo_hoshi",
+          "relation": "His grandmother and teacher."
+        },
+        {
+          "charId": "hana_sato",
+          "relation": "An old school friend he learns to trust."
+        }
+      ],
+      "cases": [
+        "s6_ep01",
+        "s6_ep07",
+        "s6_ep08",
+        "s6_ep11",
+        "s6_ep12"
+      ]
+    },
+    {
+      "charId": "ken_ishida",
+      "name": "Officer Ken Ishida",
+      "role": "Police officer at the little police box in Asakusa",
+      "personality": "Honest, polite, a little nervous; proud of his neat night log.",
+      "purpose": "Witness: saw a tall man in a grey cap carry a long black tube at 11:20 PM; later knows the cap again.",
+      "appearance": "A Japanese man in his forties, short hair, a navy police uniform and cap with a plain badge, white gloves, a small notebook in his hand.",
+      "relationships": [
+        {
+          "charId": "chiyo_hoshi",
+          "relation": "Eats at Hoshi-ya every Monday."
+        }
+      ],
+      "cases": [
+        "s6_ep02",
+        "s6_ep09",
+        "s6_ep10",
+        "s6_ep11"
+      ]
+    },
+    {
+      "charId": "kenji_kaneda",
+      "name": "Kenji Kaneda",
+      "role": "President of Kaneda Noodles and sponsor of the Ramen Cup, secretly the one who took the scroll",
+      "personality": "Smiling, generous in public, impatient; hates to lose; always 'helping'.",
+      "purpose": "The culprit: friendly to the detective, points at Mr. Ono, gives an alibi that the timetable breaks.",
+      "appearance": "A tall Japanese man in his forties, neat black hair, a smart grey suit with a small gold noodle-bowl pin, a big gold watch, a bright smile. (In Case 10 his grey cap hangs in his office.)",
+      "relationships": [
+        {
+          "charId": "chiyo_hoshi",
+          "relation": "Offered her money for the recipe; she said no."
+        },
+        {
+          "charId": "goro_ono",
+          "relation": "Knows Ono once wanted the recipe and uses it to point at him."
+        }
+      ],
+      "cases": [
+        "s6_ep05",
+        "s6_ep09",
+        "s6_ep10",
+        "s6_ep11",
+        "s6_ep12"
+      ]
+    },
+    {
+      "charId": "goro_ono",
+      "name": "Goro Ono",
+      "role": "Grumpy chef of a tiny ramen bar in Shinjuku, Grandma Chiyo's old rival",
+      "personality": "Gruff, proud, loves his own soup; fair; kinder than he looks.",
+      "purpose": "The red herring: he once wrote to buy the recipe, but evidence clears him in Case 06; later his own recipe strip becomes the decoy.",
+      "appearance": "A short Japanese man in his sixties, bald with bushy grey eyebrows, a white cook's jacket, a red towel round his neck, small wooden sandals, a grumpy frown.",
+      "relationships": [
+        {
+          "charId": "chiyo_hoshi",
+          "relation": "Her old rival; they argue about soup for fifty years."
+        },
+        {
+          "charId": "riku_aoki",
+          "relation": "Riku eats at his bar on Sundays."
+        }
+      ],
+      "cases": [
+        "s6_ep03",
+        "s6_ep05",
+        "s6_ep06",
+        "s6_ep11",
+        "s6_ep12"
+      ]
+    },
+    {
+      "charId": "riku_aoki",
+      "name": "Riku Aoki",
+      "role": "Rickshaw puller in Asakusa who sees everyone",
+      "personality": "Friendly, funny, strong; remembers faces and times.",
+      "purpose": "Witness: saw the man in the grey cap take a taxi from Kappabashi, and saw Kaneda run to the water-bus pier.",
+      "appearance": "A Japanese young man, about twenty-five, tanned, a black happi jacket, a white headband, black shorts and split-toe work boots, standing by a red rickshaw.",
+      "relationships": [
+        {
+          "charId": "goro_ono",
+          "relation": "Eats Ono's ramen on Sundays and teases him."
+        }
+      ],
+      "cases": [
+        "s6_ep03",
+        "s6_ep06",
+        "s6_ep09",
+        "s6_ep12"
+      ]
+    },
+    {
+      "charId": "mika_sasaki",
+      "name": "Mika Sasaki",
+      "role": "Fish seller at Tsukiji Outer Market who brings Hoshi-ya its fish",
+      "personality": "Loud, warm, up before the sun; knows every cook in Tokyo.",
+      "purpose": "Finds the empty box first (Case 01); her dried sardines are the secret seventh step (Case 12).",
+      "appearance": "A Japanese woman in her forties, short hair under a red headscarf, a black rubber apron over a striped shirt, tall white rubber boots, a big laugh.",
+      "relationships": [
+        {
+          "charId": "chiyo_hoshi",
+          "relation": "Brings her fish every morning for twenty years."
+        }
+      ],
+      "cases": [
+        "s6_ep01",
+        "s6_ep12"
+      ]
+    }
+  ],
+  "locations": [
+    {
+      "locId": "asakusa",
+      "name": "Asakusa",
+      "cityArea": "Around Senso-ji temple and its old streets",
+      "visual": "A red temple gate with a giant paper lantern, tiny wooden shops, a little police box, rickshaws.",
+      "storyRole": "Hoshi-ya, where the scroll vanishes (Case 01), and the police box with the night log (Case 02).",
+      "cases": [
+        "s6_ep01",
+        "s6_ep02",
+        "s6_ep08"
+      ],
+      "placeIds": [
+        "s6_tokyo.hoshiya_shop",
+        "s6_tokyo.back_alley",
+        "s6_tokyo.police_box"
+      ]
+    },
+    {
+      "locId": "kappabashi",
+      "name": "Kappabashi Kitchen Street",
+      "cityArea": "Between Asakusa and Ueno",
+      "visual": "A long street of kitchen-tool shops: knives, pots, paper lanterns and plastic food samples in windows.",
+      "storyRole": "Where the man in the grey cap bought a rain cover at midnight and asked about lockers (Case 03).",
+      "cases": [
+        "s6_ep03"
+      ],
+      "placeIds": [
+        "s6_tokyo.kappabashi_street"
+      ]
+    },
+    {
+      "locId": "tokyo_station",
+      "name": "Tokyo Station",
+      "cityArea": "Marunouchi, central Tokyo",
+      "visual": "A red-brick station with a domed hall, long corridors, coin lockers, a Lost and Found office.",
+      "storyRole": "Where the scroll is found in the Lost and Found without its seventh step (Case 04).",
+      "cases": [
+        "s6_ep04"
+      ],
+      "placeIds": [
+        "s6_tokyo.station_dome",
+        "s6_tokyo.lost_and_found"
+      ]
+    },
+    {
+      "locId": "ginza",
+      "name": "Ginza",
+      "cityArea": "Central Tokyo's smart shopping streets",
+      "visual": "Glass shop fronts, a shiny noodle showroom, a tidy office upstairs.",
+      "storyRole": "Kaneda Noodles: Old Tokyo cup noodle shown (Case 05) and the proof found (Case 10).",
+      "cases": [
+        "s6_ep05",
+        "s6_ep10"
+      ],
+      "placeIds": [
+        "s6_tokyo.noodle_showroom",
+        "s6_tokyo.kaneda_office"
+      ]
+    },
+    {
+      "locId": "shinjuku",
+      "name": "Shinjuku Omoide Yokocho",
+      "cityArea": "A tiny old alley of eating bars beside Shinjuku Station",
+      "visual": "Narrow lanes of tiny bars with red lanterns, steam, and an old public bath nearby.",
+      "storyRole": "Mr. Ono's ramen bar and his Friday-night alibi at the bath (Case 06).",
+      "cases": [
+        "s6_ep06"
+      ],
+      "placeIds": [
+        "s6_tokyo.ono_ramen",
+        "s6_tokyo.public_bath"
+      ]
+    },
+    {
+      "locId": "shibuya",
+      "name": "Shibuya Crossing",
+      "cityArea": "Shibuya, south-west Tokyo",
+      "visual": "The famous scramble crossing, giant screens, the dog statue by the station, a green public phone.",
+      "storyRole": "Where the mystery caller phones Hoshi-ya (Case 07).",
+      "cases": [
+        "s6_ep07"
+      ],
+      "placeIds": [
+        "s6_tokyo.shibuya_crossing"
+      ]
+    },
+    {
+      "locId": "meiji_shrine",
+      "name": "Meiji Shrine",
+      "cityArea": "A forest shrine beside Harajuku",
+      "visual": "Tall trees, a huge wooden gate, a rack of small wooden wish plaques.",
+      "storyRole": "Taiga's wish plaque and his secret told (Case 08).",
+      "cases": [
+        "s6_ep08"
+      ],
+      "placeIds": [
+        "s6_tokyo.meiji_shrine"
+      ]
+    },
+    {
+      "locId": "sumida_river",
+      "name": "Sumida River",
+      "cityArea": "The river past Asakusa",
+      "visual": "A water-bus pier, a timetable board, river boats, bridges and the Skytree beyond.",
+      "storyRole": "Kaneda's water-bus 'alibi' breaks (Case 09).",
+      "cases": [
+        "s6_ep09"
+      ],
+      "placeIds": [
+        "s6_tokyo.sumida_pier"
+      ]
+    },
+    {
+      "locId": "tokyo_skytree",
+      "name": "Tokyo Skytree",
+      "cityArea": "Oshiage, east of the Sumida River",
+      "visual": "A tall white tower, a glass observation deck high above the city.",
+      "storyRole": "Kaneda's meeting with Taiga becomes the trap that catches him (Case 11).",
+      "cases": [
+        "s6_ep11"
+      ],
+      "placeIds": [
+        "s6_tokyo.skytree_deck"
+      ]
+    },
+    {
+      "locId": "tsukiji_market",
+      "name": "Tsukiji Outer Market",
+      "cityArea": "Near Ginza, by the old fish market",
+      "visual": "Narrow lanes of food stalls, dried fish in baskets, early-morning steam.",
+      "storyRole": "Mika's stall and the seventh step's dried sardines (Case 12).",
+      "cases": [
+        "s6_ep12"
+      ],
+      "placeIds": [
+        "s6_tokyo.tsukiji_stalls"
+      ]
+    },
+    {
+      "locId": "ueno_park",
+      "name": "Ueno Park",
+      "cityArea": "A big park in north-east Tokyo",
+      "visual": "Cherry trees, food tents, a cooking stage with big pots.",
+      "storyRole": "The Tokyo Ramen Cup, where Hoshi-ya cooks with all seven steps (Case 12).",
+      "cases": [
+        "s6_ep12"
+      ],
+      "placeIds": [
+        "s6_tokyo.ramen_cup"
+      ]
+    }
+  ],
+  "acts": [
+    {
+      "actId": "act1",
+      "title": "THE EMPTY BOX",
+      "summary": "The recipe scroll vanishes from Hoshi-ya at night; the trail of a man in a grey cap leads through Kappabashi to a locker at Tokyo Station.",
+      "caseIds": [
+        "s6_ep01",
+        "s6_ep02",
+        "s6_ep03",
+        "s6_ep04"
+      ],
+      "turningPoint": "Case 04: the scroll is found in the Lost and Found, but its seventh step was slid out of the roller neatly, before the theft. The team keeps this a secret."
+    },
+    {
+      "actId": "act2",
+      "title": "THE SEVENTH STEP",
+      "summary": "Who has the seventh step? The sponsor points at grumpy Mr. Ono, but the evidence clears him; a phone call from Shibuya leads to Taiga.",
+      "caseIds": [
+        "s6_ep05",
+        "s6_ep06",
+        "s6_ep07",
+        "s6_ep08"
+      ],
+      "turningPoint": "Case 08: Taiga hid the seventh step to keep it safe, and the voice he heard spoke of a new cup noodle."
+    },
+    {
+      "actId": "act3",
+      "title": "THE VOICE IN THE ALLEY",
+      "summary": "The new cup noodle belongs to the sponsor: his alibi breaks, his office holds the proof, and a meeting on the Skytree ends the chase.",
+      "caseIds": [
+        "s6_ep09",
+        "s6_ep10",
+        "s6_ep11",
+        "s6_ep12"
+      ],
+      "turningPoint": "Case 11: Kaneda asks for 'the missing seventh step', which only the team and the thief knew was missing."
+    }
+  ],
+  "cases": [
+    {
+      "caseId": "s6_ep01",
+      "title": "The Empty Lacquer Box",
+      "question": "When and how was the scroll taken?",
+      "solution": "After closing at 10 PM: tape on the back-door latch kept it from locking; a big floury footprint (size 28) is by the box; the guest book shows 'K.' at the table by the back door at 8 PM. The scroll left in its black tube with a gold star.",
+      "fromPrevious": "The season opens.",
+      "toNext": "The police box: did anyone see a man with a long tube at night?"
+    },
+    {
+      "caseId": "s6_ep02",
+      "title": "The Night Log",
+      "question": "Where did the man with the tube go?",
+      "solution": "Officer Ishida's night log: at 11:20 PM a tall man in a grey cap carried a long black tube towards Kappabashi; in the back alley, wet footprints and a dropped price sticker from a Kappabashi shop point the same way.",
+      "fromPrevious": "A tall man with a size-28 shoe and the star tube.",
+      "toNext": "Kappabashi Kitchen Street."
+    },
+    {
+      "caseId": "s6_ep03",
+      "title": "Midnight on Kitchen Street",
+      "question": "What did the man do at Kappabashi, and where did the scroll go?",
+      "solution": "At 11:42 PM he bought a rain cover for a long tube, paid cash, and asked where to keep something safe for a few days: 'Coin lockers at Tokyo Station.' Lockers keep things three days, then send them to the Lost and Found. Riku saw him take a taxi 'to Ginza'. Grumpy Mr. Ono is there too, buying knives.",
+      "fromPrevious": "The night log points to Kappabashi.",
+      "toNext": "Tokyo Station's Lost and Found on Tuesday."
+    },
+    {
+      "caseId": "s6_ep04",
+      "title": "The Lost and Found",
+      "question": "Is the scroll at Tokyo Station, and is it whole?",
+      "solution": "The star tube is in the Lost and Found (locker 0815, locked Saturday 9:58 AM), but the scroll has only six steps: the blue strip of step seven was slid out of the roller's slot neatly, before the theft. The team decides to tell nobody it is missing.",
+      "fromPrevious": "Three days in a locker, then the Lost and Found.",
+      "toNext": "Who has the seventh step? The sponsor wants to help."
+    },
+    {
+      "caseId": "s6_ep05",
+      "title": "The Cup Noodle Showroom",
+      "question": "What does step seven do, and who wanted the recipe?",
+      "solution": "Grandma Chiyo says the seventh step gives the broth its deep taste. Kaneda's new Old Tokyo cup noodle tastes flat. Kaneda shows an old letter: Mr. Ono once offered to buy the recipe.",
+      "fromPrevious": "The seventh step is missing.",
+      "toNext": "Mr. Ono's ramen bar in Shinjuku."
+    },
+    {
+      "caseId": "s6_ep06",
+      "title": "Steam in Shinjuku",
+      "question": "Is Mr. Ono the man in the grey cap?",
+      "solution": "No: on Friday from 10:35 PM to midnight he was at the public bath (ticket and bath owner agree); his sandals are size 24, not 28; he is short. Cleared, he says: 'Ask the boy. Taiga knows the seventh step.'",
+      "fromPrevious": "Ono's old letter.",
+      "toNext": "A strange phone call reaches Hoshi-ya."
+    },
+    {
+      "caseId": "s6_ep07",
+      "title": "A Call from Shibuya",
+      "question": "Who phoned to say the seventh step is safe?",
+      "solution": "The call came from the green phone by the dog statue at 5:15 PM; flour lies by it; a witness saw a boy in a white headband and a blue apron with a white star badge: Hoshi-ya's apron.",
+      "fromPrevious": "Ono's tip: the boy.",
+      "toNext": "Taiga goes to Meiji Shrine early every Thursday."
+    },
+    {
+      "caseId": "s6_ep08",
+      "title": "Wishes at Meiji Shrine",
+      "question": "Did Taiga take the seventh step, and why?",
+      "solution": "Yes: on Thursday at 11 PM he slid it out of the roller after hearing a man in the alley say 'Get the scroll on Friday night. Our new cup noodle needs its secret.' It is safe in his apron notebook. The final's letters spell TRUST.",
+      "fromPrevious": "The white star badge.",
+      "toNext": "The new cup noodle belongs to Kaneda."
+    },
+    {
+      "caseId": "s6_ep09",
+      "title": "The Water Bus Alibi",
+      "question": "Was Kaneda on the water bus at 6:30 PM on Thursday?",
+      "solution": "No: his ticket is for the 7:20 PM boat, the boat before it left at 6:00 PM, and Riku saw him run to the pier from Hoshi-ya's alley at 7:15.",
+      "fromPrevious": "The voice spoke of a new cup noodle.",
+      "toNext": "His office in Ginza."
+    },
+    {
+      "caseId": "s6_ep10",
+      "title": "The Office in Ginza",
+      "question": "Can the evidence prove Kaneda was the man in the grey cap?",
+      "solution": "His office holds the grey cap, the Kappabashi receipt for a rain cover (11:42 PM), an Old Tokyo plan with 'Step 7: ???', and a transit card record: Ginza 9:40, Tokyo 9:52 on Saturday, six minutes before locker 0815 was locked. Officer Ishida knows the cap.",
+      "fromPrevious": "The broken alibi.",
+      "toNext": "Kaneda asks Taiga to meet him on the Skytree."
+    },
+    {
+      "caseId": "s6_ep11",
+      "title": "High Above Tokyo",
+      "question": "How do we catch him?",
+      "solution": "Kaneda's message asks Taiga to bring 'the missing seventh step'. Only the team and the thief knew it was missing. Taiga brings Mr. Ono's own recipe strip as a decoy; Kaneda reads it and says 'This is not Hoshi-ya's seventh step.' With the evidence, he admits everything.",
+      "fromPrevious": "The proof from his office.",
+      "toNext": "The Ramen Cup on Sunday."
+    },
+    {
+      "caseId": "s6_ep12",
+      "title": "The Ramen Cup",
+      "question": "Can Hoshi-ya cook its broth in time for the Cup?",
+      "solution": "At dawn Mika sells the dried sardines of step seven; Taiga and Grandma Chiyo cook all seven steps in the right order; the five letters found spell SHARE.",
+      "fromPrevious": "Kaneda caught; the seventh step returned.",
+      "toNext": "The season ends."
+    }
+  ],
+  "mysteryQuestions": [
+    {
+      "question": "When and how was the scroll taken?",
+      "raisedIn": "s6_ep01",
+      "answeredIn": "s6_ep01",
+      "answer": "After closing, through the back door whose latch was taped at dinner."
+    },
+    {
+      "question": "Who was the man in the grey cap?",
+      "raisedIn": "s6_ep02",
+      "answeredIn": "s6_ep10",
+      "answer": "Kenji Kaneda."
+    },
+    {
+      "question": "Who signed the guest book 'K.'?",
+      "raisedIn": "s6_ep01",
+      "answeredIn": "s6_ep10",
+      "answer": "Kaneda, who ate by the back door on Friday at 8 PM."
+    },
+    {
+      "question": "Where did the scroll go?",
+      "raisedIn": "s6_ep03",
+      "answeredIn": "s6_ep04",
+      "answer": "To locker 0815 at Tokyo Station, then the Lost and Found."
+    },
+    {
+      "question": "Who took the seventh step out of the scroll?",
+      "raisedIn": "s6_ep04",
+      "answeredIn": "s6_ep08",
+      "answer": "Taiga, to keep it safe."
+    },
+    {
+      "question": "Is Mr. Ono the thief?",
+      "raisedIn": "s6_ep05",
+      "answeredIn": "s6_ep06",
+      "answer": "No. He was at the public bath, and his feet are too small."
+    },
+    {
+      "question": "Who phoned Hoshi-ya from Shibuya?",
+      "raisedIn": "s6_ep07",
+      "answeredIn": "s6_ep08",
+      "answer": "Taiga."
+    },
+    {
+      "question": "Whose voice did Taiga hear in the alley?",
+      "raisedIn": "s6_ep08",
+      "answeredIn": "s6_ep11",
+      "answer": "Kaneda's: the new cup noodle is his, and he admits it."
+    },
+    {
+      "question": "Why did the thief leave the scroll in a locker?",
+      "raisedIn": "s6_ep04",
+      "answeredIn": "s6_ep11",
+      "answer": "Without its seventh step it was no use to him, and a found scroll would stop the search."
+    },
+    {
+      "question": "What is the seventh step?",
+      "raisedIn": "s6_ep04",
+      "answeredIn": "s6_ep12",
+      "answer": "A handful of dried sardines from Mika's stall, cooked slowly."
+    },
+    {
+      "question": "Will Hoshi-ya cook at the Ramen Cup?",
+      "raisedIn": "s6_ep01",
+      "answeredIn": "s6_ep12",
+      "answer": "Yes, with all seven steps."
+    }
+  ],
+  "clueThreads": [
+    {
+      "from": "s6_ep01_c1",
+      "to": [
+        "s6_ep02_m1",
+        "s6_ep06_m3"
+      ],
+      "meaning": "The size-28 floury footprint: a tall man with big feet."
+    },
+    {
+      "from": "s6_ep01_c2",
+      "to": [
+        "s6_ep02_final",
+        "s6_ep10_m1"
+      ],
+      "meaning": "Tape on the back-door latch, put there at dinner."
+    },
+    {
+      "from": "s6_ep01_e3",
+      "to": [
+        "s6_ep04_m2",
+        "s6_ep11_m2"
+      ],
+      "meaning": "Grandma's scroll card: a black tube with a gold star, seven steps, step seven on a blue strip in the roller."
+    },
+    {
+      "from": "s6_ep01_e2",
+      "to": [
+        "s6_ep05_m3",
+        "s6_ep10_m3"
+      ],
+      "meaning": "The guest book: 'K.' at the back-door table, Friday 8 PM."
+    },
+    {
+      "from": "s6_ep02_c1",
+      "to": [
+        "s6_ep03_m2",
+        "s6_ep06_m3",
+        "s6_ep10_m1"
+      ],
+      "meaning": "The man in the grey cap: tall, carried the star tube at 11:20 PM."
+    },
+    {
+      "from": "s6_ep02_e2",
+      "to": [
+        "s6_ep03_m1"
+      ],
+      "meaning": "The Kappabashi price sticker sends the detective to Kitchen Street."
+    },
+    {
+      "from": "s6_ep03_e1",
+      "to": [
+        "s6_ep10_m1"
+      ],
+      "meaning": "The shop's copy of the receipt: rain cover for a long tube, 11:42 PM, paid cash."
+    },
+    {
+      "from": "s6_ep03_c2",
+      "to": [
+        "s6_ep04_m1"
+      ],
+      "meaning": "He asked about the coin lockers at Tokyo Station."
+    },
+    {
+      "from": "s6_ep03_e4",
+      "to": [
+        "s6_ep04_final",
+        "s6_ep10_m3"
+      ],
+      "meaning": "Locker rule: three days, then the Lost and Found."
+    },
+    {
+      "from": "s6_ep03_c3",
+      "to": [
+        "s6_ep10_m2"
+      ],
+      "meaning": "Riku heard him tell the taxi 'Ginza'."
+    },
+    {
+      "from": "s6_ep04_e4",
+      "to": [
+        "s6_ep10_m3"
+      ],
+      "meaning": "Locker 0815 locked on Saturday at 9:58 AM."
+    },
+    {
+      "from": "s6_ep04_c3",
+      "to": [
+        "s6_ep05_m1",
+        "s6_ep08_m2",
+        "s6_ep11_m1"
+      ],
+      "meaning": "The seventh step was slid out neatly, before the theft, and the team told nobody."
+    },
+    {
+      "from": "s6_ep05_c2",
+      "to": [
+        "s6_ep08_m3",
+        "s6_ep10_m2"
+      ],
+      "meaning": "Old Tokyo cup noodle tastes flat: the reason anyone would want the seventh step."
+    },
+    {
+      "from": "s6_ep05_e3",
+      "to": [
+        "s6_ep06_m1"
+      ],
+      "meaning": "Ono's old letter offering to buy the recipe."
+    },
+    {
+      "from": "s6_ep06_e2",
+      "to": [
+        "s6_ep11_m3"
+      ],
+      "meaning": "Ono's own recipe strip, later the decoy."
+    },
+    {
+      "from": "s6_ep06_e4",
+      "to": [
+        "s6_ep07_m3"
+      ],
+      "meaning": "Ono's tip: ask the boy."
+    },
+    {
+      "from": "s6_ep07_c3",
+      "to": [
+        "s6_ep08_m1"
+      ],
+      "meaning": "White headband, blue apron, white star badge: Hoshi-ya's apron."
+    },
+    {
+      "from": "s6_ep07_e1",
+      "to": [
+        "s6_ep08_m2"
+      ],
+      "meaning": "The message 'The seventh step is safe' matches Taiga's words."
+    },
+    {
+      "from": "s6_ep08_c3",
+      "to": [
+        "s6_ep09_m1",
+        "s6_ep11_m2"
+      ],
+      "meaning": "'Get the scroll on Friday night. Our new cup noodle needs its secret.' at 6:30 PM on Thursday."
+    },
+    {
+      "from": "s6_ep08_e4",
+      "to": [
+        "s6_ep11_m3",
+        "s6_ep12_m1"
+      ],
+      "meaning": "The seventh step itself, safe in Taiga's notebook."
+    },
+    {
+      "from": "s6_ep09_e4",
+      "to": [
+        "s6_ep11_m2"
+      ],
+      "meaning": "The broken alibi: the 7:20 PM ticket."
+    },
+    {
+      "from": "s6_ep10_c1",
+      "to": [
+        "s6_ep11_m2"
+      ],
+      "meaning": "The grey cap in his office."
+    },
+    {
+      "from": "s6_ep10_e3",
+      "to": [
+        "s6_ep11_m2"
+      ],
+      "meaning": "Transit card record: at Tokyo Station six minutes before the locker was locked."
+    },
+    {
+      "from": "s6_ep05_c1",
+      "to": [
+        "s6_ep12_m2"
+      ],
+      "meaning": "What the seventh step does: slow, deep taste at the end of the broth."
+    }
+  ],
+  "timeline": [
+    {
+      "when": "Ten years ago",
+      "what": "Goro Ono writes to Grandma Chiyo offering to buy her recipe. She says no; they stay rivals."
+    },
+    {
+      "when": "Last month",
+      "what": "Kenji Kaneda offers Grandma Chiyo a lot of money for the recipe. She says no."
+    },
+    {
+      "when": "Thursday, 6:30 PM",
+      "what": "In the alley behind Hoshi-ya, Kaneda says on the phone: 'Get the scroll on Friday night. Our new cup noodle needs its secret.' Taiga hears the voice and sees a grey cap from behind."
+    },
+    {
+      "when": "Thursday, 7:15 PM",
+      "what": "Riku sees Kaneda run from the alley to the Asakusa water-bus pier; he takes the 7:20 PM boat."
+    },
+    {
+      "when": "Thursday, 11 PM",
+      "what": "Taiga slides the blue strip of step seven out of the scroll's roller and keeps it in his apron notebook."
+    },
+    {
+      "when": "Friday, 8 PM",
+      "what": "Kaneda, in a grey cap, eats at the table by the back door, signs the guest book 'K.' and puts tape over the door latch."
+    },
+    {
+      "when": "Friday, 10 PM",
+      "what": "Hoshi-ya closes. The back door does not lock."
+    },
+    {
+      "when": "Friday, 10:35 PM to midnight",
+      "what": "Goro Ono is at the public bath in Shinjuku, as every Friday."
+    },
+    {
+      "when": "Friday, 11:10 PM",
+      "what": "Kaneda comes back through the back door and takes the scroll in its star tube."
+    },
+    {
+      "when": "Friday, 11:20 PM",
+      "what": "Officer Ishida sees a tall man in a grey cap carry a long black tube towards Kappabashi."
+    },
+    {
+      "when": "Friday, 11:42 PM",
+      "what": "At a Kappabashi shop he buys a rain cover for the tube, pays cash, asks about lockers, and takes a taxi 'to Ginza'."
+    },
+    {
+      "when": "Saturday, 6 AM",
+      "what": "Mika brings the fish and finds the empty lacquer box with Grandma Chiyo."
+    },
+    {
+      "when": "Saturday, 9:40 to 9:58 AM",
+      "what": "Transit card: Ginza 9:40, Tokyo 9:52. Locker 0815 locked at 9:58."
+    },
+    {
+      "when": "Tuesday, 10:05 AM",
+      "what": "After three days, station staff open locker 0815; the tube goes to the Lost and Found."
+    },
+    {
+      "when": "Wednesday, 5:15 PM",
+      "what": "Taiga phones Hoshi-ya from the green phone in Shibuya: 'The seventh step is safe. Hoshi-ya will cook on Sunday.'"
+    },
+    {
+      "when": "Saturday (a week on), 4 PM",
+      "what": "Kaneda is caught on the Skytree deck."
+    },
+    {
+      "when": "Sunday",
+      "what": "Hoshi-ya cooks at the Tokyo Ramen Cup in Ueno Park."
+    }
+  ],
+  "englishReview": [
+    {
+      "caseId": "s6_ep01",
+      "level": "A1 (ages 8-10)",
+      "verdict": "Fits.",
+      "notes": [
+        "The first puzzle is solved by looking: each change is read back as one short sentence (The box is open and empty.).",
+        "'Lacquer' and 'recipe' are explained in the lines where they first appear; 'latch' is shown by the picture.",
+        "The final asks for a time as four numbers; an entry of 2200 is answered kindly (the sign's numbers)."
+      ]
+    },
+    {
+      "caseId": "s6_ep02",
+      "level": "A1 (ages 8-10)",
+      "verdict": "Fits.",
+      "notes": [
+        "The night log is five short lines with times; the order puzzle gives the two fixed times first and one relative line (30 minutes after closing).",
+        "The search teaches 'next to', 'in' and 'on' with one line per find; the traces use 'has no prints' as the deciding line."
+      ]
+    },
+    {
+      "caseId": "s6_ep03",
+      "level": "A1-A2 (ages 8-10)",
+      "verdict": "Fits.",
+      "notes": [
+        "The guide board uses 'each' and 'its own', the hardest words here; the answer is checked by counting handles in the pictures.",
+        "The owner's note is seven lines, the longest text of Act 1, but every line is under ten words.",
+        "'Coin lockers' and 'Lost and Found' are named on the card the final is read from."
+      ]
+    },
+    {
+      "caseId": "s6_ep04",
+      "level": "A1-A2 (ages 8-10)",
+      "verdict": "Fits.",
+      "notes": [
+        "Where-words carry the case: north side, over that door, on the bottom shelf, next to, behind.",
+        "The scroll comparison asks for 'gone', 'empty', 'untied': each is one change the picture shows.",
+        "The dial lock needs one inference (things stay 3 days, so Monday's tube is not here yet); the second hint leads to it."
+      ]
+    },
+    {
+      "caseId": "s6_ep05",
+      "level": "A1-A2 (ages 8-10)",
+      "verdict": "Fits.",
+      "notes": [
+        "The broth notes order six steps with 'after' only, one pattern throughout; Hana's sugar line is the discard and reads as a joke.",
+        "Visitors' notes use 'flat' and 'deep' for taste: new meanings, carried by 'Something is missing at the end.'",
+        "Mr. Ono's letter is a real letter of seven short lines; the picture is found from two facts (the bowl lantern, six stools)."
+      ]
+    },
+    {
+      "caseId": "s6_ep06",
+      "level": "A1 (ages 8-10)",
+      "verdict": "Fits.",
+      "notes": [
+        "'Never' is defined in the letter itself ('not ever'); the size is a number word turned into digits.",
+        "The three witnesses answer in four to nine words; the two that agree repeat the same times word for word.",
+        "Mr. Ono's lines are loud and funny (I wear a towel, not a cap!): easy to read aloud."
+      ]
+    },
+    {
+      "caseId": "s6_ep07",
+      "level": "A1-A2 (ages 8-10)",
+      "verdict": "Fits.",
+      "notes": [
+        "The phone message is three short sentences; the witness lines give time first, then person.",
+        "The driver's description is five lines of one fact each (head, apron, badge), matched to pictures.",
+        "The final names nobody: the player works out TAIGA from who wears the apron and the headband."
+      ]
+    },
+    {
+      "caseId": "s6_ep08",
+      "level": "A1-A2 (ages 8-10)",
+      "verdict": "Fits.",
+      "notes": [
+        "The plaque is found by two things together (a star and a bowl): the second hint says both, not one.",
+        "Taiga's notebook lines are the longest speech of the season so far, but each is a single clause.",
+        "TRUST is spelled from letters collected through the case and said on the phone in Case 07: no outside knowledge needed."
+      ]
+    },
+    {
+      "caseId": "s6_ep09",
+      "level": "A1-A2 (ages 8-10)",
+      "verdict": "Fits.",
+      "notes": [
+        "'Weekend' is given by Hana's line before it is asked for.",
+        "Three witnesses, two agreeing on the boat; the record puzzle has four short labelled lines and one that differs.",
+        "The final compares clock times only (7:15 and 7:20); an entry of 1920 is now told how to write it."
+      ]
+    },
+    {
+      "caseId": "s6_ep10",
+      "level": "A1-A2 (ages 8-10)",
+      "verdict": "Fits.",
+      "notes": [
+        "The helper's note teaches on, under and next to, one thing per line.",
+        "The timeline mixes two days: the hint says Friday comes before Saturday, and one card (the 7:20 boat) is left out.",
+        "'Six minutes later' asks for a small sum (9:52 to 9:58), supported by the locker record from Case 04."
+      ]
+    },
+    {
+      "caseId": "s6_ep11",
+      "level": "A2 (ages 9-11)",
+      "verdict": "Fits.",
+      "notes": [
+        "The plan's last line carries two conditions (near the glass floor, behind something tall): the hardest reading of the season, with a hint for each.",
+        "Mr. Kaneda's confession lines each start with a day or a time, so the order is read, not guessed.",
+        "The strips are told apart by colour and by having words: the letter says which to give and which never to give."
+      ]
+    },
+    {
+      "caseId": "s6_ep12",
+      "level": "A1-A2 (ages 8-10)",
+      "verdict": "Fits.",
+      "notes": [
+        "'Dried' against 'on ice' is explained by Mika before the baskets are chosen.",
+        "The seven steps return from Case 05 with first, then, after and last of all: a review of the season's sequence words.",
+        "SHARE is clued by five plain lines (for giving to others; you give some, and you keep some too) and its first letter in the hint."
+      ]
+    }
+  ],
+  "notes": [
+    "Planned by Claude Code with tool/season_planner (PLAYBOOK.md) from the input 'Season 6, Tokyo' and the user's choice of a secret recipe scroll. Not released: not in SeasonCatalog.",
+    "Every location is a real place in Tokyo; Hoshi-ya, the Kappabashi rain-cover shop, Ono's ramen bar, the Shinjuku public bath and Kaneda Noodles are made-up shops in those real areas.",
+    "planning/CASE_CONTRACT.md fixes the clue and evidence ids each case gives and takes, so the cases written apart fit together."
+  ]
+}

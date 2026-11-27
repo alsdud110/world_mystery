@@ -1,0 +1,437 @@
+{
+  "schemaVersion": 1,
+  "seasonId": "s6_tokyo",
+  "tool": "tool/season_planner/plan_season.dart check",
+  "counts": {
+    "ERROR": 0,
+    "WARNING": 34,
+    "INFO": 15
+  },
+  "summary": {
+    "bible": {
+      "characters": 8,
+      "locations": 11,
+      "mysteryQuestions": 11,
+      "clueThreads": 24,
+      "longRangeThreads": 22,
+      "englishReviews": 12
+    },
+    "assets": {
+      "total": 97,
+      "byType": {
+        "cover": 1,
+        "map": 1,
+        "prologue": 1,
+        "place": 16,
+        "scene": 31,
+        "character": 14,
+        "object": 29,
+        "document": 4
+      },
+      "backgrounds": 50,
+      "characters": 14,
+      "objects": 33,
+      "reusedAcrossCases": 15,
+      "planned": 0,
+      "generated": 97,
+      "shownBySeasonPlaces": 16,
+      "model": "gpt-image-2",
+      "quality": "medium",
+      "estimatedUsd": 7.936635,
+      "estimateNote": "List prices of 2026-10-29 (image_pricing.dart), an estimate before any call, each reference picture priced as 8000 image input tokens; nothing was sent."
+    },
+    "generator": {
+      "run": true,
+      "compatible": true,
+      "files": 28,
+      "blockedByPictures": 0
+    },
+    "cases": 12,
+    "plannedCases": 12,
+    "acts": 3,
+    "missions": 36,
+    "finals": 12,
+    "puzzlesByKind": {
+      "spot_difference": 3,
+      "witness_compare": 5,
+      "picture_choice": 4,
+      "number_entry": 3,
+      "evidence_talk": 6,
+      "dark_room_search": 3,
+      "trace_deduction": 2,
+      "order_sequence": 3,
+      "scene_explore_choose": 6,
+      "lens_inspect_word": 5,
+      "text_choice": 1,
+      "combo_dial_lock": 1,
+      "timeline_board": 2,
+      "word_entry": 1,
+      "letter_tile_lock": 2,
+      "record_mismatch": 1
+    },
+    "puzzlesOnPictures": 35,
+    "finalsByKind": {
+      "number_entry": 2,
+      "order_sequence": 2,
+      "text_choice": 1,
+      "combo_dial_lock": 1,
+      "picture_choice": 1,
+      "evidence_talk": 2,
+      "word_entry": 1,
+      "letter_tile_lock": 2
+    },
+    "crossCaseClueInputs": 46,
+    "recallSteps": 6,
+    "evidenceLinks": 1,
+    "characters": 8,
+    "locations": 11,
+    "places": 16,
+    "picturesPending": 0,
+    "apiCalls": 0
+  },
+  "findings": [
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s6_ep02 $.missions[2].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s6_ep02_e3 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s6_ep02 $.final.clueOutputs.evidence",
+      "source": "plan",
+      "message": "s6_ep02_e4 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s6_ep03 $.missions[0].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s6_ep03_e2 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s6_ep03 $.missions[1].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s6_ep03_e3 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s6_ep04 $.missions[0].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s6_ep04_e1 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s6_ep04 $.missions[2].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s6_ep04_e3 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s6_ep05 $.missions[0].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s6_ep05_e1 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s6_ep05 $.missions[1].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s6_ep05_e2 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s6_ep05 $.final.clueOutputs.evidence",
+      "source": "plan",
+      "message": "s6_ep05_e4 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s6_ep06 $.missions[0].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s6_ep06_e1 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s6_ep06 $.missions[2].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s6_ep06_e3 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s6_ep07 $.missions[1].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s6_ep07_e2 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s6_ep07 $.missions[2].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s6_ep07_e3 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s6_ep07 $.final.clueOutputs.evidence",
+      "source": "plan",
+      "message": "s6_ep07_e4 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s6_ep08 $.missions[0].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s6_ep08_e1 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s6_ep08 $.missions[1].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s6_ep08_e2 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s6_ep08 $.missions[2].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s6_ep08_e3 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s6_ep09 $.missions[0].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s6_ep09_e1 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s6_ep09 $.missions[1].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s6_ep09_e2 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s6_ep09 $.missions[2].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s6_ep09_e3 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s6_ep10 $.missions[0].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s6_ep10_e1 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s6_ep10 $.missions[1].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s6_ep10_e2 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s6_ep10 $.final.clueOutputs.evidence",
+      "source": "plan",
+      "message": "s6_ep10_e4 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s6_ep11 $.missions[0].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s6_ep11_e1 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s6_ep11 $.missions[1].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s6_ep11_e2 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s6_ep11 $.missions[2].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s6_ep11_e3 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s6_ep12 $.missions[0].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s6_ep12_e1 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s6_ep12 $.missions[1].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s6_ep12_e2 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s6_ep12 $.missions[2].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s6_ep12_e3 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "late_diversity_drop",
+      "where": "act2",
+      "source": "plan",
+      "message": "10 kinds of palette puzzle, fewer than act1's 12"
+    },
+    {
+      "level": "INFO",
+      "code": "timeline_reasoning_review",
+      "where": "cases/s6_ep05 s6_ep05_m1",
+      "source": "puzzle",
+      "message": "its one order is checked; whether its words lead a player there is a person's reading (englishReview)"
+    },
+    {
+      "level": "INFO",
+      "code": "timeline_reasoning_review",
+      "where": "cases/s6_ep10 s6_ep10_m3",
+      "source": "puzzle",
+      "message": "its one order is checked; whether its words lead a player there is a person's reading (englishReview)"
+    },
+    {
+      "level": "INFO",
+      "code": "english_review",
+      "where": "planning/story_bible.json s6_ep01",
+      "source": "claudeReview",
+      "message": "A1 (ages 8-10): Fits."
+    },
+    {
+      "level": "INFO",
+      "code": "english_review",
+      "where": "planning/story_bible.json s6_ep02",
+      "source": "claudeReview",
+      "message": "A1 (ages 8-10): Fits."
+    },
+    {
+      "level": "INFO",
+      "code": "english_review",
+      "where": "planning/story_bible.json s6_ep03",
+      "source": "claudeReview",
+      "message": "A1-A2 (ages 8-10): Fits."
+    },
+    {
+      "level": "INFO",
+      "code": "english_review",
+      "where": "planning/story_bible.json s6_ep04",
+      "source": "claudeReview",
+      "message": "A1-A2 (ages 8-10): Fits."
+    },
+    {
+      "level": "INFO",
+      "code": "english_review",
+      "where": "planning/story_bible.json s6_ep05",
+      "source": "claudeReview",
+      "message": "A1-A2 (ages 8-10): Fits."
+    },
+    {
+      "level": "INFO",
+      "code": "english_review",
+      "where": "planning/story_bible.json s6_ep06",
+      "source": "claudeReview",
+      "message": "A1 (ages 8-10): Fits."
+    },
+    {
+      "level": "INFO",
+      "code": "english_review",
+      "where": "planning/story_bible.json s6_ep07",
+      "source": "claudeReview",
+      "message": "A1-A2 (ages 8-10): Fits."
+    },
+    {
+      "level": "INFO",
+      "code": "english_review",
+      "where": "planning/story_bible.json s6_ep08",
+      "source": "claudeReview",
+      "message": "A1-A2 (ages 8-10): Fits."
+    },
+    {
+      "level": "INFO",
+      "code": "english_review",
+      "where": "planning/story_bible.json s6_ep09",
+      "source": "claudeReview",
+      "message": "A1-A2 (ages 8-10): Fits."
+    },
+    {
+      "level": "INFO",
+      "code": "english_review",
+      "where": "planning/story_bible.json s6_ep10",
+      "source": "claudeReview",
+      "message": "A1-A2 (ages 8-10): Fits."
+    },
+    {
+      "level": "INFO",
+      "code": "english_review",
+      "where": "planning/story_bible.json s6_ep11",
+      "source": "claudeReview",
+      "message": "A2 (ages 9-11): Fits."
+    },
+    {
+      "level": "INFO",
+      "code": "english_review",
+      "where": "planning/story_bible.json s6_ep12",
+      "source": "claudeReview",
+      "message": "A1-A2 (ages 8-10): Fits."
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_size_unusual",
+      "where": "assets.manifest.json $.assets[80].width",
+      "source": "assets",
+      "message": "1536x1024, object is made at 1024x1024"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_size_unusual",
+      "where": "assets.manifest.json $.assets[81].width",
+      "source": "assets",
+      "message": "1536x1024, object is made at 1024x1024"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s6_tokyo.asset.ev_lacquer_box",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s6_tokyo.asset.ev_taped_latch",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "INFO",
+      "code": "generator_ok",
+      "where": "generate_season",
+      "source": "generator",
+      "message": "28 files made in memory (nothing written)"
+    }
+  ]
+}

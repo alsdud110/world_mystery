@@ -1,0 +1,945 @@
+{
+  "schemaVersion": 1,
+  "caseId": "s6_ep05",
+  "seasonId": "s6_tokyo",
+  "number": 5,
+  "actId": "act2",
+  "title": "The Cup Noodle Showroom",
+  "synopsis": [
+    "Wednesday morning in Ginza.",
+    "The Ramen Cup's sponsor wants to help.",
+    "What does step seven do? And who wanted the recipe?"
+  ],
+  "goal": "Find out what step seven does, and who once wanted Hoshi-ya's recipe.",
+  "characters": [
+    "hana_sato",
+    "chiyo_hoshi",
+    "kenji_kaneda",
+    "goro_ono"
+  ],
+  "locations": [
+    "ginza"
+  ],
+  "missions": [
+    {
+      "missionId": "s6_ep05_m1",
+      "slot": "m1",
+      "placeId": "s6_tokyo.noodle_showroom",
+      "puzzle": {
+        "paletteId": "timeline_board",
+        "surface": "mission",
+        "engineTable": "timelines",
+        "missionType": "sequence",
+        "answerSpec": {
+          "answer": "water,boil,onion,six,out,soy,seven",
+          "options": [
+            {
+              "id": "water",
+              "label": "COLD WATER"
+            },
+            {
+              "id": "boil",
+              "label": "BOIL"
+            },
+            {
+              "id": "onion",
+              "label": "ONION AND GINGER"
+            },
+            {
+              "id": "six",
+              "label": "SIX HOURS"
+            },
+            {
+              "id": "out",
+              "label": "BONES OUT"
+            },
+            {
+              "id": "soy",
+              "label": "SOY SAUCE"
+            },
+            {
+              "id": "seven",
+              "label": "STEP 7"
+            },
+            {
+              "id": "sugar",
+              "label": "SUGAR"
+            }
+          ],
+          "codeLength": 7
+        },
+        "assetNeeds": [],
+        "status": "ready",
+        "notes": [
+          "Letter: Grandma's quick notes on a napkin, the six steps written out of order with 'after'. Step 1 and step 7 are fixed (anchors STEP 1, STEP 7); five cards are placed; Hana's joke (sugar) is not part of it. Exactly one order (TimelineRules): each placed card follows the one an 'after' line names.",
+          "The season's broth steps 1-6 are fixed here (bones in cold water; boil one hour; onion and ginger; six hours; bones out; soy sauce). Case 12's cooking puzzle must use the same six, then step 7 (Mika's dried sardines, cooked slowly at the end)."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s6_ep04_c3",
+          "use": "textMention",
+          "note": "Step 7's blue strip is missing, and the team tells nobody."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s6_ep05_c1",
+        "evidence": "s6_ep05_e1"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "comprehension",
+        "objective": "냅킨 메모의 after 문장을 읽고 육수 1~6단계를 순서대로 놓고, 레시피와 관계없는 줄(설탕)을 뺀다.",
+        "skill": "grammarInContext",
+        "expressions": [
+          "Add onion and ginger after the bones boil.",
+          "Take the bones out after the six hours."
+        ]
+      },
+      "play": {
+        "title": "Grandma's Napkin",
+        "location": "THE SHOWROOM",
+        "story": [
+          "Mr. Kaneda is on the phone upstairs.",
+          "Grandma Chiyo takes a paper napkin and a pen.",
+          "\"I will write my six steps,\" she says. \"Fast, before I forget.\""
+        ],
+        "letterIntro": "Grandma's napkin says:",
+        "letter": "HOSHI-YA BROTH (my quick notes)\nStep 1: put chicken bones in cold water.\nAdd onion and ginger after the bones boil.\nBoil the bones for one hour.\nCook the soup for six hours after the onion and ginger.\nTake the bones out after the six hours.\nAdd soy sauce after the bones come out.\nStep 7: ??? Only the blue strip says.\nHana wrote: Add a cup of sugar!",
+        "question": "Put Grandma's broth steps in order.",
+        "hints": [
+          "Read each line with the word after. It tells you what comes next.",
+          "Step 1 is fixed. What do the bones do first? Is sugar in Grandma's broth?"
+        ],
+        "successMessage": "The six steps are in order!",
+        "transition": [
+          "Six steps, all in order. Then step 7: nothing.",
+          "Upstairs, a door opens. Footsteps come down.",
+          "Hana looks at the shelves. \"Is that Mr. Kaneda's new cup?\""
+        ],
+        "orderFeedback": "Read the napkin again. What comes after each step?",
+        "mapX": 0.6,
+        "mapY": 0.58,
+        "clue": {
+          "title": "What Step Seven Does",
+          "value": "THE DEEP TASTE · COOKED SLOWLY AT THE END",
+          "note": "Step 7 gives the broth its deep taste. It is cooked slowly at the end.",
+          "symbol": "feather"
+        },
+        "evidence": {
+          "name": "Grandma's Napkin",
+          "icon": "letter",
+          "description": "Grandma Chiyo's quick notes of the broth's six steps.",
+          "inscription": "Step 7: ??? Only the blue strip says."
+        },
+        "timeline": {
+          "cards": [
+            {
+              "id": "water",
+              "title": "COLD WATER",
+              "text": "Put chicken bones in cold water.",
+              "anchor": "STEP 1"
+            },
+            {
+              "id": "boil",
+              "title": "BOIL",
+              "text": "Boil the bones for one hour."
+            },
+            {
+              "id": "onion",
+              "title": "ONION AND GINGER",
+              "text": "Add onion and ginger."
+            },
+            {
+              "id": "six",
+              "title": "SIX HOURS",
+              "text": "Cook the soup for six hours."
+            },
+            {
+              "id": "out",
+              "title": "BONES OUT",
+              "text": "Take the bones out."
+            },
+            {
+              "id": "soy",
+              "title": "SOY SAUCE",
+              "text": "Add soy sauce."
+            },
+            {
+              "id": "seven",
+              "title": "STEP 7",
+              "text": "??? Only the blue strip says.",
+              "anchor": "STEP 7"
+            },
+            {
+              "id": "sugar",
+              "title": "SUGAR",
+              "text": "Add a cup of sugar.",
+              "discard": true
+            }
+          ],
+          "relations": [
+            {
+              "earlier": "boil",
+              "later": "onion",
+              "line": "Add onion and ginger after the bones boil."
+            },
+            {
+              "earlier": "onion",
+              "later": "six",
+              "line": "Cook the soup for six hours after the onion and ginger."
+            },
+            {
+              "earlier": "six",
+              "later": "out",
+              "line": "Take the bones out after the six hours."
+            },
+            {
+              "earlier": "out",
+              "later": "soy",
+              "line": "Add soy sauce after the bones come out."
+            }
+          ]
+        },
+        "talk": {
+          "speaker": "chiyo_hoshi",
+          "portrait": "assets/seasons/season_06_tokyo/characters/chiyo_base.webp",
+          "goal": "Find out what step seven does.",
+          "after": {
+            "lines": [
+              {
+                "by": "speaker",
+                "text": "Six steps. I know them by heart."
+              },
+              {
+                "by": "detective",
+                "text": "And step seven?"
+              },
+              {
+                "by": "speaker",
+                "text": "Step seven gives the broth its deep taste."
+              },
+              {
+                "by": "speaker",
+                "text": "It cooks slowly, at the very end."
+              },
+              {
+                "by": "speaker",
+                "text": "But I never learned its words."
+              },
+              {
+                "by": "speaker",
+                "text": "Each time, I read the blue strip."
+              },
+              {
+                "by": "detective",
+                "text": "No strip, no deep taste."
+              },
+              {
+                "by": "speaker",
+                "text": "Shh! Not a word to anyone."
+              }
+            ]
+          }
+        },
+        "discovery": {
+          "type": "clueFound",
+          "title": "WHAT STEP SEVEN DOES",
+          "detail": "It gives the deep taste, slowly, at the end. Without the strip, Hoshi-ya cannot cook it."
+        }
+      }
+    },
+    {
+      "missionId": "s6_ep05_m2",
+      "slot": "m2",
+      "placeId": "s6_tokyo.noodle_showroom",
+      "puzzle": {
+        "paletteId": "scene_explore_choose",
+        "surface": "mission",
+        "engineTable": "explores",
+        "missionType": "multipleChoice",
+        "answerSpec": {
+          "answer": "gate_rickshaw",
+          "options": [
+            {
+              "id": "gate_train",
+              "label": "The cup with a gate and a train",
+              "feedback": "A red gate, yes. But what is under the gate? Read the board again."
+            },
+            {
+              "id": "tower_rickshaw",
+              "label": "The cup with a tower and a rickshaw",
+              "feedback": "A rickshaw, yes. But the board says a red temple gate, not a tower."
+            },
+            {
+              "id": "gate_rickshaw",
+              "label": "The cup with a gate and a rickshaw"
+            }
+          ]
+        },
+        "assetNeeds": [
+          "s6_tokyo.asset.c05_tasting_corner",
+          "s6_tokyo.asset.c05_cup_gate_train",
+          "s6_tokyo.asset.c05_cup_tower_rickshaw",
+          "s6_tokyo.asset.c05_cup_gate_rickshaw"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "Played as a look round (ExploreScene) of the showroom's tasting corner: the tasting board is the letter; once it is read, the shelf of new cups opens the choice. The three cups are all cream and told apart only by what the board names: a red temple gate (the tower cup lacks it) with a small rickshaw under it (the train cup lacks it).",
+          "Areas, marks and guideAt read off the made picture on its 50-pixel grid sheet (2026-11-27)."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s6_ep05_c1",
+          "use": "textMention",
+          "note": "Step 7 gives the deep taste at the end: the visitors say Old Tokyo has none."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s6_ep05_c2",
+        "evidence": "s6_ep05_e2"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "application",
+        "objective": "시식 안내판의 컵 묘사(크림색 컵, 빨간 절 문, 그 아래 인력거)를 읽고 세 컵 그림 중 Old Tokyo를 고른 뒤, 방문객 메모 'flat'의 뜻을 안다.",
+        "skill": "sentenceMeaning",
+        "expressions": [
+          "Its cup is cream, with a red temple gate.",
+          "A small rickshaw is under the gate.",
+          "It tastes flat."
+        ]
+      },
+      "play": {
+        "title": "A Taste of Old Tokyo",
+        "location": "THE TASTING CORNER",
+        "story": [
+          "The showroom is white and shiny.",
+          "Cups of noodles stand on every shelf.",
+          "\"Try my new cup!\" Mr. Kaneda calls from the stairs."
+        ],
+        "letterIntro": "The tasting board says:",
+        "letter": "NEW! OLD TOKYO CUP NOODLE\nTry it at the tasting counter.\nIts cup is cream, with a red temple gate.\nA small rickshaw is under the gate.\nVISITORS' NOTES:\n\"It tastes flat.\"\n\"Not deep. Something is missing at the end.\"",
+        "question": "Which cup is Old Tokyo?",
+        "hints": [
+          "Find the tasting board by the counter. Read how the cup looks.",
+          "Look for two things on the cup: the gate, and what is under it."
+        ],
+        "successMessage": "You found the Old Tokyo cup!",
+        "transition": [
+          "The visitors were right. The soup is flat.",
+          "Mr. Kaneda comes over with a big smile.",
+          "\"So, Grandma Chiyo! How can I help you?\""
+        ],
+        "mapX": 0.6,
+        "mapY": 0.58,
+        "clue": {
+          "title": "Old Tokyo Tastes Flat",
+          "value": "NO DEEP TASTE AT THE END",
+          "note": "Mr. Kaneda's new cup noodle, Old Tokyo, tastes flat.",
+          "symbol": "gem"
+        },
+        "evidence": {
+          "name": "The Old Tokyo Cup",
+          "icon": "gem",
+          "description": "Kaneda Noodles' new cup: cream, with a red temple gate and a rickshaw.",
+          "inscription": "\"It tastes flat.\""
+        },
+        "explore": {
+          "picture": {
+            "file": "assets/seasons/season_06_tokyo/cases/case_05/tasting_corner.webp",
+            "pixels": {
+              "width": 1536,
+              "height": 1024
+            },
+            "measuredOn": "sha256:9f61cb4b180ad2c9b7ab287b9d26613083c40b9a702157883eadd18d70aa5fb0"
+          },
+          "place": "The tasting corner",
+          "task": "Look around the tasting corner. Find the tasting board.",
+          "nextTask": "Which cup is Old Tokyo? Check the shelf of new cups.",
+          "missLine": "Nothing here. Look for the tasting board.",
+          "guideAt": [
+            1000,
+            840
+          ],
+          "spots": [
+            {
+              "id": "board",
+              "kind": "document",
+              "title": "THE TASTING BOARD",
+              "label": "A white board on a stand, by the counter",
+              "areas": [
+                [
+                  125,
+                  505,
+                  300,
+                  815
+                ]
+              ],
+              "mark": [
+                212,
+                530
+              ]
+            },
+            {
+              "id": "kettle",
+              "kind": "note",
+              "title": "THE KETTLE",
+              "label": "A shiny kettle on the counter",
+              "areas": [
+                [
+                  930,
+                  575,
+                  1075,
+                  725
+                ]
+              ],
+              "mark": [
+                1000,
+                600
+              ],
+              "line": "A hot kettle. The water is ready for noodles."
+            },
+            {
+              "id": "cups",
+              "kind": "note",
+              "title": "PAPER CUPS",
+              "label": "Small paper cups for tasting",
+              "areas": [
+                [
+                  415,
+                  630,
+                  795,
+                  735
+                ]
+              ],
+              "mark": [
+                600,
+                650
+              ],
+              "line": "Small tasting cups. Some are half full. Nobody finished them."
+            },
+            {
+              "id": "screen",
+              "kind": "note",
+              "title": "THE BIG SCREEN",
+              "label": "A big screen on the wall",
+              "areas": [
+                [
+                  565,
+                  140,
+                  1050,
+                  540
+                ]
+              ],
+              "mark": [
+                808,
+                170
+              ],
+              "line": "A big screen. It shows a steaming bowl."
+            },
+            {
+              "id": "shelf",
+              "kind": "choice",
+              "title": "THE NEW CUPS",
+              "label": "A shelf with three new cups",
+              "areas": [
+                [
+                  1070,
+                  430,
+                  1320,
+                  535
+                ]
+              ],
+              "mark": [
+                1190,
+                450
+              ],
+              "requires": "board",
+              "lockedLine": "Three new cups. Which one is Old Tokyo? Find a clue first.",
+              "unreadLine": "Read the tasting board first."
+            }
+          ],
+          "others": [
+            {
+              "label": "The floor",
+              "areas": [
+                [
+                  0,
+                  880,
+                  1536,
+                  1024
+                ]
+              ],
+              "line": "A shiny white floor. Nothing here."
+            }
+          ],
+          "choiceTitle": "THE NEW CUPS",
+          "choiceHow": "Which cup has a red gate with a rickshaw under it? Tap one picture.",
+          "choicePixels": {
+            "width": 1024,
+            "height": 1024
+          },
+          "choices": [
+            {
+              "optionId": "gate_train",
+              "picture": "assets/seasons/season_06_tokyo/cases/case_05/cup_gate_train.webp",
+              "description": "a cream cup with a red temple gate and a small train under it"
+            },
+            {
+              "optionId": "tower_rickshaw",
+              "picture": "assets/seasons/season_06_tokyo/cases/case_05/cup_tower_rickshaw.webp",
+              "description": "a cream cup with a tall blue tower and a small rickshaw under it"
+            },
+            {
+              "optionId": "gate_rickshaw",
+              "picture": "assets/seasons/season_06_tokyo/cases/case_05/cup_gate_rickshaw.webp",
+              "description": "a cream cup with a red temple gate and a small rickshaw under it"
+            }
+          ],
+          "opening": [
+            20,
+            20,
+            1516,
+            1004
+          ]
+        },
+        "talk": {
+          "speaker": "chiyo_hoshi",
+          "portrait": "assets/seasons/season_06_tokyo/characters/chiyo_base.webp",
+          "goal": "Taste Old Tokyo.",
+          "after": {
+            "lines": [
+              {
+                "by": "narrator",
+                "text": "Grandma Chiyo tastes the soup."
+              },
+              {
+                "by": "speaker",
+                "text": "Hmm. It is not bad."
+              },
+              {
+                "by": "speaker",
+                "text": "But it is flat. No deep taste."
+              },
+              {
+                "by": "detective",
+                "text": "Something is missing at the end."
+              },
+              {
+                "by": "speaker",
+                "text": "Yes. A good broth needs its last step."
+              }
+            ]
+          }
+        },
+        "discovery": {
+          "type": "clueFound",
+          "title": "OLD TOKYO TASTES FLAT",
+          "detail": "Kaneda's new cup has no deep taste at the end. A last step is missing."
+        }
+      }
+    },
+    {
+      "missionId": "s6_ep05_m3",
+      "slot": "m3",
+      "placeId": "s6_tokyo.noodle_showroom",
+      "puzzle": {
+        "paletteId": "evidence_talk",
+        "surface": "mission",
+        "engineTable": "talks",
+        "missionType": "examine",
+        "answerSpec": {
+          "answer": "ono_letter"
+        },
+        "assetNeeds": [
+          "s6_tokyo.asset.noodle_showroom",
+          "s6_tokyo.asset.char_kenji_base"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "Played as a talk in which evidence is shown (TalkScene): Kaneda asks what the team knows; the detective shows the guest book (the thief ate at the back-door table first) and the found star tube. When he asks 'Is it all there?', Grandma keeps the team's secret (Case 04). Then Kaneda, 'helping', hands over Ono's old letter: the red herring of Act 2.",
+          "Kaneda's secret holds: he never reacts to the 'K.' of the guest book and is only friendly; his 'Is it all there?' is a small hint paid off in Case 11, not an accusation."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s6_ep01_e2",
+          "use": "talkPresent",
+          "note": "The guest book: Friday, 8 PM, back-door table. Shown to Kaneda: the thief ate there first."
+        },
+        {
+          "ref": "s6_ep04_e2",
+          "use": "talkPresent",
+          "note": "The star tube, found yesterday."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s6_ep05_c3",
+        "evidence": "s6_ep05_e3"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "application",
+        "objective": "Kaneda의 질문에 맞는 증거(방명록, 별 통)를 보여 주고, 그가 건넨 옛 편지에서 누가 레시피를 원했는지 듣는다.",
+        "skill": "sentenceMeaning",
+        "expressions": [
+          "Is it all there?",
+          "He wanted to buy your recipe."
+        ]
+      },
+      "play": {
+        "title": "The Smiling Sponsor",
+        "location": "THE SHOWROOM",
+        "story": [
+          "Mr. Kaneda shakes Grandma Chiyo's hand.",
+          "He gives the Ramen Cup its prize money every year.",
+          "\"Tell me everything,\" he says. \"I want to help.\""
+        ],
+        "letterIntro": "Your notebook says:",
+        "letter": "The thief ate at the back-door table on Friday.\nThe star tube was in the Lost and Found.",
+        "question": "Show Mr. Kaneda what you know.",
+        "hints": [
+          "Show him the page about Friday's dinner first.",
+          "Then show him what you found at Tokyo Station."
+        ],
+        "successMessage": "Mr. Kaneda gives you an old letter.",
+        "transition": [
+          "The letter is from Goro Ono, a chef in Shinjuku.",
+          "\"Ono!\" says Grandma Chiyo. \"My old rival.\"",
+          "Hana reads the letter again. \"Where is his bar?\""
+        ],
+        "orderFeedback": "Read the prompt again. Which page of your notebook answers it?",
+        "mapX": 0.6,
+        "mapY": 0.58,
+        "clue": {
+          "title": "Ono Once Wanted the Recipe",
+          "value": "GORO ONO · TEN YEARS AGO",
+          "note": "Ten years ago, Goro Ono wrote to buy Hoshi-ya's recipe.",
+          "symbol": "letter"
+        },
+        "evidence": {
+          "name": "Ono's Old Letter",
+          "icon": "letter",
+          "description": "Goro Ono's letter to Grandma Chiyo, ten years ago. He wanted to buy her recipe.",
+          "inscription": "I want to buy your broth recipe. I will pay well."
+        },
+        "interview": {
+          "speaker": "kenji_kaneda",
+          "portrait": "assets/seasons/season_06_tokyo/characters/kenji_base.webp",
+          "goal": "Tell Mr. Kaneda what you know.",
+          "opening": [
+            {
+              "by": "speaker",
+              "text": "Welcome to Kaneda Noodles!"
+            },
+            {
+              "by": "speaker",
+              "text": "I heard the good news. How can I help?"
+            },
+            {
+              "by": "detective",
+              "text": "Let me show you our clues."
+            }
+          ],
+          "questions": [
+            {
+              "id": "cup",
+              "text": "Why is your new cup called Old Tokyo?",
+              "lines": [
+                {
+                  "by": "speaker",
+                  "text": "People love old Tokyo tastes!"
+                },
+                {
+                  "by": "speaker",
+                  "text": "It will be my best cup ever. Soon."
+                }
+              ]
+            },
+            {
+              "id": "who",
+              "text": "Who wanted Grandma's recipe?",
+              "lines": [
+                {
+                  "by": "speaker",
+                  "text": "I have something. Look at this old letter."
+                },
+                {
+                  "by": "speaker",
+                  "text": "It is from our Ramen Cup files."
+                },
+                {
+                  "by": "speaker",
+                  "text": "Goro Ono wrote it ten years ago."
+                },
+                {
+                  "by": "speaker",
+                  "text": "He wanted to buy your recipe."
+                },
+                {
+                  "by": "narrator",
+                  "text": "\"I gave that to the judges!\" says Grandma Chiyo."
+                }
+              ],
+              "requires": [
+                "found"
+              ]
+            }
+          ],
+          "presents": [
+            {
+              "id": "book",
+              "prompt": "Show Mr. Kaneda where the thief ate on Friday.",
+              "accepted": [
+                "s6_ep01_e2"
+              ],
+              "lines": [
+                {
+                  "by": "speaker",
+                  "text": "The back-door table, at 8 PM."
+                },
+                {
+                  "by": "speaker",
+                  "text": "So the thief ate there first. Clever!"
+                }
+              ],
+              "miss": "That is the box. Where did the thief eat?",
+              "offered": [
+                "s6_ep01_e2",
+                "s6_ep01_e1"
+              ],
+              "tell": "The guest book shows who ate by the back door."
+            },
+            {
+              "id": "found",
+              "prompt": "Show Mr. Kaneda what you found yesterday.",
+              "accepted": [
+                "s6_ep04_e2"
+              ],
+              "lines": [
+                {
+                  "by": "speaker",
+                  "text": "The star tube! Is it all there?"
+                },
+                {
+                  "by": "narrator",
+                  "text": "Grandma Chiyo says quickly, \"Yes. All there.\""
+                },
+                {
+                  "by": "speaker",
+                  "text": "Wonderful! Then who took it?"
+                }
+              ],
+              "miss": "That is a receipt. What did you find at the station?",
+              "offered": [
+                "s6_ep04_e2",
+                "s6_ep03_e1"
+              ],
+              "tell": "The star tube was found at Tokyo Station.",
+              "requires": [
+                "book"
+              ]
+            }
+          ],
+          "finishWhen": [
+            "book",
+            "found",
+            "who"
+          ],
+          "finishLabel": "TAKE THE LETTER"
+        },
+        "discovery": {
+          "type": "newLead",
+          "title": "ONO ONCE WANTED THE RECIPE",
+          "detail": "Ten years ago, Goro Ono wrote to buy it. Is the grumpy chef the thief?"
+        }
+      }
+    }
+  ],
+  "final": {
+    "missionId": "s6_ep05_final",
+    "slot": "final",
+    "placeId": "s6_tokyo.noodle_showroom",
+    "puzzle": {
+      "paletteId": "picture_choice",
+      "surface": "finalMission",
+      "engineTable": null,
+      "missionType": "imageChoice",
+      "answerSpec": {
+        "answer": "bowl_six",
+        "options": [
+          {
+            "id": "fish_six",
+            "label": "The bar with a fish lantern",
+            "feedback": "Six stools, yes. But look at the lantern. What is on it?",
+            "altText": "a tiny bar in a narrow alley, a red lantern with a white fish on it, six stools inside",
+            "picture": "assets/seasons/season_06_tokyo/cases/case_05/bar_fish_six.webp"
+          },
+          {
+            "id": "bowl_six",
+            "label": "The bar with a bowl lantern and six stools",
+            "altText": "a tiny bar in a narrow alley, a red lantern with a white bowl on it, six stools inside",
+            "picture": "assets/seasons/season_06_tokyo/cases/case_05/bar_bowl_six.webp"
+          },
+          {
+            "id": "bowl_three",
+            "label": "The bar with a bowl lantern and three stools",
+            "feedback": "The bowl lantern is right. Now count the stools. Read the letter again.",
+            "altText": "a tiny bar in a narrow alley, a red lantern with a white bowl on it, three stools inside",
+            "picture": "assets/seasons/season_06_tokyo/cases/case_05/bar_bowl_three.webp"
+          }
+        ]
+      },
+      "assetNeeds": [
+        "s6_tokyo.asset.c05_bar_fish_six",
+        "s6_tokyo.asset.c05_bar_bowl_six",
+        "s6_tokyo.asset.c05_bar_bowl_three"
+      ],
+      "status": "awaitingAssets",
+      "notes": [
+        "A picture choice with the names hidden: Ono's letter says a red lantern with a white bowl, and six stools inside. The fish bar has the stools but not the bowl; the three-stool bar has the bowl but not six stools. All three lanterns are red, so colour alone tells nothing.",
+        "The right bar is drawn from the place picture ono_ramen (Case 06 opens there); the two wrong bars reference it and change only the lantern's picture or the number of stools.",
+        "Place prompt change (ono_ramen, for the lead to apply to the base manifest, so Case 06 opens on the bar chosen here): add 'at the open front, one big red paper lantern with a simple white bowl drawn on it hangs at the door; exactly six wooden stools at the counter, easy to count'. The bar pictures of this final reference ono_ramen."
+      ]
+    },
+    "clueInputs": [
+      {
+        "ref": "s6_ep05_c3",
+        "use": "answerDerivation",
+        "note": "Ono's old letter describes his bar: a white bowl on the red lantern, six stools."
+      },
+      {
+        "ref": "s6_ep05_c2",
+        "use": "textMention",
+        "note": "Old Tokyo tastes flat: someone wants a deep taste."
+      }
+    ],
+    "clueOutputs": {
+      "evidence": "s6_ep05_e4"
+    },
+    "learning": {
+      "dependency": "essential",
+      "level": "application",
+      "objective": "Ono의 편지에서 가게 묘사(흰 그릇이 그려진 빨간 등, 의자 여섯 개)를 읽고 세 가게 사진 중 맞는 것을 고른다.",
+      "skill": "vocabulary",
+      "expressions": [
+        "A red lantern with a white bowl on it hangs at my door.",
+        "Inside, there are six stools."
+      ]
+    },
+    "play": {
+      "title": "Which Bar Is Ono's?",
+      "location": "THE SHOWROOM",
+      "story": [
+        "Step 7 gives the deep taste. Old Tokyo has none.",
+        "And ten years ago, Goro Ono wanted the recipe.",
+        "Hana's phone shows three tiny bars in Shinjuku. Which one is his?"
+      ],
+      "letterIntro": "Ono's old letter says:",
+      "letter": "Chiyo,\nI want to buy your broth recipe. I will pay well.\nCome to my bar and talk. It is in Omoide Yokocho, Shinjuku.\nA red lantern with a white bowl on it hangs at my door.\nInside, there are six stools.\nI open at 5 PM.\n— Goro Ono",
+      "question": "Which bar is Mr. Ono's?",
+      "hints": [
+        "Read the letter. Find the lines about the lantern and the stools.",
+        "Look at each picture. What is on the lantern? How many stools?"
+      ],
+      "successMessage": "You found Mr. Ono's bar!",
+      "transition": [
+        "A red lantern with a white bowl. Six stools.",
+        "\"Ono's bar opens at 5 PM,\" says Hana.",
+        "\"We go to Shinjuku this afternoon.\""
+      ],
+      "mapX": 0.6,
+      "mapY": 0.58,
+      "evidence": {
+        "name": "Ono's Bar",
+        "icon": "map",
+        "description": "Goro Ono's tiny ramen bar in Omoide Yokocho, Shinjuku: a bowl lantern, six stools.",
+        "inscription": "Opens at 5 PM."
+      },
+      "hideOptionNames": true,
+      "ending": [
+        {
+          "by": "speaker",
+          "text": "Go and see Mr. Ono. He can explain.",
+          "speaker": "kenji_kaneda",
+          "portrait": "assets/seasons/season_06_tokyo/characters/kenji_base.webp"
+        },
+        {
+          "by": "speaker",
+          "text": "Ono? A thief? Hmph. I am not so sure.",
+          "speaker": "chiyo_hoshi",
+          "portrait": "assets/seasons/season_06_tokyo/characters/chiyo_base.webp"
+        },
+        {
+          "by": "detective",
+          "text": "His letter is ten years old.",
+          "evidence": "s6_ep05_e3"
+        },
+        {
+          "by": "speaker",
+          "text": "Then we ask him. His bar opens at 5 PM.",
+          "speaker": "hana_sato",
+          "portrait": "assets/seasons/season_06_tokyo/characters/hana_base.webp"
+        },
+        {
+          "by": "narrator",
+          "text": "Grandma Chiyo goes back to the shop. Taiga is alone there."
+        },
+        {
+          "by": "narrator",
+          "text": "Behind you, Mr. Kaneda smiles and waves."
+        }
+      ]
+    }
+  },
+  "hook": "Is grumpy Mr. Ono the man in the grey cap?",
+  "learningGoal": {
+    "title": "Order words and describing things: after, first, with",
+    "titleKo": "순서와 묘사: after, first, with"
+  },
+  "play": {
+    "objectives": [
+      "Put Grandma's broth steps in order.",
+      "Find the Old Tokyo cup.",
+      "Show Mr. Kaneda your clues.",
+      "Find Mr. Ono's bar."
+    ],
+    "intro": [
+      "Wednesday, 10 AM. Ginza has big shops of shiny glass.",
+      "Kaneda Noodles has a white showroom here.",
+      "Mr. Kaneda gives the Ramen Cup its prize every year.",
+      "He smiles at the door. \"Welcome! One minute, please. A phone call!\""
+    ],
+    "caseSummary": "Grandma's napkin put the six steps in order. Step 7 gives the broth its deep taste, slowly, at the end. Mr. Kaneda's new cup, Old Tokyo, tastes flat. Mr. Kaneda asked, \"Is it all there?\" Grandma kept the secret. Then he gave you an old letter. Ten years ago, Goro Ono wanted to buy the recipe. His bar has a bowl lantern and six stools. It opens at 5 PM.",
+    "place": "GINZA",
+    "keyWords": [
+      "after",
+      "broth",
+      "flat",
+      "lantern",
+      "stool"
+    ],
+    "glossary": {
+      "broth": "육수",
+      "ginger": "생강",
+      "soy": "간장(soy sauce)",
+      "napkin": "냅킨",
+      "showroom": "전시장",
+      "sponsor": "후원자",
+      "flat": "(맛이) 밋밋한",
+      "rickshaw": "인력거",
+      "temple": "절, 사원",
+      "rival": "라이벌, 경쟁자",
+      "lantern": "등, 등불",
+      "stool": "등받이 없는 의자"
+    }
+  },
+  "notes": [
+    "Season 6 Case 05, written to planning/CASE_CONTRACT.md and LEVELS_AND_FLOW.md: opens Wednesday 10 AM at the Kaneda Noodles showroom in Ginza, where Kaneda welcomes Grandma and the detective (04 → 05), and ends about 11 AM with Ono's letter and 'His bar opens at 5 PM' (05 → 06).",
+    "Kaneda's first appearance: smiling, helpful, a sponsor who gives the prize. Nothing says he is the thief. Small hints only: Old Tokyo tastes flat (a last step is missing), and he asks 'Is it all there?' about the scroll. He points the team at Ono.",
+    "Step 7 is never named: it 'gives the broth its deep taste' and is 'cooked slowly at the end'. Grandma reads it from the blue strip each time, so she cannot cook without it.",
+    "Why Kaneda holds Ono's letter: ten years ago Grandma gave it to the Ramen Cup judges, and it stayed in the Cup's files."
+  ]
+}

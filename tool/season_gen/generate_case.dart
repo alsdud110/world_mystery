@@ -874,6 +874,8 @@ abstract final class CaseGenerator {
     'package:world_mystery/data/models/discovery.dart': ['Discovery', 'DiscoveryTiming', 'DiscoveryType'],
     'package:world_mystery/data/models/investigation.dart': ['InvestigationFind', 'InvestigationScene', 'InvestigationSpot'],
     'package:world_mystery/data/models/learning.dart': [],
+    'package:world_mystery/data/models/painter_puzzles.dart': ['CompareScene'],
+    'package:world_mystery/data/models/picture_spot.dart': ['PictureSpot'],
     'package:world_mystery/data/models/scene_exhibit.dart': ['EvidenceLink'],
     'package:world_mystery/data/models/scene_deduction.dart': ['DeductionClue', 'DeductionPlace', 'DeductionScene', 'TraceSketch'],
     'package:world_mystery/data/models/scene_explore.dart': ['ExploreKind', 'ExplorePicture', 'ExploreScene', 'ExploreSpot', 'ScenePixels'],
@@ -893,7 +895,10 @@ abstract final class CaseGenerator {
         b.write("import '$lib';\n");
         continue;
       }
-      final used = [for (final n in names) if (RegExp('\\b$n\\b').hasMatch(body)) n];
+      // `dart:ui`'s names are plain words too ("Size: twenty-four" in a
+      // letter): there they count only as code, `Size(` or `Rect.fromLTRB(`.
+      final asCode = lib == 'dart:ui' ? '[.(]' : '\\b';
+      final used = [for (final n in names) if (RegExp('\\b$n$asCode').hasMatch(body)) n];
       if (used.isNotEmpty) b.write("import '$lib' show ${used.join(', ')};\n");
     }
     return b.toString();
@@ -1063,6 +1068,8 @@ abstract final class CaseGenerator {
     'inspections': 'InspectScene',
     'records': 'RecordsScene',
     'talks': 'TalkScene',
+    // Tokyo: two pictures of one view compared (Paris Case 02's engine).
+    'compares': 'CompareScene',
   };
 
   /// A talk cannot be a constant (`TalkScene` checks its steps when made):
@@ -1093,6 +1100,7 @@ abstract final class CaseGenerator {
       'deductions' => w.traces == null ? null : _traces(w.traces!),
       'inspections' => w.inspect == null ? null : _inspect(w.inspect!),
       'records' => w.records == null ? null : _records(w.records!),
+      'compares' => w.compare == null ? null : _compare(w.compare!),
       'talks' => w.interview == null ? null : _interview(m, w.interview!, season),
       _ => null,
     };
@@ -1253,7 +1261,32 @@ abstract final class CaseGenerator {
     'checkLabel': s.checkLabel,
   });
 
-  static DartCode _ids(List<String> ids) => DartCode('{${ids.map(DartLiteral.string).join(', ')}}');
+  /// Two pictures of one view as `CompareScene`: the one before its `real`,
+  /// the one now its `painted`; each change a `PictureSpot` by its option,
+  /// its lines by option id.
+  static DartCall _compare(ComparePlan s) {
+    final (w, h) = (s.before.width, s.before.height);
+    return DartCall('CompareScene', named: {
+      'real': s.before.file,
+      'painted': s.after.file,
+      'pixels': DartCall('ScenePixels', positional: [w.toDouble(), h.toDouble()]),
+      'realLabel': s.beforeLabel,
+      'paintedLabel': s.afterLabel,
+      'changes': [
+        for (final c in s.changes) DartCall('PictureSpot', positional: [c.optionId, _rect(c.area, w, h)], named: {'label': c.label ?? c.checklist}),
+      ],
+      'task': s.task,
+      'missLine': s.missLine,
+      'foundLines': {for (final c in s.changes) c.optionId: c.found},
+      'checklist': {for (final c in s.changes) c.optionId: c.checklist},
+      if (s.opening case final r?) 'opening': _rect(r, w, h),
+      'noteLabel': s.noteLabel ?? 'The Note',
+      'realSemantics': s.beforeLabel,
+      'paintedSemantics': s.afterLabel,
+    });
+  }
+
+  static DartCode _ids(List<String> ids) =>DartCode('{${ids.map(DartLiteral.string).join(', ')}}');
 
   /// A talk in which evidence is shown: its steps constant, the talk not
   /// (`TalkScene` checks its steps when made). Its place and the picture

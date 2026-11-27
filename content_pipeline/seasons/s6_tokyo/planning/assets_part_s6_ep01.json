@@ -1,0 +1,95 @@
+[
+  {
+    "assetId": "s6_tokyo.asset.c01_shop_closing",
+    "type": "scene",
+    "use": "puzzle",
+    "subject": "s6_tokyo.c01_shop_closing",
+    "caseIds": [
+      "s6_ep01"
+    ],
+    "description": "M1's 'before': Taiga's phone photo of Hoshi-ya at closing on Friday (10 PM), for the shop's page.",
+    "prompt": "Inside a tiny hundred-year-old ramen shop in Asakusa, Tokyo, at closing time at night, warm lamps on, nobody inside, seen straight on from the front like a tidy photo. A long wooden counter with round stools on the left third. On the back wall, upper middle (about 37 to 53 percent of the width, 14 to 27 percent of the height), a small wooden shelf holding a black lacquer box with its lid SHUT, a tiny gold star on the lid. On the right wall (about 76 to 91 percent of the width, from a quarter of the height to the floor), a narrow wooden back door, CLOSED, with a simple dark metal latch at about 40 to 55 percent of the height, its bar down. On the floor just left of the back door (about 65 to 75 percent of the width, 70 to 84 percent of the height), a plump white paper flour sack standing upright. A small table for two between the counter and the back door. The wooden floor under the shelf (lower middle, about 39 to 54 percent of the width, 75 to 90 percent of the height) is clean and empty. Every one of these four places is clearly visible and well apart from the others. No people, no text, letters or numbers anywhere.",
+    "stylePreset": "tokyo_scene",
+    "width": 1536,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_06_tokyo/cases/case_01/shop_closing.webp",
+    "references": [
+      "s6_tokyo.asset.hoshiya_shop"
+    ],
+    "status": "planned",
+    "notes": [
+      "Drawn first; shop_morning.webp is drawn from it. The same shop as the place picture hoshiya_shop.webp (referenced), but at night with the lamps on and the box shut.",
+      "UNMEASURED: the four change areas in s6_ep01_m1's play.compare are where this prompt puts things; measure them on the made pictures."
+    ]
+  },
+  {
+    "assetId": "s6_tokyo.asset.c01_shop_morning",
+    "type": "scene",
+    "use": "puzzle",
+    "subject": "s6_tokyo.c01_shop_morning",
+    "caseIds": [
+      "s6_ep01"
+    ],
+    "description": "M1's 'after': Hoshi-ya at 6 AM on Saturday, the same view as Taiga's photo, with the four changes.",
+    "prompt": "The same picture exactly, the same view, size, lamps, colours, furniture and positions, with only these four changes and nothing else different: (1) on the high shelf, the black lacquer box is now OPEN, its lid tipped against the wall beside it, the box clearly empty inside with a dark red lining; (2) the narrow back door on the right is now open a hand's width, and a flat strip of grey cloth tape is plainly stuck over the metal latch so it cannot catch; (3) the white flour sack left of the back door has fallen on its side, a fan of white flour spilled on the floor around it; (4) on the clean wooden floor under the shelf, one single very large white floury shoe print. No people, no text, letters or numbers anywhere.",
+    "stylePreset": "tokyo_scene",
+    "width": 1536,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_06_tokyo/cases/case_01/shop_morning.webp",
+    "references": [
+      "s6_tokyo.asset.c01_shop_closing"
+    ],
+    "status": "planned",
+    "notes": [
+      "An edit of shop_closing.webp: only the four changes, each at least 80 px wide on 1536 and well apart. Check the two pictures line up before measuring."
+    ]
+  },
+  {
+    "assetId": "s6_tokyo.asset.c01_tube_moon_cap",
+    "type": "object",
+    "use": "puzzle",
+    "subject": "s6_tokyo.c01_tube_moon_cap",
+    "caseIds": [
+      "s6_ep01"
+    ],
+    "description": "M3's wrong choice: the same tube with a gold crescent moon on its cap.",
+    "prompt": "The same picture exactly (the same old scroll on its wooden roller and the same long black lacquer tube beside it, the same angle, light and background), with only one change: the small gold five-pointed star on the cap is replaced by a small gold crescent moon of the same size, in the same place. The side stays plain black. No letters or numbers.",
+    "stylePreset": "object",
+    "width": 1024,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_06_tokyo/cases/case_01/tube_moon_cap.webp",
+    "references": [
+      "s6_tokyo.asset.ev_recipe_scroll"
+    ],
+    "status": "planned",
+    "notes": [
+      "Drawn from objects/recipe_scroll.webp (the right choice, reused): only the mark on the tube differs."
+    ]
+  },
+  {
+    "assetId": "s6_tokyo.asset.c01_tube_star_side",
+    "type": "object",
+    "use": "puzzle",
+    "subject": "s6_tokyo.c01_tube_star_side",
+    "caseIds": [
+      "s6_ep01"
+    ],
+    "description": "M3's wrong choice: the same tube with the gold star on its side and a plain cap.",
+    "prompt": "The same picture exactly (the same old scroll on its wooden roller and the same long black lacquer tube beside it, the same angle, light and background), with only one change: the cap's end is plain black with no star, and the same small gold five-pointed star is painted on the middle of the tube's long side instead. No letters or numbers.",
+    "stylePreset": "object",
+    "width": 1024,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_06_tokyo/cases/case_01/tube_star_side.webp",
+    "references": [
+      "s6_tokyo.asset.ev_recipe_scroll"
+    ],
+    "status": "planned",
+    "notes": [
+      "Drawn from objects/recipe_scroll.webp (the right choice, reused): only the mark on the tube differs."
+    ]
+  }
+]

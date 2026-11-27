@@ -1,0 +1,2131 @@
+{
+  "schemaVersion": 1,
+  "seasonId": "s6_tokyo",
+  "assetRoot": "assets/seasons/season_06_tokyo",
+  "model": "gpt-image-2",
+  "quality": "medium",
+  "seasonStyles": [
+    {
+      "id": "tokyo_scene",
+      "kind": "scene",
+      "size": "1536x1024",
+      "background": "opaque",
+      "text": "Storybook illustration for a children's detective mystery game (ages 8-12): warm, inviting and gently mysterious, never scary. No text, letters, numbers, signatures, watermarks or logos anywhere in the image. Style: soft watercolour and ink in the manner of a gentle Japanese woodblock print, clean line work, flat areas of colour with light washes, soft paper grain; Tokyo colours of vermilion red, indigo, pale cherry pink, warm cream and dusk violet, with neon accents only at night; soft natural light with gentle shadows; clear perspective; full-bleed composition with no border."
+    }
+  ],
+  "assets": [
+    {
+      "assetId": "s6_tokyo.asset.cover",
+      "type": "cover",
+      "use": "notWired",
+      "subject": "s6_tokyo.cover",
+      "caseIds": [],
+      "description": "Season cover (portrait): Asakusa at dusk, a tiny ramen shop with a dark blue curtain and a white star, steam rising, the Skytree beyond; a rolled recipe scroll on the counter in front.",
+      "prompt": "A tall portrait view of an old Asakusa street in Tokyo at dusk: in the middle, a tiny old wooden ramen shop with a short dark blue cloth curtain over its door, one white star shape on the curtain and no writing, warm light and soft steam coming out; paper lanterns (blank) just lit along the street; beyond the roofs, a five-storey pagoda and, far away, the slim white Tokyo Skytree against a peach and violet sky. In front, on the shop's wooden counter, a rolled old paper scroll tied with a red cord beside a steaming bowl of ramen, a little right of centre. Calm, mysterious, inviting. Composition for a phone screen: the upper third is open evening sky with no important detail; the shop, pagoda and tower fill the middle; the counter with the scroll and bowl sits in the lower middle, above a plain strip of dark wood along the bottom edge; keep everything important within the central two-thirds of the width.",
+      "stylePreset": "tokyo_scene",
+      "width": 1024,
+      "height": 1536,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_06_tokyo/cover/season6_cover_tokyo.webp",
+      "references": [],
+      "status": "generated",
+      "notes": [
+        "Portrait, as the other seasons' covers (BoxFit.cover): key subjects inside x 170-854, y 460-1300 of 1024x1536.",
+        "Its archiveLook, crop and push are chosen on the made picture (season.plan.json art.cover)."
+      ]
+    },
+    {
+      "assetId": "s6_tokyo.asset.city_map",
+      "type": "map",
+      "use": "notWired",
+      "subject": "s6_tokyo.map",
+      "caseIds": [],
+      "description": "The season map of Tokyo for the mission pins: the season's eleven places as small drawn landmarks, roughly where they really are.",
+      "prompt": "An illustrated bird's-eye picture map of central Tokyo on warm cream paper, like an old woodblock travel map seen from high above, north at the top, the blue Sumida River curving down the right side to the blue bay at the bottom right. Eleven landmarks are drawn larger and clearly apart from each other, roughly where they really are: at the top middle, a green park with cherry trees and small white food tents; just right of it, a street of shops with giant pots and kitchen knives in the windows; at the upper right beside the river, a red temple gate with a giant red paper lantern and a five-storey pagoda; across the river at the far upper right, a very tall slim white tower; on the river below the temple, a pier with a small glass water bus; in the middle, a long red-brick station with two domes; below the station to the right, a smart street of glass shops with a big noodle-bowl sign shape; at the lower middle near the bay, a lane of food stalls with steam and baskets of fish; at the far left middle, a dense green forest with a huge wooden shrine gate; at the left, a tiny alley of red lanterns beside tall buildings; and at the lower left, a wide street crossing with stripes and tall buildings with big blank screens. Small boats on the river, a compass rose in the top left corner. No labels, no pins, no letters or numbers of any kind.",
+      "stylePreset": "tokyo_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_06_tokyo/locations/map/tokyo_map.webp",
+      "references": [],
+      "status": "generated",
+      "notes": [
+        "Its landmarks are measured on the made picture (season.plan.json art.map, written then), each location at the centre of its drawing."
+      ]
+    },
+    {
+      "assetId": "s6_tokyo.asset.prologue",
+      "type": "prologue",
+      "use": "notWired",
+      "subject": "s6_tokyo.prologue",
+      "caseIds": [],
+      "description": "Season opening, first scene (portrait, full screen): Asakusa at night, the red temple gate with its giant lantern, a tiny ramen shop's window glowing, the Skytree beyond.",
+      "prompt": "A tall portrait view of Asakusa in Tokyo at night after a light rain: in the upper middle, the great red temple gate with a giant round red paper lantern hanging in it, glowing softly; beside the gate, a tiny old wooden ramen shop whose small window glows warm gold with a little steam rising, as if someone is still cooking; far beyond, the slim white Tokyo Skytree with a few soft lights against a deep evening-blue sky and a thin crescent moon. Quiet, mysterious, inviting, never scary. Composition for a full-screen phone opening scene (portrait, shown edge to edge by cover-fit): the top 12% is quiet night sky; the main subject sits in the upper middle (between 15% and 55% of the height) and within the central two-thirds of the width; the lower 40% is calm, darker foreground (a wet dark stone street softly reflecting the lantern) with no important detail, because words are laid over it.",
+      "stylePreset": "tokyo_scene",
+      "width": 1024,
+      "height": 1536,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_06_tokyo/cover/season6_prologue_night.webp",
+      "references": [],
+      "status": "generated",
+      "notes": [
+        "The opening's first scene, full-bleed: the words lie over the bottom 40%, Back and SKIP over the top 12%.",
+        "Wiring: season.plan.json prologue.hero (written by the factory)."
+      ]
+    },
+    {
+      "assetId": "s6_tokyo.asset.hoshiya_shop",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s6_tokyo.hoshiya_shop",
+      "caseIds": [
+        "s6_ep01",
+        "s6_ep08"
+      ],
+      "description": "Inside Hoshi-ya: a tiny ramen counter, a shelf with a black lacquer box, a back door, big pots.",
+      "prompt": "Inside a tiny hundred-year-old ramen shop in Asakusa, Tokyo, early in the morning before opening: a long wooden counter with eight round stools on the left; behind it, big steel soup pots on a stove and a shelf of bowls; high on the back wall, a small wooden shelf holding an open black lacquer box, empty; on the right wall, a narrow wooden back door with a simple metal latch; a small table for two beside the back door. Soft morning light through a paper window, nobody inside.",
+      "stylePreset": "tokyo_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_06_tokyo/locations/hoshiya_shop.webp",
+      "references": [],
+      "status": "generated"
+    },
+    {
+      "assetId": "s6_tokyo.asset.back_alley",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s6_tokyo.back_alley",
+      "caseIds": [
+        "s6_ep02"
+      ],
+      "description": "The narrow alley behind Hoshi-ya at night after rain: rubbish bins, potted plants, a lamp, wet ground.",
+      "prompt": "A narrow alley behind small old shops in Asakusa, Tokyo, at night just after rain: the shops' back doors and pipes, blue rubbish bins with lids, potted plants, a bicycle against a wall, one old street lamp casting warm light on the wet stone ground, puddles. The alley runs away to the left towards brighter streets. Quiet, nobody in the alley.",
+      "stylePreset": "tokyo_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_06_tokyo/locations/back_alley.webp",
+      "references": [],
+      "status": "generated"
+    },
+    {
+      "assetId": "s6_tokyo.asset.police_box",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s6_tokyo.police_box",
+      "caseIds": [
+        "s6_ep02"
+      ],
+      "description": "The little police box in Asakusa: a tiny building with a red lamp, a desk, a map board, a bicycle.",
+      "prompt": "A tiny police box on a street corner in Asakusa, Tokyo: a small square building with a round red lamp over the door and a wide open front; inside, a desk with a notebook and a telephone, a big street map board on the wall (no writing); a white police bicycle parked outside. The red temple gate far down the street. Daytime, nobody in the scene.",
+      "stylePreset": "tokyo_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_06_tokyo/locations/police_box.webp",
+      "references": [],
+      "status": "generated"
+    },
+    {
+      "assetId": "s6_tokyo.asset.kappabashi_street",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s6_tokyo.kappabashi_street",
+      "caseIds": [
+        "s6_ep03"
+      ],
+      "description": "Kappabashi Kitchen Street: shops of pots, knives and plastic food samples; a giant chef head on a building.",
+      "prompt": "Kappabashi Kitchen Street in Tokyo: a long street of small shops selling kitchen tools, stacks of steel pots, rows of knives in glass cases, paper lanterns (blank), and shop windows full of colourful plastic food samples of ramen, sushi and omelettes. On the roof of one building, a giant smiling chef's head statue with a white hat. Daytime, a few people far away.",
+      "stylePreset": "tokyo_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_06_tokyo/locations/kappabashi_street.webp",
+      "references": [],
+      "status": "generated"
+    },
+    {
+      "assetId": "s6_tokyo.asset.station_dome",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s6_tokyo.station_dome",
+      "caseIds": [
+        "s6_ep04"
+      ],
+      "description": "Inside Tokyo Station's domed hall: a high dome, ticket gates, signs (blank), a row of coin lockers.",
+      "prompt": "Inside the domed entrance hall of Tokyo Station: a high octagonal dome above, cream and gold, with carved reliefs; red-brick walls; a row of modern ticket gates on the left; on the right wall, a long row of grey coin lockers with small doors; hanging signs that are blank; a few people walking, small in the distance. Bright morning light.",
+      "stylePreset": "tokyo_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_06_tokyo/locations/station_dome.webp",
+      "references": [],
+      "status": "generated"
+    },
+    {
+      "assetId": "s6_tokyo.asset.lost_and_found",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s6_tokyo.lost_and_found",
+      "caseIds": [
+        "s6_ep04"
+      ],
+      "description": "Tokyo Station's Lost and Found office: a counter, shelves of lost things (umbrellas, bags, long tubes), a clerk's desk.",
+      "prompt": "A tidy Lost and Found office in a big train station: a long counter at the front with a small bell; behind it, tall metal shelves full of lost things with blank paper tags, many umbrellas, bags, hats, a teddy bear, a few long cardboard and plastic tubes. A desk with a computer on the right. Bright neutral light, nobody behind the counter.",
+      "stylePreset": "tokyo_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_06_tokyo/locations/lost_and_found.webp",
+      "references": [],
+      "status": "generated"
+    },
+    {
+      "assetId": "s6_tokyo.asset.noodle_showroom",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s6_tokyo.noodle_showroom",
+      "caseIds": [
+        "s6_ep05"
+      ],
+      "description": "Kaneda Noodles showroom in Ginza: shiny white shelves of cup noodles, a tasting counter, a big screen.",
+      "prompt": "A shiny modern showroom of a noodle company in Ginza, Tokyo: glass walls onto a smart street; white shelves with neat rows of colourful cup-noodle cups (no writing on them); a long white tasting counter with small paper cups and a kettle; a big blank screen on the back wall; a staircase going up on the right. Clean, bright, nobody inside.",
+      "stylePreset": "tokyo_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_06_tokyo/locations/noodle_showroom.webp",
+      "references": [],
+      "status": "generated"
+    },
+    {
+      "assetId": "s6_tokyo.asset.kaneda_office",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s6_tokyo.kaneda_office",
+      "caseIds": [
+        "s6_ep10"
+      ],
+      "description": "Kaneda's office above the showroom: a desk of papers, a coat stand, a drawer, plans pinned on a board, a window on Ginza.",
+      "prompt": "An office above a noodle showroom in Ginza, Tokyo, in the evening: a big wooden desk covered with papers, a laptop and a coffee cup; a desk drawer slightly open; a coat stand in the left corner; a cork board on the right wall with plans and drawings of noodle cups pinned to it; a large window behind the desk showing the lights of Ginza. Lamp light, nobody inside.",
+      "stylePreset": "tokyo_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_06_tokyo/locations/kaneda_office.webp",
+      "references": [],
+      "status": "generated"
+    },
+    {
+      "assetId": "s6_tokyo.asset.ono_ramen",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s6_tokyo.ono_ramen",
+      "caseIds": [
+        "s6_ep06"
+      ],
+      "description": "Ono's tiny ramen bar in Omoide Yokocho: six stools, a steaming pot, red lanterns in the narrow alley outside.",
+      "prompt": "A tiny ramen bar in Omoide Yokocho, a narrow old alley in Shinjuku, Tokyo, in the evening: exactly six wooden stools at a short counter, easy to count; a huge steaming pot behind the counter, bowls and a ladle, a small wooden board on the wall (blank). At the open front, one big red paper lantern with a simple white bowl drawn on it hangs at the door. Outside, the narrow alley hung with more red paper lanterns (blank) and steam. Warm light, nobody inside.",
+      "stylePreset": "tokyo_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_06_tokyo/locations/ono_ramen.webp",
+      "references": [],
+      "status": "generated"
+    },
+    {
+      "assetId": "s6_tokyo.asset.public_bath",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s6_tokyo.public_bath",
+      "caseIds": [
+        "s6_ep06"
+      ],
+      "description": "An old public bath in Shinjuku: a tall chimney, a wooden front desk, shoe lockers, a big Mount Fuji painting.",
+      "prompt": "The entrance of an old Japanese public bath house in Shinjuku, Tokyo: a raised wooden front desk with a little bell, a wall of small wooden shoe lockers with wooden keys, two curtains (one dark blue, one red, both blank) to the bath rooms, and beyond them a big painting of Mount Fuji over the bath. A tall chimney seen through the front door. Warm light, nobody inside.",
+      "stylePreset": "tokyo_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_06_tokyo/locations/public_bath.webp",
+      "references": [],
+      "status": "generated"
+    },
+    {
+      "assetId": "s6_tokyo.asset.shibuya_crossing",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s6_tokyo.shibuya_crossing",
+      "caseIds": [
+        "s6_ep07"
+      ],
+      "description": "Shibuya Crossing in the late afternoon: the stripes, tall buildings with blank screens, the dog statue, a green public phone.",
+      "prompt": "Shibuya Crossing in Tokyo in the late afternoon: the wide scramble crossing with white stripes, tall buildings with giant blank screens glowing, many tiny people crossing in the distance. In the lower left foreground, a small bronze statue of a sitting dog on a low stone base, and beside it a green public telephone in a small glass box. Golden late light.",
+      "stylePreset": "tokyo_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_06_tokyo/locations/shibuya_crossing.webp",
+      "references": [],
+      "status": "generated"
+    },
+    {
+      "assetId": "s6_tokyo.asset.meiji_shrine",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s6_tokyo.meiji_shrine",
+      "caseIds": [
+        "s6_ep08"
+      ],
+      "description": "Meiji Shrine: tall trees, a huge wooden gate, a rack of small wooden wish plaques.",
+      "prompt": "Meiji Shrine in Tokyo: a wide gravel path through a tall green forest, a huge plain wooden torii gate; on the right, the shrine's wooden buildings with green copper roofs; in front of them, a wooden rack hung with many small pale wooden wish plaques (all blank), tied with red strings. Calm morning light through the trees, nobody near.",
+      "stylePreset": "tokyo_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_06_tokyo/locations/meiji_shrine.webp",
+      "references": [],
+      "status": "generated"
+    },
+    {
+      "assetId": "s6_tokyo.asset.sumida_pier",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s6_tokyo.sumida_pier",
+      "caseIds": [
+        "s6_ep09"
+      ],
+      "description": "The water-bus pier at Asakusa on the Sumida River: a timetable board (blank), a glass water bus, bridges, the Skytree beyond.",
+      "prompt": "The water-bus pier at Asakusa on the Sumida River, Tokyo, in the early evening: a floating pier with a railing, a small ticket booth, a big timetable board (blank, no writing); a long low glass water bus waiting at the pier; a red bridge over the river; on the far bank, the slim white Tokyo Skytree against a pink sky. Nobody on the pier.",
+      "stylePreset": "tokyo_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_06_tokyo/locations/sumida_pier.webp",
+      "references": [],
+      "status": "generated"
+    },
+    {
+      "assetId": "s6_tokyo.asset.skytree_deck",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s6_tokyo.skytree_deck",
+      "caseIds": [
+        "s6_ep11"
+      ],
+      "description": "The Tokyo Skytree observation deck: huge windows, the city far below, a glass floor panel, benches.",
+      "prompt": "The observation deck high in the Tokyo Skytree: huge floor-to-ceiling windows curving round across the top of the picture, all of Tokyo spread far below in late afternoon light, the Sumida River winding through it. We are inside the Skytree, so the Skytree itself is NOT in the view: no tall tower, mast or spire anywhere on the skyline, only low and middle-height buildings to the horizon. A square glass floor panel in the middle of the floor. One low bench in the lower left foreground. A telescope stand at the far left, by the window. A wide white pillar right of centre. The bench, the telescope, the glass floor and the pillar are well apart. Calm and bright, nobody on the deck.",
+      "stylePreset": "tokyo_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_06_tokyo/locations/skytree_deck.webp",
+      "references": [],
+      "status": "generated"
+    },
+    {
+      "assetId": "s6_tokyo.asset.tsukiji_stalls",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s6_tokyo.tsukiji_stalls",
+      "caseIds": [
+        "s6_ep12"
+      ],
+      "description": "Tsukiji Outer Market at dawn: narrow lanes of food stalls, baskets of dried fish, steam, lanterns.",
+      "prompt": "Tsukiji Outer Market in Tokyo at dawn: a narrow lane of small food stalls with fabric awnings. On the left half, a fish stall with its counter at chest height, whole fish on ice on it; behind the counter stands its seller, the woman of the reference picture (a cheerful Japanese woman in her forties, short hair under a red headscarf, a black rubber apron over a striped shirt). At the front of her stall, in a row, three round bamboo baskets, each one covered with a folded dark blue cloth so that nothing inside can be seen: no fish, no shrimp, nothing shows in the baskets. Right of centre, a stall of golden rolled omelettes on wooden boards, nobody at it. On the right edge, a stall of dark seaweed sheets, nobody at it. White steam rising; paper lanterns (blank) overhead. Soft early light, a few shoppers small and far away down the lane. No letters or numbers.",
+      "stylePreset": "tokyo_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_06_tokyo/locations/tsukiji_stalls.webp",
+      "references": [
+        "s6_tokyo.asset.char_mika_base"
+      ],
+      "status": "generated",
+      "notes": [
+        "The baskets are covered: Case 12 M1 asks which basket holds step 7, so the place never shows what is in them. Mika keeps her own stall."
+      ]
+    },
+    {
+      "assetId": "s6_tokyo.asset.ramen_cup",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s6_tokyo.ramen_cup",
+      "caseIds": [
+        "s6_ep12"
+      ],
+      "description": "The Tokyo Ramen Cup in Ueno Park: white food tents, a cooking stage with big pots, cherry trees, a crowd far away.",
+      "prompt": "A ramen festival in Ueno Park, Tokyo, on a sunny spring morning: rows of white food tents with short coloured curtains (blank), a small wooden cooking stage in the middle with two big steel pots on gas burners and a long wooden table; cherry trees in pink blossom all round; a crowd of people small in the distance. Bright and cheerful.",
+      "stylePreset": "tokyo_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_06_tokyo/locations/ramen_cup.webp",
+      "references": [],
+      "status": "generated"
+    },
+    {
+      "assetId": "s6_tokyo.asset.char_hana_base",
+      "type": "character",
+      "use": "puzzle",
+      "subject": "hana_sato",
+      "pose": "base",
+      "caseIds": [
+        "s6_ep01",
+        "s6_ep02",
+        "s6_ep03",
+        "s6_ep04",
+        "s6_ep05",
+        "s6_ep06",
+        "s6_ep07",
+        "s6_ep08",
+        "s6_ep09",
+        "s6_ep10",
+        "s6_ep11",
+        "s6_ep12"
+      ],
+      "description": "Hana Sato, university student, food lover and partner.",
+      "prompt": "Hana Sato, a cheerful Japanese university student of about twenty, a short black bob with a yellow hair clip, a navy windbreaker over a white T-shirt, a small red backpack with a folded train map and a chopsticks case sticking out, smiling and ready to go.",
+      "stylePreset": "character",
+      "width": 1024,
+      "height": 1536,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_06_tokyo/characters/hana_base.webp",
+      "references": [],
+      "status": "generated",
+      "notes": [
+        "Shown by the generated content: a witness of a talk or the face of a talk or an ending."
+      ]
+    },
+    {
+      "assetId": "s6_tokyo.asset.char_chiyo_base",
+      "type": "character",
+      "use": "puzzle",
+      "subject": "chiyo_hoshi",
+      "pose": "base",
+      "caseIds": [
+        "s6_ep01",
+        "s6_ep04",
+        "s6_ep05",
+        "s6_ep08",
+        "s6_ep12"
+      ],
+      "description": "Grandma Chiyo Hoshi, owner of Hoshi-ya.",
+      "prompt": "Grandma Chiyo Hoshi, a small Japanese woman in her eighties, white hair in a tight bun under a white headscarf, a dark blue cook's jacket with a white star shape sewn on the chest, strong hands holding a wooden ladle, bright eyes, a proud little smile.",
+      "stylePreset": "character",
+      "width": 1024,
+      "height": 1536,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_06_tokyo/characters/chiyo_base.webp",
+      "references": [],
+      "status": "generated",
+      "notes": [
+        "Shown by the generated content: a witness of a talk or the face of a talk or an ending."
+      ]
+    },
+    {
+      "assetId": "s6_tokyo.asset.char_taiga_base",
+      "type": "character",
+      "use": "puzzle",
+      "subject": "taiga_hoshi",
+      "pose": "base",
+      "caseIds": [
+        "s6_ep01",
+        "s6_ep07",
+        "s6_ep08",
+        "s6_ep11",
+        "s6_ep12"
+      ],
+      "description": "Taiga Hoshi, apprentice cook (white headband, blue apron with a white star badge).",
+      "prompt": "Taiga Hoshi, a quiet Japanese teenage boy of about seventeen, short spiky black hair under a white cook's headband, a dark blue apron with a round white star badge pinned on it, a small notebook in the apron pocket, a little flour on his sleeves, a careful, serious look.",
+      "stylePreset": "character",
+      "width": 1024,
+      "height": 1536,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_06_tokyo/characters/taiga_base.webp",
+      "references": [],
+      "status": "generated",
+      "notes": [
+        "Shown by the generated content: a witness of a talk or the face of a talk or an ending."
+      ]
+    },
+    {
+      "assetId": "s6_tokyo.asset.char_mika_base",
+      "type": "character",
+      "use": "puzzle",
+      "subject": "mika_sasaki",
+      "pose": "base",
+      "caseIds": [
+        "s6_ep01",
+        "s6_ep12"
+      ],
+      "description": "Mika Sasaki, fish seller at Tsukiji.",
+      "prompt": "Mika Sasaki, a warm loud Japanese woman in her forties, short hair under a red headscarf, a black rubber apron over a striped shirt, tall white rubber boots, carrying a small wooden fish box, laughing.",
+      "stylePreset": "character",
+      "width": 1024,
+      "height": 1536,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_06_tokyo/characters/mika_base.webp",
+      "references": [],
+      "status": "generated",
+      "notes": [
+        "Shown by the generated content: a witness of a talk or the face of a talk or an ending."
+      ]
+    },
+    {
+      "assetId": "s6_tokyo.asset.char_ken_base",
+      "type": "character",
+      "use": "puzzle",
+      "subject": "ken_ishida",
+      "pose": "base",
+      "caseIds": [
+        "s6_ep02",
+        "s6_ep10"
+      ],
+      "description": "Officer Ken Ishida of the Asakusa police box.",
+      "prompt": "Officer Ken Ishida, a polite Japanese police officer in his forties with short hair, a navy police uniform and cap with a plain badge, white gloves, holding a small notebook and a pen, looking a little nervous.",
+      "stylePreset": "character",
+      "width": 1024,
+      "height": 1536,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_06_tokyo/characters/ken_base.webp",
+      "references": [],
+      "status": "generated",
+      "notes": [
+        "Shown by the generated content: a witness of a talk or the face of a talk or an ending."
+      ]
+    },
+    {
+      "assetId": "s6_tokyo.asset.char_goro_base",
+      "type": "character",
+      "use": "puzzle",
+      "subject": "goro_ono",
+      "pose": "base",
+      "caseIds": [
+        "s6_ep03",
+        "s6_ep05",
+        "s6_ep06",
+        "s6_ep11"
+      ],
+      "description": "Goro Ono, grumpy Shinjuku ramen chef (short, small sandals).",
+      "prompt": "Goro Ono, a short Japanese man in his sixties, bald with bushy grey eyebrows, a white cook's jacket, a red towel round his neck, small wooden sandals, arms crossed, a grumpy frown.",
+      "stylePreset": "character",
+      "width": 1024,
+      "height": 1536,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_06_tokyo/characters/goro_base.webp",
+      "references": [],
+      "status": "generated",
+      "notes": [
+        "Shown by the generated content: a witness of a talk or the face of a talk or an ending."
+      ]
+    },
+    {
+      "assetId": "s6_tokyo.asset.char_riku_base",
+      "type": "character",
+      "use": "puzzle",
+      "subject": "riku_aoki",
+      "pose": "base",
+      "caseIds": [
+        "s6_ep03",
+        "s6_ep06",
+        "s6_ep09"
+      ],
+      "description": "Riku Aoki, rickshaw puller in Asakusa.",
+      "prompt": "Riku Aoki, a friendly tanned Japanese young man of about twenty-five, a black happi jacket, a white headband, black shorts and black split-toe work boots, a big grin, one hand on the shaft of a red rickshaw.",
+      "stylePreset": "character",
+      "width": 1024,
+      "height": 1536,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_06_tokyo/characters/riku_base.webp",
+      "references": [],
+      "status": "generated",
+      "notes": [
+        "Shown by the generated content: a witness of a talk or the face of a talk or an ending."
+      ]
+    },
+    {
+      "assetId": "s6_tokyo.asset.char_kenji_base",
+      "type": "character",
+      "use": "puzzle",
+      "subject": "kenji_kaneda",
+      "pose": "base",
+      "caseIds": [
+        "s6_ep05",
+        "s6_ep09",
+        "s6_ep10",
+        "s6_ep11",
+        "s6_ep12"
+      ],
+      "description": "Kenji Kaneda, noodle-company boss and sponsor.",
+      "prompt": "Kenji Kaneda, a tall Japanese man in his forties with neat black hair, a smart grey suit with a small gold noodle-bowl pin on the lapel, a big gold wristwatch, a wide bright friendly smile, holding a cup of noodles up proudly.",
+      "stylePreset": "character",
+      "width": 1024,
+      "height": 1536,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_06_tokyo/characters/kenji_base.webp",
+      "references": [],
+      "status": "generated",
+      "notes": [
+        "Shown by the generated content: a witness of a talk or the face of a talk or an ending."
+      ]
+    },
+    {
+      "assetId": "s6_tokyo.asset.ev_lacquer_box",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s6_ep01_e1",
+      "caseIds": [
+        "s6_ep01"
+      ],
+      "description": "The empty black lacquer box where the recipe scroll was kept (the prologue's first piece).",
+      "prompt": "An old open black lacquer box about forty centimetres long, glossy, with a small gold star painted on its lid, the lid lifted and resting beside it, empty inside with a dark red cloth lining. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_06_tokyo/objects/lacquer_box.webp",
+      "references": [],
+      "status": "generated"
+    },
+    {
+      "assetId": "s6_tokyo.asset.ev_recipe_scroll",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s6_ep01_e3",
+      "caseIds": [
+        "s6_ep01",
+        "s6_ep04",
+        "s6_ep12"
+      ],
+      "description": "Hoshi-ya's recipe scroll beside its black tube with a gold star: old paper, a wooden roller (the prologue's first case).",
+      "prompt": "An old Japanese paper scroll partly unrolled on a wooden roller, the paper cream and a little stained with soup, with faint brush marks that are not readable; beside it, a long black lacquer tube with a small gold star on its cap. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_06_tokyo/objects/recipe_scroll.webp",
+      "references": [],
+      "status": "generated"
+    },
+    {
+      "assetId": "s6_tokyo.asset.ev_taped_latch",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s6_ep01_e4",
+      "caseIds": [
+        "s6_ep01",
+        "s6_ep02"
+      ],
+      "description": "A simple metal door latch with a strip of grey tape stuck over it.",
+      "prompt": "A close view of a simple old metal door latch on a wooden door, with a strip of grey cloth tape stuck flat over the latch so it cannot close. Plain wood around it. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_06_tokyo/objects/taped_latch.webp",
+      "references": [],
+      "status": "generated"
+    },
+    {
+      "assetId": "s6_tokyo.asset.ev_rain_cover_receipt",
+      "type": "document",
+      "use": "notWired",
+      "subject": "s6_ep03_e1",
+      "caseIds": [
+        "s6_ep03",
+        "s6_ep10"
+      ],
+      "description": "The Kappabashi shop's receipt for a rain cover (the words are the game's).",
+      "prompt": "A small white paper shop receipt, slightly crumpled, a little blue drawing of a cooking pot printed at the top, faint empty lines, no readable letters or numbers. Plain light background.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_06_tokyo/objects/rain_cover_receipt.webp",
+      "references": [],
+      "status": "generated"
+    },
+    {
+      "assetId": "s6_tokyo.asset.ev_locker_card",
+      "type": "document",
+      "use": "notWired",
+      "subject": "s6_ep03_e4",
+      "caseIds": [
+        "s6_ep03",
+        "s6_ep04"
+      ],
+      "description": "A coin locker rule card from Tokyo Station (the words are the game's).",
+      "prompt": "A small white plastic card with a simple dark green drawing of a locker door and a key, rounded corners, empty space for writing, no letters or numbers. Plain light background.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_06_tokyo/objects/locker_card.webp",
+      "references": [],
+      "status": "generated"
+    },
+    {
+      "assetId": "s6_tokyo.asset.c01_shop_closing",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s6_tokyo.c01_shop_closing",
+      "caseIds": [
+        "s6_ep01"
+      ],
+      "description": "M1's 'before': Taiga's phone photo of Hoshi-ya at closing on Friday (10 PM), for the shop's page.",
+      "prompt": "Inside a tiny hundred-year-old ramen shop in Asakusa, Tokyo, at closing time at night, warm lamps on, nobody inside, seen straight on from the front like a tidy photo. A long wooden counter with round stools on the left third. On the back wall, upper middle (about 37 to 53 percent of the width, 14 to 27 percent of the height), a small wooden shelf holding a black lacquer box with its lid SHUT, a tiny gold star on the lid. On the right wall (about 76 to 91 percent of the width, from a quarter of the height to the floor), a narrow wooden back door, CLOSED, with a simple dark metal latch at about 40 to 55 percent of the height, its bar down. On the floor just left of the back door (about 65 to 75 percent of the width, 70 to 84 percent of the height), a plump white paper flour sack standing upright. A small table for two between the counter and the back door. The wooden floor under the shelf (lower middle, about 39 to 54 percent of the width, 75 to 90 percent of the height) is clean and empty. Every one of these four places is clearly visible and well apart from the others. No people, no text, letters or numbers anywhere.",
+      "stylePreset": "tokyo_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_01/shop_closing.webp",
+      "references": [
+        "s6_tokyo.asset.hoshiya_shop"
+      ],
+      "status": "generated",
+      "notes": [
+        "Drawn first; shop_morning.webp is drawn from it. The same shop as the place picture hoshiya_shop.webp (referenced), but at night with the lamps on and the box shut.",
+        "UNMEASURED: the four change areas in s6_ep01_m1's play.compare are where this prompt puts things; measure them on the made pictures."
+      ]
+    },
+    {
+      "assetId": "s6_tokyo.asset.c01_shop_morning",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s6_tokyo.c01_shop_morning",
+      "caseIds": [
+        "s6_ep01"
+      ],
+      "description": "M1's 'after': Hoshi-ya at 6 AM on Saturday, the same view as Taiga's photo, with the four changes.",
+      "prompt": "The same picture exactly, the same view, size, lamps, colours, furniture and positions, with only these four changes and nothing else different: (1) on the high shelf, the black lacquer box is now OPEN, its lid tipped against the wall beside it, the box clearly empty inside with a dark red lining; (2) the narrow back door on the right is now open a hand's width, and a flat strip of grey cloth tape is plainly stuck over the metal latch so it cannot catch; (3) the white flour sack left of the back door has fallen on its side, a fan of white flour spilled on the floor around it; (4) on the clean wooden floor under the shelf, one single very large white floury shoe print. No people, no text, letters or numbers anywhere.",
+      "stylePreset": "tokyo_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_01/shop_morning.webp",
+      "references": [
+        "s6_tokyo.asset.c01_shop_closing"
+      ],
+      "status": "generated",
+      "notes": [
+        "An edit of shop_closing.webp: only the four changes, each at least 80 px wide on 1536 and well apart. Check the two pictures line up before measuring."
+      ]
+    },
+    {
+      "assetId": "s6_tokyo.asset.c01_tube_moon_cap",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s6_tokyo.c01_tube_moon_cap",
+      "caseIds": [
+        "s6_ep01"
+      ],
+      "description": "M3's wrong choice: the same tube with a gold crescent moon on its cap.",
+      "prompt": "The same picture exactly (the same old scroll on its wooden roller and the same long black lacquer tube beside it, the same angle, light and background), with only one change: the small gold five-pointed star on the cap is replaced by a small gold crescent moon of the same size, in the same place. The side stays plain black. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_01/tube_moon_cap.webp",
+      "references": [
+        "s6_tokyo.asset.ev_recipe_scroll"
+      ],
+      "status": "generated",
+      "notes": [
+        "Drawn from objects/recipe_scroll.webp (the right choice, reused): only the mark on the tube differs."
+      ]
+    },
+    {
+      "assetId": "s6_tokyo.asset.c01_tube_star_side",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s6_tokyo.c01_tube_star_side",
+      "caseIds": [
+        "s6_ep01"
+      ],
+      "description": "M3's wrong choice: the same tube with the gold star on its side and a plain cap.",
+      "prompt": "The same picture exactly (the same old scroll on its wooden roller and the same long black lacquer tube beside it, the same angle, light and background), with only one change: the cap's end is plain black with no star, and the same small gold five-pointed star is painted on the middle of the tube's long side instead. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_01/tube_star_side.webp",
+      "references": [
+        "s6_tokyo.asset.ev_recipe_scroll"
+      ],
+      "status": "generated",
+      "notes": [
+        "Drawn from objects/recipe_scroll.webp (the right choice, reused): only the mark on the tube differs."
+      ]
+    },
+    {
+      "assetId": "s6_tokyo.asset.c02_alley_search",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s6_tokyo.c02_alley_search",
+      "caseIds": [
+        "s6_ep02"
+      ],
+      "description": "M2's search: the back alley behind Hoshi-ya on Saturday morning after a night of rain (the finds are cut-outs laid by the app).",
+      "prompt": "A narrow alley behind small old shops in Asakusa, Tokyo, early on a grey Saturday morning after a night of rain, seen across the alley so its far wall fills the picture. On the far left edge (0 to 12 percent of the width), the alley opens to a brighter street. Left of centre (13 to 36 percent of the width, from a quarter of the height down to the ground), a small old wooden shed with a wide sloping tin roof that sticks far out, the ground under the roof clearly dry and pale, darker wet ground all round it. In the middle (39 to 52 percent of the width), two blue plastic rubbish bins, the front one with its lid open, the inside just visible. Right of centre (54 to 69 percent of the width), a black bicycle leaning on the wall. On the right (75 to 88 percent of the width, from a quarter of the height to the ground), the plain wooden back door of a ramen shop with a white star painted small on it, a low stone step in front of it (76 to 88 percent, 78 to 87 percent of the height); high on the far right (89 to 99 percent, 23 to 41 percent of the height), the shop's small back window. Wet stone ground with a few puddles along the bottom edge; one wide puddle in front of the bins (38 to 53 percent, 81 to 93 percent of the height). Leave the open ground next to the back door, the step and the inside of the open bin plain (the game lays things there). No footprints, no people, no text, letters or numbers anywhere.",
+      "stylePreset": "tokyo_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_02/alley_search.webp",
+      "references": [
+        "s6_tokyo.asset.back_alley"
+      ],
+      "status": "generated",
+      "notes": [
+        "Drawn for M2's search; the same alley as the place picture back_alley.webp (referenced for its look), but by morning light with this layout. alley_traces.webp (M3) is drawn from it.",
+        "UNMEASURED: the find areas and empty spots in s6_ep02_m2's play.search are where this prompt puts things; measure them on the made picture."
+      ]
+    },
+    {
+      "assetId": "s6_tokyo.asset.c02_alley_traces",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s6_tokyo.c02_alley_traces",
+      "caseIds": [
+        "s6_ep02"
+      ],
+      "description": "M3's traces: the same alley with the man's wet prints drawn in (from the street to the shed, many under its roof).",
+      "prompt": "The same picture exactly (the same alley, shed, bins, bicycle, back door, step, window, light and colours, the same positions), with only these additions: (1) a clear trail of very large dark wet shoe prints coming in from the street on the far left edge along the bottom of the picture (0 to 22 percent of the width, 84 to 98 percent of the height) and walking to the shed; (2) on the dry pale ground under the shed's wide roof, many large shoe prints standing close together, as if someone waited there a long time; (3) the wide puddle in front of the bins stays smooth with no prints in it. Nothing else changes. No people, no text, letters or numbers anywhere.",
+      "stylePreset": "tokyo_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_02/alley_traces.webp",
+      "references": [
+        "s6_tokyo.asset.c02_alley_search"
+      ],
+      "status": "generated",
+      "notes": [
+        "An edit of alley_search.webp so the M3 traces are in the picture. UNMEASURED: s6_ep02_m3's trace, place and other areas are where the prompts put things; measure them on the made picture."
+      ]
+    },
+    {
+      "assetId": "s6_tokyo.asset.c02_find_tape_roll",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s6_ep02_e2",
+      "caseIds": [
+        "s6_ep02"
+      ],
+      "description": "M2's find and e2: an empty grey cloth-tape roll with a small price sticker showing a blue pot (Nabe-ya's drawing).",
+      "prompt": "An empty cardboard core of a roll of grey cloth tape, with only a thin last turn of grey tape left on it, lying a little wet; on its side, a small white rectangular price sticker with a simple blue drawing of a round cooking pot with TWO small round handles, one on each side, and a lid with a small knob. The pot drawing is clear and large on the sticker. Alone on a plain flat pure white background with nothing else in the picture, the whole thing inside the frame with a clear white margin all round, to sit inside a blue rubbish bin. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_02/find_tape_roll.webp",
+      "references": [],
+      "status": "generated",
+      "notes": [
+        "The sticker's pot (two round handles and a lid) is the drawing Case 03 M1 matches on Nabe-ya's curtain (c03_shop_pot): keep the two the same drawing.",
+        "Trim to the object after making; the plan's pixels follow the trimmed file.",
+        "Made on a plain white background (gpt-image-2 makes no transparency); the background is cut away after making, before the search is measured: the game lays it on the scene as a cut-out."
+      ]
+    },
+    {
+      "assetId": "s6_tokyo.asset.c02_find_prints",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s6_tokyo.c02_find_prints",
+      "caseIds": [
+        "s6_ep02"
+      ],
+      "description": "M2's find: a short trail of big wet shoe prints walking left.",
+      "prompt": "A short trail of four very large dark wet shoe prints on the ground, seen from above at a low angle, each print clearly pointing to the left (its wide rounded toe end on the LEFT, its narrow heel on the RIGHT), the trail walking from right to left. Wet, dark, a little muddy. Alone on a plain flat pure white background with nothing else in the picture, the whole thing inside the frame with a clear white margin all round, to lie on wet stone ground. No letters or numbers. The background is pure flat white (#FFFFFF) edge to edge: NOT paper, NOT parchment, no texture, no border, no vignette.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_02/find_prints.webp",
+      "references": [],
+      "status": "generated",
+      "notes": [
+        "Laid flat by the app (squash). Trim after making; the plan's pixels follow the trimmed file.",
+        "Made on a plain white background (gpt-image-2 makes no transparency); the background is cut away after making, before the search is measured: the game lays it on the scene as a cut-out."
+      ]
+    },
+    {
+      "assetId": "s6_tokyo.asset.c02_find_flour",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s6_tokyo.c02_find_flour",
+      "caseIds": [
+        "s6_ep02"
+      ],
+      "description": "M2's find: white flour spilled on a stone step, with the edge of a big floury shoe print.",
+      "prompt": "A small patch of spilled white flour, seen from above at a low angle, with the clear front half of one very large shoe print pressed in it. Alone on a plain flat pure white background with nothing else in the picture, the whole thing inside the frame with a clear white margin all round, to lie on a grey stone step. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_02/find_flour.webp",
+      "references": [],
+      "status": "generated",
+      "notes": [
+        "Laid flat by the app (squash). Trim after making; the plan's pixels follow the trimmed file.",
+        "Made on a plain white background (gpt-image-2 makes no transparency); the background is cut away after making, before the search is measured: the game lays it on the scene as a cut-out."
+      ]
+    },
+    {
+      "assetId": "s6_tokyo.asset.c03_street_explore",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s6_tokyo.c03_street_explore",
+      "caseIds": [
+        "s6_ep03"
+      ],
+      "description": "M1's look round: Kappabashi Kitchen Street at 10 AM on Saturday, shutters going up, with the guide board, the knife shop, the giant chef, the plastic food window and three pot shops far down the street.",
+      "prompt": "Kappabashi Kitchen Street in Tokyo at ten on a bright Saturday morning, seen along the street from a corner, shop shutters half rolled up. On the left in the foreground (3 to 19 percent of the width, 37 to 84 percent of the height), a tall street guide board on two legs with a large blank white panel and a small drawing of a pot at its top. Next to it (21 to 42 percent of the width, 29 to 68 percent of the height), a knife shop window full of shining knives in rows; inside, clearly seen through the glass, a short bald old chef in a white jacket with a red towel round his neck and small wooden sandals, frowning at the knives. On a roof in the upper middle (46 to 62 percent of the width, the top quarter), a giant smiling chef's head statue with a tall white hat. Right of centre (64 to 81 percent of the width, 37 to 70 percent of the height), a shop window full of colourful plastic food samples: bowls of ramen, sushi, omelettes. Far down the street on the right (83 to 99 percent of the width, 29 to 62 percent of the height), three small pot shops side by side, each with a short blue curtain over its door, the curtains too far away to see their drawings. Open grey street along the bottom, a few people far away. No text, letters or numbers anywhere.",
+      "stylePreset": "tokyo_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_03/street_explore.webp",
+      "references": [
+        "s6_tokyo.asset.kappabashi_street",
+        "s6_tokyo.asset.char_goro_base"
+      ],
+      "status": "generated",
+      "notes": [
+        "Drawn for M1's look round; the street's look from the place picture kappabashi_street.webp, Mr. Ono's from his portrait (both referenced).",
+        "UNMEASURED: the spot areas in s6_ep03_m1's play.explore are where this prompt puts things; measure them on the made picture."
+      ]
+    },
+    {
+      "assetId": "s6_tokyo.asset.c03_shop_pot",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s6_tokyo.c03_shop_pot",
+      "caseIds": [
+        "s6_ep03"
+      ],
+      "description": "M1's right choice: Mrs. Kubo's Nabe-ya, its curtain showing a pot with two round handles and a lid (the sticker's drawing).",
+      "prompt": "The front of a small old pot shop on Kappabashi Street, Tokyo, by morning light, seen straight on: stacks of steel and clay pots on low shelves either side of the door, a short dark blue cloth curtain hanging over the doorway; in the middle of the curtain, large and clear, a simple white drawing of a round cooking pot with TWO small round handles, one on each side, and a lid with a small knob on top. Shutter rolled up. No people, no text, letters or numbers anywhere.",
+      "stylePreset": "tokyo_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_03/shop_pot.webp",
+      "references": [
+        "s6_tokyo.asset.c02_find_tape_roll"
+      ],
+      "status": "generated",
+      "notes": [
+        "Drawn first; the two wrong shops are drawn from it. The curtain's pot must be the same drawing as the sticker on Case 02's tape roll (find_tape_roll.webp, referenced)."
+      ]
+    },
+    {
+      "assetId": "s6_tokyo.asset.c03_shop_pan",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s6_tokyo.c03_shop_pan",
+      "caseIds": [
+        "s6_ep03"
+      ],
+      "description": "M1's wrong choice: the same shop front, its curtain showing a pan with one long handle.",
+      "prompt": "The same picture exactly (the same shop front, pots, shelves, curtain, light and colours), with only one change: the white drawing on the curtain is a flat frying pan with ONE long straight handle to the side and no lid, the same size and place as the pot drawing. Nothing else differs. No people, no text, letters or numbers anywhere.",
+      "stylePreset": "tokyo_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_03/shop_pan.webp",
+      "references": [
+        "s6_tokyo.asset.c03_shop_pot"
+      ],
+      "status": "generated",
+      "notes": [
+        "Differs from shop_pot.webp only by the curtain's drawing (one long handle, no lid)."
+      ]
+    },
+    {
+      "assetId": "s6_tokyo.asset.c03_shop_kettle",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s6_tokyo.c03_shop_kettle",
+      "caseIds": [
+        "s6_ep03"
+      ],
+      "description": "M1's wrong choice: the same shop front, its curtain showing a kettle with a spout.",
+      "prompt": "The same picture exactly (the same shop front, pots, shelves, curtain, light and colours), with only one change: the white drawing on the curtain is a round kettle with a curved spout on one side and one arched handle over the top, the same size and place as the pot drawing. Nothing else differs. No people, no text, letters or numbers anywhere.",
+      "stylePreset": "tokyo_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_03/shop_kettle.webp",
+      "references": [
+        "s6_tokyo.asset.c03_shop_pot"
+      ],
+      "status": "generated",
+      "notes": [
+        "Differs from shop_pot.webp only by the curtain's drawing (a spout and a top handle)."
+      ]
+    },
+    {
+      "assetId": "s6_tokyo.asset.c03_kubo_base",
+      "type": "character",
+      "use": "puzzle",
+      "subject": "s6_tokyo.kubo",
+      "pose": "base",
+      "caseIds": [
+        "s6_ep03"
+      ],
+      "description": "Mrs. Kubo, owner of Nabe-ya on Kappabashi (not a season character): M2's witness.",
+      "prompt": "Mrs. Kubo, a busy, kind Japanese woman in her fifties who owns a small pot shop, short grey-streaked hair tied back, reading glasses pushed up on her head, a dark blue work apron with a small white drawing of a round pot with two round handles and a lid, holding a little paper receipt pad, a warm, slightly tired smile.",
+      "stylePreset": "character",
+      "width": 1024,
+      "height": 1536,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_06_tokyo/characters/kubo_base.webp",
+      "references": [],
+      "status": "generated",
+      "notes": [
+        "Made up. A witness of s6_ep03_m2 who is not a season character, so she has her own portrait."
+      ]
+    },
+    {
+      "assetId": "s6_tokyo.asset.c03_nabeya_counter",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s6_tokyo.c03_nabeya_counter",
+      "caseIds": [
+        "s6_ep03"
+      ],
+      "description": "M3's lens: Nabe-ya's wooden counter with three blank receipts in a row and a small note clipped to the right one.",
+      "prompt": "Inside a small old pot shop on Kappabashi Street, Tokyo, a close view of its long wooden counter, pots hanging on the wall behind in soft morning light. Laid in a row across the lower half of the counter, well apart, three small white paper receipts, each blank with faint empty lines: one on the left (12 to 30 percent of the width), one in the middle (40 to 59 percent), one on the right (69 to 88 percent), all at 51 to 84 percent of the height; the right one has a tiny blue pot drawing at its top and is a little damp. Clipped to the right edge of the right receipt (89 to 98 percent of the width, 55 to 74 percent of the height), a small square yellow note, its ink smudged by a drop of rain. An old wooden abacus and a cup of tea at the back of the counter. The upper part of the picture is the shop wall of pots. No people, no text, letters or numbers anywhere.",
+      "stylePreset": "tokyo_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_03/nabeya_counter.webp",
+      "references": [
+        "s6_tokyo.asset.ev_rain_cover_receipt"
+      ],
+      "status": "generated",
+      "notes": [
+        "The right receipt is the evidence receipt (rain_cover_receipt.webp, referenced) drawn small. The app writes each receipt's and the note's line.",
+        "UNMEASURED: the spot areas in s6_ep03_m3's play.inspect are where this prompt puts things; measure them on the made picture."
+      ]
+    },
+    {
+      "assetId": "s6_tokyo.asset.c04_station_lockers",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s6_tokyo.c04_station_lockers",
+      "caseIds": [
+        "s6_ep04"
+      ],
+      "description": "Case 04 M1's look round: the locker corner of Tokyo Station's domed hall, with the board by the lockers, a staff cart and the arch to the north side.",
+      "prompt": "Inside the domed entrance hall of Tokyo Station on a bright Tuesday morning, seen from the middle of the floor. The cream and gold octagonal dome with carved reliefs fills the top fifth of the picture. On the left, filling the left fifth of the width from a quarter of the height down to near the floor, a tall red-brick arch opens onto a lit corridor. In the lower middle, a little left of centre, a small grey staff cart with a few lost umbrellas and bags in it stands on the stone floor, about a sixth of the picture wide. In the right third, from a third of the height down to near the floor, a long wall of grey coin lockers with many small doors, some with a key in the lock and some without. Just left of the lockers, at chest height, a plain white board fixed to the wall, about a ninth of the picture wide, with a small dark green drawing of a locker door and a key at its top and the rest left blank. A few travellers far away, small. No writing, letters or numbers anywhere.",
+      "stylePreset": "tokyo_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_04/station_lockers.webp",
+      "references": [
+        "s6_tokyo.asset.station_dome"
+      ],
+      "status": "generated",
+      "notes": [
+        "UNMEASURED: the board [790,330,960,560], the lockers [1000,300,1500,880], the cart [520,640,760,900] and the arch [60,250,380,860] are where the prompt puts them; measure on the made picture and correct the plan."
+      ]
+    },
+    {
+      "assetId": "s6_tokyo.asset.c04_door_clock_umbrella",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s6_tokyo.c04_door_clock_umbrella",
+      "caseIds": [
+        "s6_ep04"
+      ],
+      "description": "The right picture of Case 04 M1: the Lost and Found door, an umbrella sign on it and a big round clock over it.",
+      "prompt": "In a red-brick corridor of Tokyo Station, one dark wooden door seen straight on in the middle of the picture, filling a third of the width and most of the height. Over the door, fixed to the bricks, a big round station clock with a white face, black hands and no numbers. On the door at eye height, a small square sign showing a simple white umbrella drawing on dark blue. Polished stone floor, warm lamps along the walls, nobody there. No writing, letters or numbers anywhere.",
+      "stylePreset": "tokyo_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_04/door_clock_umbrella.webp",
+      "references": [],
+      "status": "generated",
+      "notes": [
+        "Drawn first; the two wrong doors reference it so only the named thing differs."
+      ]
+    },
+    {
+      "assetId": "s6_tokyo.asset.c04_door_lamp_umbrella",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s6_tokyo.c04_door_lamp_umbrella",
+      "caseIds": [
+        "s6_ep04"
+      ],
+      "description": "A wrong picture of Case 04 M1: the same door with the umbrella sign, but a round lamp over it, no clock.",
+      "prompt": "The same picture exactly as the reference: the same red-brick corridor and the same dark wooden door with the same small white umbrella sign on dark blue, with only this change: over the door there is a round frosted glass lamp, not a clock. No clock anywhere. No writing, letters or numbers anywhere.",
+      "stylePreset": "tokyo_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_04/door_lamp_umbrella.webp",
+      "references": [
+        "s6_tokyo.asset.c04_door_clock_umbrella"
+      ],
+      "status": "generated"
+    },
+    {
+      "assetId": "s6_tokyo.asset.c04_door_clock_bag",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s6_tokyo.c04_door_clock_bag",
+      "caseIds": [
+        "s6_ep04"
+      ],
+      "description": "A wrong picture of Case 04 M1: the same door under the same big clock, but its sign shows a suitcase, not an umbrella.",
+      "prompt": "The same picture exactly as the reference: the same red-brick corridor, the same dark wooden door and the same big round clock over it, with only this change: the small square sign on the door shows a simple white suitcase drawing on dark blue, not an umbrella. No umbrella anywhere. No writing, letters or numbers anywhere.",
+      "stylePreset": "tokyo_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_04/door_clock_bag.webp",
+      "references": [
+        "s6_tokyo.asset.c04_door_clock_umbrella"
+      ],
+      "status": "generated"
+    },
+    {
+      "assetId": "s6_tokyo.asset.c04_lost_found_shelves",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s6_tokyo.c04_lost_found_shelves",
+      "caseIds": [
+        "s6_ep04"
+      ],
+      "description": "Case 04 M2's search: the back room of the Lost and Found, its shelves, a teddy bear, a window and the clerk's desk; the three long finds are laid by the app.",
+      "prompt": "The back room of a tidy Lost and Found office in a big Tokyo train station, seen straight on. Tall pale metal shelves fill the back wall across the left two thirds. On the top shelf, across the upper part of the picture, lost hats and handbags with blank paper tags. On the middle shelf, at the left, cardboard boxes of lost gloves; a little left of the centre, sitting on the middle shelf, a big brown teddy bear about a tenth of the picture wide, with an empty patch of shelf just to its right. The bottom shelf on the left is clear and empty, a long bare strip of shelf. On the right wall, high up, a window onto train platforms, and the patch of wall just left of the window is plain and empty down to the floor. In the lower right, a small clerk's desk with a few papers. No tubes and no umbrellas anywhere. Bright neutral light, nobody there. No writing, letters or numbers anywhere.",
+      "stylePreset": "tokyo_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_04/lost_found_shelves.webp",
+      "references": [
+        "s6_tokyo.asset.lost_and_found"
+      ],
+      "status": "generated",
+      "notes": [
+        "UNMEASURED: the teddy bear [640,360,790,580], the empty patch to its right [800,360,980,520], the bare bottom shelf [160,740,560,880], the wall by the window [1110,300,1240,780], the window [1250,140,1490,520] and the desk [960,640,1100,900] are where the prompt puts them; measure on the made picture.",
+        "The grey tube, the umbrella and the star tube are cut-outs laid by the app (finds), so the scene shows none of them."
+      ]
+    },
+    {
+      "assetId": "s6_tokyo.asset.c04_find_grey_tube",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s6_tokyo.c04_find_grey_tube",
+      "caseIds": [
+        "s6_ep04"
+      ],
+      "description": "Case 04 M2's find: a plain grey cardboard poster tube, lying flat.",
+      "prompt": "A long plain grey cardboard poster tube with grey plastic end caps, no star and no decoration, lying flat on its side across the middle of the picture, seen a little from above, alone on a plain flat pure white background with nothing else in the picture, the whole thing inside the frame with a clear white margin all round, to lie on a metal shelf. No writing, letters or numbers. The background is pure flat white (#FFFFFF) edge to edge: NOT paper, NOT parchment, no texture, no border, no vignette.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_04/find_grey_tube.webp",
+      "references": [],
+      "status": "generated",
+      "notes": [
+        "Made on a plain white background (gpt-image-2 makes no transparency); the background is cut away after making, before the search is measured: the game lays it on the scene as a cut-out."
+      ]
+    },
+    {
+      "assetId": "s6_tokyo.asset.c04_find_umbrella",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s6_tokyo.c04_find_umbrella",
+      "caseIds": [
+        "s6_ep04"
+      ],
+      "description": "Case 04 M2's find: a long closed black umbrella, standing upright.",
+      "prompt": "A long closed black umbrella with a curved wooden handle, standing upright and leaning very slightly, filling the height of the picture in its middle, alone on a plain flat pure white background with nothing else in the picture, the whole thing inside the frame with a clear white margin all round, with a soft contact shadow at its tip, to stand against a wall. No writing, letters or numbers. The background is pure flat white (#FFFFFF) edge to edge: NOT paper, NOT parchment, no texture, no border, no vignette.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_04/find_umbrella.webp",
+      "references": [],
+      "status": "generated",
+      "notes": [
+        "Made on a plain white background (gpt-image-2 makes no transparency); the background is cut away after making, before the search is measured: the game lays it on the scene as a cut-out."
+      ]
+    },
+    {
+      "assetId": "s6_tokyo.asset.c04_find_star_tube",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s6_ep04_e2",
+      "caseIds": [
+        "s6_ep04"
+      ],
+      "description": "Case 04 M2's find and evidence: Hoshi-ya's long black lacquer tube with a small gold star on its cap, lying flat.",
+      "prompt": "A long black lacquer tube with a small gold star on its round cap, the same tube as the reference, lying flat on its side across the middle of the picture with the star cap at the right end and clearly seen, alone on a plain flat pure white background with nothing else in the picture, the whole thing inside the frame with a clear white margin all round, to lie on a metal shelf. No writing, letters or numbers. The background is pure flat white (#FFFFFF) edge to edge: NOT paper, NOT parchment, no texture, no border, no vignette.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_04/find_star_tube.webp",
+      "references": [
+        "s6_tokyo.asset.ev_recipe_scroll"
+      ],
+      "status": "generated",
+      "notes": [
+        "Made on a plain white background (gpt-image-2 makes no transparency); the background is cut away after making, before the search is measured: the game lays it on the scene as a cut-out."
+      ]
+    },
+    {
+      "assetId": "s6_tokyo.asset.c04_scroll_photo",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s6_ep04_e3",
+      "caseIds": [
+        "s6_ep04"
+      ],
+      "description": "Case 04 M3's 'before': Grandma Chiyo's old photo of the open scroll, the blue strip in the roller's slot.",
+      "prompt": "Seen from straight above, an old Japanese paper scroll unrolled flat across a plain dark wooden counter. The cream paper runs from near the left edge to about seven tenths of the width, between a quarter and three quarters of the height, with six blocks of faint brush marks that cannot be read. At the scroll's left end, between three tenths and a half of the height, a red silk cord tied in a neat bow. At the right end, a round wooden roller standing up the picture at about three quarters of the width, from a third of the height down to four fifths; down the middle of the roller runs a thin straight slot, and a blue paper strip sits in that slot all the way down, its top end sticking out above the roller as a small blue tab between a seventh and a quarter of the height. Below the scroll, across the lower left, a long black lacquer tube with a small gold star on its round cap lies bare on the counter. Soft warm light. No letters or numbers anywhere.",
+      "stylePreset": "tokyo_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_04/scroll_photo.webp",
+      "references": [
+        "s6_tokyo.asset.ev_recipe_scroll"
+      ],
+      "status": "generated",
+      "notes": [
+        "Drawn first; scroll_today references it and changes only four things.",
+        "UNMEASURED: the strip's tab [1080,140,1260,280], the slot [1100,330,1240,800], the tube [150,800,900,960] and the cord [60,300,260,560] are where the prompt puts them; measure on both made pictures."
+      ]
+    },
+    {
+      "assetId": "s6_tokyo.asset.c04_scroll_today",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s6_tokyo.c04_scroll_today",
+      "caseIds": [
+        "s6_ep04"
+      ],
+      "description": "Case 04 M3's 'after': the found scroll on the counter today: the blue strip gone, the slot empty and clean, a rain cover on the tube, the cord untied.",
+      "prompt": "The same picture exactly as the reference, the same view, size, counter, scroll, roller and light, with only these changes: the blue paper strip is gone, so there is no blue tab above the roller and the thin slot down the roller is empty, clean bare wood, with no tear and no torn paper anywhere; the red silk cord at the scroll's left end lies loose and untied; the black tube with the gold star below now wears a clear plastic rain cover over its whole length. Nothing else changes: the grey ink brush drawings on the scroll paper stay exactly as in the reference, every stroke in its place, the paper NOT blank. Add no new letters or numbers.",
+      "stylePreset": "tokyo_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_04/scroll_today.webp",
+      "references": [
+        "s6_tokyo.asset.c04_scroll_photo"
+      ],
+      "status": "generated"
+    },
+    {
+      "assetId": "s6_tokyo.asset.c05_tasting_corner",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s6_tokyo.c05_tasting_corner",
+      "caseIds": [
+        "s6_ep05"
+      ],
+      "description": "Case 05 M2's look round: the tasting corner of the Kaneda Noodles showroom, with the tasting board, the counter, a big screen and a shelf of three new cups.",
+      "prompt": "The tasting corner of a shiny modern noodle-company showroom in Ginza, Tokyo, seen straight on, bright and clean, nobody there. On the left, from a little above the middle down to three quarters of the height, a plain white board on a metal stand, about a seventh of the picture wide, with a small drawing of a steaming cup at its top and the rest blank. In the middle, a long white tasting counter across the lower part of the picture; on its left half, rows of small paper tasting cups, some half full; on its right half, a shiny steel kettle. On the back wall above the counter, a big screen showing a steaming bowl of noodles, from near the top to about a third of the height. In the right quarter, from a quarter of the height to two thirds, a small white shelf holding three cream-coloured cup-noodle cups side by side, their pictures too small to see clearly. A shiny white floor across the bottom. No writing, letters, numbers or logos anywhere.",
+      "stylePreset": "tokyo_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_05/tasting_corner.webp",
+      "references": [
+        "s6_tokyo.asset.noodle_showroom"
+      ],
+      "status": "generated",
+      "notes": [
+        "UNMEASURED: the board [120,380,330,760], the kettle [820,450,980,600], the paper cups [420,600,780,800], the screen [480,80,1060,380] and the shelf of cups [1100,260,1460,700] are where the prompt puts them; measure on the made picture."
+      ]
+    },
+    {
+      "assetId": "s6_tokyo.asset.c05_cup_gate_rickshaw",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s6_ep05_e2",
+      "caseIds": [
+        "s6_ep05"
+      ],
+      "description": "The right picture of Case 05 M2 and the Old Tokyo cup itself: a cream cup with a red temple gate and a small rickshaw under it.",
+      "prompt": "One tall paper cup-noodle cup with its lid on, standing upright in the middle of the picture, seen from the front. The cup is cream-coloured. On its front is a simple drawing of a red Japanese temple gate with a dark roof, and under the gate a small black rickshaw with two big wheels. Plain light background, soft shadow. No writing, letters, numbers or logos anywhere.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_05/cup_gate_rickshaw.webp",
+      "references": [],
+      "status": "generated",
+      "notes": [
+        "Drawn first; the two wrong cups reference it."
+      ]
+    },
+    {
+      "assetId": "s6_tokyo.asset.c05_cup_gate_train",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s6_tokyo.c05_cup_gate_train",
+      "caseIds": [
+        "s6_ep05"
+      ],
+      "description": "A wrong picture of Case 05 M2: the same cream cup and red gate, but a small train under the gate, no rickshaw.",
+      "prompt": "The same picture exactly as the reference: the same cream cup-noodle cup with the same red temple gate, with only this change: under the gate there is a small green train, not a rickshaw. No rickshaw anywhere. No writing, letters, numbers or logos anywhere.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_05/cup_gate_train.webp",
+      "references": [
+        "s6_tokyo.asset.c05_cup_gate_rickshaw"
+      ],
+      "status": "generated"
+    },
+    {
+      "assetId": "s6_tokyo.asset.c05_cup_tower_rickshaw",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s6_tokyo.c05_cup_tower_rickshaw",
+      "caseIds": [
+        "s6_ep05"
+      ],
+      "description": "A wrong picture of Case 05 M2: the same cream cup and rickshaw, but a tall blue tower instead of the red gate.",
+      "prompt": "The same picture exactly as the reference: the same cream cup-noodle cup with the same small black rickshaw, with only this change: behind the rickshaw stands a tall thin pale blue tower, not a temple gate. No gate anywhere. No writing, letters, numbers or logos anywhere.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_05/cup_tower_rickshaw.webp",
+      "references": [
+        "s6_tokyo.asset.c05_cup_gate_rickshaw"
+      ],
+      "status": "generated"
+    },
+    {
+      "assetId": "s6_tokyo.asset.c05_bar_bowl_six",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s6_tokyo.c05_bar_bowl_six",
+      "caseIds": [
+        "s6_ep05"
+      ],
+      "description": "The right picture of Case 05's final: Ono's bar from the alley, a red lantern with a white bowl on it, six stools inside.",
+      "prompt": "The open front of a tiny ramen bar in Omoide Yokocho, a narrow old alley in Shinjuku, Tokyo, in the early evening, seen straight on from the alley, the same bar as the reference. Hanging at the door, in the upper left, one big red paper lantern with a simple white bowl drawn on it. Inside, a short wooden counter with exactly six round wooden stools in a clear row, well apart and easy to count, a huge steaming pot behind the counter. Other red lanterns further along the alley are plain. Warm light, steam, nobody there. No writing, letters or numbers anywhere.",
+      "stylePreset": "tokyo_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_05/bar_bowl_six.webp",
+      "references": [
+        "s6_tokyo.asset.ono_ramen"
+      ],
+      "status": "generated",
+      "notes": [
+        "Drawn from the place picture ono_ramen (Case 06 opens there); the two wrong bars reference this one."
+      ]
+    },
+    {
+      "assetId": "s6_tokyo.asset.c05_bar_fish_six",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s6_tokyo.c05_bar_fish_six",
+      "caseIds": [
+        "s6_ep05"
+      ],
+      "description": "A wrong picture of Case 05's final: the same bar and six stools, but the lantern shows a white fish, not a bowl.",
+      "prompt": "The same picture exactly as the reference: the same alley, bar, counter, pot and six stools, with only this change: the big red lantern at the door has a simple white fish drawn on it, not a bowl. No bowl drawn anywhere. No writing, letters or numbers anywhere.",
+      "stylePreset": "tokyo_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_05/bar_fish_six.webp",
+      "references": [
+        "s6_tokyo.asset.c05_bar_bowl_six"
+      ],
+      "status": "generated"
+    },
+    {
+      "assetId": "s6_tokyo.asset.c05_bar_bowl_three",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s6_tokyo.c05_bar_bowl_three",
+      "caseIds": [
+        "s6_ep05"
+      ],
+      "description": "A wrong picture of Case 05's final: the same bar and bowl lantern, but only three stools inside.",
+      "prompt": "The same picture exactly as the reference: the same alley, bar, counter, pot and red lantern with the white bowl, with only this change: there are exactly three round wooden stools at the counter, well apart and easy to count, not six. No writing, letters or numbers anywhere.",
+      "stylePreset": "tokyo_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_05/bar_bowl_three.webp",
+      "references": [
+        "s6_tokyo.asset.c05_bar_bowl_six"
+      ],
+      "status": "generated"
+    },
+    {
+      "assetId": "s6_tokyo.asset.c06_ono_wall",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s6_tokyo.c06_ono_wall",
+      "caseIds": [
+        "s6_ep06"
+      ],
+      "description": "Case 06 M1's lens picture: the wall behind the counter of Ono's bar, with a Ramen Cup photo, a black frame holding a small card and its little label, a red-framed bowl photo and a wooden menu board.",
+      "prompt": "The wall behind the counter of a tiny old ramen bar in Omoide Yokocho, Shinjuku, Tokyo, seen straight on in warm evening light with a little steam. The dark wooden wall fills the upper two thirds of the picture. On the left, from a sixth to a half of the height, a framed photo of a ramen contest: a small old woman with white hair holding up a gold cup, and beside her a short bald man with bushy grey eyebrows, frowning. A little left of the centre, higher up, a small plain black frame holding one small white card, and right under it a tiny brass label plate, blank. Right of the centre, a red frame holding a photo of a steaming bowl of ramen. At the far right, a tall narrow wooden menu board hanging on the wall, blank. Below, across the bottom third, the wooden counter edge and the top of a huge steaming pot. Nobody there. No writing, letters or numbers anywhere: the card, the label and the menu are blank.",
+      "stylePreset": "tokyo_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_06/ono_wall.webp",
+      "references": [
+        "s6_tokyo.asset.ono_ramen",
+        "s6_tokyo.asset.char_chiyo_base",
+        "s6_tokyo.asset.char_goro_base"
+      ],
+      "status": "generated",
+      "notes": [
+        "UNMEASURED: the contest photo [150,180,420,480], the black frame [560,220,720,400], its label [570,420,710,480], the bowl photo [880,180,1120,430] and the menu [1200,150,1450,600] are where the prompt puts them; measure on the made picture. The label must be at least 60 px tall: enlarge its area when measuring if it is drawn smaller."
+      ]
+    },
+    {
+      "assetId": "s6_tokyo.asset.c06_bath_owner",
+      "type": "character",
+      "use": "puzzle",
+      "subject": "s6_tokyo.matsu",
+      "pose": "base",
+      "caseIds": [
+        "s6_ep06"
+      ],
+      "description": "Mrs. Matsu, the old owner of the Matsu-yu public bath in Shinjuku: a witness of Case 06 M2 (not a season character).",
+      "prompt": "Mrs. Matsu, a kind old Japanese woman in her seventies, small and round, grey hair in a short neat cut, round glasses, a plain blue apron over a grey kimono-style top, a small towel over one shoulder, sitting behind the raised wooden front desk of an old public bath with a little brass bell beside her, a warm, sure smile.",
+      "stylePreset": "character",
+      "width": 1024,
+      "height": 1536,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_06_tokyo/characters/bath_owner.webp",
+      "references": [],
+      "status": "generated",
+      "notes": [
+        "A witness portrait for the Case 06 talk (DialogueScene).",
+        "A person of one case: type character, subject s6_tokyo.<name>, drawn in the character style."
+      ]
+    },
+    {
+      "assetId": "s6_tokyo.asset.c07_mori_flower",
+      "type": "character",
+      "use": "puzzle",
+      "subject": "s6_tokyo.mori",
+      "pose": "base",
+      "caseIds": [
+        "s6_ep07"
+      ],
+      "description": "Mrs. Mori, the flower seller by the dog statue (made up): Case 07 M1 witness.",
+      "prompt": "Mrs. Mori, a cheerful Japanese woman in her fifties who sells flowers at Shibuya Crossing, short grey-streaked hair under a straw sun hat, a green work apron over a beige cardigan, cotton gloves, holding a small bunch of yellow chrysanthemums, a warm, chatty smile. Plain soft background.",
+      "stylePreset": "character",
+      "width": 1024,
+      "height": 1536,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_06_tokyo/characters/mori_flower.webp",
+      "references": [],
+      "status": "generated",
+      "notes": [
+        "Not a season character: a witness of Case 07 M1's talk.",
+        "A person of one case: type character, subject s6_tokyo.<name>, drawn in the character style."
+      ]
+    },
+    {
+      "assetId": "s6_tokyo.asset.c07_endo_taxi",
+      "type": "character",
+      "use": "puzzle",
+      "subject": "s6_tokyo.endo",
+      "pose": "base",
+      "caseIds": [
+        "s6_ep07"
+      ],
+      "description": "Mr. Endo, the taxi driver at Shibuya (made up): Case 07 M1 witness and M3's description.",
+      "prompt": "Mr. Endo, a calm Japanese taxi driver in his sixties, neat grey hair, a dark navy driver's suit with a light blue tie and a flat driver's cap, crisp white gloves, standing straight with a polite, attentive expression. Plain soft background.",
+      "stylePreset": "character",
+      "width": 1024,
+      "height": 1536,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_06_tokyo/characters/endo_taxi.webp",
+      "references": [],
+      "status": "generated",
+      "notes": [
+        "Not a season character: a witness of Case 07 M1's talk.",
+        "A person of one case: type character, subject s6_tokyo.<name>, drawn in the character style."
+      ]
+    },
+    {
+      "assetId": "s6_tokyo.asset.c07_yui_student",
+      "type": "character",
+      "use": "puzzle",
+      "subject": "s6_tokyo.yui",
+      "pose": "base",
+      "caseIds": [
+        "s6_ep07"
+      ],
+      "description": "Yui, a student waiting for friends at Shibuya (made up): Case 07 M1 witness who came later.",
+      "prompt": "Yui, a friendly Japanese high-school girl of about sixteen, a dark ponytail, a navy school blazer with a red ribbon, a school bag over her shoulder, holding a phone, a bright open smile. Plain soft background.",
+      "stylePreset": "character",
+      "width": 1024,
+      "height": 1536,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_06_tokyo/characters/yui_student.webp",
+      "references": [],
+      "status": "generated",
+      "notes": [
+        "Not a season character: a witness of Case 07 M1's talk.",
+        "A person of one case: type character, subject s6_tokyo.<name>, drawn in the character style."
+      ]
+    },
+    {
+      "assetId": "s6_tokyo.asset.c07_phone_corner",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s6_tokyo.c07_phone_corner",
+      "caseIds": [
+        "s6_ep07"
+      ],
+      "description": "Case 07 M2 traces: the green phone box by the dog statue at Shibuya in the evening, with the taxi stand, a flower cart and the station steps.",
+      "prompt": "Evening at Shibuya Crossing in Tokyo, a closer street-level view by the station, warm street lamps and soft glowing blank screens on the buildings at the top. On the left, a small glass phone box (from about 10% to 28% of the width, 25% to 80% of the height) with a green public telephone inside on its back wall; the phone's handset has a clear dusting of white flour on it (about 13% to 25% of the width, 36% to 50% of the height); on the grey floor inside the box, a few pale white floury shoe marks (about 10% to 27% of the width, 69% to 80% of the height). Just right of the phone box, a small bronze statue of a sitting dog on a low stone base (about 29% to 39% of the width, 55% to 84% of the height). In the middle at the back, a black taxi waiting at a taxi stand (about 42% to 65% of the width, 33% to 55% of the height). In the middle front, a wooden flower cart with buckets of flowers (about 42% to 62% of the width, 61% to 92% of the height). On the right, wide stone station steps going down to a lit underground entrance (about 77% to 98% of the width, 41% to 84% of the height), with a metal handrail along their left edge; at the top of the rail, one clear white floury handprint (about 67% to 76% of the width, 53% to 66% of the height). The crossing with many small people is at the top of the picture. Open grey pavement at the bottom. Nothing written anywhere: no letters, numbers or signs with words.",
+      "stylePreset": "tokyo_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_07/phone_corner.webp",
+      "references": [
+        "s6_tokyo.asset.shibuya_crossing"
+      ],
+      "status": "generated",
+      "notes": [
+        "The trace and place areas of s6_ep07 M2 follow this prompt; they are to be measured on the made picture before anything is generated.",
+        "The flour marks must be clearly visible but small, and nothing else in the picture is white powder."
+      ]
+    },
+    {
+      "assetId": "s6_tokyo.asset.c07_apron_star_headband",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s6_tokyo.c07_apron_star_headband",
+      "caseIds": [
+        "s6_ep07"
+      ],
+      "description": "Case 07 M3 choice (the right one): Hoshi-ya's dark blue apron with a white star badge, a white headband hung over the hook.",
+      "prompt": "A dark blue cotton cook's apron hanging flat on a simple wooden wall hook, seen from the front, with a round white badge pinned on its chest in the shape of a five-pointed white star; a folded white cotton cook's headband hangs over the same hook above the apron. A small flour dusting on the apron's hem. Plain light cream wall behind. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_07/apron_star_headband.webp",
+      "references": [
+        "s6_tokyo.asset.char_taiga_base"
+      ],
+      "status": "generated",
+      "notes": [
+        "Drawn first: the two wrong aprons reference it and change only one thing each."
+      ]
+    },
+    {
+      "assetId": "s6_tokyo.asset.c07_apron_moon_headband",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s6_tokyo.c07_apron_moon_headband",
+      "caseIds": [
+        "s6_ep07"
+      ],
+      "description": "Case 07 M3 choice (wrong): the same apron and headband, but a white crescent-moon badge.",
+      "prompt": "The same dark blue cotton cook's apron on the same wooden wall hook, the same view, light and cream wall as the reference, with the same folded white cotton headband over the hook; the only change: the white badge on its chest is a crescent moon, not a star. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_07/apron_moon_headband.webp",
+      "references": [
+        "s6_tokyo.asset.c07_apron_star_headband"
+      ],
+      "status": "generated"
+    },
+    {
+      "assetId": "s6_tokyo.asset.c07_apron_star_cap",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s6_tokyo.c07_apron_star_cap",
+      "caseIds": [
+        "s6_ep07"
+      ],
+      "description": "Case 07 M3 choice (wrong): the same apron with the white star badge, but a tall white cook's cap on the hook instead of a headband.",
+      "prompt": "The same dark blue cotton cook's apron on the same wooden wall hook, the same view, light and cream wall as the reference, with the same white five-pointed star badge; the only change: a tall pleated white cook's cap hangs over the hook instead of the folded headband. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_07/apron_star_cap.webp",
+      "references": [
+        "s6_tokyo.asset.c07_apron_star_headband"
+      ],
+      "status": "generated"
+    },
+    {
+      "assetId": "s6_tokyo.asset.c08_plaque_rack",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s6_tokyo.c08_plaque_rack",
+      "caseIds": [
+        "s6_ep08"
+      ],
+      "description": "Case 08 M1 look round: Meiji Shrine at 7 AM, the rack of wish plaques and the blank notice beside it.",
+      "prompt": "Meiji Shrine in Tokyo in the early morning: on the left, a huge plain wooden torii gate (about 4% to 34% of the width, 5% to 75% of the height) over a wide gravel path that runs down the middle to the bottom; tall green forest trees behind; on the upper right, the shrine's wooden buildings with green copper roofs (about 55% to 98% of the width, 5% to 42% of the height); in front of them, on the right, a wooden rack hung with many small pale wooden wish plaques tied with red strings, their faces blank (about 56% to 92% of the width, 46% to 80% of the height); just left of the rack, a small plain wooden notice board on a post, blank, nothing written (about 42% to 52% of the width, 46% to 74% of the height). Calm morning light through the trees, nobody near. Nothing written anywhere.",
+      "stylePreset": "tokyo_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_08/plaque_rack.webp",
+      "references": [
+        "s6_tokyo.asset.meiji_shrine"
+      ],
+      "status": "generated",
+      "notes": [
+        "The spot areas of s6_ep08 M1 follow this prompt; they are to be measured on the made picture before anything is generated."
+      ]
+    },
+    {
+      "type": "object",
+      "use": "puzzle",
+      "caseIds": [
+        "s6_ep08"
+      ],
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "references": [],
+      "status": "generated",
+      "assetId": "s6_tokyo.asset.c08_plaque_star_bowl",
+      "subject": "s6_tokyo.c08_plaque_star_bowl",
+      "description": "Case 08 M1 choice (the right one): Taiga's wish plaque, a star and a ramen bowl drawn on it.",
+      "prompt": "A small pale wooden Japanese wish plaque (a five-sided board with a pointed top), seen straight from the front, hanging by a red string; on its face, two simple hand-drawn ink pictures side by side: a five-pointed star on the left and a steaming ramen bowl with chopsticks on the right. Plain soft green-grey background. No letters, numbers or writing.",
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_08/plaque_star_bowl.webp",
+      "notes": [
+        "Drawn first: the two wrong plaques reference it and change only one picture each."
+      ]
+    },
+    {
+      "type": "object",
+      "use": "puzzle",
+      "caseIds": [
+        "s6_ep08"
+      ],
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "references": [
+        "s6_tokyo.asset.c08_plaque_star_bowl"
+      ],
+      "status": "generated",
+      "assetId": "s6_tokyo.asset.c08_plaque_star_fish",
+      "subject": "s6_tokyo.c08_plaque_star_fish",
+      "description": "Case 08 M1 choice (wrong): the same plaque, a star and a fish.",
+      "prompt": "The same small pale wooden wish plaque, red string, view, light and background as the reference, with the same five-pointed star on the left; the only change: the picture on the right is a simple hand-drawn fish, not a ramen bowl. No letters, numbers or writing.",
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_08/plaque_star_fish.webp"
+    },
+    {
+      "type": "object",
+      "use": "puzzle",
+      "caseIds": [
+        "s6_ep08"
+      ],
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "references": [
+        "s6_tokyo.asset.c08_plaque_star_bowl"
+      ],
+      "status": "generated",
+      "assetId": "s6_tokyo.asset.c08_plaque_moon_bowl",
+      "subject": "s6_tokyo.c08_plaque_moon_bowl",
+      "description": "Case 08 M1 choice (wrong): the same plaque, a moon and a ramen bowl.",
+      "prompt": "The same small pale wooden wish plaque, red string, view, light and background as the reference, with the same steaming ramen bowl on the right; the only change: the picture on the left is a simple hand-drawn crescent moon, not a star. No letters, numbers or writing.",
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_08/plaque_moon_bowl.webp"
+    },
+    {
+      "assetId": "s6_tokyo.asset.c08_notebook_pages",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s6_tokyo.c08_notebook_pages",
+      "caseIds": [
+        "s6_ep08"
+      ],
+      "description": "Case 08 M3 lens: Taiga's notebook pages laid out on a wooden shrine bench, with the folded blue strip.",
+      "prompt": "Seen from straight above, an old wooden bench at Meiji Shrine in soft morning light with a few green leaves on it. Laid out on it, left to right: a cream notebook page with a small ink drawing of a ramen bowl at its top (about 5% to 26% of the width, 21% to 76% of the height); a second cream page with a small ink drawing of a five-pointed star at its top (about 30% to 51% of the width, 21% to 76% of the height); a third cream page with a small pencil drawing of a grey cap seen from behind at its top (about 56% to 77% of the width, 20% to 55% of the height), and just below it a narrow cream paper slip clipped to it, with a soft white smudge of flour across its middle (about 56% to 77% of the width, 60% to 76% of the height); on the right, a small folded strip of blue paper, closed (about 81% to 96% of the width, 34% to 51% of the height). The pages have faint ruled lines but no writing at all. An open small notebook with a dark blue cover lies at the bottom right edge. Open bench wood along the bottom. No letters, numbers or writing anywhere.",
+      "stylePreset": "tokyo_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_08/notebook_pages.webp",
+      "references": [],
+      "status": "generated",
+      "notes": [
+        "The lens spots of s6_ep08 M3 follow this prompt; they are to be measured on the made picture before anything is generated.",
+        "The blue strip stays folded: its words are told only in Case 12."
+      ]
+    },
+    {
+      "assetId": "s6_tokyo.asset.c09_pier_boards",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s6_tokyo.c09_pier_boards",
+      "caseIds": [
+        "s6_ep09"
+      ],
+      "description": "Case 09 M1 lens: the Asakusa water-bus pier at 6 PM, two blank timetable boards, a worn plate under the right one, the water bus and the ticket window.",
+      "prompt": "The water-bus pier at Asakusa on the Sumida River, Tokyo, at 6 PM, soft pink evening light, seen from the pier deck. On the left, a long low glass water bus moored at the pier (about 4% to 36% of the width, 37% to 74% of the height). In the middle, two tall timetable boards on posts side by side, both blank white with empty ruled rows, no writing: the left board (about 40% to 57% of the width, 18% to 62% of the height) and the right board (about 61% to 78% of the width, 18% to 62% of the height); under the right board, on its post, a small weathered metal name plate, blank and rain-worn (about 62% to 77% of the width, 66% to 76% of the height). On the right, a small wooden ticket booth with a glass window (about 81% to 98% of the width, 28% to 72% of the height); propped in its window, one small blank paper ticket (about 84% to 95% of the width, 40% to 54% of the height). A red bridge and the slim white Tokyo Skytree far behind on the far bank. Open wooden pier deck along the bottom. Nobody on the pier. Nothing written anywhere: no letters or numbers.",
+      "stylePreset": "tokyo_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_09/pier_boards.webp",
+      "references": [
+        "s6_tokyo.asset.sumida_pier"
+      ],
+      "status": "generated",
+      "notes": [
+        "The lens spots of s6_ep09 M1 follow this prompt; they are to be measured on the made picture before anything is generated.",
+        "The game writes the boards' times and the plate's words over the blank boards."
+      ]
+    },
+    {
+      "assetId": "s6_tokyo.asset.c09_hirano_ticket",
+      "type": "character",
+      "use": "puzzle",
+      "subject": "s6_tokyo.hirano",
+      "pose": "base",
+      "caseIds": [
+        "s6_ep09"
+      ],
+      "description": "Mrs. Hirano, the water-bus ticket seller (made up): Case 09 M2 witness.",
+      "prompt": "Mrs. Hirano, a brisk, kind Japanese woman in her forties who sells water-bus tickets, short neat hair, small round glasses, a light blue pier uniform jacket with a white collar and a small plain cap, a pencil behind her ear, holding a small book of ticket stubs, a friendly, busy smile. Plain soft background.",
+      "stylePreset": "character",
+      "width": 1024,
+      "height": 1536,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_06_tokyo/characters/hirano_ticket.webp",
+      "references": [],
+      "status": "generated",
+      "notes": [
+        "Not a season character: a witness of Case 09 M2's talk.",
+        "A person of one case: type character, subject s6_tokyo.<name>, drawn in the character style."
+      ]
+    },
+    {
+      "assetId": "s6_tokyo.asset.c09_hana_note",
+      "type": "document",
+      "use": "puzzle",
+      "subject": "s6_tokyo.c09_hana_note",
+      "caseIds": [
+        "s6_ep09"
+      ],
+      "description": "Case 09 M3 record: Hana's notebook page, blank (the game writes Kaneda's words on it).",
+      "prompt": "A single cream notebook page with faint ruled lines lying flat on the wooden counter of a water-bus ticket booth, seen from straight above in soft evening light: the page is completely blank, no writing, no letters, no numbers; it fills the middle of the picture from about 31% to 69% of the width and from 11% to 90% of the height, its four edges fully visible and straight. A yellow hair clip lies on the counter near the bottom left corner, outside the page. Nothing else on the page.",
+      "stylePreset": "object",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_09/hana_note.webp",
+      "references": [],
+      "status": "generated",
+      "notes": [
+        "Measure the page's four corners, crop and layout on the made picture and correct s6_ep09 M3 play.records.first before anything is generated."
+      ]
+    },
+    {
+      "assetId": "s6_tokyo.asset.c09_ticket_stub",
+      "type": "document",
+      "use": "puzzle",
+      "subject": "s6_ep09_e3",
+      "caseIds": [
+        "s6_ep09"
+      ],
+      "description": "Case 09 M3 record: the water-bus ticket stub from Mrs. Hirano's book, blank (the game writes it).",
+      "prompt": "A single pale blue paper ticket stub, a wide rectangle with a perforated torn edge on its right side and a small printed wave pattern only along its top border, lying flat on the same wooden ticket-booth counter, seen from straight above in soft evening light: the stub is blank, no letters, no numbers; it fills the middle of the picture from about 21% to 79% of the width and from 26% to 74% of the height, its edges fully visible. The corner of an open stub book with more blank stubs at the bottom right edge. Nothing written anywhere.",
+      "stylePreset": "object",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_09/ticket_stub.webp",
+      "references": [],
+      "status": "generated",
+      "notes": [
+        "Measure the stub's four corners, crop and layout on the made picture and correct s6_ep09 M3 play.records.second before anything is generated.",
+        "The same stub is the evidence shown again in Cases 10-11 (s6_ep09_e4, the Broken Alibi) if those cases want its picture."
+      ]
+    },
+    {
+      "assetId": "s6_tokyo.asset.c10_find_cap",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s6_tokyo.c10_find_cap",
+      "caseIds": [
+        "s6_ep10"
+      ],
+      "description": "Case 10 M1's find: Mr. Kaneda's grey cap with a little flour on the brim, laid on the office coat stand.",
+      "prompt": "A plain grey wool cap with a short curved brim, seen from the front and a little to the side, a light dusting of white flour on the front of the brim, as if hanging from a hook. Alone on a plain flat pure white background with nothing else in the picture, the whole thing inside the frame with a clear white margin all round, so it can hang on a coat stand in a lamp-lit office. No logo, no badge, no letters or numbers anywhere. The background is pure flat white (#FFFFFF) edge to edge: NOT paper, NOT parchment, no texture, no border, no vignette.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_10/find_cap.webp",
+      "references": [],
+      "status": "generated",
+      "notes": [
+        "A search cut-out (finds[].picture): the app places it on the coat stand of locations/kaneda_office.webp.",
+        "Made on a plain white background (gpt-image-2 makes no transparency); the background is cut away after making, before the search is measured: the game lays it on the scene as a cut-out."
+      ]
+    },
+    {
+      "assetId": "s6_tokyo.asset.c10_find_receipt",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s6_tokyo.c10_find_receipt",
+      "caseIds": [
+        "s6_ep10"
+      ],
+      "description": "Case 10 M1's find: Mr. Kaneda's copy of Nabe-ya's receipt, folded once, as if half under a coffee cup.",
+      "prompt": "The same small white shop receipt as the reference, folded once and a little crumpled, a tiny blue drawing of a cooking pot at the top, faint empty lines, lying flat as if on a desk. Alone on a plain flat pure white background with nothing else in the picture, the whole thing inside the frame with a clear white margin all round, with a soft contact shadow. No readable letters or numbers anywhere. The background is pure flat white (#FFFFFF) edge to edge: NOT paper, NOT parchment, no texture, no border, no vignette.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_10/find_receipt.webp",
+      "references": [
+        "s6_tokyo.asset.ev_rain_cover_receipt"
+      ],
+      "status": "generated",
+      "notes": [
+        "A search cut-out: the app lays it on the desk under the coffee cup of locations/kaneda_office.webp. Drawn from Nabe-ya's receipt (the shop's copy) so both look alike.",
+        "Made on a plain white background (gpt-image-2 makes no transparency); the background is cut away after making, before the search is measured: the game lays it on the scene as a cut-out."
+      ]
+    },
+    {
+      "assetId": "s6_tokyo.asset.c10_find_plan",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s6_tokyo.c10_find_plan",
+      "caseIds": [
+        "s6_ep10"
+      ],
+      "description": "Case 10 M1's find: the Old Tokyo plan, a drawing of a noodle cup with a red temple gate and a small rickshaw, pinned to the board.",
+      "prompt": "One sheet of cream drawing paper held by a red pin at the top: a neat pencil and watercolour drawing of a paper noodle cup with a small red temple gate with a tiny rickshaw under it drawn on the cup, and below it a column of seven short blank lines with a round brown coffee ring stain over the last one. Seen straight on, as if pinned to a cork board. Alone on a plain flat pure white background with nothing else in the picture, the whole thing inside the frame with a clear white margin all round, with a soft shadow. No letters or numbers anywhere. The background is pure flat white (#FFFFFF) edge to edge: NOT paper, NOT parchment, no texture, no border, no vignette.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_10/find_plan.webp",
+      "references": [
+        "s6_tokyo.asset.c10_plan_board"
+      ],
+      "status": "generated",
+      "notes": [
+        "A search cut-out: the app pins it on the cork board, next to the window, of locations/kaneda_office.webp. Its cup and gate match the Old Tokyo plan on c10_plan_board.",
+        "Made on a plain white background (gpt-image-2 makes no transparency); the background is cut away after making, before the search is measured: the game lays it on the scene as a cut-out."
+      ]
+    },
+    {
+      "assetId": "s6_tokyo.asset.c10_plan_board",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s6_tokyo.c10_plan_board",
+      "caseIds": [
+        "s6_ep10"
+      ],
+      "description": "Case 10 M2's lens scene: a close view of Mr. Kaneda's cork board with four plans and a small step card.",
+      "prompt": "A close, straight-on view of a large cork board on an office wall in Ginza, Tokyo, in warm evening lamp light, filling the whole picture. Four sheets of paper are pinned to it in two rows, well apart, with a clear strip of bare cork across the middle of the picture: top left, a wide sheet with a pencil drawing of a small wooden stage with two big cooking pots and a long table; top right, a sheet with a drawing of a paper noodle cup with a red chili pepper on the cup; bottom left, a sheet with a drawing of a paper noodle cup with a blue sea wave on the cup; bottom right, about a fifth of the width from the right edge, a sheet with a drawing of a paper noodle cup with a small red gate and a rickshaw on the cup, and just to its right a small blank white index card with a column of short blank lines and a round brown coffee ring stain on its lower part. Red and blue pins. No text, letters or numbers anywhere: every line on the papers is blank.",
+      "stylePreset": "tokyo_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_10/plan_board.webp",
+      "references": [],
+      "status": "generated",
+      "notes": [
+        "UNMEASURED: areas to be measured on the made picture (the stage plan top left, SPICY SKY top right, SEA SALT bottom left, OLD TOKYO bottom right with its step card just right of it; the lens waits on the bare cork in the middle).",
+        "The plans' names and the steps are the app's words (each spot's line), never drawn."
+      ]
+    },
+    {
+      "assetId": "s6_tokyo.asset.c11_wait_pillar_near",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s6_tokyo.c11_wait_pillar_near",
+      "caseIds": [
+        "s6_ep11"
+      ],
+      "description": "Case 11 M1's right choice: a tall pillar right next to the Skytree deck's glass floor.",
+      "prompt": "Inside the observation deck of the Tokyo Skytree in late-afternoon light, huge curved windows with the city far below in the background. In the centre of the picture, a square glass floor panel set in the grey floor; right next to it, touching its right edge, a tall, wide, white round pillar from floor to ceiling, big enough for a man to stand behind unseen. No people. Calm and bright. No text, letters or numbers anywhere.",
+      "stylePreset": "tokyo_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_11/wait_pillar_near.webp",
+      "references": [
+        "s6_tokyo.asset.skytree_deck"
+      ],
+      "status": "generated",
+      "notes": [
+        "A choice picture of M1's look round (explore.choices): drawn first; the two wrong places reference it so all three share the same view and light."
+      ]
+    },
+    {
+      "assetId": "s6_tokyo.asset.c11_wait_bench_near",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s6_tokyo.c11_wait_bench_near",
+      "caseIds": [
+        "s6_ep11"
+      ],
+      "description": "Case 11 M1's wrong choice: a low bench right next to the glass floor (near, but nothing to hide behind).",
+      "prompt": "The same view as the reference, exactly: the Skytree observation deck with the square glass floor panel in the centre, with only this change: there is no pillar; right next to the glass floor, touching its right edge, stands a low, short wooden bench, only knee high, that could hide nobody. No people. No text, letters or numbers anywhere.",
+      "stylePreset": "tokyo_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_11/wait_bench_near.webp",
+      "references": [
+        "s6_tokyo.asset.c11_wait_pillar_near"
+      ],
+      "status": "generated",
+      "notes": [
+        "Differs from the right picture only by what the plan names: a low bench instead of a tall pillar."
+      ]
+    },
+    {
+      "assetId": "s6_tokyo.asset.c11_wait_pillar_far",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s6_tokyo.c11_wait_pillar_far",
+      "caseIds": [
+        "s6_ep11"
+      ],
+      "description": "Case 11 M1's wrong choice: a tall pillar by the lift doors, far from the glass floor.",
+      "prompt": "The same deck, light and style as the reference, seen from the far end: in the centre, closed silver lift doors in a wall, and right next to them the same tall, wide, white round pillar; the square glass floor panel is small and far away in the distance, near the windows. No people. No text, letters, numbers or signs anywhere.",
+      "stylePreset": "tokyo_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_11/wait_pillar_far.webp",
+      "references": [
+        "s6_tokyo.asset.c11_wait_pillar_near"
+      ],
+      "status": "generated",
+      "notes": [
+        "Differs from the right picture only by what the plan names: the tall pillar is by the lift, far from the glass floor."
+      ]
+    },
+    {
+      "assetId": "s6_tokyo.asset.c11_strip_white_words",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s6_ep06_e2",
+      "caseIds": [
+        "s6_ep06",
+        "s6_ep11"
+      ],
+      "description": "Mr. Ono's own recipe strip (the decoy): a white paper strip with lines of brush writing. Case 11 M3's right choice.",
+      "prompt": "A single narrow strip of plain white Japanese paper, about as long as a hand, lying flat and straight on a plain light background, seen from above, with three short lines of black brush strokes that look like writing but are not readable. Soft shadow. No readable letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_11/strip_white_words.webp",
+      "references": [],
+      "status": "generated",
+      "notes": [
+        "Drawn first of the three strips; the other two reference it (same size, shape and view). If Case 06 plans its own picture of Ono's strip, one file should serve both (the lead keeps one)."
+      ]
+    },
+    {
+      "assetId": "s6_tokyo.asset.c11_strip_blue_words",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s6_ep08_e4",
+      "caseIds": [
+        "s6_ep08",
+        "s6_ep11",
+        "s6_ep12"
+      ],
+      "description": "Grandma's seventh step: the small blue paper strip with lines of brush writing. Case 11 M3's wrong choice (never given).",
+      "prompt": "The same strip as the reference, exactly, with only this change: the paper is soft blue instead of white, a little old. The same three short lines of black brush strokes, not readable. Plain light background, seen from above. No readable letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_11/strip_blue_words.webp",
+      "references": [
+        "s6_tokyo.asset.c11_strip_white_words"
+      ],
+      "status": "generated",
+      "notes": [
+        "Differs from the right strip by its colour only (the plan: never Grandma's strip). If Case 08 plans its own picture of the blue strip, one file should serve both."
+      ]
+    },
+    {
+      "assetId": "s6_tokyo.asset.c11_strip_white_blank",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s6_tokyo.c11_strip_white_blank",
+      "caseIds": [
+        "s6_ep11"
+      ],
+      "description": "Case 11 M3's wrong choice: a white paper strip with nothing on it.",
+      "prompt": "The same white strip as the reference, exactly, with only this change: there are no brush strokes at all; the paper is completely blank. Plain light background, seen from above.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_11/strip_white_blank.webp",
+      "references": [
+        "s6_tokyo.asset.c11_strip_white_words"
+      ],
+      "status": "generated",
+      "notes": [
+        "Differs from the right strip only by having no step written on it."
+      ]
+    },
+    {
+      "assetId": "s6_tokyo.asset.c12_basket_dried_sardines",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s6_tokyo.c12_basket_dried_sardines",
+      "caseIds": [
+        "s6_ep12"
+      ],
+      "description": "Case 12 M1's right choice: a round bamboo basket full of small dried silver sardines.",
+      "prompt": "A shallow round bamboo basket seen from a little above, full of small whole dried sardines: hard, dry, silver-grey little fish lying every way, at a Tokyo fish stall in soft dawn light. Plain warm background. No ice. No text, letters, numbers or price tags anywhere.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_12/basket_dried_sardines.webp",
+      "references": [],
+      "status": "generated",
+      "notes": [
+        "A choice picture of M1's look round: drawn first; the two wrong baskets reference it so all three share size, view and light."
+      ]
+    },
+    {
+      "assetId": "s6_tokyo.asset.c12_basket_fresh_sardines",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s6_tokyo.c12_basket_fresh_sardines",
+      "caseIds": [
+        "s6_ep12"
+      ],
+      "description": "Case 12 M1's wrong choice: small fresh silver sardines lying on ice.",
+      "prompt": "The same view, size and light as the reference, with only this change: the basket is a shallow tray of crushed white ice with small fresh, shiny, wet silver sardines laid in neat rows on it (not dried). Plain warm background. No text, letters, numbers or price tags anywhere.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_12/basket_fresh_sardines.webp",
+      "references": [
+        "s6_tokyo.asset.c12_basket_dried_sardines"
+      ],
+      "status": "generated",
+      "notes": [
+        "Differs from the right picture only by what Mika's words name: on ice, not dried (still small silver fish)."
+      ]
+    },
+    {
+      "assetId": "s6_tokyo.asset.c12_basket_dried_shrimp",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s6_tokyo.c12_basket_dried_shrimp",
+      "caseIds": [
+        "s6_ep12"
+      ],
+      "description": "Case 12 M1's wrong choice: a bamboo basket of small dried pink shrimp.",
+      "prompt": "The same bamboo basket, view, size and light as the reference, with only this change: it is full of small dried pink-orange shrimp instead of fish. No ice. Plain warm background. No text, letters, numbers or price tags anywhere.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_12/basket_dried_shrimp.webp",
+      "references": [
+        "s6_tokyo.asset.c12_basket_dried_sardines"
+      ],
+      "status": "generated",
+      "notes": [
+        "Differs from the right picture only by what Mika's words name: dried, but shrimp, not silver fish."
+      ]
+    },
+    {
+      "assetId": "s6_tokyo.asset.c12_stage_setup",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s6_tokyo.c12_stage_setup",
+      "caseIds": [
+        "s6_ep12"
+      ],
+      "description": "Case 12 M2's 'before': Grandma's set-up picture of Hoshi-ya's cooking stage at the Ramen Cup, ready for all seven steps.",
+      "prompt": "A small wooden cooking stage at a ramen festival in Ueno Park, Tokyo, seen straight on and filling the picture, early morning, cherry blossom at the edges: a blue cloth curtain with a white star hangs at the back; a long wooden table runs across the lower middle. On it, well apart from each other: at the left end, a big steel ladle hanging on a hook on a post (about a tenth of the width from the left edge); left of centre, a big steel stock pot on a gas burner with its round steel lid on; right of centre, on the table front, a neat stack of white ramen bowls; at the right end, about a sixth of the width from the right edge, a small round clay pot on a little low burner with a small blue flame. No people. No text, letters or numbers anywhere.",
+      "stylePreset": "tokyo_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_12/stage_setup.webp",
+      "references": [
+        "s6_tokyo.asset.ramen_cup"
+      ],
+      "status": "generated",
+      "notes": [
+        "spot_difference 'before' (play.compare.before): drawn first. UNMEASURED: the four change areas are to be measured on the made pair."
+      ]
+    },
+    {
+      "assetId": "s6_tokyo.asset.c12_stage_now",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s6_tokyo.c12_stage_now",
+      "caseIds": [
+        "s6_ep12"
+      ],
+      "description": "Case 12 M2's 'after': the same stage this morning, four things missing.",
+      "prompt": "The same picture exactly as the reference, with only these changes: the big ladle and its hook are gone from the post at the left (the post is bare); the big steel stock pot has no lid (open top, a little steam); the stack of white bowls is gone (bare table there); the small clay pot and its little low burner at the right end are gone (bare table there). Everything else, every colour, line and shadow, stays exactly the same. No people. No text, letters or numbers anywhere.",
+      "stylePreset": "tokyo_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_12/stage_now.webp",
+      "references": [
+        "s6_tokyo.asset.c12_stage_setup"
+      ],
+      "status": "generated",
+      "notes": [
+        "spot_difference 'after' (play.compare.after): the same view and size as stage_setup; four changes only, each well apart and at least 120 px wide."
+      ]
+    }
+  ],
+  "notes": [
+    "Season 6 (Tokyo), STEP 1 of create-season: every picture planned, none made. No OpenAI call was made.",
+    "tokyo_scene is the season's own scene style (watercolour and ink like a gentle woodblock print), so it never reads as London's postcards, Paris's oil, Rome's sketchbook or New York's art-deco gouache. Characters and objects use the shared character and object styles."
+  ]
+}

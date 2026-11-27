@@ -1,0 +1,924 @@
+{
+  "schemaVersion": 1,
+  "caseId": "s6_ep09",
+  "seasonId": "s6_tokyo",
+  "number": 9,
+  "actId": "act3",
+  "title": "The Water Bus Alibi",
+  "synopsis": [
+    "Mr. Kaneda says he was on a boat.",
+    "The pier keeps its own record."
+  ],
+  "goal": "Was Mr. Kaneda on the water bus at 6:30 PM?",
+  "characters": [
+    "hana_sato",
+    "riku_aoki",
+    "kenji_kaneda",
+    "ken_ishida"
+  ],
+  "locations": [
+    "sumida_river"
+  ],
+  "missions": [
+    {
+      "missionId": "s6_ep09_m1",
+      "slot": "m1",
+      "placeId": "s6_tokyo.sumida_pier",
+      "puzzle": {
+        "paletteId": "lens_inspect_word",
+        "surface": "mission",
+        "engineTable": "inspections",
+        "missionType": "wordInput",
+        "answerSpec": {
+          "answer": "WEEKEND",
+          "acceptedAnswers": [
+            "WEEKEND",
+            "weekend",
+            "WEEKENDS",
+            "weekends"
+          ]
+        },
+        "assetNeeds": [
+          "s6_tokyo.asset.c09_pier_boards"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "Played under the glass (InspectScene) at the pier: two blank timetable boards, a water bus, a sample ticket in the ticket window. The board with a 6:30 PM boat (the one Kaneda names) is the Saturday-and-Sunday board; its worn name plate leads to the typed word WEEKEND (Hana: Saturday and Sunday are the weekend). So on a Thursday there is no 6:30 PM boat: only 6:00 PM and 7:20 PM (c1).",
+          "The boards and the ticket are blank in the picture; the times are the app's words (each spot's line).",
+          "Areas follow the prompt of pier_boards.webp (drawn for this puzzle) and are to be measured on the made picture before anything is generated; no two areas overlap."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s6_ep08_c3",
+          "use": "textMention",
+          "note": "The voice in the alley, last Thursday at 6:30 PM; Kaneda says he was on the water bus then."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s6_ep09_c1",
+        "evidence": "s6_ep09_e1"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "application",
+        "objective": "두 시간표(Monday to Friday / Saturday and Sunday)를 비교해 6:30 PM 배가 있는 쪽을 찾고, 하나의 말(Saturday and Sunday are the weekend)로 지워진 단어 WEEKEND를 쓴다.",
+        "skill": "vocabulary",
+        "expressions": [
+          "Monday to Friday",
+          "Saturday and Sunday are the weekend."
+        ]
+      },
+      "play": {
+        "title": "Two Boards",
+        "location": "ASAKUSA PIER",
+        "story": [
+          "Thursday, 6 PM. One week to the day.",
+          "A water bus is a boat on the river. It stops at piers.",
+          "Hana points. \"The timetables!\""
+        ],
+        "letterIntro": "What you know:",
+        "letter": "Water buses leave from this pier.\nMr. Kaneda says, \"I was on the 6:30 PM boat.\"\nThere are two timetable boards.\nOne board is for Monday to Friday.\nOne board is for Saturday and Sunday.\nHana: \"Saturday and Sunday are the weekend.\"\nA ticket shows the day and the boat time.",
+        "question": "Which board has a 6:30 PM boat? Type the worn word.",
+        "prompt": "THIS BOARD: _______ BOATS",
+        "hints": [
+          "Find the 6:30 PM boat on a board.",
+          "Which days is that board for? One word for both."
+        ],
+        "successMessage": "WEEKEND boats! The 6:30 PM boat is only on the weekend.",
+        "transition": [
+          "Last Thursday was not the weekend.",
+          "On Thursday, boats leave at 6:00 PM and 7:20 PM.",
+          "Riku stops his rickshaw by the pier. \"Hi, Hana!\""
+        ],
+        "feedback": {
+          "SATURDAY": "Saturday and Sunday. One word for both days?",
+          "SUNDAY": "Saturday and Sunday. One word for both days?",
+          "WEEKDAY": "That board has no 6:30 PM boat. Look again."
+        },
+        "orderFeedback": "Right letters, wrong order.",
+        "mapX": 0.74,
+        "mapY": 0.32,
+        "clue": {
+          "title": "TWO BOATS",
+          "value": "THURSDAY · 6:00 PM · 7:20 PM",
+          "note": "Thursday has two evening boats: 6:00 PM and 7:20 PM. No 6:30 PM boat.",
+          "symbol": "clock"
+        },
+        "evidence": {
+          "name": "The Pier Timetables",
+          "icon": "clock",
+          "description": "Monday to Friday: 6:00 PM, 7:20 PM. Saturday and Sunday: 6:00 PM, 6:30 PM, 7:20 PM.",
+          "inscription": "The 6:30 PM boat runs only on the weekend."
+        },
+        "inspect": {
+          "picture": {
+            "file": "assets/seasons/season_06_tokyo/cases/case_09/pier_boards.webp",
+            "pixels": {
+              "width": 1536,
+              "height": 1024
+            },
+            "measuredOn": "sha256:8407b2b00af672dc03440bc1f92e0b4f85f3b0bcc478327bb43c78bb756f54a4"
+          },
+          "place": "The water-bus pier at Asakusa",
+          "task": "Which board has a 6:30 PM boat?",
+          "nextTask": "Now tap Label below and read the plate.",
+          "dragGuide": "Move the glass over the pier.",
+          "tapGuide": "Or tap a board.",
+          "missLine": "Nothing here. Look at the boards.",
+          "spots": [
+            {
+              "id": "boat",
+              "kind": "exhibit",
+              "title": "THE WATER BUS",
+              "label": "A long glass water bus",
+              "areas": [
+                [
+                  20,
+                  505,
+                  525,
+                  780
+                ]
+              ],
+              "line": "A water bus waits at the pier.",
+              "checks": [
+                0
+              ]
+            },
+            {
+              "id": "board_week",
+              "kind": "exhibit",
+              "title": "THE LEFT BOARD",
+              "label": "A timetable board on the left",
+              "areas": [
+                [
+                  535,
+                  330,
+                  740,
+                  680
+                ]
+              ],
+              "line": "Monday to Friday. Evening boats: 6:00 PM, 7:20 PM.",
+              "checks": [
+                3
+              ]
+            },
+            {
+              "id": "board_weekend",
+              "kind": "match",
+              "title": "THE RIGHT BOARD",
+              "label": "A timetable board on the right",
+              "areas": [
+                [
+                  780,
+                  320,
+                  1000,
+                  690
+                ]
+              ],
+              "line": "Saturday and Sunday. Boats: 6:00, 6:30 and 7:20 PM.",
+              "checks": [
+                1,
+                4
+              ]
+            },
+            {
+              "id": "ticket",
+              "kind": "exhibit",
+              "title": "A SAMPLE TICKET",
+              "label": "A ticket in the window",
+              "areas": [
+                [
+                  1370,
+                  590,
+                  1475,
+                  675
+                ]
+              ],
+              "line": "A sample ticket: the day, the boat time, from, to.",
+              "checks": [
+                6
+              ]
+            },
+            {
+              "id": "plate",
+              "kind": "label",
+              "title": "THE NAME PLATE",
+              "label": "A worn plate under the right board",
+              "areas": [
+                [
+                  845,
+                  705,
+                  985,
+                  790
+                ]
+              ],
+              "line": "The board's name. The rain wore one word away.",
+              "checks": [
+                2
+              ],
+              "requires": "board_weekend",
+              "lockedLine": "A worn plate. Which board is it for?"
+            }
+          ],
+          "labelTitle": "THE NAME PLATE",
+          "labelRoom": "ASAKUSA PIER",
+          "labelWorn": "THIS BOARD: _______ BOATS",
+          "taskLine": 5,
+          "lensAt": [
+            760,
+            900
+          ],
+          "inside": [
+            20,
+            20,
+            1516,
+            1004
+          ]
+        },
+        "discovery": {
+          "type": "deduction",
+          "title": "NO 6:30 BOAT ON THURSDAY",
+          "detail": "Thursday boats: 6:00 PM and 7:20 PM. Which one did he take?"
+        }
+      }
+    },
+    {
+      "missionId": "s6_ep09_m2",
+      "slot": "m2",
+      "placeId": "s6_tokyo.sumida_pier",
+      "puzzle": {
+        "paletteId": "witness_compare",
+        "surface": "mission",
+        "engineTable": "dialogues",
+        "missionType": "multipleChoice",
+        "answerSpec": {
+          "answer": "boat_720",
+          "options": [
+            {
+              "id": "boat_630",
+              "label": "The 6:30 PM boat",
+              "feedback": "Only Mr. Kaneda says 6:30. Who saw him?"
+            },
+            {
+              "id": "boat_720",
+              "label": "The 7:20 PM boat"
+            },
+            {
+              "id": "boat_600",
+              "label": "The 6:00 PM boat",
+              "feedback": "Nobody says 6:00. Ask again."
+            }
+          ]
+        },
+        "assetNeeds": [
+          "s6_tokyo.asset.sumida_pier",
+          "s6_tokyo.asset.char_riku_base",
+          "s6_tokyo.asset.c09_hirano_ticket",
+          "s6_tokyo.asset.char_kenji_base"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "Played as a talk (DialogueScene) on the pier: Riku (who passes the pier every evening) and Mrs. Hirano, the ticket seller (works every Thursday), both say the 7:20 PM boat; Mr. Kaneda, on Hana's phone, says the 6:30 PM boat.",
+          "Then: Riku saw him run from the alley behind Hoshi-ya (riku.from): Mission 3 and the final use it.",
+          "The background is the place's own picture (locations/sumida_pier.webp: pier, ticket booth, water bus), which fits this talk as it is. Riku and Kaneda are their base portraits; Mrs. Hirano is made up and has her own portrait.",
+          "Kaneda is only shown to say something the others do not: nobody calls him the thief."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s6_ep09_c1",
+          "use": "textMention",
+          "note": "Thursday boats: 6:00 PM and 7:20 PM."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s6_ep09_c2",
+        "evidence": "s6_ep09_e2"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "comprehension",
+        "objective": "세 사람에게 같은 질문(Which boat did Mr. Kaneda take last Thursday?)을 하고, 같은 배를 말한 두 진술을 찾는다.",
+        "skill": "sentenceMeaning",
+        "expressions": [
+          "Which boat did he take?",
+          "He just made it!"
+        ]
+      },
+      "play": {
+        "title": "Who Saw Him?",
+        "location": "ASAKUSA PIER",
+        "story": [
+          "Riku stops here every evening.",
+          "The ticket seller works every Thursday.",
+          "Hana phones Mr. Kaneda again."
+        ],
+        "letterIntro": "Hana says:",
+        "letter": "Last Thursday, Mr. Kaneda took a water bus.\nHe says he took the 6:30 PM boat.\nAsk Riku and the ticket seller.\nAsk Mr. Kaneda too.\nTwo people say the same boat.",
+        "question": "Which boat did Mr. Kaneda take last Thursday?",
+        "hints": [
+          "Ask each person about the boat.",
+          "Two say the same boat. One says another."
+        ],
+        "successMessage": "Two people say the 7:20 PM boat!",
+        "transition": [
+          "The ticket seller opens her stub book.",
+          "\"I keep half of every ticket.\"",
+          "\"Here is his stub, from last Thursday.\""
+        ],
+        "mapX": 0.74,
+        "mapY": 0.32,
+        "clue": {
+          "title": "HIS TICKET SAYS 7:20",
+          "value": "A TICKET FOR THE 7:20 PM BOAT",
+          "note": "The ticket seller sold him a ticket for the 7:20 PM boat. Riku saw him get on.",
+          "symbol": "ticket"
+        },
+        "evidence": {
+          "name": "The Ticket Seller's Words",
+          "icon": "ticket",
+          "description": "The ticket seller sold Mr. Kaneda a ticket last Thursday. Riku saw him get on.",
+          "inscription": "I sold him a ticket for the 7:20 boat."
+        },
+        "dialogue": {
+          "place": "ASAKUSA PIER",
+          "background": "assets/seasons/season_06_tokyo/locations/sumida_pier.webp",
+          "goal": "Find out which boat he took.",
+          "how": "Ask each person. Note their words.",
+          "guide": "Talk to a person.",
+          "questions": [
+            {
+              "id": "boat",
+              "text": "Which boat did Mr. Kaneda take last Thursday?"
+            },
+            {
+              "id": "when",
+              "text": "When did he come to the pier?"
+            },
+            {
+              "id": "from",
+              "text": "Where did he come from?"
+            }
+          ],
+          "witnesses": [
+            {
+              "id": "riku",
+              "name": "Riku",
+              "title": "THE RICKSHAW PULLER",
+              "portrait": "assets/seasons/season_06_tokyo/characters/riku_base.webp",
+              "description": "a strong young man by his red rickshaw",
+              "greeting": "Hi! I pass this pier every evening.",
+              "answers": {
+                "boat": {
+                  "line": "The 7:20 boat. He just made it!",
+                  "thing": "the 7:20 boat"
+                },
+                "when": {
+                  "line": "At 7:15. He was running.",
+                  "thing": "at 7:15"
+                },
+                "from": {
+                  "line": "From the alley behind Hoshi-ya.",
+                  "thing": "the alley behind Hoshi-ya"
+                }
+              }
+            },
+            {
+              "id": "hirano",
+              "name": "Mrs. Hirano",
+              "title": "THE TICKET SELLER",
+              "portrait": "assets/seasons/season_06_tokyo/characters/hirano_ticket.webp",
+              "description": "a woman in a blue uniform in the booth",
+              "greeting": "Tickets! Oh, a question?",
+              "answers": {
+                "boat": {
+                  "line": "I sold him a ticket for the 7:20 boat.",
+                  "thing": "the 7:20 boat"
+                },
+                "when": {
+                  "line": "Just before the boat left. He was out of breath.",
+                  "thing": "just before the boat"
+                },
+                "from": {
+                  "line": "I did not see. I was in my booth.",
+                  "thing": "not seen"
+                }
+              }
+            },
+            {
+              "id": "kaneda",
+              "name": "Mr. Kaneda",
+              "title": "ON THE PHONE",
+              "portrait": "assets/seasons/season_06_tokyo/characters/kenji_base.webp",
+              "description": "the noodle boss, on Hana's phone",
+              "greeting": "Hello! Always happy to help.",
+              "answers": {
+                "boat": {
+                  "line": "The 6:30 boat, of course!",
+                  "thing": "the 6:30 boat"
+                },
+                "when": {
+                  "line": "At about 6:20. I was early.",
+                  "thing": "at 6:20"
+                },
+                "from": {
+                  "line": "From my office in Ginza.",
+                  "thing": "from Ginza"
+                }
+              }
+            }
+          ],
+          "deduction": {
+            "topic": "boat",
+            "pair": [
+              "riku.boat",
+              "hirano.boat"
+            ],
+            "then": [
+              "riku.from"
+            ],
+            "askLine": "Ask a question.",
+            "anotherLine": "Ask another person.",
+            "readyLine": "Look at two answers.",
+            "compareGoal": "Find two that say the same boat.",
+            "compareHow": "Tap two answers. Are they the same?",
+            "matchLine": "Both say the 7:20 boat.",
+            "offTopicLine": "These are not about the boat.",
+            "checkLine": "Which boat does each one say?",
+            "differentLine": "These two say different boats.",
+            "retryLine": "Try another pair.",
+            "thenGoal": "Where did he come from?",
+            "thenHow": "Ask Riku where he came from.",
+            "doneLine": "He ran from the alley behind Hoshi-ya.",
+            "notesLine": "Your notes are ready."
+          }
+        },
+        "discovery": {
+          "type": "clueFound",
+          "title": "THE 7:20 BOAT",
+          "detail": "Two people say 7:20. He says 6:30. Who is right?"
+        }
+      }
+    },
+    {
+      "missionId": "s6_ep09_m3",
+      "slot": "m3",
+      "placeId": "s6_tokyo.sumida_pier",
+      "puzzle": {
+        "paletteId": "record_mismatch",
+        "surface": "mission",
+        "engineTable": "records",
+        "missionType": "matchPairs",
+        "answerSpec": {
+          "answer": "boat:boat",
+          "options": [
+            {
+              "id": "day",
+              "label": "The day"
+            },
+            {
+              "id": "from",
+              "label": "From"
+            },
+            {
+              "id": "to",
+              "label": "To"
+            },
+            {
+              "id": "boat",
+              "label": "The boat"
+            }
+          ]
+        },
+        "assetNeeds": [
+          "s6_tokyo.asset.c09_hana_note",
+          "s6_tokyo.asset.c09_ticket_stub"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "Played as two records compared (RecordsScene): Hana's note of Kaneda's words on the phone and the stub Mrs. Hirano kept (for Kaneda Noodles). They agree on the day (THURSDAY), from (ASAKUSA PIER) and to (HINODE PIER), and disagree only on the boat: 6:30 PM in his words, 7:20 PM on the stub.",
+          "With Riku's line from Mission 2 (he ran from the alley behind Hoshi-ya at 7:15), the stub puts him near Hoshi-ya, not on a boat, at 6:30 PM: clue c3.",
+          "Both papers are blank in their pictures (a notebook page; a ticket stub); the game writes every word. The sheet corners and layout are written from the prompts and are to be measured on the made pictures (picture.measuredOn) before anything is generated."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s6_ep09_c2",
+          "use": "textMention",
+          "note": "Mrs. Hirano sold him a ticket for the 7:20 PM boat; Riku saw him run from the alley."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s6_ep09_c3",
+        "evidence": "s6_ep09_e3"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "application",
+        "objective": "하나가 받아 적은 카네다의 말과 표의 반쪽을 줄마다 비교해 맞지 않는 한 줄(BOAT: 6:30 PM / 7:20 PM)을 찾는다.",
+        "skill": "sentenceMeaning",
+        "expressions": [
+          "line by line",
+          "One line does not match."
+        ]
+      },
+      "play": {
+        "title": "His Words and His Ticket",
+        "location": "THE TICKET BOOTH",
+        "story": [
+          "The ticket seller puts the stub on the counter.",
+          "A stub is the half of a ticket she keeps.",
+          "Hana puts her note next to it."
+        ],
+        "letterIntro": "Hana says:",
+        "letter": "I wrote Mr. Kaneda's words this morning.\nThe ticket seller keeps half of every ticket.\nThis stub is for Kaneda Noodles.\nRead both papers, line by line.\nOne line does not match.",
+        "question": "Which line does not match?",
+        "hints": [
+          "Tap each paper and read it.",
+          "Look at the boat times on both papers."
+        ],
+        "successMessage": "His words say 6:30 PM. His ticket says 7:20 PM!",
+        "transition": [
+          "He was not on a boat at 6:30 PM.",
+          "Riku saw him run from Hoshi-ya's alley at 7:15.",
+          "Hana whispers, \"The voice in the alley was at 6:30.\""
+        ],
+        "feedback": {
+          "day:day": "Both say THURSDAY.",
+          "from:from": "Both say ASAKUSA PIER.",
+          "to:to": "Both say HINODE PIER."
+        },
+        "mapX": 0.74,
+        "mapY": 0.32,
+        "clue": {
+          "title": "HE RAN FROM THE ALLEY AT 7:15",
+          "value": "RIKU · 7:15 PM · HOSHI-YA'S ALLEY",
+          "note": "His ticket says 7:20, not 6:30. At 7:15, Riku saw him run from Hoshi-ya's alley.",
+          "symbol": "footprint"
+        },
+        "evidence": {
+          "name": "The Ticket Stub",
+          "icon": "ticket",
+          "description": "The ticket seller's half of the ticket, for Kaneda Noodles. Thursday, Asakusa Pier to Hinode Pier.",
+          "inscription": "BOAT: 7:20 PM"
+        },
+        "records": {
+          "first": {
+            "id": "words",
+            "name": "MR. KANEDA'S WORDS",
+            "picture": {
+              "file": "assets/seasons/season_06_tokyo/cases/case_09/hana_note.webp",
+              "pixels": {
+                "width": 1536,
+                "height": 1024
+              },
+              "measuredOn": "sha256:e52f5fd18c14274dd2669d02d38f30da4371d42e2652a9d537940bb1d179b8eb"
+            },
+            "crop": [
+              380,
+              20,
+              1150,
+              1000
+            ],
+            "sheet": {
+              "corners": [
+                [
+                  460,
+                  80
+                ],
+                [
+                  1075,
+                  80
+                ],
+                [
+                  1075,
+                  915
+                ],
+                [
+                  460,
+                  915
+                ]
+              ],
+              "flat": [
+                340,
+                462
+              ],
+              "title": [
+                24,
+                18,
+                316,
+                66
+              ],
+              "rows": [
+                96,
+                172,
+                248,
+                324
+              ],
+              "rowHeight": 56,
+              "labelLeft": 26,
+              "labelRight": 120,
+              "valueLeft": 128,
+              "valueRight": 318,
+              "noteRow": 396,
+              "noteLeft": 26,
+              "reach": 3,
+              "ink": 0.62
+            },
+            "title": "HIS WORDS ON THE PHONE",
+            "lines": [
+              {
+                "id": "day",
+                "label": "DAY",
+                "value": "THURSDAY"
+              },
+              {
+                "id": "from",
+                "label": "FROM",
+                "value": "ASAKUSA PIER"
+              },
+              {
+                "id": "to",
+                "label": "TO",
+                "value": "HINODE PIER"
+              },
+              {
+                "id": "boat",
+                "label": "BOAT",
+                "value": "6:30 PM"
+              }
+            ],
+            "label": "Hana's note, in her notebook",
+            "note": "Written by Hana, Thursday, 8 AM."
+          },
+          "second": {
+            "id": "stub",
+            "name": "THE TICKET STUB",
+            "picture": {
+              "file": "assets/seasons/season_06_tokyo/cases/case_09/ticket_stub.webp",
+              "pixels": {
+                "width": 1536,
+                "height": 1024
+              },
+              "measuredOn": "sha256:b011f3e1b7d9f800b18001bca2d610c9e6b3edfa8d52f076bc9236636c56a784"
+            },
+            "crop": [
+              270,
+              280,
+              1270,
+              740
+            ],
+            "sheet": {
+              "corners": [
+                [
+                  455,
+                  380
+                ],
+                [
+                  985,
+                  380
+                ],
+                [
+                  985,
+                  704
+                ],
+                [
+                  455,
+                  704
+                ]
+              ],
+              "flat": [
+                540,
+                330
+              ],
+              "title": [
+                24,
+                14,
+                516,
+                56
+              ],
+              "rows": [
+                70,
+                118,
+                166,
+                214
+              ],
+              "rowHeight": 44,
+              "labelLeft": 26,
+              "labelRight": 150,
+              "valueLeft": 160,
+              "valueRight": 516,
+              "noteRow": 268,
+              "noteLeft": 26,
+              "reach": 3,
+              "ink": 0.62
+            },
+            "title": "SUMIDA WATER BUS",
+            "lines": [
+              {
+                "id": "day",
+                "label": "DAY",
+                "value": "THURSDAY"
+              },
+              {
+                "id": "from",
+                "label": "FROM",
+                "value": "ASAKUSA PIER"
+              },
+              {
+                "id": "to",
+                "label": "TO",
+                "value": "HINODE PIER"
+              },
+              {
+                "id": "boat",
+                "label": "BOAT",
+                "value": "7:20 PM"
+              }
+            ],
+            "label": "The stub from the seller's book",
+            "note": "For: Kaneda Noodles."
+          },
+          "readTask": "Tap each paper to read it.",
+          "compareTask": "Tap the line that does not match.",
+          "checkLabel": "THESE DO NOT MATCH"
+        },
+        "discovery": {
+          "type": "deduction",
+          "title": "NOT ON A BOAT AT 6:30",
+          "detail": "At 7:15 he ran from Hoshi-ya's alley. Where was he at 6:30?"
+        }
+      }
+    }
+  ],
+  "final": {
+    "missionId": "s6_ep09_final",
+    "slot": "final",
+    "placeId": "s6_tokyo.sumida_pier",
+    "puzzle": {
+      "paletteId": "number_entry",
+      "surface": "finalMission",
+      "engineTable": null,
+      "missionType": "numberCode",
+      "answerSpec": {
+        "answer": "0720",
+        "codeLength": 4,
+        "codeFormat": "time"
+      },
+      "assetNeeds": [],
+      "status": "ready",
+      "notes": [
+        "Officer Ishida's log needs the boat Kaneda really took. On Thursday there are two boats (6:00 PM and 7:20 PM, Mission 1); he ran from the alley at 7:15 (Mission 3), so the 6:00 PM boat had gone: the 7:20 PM boat, as his stub says. 0630 is his own words (no such boat on a Thursday), 0715 when he ran, 0600 the boat that had left.",
+        "The alibi is broken; nothing proves yet that he took the scroll (Officer Ishida: \"We need proof\"). He is not named the thief."
+      ]
+    },
+    "clueInputs": [
+      {
+        "ref": "s6_ep09_c1",
+        "use": "answerDerivation",
+        "note": "Thursday boats: 6:00 PM and 7:20 PM."
+      },
+      {
+        "ref": "s6_ep09_c2",
+        "use": "answerDerivation",
+        "note": "Two witnesses: the 7:20 PM boat."
+      },
+      {
+        "ref": "s6_ep09_c3",
+        "use": "answerDerivation",
+        "note": "He ran from the alley at 7:15."
+      },
+      {
+        "ref": "s6_ep08_c3",
+        "use": "textMention",
+        "note": "The voice in the alley at 6:30 PM."
+      }
+    ],
+    "clueOutputs": {
+      "evidence": "s6_ep09_e4"
+    },
+    "learning": {
+      "dependency": "essential",
+      "level": "application",
+      "objective": "시간표(6:00 PM, 7:20 PM)와 리쿠의 말(at 7:15)을 비교해 7:15 뒤에 떠난 배의 시각을 네 자리로 넣는다.",
+      "skill": "vocabulary",
+      "expressions": [
+        "after 7:15",
+        "Which boat left after 7:15?"
+      ]
+    },
+    "play": {
+      "title": "The Broken Alibi",
+      "location": "ASAKUSA PIER",
+      "story": [
+        "Officer Ishida walks over from his police box.",
+        "An alibi says where a person was at a time.",
+        "\"For my log,\" he says. \"Which boat was it?\""
+      ],
+      "letterIntro": "Your notebook says:",
+      "letter": "The voice in the alley: last Thursday, 6:30 PM.\nThursday boats: 6:00 PM and 7:20 PM.\nRiku: he ran from the alley at 7:15.\nMr. Kaneda: \"I was on the 6:30 PM boat.\"\nOfficer Ishida: \"Which boat left after 7:15?\"\n\"Write its time. Four numbers.\"",
+      "question": "Which boat did he really take? Type the time.",
+      "hints": [
+        "Read the Thursday boats and Riku's time.",
+        "He left the alley at 7:15. Which boat was still there?"
+      ],
+      "successMessage": "7:20 PM. His alibi is broken!",
+      "transition": [
+        "Officer Ishida writes in his log. \"We need proof.\"",
+        "Hana's phone rings. It is Mr. Kaneda.",
+        "\"Come to my office tomorrow at 6 PM.\"",
+        "\"I will show you the Cup's stage plans!\""
+      ],
+      "feedback": {
+        "1920": "Yes, 7:20 PM! Type it like the board: 07:20.",
+        "0630": "No 6:30 PM boat on Thursday. Those are his words.",
+        "0715": "At 7:15 he was running. When did the boat leave?",
+        "0600": "The 6:00 PM boat left before 7:15."
+      },
+      "orderFeedback": "Right numbers, wrong order.",
+      "mapX": 0.74,
+      "mapY": 0.32,
+      "evidence": {
+        "name": "The Broken Alibi",
+        "icon": "ticket",
+        "description": "Mr. Kaneda's water-bus ticket was for the 7:20 PM boat. There was no 6:30 PM boat on Thursday.",
+        "inscription": "Thursday. Asakusa Pier. 7:20 PM."
+      },
+      "ending": [
+        {
+          "by": "speaker",
+          "text": "He was not on a boat at 6:30.",
+          "speaker": "ken_ishida",
+          "portrait": "assets/seasons/season_06_tokyo/characters/ken_base.webp"
+        },
+        {
+          "by": "detective",
+          "text": "His own ticket says 7:20 PM.",
+          "evidence": "s6_ep09_e4"
+        },
+        {
+          "by": "speaker",
+          "text": "Why did he run from that alley?",
+          "speaker": "riku_aoki",
+          "portrait": "assets/seasons/season_06_tokyo/characters/riku_base.webp"
+        }
+      ]
+    }
+  },
+  "hook": "His boat time does not match.",
+  "learningGoal": {
+    "title": "Reading timetables and comparing times",
+    "titleKo": "시간표 읽기와 시각 비교하기"
+  },
+  "play": {
+    "objectives": [
+      "Read the pier's timetables.",
+      "Ask who saw Mr. Kaneda.",
+      "Compare his words and his ticket.",
+      "Find the boat he really took."
+    ],
+    "intro": [
+      "Thursday, 6 PM. One week to the day.",
+      "This morning, Hana phoned Mr. Kaneda.",
+      "\"Last Thursday at 6:30 PM? I was on the water bus.\"",
+      "But at 6:30 PM, a voice spoke in Hoshi-ya's alley.",
+      "You and Hana go to the water-bus pier in Asakusa."
+    ],
+    "caseSummary": "Mr. Kaneda said he was on the 6:30 PM boat. But on Thursday, boats leave at 6:00 PM and 7:20 PM. Riku and the ticket seller both say the 7:20 PM boat. His ticket stub says 7:20 PM too. At 7:15, Riku saw him run from Hoshi-ya's alley. His alibi is broken. Officer Ishida needs proof. Tomorrow at 6 PM, we go to his Ginza office.",
+    "place": "ASAKUSA PIER, SUMIDA RIVER",
+    "keyWords": [
+      "boat",
+      "timetable",
+      "ticket",
+      "weekend",
+      "alibi"
+    ],
+    "glossary": {
+      "pier": "선착장",
+      "timetables": "시간표들",
+      "timetable": "시간표",
+      "weekend": "주말",
+      "ticket": "표",
+      "stub": "표의 남겨 두는 반쪽",
+      "alibi": "알리바이(그때 다른 곳에 있었다는 증거)",
+      "rickshaw": "인력거",
+      "booth": "매표소",
+      "plate": "명판",
+      "worn": "닳은",
+      "match": "일치하다",
+      "proof": "증거",
+      "log": "근무 일지",
+      "river": "강",
+      "breath": "숨",
+      "whispers": "속삭인다",
+      "stage": "무대"
+    }
+  },
+  "notes": [
+    "Case 09 of Season 6, written to planning/CASE_CONTRACT.md: gives c1 TWO BOATS (6:00 PM, 7:20 PM), c2 HIS TICKET SAYS 7:20, c3 HE RAN FROM THE ALLEY AT 7:15 (Riku) and e4 The Broken Alibi (water-bus ticket, 7:20 PM); takes s6_ep08_c3 (M1). Kinds as the contract's grid: lens_inspect_word, witness_compare, record_mismatch, number_entry 0720 (codeFormat time).",
+    "Opens where Case 08 ends (Thursday ~8 AM: Kaneda says he was on the water bus from Asakusa last Thursday at 6:30 PM) at Thursday 6 PM, one week to the day, at the Asakusa pier; ends on the 09→10 handoff (Thursday ~7:30 PM: the alibi broken; Officer Ishida: \"We need proof\"; Kaneda invites them to his office tomorrow, Friday, at 6 PM).",
+    "Kaneda's alibi breaks, but he is not caught, named the thief or confessing: that is Cases 10-11. Officer Ishida joins only in the final (his police box is in Asakusa).",
+    "The pier's destination (Hinode Pier) and Mrs. Hirano's stub book are the case's own details. New pictures: pier_boards (M1), Mrs. Hirano's portrait (M2), Hana's note and the ticket stub (M3), in planning/assets_part_s6_ep09.json."
+  ]
+}

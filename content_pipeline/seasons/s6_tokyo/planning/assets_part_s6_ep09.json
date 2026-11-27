@@ -1,0 +1,92 @@
+[
+  {
+    "assetId": "s6_tokyo.asset.c09_pier_boards",
+    "type": "scene",
+    "use": "puzzle",
+    "subject": "s6_tokyo.c09_pier_boards",
+    "caseIds": [
+      "s6_ep09"
+    ],
+    "description": "Case 09 M1 lens: the Asakusa water-bus pier at 6 PM, two blank timetable boards, a worn plate under the right one, the water bus and the ticket window.",
+    "prompt": "The water-bus pier at Asakusa on the Sumida River, Tokyo, at 6 PM, soft pink evening light, seen from the pier deck. On the left, a long low glass water bus moored at the pier (about 4% to 36% of the width, 37% to 74% of the height). In the middle, two tall timetable boards on posts side by side, both blank white with empty ruled rows, no writing: the left board (about 40% to 57% of the width, 18% to 62% of the height) and the right board (about 61% to 78% of the width, 18% to 62% of the height); under the right board, on its post, a small weathered metal name plate, blank and rain-worn (about 62% to 77% of the width, 66% to 76% of the height). On the right, a small wooden ticket booth with a glass window (about 81% to 98% of the width, 28% to 72% of the height); propped in its window, one small blank paper ticket (about 84% to 95% of the width, 40% to 54% of the height). A red bridge and the slim white Tokyo Skytree far behind on the far bank. Open wooden pier deck along the bottom. Nobody on the pier. Nothing written anywhere: no letters or numbers.",
+    "stylePreset": "tokyo_scene",
+    "width": 1536,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_06_tokyo/cases/case_09/pier_boards.webp",
+    "references": [
+      "s6_tokyo.asset.sumida_pier"
+    ],
+    "status": "planned",
+    "notes": [
+      "The lens spots of s6_ep09 M1 follow this prompt; they are to be measured on the made picture before anything is generated.",
+      "The game writes the boards' times and the plate's words over the blank boards."
+    ]
+  },
+  {
+    "assetId": "s6_tokyo.asset.c09_hirano_ticket",
+    "type": "character",
+    "use": "puzzle",
+    "subject": "s6_tokyo.hirano",
+    "pose": "base",
+    "caseIds": [
+      "s6_ep09"
+    ],
+    "description": "Mrs. Hirano, the water-bus ticket seller (made up): Case 09 M2 witness.",
+    "prompt": "Mrs. Hirano, a brisk, kind Japanese woman in her forties who sells water-bus tickets, short neat hair, small round glasses, a light blue pier uniform jacket with a white collar and a small plain cap, a pencil behind her ear, holding a small book of ticket stubs, a friendly, busy smile. Plain soft background.",
+    "stylePreset": "character",
+    "width": 1024,
+    "height": 1536,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_06_tokyo/characters/hirano_ticket.webp",
+    "references": [],
+    "status": "planned",
+    "notes": [
+      "Not a season character: a witness of Case 09 M2's talk.",
+      "A person of one case: type character, subject s6_tokyo.<name>, drawn in the character style."
+    ]
+  },
+  {
+    "assetId": "s6_tokyo.asset.c09_hana_note",
+    "type": "document",
+    "use": "puzzle",
+    "subject": "s6_tokyo.c09_hana_note",
+    "caseIds": [
+      "s6_ep09"
+    ],
+    "description": "Case 09 M3 record: Hana's notebook page, blank (the game writes Kaneda's words on it).",
+    "prompt": "A single cream notebook page with faint ruled lines lying flat on the wooden counter of a water-bus ticket booth, seen from straight above in soft evening light: the page is completely blank, no writing, no letters, no numbers; it fills the middle of the picture from about 31% to 69% of the width and from 11% to 90% of the height, its four edges fully visible and straight. A yellow hair clip lies on the counter near the bottom left corner, outside the page. Nothing else on the page.",
+    "stylePreset": "object",
+    "width": 1536,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_06_tokyo/cases/case_09/hana_note.webp",
+    "references": [],
+    "status": "planned",
+    "notes": [
+      "Measure the page's four corners, crop and layout on the made picture and correct s6_ep09 M3 play.records.first before anything is generated."
+    ]
+  },
+  {
+    "assetId": "s6_tokyo.asset.c09_ticket_stub",
+    "type": "document",
+    "use": "puzzle",
+    "subject": "s6_ep09_e3",
+    "caseIds": [
+      "s6_ep09"
+    ],
+    "description": "Case 09 M3 record: the water-bus ticket stub from Mrs. Hirano's book, blank (the game writes it).",
+    "prompt": "A single pale blue paper ticket stub, a wide rectangle with a perforated torn edge on its right side and a small printed wave pattern only along its top border, lying flat on the same wooden ticket-booth counter, seen from straight above in soft evening light: the stub is blank, no letters, no numbers; it fills the middle of the picture from about 21% to 79% of the width and from 26% to 74% of the height, its edges fully visible. The corner of an open stub book with more blank stubs at the bottom right edge. Nothing written anywhere.",
+    "stylePreset": "object",
+    "width": 1536,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_06_tokyo/cases/case_09/ticket_stub.webp",
+    "references": [],
+    "status": "planned",
+    "notes": [
+      "Measure the stub's four corners, crop and layout on the made picture and correct s6_ep09 M3 play.records.second before anything is generated.",
+      "The same stub is the evidence shown again in Cases 10-11 (s6_ep09_e4, the Broken Alibi) if those cases want its picture."
+    ]
+  }
+]

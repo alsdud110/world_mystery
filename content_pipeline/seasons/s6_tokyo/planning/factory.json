@@ -1,0 +1,199 @@
+{
+  "schemaVersion": 1,
+  "spentUsd": 5.178199999999999,
+  "reviewed": [
+    "s6_tokyo.asset.back_alley",
+    "s6_tokyo.asset.c01_shop_closing",
+    "s6_tokyo.asset.c01_shop_morning",
+    "s6_tokyo.asset.c01_tube_moon_cap",
+    "s6_tokyo.asset.c01_tube_star_side",
+    "s6_tokyo.asset.c02_alley_search",
+    "s6_tokyo.asset.c02_alley_traces",
+    "s6_tokyo.asset.c02_find_flour",
+    "s6_tokyo.asset.c02_find_prints",
+    "s6_tokyo.asset.c02_find_tape_roll",
+    "s6_tokyo.asset.c03_kubo_base",
+    "s6_tokyo.asset.c03_nabeya_counter",
+    "s6_tokyo.asset.c03_shop_kettle",
+    "s6_tokyo.asset.c03_shop_pan",
+    "s6_tokyo.asset.c03_shop_pot",
+    "s6_tokyo.asset.c03_street_explore",
+    "s6_tokyo.asset.c04_door_clock_bag",
+    "s6_tokyo.asset.c04_door_clock_umbrella",
+    "s6_tokyo.asset.c04_door_lamp_umbrella",
+    "s6_tokyo.asset.c04_find_grey_tube",
+    "s6_tokyo.asset.c04_find_star_tube",
+    "s6_tokyo.asset.c04_find_umbrella",
+    "s6_tokyo.asset.c04_lost_found_shelves",
+    "s6_tokyo.asset.c04_scroll_photo",
+    "s6_tokyo.asset.c04_scroll_today",
+    "s6_tokyo.asset.c04_station_lockers",
+    "s6_tokyo.asset.c05_bar_bowl_six",
+    "s6_tokyo.asset.c05_bar_bowl_three",
+    "s6_tokyo.asset.c05_bar_fish_six",
+    "s6_tokyo.asset.c05_cup_gate_rickshaw",
+    "s6_tokyo.asset.c05_cup_gate_train",
+    "s6_tokyo.asset.c05_cup_tower_rickshaw",
+    "s6_tokyo.asset.c05_tasting_corner",
+    "s6_tokyo.asset.c06_bath_owner",
+    "s6_tokyo.asset.c06_ono_wall",
+    "s6_tokyo.asset.c07_apron_moon_headband",
+    "s6_tokyo.asset.c07_apron_star_cap",
+    "s6_tokyo.asset.c07_apron_star_headband",
+    "s6_tokyo.asset.c07_endo_taxi",
+    "s6_tokyo.asset.c07_mori_flower",
+    "s6_tokyo.asset.c07_phone_corner",
+    "s6_tokyo.asset.c07_yui_student",
+    "s6_tokyo.asset.c08_notebook_pages",
+    "s6_tokyo.asset.c08_plaque_moon_bowl",
+    "s6_tokyo.asset.c08_plaque_rack",
+    "s6_tokyo.asset.c08_plaque_star_bowl",
+    "s6_tokyo.asset.c08_plaque_star_fish",
+    "s6_tokyo.asset.c09_hana_note",
+    "s6_tokyo.asset.c09_hirano_ticket",
+    "s6_tokyo.asset.c09_pier_boards",
+    "s6_tokyo.asset.c09_ticket_stub",
+    "s6_tokyo.asset.c10_find_cap",
+    "s6_tokyo.asset.c10_find_plan",
+    "s6_tokyo.asset.c10_find_receipt",
+    "s6_tokyo.asset.c10_plan_board",
+    "s6_tokyo.asset.c11_strip_blue_words",
+    "s6_tokyo.asset.c11_strip_white_blank",
+    "s6_tokyo.asset.c11_strip_white_words",
+    "s6_tokyo.asset.c11_wait_bench_near",
+    "s6_tokyo.asset.c11_wait_pillar_far",
+    "s6_tokyo.asset.c11_wait_pillar_near",
+    "s6_tokyo.asset.c12_basket_dried_sardines",
+    "s6_tokyo.asset.c12_basket_dried_shrimp",
+    "s6_tokyo.asset.c12_basket_fresh_sardines",
+    "s6_tokyo.asset.c12_stage_now",
+    "s6_tokyo.asset.c12_stage_setup",
+    "s6_tokyo.asset.char_chiyo_base",
+    "s6_tokyo.asset.char_goro_base",
+    "s6_tokyo.asset.char_hana_base",
+    "s6_tokyo.asset.char_ken_base",
+    "s6_tokyo.asset.char_kenji_base",
+    "s6_tokyo.asset.char_mika_base",
+    "s6_tokyo.asset.char_riku_base",
+    "s6_tokyo.asset.char_taiga_base",
+    "s6_tokyo.asset.city_map",
+    "s6_tokyo.asset.cover",
+    "s6_tokyo.asset.ev_lacquer_box",
+    "s6_tokyo.asset.ev_locker_card",
+    "s6_tokyo.asset.ev_rain_cover_receipt",
+    "s6_tokyo.asset.ev_recipe_scroll",
+    "s6_tokyo.asset.ev_taped_latch",
+    "s6_tokyo.asset.hoshiya_shop",
+    "s6_tokyo.asset.kaneda_office",
+    "s6_tokyo.asset.kappabashi_street",
+    "s6_tokyo.asset.lost_and_found",
+    "s6_tokyo.asset.meiji_shrine",
+    "s6_tokyo.asset.noodle_showroom",
+    "s6_tokyo.asset.ono_ramen",
+    "s6_tokyo.asset.police_box",
+    "s6_tokyo.asset.prologue",
+    "s6_tokyo.asset.public_bath",
+    "s6_tokyo.asset.ramen_cup",
+    "s6_tokyo.asset.shibuya_crossing",
+    "s6_tokyo.asset.skytree_deck",
+    "s6_tokyo.asset.station_dome",
+    "s6_tokyo.asset.sumida_pier",
+    "s6_tokyo.asset.tsukiji_stalls"
+  ],
+  "rejected": [
+    {
+      "assetId": "s6_tokyo.asset.skytree_deck",
+      "sha256": "sha256:af229062d6568437f6f6d2bf270f7c8b72120b12014c096f0f00ca80436399ff",
+      "why": "The Skytree stands in the view from its own deck; the prompt now says no tall tower on the skyline."
+    },
+    {
+      "assetId": "s6_tokyo.asset.c02_find_prints",
+      "sha256": "sha256:a20823e3b6f027ba5a163400293a5ab49ea0351315e27515f43e9b156ed8e46b",
+      "why": "Drawn on parchment, not the plain white it is cut out from, and the prints' direction (left) is not clear; the prompt now says both plainly."
+    },
+    {
+      "assetId": "s6_tokyo.asset.c04_scroll_today",
+      "sha256": "sha256:41936ff05853a8e5f4a3ee87e4f4b2a9035d2a24dcf1cbeab2cb6384e571c333",
+      "why": "The scroll paper came out blank: all its ink drawings are gone, a fifth change nobody planned (steps 1 to 6 stay on the scroll). The prompt now says the drawings stay."
+    },
+    {
+      "assetId": "s6_tokyo.asset.tsukiji_stalls",
+      "sha256": "sha256:9b69e76e00ff624976223a244b8271808497c85fd5aece0a3f7470af7dc97082",
+      "why": "The three baskets show small dried silver fish, the answer of Case 12 M1 (which basket holds step 7), and a man keeps Mika's stall. The prompt now covers the baskets and draws Mika."
+    }
+  ],
+  "runs": [
+    {
+      "at": "2026-11-27T08:56:34.729912Z",
+      "calls": 4,
+      "spentUsd": 0.171315
+    },
+    {
+      "at": "2026-11-27T09:05:35.480548Z",
+      "calls": 4,
+      "spentUsd": 0.16885
+    },
+    {
+      "at": "2026-11-27T09:11:31.111476Z",
+      "calls": 9,
+      "spentUsd": 0.38017
+    },
+    {
+      "at": "2026-11-27T09:19:31.575408Z",
+      "calls": 9,
+      "spentUsd": 0.378405
+    },
+    {
+      "at": "2026-11-27T09:25:55.459637Z",
+      "calls": 9,
+      "spentUsd": 0.461131
+    },
+    {
+      "at": "2026-11-27T09:33:06.891402Z",
+      "calls": 9,
+      "spentUsd": 0.514223
+    },
+    {
+      "at": "2026-11-27T09:39:41.372500Z",
+      "calls": 9,
+      "spentUsd": 0.463232
+    },
+    {
+      "at": "2026-11-27T09:45:30.300899Z",
+      "calls": 9,
+      "spentUsd": 0.50121
+    },
+    {
+      "at": "2026-11-27T09:51:51.241548Z",
+      "calls": 9,
+      "spentUsd": 0.486503
+    },
+    {
+      "at": "2026-11-27T09:58:13.162916Z",
+      "calls": 9,
+      "spentUsd": 0.519957
+    },
+    {
+      "at": "2026-11-27T10:05:41.013464Z",
+      "calls": 10,
+      "spentUsd": 0.505076
+    },
+    {
+      "at": "2026-11-27T10:10:16.749007Z",
+      "calls": 6,
+      "spentUsd": 0.339435
+    },
+    {
+      "at": "2026-11-27T10:13:36.615707Z",
+      "calls": 4,
+      "spentUsd": 0.233425
+    },
+    {
+      "at": "2026-11-27T10:28:54.708722Z",
+      "calls": 1,
+      "spentUsd": 0.055268
+    }
+  ],
+  "budgetUsd": 12.0,
+  "budgetFrom": "content_pipeline/image_budgets.json"
+}

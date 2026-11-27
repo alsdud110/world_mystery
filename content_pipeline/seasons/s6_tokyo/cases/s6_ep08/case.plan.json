@@ -1,0 +1,969 @@
+{
+  "schemaVersion": 1,
+  "caseId": "s6_ep08",
+  "seasonId": "s6_tokyo",
+  "number": 8,
+  "actId": "act2",
+  "title": "Wishes at Meiji Shrine",
+  "synopsis": [
+    "Taiga makes a wish every Thursday.",
+    "Today, he must tell the truth."
+  ],
+  "goal": "Find out if Taiga took the seventh step, and why.",
+  "characters": [
+    "hana_sato",
+    "taiga_hoshi",
+    "chiyo_hoshi"
+  ],
+  "locations": [
+    "meiji_shrine",
+    "asakusa"
+  ],
+  "missions": [
+    {
+      "missionId": "s6_ep08_m1",
+      "slot": "m1",
+      "placeId": "s6_tokyo.meiji_shrine",
+      "puzzle": {
+        "paletteId": "scene_explore_choose",
+        "surface": "mission",
+        "engineTable": "explores",
+        "missionType": "multipleChoice",
+        "answerSpec": {
+          "answer": "star_bowl",
+          "options": [
+            {
+              "id": "star_fish",
+              "label": "The plaque with a star and a fish",
+              "feedback": "A star, yes. But Taiga draws a bowl, not a fish."
+            },
+            {
+              "id": "star_bowl",
+              "label": "The plaque with a star and a bowl"
+            },
+            {
+              "id": "moon_bowl",
+              "label": "The plaque with a moon and a bowl",
+              "feedback": "A bowl, yes. But that is a moon. Taiga draws a star."
+            }
+          ]
+        },
+        "assetNeeds": [
+          "s6_tokyo.asset.c08_plaque_rack",
+          "s6_tokyo.asset.c08_plaque_star_bowl",
+          "s6_tokyo.asset.c08_plaque_star_fish",
+          "s6_tokyo.asset.c08_plaque_moon_bowl"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "Played as a look round (ExploreScene) of the shrine on the place's own picture: the notice by the rack is read first (names never go on the front, only a little picture), then the rack, then one of three plaques. Hana knows Taiga's sign (a star and a ramen bowl); the star is the badge of Case 07. Each wrong plaque shares one thing with the right one (the star, or the bowl); never colour alone.",
+          "The three plaques are drawn the same size, wood, string and view; only the two little pictures differ. The two wrong ones reference the right one.",
+          "Areas, marks and guideAt read off the made picture on its 50-pixel grid sheet (2026-11-27)."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s6_ep07_c3",
+          "use": "answerDerivation",
+          "note": "The caller wore Hoshi-ya's star badge: Taiga's sign is the star."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s6_ep08_c1",
+        "evidence": "s6_ep08_e1"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "application",
+        "objective": "신사 안내문(Draw your own little picture on the front)과 하나의 말(a star and a ramen bowl)을 읽고, 두 그림이 모두 있는 소원판을 고른다.",
+        "skill": "vocabulary",
+        "expressions": [
+          "Draw your own little picture.",
+          "a star and a ramen bowl"
+        ]
+      },
+      "play": {
+        "title": "A Star and a Bowl",
+        "location": "MEIJI SHRINE",
+        "story": [
+          "Thursday, 7 AM. The forest is quiet.",
+          "Taiga is not here yet.",
+          "A wish plaque is a small wooden board. People write a wish on it."
+        ],
+        "letterIntro": "The notice by the rack, and Hana's words:",
+        "letter": "Notice: Write your wish on the back.\nDo not write your name.\nDraw your own little picture on the front.\nHana: \"Taiga draws two things on his plaques.\"\n\"He draws a star, like Hoshi-ya's badge.\"\n\"And he draws a ramen bowl.\"",
+        "question": "Which plaque is Taiga's?",
+        "hints": [
+          "Read the notice, then Hana's words.",
+          "Find a plaque with both things. Not one, both."
+        ],
+        "successMessage": "A star and a bowl: Taiga's plaque!",
+        "transition": [
+          "You turn the plaque. Taiga wrote a wish.",
+          "Two letters are circled: T and R.",
+          "Steps sound on the path. It is Taiga!"
+        ],
+        "mapX": 0.28,
+        "mapY": 0.48,
+        "clue": {
+          "title": "TAIGA'S WISH PLAQUE",
+          "value": "\"KEEP GRANDMA'S SEVENTH STEP SAFE\"",
+          "note": "Taiga's wish: \"Please keep Grandma's seventh step safe until Sunday.\" T and R are circled.",
+          "symbol": "frame"
+        },
+        "evidence": {
+          "name": "Taiga's Wish Plaque",
+          "icon": "frame",
+          "description": "A small wooden plaque. It has a star and a ramen bowl. T and R are circled.",
+          "inscription": "Please keep Grandma's seventh step safe until Sunday."
+        },
+        "explore": {
+          "picture": {
+            "file": "assets/seasons/season_06_tokyo/cases/case_08/plaque_rack.webp",
+            "pixels": {
+              "width": 1536,
+              "height": 1024
+            },
+            "measuredOn": "sha256:5b9d2afce13230518e4b42fe0051077ad37c72db930ec242d974f3903ac148f8"
+          },
+          "place": "Meiji Shrine, early morning",
+          "task": "Find the notice by the rack.",
+          "nextTask": "Which plaque is Taiga's?",
+          "missLine": "Nothing here. Find the notice.",
+          "guideAt": [
+            600,
+            950
+          ],
+          "spots": [
+            {
+              "id": "notice",
+              "kind": "document",
+              "title": "THE NOTICE",
+              "label": "A small notice on a post",
+              "areas": [
+                [
+                  890,
+                  545,
+                  1000,
+                  700
+                ]
+              ],
+              "mark": [
+                945,
+                570
+              ]
+            },
+            {
+              "id": "gate",
+              "kind": "note",
+              "title": "THE BIG GATE",
+              "label": "A huge wooden gate",
+              "areas": [
+                [
+                  150,
+                  160,
+                  700,
+                  780
+                ]
+              ],
+              "mark": [
+                430,
+                200
+              ],
+              "line": "The big gate. Nobody is under it."
+            },
+            {
+              "id": "hall",
+              "kind": "note",
+              "title": "THE SHRINE",
+              "label": "The shrine with green roofs",
+              "areas": [
+                [
+                  730,
+                  90,
+                  1080,
+                  480
+                ]
+              ],
+              "mark": [
+                900,
+                250
+              ],
+              "line": "The shrine is quiet. It is very early."
+            },
+            {
+              "id": "rack",
+              "kind": "choice",
+              "title": "THE WISH PLAQUES",
+              "label": "A rack of wish plaques",
+              "areas": [
+                [
+                  1090,
+                  450,
+                  1536,
+                  950
+                ]
+              ],
+              "mark": [
+                1300,
+                480
+              ],
+              "requires": "notice",
+              "lockedLine": "Read something first.",
+              "unreadLine": "Read the notice first."
+            }
+          ],
+          "others": [
+            {
+              "label": "The path",
+              "areas": [
+                [
+                  300,
+                  800,
+                  860,
+                  1000
+                ]
+              ],
+              "line": "A gravel path. No plaques here."
+            },
+            {
+              "label": "The trees",
+              "areas": [
+                [
+                  0,
+                  0,
+                  140,
+                  540
+                ]
+              ],
+              "line": "Tall trees. Birds sing."
+            }
+          ],
+          "choiceTitle": "THE WISH PLAQUES",
+          "choiceHow": "Tap one plaque.",
+          "choicePixels": {
+            "width": 1024,
+            "height": 1024
+          },
+          "choices": [
+            {
+              "optionId": "star_fish",
+              "picture": "assets/seasons/season_06_tokyo/cases/case_08/plaque_star_fish.webp",
+              "description": "a wooden plaque with a star and a fish"
+            },
+            {
+              "optionId": "star_bowl",
+              "picture": "assets/seasons/season_06_tokyo/cases/case_08/plaque_star_bowl.webp",
+              "description": "a wooden plaque with a star and a bowl"
+            },
+            {
+              "optionId": "moon_bowl",
+              "picture": "assets/seasons/season_06_tokyo/cases/case_08/plaque_moon_bowl.webp",
+              "description": "a wooden plaque with a moon and a bowl"
+            }
+          ],
+          "opening": [
+            0,
+            40,
+            1536,
+            1004
+          ]
+        },
+        "talk": {
+          "speaker": "hana_sato",
+          "portrait": "assets/seasons/season_06_tokyo/characters/hana_base.webp",
+          "goal": "Find Taiga's wish.",
+          "before": {
+            "lines": [
+              {
+                "by": "speaker",
+                "text": "Taiga comes here every Thursday."
+              },
+              {
+                "by": "speaker",
+                "text": "He always leaves a wish plaque."
+              },
+              {
+                "by": "detective",
+                "text": "Then his wish can tell us something."
+              }
+            ],
+            "finishLabel": "LOOK AROUND"
+          }
+        },
+        "discovery": {
+          "type": "evidenceFound",
+          "title": "A WISH FOR THE SEVENTH STEP",
+          "detail": "Taiga wants the seventh step safe. Does he have it?",
+          "showEvidence": true
+        }
+      }
+    },
+    {
+      "missionId": "s6_ep08_m2",
+      "slot": "m2",
+      "placeId": "s6_tokyo.meiji_shrine",
+      "puzzle": {
+        "paletteId": "evidence_talk",
+        "surface": "mission",
+        "engineTable": "talks",
+        "missionType": "examine",
+        "answerSpec": {
+          "answer": "taiga_took_it"
+        },
+        "assetNeeds": [
+          "s6_tokyo.asset.char_taiga_base"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "A talk with Taiga (TalkScene): he denies three things, and each is answered with a card. The phone message (Case 07) says \"Trust me\", his own words; his wish plaque (Mission 1) names the seventh step; Grandma's old photo (Case 04, the blue strip in the roller) with the clean, empty slot shows the strip was slid out, not stolen. Grandma's scroll card (Case 01) is accepted too.",
+          "Then he tells it: he slid the strip out on Thursday at 11 PM and keeps it in his notebook. Why (the voice) is Mission 3.",
+          "Taiga's base portrait is his face; the talk's background is the place's picture."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s6_ep07_e1",
+          "use": "talkPresent",
+          "note": "The phone message: \"The seventh step is safe. Trust me.\" Taiga's words."
+        },
+        {
+          "ref": "s6_ep04_c3",
+          "use": "answerDerivation",
+          "note": "The roller's slot was empty and clean, no tear: the strip was slid out before the theft."
+        },
+        {
+          "ref": "s6_ep08_c1",
+          "use": "textMention",
+          "note": "His wish plaque names the seventh step."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s6_ep08_c2",
+        "evidence": "s6_ep08_e2"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "application",
+        "objective": "타이가의 세 부정(I did not phone the shop / My wish is a secret / The thief took all seven steps)을 읽고, 각 말을 뒤집는 증거 카드를 보여 준다.",
+        "skill": "sentenceMeaning",
+        "expressions": [
+          "I did not phone the shop.",
+          "The thief took all seven steps."
+        ]
+      },
+      "play": {
+        "title": "Taiga's Secret",
+        "location": "MEIJI SHRINE",
+        "story": [
+          "Taiga stops on the path.",
+          "He holds his small notebook tight.",
+          "\"Hana? Why are you here?\""
+        ],
+        "letterIntro": "Your notebook says:",
+        "letter": "The phone message: \"The seventh step is safe. Trust me.\"\nTaiga's plaque: \"Keep Grandma's seventh step safe.\"\nThe scroll came back. The blue strip was gone.\nIts slot was empty and clean. Nothing was torn.",
+        "question": "Did Taiga take the seventh step?",
+        "hints": [
+          "Show one card for each thing Taiga says.",
+          "A clean, empty slot. Was the strip torn out?"
+        ],
+        "successMessage": "Taiga took the strip, to keep it safe!",
+        "transition": [
+          "\"I did it on Thursday at 11 PM,\" Taiga says.",
+          "He gives you a note for Grandma. U and S are circled.",
+          "\"But why?\" Hana asks. Taiga opens his notebook."
+        ],
+        "orderFeedback": "Show one card for each thing Taiga says.",
+        "mapX": 0.28,
+        "mapY": 0.48,
+        "clue": {
+          "title": "TAIGA TOOK THE STRIP",
+          "value": "THURSDAY · 11 PM",
+          "note": "On Thursday at 11 PM, Taiga slid the blue strip out.",
+          "symbol": "key"
+        },
+        "evidence": {
+          "name": "Taiga's Note for Grandma",
+          "icon": "letter",
+          "description": "A note Taiga wrote. He did not give it to Grandma. U and S are circled.",
+          "inscription": "Grandma, I am sorry. Your step is safe with me."
+        },
+        "interview": {
+          "speaker": "taiga_hoshi",
+          "portrait": "assets/seasons/season_06_tokyo/characters/taiga_base.webp",
+          "goal": "Did Taiga take the seventh step?",
+          "opening": [
+            {
+              "by": "speaker",
+              "text": "I come here to make a wish."
+            },
+            {
+              "by": "detective",
+              "text": "We need to talk, Taiga."
+            }
+          ],
+          "questions": [
+            {
+              "id": "thursday",
+              "text": "Why do you come on Thursdays?",
+              "lines": [
+                {
+                  "by": "speaker",
+                  "text": "Grandma brought me here when I was small."
+                },
+                {
+                  "by": "speaker",
+                  "text": "Thursday is our quiet day."
+                }
+              ]
+            },
+            {
+              "id": "phone",
+              "text": "Why is your phone off?",
+              "lines": [
+                {
+                  "by": "speaker",
+                  "text": "I am scared. I sleep at a friend's house."
+                }
+              ]
+            }
+          ],
+          "presents": [
+            {
+              "id": "p_call",
+              "prompt": "Taiga says, \"I did not phone the shop.\"",
+              "accepted": [
+                "s6_ep07_e1"
+              ],
+              "lines": [
+                {
+                  "by": "detective",
+                  "text": "\"Trust me.\" You always say that."
+                },
+                {
+                  "by": "speaker",
+                  "text": "Yes. I phoned from Shibuya."
+                }
+              ],
+              "miss": "That card is not about a phone.",
+              "offered": [
+                "s6_ep04_e2",
+                "s6_ep07_e1",
+                "s6_ep06_e4"
+              ],
+              "tell": "Which card has the caller's words?",
+              "litAfter": 3
+            },
+            {
+              "id": "p_wish",
+              "prompt": "Taiga says, \"My wish is a secret.\"",
+              "accepted": [
+                "s6_ep08_e1"
+              ],
+              "lines": [
+                {
+                  "by": "detective",
+                  "text": "Your wish is about the seventh step."
+                },
+                {
+                  "by": "speaker",
+                  "text": "You found my plaque."
+                }
+              ],
+              "miss": "That is not his wish.",
+              "offered": [
+                "s6_ep08_e1",
+                "s6_ep07_e1",
+                "s6_ep04_e3"
+              ],
+              "tell": "Which card is from this shrine?",
+              "litAfter": 3,
+              "requires": [
+                "p_call"
+              ]
+            },
+            {
+              "id": "p_slot",
+              "prompt": "Taiga says, \"The thief took all seven steps.\"",
+              "accepted": [
+                "s6_ep04_e3",
+                "s6_ep01_e3"
+              ],
+              "lines": [
+                {
+                  "by": "detective",
+                  "text": "Step seven is a blue strip in the roller."
+                },
+                {
+                  "by": "detective",
+                  "text": "Its slot was empty and clean. No tear."
+                },
+                {
+                  "by": "speaker",
+                  "text": "Yes. I slid it out. Before the thief came."
+                }
+              ],
+              "miss": "That card does not show the blue strip.",
+              "offered": [
+                "s6_ep04_e2",
+                "s6_ep04_e3",
+                "s6_ep08_e1"
+              ],
+              "tell": "Which card shows the strip in the roller?",
+              "litAfter": 3,
+              "requires": [
+                "p_wish"
+              ]
+            }
+          ],
+          "finishWhen": [
+            "p_call",
+            "p_wish",
+            "p_slot"
+          ],
+          "finishLabel": "HEAR HIS STORY"
+        },
+        "discovery": {
+          "type": "deduction",
+          "title": "THE STRIP IS SAFE",
+          "detail": "Taiga hid it on Thursday night. But why?"
+        }
+      }
+    },
+    {
+      "missionId": "s6_ep08_m3",
+      "slot": "m3",
+      "placeId": "s6_tokyo.meiji_shrine",
+      "puzzle": {
+        "paletteId": "lens_inspect_word",
+        "surface": "mission",
+        "engineTable": "inspections",
+        "missionType": "wordInput",
+        "answerSpec": {
+          "answer": "NOODLE",
+          "acceptedAnswers": [
+            "NOODLE",
+            "NOODLES",
+            "noodle",
+            "noodles"
+          ]
+        },
+        "assetNeeds": [
+          "s6_tokyo.asset.c08_notebook_pages"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "Played under the glass (InspectScene): Taiga lays his notebook pages on a bench. The page with a grey cap drawn on it is the one his words describe; the slip clipped under it holds the voice's words, one word hidden by flour. Hana's line (Case 05: Kaneda's new cup noodle, Old Tokyo, tastes flat) gives the word: NOODLE.",
+          "The pages are blank but for small drawings (a bowl, a star, a grey cap); the words are the app's (each spot's line). The folded blue strip lies in the picture but stays shut: its words are not shown until Case 12.",
+          "Areas follow the prompt of notebook_pages.webp and are to be measured on the made picture before anything is generated; no two areas overlap.",
+          "The voice is not named: Taiga saw only a grey cap from behind. That Old Tokyo is Kaneda's is said, nothing more."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s6_ep05_c2",
+          "use": "answerDerivation",
+          "note": "Old Tokyo, Kaneda's new cup noodle, tastes flat."
+        },
+        {
+          "ref": "s6_ep08_c2",
+          "use": "textMention",
+          "note": "Taiga took the strip on Thursday at 11 PM."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s6_ep08_c3",
+        "evidence": "s6_ep08_e3"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "application",
+        "objective": "타이가의 말(I drew his cap)을 읽고 회색 모자가 그려진 쪽지를 찾은 뒤, 하나의 말(Kaneda's new cup noodle)에서 가려진 단어를 알아내 쓴다.",
+        "skill": "vocabulary",
+        "expressions": [
+          "I saw only a grey cap, from behind.",
+          "Our new cup noodle needs its secret."
+        ]
+      },
+      "play": {
+        "title": "The Voice in the Alley",
+        "location": "A BENCH AT THE SHRINE",
+        "story": [
+          "Taiga sits on a bench.",
+          "He lays his notebook pages out, one by one.",
+          "\"I heard a man. I wrote his words.\""
+        ],
+        "letterIntro": "Taiga tells you:",
+        "letter": "\"Last Thursday at 6:30 PM, I took out the rubbish.\"\n\"A man spoke on the phone in the alley.\"\n\"I saw only a grey cap, from behind.\"\n\"I wrote his words on a slip. I drew his cap.\"\n\"Flour hides one word now.\"\nHana: \"Kaneda's new cup noodle is Old Tokyo. It tastes flat.\"\n\"My broth notes have a bowl. My shop jobs have a star.\"\n\"The blue strip is in my notebook too. It stays folded.\"",
+        "question": "One word is under the flour. What is it?",
+        "prompt": "OUR NEW CUP _____ NEEDS ITS SECRET.",
+        "hints": [
+          "Find the page with a grey cap.",
+          "A new cup of what? Read Hana's words."
+        ],
+        "successMessage": "\"Our new cup noodle needs its secret.\"",
+        "transition": [
+          "The man wanted the scroll on Friday night.",
+          "So Taiga hid step seven on Thursday night.",
+          "On the slip, one letter is circled: T."
+        ],
+        "feedback": {
+          "SOUP": "Soup is close. But read Hana's words: a new cup what?",
+          "RAMEN": "Close! But Hana says a new cup of what?",
+          "TEA": "Not tea. Read Hana's words about Old Tokyo."
+        },
+        "orderFeedback": "Right letters, wrong order.",
+        "mapX": 0.28,
+        "mapY": 0.48,
+        "clue": {
+          "title": "THE VOICE IN THE ALLEY",
+          "value": "THURSDAY · 6:30 PM · A GREY CAP",
+          "note": "\"Get the scroll on Friday night. Our new cup noodle needs its secret.\"",
+          "symbol": "whistle"
+        },
+        "evidence": {
+          "name": "Taiga's Voice Slip",
+          "icon": "letter",
+          "description": "Taiga wrote the man's words. He drew a grey cap. One letter is circled: T.",
+          "inscription": "Get the scroll on Friday night. Our new cup noodle needs its secret."
+        },
+        "inspect": {
+          "picture": {
+            "file": "assets/seasons/season_06_tokyo/cases/case_08/notebook_pages.webp",
+            "pixels": {
+              "width": 1536,
+              "height": 1024
+            },
+            "measuredOn": "sha256:159192025b3eee64fbb216f289e63169ccf606921bd446887791412c473e0948"
+          },
+          "place": "Taiga's notebook pages on a bench",
+          "task": "Which page has a grey cap?",
+          "nextTask": "Now tap Label below and read the slip.",
+          "dragGuide": "Move the glass over the pages.",
+          "tapGuide": "Or tap a page.",
+          "missLine": "Nothing here. Look at the pages.",
+          "spots": [
+            {
+              "id": "page_bowl",
+              "kind": "exhibit",
+              "title": "A PAGE WITH A BOWL",
+              "label": "A page with a bowl drawn",
+              "areas": [
+                [
+                  262,
+                  272,
+                  508,
+                  665
+                ]
+              ],
+              "line": "A bowl. Broth notes, steps 1 to 6.",
+              "checks": [
+                6
+              ]
+            },
+            {
+              "id": "page_star",
+              "kind": "exhibit",
+              "title": "A PAGE WITH A STAR",
+              "label": "A page with a star drawn",
+              "areas": [
+                [
+                  522,
+                  270,
+                  775,
+                  662
+                ]
+              ],
+              "line": "A star. Shop jobs for Friday.",
+              "checks": [
+                6
+              ]
+            },
+            {
+              "id": "page_cap",
+              "kind": "match",
+              "title": "A PAGE WITH A CAP",
+              "label": "A page with a grey cap drawn",
+              "areas": [
+                [
+                  785,
+                  270,
+                  1060,
+                  545
+                ]
+              ],
+              "line": "A grey cap, from behind. Thursday, 6:30 PM.",
+              "checks": [
+                0,
+                2,
+                3
+              ]
+            },
+            {
+              "id": "strip",
+              "kind": "exhibit",
+              "title": "THE BLUE STRIP",
+              "label": "A folded blue strip",
+              "areas": [
+                [
+                  1118,
+                  330,
+                  1338,
+                  452
+                ]
+              ],
+              "line": "The blue strip. It stays folded.",
+              "checks": [
+                7
+              ]
+            },
+            {
+              "id": "slip",
+              "kind": "label",
+              "title": "THE SLIP",
+              "label": "A slip under the cap page",
+              "areas": [
+                [
+                  812,
+                  550,
+                  1047,
+                  655
+                ]
+              ],
+              "line": "His words. Flour hides one word.",
+              "checks": [
+                1,
+                4
+              ],
+              "requires": "page_cap",
+              "lockedLine": "A small slip. Which page is it for?"
+            }
+          ],
+          "labelTitle": "THE SLIP",
+          "labelRoom": "THE ALLEY, THURSDAY",
+          "labelWorn": "Get the scroll on Friday night. Our new cup _____ needs its secret.",
+          "taskLine": 5,
+          "lensAt": [
+            820,
+            900
+          ],
+          "inside": [
+            20,
+            20,
+            1516,
+            1004
+          ]
+        },
+        "discovery": {
+          "type": "newLead",
+          "title": "A NEW CUP NOODLE",
+          "detail": "Old Tokyo is a new cup noodle. Whose is it?"
+        }
+      }
+    }
+  ],
+  "final": {
+    "missionId": "s6_ep08_final",
+    "slot": "final",
+    "placeId": "s6_tokyo.hoshiya_shop",
+    "puzzle": {
+      "paletteId": "letter_tile_lock",
+      "surface": "finalMission",
+      "engineTable": null,
+      "missionType": "letterLock",
+      "answerSpec": {
+        "answer": "TRUST",
+        "options": [
+          {
+            "id": "s",
+            "label": "S"
+          },
+          {
+            "id": "t1",
+            "label": "T"
+          },
+          {
+            "id": "u",
+            "label": "U"
+          },
+          {
+            "id": "t2",
+            "label": "T"
+          },
+          {
+            "id": "r",
+            "label": "R"
+          }
+        ]
+      },
+      "assetNeeds": [],
+      "status": "ready",
+      "notes": [
+        "The five tiles are the letters Taiga circled in this case: T and R on his wish plaque (Mission 1), U and S on his note for Grandma (Mission 2), T on the voice slip (Mission 3). Listed so they never spell the answer. STRUT can be made too: its line points back to the phone message, whose words (\"Trust me\") give the word.",
+        "Taiga's code is Hana's and his school game (circled letters hide a word), told in the letter. The word is for Grandma: she says it back to him.",
+        "Back at Hoshi-ya about 8:30 AM (the 08→09 handoff's \"~8 AM\"): Grandma sees the folded blue strip; it stays in Taiga's notebook (e4), its words not shown until Case 12."
+      ]
+    },
+    "clueInputs": [
+      {
+        "ref": "s6_ep08_c1",
+        "use": "answerDerivation",
+        "note": "The plaque: T and R circled."
+      },
+      {
+        "ref": "s6_ep08_c2",
+        "use": "answerDerivation",
+        "note": "Taiga's note for Grandma: U and S circled."
+      },
+      {
+        "ref": "s6_ep08_c3",
+        "use": "answerDerivation",
+        "note": "The voice slip: T circled."
+      },
+      {
+        "ref": "s6_ep07_c1",
+        "use": "textMention",
+        "note": "The phone message: \"Trust me.\""
+      }
+    ],
+    "clueOutputs": {
+      "evidence": "s6_ep08_e4"
+    },
+    "learning": {
+      "dependency": "essential",
+      "level": "recall",
+      "objective": "세 미션에서 동그라미 친 글자(T, R / U, S / T)와 전화 메시지(Trust me)를 이어 다섯 타일로 TRUST를 만든다.",
+      "skill": "vocabulary",
+      "expressions": [
+        "Trust me.",
+        "I trust you."
+      ],
+      "recallFrom": "s6_ep07_m1"
+    },
+    "play": {
+      "title": "Taiga's Word",
+      "location": "HOSHI-YA, ASAKUSA",
+      "story": [
+        "Back at Hoshi-ya, Grandma Chiyo waits.",
+        "Taiga hid a word in circled letters.",
+        "His plaque, his note and his slip have circles."
+      ],
+      "letterIntro": "Hana says:",
+      "letter": "\"At school, Taiga and I hid words.\"\n\"We circled letters in our notes.\"\nThe plaque: T and R.\nThe note for Grandma: U and S.\nThe voice slip: T.\nTaiga: \"The word is for Grandma.\"\n\"I said it on the phone too.\"",
+      "question": "What is Taiga's word for Grandma? Use the five tiles.",
+      "hints": [
+        "Use every circled letter once.",
+        "Read the phone message again. What did Taiga ask?"
+      ],
+      "successMessage": "TRUST. Taiga's word for Grandma!",
+      "transition": [
+        "Hana phones Mr. Kaneda. \"Where were you last Thursday at 6:30 PM?\"",
+        "\"Last Thursday at 6:30 PM? I was on the water bus from Asakusa.\"",
+        "Hana puts the phone down. \"We will check the water bus.\"",
+        "\"Tonight at 6 PM, at the pier. One week to the day.\""
+      ],
+      "feedback": {
+        "STRUT": "Strut means walk proudly. Read the phone message again."
+      },
+      "orderFeedback": "All letters right. Now put them in order.",
+      "mapX": 0.72,
+      "mapY": 0.3,
+      "evidence": {
+        "name": "The Seventh Step",
+        "icon": "key",
+        "description": "The blue strip of step seven, folded in Taiga's notebook. It stays shut until Sunday.",
+        "inscription": "Step 7. Folded. Safe with Taiga."
+      },
+      "lockTitle": "TAIGA'S WORD",
+      "ending": [
+        {
+          "by": "speaker",
+          "text": "Trust. Yes, Taiga. I trust you.",
+          "speaker": "chiyo_hoshi",
+          "portrait": "assets/seasons/season_06_tokyo/characters/chiyo_base.webp"
+        },
+        {
+          "by": "speaker",
+          "text": "Keep the strip safe until Sunday.",
+          "speaker": "chiyo_hoshi",
+          "portrait": "assets/seasons/season_06_tokyo/characters/chiyo_base.webp"
+        },
+        {
+          "by": "speaker",
+          "text": "I was alone. Now I have a team.",
+          "speaker": "taiga_hoshi",
+          "portrait": "assets/seasons/season_06_tokyo/characters/taiga_base.webp"
+        },
+        {
+          "by": "detective",
+          "text": "The voice said \"our new cup noodle.\"",
+          "evidence": "s6_ep08_e3"
+        },
+        {
+          "by": "speaker",
+          "text": "Old Tokyo is Mr. Kaneda's new cup noodle.",
+          "speaker": "hana_sato",
+          "portrait": "assets/seasons/season_06_tokyo/characters/hana_base.webp"
+        }
+      ]
+    }
+  },
+  "hook": "Taiga's wish names the seventh step.",
+  "learningGoal": {
+    "title": "Reading a wish, a talk and a hidden word",
+    "titleKo": "소원판·대화·가려진 단어 읽기"
+  },
+  "play": {
+    "objectives": [
+      "Find Taiga's wish plaque.",
+      "Show Taiga what you know.",
+      "Read the voice's words.",
+      "Find Taiga's word for Grandma."
+    ],
+    "intro": [
+      "Thursday, 7 AM. Meiji Shrine is in a big forest.",
+      "Last night, the clues led to Taiga.",
+      "He phoned from Shibuya. He wore Hoshi-ya's apron.",
+      "Hana says Taiga comes here every Thursday.",
+      "Did Taiga take the seventh step?"
+    ],
+    "caseSummary": "Taiga made a wish at Meiji Shrine. He wished the seventh step safe until Sunday. Last Thursday at 6:30 PM, a man spoke in the alley. Taiga saw only his grey cap. The man wanted the scroll on Friday night. He wanted its secret for a new cup noodle. So at 11 PM, Taiga slid the blue strip out. It is safe in his notebook. His word for Grandma is TRUST. Old Tokyo is a new cup noodle. It belongs to Mr. Kaneda. Mr. Kaneda says he was on the water bus.",
+    "place": "MEIJI SHRINE, TOKYO",
+    "keyWords": [
+      "wish",
+      "plaque",
+      "strip",
+      "voice",
+      "trust"
+    ],
+    "glossary": {
+      "shrine": "신사",
+      "wish": "소원",
+      "plaque": "판(소원판)",
+      "notice": "안내문",
+      "rack": "걸이대",
+      "strip": "가늘고 긴 종이 조각",
+      "slot": "끼우는 홈",
+      "roller": "두루마리 막대",
+      "slip": "작은 쪽지",
+      "rubbish": "쓰레기",
+      "alley": "골목",
+      "circled": "동그라미 친",
+      "trust": "믿다, 믿음",
+      "secret": "비밀",
+      "broth": "육수",
+      "torn": "찢어진",
+      "folded": "접힌",
+      "scared": "겁이 난",
+      "noodle": "국수, 면",
+      "strut": "뽐내며 걷다",
+      "pier": "선착장"
+    }
+  },
+  "notes": [
+    "Case 08 of Season 6, written to planning/CASE_CONTRACT.md: gives c1 TAIGA'S WISH PLAQUE, c2 TAIGA TOOK THE STRIP (Thursday 11 PM), c3 THE VOICE IN THE ALLEY and e4 The Seventh Step; takes s6_ep07_c3 (M1), s6_ep07_e1 and s6_ep04_c3 (M2), s6_ep05_c2 (M3). Kinds as the contract's grid: scene_explore_choose, evidence_talk, lens_inspect_word, letter_tile_lock (TRUST from letters circled in M1-M3).",
+    "Opens where Case 07 ends (Wednesday night: the caller is Taiga; he goes to Meiji Shrine early every Thursday) at Thursday 7 AM; ends on the 08→09 handoff (Thursday ~8 AM: \"our new cup noodle\" means Old Tokyo, Kaneda's; Kaneda says he was on the water bus from Asakusa at 6:30 PM).",
+    "Kaneda is only suspected: the voice is a grey cap seen from behind, and Old Tokyo is his. Nobody calls him the thief.",
+    "New pictures: the look-round scene (plaque_rack), three plaque choices and the notebook pages (planning/assets_part_s6_ep08.json)."
+  ]
+}

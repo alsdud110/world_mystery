@@ -1,0 +1,478 @@
+{
+  "schemaVersion": 1,
+  "seasonId": "s6_tokyo",
+  "number": 6,
+  "city": "Tokyo",
+  "title": "The Secret Recipe of Tokyo",
+  "tagline": "FOLLOW THE TASTE",
+  "plannedCases": 12,
+  "mainMystery": {
+    "truth": "Noodle-company boss Kenji Kaneda wanted the secret of Hoshi-ya's 1925 broth for his new cup noodle. He taped the shop's back-door latch at dinner and took the recipe scroll after closing on Friday night, but its seventh and secret step was already gone: on Thursday night Taiga Hoshi, who had heard his voice in the alley, slid it out of the roller and hid it. Kaneda left the useless scroll in a locker at Tokyo Station.",
+    "culprit": "Kenji Kaneda, president of Kaneda Noodles and sponsor of the Tokyo Ramen Cup.",
+    "motive": "His new cup noodle tastes flat and his company is losing money; he wanted Hoshi-ya's secret without paying or asking again.",
+    "revealCase": "s6_ep11"
+  },
+  "characters": [
+    {
+      "charId": "hana_sato",
+      "name": "Hana Sato",
+      "role": "University student and food lover, the detective's partner in Tokyo",
+      "firstCase": "s6_ep01"
+    },
+    {
+      "charId": "chiyo_hoshi",
+      "name": "Grandma Chiyo Hoshi",
+      "role": "Owner of Hoshi-ya, a hundred-year-old ramen shop in Asakusa",
+      "firstCase": "s6_ep01"
+    },
+    {
+      "charId": "taiga_hoshi",
+      "name": "Taiga Hoshi",
+      "role": "Apprentice cook, secretly the one who hid the seventh step",
+      "firstCase": "s6_ep01",
+      "revealCase": "s6_ep08",
+      "secretUntil": "s6_ep08"
+    },
+    {
+      "charId": "mika_sasaki",
+      "name": "Mika Sasaki",
+      "role": "Fish seller at Tsukiji Outer Market",
+      "firstCase": "s6_ep01"
+    },
+    {
+      "charId": "ken_ishida",
+      "name": "Officer Ken Ishida",
+      "role": "Police officer at the Asakusa police box",
+      "firstCase": "s6_ep02"
+    },
+    {
+      "charId": "goro_ono",
+      "name": "Goro Ono",
+      "role": "Grumpy chef of a tiny Shinjuku ramen bar, first a suspect, then a helper",
+      "firstCase": "s6_ep03",
+      "revealCase": "s6_ep06"
+    },
+    {
+      "charId": "riku_aoki",
+      "name": "Riku Aoki",
+      "role": "Rickshaw puller in Asakusa who sees everyone",
+      "firstCase": "s6_ep03"
+    },
+    {
+      "charId": "kenji_kaneda",
+      "name": "Kenji Kaneda",
+      "role": "Noodle-company boss and sponsor of the Ramen Cup, secretly the one who took the scroll",
+      "firstCase": "s6_ep05",
+      "revealCase": "s6_ep11",
+      "secretUntil": "s6_ep11"
+    }
+  ],
+  "locations": [
+    {
+      "locId": "asakusa",
+      "name": "Asakusa",
+      "landmarkKey": "asakusa"
+    },
+    {
+      "locId": "kappabashi",
+      "name": "Kappabashi Kitchen Street",
+      "landmarkKey": "kappabashi"
+    },
+    {
+      "locId": "tokyo_station",
+      "name": "Tokyo Station",
+      "landmarkKey": "tokyoStation"
+    },
+    {
+      "locId": "ginza",
+      "name": "Ginza",
+      "landmarkKey": "ginza"
+    },
+    {
+      "locId": "shinjuku",
+      "name": "Shinjuku Omoide Yokocho",
+      "landmarkKey": "omoideYokocho"
+    },
+    {
+      "locId": "shibuya",
+      "name": "Shibuya Crossing",
+      "landmarkKey": "shibuyaCrossing"
+    },
+    {
+      "locId": "meiji_shrine",
+      "name": "Meiji Shrine",
+      "landmarkKey": "meijiShrine"
+    },
+    {
+      "locId": "sumida_river",
+      "name": "Sumida River",
+      "landmarkKey": "sumidaRiver"
+    },
+    {
+      "locId": "tokyo_skytree",
+      "name": "Tokyo Skytree",
+      "landmarkKey": "tokyoSkytree"
+    },
+    {
+      "locId": "tsukiji_market",
+      "name": "Tsukiji Outer Market",
+      "landmarkKey": "tsukijiMarket"
+    },
+    {
+      "locId": "ueno_park",
+      "name": "Ueno Park",
+      "landmarkKey": "uenoPark"
+    }
+  ],
+  "acts": [
+    {
+      "actId": "act1",
+      "theme": "THE EMPTY BOX",
+      "caseIds": [
+        "s6_ep01",
+        "s6_ep02",
+        "s6_ep03",
+        "s6_ep04"
+      ]
+    },
+    {
+      "actId": "act2",
+      "theme": "THE SEVENTH STEP",
+      "caseIds": [
+        "s6_ep05",
+        "s6_ep06",
+        "s6_ep07",
+        "s6_ep08"
+      ]
+    },
+    {
+      "actId": "act3",
+      "theme": "THE VOICE IN THE ALLEY",
+      "caseIds": [
+        "s6_ep09",
+        "s6_ep10",
+        "s6_ep11",
+        "s6_ep12"
+      ]
+    }
+  ],
+  "prologue": {
+    "city": "Tokyo is bright and busy.\nBut something is wrong.",
+    "cases": [
+      "An old recipe box is empty.",
+      "Tape hides on a back door.",
+      "A man buys a cover at midnight.",
+      "And a locker waits at a station."
+    ],
+    "separate": [
+      "They look like different cases.",
+      "But a good detective\nputs the pieces together."
+    ],
+    "question": "Where is the last step?",
+    "bigger": "Every clue may be a step\nof one secret recipe.",
+    "promise": [
+      "Find the pieces.",
+      "Read the clues.",
+      "Follow the taste."
+    ],
+    "firstCase": {
+      "picture": "assets/seasons/season_06_tokyo/objects/recipe_scroll.webp",
+      "line": "Your first case starts\nat a ramen shop."
+    },
+    "hero": {
+      "file": "assets/seasons/season_06_tokyo/cover/season6_prologue_night.webp",
+      "pixels": {
+        "width": 1024,
+        "height": 1536
+      }
+    },
+    "pieces": [
+      "assets/seasons/season_06_tokyo/objects/lacquer_box.webp",
+      "assets/seasons/season_06_tokyo/objects/taped_latch.webp",
+      "assets/seasons/season_06_tokyo/objects/rain_cover_receipt.webp",
+      "assets/seasons/season_06_tokyo/objects/locker_card.webp"
+    ]
+  },
+  "outro": [
+    "Hoshi-ya's broth is cooked with all seven steps again.",
+    "The recipe is safe, and Taiga will cook it one day."
+  ],
+  "finale": [
+    "Tokyo is fast and new, but it keeps its old tastes.",
+    "This time, you followed a recipe, step by step."
+  ],
+  "languageArc": [
+    "Act 1: times and order words (at, before, after, first, then), directions and signs, describing things (colour, size, what it has).",
+    "Act 2: comparing (more, fewer, bigger, the same, different), numbers and sizes, telling the truth from a guess (must, can't, maybe).",
+    "Act 3: timetables and AM/PM, reading a plan and a recipe, putting a whole story in order and saying what happened."
+  ],
+  "places": [
+    {
+      "placeId": "s6_tokyo.hoshiya_shop",
+      "file": "assets/seasons/season_06_tokyo/locations/hoshiya_shop.webp",
+      "pixels": {
+        "width": 1536,
+        "height": 1024
+      },
+      "locId": "asakusa"
+    },
+    {
+      "placeId": "s6_tokyo.back_alley",
+      "file": "assets/seasons/season_06_tokyo/locations/back_alley.webp",
+      "pixels": {
+        "width": 1536,
+        "height": 1024
+      },
+      "locId": "asakusa"
+    },
+    {
+      "placeId": "s6_tokyo.police_box",
+      "file": "assets/seasons/season_06_tokyo/locations/police_box.webp",
+      "pixels": {
+        "width": 1536,
+        "height": 1024
+      },
+      "locId": "asakusa"
+    },
+    {
+      "placeId": "s6_tokyo.kappabashi_street",
+      "file": "assets/seasons/season_06_tokyo/locations/kappabashi_street.webp",
+      "pixels": {
+        "width": 1536,
+        "height": 1024
+      },
+      "locId": "kappabashi"
+    },
+    {
+      "placeId": "s6_tokyo.station_dome",
+      "file": "assets/seasons/season_06_tokyo/locations/station_dome.webp",
+      "pixels": {
+        "width": 1536,
+        "height": 1024
+      },
+      "locId": "tokyo_station"
+    },
+    {
+      "placeId": "s6_tokyo.lost_and_found",
+      "file": "assets/seasons/season_06_tokyo/locations/lost_and_found.webp",
+      "pixels": {
+        "width": 1536,
+        "height": 1024
+      },
+      "locId": "tokyo_station"
+    },
+    {
+      "placeId": "s6_tokyo.noodle_showroom",
+      "file": "assets/seasons/season_06_tokyo/locations/noodle_showroom.webp",
+      "pixels": {
+        "width": 1536,
+        "height": 1024
+      },
+      "locId": "ginza"
+    },
+    {
+      "placeId": "s6_tokyo.kaneda_office",
+      "file": "assets/seasons/season_06_tokyo/locations/kaneda_office.webp",
+      "pixels": {
+        "width": 1536,
+        "height": 1024
+      },
+      "locId": "ginza"
+    },
+    {
+      "placeId": "s6_tokyo.ono_ramen",
+      "file": "assets/seasons/season_06_tokyo/locations/ono_ramen.webp",
+      "pixels": {
+        "width": 1536,
+        "height": 1024
+      },
+      "locId": "shinjuku"
+    },
+    {
+      "placeId": "s6_tokyo.public_bath",
+      "file": "assets/seasons/season_06_tokyo/locations/public_bath.webp",
+      "pixels": {
+        "width": 1536,
+        "height": 1024
+      },
+      "locId": "shinjuku"
+    },
+    {
+      "placeId": "s6_tokyo.shibuya_crossing",
+      "file": "assets/seasons/season_06_tokyo/locations/shibuya_crossing.webp",
+      "pixels": {
+        "width": 1536,
+        "height": 1024
+      },
+      "locId": "shibuya"
+    },
+    {
+      "placeId": "s6_tokyo.meiji_shrine",
+      "file": "assets/seasons/season_06_tokyo/locations/meiji_shrine.webp",
+      "pixels": {
+        "width": 1536,
+        "height": 1024
+      },
+      "locId": "meiji_shrine"
+    },
+    {
+      "placeId": "s6_tokyo.sumida_pier",
+      "file": "assets/seasons/season_06_tokyo/locations/sumida_pier.webp",
+      "pixels": {
+        "width": 1536,
+        "height": 1024
+      },
+      "locId": "sumida_river"
+    },
+    {
+      "placeId": "s6_tokyo.skytree_deck",
+      "file": "assets/seasons/season_06_tokyo/locations/skytree_deck.webp",
+      "pixels": {
+        "width": 1536,
+        "height": 1024
+      },
+      "locId": "tokyo_skytree"
+    },
+    {
+      "placeId": "s6_tokyo.tsukiji_stalls",
+      "file": "assets/seasons/season_06_tokyo/locations/tsukiji_stalls.webp",
+      "pixels": {
+        "width": 1536,
+        "height": 1024
+      },
+      "locId": "tsukiji_market"
+    },
+    {
+      "placeId": "s6_tokyo.ramen_cup",
+      "file": "assets/seasons/season_06_tokyo/locations/ramen_cup.webp",
+      "pixels": {
+        "width": 1536,
+        "height": 1024
+      },
+      "locId": "ueno_park"
+    }
+  ],
+  "art": {
+    "cover": {
+      "file": "assets/seasons/season_06_tokyo/cover/season6_cover_tokyo.webp",
+      "pixels": {
+        "width": 1024,
+        "height": 1536
+      },
+      "archiveLook": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0
+      ],
+      "push": [
+        0,
+        0
+      ]
+    },
+    "worldCity": {
+      "cityId": "tokyo",
+      "latitude": 35.68,
+      "longitude": 139.69,
+      "mapAt": [
+        1734,
+        350.5
+      ]
+    },
+    "map": {
+      "file": "assets/seasons/season_06_tokyo/locations/map/tokyo_map.webp",
+      "pixels": {
+        "width": 1536,
+        "height": 1024
+      },
+      "measuredOn": "sha256:306ee087f2184341ab46fc91dbbf0990bc2d737c34b857b13862629c3044dbc7",
+      "landmarks": [
+        {
+          "locId": "ueno_park",
+          "at": [
+            590,
+            180
+          ]
+        },
+        {
+          "locId": "kappabashi",
+          "at": [
+            890,
+            200
+          ]
+        },
+        {
+          "locId": "asakusa",
+          "at": [
+            1090,
+            240
+          ]
+        },
+        {
+          "locId": "tokyo_skytree",
+          "at": [
+            1450,
+            200
+          ]
+        },
+        {
+          "locId": "sumida_river",
+          "at": [
+            1210,
+            500
+          ]
+        },
+        {
+          "locId": "tokyo_station",
+          "at": [
+            740,
+            470
+          ]
+        },
+        {
+          "locId": "ginza",
+          "at": [
+            990,
+            660
+          ]
+        },
+        {
+          "locId": "tsukiji_market",
+          "at": [
+            700,
+            820
+          ]
+        },
+        {
+          "locId": "meiji_shrine",
+          "at": [
+            185,
+            400
+          ]
+        },
+        {
+          "locId": "shinjuku",
+          "at": [
+            410,
+            380
+          ]
+        },
+        {
+          "locId": "shibuya",
+          "at": [
+            250,
+            780
+          ]
+        }
+      ]
+    }
+  },
+  "notes": [
+    "Season 6, planned by Claude Code with tool/season_planner (PLAYBOOK.md) from the input 'Season 6, Tokyo' and the user's choice of a secret recipe scroll. Not released: not in SeasonCatalog.",
+    "Every place's picture is planned in assets.manifest.json and not made yet. No other season's picture stands in for them.",
+    "Every location is a real place in Tokyo; Hoshi-ya, the Kappabashi shop, Ono's ramen bar, the Shinjuku public bath and Kaneda Noodles are made-up shops in those areas.",
+    "art.map is written once the map picture (city_map in the manifest) is made and its landmarks are measured (season factory, step 6); art.cover framing is set on the made cover. worldCity.mapAt is where the World Map artwork draws Tokyo (WorldCities.tokyo)."
+  ]
+}

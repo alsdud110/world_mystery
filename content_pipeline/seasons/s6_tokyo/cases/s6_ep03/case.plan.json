@@ -1,0 +1,908 @@
+{
+  "schemaVersion": 1,
+  "caseId": "s6_ep03",
+  "seasonId": "s6_tokyo",
+  "number": 3,
+  "actId": "act1",
+  "title": "Midnight on Kitchen Street",
+  "synopsis": [
+    "A man bought a rain cover at midnight.",
+    "He asked where to keep something safe."
+  ],
+  "goal": "Find out what the man did at Kappabashi, and where the scroll went.",
+  "characters": [
+    "hana_sato",
+    "riku_aoki",
+    "goro_ono"
+  ],
+  "locations": [
+    "kappabashi"
+  ],
+  "missions": [
+    {
+      "missionId": "s6_ep03_m1",
+      "slot": "m1",
+      "placeId": "s6_tokyo.kappabashi_street",
+      "puzzle": {
+        "paletteId": "scene_explore_choose",
+        "surface": "mission",
+        "engineTable": "explores",
+        "missionType": "multipleChoice",
+        "answerSpec": {
+          "answer": "pot",
+          "options": [
+            {
+              "id": "pan",
+              "label": "The Nabe-ya with a pan",
+              "feedback": "A pan has one long handle. Our pot has two round handles."
+            },
+            {
+              "id": "pot",
+              "label": "The Nabe-ya with a pot"
+            },
+            {
+              "id": "kettle",
+              "label": "The Nabe-ya with a kettle",
+              "feedback": "A kettle has a spout. Look for two round handles and a lid."
+            }
+          ]
+        },
+        "assetNeeds": [
+          "s6_tokyo.asset.c03_street_explore",
+          "s6_tokyo.asset.c03_shop_pan",
+          "s6_tokyo.asset.c03_shop_pot",
+          "s6_tokyo.asset.c03_shop_kettle"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "Played as a look round (ExploreScene) on Kappabashi Street: the street guide board (the document) says three pot shops here are called Nabe-ya ('pot shop'), each with its own drawing on its curtain and stickers. Once it is read, the row of pot shops opens the choice board.",
+          "The three shop pictures are the same shop front; only the curtain's drawing differs: a pot with two round handles and a lid (the sticker's drawing, Case 02 e2), a pan with one long handle, a kettle with a spout. Told apart by shape, never by colour. The wrong ones are drawn from the right one (references).",
+          "A note spot shows a short chef in small wooden sandals frowning at knives: Mr. Ono, met in M2 (no accusation; his small feet matter in Case 06).",
+          "Areas, marks and guideAt read off the made picture on its 50-pixel grid sheet (2026-11-27)."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s6_ep02_e2",
+          "use": "answerDerivation",
+          "note": "The sticker's drawing: a blue pot with two round handles and a lid."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s6_ep03_c1",
+        "evidence": "s6_ep03_e2"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "application",
+        "objective": "거리 안내판(Three pot shops here are called Nabe-ya.)과 스티커 묘사(two round handles and a lid)를 읽고, 세 가게 그림 중 같은 그림이 걸린 가게를 고른다.",
+        "skill": "sentenceMeaning",
+        "expressions": [
+          "two round handles and a lid",
+          "its own drawing"
+        ]
+      },
+      "play": {
+        "title": "Three Pot Shops",
+        "location": "KAPPABASHI STREET",
+        "story": [
+          "Saturday, 10 AM. Shutters go up all along the street.",
+          "Kappabashi sells pots, knives and plastic food.",
+          "Hana holds up the sticker. \"Which Nabe-ya?\""
+        ],
+        "letterIntro": "The street guide board says:",
+        "letter": "KAPPABASHI KITCHEN STREET\nPots, knives, lanterns and food samples.\nThree pot shops here are called Nabe-ya.\nEach one has its own drawing on its curtain.\nIts price stickers have the same drawing.\nShops open at 10 AM.",
+        "question": "Our sticker's pot has two round handles and a lid. Which Nabe-ya?",
+        "hints": [
+          "Read the guide board first. Then look at the curtains.",
+          "Count the handles. Look for a lid."
+        ],
+        "successMessage": "That is the right Nabe-ya!",
+        "transition": [
+          "The owner pulls up her shutter.",
+          "\"My sticker! Yes, I remember last night.\"",
+          "\"At 11:42 PM, a man bought a rain cover.\""
+        ],
+        "mapX": 0.58,
+        "mapY": 0.27,
+        "clue": {
+          "title": "A Rain Cover at Midnight",
+          "value": "11:42 PM · RAIN COVER · CASH",
+          "note": "At 11:42 PM, Nabe-ya sold a rain cover for a tube. He paid cash.",
+          "symbol": "umbrella"
+        },
+        "evidence": {
+          "name": "A Rain Cover Like His",
+          "icon": "umbrella",
+          "description": "A long grey rain cover from Nabe-ya. It keeps a long tube dry. The man bought one at 11:42 PM."
+        },
+        "explore": {
+          "picture": {
+            "file": "assets/seasons/season_06_tokyo/cases/case_03/street_explore.webp",
+            "pixels": {
+              "width": 1536,
+              "height": 1024
+            },
+            "measuredOn": "sha256:b42d7bed9f6e8159ad7884a878c2a26640bbb40931525e6f8531309f80dab4d5"
+          },
+          "place": "Kappabashi Kitchen Street",
+          "task": "Look around the street. Find the street guide.",
+          "nextTask": "Which Nabe-ya is ours? Check the pot shops.",
+          "missLine": "Nothing here. Find the guide board first.",
+          "guideAt": [
+            1100,
+            930
+          ],
+          "spots": [
+            {
+              "id": "guide",
+              "kind": "document",
+              "title": "THE STREET GUIDE",
+              "label": "A guide board at the corner",
+              "areas": [
+                [
+                  40,
+                  210,
+                  245,
+                  800
+                ]
+              ],
+              "mark": [
+                145,
+                330
+              ]
+            },
+            {
+              "id": "knives",
+              "kind": "note",
+              "title": "THE KNIFE SHOP",
+              "label": "A window full of knives",
+              "areas": [
+                [
+                  265,
+                  340,
+                  650,
+                  880
+                ]
+              ],
+              "mark": [
+                540,
+                420
+              ],
+              "line": "A short chef in wooden sandals frowns at the knives."
+            },
+            {
+              "id": "chef",
+              "kind": "note",
+              "title": "THE GIANT CHEF",
+              "label": "A giant chef's head on a roof",
+              "areas": [
+                [
+                  855,
+                  15,
+                  1000,
+                  255
+                ]
+              ],
+              "mark": [
+                925,
+                60
+              ],
+              "line": "A giant chef smiles from the roof. No pots up there."
+            },
+            {
+              "id": "food",
+              "kind": "note",
+              "title": "PLASTIC FOOD",
+              "label": "A window of plastic food",
+              "areas": [
+                [
+                  735,
+                  490,
+                  985,
+                  810
+                ]
+              ],
+              "mark": [
+                860,
+                520
+              ],
+              "line": "Plastic ramen! It looks real, but it is not."
+            },
+            {
+              "id": "shops",
+              "kind": "choice",
+              "title": "THE POT SHOPS",
+              "label": "Three pot shops down the street",
+              "areas": [
+                [
+                  1240,
+                  540,
+                  1536,
+                  800
+                ]
+              ],
+              "mark": [
+                1400,
+                600
+              ],
+              "requires": "guide",
+              "lockedLine": "Three pot shops. Which one? Read the guide first.",
+              "unreadLine": "Read the street guide first."
+            }
+          ],
+          "others": [
+            {
+              "label": "The street",
+              "areas": [
+                [
+                  700,
+                  830,
+                  1536,
+                  1024
+                ]
+              ],
+              "line": "People walk to work. Look at the shops."
+            }
+          ],
+          "choiceTitle": "THE THREE NABE-YA",
+          "choiceHow": "Which curtain has our sticker's drawing? Tap one shop.",
+          "choicePixels": {
+            "width": 1536,
+            "height": 1024
+          },
+          "choices": [
+            {
+              "optionId": "pan",
+              "picture": "assets/seasons/season_06_tokyo/cases/case_03/shop_pan.webp",
+              "description": "a shop curtain with a pan, one long handle"
+            },
+            {
+              "optionId": "pot",
+              "picture": "assets/seasons/season_06_tokyo/cases/case_03/shop_pot.webp",
+              "description": "a shop curtain with a pot: two handles, a lid"
+            },
+            {
+              "optionId": "kettle",
+              "picture": "assets/seasons/season_06_tokyo/cases/case_03/shop_kettle.webp",
+              "description": "a shop curtain with a kettle and a spout"
+            }
+          ],
+          "opening": [
+            20,
+            20,
+            1516,
+            1004
+          ]
+        },
+        "discovery": {
+          "type": "newLead",
+          "title": "A RAIN COVER AT 11:42 PM",
+          "detail": "He came here after Ishida saw him. Did anyone else see him?"
+        }
+      }
+    },
+    {
+      "missionId": "s6_ep03_m2",
+      "slot": "m2",
+      "placeId": "s6_tokyo.kappabashi_street",
+      "puzzle": {
+        "paletteId": "witness_compare",
+        "surface": "mission",
+        "engineTable": "dialogues",
+        "missionType": "multipleChoice",
+        "answerSpec": {
+          "answer": "tall_grey",
+          "options": [
+            {
+              "id": "short_black",
+              "label": "A short man in a black cap",
+              "feedback": "Both say he was tall. What did they say about his cap?"
+            },
+            {
+              "id": "tall_grey",
+              "label": "A tall man in a grey cap"
+            },
+            {
+              "id": "tall_none",
+              "label": "A tall man with no cap",
+              "feedback": "Both talk about a cap. Listen to them again."
+            }
+          ]
+        },
+        "assetNeeds": [
+          "s6_tokyo.asset.kappabashi_street",
+          "s6_tokyo.asset.char_riku_base",
+          "s6_tokyo.asset.c03_kubo_base",
+          "s6_tokyo.asset.char_goro_base"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "Played as a talk (DialogueScene) outside Nabe-ya, the place picture kappabashi_street.webp as background (it fits as it is). Mrs. Kubo (Nabe-ya's owner, not a season character: her own portrait) and Riku agree the man was tall in a grey cap: the same man as Officer Ishida's log (Case 02 c1). They differ on what he carried (she saw the tube, Riku the grey cover on it) and where he went.",
+          "Heard after the deduction (then): Riku, going home past Nabe-ya, saw the man take a taxi and heard him say 'Ginza' (c3; paid off in Case 10).",
+          "Mr. Ono's talk before the puzzle is his first meeting: grumpy, buying knives, an old rival of Grandma Chiyo; no one accuses him. He sends the detective to Riku. e3 notes his small wooden sandals (Case 06)."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s6_ep02_c1",
+          "use": "answerDerivation",
+          "note": "The night log's man: tall, in a grey cap."
+        },
+        {
+          "ref": "s6_ep03_c1",
+          "use": "textMention",
+          "note": "He bought a rain cover at 11:42 PM."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s6_ep03_c3",
+        "evidence": "s6_ep03_e3"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "comprehension",
+        "objective": "구보 씨와 리쿠에게 같은 질문(What did the man look like?)을 하고, 두 사람이 같은 모습(a tall man in a grey cap)을 말한 진술을 찾은 뒤, 리쿠가 들은 택시 행선지(Ginza)를 듣는다.",
+        "skill": "sentenceMeaning",
+        "expressions": [
+          "What did the man look like?",
+          "a grey cap"
+        ]
+      },
+      "play": {
+        "title": "Two People Saw Him",
+        "location": "OUTSIDE NABE-YA",
+        "story": [
+          "Riku lives above the shop next door.",
+          "He pulls a rickshaw, a cart that people ride in.",
+          "The owner and Riku both saw the man last night."
+        ],
+        "letterIntro": "Your notes say:",
+        "letter": "Ask the owner and Riku the same questions.\nFind the two answers that agree about the man.",
+        "question": "What did the man at Nabe-ya look like?",
+        "hints": [
+          "Ask both people: What did the man look like?",
+          "Is he the man from Ishida's night log?"
+        ],
+        "successMessage": "It is the man from the night log!",
+        "transition": [
+          "A taxi to Ginza, at midnight.",
+          "The owner waves you into Nabe-ya.",
+          "\"Come in. I keep a copy of every receipt.\""
+        ],
+        "mapX": 0.58,
+        "mapY": 0.27,
+        "clue": {
+          "title": "\"To Ginza\"",
+          "value": "A TAXI · GINZA",
+          "note": "Riku heard the man tell a taxi: \"Ginza.\"",
+          "symbol": "map"
+        },
+        "evidence": {
+          "name": "Mr. Ono at the Knife Shop",
+          "icon": "button",
+          "description": "Goro Ono, a short chef from Shinjuku, in small wooden sandals. He is Grandma Chiyo's old soup rival. He buys knives here on Saturdays."
+        },
+        "dialogue": {
+          "place": "KAPPABASHI STREET",
+          "background": "assets/seasons/season_06_tokyo/locations/kappabashi_street.webp",
+          "goal": "Find out who came to Nabe-ya at night.",
+          "how": "Ask each person. Their answers go in your notes.",
+          "guide": "Talk to a witness.",
+          "questions": [
+            {
+              "id": "look",
+              "text": "What did the man look like?"
+            },
+            {
+              "id": "carry",
+              "text": "What did he carry?"
+            },
+            {
+              "id": "next",
+              "text": "Where did he go next?"
+            }
+          ],
+          "witnesses": [
+            {
+              "id": "kubo",
+              "name": "Mrs. Kubo",
+              "title": "THE OWNER OF NABE-YA",
+              "portrait": "assets/seasons/season_06_tokyo/characters/kubo_base.webp",
+              "description": "a busy woman in a blue apron",
+              "greeting": "On Fridays I close at midnight. Ask me.",
+              "answers": {
+                "look": {
+                  "line": "Tall. A grey cap, low over his eyes.",
+                  "thing": "tall, grey cap"
+                },
+                "carry": {
+                  "line": "A long black tube, and he wanted it dry.",
+                  "thing": "a long black tube"
+                },
+                "next": {
+                  "line": "Out into the rain. Then I closed.",
+                  "thing": "out into the rain"
+                }
+              }
+            },
+            {
+              "id": "riku",
+              "name": "Riku Aoki",
+              "title": "THE RICKSHAW PULLER",
+              "portrait": "assets/seasons/season_06_tokyo/characters/riku_base.webp",
+              "description": "a strong young man in a black jacket",
+              "greeting": "I never forget a face! Or a time!",
+              "answers": {
+                "look": {
+                  "line": "A tall man. He wore a grey cap.",
+                  "thing": "tall, grey cap"
+                },
+                "carry": {
+                  "line": "Something long, in a new grey cover.",
+                  "thing": "something long in a cover"
+                },
+                "next": {
+                  "line": "Into a taxi. He said, \"Ginza.\"",
+                  "thing": "a taxi to Ginza"
+                }
+              }
+            }
+          ],
+          "deduction": {
+            "topic": "look",
+            "pair": [
+              "kubo.look",
+              "riku.look"
+            ],
+            "then": [
+              "riku.next"
+            ],
+            "askLine": "Ask a question.",
+            "anotherLine": "Now ask the other person.",
+            "readyLine": "Compare two answers.",
+            "compareGoal": "Find two answers that agree about the man.",
+            "compareHow": "Tap two answers. Do they match?",
+            "matchLine": "Both saw a tall man in a grey cap.",
+            "offTopicLine": "These answers are not about how he looked.",
+            "checkLine": "Look for what the man looked like.",
+            "differentLine": "These two answers do not agree.",
+            "retryLine": "Try another pair.",
+            "thenGoal": "Find out where he went.",
+            "thenHow": "Ask Riku where the man went next.",
+            "doneLine": "He took a taxi and said, \"Ginza.\"",
+            "notesLine": "Your Kappabashi notes are ready."
+          }
+        },
+        "talk": {
+          "speaker": "goro_ono",
+          "portrait": "assets/seasons/season_06_tokyo/characters/goro_base.webp",
+          "goal": "Meet the grumpy chef.",
+          "before": {
+            "lines": [
+              {
+                "by": "narrator",
+                "text": "A short chef steps out of the knife shop."
+              },
+              {
+                "by": "speaker",
+                "text": "Out of my way. I am buying knives."
+              },
+              {
+                "by": "detective",
+                "text": "Hoshi-ya's recipe scroll is gone."
+              },
+              {
+                "by": "speaker",
+                "text": "Chiyo's scroll? Hmph. Her soup is too salty."
+              },
+              {
+                "by": "speaker",
+                "text": "Ask the rickshaw boy. He sees everyone."
+              }
+            ]
+          }
+        },
+        "discovery": {
+          "type": "clueFound",
+          "title": "A TAXI TO GINZA",
+          "detail": "He left Kappabashi by taxi. But he wanted the tube safe."
+        }
+      }
+    },
+    {
+      "missionId": "s6_ep03_m3",
+      "slot": "m3",
+      "placeId": "s6_tokyo.kappabashi_street",
+      "puzzle": {
+        "paletteId": "lens_inspect_word",
+        "surface": "mission",
+        "engineTable": "inspections",
+        "missionType": "wordInput",
+        "answerSpec": {
+          "answer": "STATION",
+          "acceptedAnswers": [
+            "station",
+            "Station",
+            "TOKYO STATION",
+            "tokyo station"
+          ]
+        },
+        "assetNeeds": [
+          "s6_tokyo.asset.c03_nabeya_counter"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "Played under the glass (InspectScene) on Nabe-ya's counter: three receipts after 10 PM; the one Mrs. Kubo describes (11:42 PM, a long rain cover, cash) is the match, and the small note clipped to it is the label. Rain made one word on the note run; the word that answers the man's question (letter line 4) is the one she always says (line 5): coin lockers at Tokyo STATION.",
+          "The receipts and the note are blank papers in the picture; the app writes each spot's line. The match receipt is the Nabe-ya receipt of the evidence (objects/rain_cover_receipt.webp), drawn small on the counter here.",
+          "The scene nabeya_counter.webp is drawn for this lens; areas are where its prompt puts things, to be measured on the made picture."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s6_ep03_c1",
+          "use": "answerDerivation",
+          "note": "The receipt Mrs. Kubo means: 11:42 PM, a rain cover, cash."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s6_ep03_c2",
+        "evidence": "s6_ep03_e1"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "application",
+        "objective": "구보 씨의 말(The tall man came last, at 11:42 PM.)과 맞는 영수증을 돋보기로 찾고, 번진 메모의 빠진 단어(STATION)를 그녀가 늘 하는 말에서 찾아 쓴다.",
+        "skill": "vocabulary",
+        "expressions": [
+          "for a few days",
+          "Coin lockers at Tokyo Station."
+        ]
+      },
+      "play": {
+        "title": "The Note on the Receipt",
+        "location": "NABE-YA",
+        "story": [
+          "Pots hang from every wall of Nabe-ya.",
+          "The owner puts three receipts on the counter.",
+          "A receipt is a paper that shows what you paid."
+        ],
+        "letterIntro": "The owner says:",
+        "letter": "I keep a copy of every receipt.\nLast night, three people paid after 10 PM.\nThe tall man came last, at 11:42 PM.\nHe bought a long rain cover. He paid cash.\nHe asked: \"Where can I keep this safe for days?\"\nI always say: \"Coin lockers at Tokyo Station.\"\nI wrote it on a note. Rain made one word run.",
+        "question": "Where did the owner tell him to keep it safe?",
+        "prompt": "COIN LOCKERS AT TOKYO _______",
+        "hints": [
+          "Find the receipt from 11:42 PM. Then read its note.",
+          "What does the owner always say?"
+        ],
+        "successMessage": "Coin lockers at Tokyo Station!",
+        "transition": [
+          "He wanted a locker at Tokyo Station.",
+          "The owner gives you a small white card.",
+          "\"Tourists always ask. This card has the locker rules.\""
+        ],
+        "feedback": {
+          "GINZA": "Ginza is where the taxi went. What does the owner always say?",
+          "LOCKER": "Lockers at Tokyo, yes. But which place in Tokyo?",
+          "KAPPABASHI": "Kappabashi is this street. Read her answer again."
+        },
+        "orderFeedback": "Check the spelling. Read her answer again.",
+        "mapX": 0.58,
+        "mapY": 0.27,
+        "clue": {
+          "title": "A Locker at Tokyo Station",
+          "value": "COIN LOCKERS · TOKYO STATION",
+          "note": "He wanted it safe for a few days. The owner said: coin lockers at Tokyo Station.",
+          "symbol": "key"
+        },
+        "evidence": {
+          "name": "Nabe-ya's Receipt",
+          "icon": "ticket",
+          "description": "Nabe-ya's copy of the receipt: one long rain cover, for a tube. Paid cash.",
+          "inscription": "11:42 PM. Rain cover, long. Cash."
+        },
+        "inspect": {
+          "picture": {
+            "file": "assets/seasons/season_06_tokyo/cases/case_03/nabeya_counter.webp",
+            "pixels": {
+              "width": 1536,
+              "height": 1024
+            },
+            "measuredOn": "sha256:a9c271682381f369d6bd5886854a176e61197e91dcca9f05e254d2b326d960eb"
+          },
+          "place": "Nabe-ya's counter",
+          "task": "Which receipt is the tall man's?",
+          "nextTask": "Now tap the note and read it.",
+          "dragGuide": "Move the glass over the receipts.",
+          "tapGuide": "Or tap a receipt.",
+          "missLine": "Nothing here. Look at the receipts.",
+          "spots": [
+            {
+              "id": "receipt_a",
+              "kind": "exhibit",
+              "title": "A RECEIPT",
+              "label": "A receipt on the left",
+              "areas": [
+                [
+                  205,
+                  600,
+                  485,
+                  840
+                ]
+              ],
+              "line": "10:15 PM. Two clay pots. Paid by card.",
+              "checks": [
+                0,
+                1
+              ]
+            },
+            {
+              "id": "receipt_b",
+              "kind": "exhibit",
+              "title": "A RECEIPT",
+              "label": "A receipt in the middle",
+              "areas": [
+                [
+                  605,
+                  580,
+                  880,
+                  850
+                ]
+              ],
+              "line": "11:05 PM. One big ladle. Paid by card.",
+              "checks": [
+                1
+              ]
+            },
+            {
+              "id": "receipt_c",
+              "kind": "match",
+              "title": "THE LAST RECEIPT",
+              "label": "A receipt on the right",
+              "areas": [
+                [
+                  1005,
+                  585,
+                  1180,
+                  870
+                ]
+              ],
+              "line": "11:42 PM. One long rain cover. Paid in cash.",
+              "checks": [
+                2,
+                3
+              ]
+            },
+            {
+              "id": "note",
+              "kind": "label",
+              "title": "MRS. KUBO'S NOTE",
+              "label": "A small note clipped to a receipt",
+              "areas": [
+                [
+                  1190,
+                  625,
+                  1340,
+                  805
+                ]
+              ],
+              "line": "A note. One word is smudged by rain.",
+              "checks": [
+                5,
+                6
+              ],
+              "requires": "receipt_c",
+              "lockedLine": "A small note. Which receipt is it for?"
+            }
+          ],
+          "labelTitle": "MRS. KUBO'S NOTE",
+          "labelRoom": "NABE-YA",
+          "labelWorn": "Rain made one word run. It said where to keep things safe.",
+          "taskLine": 4,
+          "lensAt": [
+            760,
+            320
+          ],
+          "inside": [
+            20,
+            20,
+            1516,
+            1004
+          ]
+        },
+        "discovery": {
+          "type": "deduction",
+          "title": "A LOCKER AT TOKYO STATION",
+          "detail": "He wanted the tube safe for a few days. Where would it go after that?"
+        }
+      }
+    }
+  ],
+  "final": {
+    "missionId": "s6_ep03_final",
+    "slot": "final",
+    "placeId": "s6_tokyo.kappabashi_street",
+    "puzzle": {
+      "paletteId": "text_choice",
+      "surface": "finalMission",
+      "engineTable": null,
+      "missionType": "multipleChoice",
+      "answerSpec": {
+        "answer": "lost_found",
+        "options": [
+          {
+            "id": "locker",
+            "label": "In a locker, any time we like",
+            "feedback": "Only staff can open a locker. Read what happens after 3 days."
+          },
+          {
+            "id": "ginza",
+            "label": "In a shop in Ginza, today",
+            "feedback": "The taxi went to Ginza at night. Where did he want to keep the tube?"
+          },
+          {
+            "id": "lost_found",
+            "label": "At the Lost and Found, after 3 days"
+          },
+          {
+            "id": "nabeya",
+            "label": "Here at Nabe-ya, today",
+            "feedback": "He only bought a rain cover here."
+          }
+        ]
+      },
+      "assetNeeds": [],
+      "status": "ready",
+      "notes": [
+        "Read the locker rule card (e4, objects/locker_card.webp): things stay 3 days, then staff open the locker and send them to the Lost and Found. He wanted the tube safe for a few days and was told 'coin lockers at Tokyo Station'; the team cannot open a locker, so the scroll can be found at the station's Lost and Found once the 3 days are up. Ginza (the taxi) is the trap.",
+        "Its transition is the 03→04 handoff: Saturday about noon; 'If he used a locker on Saturday, we go on Tuesday.'"
+      ]
+    },
+    "clueInputs": [
+      {
+        "ref": "s6_ep03_c2",
+        "use": "answerDerivation",
+        "note": "Coin lockers at Tokyo Station, for a few days."
+      },
+      {
+        "ref": "s6_ep03_c3",
+        "use": "textMention",
+        "note": "The taxi went to Ginza at night."
+      }
+    ],
+    "clueOutputs": {
+      "evidence": "s6_ep03_e4"
+    },
+    "learning": {
+      "dependency": "essential",
+      "level": "application",
+      "objective": "보관함 규칙 카드(You can keep things here for 3 days. After 3 days, staff open the locker.)를 읽고, 두루마리를 언제 어디서 찾을 수 있는지 고른다.",
+      "skill": "sentenceMeaning",
+      "expressions": [
+        "After 3 days",
+        "the Lost and Found"
+      ]
+    },
+    "play": {
+      "title": "Where Did the Scroll Go?",
+      "location": "NABE-YA",
+      "story": [
+        "A rain cover at 11:42 PM. A taxi to Ginza.",
+        "And a question about lockers at Tokyo Station.",
+        "You read the owner's white card."
+      ],
+      "letterIntro": "The locker card, and your notebook:",
+      "letter": "TOKYO STATION COIN LOCKERS\nYou can keep things here for 3 days.\nAfter 3 days, staff open the locker.\nYour things go to the Lost and Found.\n\nNOTEBOOK\nThe taxi went to Ginza at midnight.\nHe wanted the tube safe for a few days.\nThe owner told him: coin lockers at Tokyo Station.",
+      "question": "We cannot open a locker. Where can we find the scroll?",
+      "hints": [
+        "Read the locker card line by line.",
+        "Who opens the locker? Where do the things go then?"
+      ],
+      "successMessage": "The Lost and Found, after 3 days!",
+      "transition": [
+        "It is noon on Saturday.",
+        "Lockers keep things for 3 days. Then they go to the Lost and Found.",
+        "Hana says, \"Did he use a locker on Saturday? Then we go on Tuesday.\""
+      ],
+      "mapX": 0.58,
+      "mapY": 0.27,
+      "evidence": {
+        "name": "The Locker Rule Card",
+        "icon": "key",
+        "description": "The owner's white card about the coin lockers at Tokyo Station.",
+        "inscription": "3 days. Then the Lost and Found."
+      },
+      "ending": [
+        {
+          "by": "speaker",
+          "text": "Saturday, Sunday, Monday. Three days!",
+          "speaker": "hana_sato",
+          "portrait": "assets/seasons/season_06_tokyo/characters/hana_base.webp"
+        },
+        {
+          "by": "detective",
+          "text": "Then the staff send it to the Lost and Found.",
+          "evidence": "s6_ep03_e4"
+        },
+        {
+          "by": "speaker",
+          "text": "Tokyo Station? I can pull you there!",
+          "speaker": "riku_aoki",
+          "portrait": "assets/seasons/season_06_tokyo/characters/riku_base.webp"
+        },
+        {
+          "by": "speaker",
+          "text": "Thank you, Riku. But we go on Tuesday.",
+          "speaker": "hana_sato",
+          "portrait": "assets/seasons/season_06_tokyo/characters/hana_base.webp"
+        },
+        {
+          "by": "narrator",
+          "text": "Will the scroll be there on Tuesday?"
+        }
+      ]
+    }
+  },
+  "hook": "A rain cover, bought at midnight!",
+  "learningGoal": {
+    "title": "Matching a drawing, a receipt and a rule card",
+    "titleKo": "그림 맞추기·영수증 읽기·보관함 규칙 읽기"
+  },
+  "play": {
+    "objectives": [
+      "Find the right Nabe-ya.",
+      "Ask who saw the man.",
+      "Read the note on his receipt.",
+      "Find where the scroll will go."
+    ],
+    "intro": [
+      "Saturday, 10 AM. Kappabashi Kitchen Street.",
+      "This long street sells everything for a kitchen.",
+      "Shops pull up their shutters.",
+      "Hana holds the pot sticker from the alley.",
+      "Riku, a rickshaw puller, stands outside a pot shop."
+    ],
+    "caseSummary": "The sticker was from one Nabe-ya, a pot shop. At 11:42 PM, a tall man came in. He wore a grey cap. He bought a rain cover for his long tube. He paid cash. He asked how to keep it safe for days. The owner told him: lockers at Tokyo Station. Then he took a taxi to Ginza. Lockers keep things for 3 days. So on Tuesday, you will go to Tokyo Station.",
+    "place": "KAPPABASHI STREET",
+    "keyWords": [
+      "receipt",
+      "locker",
+      "cash",
+      "taxi",
+      "station"
+    ],
+    "glossary": {
+      "kappabashi": "갓파바시(주방용품 거리)",
+      "shutter": "셔터(가게 덧문)",
+      "shutters": "셔터들",
+      "curtain": "가게 앞 천 가림막",
+      "sticker": "스티커",
+      "handles": "손잡이들",
+      "lid": "뚜껑",
+      "kettle": "주전자",
+      "spout": "주둥이",
+      "pan": "프라이팬",
+      "rickshaw": "인력거",
+      "receipt": "영수증",
+      "receipts": "영수증들",
+      "cash": "현금",
+      "locker": "보관함",
+      "lockers": "보관함들",
+      "smudged": "번진",
+      "tourists": "관광객들",
+      "staff": "직원",
+      "samples": "견본",
+      "lanterns": "등",
+      "ladle": "국자",
+      "rival": "경쟁자",
+      "sandals": "샌들",
+      "grumpy": "심술궂은"
+    }
+  },
+  "notes": [
+    "Season 6 Case 03 (planned, not generated). Takes s6_ep02_e2 (M1: the sticker's drawing) and s6_ep02_c1 (M2: the man in the grey cap). Gives c1 A RAIN COVER AT MIDNIGHT (M1), c3 \"TO GINZA\" (M2), c2 A LOCKER AT TOKYO STATION (M3); e2 a rain cover like his (M1), e3 Mr. Ono at the knife shop (M2), e1 Nabe-ya's receipt (M3, objects/rain_cover_receipt.webp), e4 the locker rule card (final, objects/locker_card.webp).",
+    "The ids follow the contract's meanings, not the mission order: Riku's 'Ginza' is heard in M2's witness talk and the locker word is read on the receipt in M3 (the grid's kinds), so M2 leaves c3 and M3 leaves c2, M3 e1 and M1 e2. Every later case that takes them names them by id.",
+    "Nabe-ya means 'pot shop'; three pot shops on the street share the name (so Hana, who reads Japanese, still needs the sticker's drawing). The right one is Mrs. Kubo's, open till midnight on Fridays. Mrs. Kubo is made up, a non-character witness with her own portrait.",
+    "02→03: opens Saturday 10 AM, shutters going up, Riku outside the shop next door. 03→04: ends Saturday about noon with the locker rule and 'we go on Tuesday'."
+  ]
+}

@@ -1,0 +1,1069 @@
+{
+  "schemaVersion": 1,
+  "caseId": "s6_ep10",
+  "seasonId": "s6_tokyo",
+  "number": 10,
+  "actId": "act3",
+  "title": "The Office in Ginza",
+  "synopsis": [
+    "Friday, 6 PM. Mr. Kaneda's office in Ginza.",
+    "Officer Ishida needs proof. Can you find it?"
+  ],
+  "goal": "Find proof that Mr. Kaneda was the man in the grey cap.",
+  "characters": [
+    "hana_sato",
+    "ken_ishida",
+    "kenji_kaneda"
+  ],
+  "locations": [
+    "ginza"
+  ],
+  "missions": [
+    {
+      "missionId": "s6_ep10_m1",
+      "slot": "m1",
+      "placeId": "s6_tokyo.kaneda_office",
+      "puzzle": {
+        "paletteId": "dark_room_search",
+        "surface": "mission",
+        "engineTable": "investigations",
+        "missionType": "multipleChoice",
+        "answerSpec": {
+          "answer": "cap",
+          "options": [
+            {
+              "id": "receipt",
+              "label": "The receipt",
+              "feedback": "Officer Ishida saw no receipt. Think of the man he saw."
+            },
+            {
+              "id": "plan",
+              "label": "The Old Tokyo plan",
+              "feedback": "Officer Ishida saw no plan. Read his words again."
+            },
+            {
+              "id": "cap",
+              "label": "The grey cap"
+            }
+          ]
+        },
+        "assetNeeds": [
+          "s6_tokyo.asset.kaneda_office",
+          "s6_tokyo.asset.c10_find_cap",
+          "s6_tokyo.asset.c10_find_receipt",
+          "s6_tokyo.asset.c10_find_plan"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "Played as a search (InvestigationScene) on the office's own place picture: Aya's note (Mr. Kaneda's helper) says where each thing is (on the coat stand, under the coffee cup, on the board next to the window). The cap, the receipt and the plan are cut-outs the app lays on the picture.",
+          "The question asks which find Officer Ishida saw at 11:20 PM (his night log, s6_ep02_c1): the grey cap. The options are listed receipt, plan, cap (never answer first).",
+          "Areas follow the place prompt (coat stand in the left corner, desk in the middle with the laptop and coffee cup, drawer slightly open, cork board on the right wall, window behind the desk): UNMEASURED, to be measured on the made picture before generation.",
+          "The receipt is Mr. Kaneda's copy of Nabe-ya's receipt (s6_ep03_e1, the shop's copy): the same rain cover, 11:42 PM."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s6_ep02_c1",
+          "use": "answerDerivation",
+          "note": "The man Officer Ishida saw at 11:20 PM: tall, grey cap, long black tube."
+        },
+        {
+          "ref": "s6_ep01_c2",
+          "use": "textMention",
+          "note": "Hoshi-ya's back-door latch was taped at dinner."
+        },
+        {
+          "ref": "s6_ep03_e1",
+          "use": "textMention",
+          "note": "Nabe-ya's receipt: a rain cover for a long tube, 11:42 PM. Mr. Kaneda's copy is under his coffee cup."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s6_ep10_c1",
+        "evidence": "s6_ep10_e1"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "application",
+        "objective": "아야의 쪽지에서 on the coat stand, under the coffee cup, next to the window를 읽고 사무실 그림에서 세 물건을 찾은 뒤, 이시다 순경이 밤에 본 물건을 고른다.",
+        "skill": "grammarInContext",
+        "expressions": [
+          "on the coat stand",
+          "under the coffee cup",
+          "next to the window"
+        ]
+      },
+      "play": {
+        "title": "Aya's Note",
+        "location": "MR. KANEDA'S OFFICE",
+        "story": [
+          "You wait upstairs in Mr. Kaneda's office.",
+          "Officer Ishida stands by the door.",
+          "A note lies on the desk."
+        ],
+        "letterIntro": "A note on the desk:",
+        "letter": "Mr. Kaneda, I tidied your office.\nYour grey cap is on the coat stand.\nA receipt from your coat is under the coffee cup.\nYour plan is on the board, next to the window.\n— Aya, your helper",
+        "question": "Which find did Officer Ishida see at 11:20 PM?",
+        "hints": [
+          "Read each line of the note. Find each thing.",
+          "Think of Officer Ishida's words. What did the man wear?"
+        ],
+        "successMessage": "The grey cap! Officer Ishida knows it.",
+        "transition": [
+          "The receipt is from Nabe-ya. A rain cover, 11:42 PM.",
+          "It is the same as the shop's receipt.",
+          "\"Now the plan on the board,\" says Hana."
+        ],
+        "mapX": 0.58,
+        "mapY": 0.58,
+        "clue": {
+          "title": "The Grey Cap",
+          "value": "THE GREY CAP",
+          "note": "It hangs on Mr. Kaneda's coat stand. Officer Ishida saw it that night.",
+          "symbol": "cloth"
+        },
+        "evidence": {
+          "name": "The Grey Cap",
+          "icon": "cloth",
+          "description": "A grey cap from Mr. Kaneda's coat stand. A little flour is on its brim. Officer Ishida saw it at 11:20 PM."
+        },
+        "search": {
+          "picture": {
+            "file": "assets/seasons/season_06_tokyo/locations/kaneda_office.webp",
+            "pixels": {
+              "width": 1536,
+              "height": 1024
+            },
+            "measuredOn": "sha256:54a49a935f842d2344248de6859cc9ec1bffac4f429fedf00f968cf5f51ce1f6"
+          },
+          "task": "Find the three things in Aya's note.",
+          "documentTitle": "AYA'S NOTE",
+          "missLine": "Nothing here. Read the note again.",
+          "doneLine": "All three things are found!",
+          "arrival": [
+            "The office is warm and quiet.",
+            "Downstairs, Mr. Kaneda is still on the phone."
+          ],
+          "guideAt": [
+            1000,
+            760
+          ],
+          "finds": [
+            {
+              "id": "cap",
+              "name": "The grey cap",
+              "title": "GREY CAP",
+              "reportLine": "Your grey cap is on the coat stand.",
+              "spot": "On the coat stand",
+              "areas": [
+                [
+                  95,
+                  70,
+                  250,
+                  220
+                ]
+              ],
+              "foundLine": "A grey cap, with flour on the brim!",
+              "picture": {
+                "file": "assets/seasons/season_06_tokyo/cases/case_10/find_cap.webp",
+                "pixels": {
+                  "width": 742,
+                  "height": 683
+                }
+              },
+              "at": [
+                170,
+                150
+              ],
+              "width": 150
+            },
+            {
+              "id": "receipt",
+              "name": "The receipt",
+              "title": "RECEIPT",
+              "reportLine": "A receipt from your coat is under the coffee cup.",
+              "spot": "Under the coffee cup",
+              "areas": [
+                [
+                  1060,
+                  640,
+                  1250,
+                  720
+                ]
+              ],
+              "foundLine": "A receipt from Nabe-ya. A rain cover, 11:42 PM.",
+              "picture": {
+                "file": "assets/seasons/season_06_tokyo/cases/case_10/find_receipt.webp",
+                "pixels": {
+                  "width": 529,
+                  "height": 707
+                }
+              },
+              "at": [
+                1150,
+                690
+              ],
+              "width": 90
+            },
+            {
+              "id": "plan",
+              "name": "The Old Tokyo plan",
+              "title": "OLD TOKYO PLAN",
+              "reportLine": "Your plan is on the board, next to the window.",
+              "spot": "On the board, next to the window",
+              "areas": [
+                [
+                  1180,
+                  300,
+                  1330,
+                  480
+                ]
+              ],
+              "foundLine": "A plan for a new cup noodle: Old Tokyo.",
+              "picture": {
+                "file": "assets/seasons/season_06_tokyo/cases/case_10/find_plan.webp",
+                "pixels": {
+                  "width": 561,
+                  "height": 901
+                }
+              },
+              "at": [
+                1255,
+                395
+              ],
+              "width": 110
+            }
+          ],
+          "spots": [
+            {
+              "label": "The window",
+              "areas": [
+                [
+                  300,
+                  40,
+                  990,
+                  540
+                ]
+              ],
+              "line": "Ginza's lights. The plan is NEXT TO the window."
+            },
+            {
+              "label": "The laptop",
+              "areas": [
+                [
+                  925,
+                  480,
+                  1160,
+                  630
+                ]
+              ],
+              "line": "The laptop is off. The receipt is UNDER the cup."
+            },
+            {
+              "label": "The drawer",
+              "areas": [
+                [
+                  660,
+                  820,
+                  920,
+                  1000
+                ]
+              ],
+              "line": "Pens and paper clips. Nothing more."
+            },
+            {
+              "label": "The floor",
+              "areas": [
+                [
+                  230,
+                  790,
+                  600,
+                  1010
+                ]
+              ],
+              "line": "A clean floor. The cap is ON the coat stand."
+            }
+          ],
+          "opening": [
+            0,
+            60,
+            1536,
+            1010
+          ],
+          "inside": [
+            10,
+            10,
+            1526,
+            1014
+          ],
+          "startLabel": "SEARCH THE OFFICE"
+        },
+        "talk": {
+          "speaker": "ken_ishida",
+          "portrait": "assets/seasons/season_06_tokyo/characters/ken_base.webp",
+          "goal": "Find proof in Mr. Kaneda's office.",
+          "before": {
+            "lines": [
+              {
+                "by": "speaker",
+                "text": "At 11:20 PM, I saw a tall man."
+              },
+              {
+                "by": "speaker",
+                "text": "Grey cap. He carried a black tube."
+              },
+              {
+                "by": "speaker",
+                "text": "And Hoshi-ya's latch was taped at dinner."
+              },
+              {
+                "by": "detective",
+                "text": "Then let us look. We touch nothing."
+              }
+            ]
+          },
+          "after": {
+            "lines": [
+              {
+                "by": "speaker",
+                "text": "This is the cap. I saw it!"
+              },
+              {
+                "by": "speaker",
+                "text": "Under the street lamp, at 11:20 PM."
+              },
+              {
+                "by": "detective",
+                "text": "And there is flour on the brim."
+              }
+            ]
+          }
+        },
+        "discovery": {
+          "type": "evidenceFound",
+          "title": "THE GREY CAP",
+          "detail": "Officer Ishida knows this cap. Hoshi-ya's flour is on its brim.",
+          "showEvidence": true
+        }
+      }
+    },
+    {
+      "missionId": "s6_ep10_m2",
+      "slot": "m2",
+      "placeId": "s6_tokyo.kaneda_office",
+      "puzzle": {
+        "paletteId": "lens_inspect_word",
+        "surface": "mission",
+        "engineTable": "inspections",
+        "missionType": "wordInput",
+        "answerSpec": {
+          "answer": "SEVEN",
+          "acceptedAnswers": [
+            "seven",
+            "7",
+            "STEP 7",
+            "STEP SEVEN",
+            "step seven"
+          ]
+        },
+        "assetNeeds": [
+          "s6_tokyo.asset.c10_plan_board"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "Played under the glass (InspectScene) on a close view of the cork board: four plans (the Cup stage, SPICY SKY with a red chili, SEA SALT with a blue wave, OLD TOKYO with a red temple gate and a small rickshaw). The gate plan is the one Hana's notes describe; its step card opens next and shows steps 1 to 6 with words and a last step of only '???' (a coffee ring hides its number). The typed word is that step: SEVEN.",
+          "The plan names and the step list are the app's words (each spot's line); the papers in the picture carry drawings only, no letters or numbers.",
+          "Areas follow the prompt (2 x 2 papers, a bare cork strip across the middle, the step card just right of the gate plan): UNMEASURED, to be measured on the made picture.",
+          "Matches Case 05's tasting board: Old Tokyo's cup is cream with a red temple gate and a small rickshaw under it."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s6_ep05_c2",
+          "use": "answerDerivation",
+          "note": "Old Tokyo tastes flat: its plan lacks the step that gives the deep taste."
+        },
+        {
+          "ref": "s6_ep03_c3",
+          "use": "textMention",
+          "note": "Riku heard the man tell the taxi 'Ginza': this office is in Ginza."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s6_ep10_c2",
+        "evidence": "s6_ep10_e2"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "application",
+        "objective": "하나의 메모(A red gate and a rickshaw are on its cup. Its broth tastes flat.)를 돋보기로 계획서와 맞춰 보고, 단계 카드에서 말이 없는 단계(SEVEN)를 쓴다.",
+        "skill": "vocabulary",
+        "expressions": [
+          "A red gate and a rickshaw are on its cup.",
+          "Its broth tastes flat."
+        ]
+      },
+      "play": {
+        "title": "Step 7: ???",
+        "location": "THE CORK BOARD",
+        "story": [
+          "Near midnight, the man told a taxi: \"Ginza.\"",
+          "This office is in Ginza.",
+          "Four plans are pinned to the cork board.",
+          "Hana opens her notes from Wednesday."
+        ],
+        "letterIntro": "Hana's notes from the showroom:",
+        "letter": "Old Tokyo is Mr. Kaneda's new cup noodle.\nA red gate and a rickshaw are on its cup.\nIts broth tastes flat.\nWhich step is missing from its plan?",
+        "question": "Which step on the Old Tokyo plan has no words?",
+        "prompt": "STEP _____",
+        "hints": [
+          "Find the plan with the gate. Then read its card.",
+          "Count the steps with words. Which step comes next?"
+        ],
+        "successMessage": "Step 7: ???. Old Tokyo has no seventh step!",
+        "transition": [
+          "Old Tokyo tastes flat. Its seventh step is missing.",
+          "Hoshi-ya's seventh step is missing too.",
+          "Then Aya comes in with a paper. \"For Mr. Kaneda.\""
+        ],
+        "feedback": {
+          "SIX": "Step 6 has words. Which step has none?",
+          "EIGHT": "There are only seven steps. Count again."
+        },
+        "orderFeedback": "Not that step. Count the steps with words.",
+        "mapX": 0.58,
+        "mapY": 0.58,
+        "clue": {
+          "title": "Step 7: ???",
+          "value": "STEP 7: ???",
+          "note": "The Old Tokyo plan has steps 1 to 6. Step 7 has no words.",
+          "symbol": "map"
+        },
+        "evidence": {
+          "name": "The Old Tokyo Plan",
+          "icon": "map",
+          "description": "Mr. Kaneda's plan for his new cup noodle. Taste test: flat. Steps 1 to 6, then only: Step 7: ???"
+        },
+        "inspect": {
+          "picture": {
+            "file": "assets/seasons/season_06_tokyo/cases/case_10/plan_board.webp",
+            "pixels": {
+              "width": 1536,
+              "height": 1024
+            },
+            "measuredOn": "sha256:fa1dac69f094ca84b6b65d1a645c84805875024cb153893f2d92bcdc1c38a901"
+          },
+          "place": "Mr. Kaneda's cork board",
+          "task": "Which plan is the Old Tokyo plan?",
+          "nextTask": "Now tap the card next to it. Read the steps.",
+          "dragGuide": "Move the glass over the plans.",
+          "tapGuide": "Or tap a plan.",
+          "missLine": "Only cork here. Look at the plans.",
+          "spots": [
+            {
+              "id": "stage",
+              "kind": "exhibit",
+              "title": "THE STAGE PLAN",
+              "label": "A plan of the Ramen Cup stage",
+              "areas": [
+                [
+                  78,
+                  22,
+                  893,
+                  490
+                ]
+              ],
+              "line": "The Cup stage. Two big pots and a long table."
+            },
+            {
+              "id": "spicy",
+              "kind": "exhibit",
+              "title": "SPICY SKY",
+              "label": "A plan with a red chili on the cup",
+              "areas": [
+                [
+                  960,
+                  42,
+                  1352,
+                  492
+                ]
+              ],
+              "line": "SPICY SKY. A red chili is on its cup."
+            },
+            {
+              "id": "sea",
+              "kind": "exhibit",
+              "title": "SEA SALT",
+              "label": "A plan with a blue wave on the cup",
+              "areas": [
+                [
+                  150,
+                  598,
+                  568,
+                  978
+                ]
+              ],
+              "line": "SEA SALT. A blue wave is on its cup."
+            },
+            {
+              "id": "old_tokyo",
+              "kind": "match",
+              "title": "OLD TOKYO",
+              "label": "A plan with a red gate and a rickshaw on the cup",
+              "areas": [
+                [
+                  895,
+                  602,
+                  1248,
+                  985
+                ]
+              ],
+              "line": "OLD TOKYO. A red gate and a rickshaw are on its cup!",
+              "checks": [
+                0,
+                1
+              ]
+            },
+            {
+              "id": "steps",
+              "kind": "label",
+              "title": "THE STEP CARD",
+              "label": "A small card next to the Old Tokyo plan",
+              "areas": [
+                [
+                  1270,
+                  655,
+                  1450,
+                  925
+                ]
+              ],
+              "line": "Taste test: flat. Steps 1 to 6 have words.",
+              "checks": [
+                2
+              ],
+              "requires": "old_tokyo",
+              "lockedLine": "A small card. Which plan is it for?"
+            }
+          ],
+          "labelTitle": "OLD TOKYO: THE STEPS",
+          "labelRoom": "MR. KANEDA'S OFFICE",
+          "labelWorn": "The last step says only: ???. Coffee hides its number.",
+          "taskLine": 3,
+          "lensAt": [
+            765,
+            505
+          ],
+          "inside": [
+            20,
+            20,
+            1516,
+            1004
+          ]
+        },
+        "discovery": {
+          "type": "deduction",
+          "title": "THE SAME MISSING STEP",
+          "detail": "Old Tokyo needs a seventh step. Hoshi-ya's seventh step was taken out."
+        }
+      }
+    },
+    {
+      "missionId": "s6_ep10_m3",
+      "slot": "m3",
+      "placeId": "s6_tokyo.kaneda_office",
+      "puzzle": {
+        "paletteId": "timeline_board",
+        "surface": "mission",
+        "engineTable": "timelines",
+        "missionType": "sequence",
+        "answerSpec": {
+          "answer": "dinner,taxi,ginza,tokyo,locker",
+          "options": [
+            {
+              "id": "ginza",
+              "label": "In at Ginza"
+            },
+            {
+              "id": "boat",
+              "label": "The 7:20 PM boat"
+            },
+            {
+              "id": "dinner",
+              "label": "K. by the back door"
+            },
+            {
+              "id": "tokyo",
+              "label": "Out at Tokyo"
+            },
+            {
+              "id": "taxi",
+              "label": "A taxi to Ginza"
+            },
+            {
+              "id": "locker",
+              "label": "Locker 0815"
+            }
+          ],
+          "codeLength": 5
+        },
+        "assetNeeds": [],
+        "status": "ready",
+        "notes": [
+          "From K.'s dinner by the back door (the guest book, fixed at FRI 8 PM) to locker 0815 (the locker record, fixed at SAT 9:58 AM). The taxi, Ginza and Tokyo cards are placed by the letter's lines: near midnight, then Saturday 9:40, then 9:52 and six minutes later. The water-bus ticket (Thursday) is not part of it.",
+          "The cards are listed ginza, boat, dinner, tokyo, taxi, locker: never in the answer's order.",
+          "The travel sheet is Kaneda Noodles' own paper, brought to his desk by his helper Aya: the transit card record (s6_ep10_e3)."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s6_ep04_e4",
+          "use": "recall",
+          "note": "The locker record: locker 0815 locked Saturday 9:58 AM."
+        },
+        {
+          "ref": "s6_ep01_e2",
+          "use": "answerDerivation",
+          "note": "The guest book: K. at the back-door table, Friday 8 PM."
+        },
+        {
+          "ref": "s6_ep03_e4",
+          "use": "textMention",
+          "note": "Lockers keep things 3 days, then the Lost and Found."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s6_ep10_c3",
+        "evidence": "s6_ep10_e3"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "comprehension",
+        "objective": "여행 기록(in at Ginza 9:40 AM, out at Tokyo 9:52 AM)과 사물함 기록(six minutes later)을 읽고 금요일 밤부터 토요일 아침까지의 일을 시간 순서로 놓는다.",
+        "skill": "sentenceMeaning",
+        "expressions": [
+          "in at Ginza 9:40 AM",
+          "six minutes later"
+        ]
+      },
+      "play": {
+        "title": "Six Minutes",
+        "location": "MR. KANEDA'S DESK",
+        "story": [
+          "Aya puts a travel sheet on the desk.",
+          "\"Mr. Kaneda's train card,\" she says. Then she goes.",
+          "Officer Ishida reads it. His eyes go wide."
+        ],
+        "letterIntro": "The travel sheet, and your notebook:",
+        "letter": "Guest book: Friday, 8 PM, back-door table: K.\nRiku: near midnight, the man told a taxi \"Ginza.\"\nTravel sheet: Saturday, in at Ginza 9:40 AM.\nThen out at Tokyo, 9:52 AM.\nLocker 0815 was locked six minutes later.\nLockers keep things 3 days. Then the Lost and Found.",
+        "question": "Put Friday night and Saturday morning in order.",
+        "hints": [
+          "Two cards have times. Read the sheet's times.",
+          "Friday comes before Saturday. Is 9:40 before 9:52?"
+        ],
+        "successMessage": "Six minutes before the locker, he was at Tokyo Station!",
+        "transition": [
+          "Ginza at 9:40. Tokyo Station at 9:52.",
+          "Locker 0815 was locked at 9:58.",
+          "Officer Ishida opens his notebook. \"Show me everything.\""
+        ],
+        "orderFeedback": "Read the times again. Which came first?",
+        "mapX": 0.58,
+        "mapY": 0.58,
+        "clue": {
+          "title": "Six Minutes",
+          "value": "SIX MINUTES BEFORE THE LOCKER",
+          "note": "His card was at Tokyo Station at 9:52. Locker 0815 was locked at 9:58.",
+          "symbol": "ticket"
+        },
+        "evidence": {
+          "name": "The Transit Card Record",
+          "icon": "ticket",
+          "description": "Mr. Kaneda's train card on Saturday. In at Ginza, 9:40 AM. Out at Tokyo, 9:52 AM.",
+          "inscription": "SAT · GINZA 9:40 · TOKYO 9:52"
+        },
+        "recall": {
+          "title": "The Locker Record",
+          "prompt": "When was locker 0815 locked?",
+          "miss": "Find the record from Tokyo Station."
+        },
+        "timeline": {
+          "cards": [
+            {
+              "id": "ginza",
+              "title": "In at Ginza",
+              "text": "His train card goes in at Ginza."
+            },
+            {
+              "id": "boat",
+              "title": "The 7:20 PM boat",
+              "text": "A water-bus ticket. It is from Thursday.",
+              "discard": true
+            },
+            {
+              "id": "dinner",
+              "title": "K. by the back door",
+              "text": "K. eats at the back-door table.",
+              "anchor": "FRI 8 PM"
+            },
+            {
+              "id": "tokyo",
+              "title": "Out at Tokyo",
+              "text": "His train card comes out at Tokyo Station."
+            },
+            {
+              "id": "taxi",
+              "title": "A taxi to Ginza",
+              "text": "The man with the tube takes a taxi."
+            },
+            {
+              "id": "locker",
+              "title": "Locker 0815",
+              "text": "Locker 0815 is locked.",
+              "anchor": "SAT 9:58 AM"
+            }
+          ],
+          "relations": [
+            {
+              "earlier": "dinner",
+              "later": "taxi",
+              "line": "Riku: near midnight, the man told a taxi \"Ginza.\""
+            },
+            {
+              "earlier": "taxi",
+              "later": "ginza",
+              "line": "Travel sheet: Saturday, in at Ginza 9:40 AM."
+            },
+            {
+              "earlier": "ginza",
+              "later": "tokyo",
+              "line": "Then out at Tokyo, 9:52 AM."
+            },
+            {
+              "earlier": "tokyo",
+              "later": "locker",
+              "line": "Locker 0815 was locked six minutes later."
+            }
+          ]
+        },
+        "discovery": {
+          "type": "deduction",
+          "title": "SIX MINUTES BEFORE THE LOCKER",
+          "detail": "He came from Ginza to Tokyo Station. Six minutes later, the scroll was locked away."
+        }
+      }
+    }
+  ],
+  "final": {
+    "missionId": "s6_ep10_final",
+    "slot": "final",
+    "placeId": "s6_tokyo.kaneda_office",
+    "puzzle": {
+      "paletteId": "evidence_talk",
+      "surface": "finalMission",
+      "engineTable": "talks",
+      "missionType": "examine",
+      "answerSpec": {
+        "answer": "proof"
+      },
+      "assetNeeds": [
+        "s6_tokyo.asset.char_ken_base",
+        "s6_tokyo.asset.kaneda_office"
+      ],
+      "status": "awaitingAssets",
+      "notes": [
+        "Played as a talk in which evidence is shown (TalkScene) with Officer Ishida in the office: three questions, each answered by one card of this case (the cap, the Old Tokyo plan, the train card), three cards each, the right one lit from the third miss. The guest book's K. and the taped latch are his questions.",
+        "Mr. Kaneda is now the clear suspect, not yet caught: Officer Ishida wants him to say it himself (Case 11)."
+      ]
+    },
+    "clueInputs": [
+      {
+        "ref": "s6_ep10_c1",
+        "use": "answerDerivation",
+        "note": "The grey cap on his coat stand: Officer Ishida knows it."
+      },
+      {
+        "ref": "s6_ep10_c2",
+        "use": "answerDerivation",
+        "note": "Old Tokyo's plan: Step 7: ???"
+      },
+      {
+        "ref": "s6_ep10_c3",
+        "use": "answerDerivation",
+        "note": "Tokyo Station at 9:52, six minutes before the locker."
+      }
+    ],
+    "clueOutputs": {
+      "evidence": "s6_ep10_e4"
+    },
+    "learning": {
+      "dependency": "essential",
+      "level": "application",
+      "objective": "이시다 순경의 세 질문(Whose cap did I see? Why would he want step 7? Who put the tube in locker 0815?)을 읽고 각 질문에 맞는 증거 카드를 보여 준다.",
+      "skill": "sentenceMeaning",
+      "expressions": [
+        "Whose cap did I see at 11:20 PM?",
+        "Why would he want step 7?"
+      ]
+    },
+    "play": {
+      "title": "Show Me the Proof",
+      "location": "MR. KANEDA'S OFFICE",
+      "story": [
+        "A grey cap. A plan with no step 7. A train card.",
+        "Officer Ishida holds his pen.",
+        "\"Show me, Detective. One by one.\""
+      ],
+      "letterIntro": "Your notebook says:",
+      "letter": "The grey cap was on Mr. Kaneda's coat stand.\nOld Tokyo's plan says: Step 7: ???\nHis card was at Tokyo Station at 9:52 AM.\nLocker 0815 was locked at 9:58 AM.",
+      "question": "Show Officer Ishida the proof.",
+      "hints": [
+        "Each question needs one card from this case.",
+        "A cap, a plan, a train card. Which one answers him?"
+      ],
+      "successMessage": "Officer Ishida shuts his notebook. \"It is Mr. Kaneda.\"",
+      "transition": [
+        "That night, Taiga gets a message from Mr. Kaneda.",
+        "\"Bring the missing seventh step to the Skytree deck. 4 PM, Saturday.\"",
+        "Hana reads it twice. \"Missing? We told nobody!\""
+      ],
+      "orderFeedback": "Answer each question with one card.",
+      "mapX": 0.58,
+      "mapY": 0.58,
+      "evidence": {
+        "name": "Officer Ishida's Proof",
+        "icon": "seal",
+        "description": "The grey cap, the plan and the train card. Each one points to Mr. Kaneda."
+      },
+      "interview": {
+        "speaker": "ken_ishida",
+        "portrait": "assets/seasons/season_06_tokyo/characters/ken_base.webp",
+        "goal": "Show that Mr. Kaneda was the man in the grey cap.",
+        "opening": [
+          {
+            "by": "speaker",
+            "text": "I must be sure. Help me, Detective."
+          },
+          {
+            "by": "detective",
+            "text": "I will show you, one by one."
+          }
+        ],
+        "questions": [
+          {
+            "id": "k",
+            "text": "Who is K. in the guest book?",
+            "lines": [
+              {
+                "by": "speaker",
+                "text": "K. ate by the back door at 8 PM."
+              },
+              {
+                "by": "speaker",
+                "text": "Kenji Kaneda starts with K."
+              }
+            ]
+          },
+          {
+            "id": "latch",
+            "text": "Who taped the latch?",
+            "lines": [
+              {
+                "by": "speaker",
+                "text": "Someone at the back-door table, at dinner."
+              },
+              {
+                "by": "speaker",
+                "text": "And K. sat at that table."
+              }
+            ]
+          }
+        ],
+        "presents": [
+          {
+            "id": "cap",
+            "prompt": "Officer Ishida asks: \"Whose cap did I see at 11:20 PM?\"",
+            "accepted": [
+              "s6_ep10_e1"
+            ],
+            "lines": [
+              {
+                "by": "detective",
+                "text": "This cap was on his coat stand."
+              },
+              {
+                "by": "speaker",
+                "text": "Flour on the brim. Yes, I saw it."
+              }
+            ],
+            "miss": "That is not a cap.",
+            "offered": [
+              "s6_ep10_e2",
+              "s6_ep10_e1",
+              "s6_ep10_e3"
+            ],
+            "tell": "Find the card from the coat stand.",
+            "litAfter": 3
+          },
+          {
+            "id": "why",
+            "prompt": "He asks: \"Why would he want step 7?\"",
+            "accepted": [
+              "s6_ep10_e2"
+            ],
+            "lines": [
+              {
+                "by": "detective",
+                "text": "His Old Tokyo plan has no step 7."
+              },
+              {
+                "by": "speaker",
+                "text": "So his cup noodle tastes flat."
+              }
+            ],
+            "miss": "That does not show a step.",
+            "offered": [
+              "s6_ep10_e3",
+              "s6_ep10_e1",
+              "s6_ep10_e2"
+            ],
+            "tell": "Find the plan from the board.",
+            "litAfter": 3,
+            "requires": [
+              "cap"
+            ]
+          },
+          {
+            "id": "locker",
+            "prompt": "He asks: \"Who put the tube in locker 0815?\"",
+            "accepted": [
+              "s6_ep10_e3"
+            ],
+            "lines": [
+              {
+                "by": "detective",
+                "text": "His card was at Tokyo Station at 9:52."
+              },
+              {
+                "by": "speaker",
+                "text": "Six minutes before the locker. Not a guess."
+              }
+            ],
+            "miss": "That does not show where he was.",
+            "offered": [
+              "s6_ep04_e4",
+              "s6_ep10_e3",
+              "s6_ep10_e1"
+            ],
+            "tell": "Find the card with his train times.",
+            "litAfter": 3,
+            "requires": [
+              "why"
+            ]
+          }
+        ],
+        "finishWhen": [
+          "cap",
+          "why",
+          "locker"
+        ],
+        "finishLabel": "CLOSE THE CASE"
+      },
+      "ending": [
+        {
+          "by": "speaker",
+          "text": "The man in the grey cap is Mr. Kaneda.",
+          "speaker": "ken_ishida",
+          "portrait": "assets/seasons/season_06_tokyo/characters/ken_base.webp",
+          "evidence": "s6_ep10_e1"
+        },
+        {
+          "by": "speaker",
+          "text": "And K. in the guest book is Kaneda!",
+          "speaker": "hana_sato",
+          "portrait": "assets/seasons/season_06_tokyo/characters/hana_base.webp"
+        },
+        {
+          "by": "speaker",
+          "text": "So sorry! A long call. Now, the stage plans!",
+          "speaker": "kenji_kaneda",
+          "portrait": "assets/seasons/season_06_tokyo/characters/kenji_base.webp"
+        },
+        {
+          "by": "detective",
+          "text": "Thank you, Mr. Kaneda. Good night."
+        },
+        {
+          "by": "speaker",
+          "text": "Proof, yes. But he must say it himself.",
+          "speaker": "ken_ishida",
+          "portrait": "assets/seasons/season_06_tokyo/characters/ken_base.webp"
+        }
+      ]
+    }
+  },
+  "hook": "A grey cap hangs in a smart office in Ginza.",
+  "learningGoal": {
+    "title": "Where and when: on, under, next to, six minutes later",
+    "titleKo": "위치와 시각 읽기: on, under, next to, six minutes later"
+  },
+  "play": {
+    "objectives": [
+      "Search Mr. Kaneda's office.",
+      "Read the Old Tokyo plan.",
+      "Put Friday night and Saturday morning in order.",
+      "Show Officer Ishida the proof."
+    ],
+    "intro": [
+      "Friday, 6 PM. The shop windows of Ginza shine.",
+      "Mr. Kaneda asked you to see the Cup's stage plans.",
+      "Officer Ishida comes too. \"We need proof,\" he says.",
+      "Mr. Kaneda smiles at his showroom door. \"Welcome!\"",
+      "Then his phone rings. \"A long call! Wait upstairs.\""
+    ],
+    "caseSummary": "In Mr. Kaneda's office, Aya's note led you to his grey cap. Officer Ishida knew it. He saw it at 11:20 PM. A Nabe-ya receipt was there too: a rain cover, 11:42 PM. The Old Tokyo plan says: Step 7: ???. On Saturday, his card was at Tokyo Station at 9:52 AM. Locker 0815 was locked six minutes later. K. in the guest book is Kenji Kaneda. That night, he asked Taiga for the missing seventh step.",
+    "place": "KANEDA NOODLES, GINZA",
+    "keyWords": [
+      "on",
+      "under",
+      "next to",
+      "later",
+      "proof"
+    ],
+    "glossary": {
+      "office": "사무실",
+      "tidied": "정리했다 (tidy의 과거)",
+      "receipt": "영수증",
+      "coat": "외투",
+      "stand": "걸이, 받침대",
+      "brim": "(모자의) 챙",
+      "flour": "밀가루",
+      "plan": "계획서",
+      "board": "게시판",
+      "broth": "국물",
+      "flat": "밍밍한, 맛이 없는",
+      "travel": "이동, 출장",
+      "sheet": "(종이) 한 장, 기록지",
+      "locker": "물품 보관함",
+      "latch": "걸쇠",
+      "proof": "증거",
+      "helper": "도우미, 비서",
+      "guest": "손님",
+      "taxi": "택시",
+      "midnight": "자정",
+      "seventh": "일곱 번째",
+      "missing": "없어진, 빠진",
+      "cork": "코르크",
+      "deck": "전망대",
+      "message": "메시지",
+      "noodle": "국수, 면",
+      "rickshaw": "인력거"
+    }
+  },
+  "notes": [
+    "Season 6 Case 10, Act 3. Opens where Case 09 ends: Mr. Kaneda invited the detective to his office at 6 PM Friday to see the Cup's stage plans; Officer Ishida said 'We need proof.' Ends with the 10 -> 11 handoff: that night Taiga gets Mr. Kaneda's message (Case 11 M1 reads it).",
+    "Contract outputs: c1 THE GREY CAP, c2 STEP 7: ???, c3 SIX MINUTES BEFORE THE LOCKER, e3 The Transit Card Record. Case's own: e1 The Grey Cap (shown in Case 11 M2), e2 The Old Tokyo Plan, e4 Officer Ishida's Proof.",
+    "Mr. Kaneda's message is written as two sentences ('... to the Skytree deck. 4 PM, Saturday.') to keep Rookie sentences at ten words or fewer; the words are the contract's.",
+    "Nothing is opened or taken: the cap, the receipt and the plan are where Aya's note says, in plain sight; the travel sheet is brought to the desk by Aya. Aya is a made-up helper who never speaks in a talk (no portrait).",
+    "Reading count: M3 (timeline_board) is this case's one reading puzzle, as the contract's grid."
+  ]
+}

@@ -1,0 +1,1773 @@
+{
+  "schemaVersion": 1,
+  "seasonId": "s6_tokyo",
+  "tool": "tool/asset_pipeline/asset_pipeline.dart --wiring --write",
+  "checkedAgainst": "lib/ as of 2026-10-30 (SeasonContent.places, explores, investigations, dialogues, talkMissions, endings, ChoiceOption.picture, ArtAssets.seasonCovers, SeasonMap.bySeason, ArtAssets.evidencePictures, SeasonContent.storyScenes); wired: in assets/ now",
+  "counts": {
+    "wired": 91,
+    "wired_when_made": 0,
+    "ready_to_wire": 6,
+    "blocked": 0,
+    "not_supported": 0
+  },
+  "assets": [
+    {
+      "assetId": "s6_tokyo.asset.cover",
+      "type": "cover",
+      "subject": "s6_tokyo.cover",
+      "caseIds": [],
+      "outputPath": "assets/seasons/season_06_tokyo/cover/season6_cover_tokyo.webp",
+      "status": "ready_to_wire",
+      "screen": "World Map season board and the Detective Archives file strip",
+      "field": "ArtAssets.seasonCovers['s6_tokyo'] (SeasonCover: file, pixels, crop, push, archiveLook) in lib/widgets/art_assets.dart",
+      "via": "libEdit",
+      "note": "Not shown yet: one SeasonCover line in lib/ (file, pixels 1024×1536, crop, push, archiveLook chosen on the drawn picture). Shown by BoxFit.cover: full screen on the season board, a 2:1 band in the archive, a 56×72 thumbnail."
+    },
+    {
+      "assetId": "s6_tokyo.asset.city_map",
+      "type": "map",
+      "subject": "s6_tokyo.map",
+      "caseIds": [],
+      "outputPath": "assets/seasons/season_06_tokyo/locations/map/tokyo_map.webp",
+      "status": "ready_to_wire",
+      "screen": "Mission Map",
+      "field": "SeasonMap.bySeason['s6_tokyo'] (artwork, pixels, aspect, landmarks, caseLandmarks) in lib/features/mission_map/map_world.dart",
+      "via": "libEdit",
+      "note": "Its landmarks are measured on the drawn map and written in lib/. Without a SeasonMap the season's Mission Map shows \"not ready\", so a released season needs this one."
+    },
+    {
+      "assetId": "s6_tokyo.asset.prologue",
+      "type": "prologue",
+      "subject": "s6_tokyo.prologue",
+      "caseIds": [],
+      "outputPath": "assets/seasons/season_06_tokyo/cover/season6_prologue_night.webp",
+      "status": "wired",
+      "screen": "The season's opening, its first scene (SeasonPrologueScreen, CityNightHero)",
+      "field": "season.plan.json prologue.hero (file, pixels) → SeasonPrologue.hero",
+      "via": "generator",
+      "note": "Shown by the generated content: the opening plays once it has this picture (Season.playsPrologue)."
+    },
+    {
+      "assetId": "s6_tokyo.asset.hoshiya_shop",
+      "type": "place",
+      "subject": "s6_tokyo.hoshiya_shop",
+      "caseIds": [
+        "s6_ep01",
+        "s6_ep08"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/locations/hoshiya_shop.webp",
+      "status": "wired",
+      "screen": "Mission scene: the place picture of its missions (PlaceArt, LandmarkArt.ofScene, PlaceScenery.scene)",
+      "field": "season.plan.json places[s6_tokyo.hoshiya_shop].file → SeasonContent.places['s6_tokyo.hoshiya_shop'] (ScenePlace); missions name it by sceneKey",
+      "via": "generator",
+      "missions": [
+        "s6_ep01_m1",
+        "s6_ep01_m2",
+        "s6_ep01_m3",
+        "s6_ep01_final",
+        "s6_ep08_final"
+      ],
+      "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
+    },
+    {
+      "assetId": "s6_tokyo.asset.back_alley",
+      "type": "place",
+      "subject": "s6_tokyo.back_alley",
+      "caseIds": [
+        "s6_ep02"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/locations/back_alley.webp",
+      "status": "wired",
+      "screen": "Mission scene: the place picture of its missions (PlaceArt, LandmarkArt.ofScene, PlaceScenery.scene)",
+      "field": "season.plan.json places[s6_tokyo.back_alley].file → SeasonContent.places['s6_tokyo.back_alley'] (ScenePlace); missions name it by sceneKey",
+      "via": "generator",
+      "missions": [
+        "s6_ep02_m2",
+        "s6_ep02_m3",
+        "s6_ep02_final"
+      ],
+      "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
+    },
+    {
+      "assetId": "s6_tokyo.asset.police_box",
+      "type": "place",
+      "subject": "s6_tokyo.police_box",
+      "caseIds": [
+        "s6_ep02"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/locations/police_box.webp",
+      "status": "wired",
+      "screen": "Mission scene: the place picture of its missions (PlaceArt, LandmarkArt.ofScene, PlaceScenery.scene)",
+      "field": "season.plan.json places[s6_tokyo.police_box].file → SeasonContent.places['s6_tokyo.police_box'] (ScenePlace); missions name it by sceneKey",
+      "via": "generator",
+      "missions": [
+        "s6_ep02_m1"
+      ],
+      "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
+    },
+    {
+      "assetId": "s6_tokyo.asset.kappabashi_street",
+      "type": "place",
+      "subject": "s6_tokyo.kappabashi_street",
+      "caseIds": [
+        "s6_ep03"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/locations/kappabashi_street.webp",
+      "status": "wired",
+      "screen": "Mission scene: the place picture of its missions (PlaceArt, LandmarkArt.ofScene, PlaceScenery.scene)",
+      "field": "season.plan.json places[s6_tokyo.kappabashi_street].file → SeasonContent.places['s6_tokyo.kappabashi_street'] (ScenePlace); missions name it by sceneKey",
+      "via": "generator",
+      "missions": [
+        "s6_ep03_m1",
+        "s6_ep03_m2",
+        "s6_ep03_m3",
+        "s6_ep03_final"
+      ],
+      "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
+    },
+    {
+      "assetId": "s6_tokyo.asset.station_dome",
+      "type": "place",
+      "subject": "s6_tokyo.station_dome",
+      "caseIds": [
+        "s6_ep04"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/locations/station_dome.webp",
+      "status": "wired",
+      "screen": "Mission scene: the place picture of its missions (PlaceArt, LandmarkArt.ofScene, PlaceScenery.scene)",
+      "field": "season.plan.json places[s6_tokyo.station_dome].file → SeasonContent.places['s6_tokyo.station_dome'] (ScenePlace); missions name it by sceneKey",
+      "via": "generator",
+      "missions": [
+        "s6_ep04_m1"
+      ],
+      "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
+    },
+    {
+      "assetId": "s6_tokyo.asset.lost_and_found",
+      "type": "place",
+      "subject": "s6_tokyo.lost_and_found",
+      "caseIds": [
+        "s6_ep04"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/locations/lost_and_found.webp",
+      "status": "wired",
+      "screen": "Mission scene: the place picture of its missions (PlaceArt, LandmarkArt.ofScene, PlaceScenery.scene)",
+      "field": "season.plan.json places[s6_tokyo.lost_and_found].file → SeasonContent.places['s6_tokyo.lost_and_found'] (ScenePlace); missions name it by sceneKey",
+      "via": "generator",
+      "missions": [
+        "s6_ep04_m2",
+        "s6_ep04_m3",
+        "s6_ep04_final"
+      ],
+      "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
+    },
+    {
+      "assetId": "s6_tokyo.asset.noodle_showroom",
+      "type": "place",
+      "subject": "s6_tokyo.noodle_showroom",
+      "caseIds": [
+        "s6_ep05"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/locations/noodle_showroom.webp",
+      "status": "wired",
+      "screen": "Mission scene: the place picture of its missions (PlaceArt, LandmarkArt.ofScene, PlaceScenery.scene)",
+      "field": "season.plan.json places[s6_tokyo.noodle_showroom].file → SeasonContent.places['s6_tokyo.noodle_showroom'] (ScenePlace); missions name it by sceneKey",
+      "via": "generator",
+      "missions": [
+        "s6_ep05_m1",
+        "s6_ep05_m2",
+        "s6_ep05_m3",
+        "s6_ep05_final"
+      ],
+      "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
+    },
+    {
+      "assetId": "s6_tokyo.asset.kaneda_office",
+      "type": "place",
+      "subject": "s6_tokyo.kaneda_office",
+      "caseIds": [
+        "s6_ep10"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/locations/kaneda_office.webp",
+      "status": "wired",
+      "screen": "Mission scene: the place picture of its missions (PlaceArt, LandmarkArt.ofScene, PlaceScenery.scene)",
+      "field": "season.plan.json places[s6_tokyo.kaneda_office].file → SeasonContent.places['s6_tokyo.kaneda_office'] (ScenePlace); missions name it by sceneKey",
+      "via": "generator",
+      "missions": [
+        "s6_ep10_m1",
+        "s6_ep10_m2",
+        "s6_ep10_m3",
+        "s6_ep10_final"
+      ],
+      "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
+    },
+    {
+      "assetId": "s6_tokyo.asset.ono_ramen",
+      "type": "place",
+      "subject": "s6_tokyo.ono_ramen",
+      "caseIds": [
+        "s6_ep06"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/locations/ono_ramen.webp",
+      "status": "wired",
+      "screen": "Mission scene: the place picture of its missions (PlaceArt, LandmarkArt.ofScene, PlaceScenery.scene)",
+      "field": "season.plan.json places[s6_tokyo.ono_ramen].file → SeasonContent.places['s6_tokyo.ono_ramen'] (ScenePlace); missions name it by sceneKey",
+      "via": "generator",
+      "missions": [
+        "s6_ep06_m1",
+        "s6_ep06_final"
+      ],
+      "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
+    },
+    {
+      "assetId": "s6_tokyo.asset.public_bath",
+      "type": "place",
+      "subject": "s6_tokyo.public_bath",
+      "caseIds": [
+        "s6_ep06"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/locations/public_bath.webp",
+      "status": "wired",
+      "screen": "Mission scene: the place picture of its missions (PlaceArt, LandmarkArt.ofScene, PlaceScenery.scene)",
+      "field": "season.plan.json places[s6_tokyo.public_bath].file → SeasonContent.places['s6_tokyo.public_bath'] (ScenePlace); missions name it by sceneKey",
+      "via": "generator",
+      "missions": [
+        "s6_ep06_m2",
+        "s6_ep06_m3"
+      ],
+      "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
+    },
+    {
+      "assetId": "s6_tokyo.asset.shibuya_crossing",
+      "type": "place",
+      "subject": "s6_tokyo.shibuya_crossing",
+      "caseIds": [
+        "s6_ep07"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/locations/shibuya_crossing.webp",
+      "status": "wired",
+      "screen": "Mission scene: the place picture of its missions (PlaceArt, LandmarkArt.ofScene, PlaceScenery.scene)",
+      "field": "season.plan.json places[s6_tokyo.shibuya_crossing].file → SeasonContent.places['s6_tokyo.shibuya_crossing'] (ScenePlace); missions name it by sceneKey",
+      "via": "generator",
+      "missions": [
+        "s6_ep07_m1",
+        "s6_ep07_m2",
+        "s6_ep07_m3",
+        "s6_ep07_final"
+      ],
+      "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
+    },
+    {
+      "assetId": "s6_tokyo.asset.meiji_shrine",
+      "type": "place",
+      "subject": "s6_tokyo.meiji_shrine",
+      "caseIds": [
+        "s6_ep08"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/locations/meiji_shrine.webp",
+      "status": "wired",
+      "screen": "Mission scene: the place picture of its missions (PlaceArt, LandmarkArt.ofScene, PlaceScenery.scene)",
+      "field": "season.plan.json places[s6_tokyo.meiji_shrine].file → SeasonContent.places['s6_tokyo.meiji_shrine'] (ScenePlace); missions name it by sceneKey",
+      "via": "generator",
+      "missions": [
+        "s6_ep08_m1",
+        "s6_ep08_m2",
+        "s6_ep08_m3"
+      ],
+      "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
+    },
+    {
+      "assetId": "s6_tokyo.asset.sumida_pier",
+      "type": "place",
+      "subject": "s6_tokyo.sumida_pier",
+      "caseIds": [
+        "s6_ep09"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/locations/sumida_pier.webp",
+      "status": "wired",
+      "screen": "Mission scene: the place picture of its missions (PlaceArt, LandmarkArt.ofScene, PlaceScenery.scene)",
+      "field": "season.plan.json places[s6_tokyo.sumida_pier].file → SeasonContent.places['s6_tokyo.sumida_pier'] (ScenePlace); missions name it by sceneKey",
+      "via": "generator",
+      "missions": [
+        "s6_ep09_m1",
+        "s6_ep09_m2",
+        "s6_ep09_m3",
+        "s6_ep09_final"
+      ],
+      "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
+    },
+    {
+      "assetId": "s6_tokyo.asset.skytree_deck",
+      "type": "place",
+      "subject": "s6_tokyo.skytree_deck",
+      "caseIds": [
+        "s6_ep11"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/locations/skytree_deck.webp",
+      "status": "wired",
+      "screen": "Mission scene: the place picture of its missions (PlaceArt, LandmarkArt.ofScene, PlaceScenery.scene)",
+      "field": "season.plan.json places[s6_tokyo.skytree_deck].file → SeasonContent.places['s6_tokyo.skytree_deck'] (ScenePlace); missions name it by sceneKey",
+      "via": "generator",
+      "missions": [
+        "s6_ep11_m1",
+        "s6_ep11_m2",
+        "s6_ep11_m3",
+        "s6_ep11_final"
+      ],
+      "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
+    },
+    {
+      "assetId": "s6_tokyo.asset.tsukiji_stalls",
+      "type": "place",
+      "subject": "s6_tokyo.tsukiji_stalls",
+      "caseIds": [
+        "s6_ep12"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/locations/tsukiji_stalls.webp",
+      "status": "wired",
+      "screen": "Mission scene: the place picture of its missions (PlaceArt, LandmarkArt.ofScene, PlaceScenery.scene)",
+      "field": "season.plan.json places[s6_tokyo.tsukiji_stalls].file → SeasonContent.places['s6_tokyo.tsukiji_stalls'] (ScenePlace); missions name it by sceneKey",
+      "via": "generator",
+      "missions": [
+        "s6_ep12_m1"
+      ],
+      "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
+    },
+    {
+      "assetId": "s6_tokyo.asset.ramen_cup",
+      "type": "place",
+      "subject": "s6_tokyo.ramen_cup",
+      "caseIds": [
+        "s6_ep12"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/locations/ramen_cup.webp",
+      "status": "wired",
+      "screen": "Mission scene: the place picture of its missions (PlaceArt, LandmarkArt.ofScene, PlaceScenery.scene)",
+      "field": "season.plan.json places[s6_tokyo.ramen_cup].file → SeasonContent.places['s6_tokyo.ramen_cup'] (ScenePlace); missions name it by sceneKey",
+      "via": "generator",
+      "missions": [
+        "s6_ep12_m2",
+        "s6_ep12_m3",
+        "s6_ep12_final"
+      ],
+      "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
+    },
+    {
+      "assetId": "s6_tokyo.asset.char_hana_base",
+      "type": "character",
+      "subject": "hana_sato",
+      "caseIds": [
+        "s6_ep01",
+        "s6_ep02",
+        "s6_ep03",
+        "s6_ep04",
+        "s6_ep05",
+        "s6_ep06",
+        "s6_ep07",
+        "s6_ep08",
+        "s6_ep09",
+        "s6_ep10",
+        "s6_ep11",
+        "s6_ep12"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/characters/hana_base.webp",
+      "status": "wired",
+      "screen": "Final ending (CaseTalk, case_talk.dart); Talk before or after a mission (CaseTalk, case_talk.dart)",
+      "field": "SeasonContent.endings → EndingLine.portrait; SeasonContent.talkMissions → TalkSpeaker.portraits",
+      "via": "generator",
+      "missions": [
+        "s6_ep01_final",
+        "s6_ep02_final",
+        "s6_ep03_final",
+        "s6_ep04_final",
+        "s6_ep05_final",
+        "s6_ep06_final",
+        "s6_ep07_final",
+        "s6_ep08_final",
+        "s6_ep10_final",
+        "s6_ep12_final",
+        "s6_ep02_m2",
+        "s6_ep04_m1",
+        "s6_ep08_m1",
+        "s6_ep11_m3"
+      ],
+      "note": "A face of the story (talk, ending): the mission plays without it, the line shows no face until it is made."
+    },
+    {
+      "assetId": "s6_tokyo.asset.char_chiyo_base",
+      "type": "character",
+      "subject": "chiyo_hoshi",
+      "caseIds": [
+        "s6_ep01",
+        "s6_ep04",
+        "s6_ep05",
+        "s6_ep08",
+        "s6_ep12"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/characters/chiyo_base.webp",
+      "status": "wired",
+      "screen": "Talk before or after a mission (CaseTalk, case_talk.dart); Talk with witnesses (DialogueInvestigation, dialogue_investigation.dart); Final ending (CaseTalk, case_talk.dart)",
+      "field": "SeasonContent.talkMissions → TalkSpeaker.portraits; SeasonContent.dialogues → DialogueSpeaker.portrait; SeasonContent.endings → EndingLine.portrait",
+      "via": "generator",
+      "missions": [
+        "s6_ep01_m1",
+        "s6_ep01_m2",
+        "s6_ep01_m3",
+        "s6_ep04_m3",
+        "s6_ep05_m1",
+        "s6_ep05_m2",
+        "s6_ep12_m2",
+        "s6_ep01_final",
+        "s6_ep04_final",
+        "s6_ep05_final",
+        "s6_ep07_final",
+        "s6_ep08_final",
+        "s6_ep11_final",
+        "s6_ep12_final"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s6_tokyo.asset.char_taiga_base",
+      "type": "character",
+      "subject": "taiga_hoshi",
+      "caseIds": [
+        "s6_ep01",
+        "s6_ep07",
+        "s6_ep08",
+        "s6_ep11",
+        "s6_ep12"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/characters/taiga_base.webp",
+      "status": "wired",
+      "screen": "Talk with witnesses (DialogueInvestigation, dialogue_investigation.dart); Final ending (CaseTalk, case_talk.dart); Talk before or after a mission (CaseTalk, case_talk.dart)",
+      "field": "SeasonContent.dialogues → DialogueSpeaker.portrait; SeasonContent.endings → EndingLine.portrait; SeasonContent.talkMissions → TalkSpeaker.portraits",
+      "via": "generator",
+      "missions": [
+        "s6_ep01_m2",
+        "s6_ep08_m2",
+        "s6_ep08_final",
+        "s6_ep12_final",
+        "s6_ep11_m1"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s6_tokyo.asset.char_mika_base",
+      "type": "character",
+      "subject": "mika_sasaki",
+      "caseIds": [
+        "s6_ep01",
+        "s6_ep12"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/characters/mika_base.webp",
+      "status": "wired",
+      "screen": "Talk with witnesses (DialogueInvestigation, dialogue_investigation.dart); Talk before or after a mission (CaseTalk, case_talk.dart); Final ending (CaseTalk, case_talk.dart)",
+      "field": "SeasonContent.dialogues → DialogueSpeaker.portrait; SeasonContent.talkMissions → TalkSpeaker.portraits; SeasonContent.endings → EndingLine.portrait",
+      "via": "generator",
+      "missions": [
+        "s6_ep01_m2",
+        "s6_ep12_m1",
+        "s6_ep12_final"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s6_tokyo.asset.char_ken_base",
+      "type": "character",
+      "subject": "ken_ishida",
+      "caseIds": [
+        "s6_ep02",
+        "s6_ep10"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/characters/ken_base.webp",
+      "status": "wired",
+      "screen": "Talk before or after a mission (CaseTalk, case_talk.dart); Final ending (CaseTalk, case_talk.dart)",
+      "field": "SeasonContent.talkMissions → TalkSpeaker.portraits; SeasonContent.endings → EndingLine.portrait",
+      "via": "generator",
+      "missions": [
+        "s6_ep02_m1",
+        "s6_ep10_final",
+        "s6_ep02_m3",
+        "s6_ep10_m1",
+        "s6_ep02_final",
+        "s6_ep09_final"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s6_tokyo.asset.char_goro_base",
+      "type": "character",
+      "subject": "goro_ono",
+      "caseIds": [
+        "s6_ep03",
+        "s6_ep05",
+        "s6_ep06",
+        "s6_ep11"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/characters/goro_base.webp",
+      "status": "wired",
+      "screen": "Talk before or after a mission (CaseTalk, case_talk.dart); Talk with witnesses (DialogueInvestigation, dialogue_investigation.dart); Final ending (CaseTalk, case_talk.dart)",
+      "field": "SeasonContent.talkMissions → TalkSpeaker.portraits; SeasonContent.dialogues → DialogueSpeaker.portrait; SeasonContent.endings → EndingLine.portrait",
+      "via": "generator",
+      "missions": [
+        "s6_ep03_m2",
+        "s6_ep06_m1",
+        "s6_ep06_m2",
+        "s6_ep06_final",
+        "s6_ep11_final",
+        "s6_ep12_final"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s6_tokyo.asset.char_riku_base",
+      "type": "character",
+      "subject": "riku_aoki",
+      "caseIds": [
+        "s6_ep03",
+        "s6_ep06",
+        "s6_ep09"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/characters/riku_base.webp",
+      "status": "wired",
+      "screen": "Talk with witnesses (DialogueInvestigation, dialogue_investigation.dart); Final ending (CaseTalk, case_talk.dart)",
+      "field": "SeasonContent.dialogues → DialogueSpeaker.portrait; SeasonContent.endings → EndingLine.portrait",
+      "via": "generator",
+      "missions": [
+        "s6_ep03_m2",
+        "s6_ep06_m2",
+        "s6_ep09_m2",
+        "s6_ep03_final",
+        "s6_ep09_final",
+        "s6_ep12_final"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s6_tokyo.asset.char_kenji_base",
+      "type": "character",
+      "subject": "kenji_kaneda",
+      "caseIds": [
+        "s6_ep05",
+        "s6_ep09",
+        "s6_ep10",
+        "s6_ep11",
+        "s6_ep12"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/characters/kenji_base.webp",
+      "status": "wired",
+      "screen": "Final ending (CaseTalk, case_talk.dart); Talk with witnesses (DialogueInvestigation, dialogue_investigation.dart)",
+      "field": "SeasonContent.endings → EndingLine.portrait; SeasonContent.dialogues → DialogueSpeaker.portrait",
+      "via": "generator",
+      "missions": [
+        "s6_ep05_m3",
+        "s6_ep11_m2",
+        "s6_ep05_final",
+        "s6_ep10_final",
+        "s6_ep11_final",
+        "s6_ep12_final",
+        "s6_ep09_m2"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s6_tokyo.asset.ev_lacquer_box",
+      "type": "object",
+      "subject": "s6_ep01_e1",
+      "caseIds": [
+        "s6_ep01"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/objects/lacquer_box.webp",
+      "status": "ready_to_wire",
+      "screen": "Notebook evidence card and its close look (EvidenceCard)",
+      "field": "ArtAssets.evidencePictures['s6_ep01_e1'] in lib/widgets/art_assets.dart (square: the round frame; no evidencePrints entry)",
+      "via": "libEdit",
+      "missions": [
+        "s6_ep01_m1"
+      ],
+      "note": "No SeasonContent table holds evidence pictures: a generated season needs one lib/ line per evidence id, or an engine table the generator could write."
+    },
+    {
+      "assetId": "s6_tokyo.asset.ev_recipe_scroll",
+      "type": "object",
+      "subject": "s6_ep01_e3",
+      "caseIds": [
+        "s6_ep01",
+        "s6_ep04",
+        "s6_ep12"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/objects/recipe_scroll.webp",
+      "status": "wired",
+      "screen": "Picture choice (question_widgets.dart)",
+      "field": "case JSON → ChoiceOption.picture",
+      "via": "generator",
+      "missions": [
+        "s6_ep01_m3"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing). As evidence s6_ep01_e3, its notebook card still needs one lib/ line (ArtAssets.evidencePictures)."
+    },
+    {
+      "assetId": "s6_tokyo.asset.ev_taped_latch",
+      "type": "object",
+      "subject": "s6_ep01_e4",
+      "caseIds": [
+        "s6_ep01",
+        "s6_ep02"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/objects/taped_latch.webp",
+      "status": "ready_to_wire",
+      "screen": "Notebook evidence card and its close look (EvidenceCard)",
+      "field": "ArtAssets.evidencePictures['s6_ep01_e4'] in lib/widgets/art_assets.dart (square: the round frame; no evidencePrints entry)",
+      "via": "libEdit",
+      "missions": [
+        "s6_ep01_final"
+      ],
+      "note": "No SeasonContent table holds evidence pictures: a generated season needs one lib/ line per evidence id, or an engine table the generator could write. Planned for cases s6_ep01, s6_ep02: only s6_ep01_e4 is named; other evidence ids it stands for are not mapped."
+    },
+    {
+      "assetId": "s6_tokyo.asset.ev_rain_cover_receipt",
+      "type": "document",
+      "subject": "s6_ep03_e1",
+      "caseIds": [
+        "s6_ep03",
+        "s6_ep10"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/objects/rain_cover_receipt.webp",
+      "status": "ready_to_wire",
+      "screen": "Notebook evidence card and its close look (EvidenceCard)",
+      "field": "ArtAssets.evidencePictures['s6_ep03_e1'] in lib/widgets/art_assets.dart (square: the round frame; no evidencePrints entry)",
+      "via": "libEdit",
+      "missions": [
+        "s6_ep03_m3"
+      ],
+      "note": "No SeasonContent table holds evidence pictures: a generated season needs one lib/ line per evidence id, or an engine table the generator could write. Planned for cases s6_ep03, s6_ep10: only s6_ep03_e1 is named; other evidence ids it stands for are not mapped."
+    },
+    {
+      "assetId": "s6_tokyo.asset.ev_locker_card",
+      "type": "document",
+      "subject": "s6_ep03_e4",
+      "caseIds": [
+        "s6_ep03",
+        "s6_ep04"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/objects/locker_card.webp",
+      "status": "ready_to_wire",
+      "screen": "Notebook evidence card and its close look (EvidenceCard)",
+      "field": "ArtAssets.evidencePictures['s6_ep03_e4'] in lib/widgets/art_assets.dart (square: the round frame; no evidencePrints entry)",
+      "via": "libEdit",
+      "missions": [
+        "s6_ep03_final"
+      ],
+      "note": "No SeasonContent table holds evidence pictures: a generated season needs one lib/ line per evidence id, or an engine table the generator could write. Planned for cases s6_ep03, s6_ep04: only s6_ep03_e4 is named; other evidence ids it stands for are not mapped."
+    },
+    {
+      "assetId": "s6_tokyo.asset.c01_shop_closing",
+      "type": "scene",
+      "subject": "s6_tokyo.c01_shop_closing",
+      "caseIds": [
+        "s6_ep01"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_01/shop_closing.webp",
+      "status": "wired",
+      "screen": "",
+      "field": "",
+      "via": "generator",
+      "missions": [
+        "s6_ep01_m1"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s6_tokyo.asset.c01_shop_morning",
+      "type": "scene",
+      "subject": "s6_tokyo.c01_shop_morning",
+      "caseIds": [
+        "s6_ep01"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_01/shop_morning.webp",
+      "status": "wired",
+      "screen": "",
+      "field": "",
+      "via": "generator",
+      "missions": [
+        "s6_ep01_m1"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s6_tokyo.asset.c01_tube_moon_cap",
+      "type": "object",
+      "subject": "s6_tokyo.c01_tube_moon_cap",
+      "caseIds": [
+        "s6_ep01"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_01/tube_moon_cap.webp",
+      "status": "wired",
+      "screen": "Picture choice (question_widgets.dart)",
+      "field": "case JSON → ChoiceOption.picture",
+      "via": "generator",
+      "missions": [
+        "s6_ep01_m3"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s6_tokyo.asset.c01_tube_star_side",
+      "type": "object",
+      "subject": "s6_tokyo.c01_tube_star_side",
+      "caseIds": [
+        "s6_ep01"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_01/tube_star_side.webp",
+      "status": "wired",
+      "screen": "Picture choice (question_widgets.dart)",
+      "field": "case JSON → ChoiceOption.picture",
+      "via": "generator",
+      "missions": [
+        "s6_ep01_m3"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s6_tokyo.asset.c02_alley_search",
+      "type": "scene",
+      "subject": "s6_tokyo.c02_alley_search",
+      "caseIds": [
+        "s6_ep02"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_02/alley_search.webp",
+      "status": "wired",
+      "screen": "Search (InvestigationSearch, investigation_search.dart)",
+      "field": "SeasonContent.investigations → InvestigationScene.picture",
+      "via": "generator",
+      "missions": [
+        "s6_ep02_m2"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s6_tokyo.asset.c02_alley_traces",
+      "type": "scene",
+      "subject": "s6_tokyo.c02_alley_traces",
+      "caseIds": [
+        "s6_ep02"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_02/alley_traces.webp",
+      "status": "wired",
+      "screen": "",
+      "field": "",
+      "via": "generator",
+      "missions": [
+        "s6_ep02_m3"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s6_tokyo.asset.c02_find_tape_roll",
+      "type": "object",
+      "subject": "s6_ep02_e2",
+      "caseIds": [
+        "s6_ep02"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_02/find_tape_roll.webp",
+      "status": "wired",
+      "screen": "Search, a find laid over the scene (InvestigationSearch)",
+      "field": "SeasonContent.investigations → InvestigationFind",
+      "via": "generator",
+      "missions": [
+        "s6_ep02_m2"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing). As evidence s6_ep02_e2, its notebook card still needs one lib/ line (ArtAssets.evidencePictures)."
+    },
+    {
+      "assetId": "s6_tokyo.asset.c02_find_prints",
+      "type": "object",
+      "subject": "s6_tokyo.c02_find_prints",
+      "caseIds": [
+        "s6_ep02"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_02/find_prints.webp",
+      "status": "wired",
+      "screen": "Search, a find laid over the scene (InvestigationSearch)",
+      "field": "SeasonContent.investigations → InvestigationFind",
+      "via": "generator",
+      "missions": [
+        "s6_ep02_m2"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s6_tokyo.asset.c02_find_flour",
+      "type": "object",
+      "subject": "s6_tokyo.c02_find_flour",
+      "caseIds": [
+        "s6_ep02"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_02/find_flour.webp",
+      "status": "wired",
+      "screen": "Search, a find laid over the scene (InvestigationSearch)",
+      "field": "SeasonContent.investigations → InvestigationFind",
+      "via": "generator",
+      "missions": [
+        "s6_ep02_m2"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s6_tokyo.asset.c03_street_explore",
+      "type": "scene",
+      "subject": "s6_tokyo.c03_street_explore",
+      "caseIds": [
+        "s6_ep03"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_03/street_explore.webp",
+      "status": "wired",
+      "screen": "Look round (SceneExplore, scene_explore.dart)",
+      "field": "SeasonContent.explores → ExploreScene.picture",
+      "via": "generator",
+      "missions": [
+        "s6_ep03_m1"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s6_tokyo.asset.c03_shop_pot",
+      "type": "scene",
+      "subject": "s6_tokyo.c03_shop_pot",
+      "caseIds": [
+        "s6_ep03"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_03/shop_pot.webp",
+      "status": "wired",
+      "screen": "Look round, its choice page (SceneExplore)",
+      "field": "SeasonContent.explores → ExplorePicture.picture",
+      "via": "generator",
+      "missions": [
+        "s6_ep03_m1"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s6_tokyo.asset.c03_shop_pan",
+      "type": "scene",
+      "subject": "s6_tokyo.c03_shop_pan",
+      "caseIds": [
+        "s6_ep03"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_03/shop_pan.webp",
+      "status": "wired",
+      "screen": "Look round, its choice page (SceneExplore)",
+      "field": "SeasonContent.explores → ExplorePicture.picture",
+      "via": "generator",
+      "missions": [
+        "s6_ep03_m1"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s6_tokyo.asset.c03_shop_kettle",
+      "type": "scene",
+      "subject": "s6_tokyo.c03_shop_kettle",
+      "caseIds": [
+        "s6_ep03"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_03/shop_kettle.webp",
+      "status": "wired",
+      "screen": "Look round, its choice page (SceneExplore)",
+      "field": "SeasonContent.explores → ExplorePicture.picture",
+      "via": "generator",
+      "missions": [
+        "s6_ep03_m1"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s6_tokyo.asset.c03_kubo_base",
+      "type": "character",
+      "subject": "s6_tokyo.kubo",
+      "caseIds": [
+        "s6_ep03"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/characters/kubo_base.webp",
+      "status": "wired",
+      "screen": "Talk with witnesses (DialogueInvestigation, dialogue_investigation.dart)",
+      "field": "SeasonContent.dialogues → DialogueSpeaker.portrait",
+      "via": "generator",
+      "missions": [
+        "s6_ep03_m2"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s6_tokyo.asset.c03_nabeya_counter",
+      "type": "scene",
+      "subject": "s6_tokyo.c03_nabeya_counter",
+      "caseIds": [
+        "s6_ep03"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_03/nabeya_counter.webp",
+      "status": "wired",
+      "screen": "",
+      "field": "",
+      "via": "generator",
+      "missions": [
+        "s6_ep03_m3"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s6_tokyo.asset.c04_station_lockers",
+      "type": "scene",
+      "subject": "s6_tokyo.c04_station_lockers",
+      "caseIds": [
+        "s6_ep04"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_04/station_lockers.webp",
+      "status": "wired",
+      "screen": "Look round (SceneExplore, scene_explore.dart)",
+      "field": "SeasonContent.explores → ExploreScene.picture",
+      "via": "generator",
+      "missions": [
+        "s6_ep04_m1"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s6_tokyo.asset.c04_door_clock_umbrella",
+      "type": "scene",
+      "subject": "s6_tokyo.c04_door_clock_umbrella",
+      "caseIds": [
+        "s6_ep04"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_04/door_clock_umbrella.webp",
+      "status": "wired",
+      "screen": "Look round, its choice page (SceneExplore)",
+      "field": "SeasonContent.explores → ExplorePicture.picture",
+      "via": "generator",
+      "missions": [
+        "s6_ep04_m1"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s6_tokyo.asset.c04_door_lamp_umbrella",
+      "type": "scene",
+      "subject": "s6_tokyo.c04_door_lamp_umbrella",
+      "caseIds": [
+        "s6_ep04"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_04/door_lamp_umbrella.webp",
+      "status": "wired",
+      "screen": "Look round, its choice page (SceneExplore)",
+      "field": "SeasonContent.explores → ExplorePicture.picture",
+      "via": "generator",
+      "missions": [
+        "s6_ep04_m1"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s6_tokyo.asset.c04_door_clock_bag",
+      "type": "scene",
+      "subject": "s6_tokyo.c04_door_clock_bag",
+      "caseIds": [
+        "s6_ep04"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_04/door_clock_bag.webp",
+      "status": "wired",
+      "screen": "Look round, its choice page (SceneExplore)",
+      "field": "SeasonContent.explores → ExplorePicture.picture",
+      "via": "generator",
+      "missions": [
+        "s6_ep04_m1"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s6_tokyo.asset.c04_lost_found_shelves",
+      "type": "scene",
+      "subject": "s6_tokyo.c04_lost_found_shelves",
+      "caseIds": [
+        "s6_ep04"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_04/lost_found_shelves.webp",
+      "status": "wired",
+      "screen": "Search (InvestigationSearch, investigation_search.dart)",
+      "field": "SeasonContent.investigations → InvestigationScene.picture",
+      "via": "generator",
+      "missions": [
+        "s6_ep04_m2"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s6_tokyo.asset.c04_find_grey_tube",
+      "type": "object",
+      "subject": "s6_tokyo.c04_find_grey_tube",
+      "caseIds": [
+        "s6_ep04"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_04/find_grey_tube.webp",
+      "status": "wired",
+      "screen": "Search, a find laid over the scene (InvestigationSearch)",
+      "field": "SeasonContent.investigations → InvestigationFind",
+      "via": "generator",
+      "missions": [
+        "s6_ep04_m2"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s6_tokyo.asset.c04_find_umbrella",
+      "type": "object",
+      "subject": "s6_tokyo.c04_find_umbrella",
+      "caseIds": [
+        "s6_ep04"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_04/find_umbrella.webp",
+      "status": "wired",
+      "screen": "Search, a find laid over the scene (InvestigationSearch)",
+      "field": "SeasonContent.investigations → InvestigationFind",
+      "via": "generator",
+      "missions": [
+        "s6_ep04_m2"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s6_tokyo.asset.c04_find_star_tube",
+      "type": "object",
+      "subject": "s6_ep04_e2",
+      "caseIds": [
+        "s6_ep04"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_04/find_star_tube.webp",
+      "status": "wired",
+      "screen": "Search, a find laid over the scene (InvestigationSearch)",
+      "field": "SeasonContent.investigations → InvestigationFind",
+      "via": "generator",
+      "missions": [
+        "s6_ep04_m2"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing). As evidence s6_ep04_e2, its notebook card still needs one lib/ line (ArtAssets.evidencePictures)."
+    },
+    {
+      "assetId": "s6_tokyo.asset.c04_scroll_photo",
+      "type": "scene",
+      "subject": "s6_ep04_e3",
+      "caseIds": [
+        "s6_ep04"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_04/scroll_photo.webp",
+      "status": "wired",
+      "screen": "",
+      "field": "",
+      "via": "generator",
+      "missions": [
+        "s6_ep04_m3"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing). As evidence s6_ep04_e3, its notebook card still needs one lib/ line (ArtAssets.evidencePictures)."
+    },
+    {
+      "assetId": "s6_tokyo.asset.c04_scroll_today",
+      "type": "scene",
+      "subject": "s6_tokyo.c04_scroll_today",
+      "caseIds": [
+        "s6_ep04"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_04/scroll_today.webp",
+      "status": "wired",
+      "screen": "",
+      "field": "",
+      "via": "generator",
+      "missions": [
+        "s6_ep04_m3"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s6_tokyo.asset.c05_tasting_corner",
+      "type": "scene",
+      "subject": "s6_tokyo.c05_tasting_corner",
+      "caseIds": [
+        "s6_ep05"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_05/tasting_corner.webp",
+      "status": "wired",
+      "screen": "Look round (SceneExplore, scene_explore.dart)",
+      "field": "SeasonContent.explores → ExploreScene.picture",
+      "via": "generator",
+      "missions": [
+        "s6_ep05_m2"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s6_tokyo.asset.c05_cup_gate_rickshaw",
+      "type": "object",
+      "subject": "s6_ep05_e2",
+      "caseIds": [
+        "s6_ep05"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_05/cup_gate_rickshaw.webp",
+      "status": "wired",
+      "screen": "Look round, its choice page (SceneExplore)",
+      "field": "SeasonContent.explores → ExplorePicture.picture",
+      "via": "generator",
+      "missions": [
+        "s6_ep05_m2"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing). As evidence s6_ep05_e2, its notebook card still needs one lib/ line (ArtAssets.evidencePictures)."
+    },
+    {
+      "assetId": "s6_tokyo.asset.c05_cup_gate_train",
+      "type": "object",
+      "subject": "s6_tokyo.c05_cup_gate_train",
+      "caseIds": [
+        "s6_ep05"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_05/cup_gate_train.webp",
+      "status": "wired",
+      "screen": "Look round, its choice page (SceneExplore)",
+      "field": "SeasonContent.explores → ExplorePicture.picture",
+      "via": "generator",
+      "missions": [
+        "s6_ep05_m2"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s6_tokyo.asset.c05_cup_tower_rickshaw",
+      "type": "object",
+      "subject": "s6_tokyo.c05_cup_tower_rickshaw",
+      "caseIds": [
+        "s6_ep05"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_05/cup_tower_rickshaw.webp",
+      "status": "wired",
+      "screen": "Look round, its choice page (SceneExplore)",
+      "field": "SeasonContent.explores → ExplorePicture.picture",
+      "via": "generator",
+      "missions": [
+        "s6_ep05_m2"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s6_tokyo.asset.c05_bar_bowl_six",
+      "type": "scene",
+      "subject": "s6_tokyo.c05_bar_bowl_six",
+      "caseIds": [
+        "s6_ep05"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_05/bar_bowl_six.webp",
+      "status": "wired",
+      "screen": "Picture choice (question_widgets.dart)",
+      "field": "case JSON → ChoiceOption.picture",
+      "via": "generator",
+      "missions": [
+        "s6_ep05_final"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s6_tokyo.asset.c05_bar_fish_six",
+      "type": "scene",
+      "subject": "s6_tokyo.c05_bar_fish_six",
+      "caseIds": [
+        "s6_ep05"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_05/bar_fish_six.webp",
+      "status": "wired",
+      "screen": "Picture choice (question_widgets.dart)",
+      "field": "case JSON → ChoiceOption.picture",
+      "via": "generator",
+      "missions": [
+        "s6_ep05_final"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s6_tokyo.asset.c05_bar_bowl_three",
+      "type": "scene",
+      "subject": "s6_tokyo.c05_bar_bowl_three",
+      "caseIds": [
+        "s6_ep05"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_05/bar_bowl_three.webp",
+      "status": "wired",
+      "screen": "Picture choice (question_widgets.dart)",
+      "field": "case JSON → ChoiceOption.picture",
+      "via": "generator",
+      "missions": [
+        "s6_ep05_final"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s6_tokyo.asset.c06_ono_wall",
+      "type": "scene",
+      "subject": "s6_tokyo.c06_ono_wall",
+      "caseIds": [
+        "s6_ep06"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_06/ono_wall.webp",
+      "status": "wired",
+      "screen": "",
+      "field": "",
+      "via": "generator",
+      "missions": [
+        "s6_ep06_m1"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s6_tokyo.asset.c06_bath_owner",
+      "type": "character",
+      "subject": "s6_tokyo.matsu",
+      "caseIds": [
+        "s6_ep06"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/characters/bath_owner.webp",
+      "status": "wired",
+      "screen": "Talk with witnesses (DialogueInvestigation, dialogue_investigation.dart)",
+      "field": "SeasonContent.dialogues → DialogueSpeaker.portrait",
+      "via": "generator",
+      "missions": [
+        "s6_ep06_m2"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s6_tokyo.asset.c07_mori_flower",
+      "type": "character",
+      "subject": "s6_tokyo.mori",
+      "caseIds": [
+        "s6_ep07"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/characters/mori_flower.webp",
+      "status": "wired",
+      "screen": "Talk with witnesses (DialogueInvestigation, dialogue_investigation.dart)",
+      "field": "SeasonContent.dialogues → DialogueSpeaker.portrait",
+      "via": "generator",
+      "missions": [
+        "s6_ep07_m1"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s6_tokyo.asset.c07_endo_taxi",
+      "type": "character",
+      "subject": "s6_tokyo.endo",
+      "caseIds": [
+        "s6_ep07"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/characters/endo_taxi.webp",
+      "status": "wired",
+      "screen": "Talk with witnesses (DialogueInvestigation, dialogue_investigation.dart)",
+      "field": "SeasonContent.dialogues → DialogueSpeaker.portrait",
+      "via": "generator",
+      "missions": [
+        "s6_ep07_m1"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s6_tokyo.asset.c07_yui_student",
+      "type": "character",
+      "subject": "s6_tokyo.yui",
+      "caseIds": [
+        "s6_ep07"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/characters/yui_student.webp",
+      "status": "wired",
+      "screen": "Talk with witnesses (DialogueInvestigation, dialogue_investigation.dart)",
+      "field": "SeasonContent.dialogues → DialogueSpeaker.portrait",
+      "via": "generator",
+      "missions": [
+        "s6_ep07_m1"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s6_tokyo.asset.c07_phone_corner",
+      "type": "scene",
+      "subject": "s6_tokyo.c07_phone_corner",
+      "caseIds": [
+        "s6_ep07"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_07/phone_corner.webp",
+      "status": "wired",
+      "screen": "",
+      "field": "",
+      "via": "generator",
+      "missions": [
+        "s6_ep07_m2"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s6_tokyo.asset.c07_apron_star_headband",
+      "type": "object",
+      "subject": "s6_tokyo.c07_apron_star_headband",
+      "caseIds": [
+        "s6_ep07"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_07/apron_star_headband.webp",
+      "status": "wired",
+      "screen": "Picture choice (question_widgets.dart)",
+      "field": "case JSON → ChoiceOption.picture",
+      "via": "generator",
+      "missions": [
+        "s6_ep07_m3"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s6_tokyo.asset.c07_apron_moon_headband",
+      "type": "object",
+      "subject": "s6_tokyo.c07_apron_moon_headband",
+      "caseIds": [
+        "s6_ep07"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_07/apron_moon_headband.webp",
+      "status": "wired",
+      "screen": "Picture choice (question_widgets.dart)",
+      "field": "case JSON → ChoiceOption.picture",
+      "via": "generator",
+      "missions": [
+        "s6_ep07_m3"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s6_tokyo.asset.c07_apron_star_cap",
+      "type": "object",
+      "subject": "s6_tokyo.c07_apron_star_cap",
+      "caseIds": [
+        "s6_ep07"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_07/apron_star_cap.webp",
+      "status": "wired",
+      "screen": "Picture choice (question_widgets.dart)",
+      "field": "case JSON → ChoiceOption.picture",
+      "via": "generator",
+      "missions": [
+        "s6_ep07_m3"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s6_tokyo.asset.c08_plaque_rack",
+      "type": "scene",
+      "subject": "s6_tokyo.c08_plaque_rack",
+      "caseIds": [
+        "s6_ep08"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_08/plaque_rack.webp",
+      "status": "wired",
+      "screen": "Look round (SceneExplore, scene_explore.dart)",
+      "field": "SeasonContent.explores → ExploreScene.picture",
+      "via": "generator",
+      "missions": [
+        "s6_ep08_m1"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s6_tokyo.asset.c08_plaque_star_bowl",
+      "type": "object",
+      "subject": "s6_tokyo.c08_plaque_star_bowl",
+      "caseIds": [
+        "s6_ep08"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_08/plaque_star_bowl.webp",
+      "status": "wired",
+      "screen": "Look round, its choice page (SceneExplore)",
+      "field": "SeasonContent.explores → ExplorePicture.picture",
+      "via": "generator",
+      "missions": [
+        "s6_ep08_m1"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s6_tokyo.asset.c08_plaque_star_fish",
+      "type": "object",
+      "subject": "s6_tokyo.c08_plaque_star_fish",
+      "caseIds": [
+        "s6_ep08"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_08/plaque_star_fish.webp",
+      "status": "wired",
+      "screen": "Look round, its choice page (SceneExplore)",
+      "field": "SeasonContent.explores → ExplorePicture.picture",
+      "via": "generator",
+      "missions": [
+        "s6_ep08_m1"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s6_tokyo.asset.c08_plaque_moon_bowl",
+      "type": "object",
+      "subject": "s6_tokyo.c08_plaque_moon_bowl",
+      "caseIds": [
+        "s6_ep08"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_08/plaque_moon_bowl.webp",
+      "status": "wired",
+      "screen": "Look round, its choice page (SceneExplore)",
+      "field": "SeasonContent.explores → ExplorePicture.picture",
+      "via": "generator",
+      "missions": [
+        "s6_ep08_m1"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s6_tokyo.asset.c08_notebook_pages",
+      "type": "scene",
+      "subject": "s6_tokyo.c08_notebook_pages",
+      "caseIds": [
+        "s6_ep08"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_08/notebook_pages.webp",
+      "status": "wired",
+      "screen": "",
+      "field": "",
+      "via": "generator",
+      "missions": [
+        "s6_ep08_m3"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s6_tokyo.asset.c09_pier_boards",
+      "type": "scene",
+      "subject": "s6_tokyo.c09_pier_boards",
+      "caseIds": [
+        "s6_ep09"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_09/pier_boards.webp",
+      "status": "wired",
+      "screen": "",
+      "field": "",
+      "via": "generator",
+      "missions": [
+        "s6_ep09_m1"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s6_tokyo.asset.c09_hirano_ticket",
+      "type": "character",
+      "subject": "s6_tokyo.hirano",
+      "caseIds": [
+        "s6_ep09"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/characters/hirano_ticket.webp",
+      "status": "wired",
+      "screen": "Talk with witnesses (DialogueInvestigation, dialogue_investigation.dart)",
+      "field": "SeasonContent.dialogues → DialogueSpeaker.portrait",
+      "via": "generator",
+      "missions": [
+        "s6_ep09_m2"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s6_tokyo.asset.c09_hana_note",
+      "type": "document",
+      "subject": "s6_tokyo.c09_hana_note",
+      "caseIds": [
+        "s6_ep09"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_09/hana_note.webp",
+      "status": "wired",
+      "screen": "",
+      "field": "",
+      "via": "generator",
+      "missions": [
+        "s6_ep09_m3"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s6_tokyo.asset.c09_ticket_stub",
+      "type": "document",
+      "subject": "s6_ep09_e3",
+      "caseIds": [
+        "s6_ep09"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_09/ticket_stub.webp",
+      "status": "wired",
+      "screen": "",
+      "field": "",
+      "via": "generator",
+      "missions": [
+        "s6_ep09_m3"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing). As evidence s6_ep09_e3, its notebook card still needs one lib/ line (ArtAssets.evidencePictures)."
+    },
+    {
+      "assetId": "s6_tokyo.asset.c10_find_cap",
+      "type": "object",
+      "subject": "s6_tokyo.c10_find_cap",
+      "caseIds": [
+        "s6_ep10"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_10/find_cap.webp",
+      "status": "wired",
+      "screen": "Search, a find laid over the scene (InvestigationSearch)",
+      "field": "SeasonContent.investigations → InvestigationFind",
+      "via": "generator",
+      "missions": [
+        "s6_ep10_m1"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s6_tokyo.asset.c10_find_receipt",
+      "type": "object",
+      "subject": "s6_tokyo.c10_find_receipt",
+      "caseIds": [
+        "s6_ep10"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_10/find_receipt.webp",
+      "status": "wired",
+      "screen": "Search, a find laid over the scene (InvestigationSearch)",
+      "field": "SeasonContent.investigations → InvestigationFind",
+      "via": "generator",
+      "missions": [
+        "s6_ep10_m1"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s6_tokyo.asset.c10_find_plan",
+      "type": "object",
+      "subject": "s6_tokyo.c10_find_plan",
+      "caseIds": [
+        "s6_ep10"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_10/find_plan.webp",
+      "status": "wired",
+      "screen": "Search, a find laid over the scene (InvestigationSearch)",
+      "field": "SeasonContent.investigations → InvestigationFind",
+      "via": "generator",
+      "missions": [
+        "s6_ep10_m1"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s6_tokyo.asset.c10_plan_board",
+      "type": "scene",
+      "subject": "s6_tokyo.c10_plan_board",
+      "caseIds": [
+        "s6_ep10"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_10/plan_board.webp",
+      "status": "wired",
+      "screen": "",
+      "field": "",
+      "via": "generator",
+      "missions": [
+        "s6_ep10_m2"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s6_tokyo.asset.c11_wait_pillar_near",
+      "type": "scene",
+      "subject": "s6_tokyo.c11_wait_pillar_near",
+      "caseIds": [
+        "s6_ep11"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_11/wait_pillar_near.webp",
+      "status": "wired",
+      "screen": "Look round, its choice page (SceneExplore)",
+      "field": "SeasonContent.explores → ExplorePicture.picture",
+      "via": "generator",
+      "missions": [
+        "s6_ep11_m1"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s6_tokyo.asset.c11_wait_bench_near",
+      "type": "scene",
+      "subject": "s6_tokyo.c11_wait_bench_near",
+      "caseIds": [
+        "s6_ep11"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_11/wait_bench_near.webp",
+      "status": "wired",
+      "screen": "Look round, its choice page (SceneExplore)",
+      "field": "SeasonContent.explores → ExplorePicture.picture",
+      "via": "generator",
+      "missions": [
+        "s6_ep11_m1"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s6_tokyo.asset.c11_wait_pillar_far",
+      "type": "scene",
+      "subject": "s6_tokyo.c11_wait_pillar_far",
+      "caseIds": [
+        "s6_ep11"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_11/wait_pillar_far.webp",
+      "status": "wired",
+      "screen": "Look round, its choice page (SceneExplore)",
+      "field": "SeasonContent.explores → ExplorePicture.picture",
+      "via": "generator",
+      "missions": [
+        "s6_ep11_m1"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s6_tokyo.asset.c11_strip_white_words",
+      "type": "object",
+      "subject": "s6_ep06_e2",
+      "caseIds": [
+        "s6_ep06",
+        "s6_ep11"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_11/strip_white_words.webp",
+      "status": "wired",
+      "screen": "Picture choice (question_widgets.dart)",
+      "field": "case JSON → ChoiceOption.picture",
+      "via": "generator",
+      "missions": [
+        "s6_ep11_m3"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing). As evidence s6_ep06_e2, its notebook card still needs one lib/ line (ArtAssets.evidencePictures)."
+    },
+    {
+      "assetId": "s6_tokyo.asset.c11_strip_blue_words",
+      "type": "object",
+      "subject": "s6_ep08_e4",
+      "caseIds": [
+        "s6_ep08",
+        "s6_ep11",
+        "s6_ep12"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_11/strip_blue_words.webp",
+      "status": "wired",
+      "screen": "Picture choice (question_widgets.dart)",
+      "field": "case JSON → ChoiceOption.picture",
+      "via": "generator",
+      "missions": [
+        "s6_ep11_m3"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing). As evidence s6_ep08_e4, its notebook card still needs one lib/ line (ArtAssets.evidencePictures)."
+    },
+    {
+      "assetId": "s6_tokyo.asset.c11_strip_white_blank",
+      "type": "object",
+      "subject": "s6_tokyo.c11_strip_white_blank",
+      "caseIds": [
+        "s6_ep11"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_11/strip_white_blank.webp",
+      "status": "wired",
+      "screen": "Picture choice (question_widgets.dart)",
+      "field": "case JSON → ChoiceOption.picture",
+      "via": "generator",
+      "missions": [
+        "s6_ep11_m3"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s6_tokyo.asset.c12_basket_dried_sardines",
+      "type": "object",
+      "subject": "s6_tokyo.c12_basket_dried_sardines",
+      "caseIds": [
+        "s6_ep12"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_12/basket_dried_sardines.webp",
+      "status": "wired",
+      "screen": "Look round, its choice page (SceneExplore)",
+      "field": "SeasonContent.explores → ExplorePicture.picture",
+      "via": "generator",
+      "missions": [
+        "s6_ep12_m1"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s6_tokyo.asset.c12_basket_fresh_sardines",
+      "type": "object",
+      "subject": "s6_tokyo.c12_basket_fresh_sardines",
+      "caseIds": [
+        "s6_ep12"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_12/basket_fresh_sardines.webp",
+      "status": "wired",
+      "screen": "Look round, its choice page (SceneExplore)",
+      "field": "SeasonContent.explores → ExplorePicture.picture",
+      "via": "generator",
+      "missions": [
+        "s6_ep12_m1"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s6_tokyo.asset.c12_basket_dried_shrimp",
+      "type": "object",
+      "subject": "s6_tokyo.c12_basket_dried_shrimp",
+      "caseIds": [
+        "s6_ep12"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_12/basket_dried_shrimp.webp",
+      "status": "wired",
+      "screen": "Look round, its choice page (SceneExplore)",
+      "field": "SeasonContent.explores → ExplorePicture.picture",
+      "via": "generator",
+      "missions": [
+        "s6_ep12_m1"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s6_tokyo.asset.c12_stage_setup",
+      "type": "scene",
+      "subject": "s6_tokyo.c12_stage_setup",
+      "caseIds": [
+        "s6_ep12"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_12/stage_setup.webp",
+      "status": "wired",
+      "screen": "",
+      "field": "",
+      "via": "generator",
+      "missions": [
+        "s6_ep12_m2"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s6_tokyo.asset.c12_stage_now",
+      "type": "scene",
+      "subject": "s6_tokyo.c12_stage_now",
+      "caseIds": [
+        "s6_ep12"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/cases/case_12/stage_now.webp",
+      "status": "wired",
+      "screen": "",
+      "field": "",
+      "via": "generator",
+      "missions": [
+        "s6_ep12_m2"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    }
+  ]
+}
