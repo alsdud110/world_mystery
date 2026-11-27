@@ -7,6 +7,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 import '../../core/constants/app_constants.dart';
 import '../../core/utils/ad_service.dart';
 import '../../core/utils/audio_service.dart';
+import '../../core/utils/review_prompt.dart';
 import '../../data/content/difficulty_content.dart';
 import '../../data/mock/season_catalog.dart';
 import '../../data/models/case_talk.dart';
@@ -614,6 +615,16 @@ final adServiceProvider = Provider<AdService>((ref) {
   ref.onDispose(service.dispose);
   return service;
 });
+
+/// The store review asked for after a case is closed (iOS only, see
+/// [ReviewPrompt]).
+final reviewPromptProvider = Provider<ReviewPrompt>(
+  (ref) => ReviewPrompt(
+    prefs: ref.watch(sharedPreferencesProvider),
+    review: const InAppStoreReview(),
+    enabled: ReviewPrompt.platformAllows,
+  ),
+);
 
 /// Mission id whose pin should play its unlock animation on the map.
 /// Transient UI state — deliberately not persisted.

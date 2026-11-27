@@ -77,6 +77,11 @@ abstract final class AppConstants {
   /// Device setting (kept through NEW ADVENTURE).
   static const soundEnabledKey = 'lm.settings.sound';
 
+  /// The cases closed on this device since the store review was first
+  /// offered ([ReviewPrompt]). Outside [profilePrefix] on purpose: a review
+  /// is the device's, not one detective's, and NEW ADVENTURE keeps it.
+  static const reviewClosedCasesKey = 'lm.review.closedCases.v1';
+
   /// Whether the detective has been through How to Play (the first-play
   /// guide). Outside [profilePrefix] on purpose: NEW ADVENTURE clears the
   /// detective's saves, not that the player has learnt how to play.
