@@ -1,0 +1,94 @@
+[
+  {
+    "assetId": "s6_tokyo.asset.c10_find_cap",
+    "type": "object",
+    "use": "puzzle",
+    "subject": "s6_tokyo.c10_find_cap",
+    "caseIds": [
+      "s6_ep10"
+    ],
+    "description": "Case 10 M1's find: Mr. Kaneda's grey cap with a little flour on the brim, laid on the office coat stand.",
+    "prompt": "A plain grey wool cap with a short curved brim, seen from the front and a little to the side, a light dusting of white flour on the front of the brim, as if hanging from a hook. Alone on a plain flat pure white background with nothing else in the picture, the whole thing inside the frame with a clear white margin all round, so it can hang on a coat stand in a lamp-lit office. No logo, no badge, no letters or numbers anywhere.",
+    "stylePreset": "object",
+    "width": 1024,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_06_tokyo/cases/case_10/find_cap.webp",
+    "references": [],
+    "status": "planned",
+    "notes": [
+      "A search cut-out (finds[].picture): the app places it on the coat stand of locations/kaneda_office.webp.",
+      "Made on a plain white background (gpt-image-2 makes no transparency); the background is cut away after making, before the search is measured: the game lays it on the scene as a cut-out."
+    ]
+  },
+  {
+    "assetId": "s6_tokyo.asset.c10_find_receipt",
+    "type": "object",
+    "use": "puzzle",
+    "subject": "s6_tokyo.c10_find_receipt",
+    "caseIds": [
+      "s6_ep10"
+    ],
+    "description": "Case 10 M1's find: Mr. Kaneda's copy of Nabe-ya's receipt, folded once, as if half under a coffee cup.",
+    "prompt": "The same small white shop receipt as the reference, folded once and a little crumpled, a tiny blue drawing of a cooking pot at the top, faint empty lines, lying flat as if on a desk. Alone on a plain flat pure white background with nothing else in the picture, the whole thing inside the frame with a clear white margin all round, with a soft contact shadow. No readable letters or numbers anywhere.",
+    "stylePreset": "object",
+    "width": 1024,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_06_tokyo/cases/case_10/find_receipt.webp",
+    "references": [
+      "s6_tokyo.asset.ev_rain_cover_receipt"
+    ],
+    "status": "planned",
+    "notes": [
+      "A search cut-out: the app lays it on the desk under the coffee cup of locations/kaneda_office.webp. Drawn from Nabe-ya's receipt (the shop's copy) so both look alike.",
+      "Made on a plain white background (gpt-image-2 makes no transparency); the background is cut away after making, before the search is measured: the game lays it on the scene as a cut-out."
+    ]
+  },
+  {
+    "assetId": "s6_tokyo.asset.c10_find_plan",
+    "type": "object",
+    "use": "puzzle",
+    "subject": "s6_tokyo.c10_find_plan",
+    "caseIds": [
+      "s6_ep10"
+    ],
+    "description": "Case 10 M1's find: the Old Tokyo plan, a drawing of a noodle cup with a red temple gate and a small rickshaw, pinned to the board.",
+    "prompt": "One sheet of cream drawing paper held by a red pin at the top: a neat pencil and watercolour drawing of a paper noodle cup with a small red temple gate with a tiny rickshaw under it drawn on the cup, and below it a column of seven short blank lines with a round brown coffee ring stain over the last one. Seen straight on, as if pinned to a cork board. Alone on a plain flat pure white background with nothing else in the picture, the whole thing inside the frame with a clear white margin all round, with a soft shadow. No letters or numbers anywhere.",
+    "stylePreset": "object",
+    "width": 1024,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_06_tokyo/cases/case_10/find_plan.webp",
+    "references": [
+      "s6_tokyo.asset.c10_plan_board"
+    ],
+    "status": "planned",
+    "notes": [
+      "A search cut-out: the app pins it on the cork board, next to the window, of locations/kaneda_office.webp. Its cup and gate match the Old Tokyo plan on c10_plan_board.",
+      "Made on a plain white background (gpt-image-2 makes no transparency); the background is cut away after making, before the search is measured: the game lays it on the scene as a cut-out."
+    ]
+  },
+  {
+    "assetId": "s6_tokyo.asset.c10_plan_board",
+    "type": "scene",
+    "use": "puzzle",
+    "subject": "s6_tokyo.c10_plan_board",
+    "caseIds": [
+      "s6_ep10"
+    ],
+    "description": "Case 10 M2's lens scene: a close view of Mr. Kaneda's cork board with four plans and a small step card.",
+    "prompt": "A close, straight-on view of a large cork board on an office wall in Ginza, Tokyo, in warm evening lamp light, filling the whole picture. Four sheets of paper are pinned to it in two rows, well apart, with a clear strip of bare cork across the middle of the picture: top left, a wide sheet with a pencil drawing of a small wooden stage with two big cooking pots and a long table; top right, a sheet with a drawing of a paper noodle cup with a red chili pepper on the cup; bottom left, a sheet with a drawing of a paper noodle cup with a blue sea wave on the cup; bottom right, about a fifth of the width from the right edge, a sheet with a drawing of a paper noodle cup with a small red gate and a rickshaw on the cup, and just to its right a small blank white index card with a column of short blank lines and a round brown coffee ring stain on its lower part. Red and blue pins. No text, letters or numbers anywhere: every line on the papers is blank.",
+    "stylePreset": "tokyo_scene",
+    "width": 1536,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_06_tokyo/cases/case_10/plan_board.webp",
+    "references": [],
+    "status": "planned",
+    "notes": [
+      "UNMEASURED: areas to be measured on the made picture (the stage plan top left, SPICY SKY top right, SEA SALT bottom left, OLD TOKYO bottom right with its step card just right of it; the lens waits on the bare cork in the middle).",
+      "The plans' names and the steps are the app's words (each spot's line), never drawn."
+    ]
+  }
+]

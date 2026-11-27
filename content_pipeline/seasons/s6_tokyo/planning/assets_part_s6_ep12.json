@@ -1,0 +1,115 @@
+[
+  {
+    "assetId": "s6_tokyo.asset.c12_basket_dried_sardines",
+    "type": "object",
+    "use": "puzzle",
+    "subject": "s6_tokyo.c12_basket_dried_sardines",
+    "caseIds": [
+      "s6_ep12"
+    ],
+    "description": "Case 12 M1's right choice: a round bamboo basket full of small dried silver sardines.",
+    "prompt": "A shallow round bamboo basket seen from a little above, full of small whole dried sardines: hard, dry, silver-grey little fish lying every way, at a Tokyo fish stall in soft dawn light. Plain warm background. No ice. No text, letters, numbers or price tags anywhere.",
+    "stylePreset": "object",
+    "width": 1024,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_06_tokyo/cases/case_12/basket_dried_sardines.webp",
+    "references": [],
+    "status": "planned",
+    "notes": [
+      "A choice picture of M1's look round: drawn first; the two wrong baskets reference it so all three share size, view and light."
+    ]
+  },
+  {
+    "assetId": "s6_tokyo.asset.c12_basket_fresh_sardines",
+    "type": "object",
+    "use": "puzzle",
+    "subject": "s6_tokyo.c12_basket_fresh_sardines",
+    "caseIds": [
+      "s6_ep12"
+    ],
+    "description": "Case 12 M1's wrong choice: small fresh silver sardines lying on ice.",
+    "prompt": "The same view, size and light as the reference, with only this change: the basket is a shallow tray of crushed white ice with small fresh, shiny, wet silver sardines laid in neat rows on it (not dried). Plain warm background. No text, letters, numbers or price tags anywhere.",
+    "stylePreset": "object",
+    "width": 1024,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_06_tokyo/cases/case_12/basket_fresh_sardines.webp",
+    "references": [
+      "s6_tokyo.asset.c12_basket_dried_sardines"
+    ],
+    "status": "planned",
+    "notes": [
+      "Differs from the right picture only by what Mika's words name: on ice, not dried (still small silver fish)."
+    ]
+  },
+  {
+    "assetId": "s6_tokyo.asset.c12_basket_dried_shrimp",
+    "type": "object",
+    "use": "puzzle",
+    "subject": "s6_tokyo.c12_basket_dried_shrimp",
+    "caseIds": [
+      "s6_ep12"
+    ],
+    "description": "Case 12 M1's wrong choice: a bamboo basket of small dried pink shrimp.",
+    "prompt": "The same bamboo basket, view, size and light as the reference, with only this change: it is full of small dried pink-orange shrimp instead of fish. No ice. Plain warm background. No text, letters, numbers or price tags anywhere.",
+    "stylePreset": "object",
+    "width": 1024,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_06_tokyo/cases/case_12/basket_dried_shrimp.webp",
+    "references": [
+      "s6_tokyo.asset.c12_basket_dried_sardines"
+    ],
+    "status": "planned",
+    "notes": [
+      "Differs from the right picture only by what Mika's words name: dried, but shrimp, not silver fish."
+    ]
+  },
+  {
+    "assetId": "s6_tokyo.asset.c12_stage_setup",
+    "type": "scene",
+    "use": "puzzle",
+    "subject": "s6_tokyo.c12_stage_setup",
+    "caseIds": [
+      "s6_ep12"
+    ],
+    "description": "Case 12 M2's 'before': Grandma's set-up picture of Hoshi-ya's cooking stage at the Ramen Cup, ready for all seven steps.",
+    "prompt": "A small wooden cooking stage at a ramen festival in Ueno Park, Tokyo, seen straight on and filling the picture, early morning, cherry blossom at the edges: a blue cloth curtain with a white star hangs at the back; a long wooden table runs across the lower middle. On it, well apart from each other: at the left end, a big steel ladle hanging on a hook on a post (about a tenth of the width from the left edge); left of centre, a big steel stock pot on a gas burner with its round steel lid on; right of centre, on the table front, a neat stack of white ramen bowls; at the right end, about a sixth of the width from the right edge, a small round clay pot on a little low burner with a small blue flame. No people. No text, letters or numbers anywhere.",
+    "stylePreset": "tokyo_scene",
+    "width": 1536,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_06_tokyo/cases/case_12/stage_setup.webp",
+    "references": [
+      "s6_tokyo.asset.ramen_cup"
+    ],
+    "status": "planned",
+    "notes": [
+      "spot_difference 'before' (play.compare.before): drawn first. UNMEASURED: the four change areas are to be measured on the made pair."
+    ]
+  },
+  {
+    "assetId": "s6_tokyo.asset.c12_stage_now",
+    "type": "scene",
+    "use": "puzzle",
+    "subject": "s6_tokyo.c12_stage_now",
+    "caseIds": [
+      "s6_ep12"
+    ],
+    "description": "Case 12 M2's 'after': the same stage this morning, four things missing.",
+    "prompt": "The same picture exactly as the reference, with only these changes: the big ladle and its hook are gone from the post at the left (the post is bare); the big steel stock pot has no lid (open top, a little steam); the stack of white bowls is gone (bare table there); the small clay pot and its little low burner at the right end are gone (bare table there). Everything else, every colour, line and shadow, stays exactly the same. No people. No text, letters or numbers anywhere.",
+    "stylePreset": "tokyo_scene",
+    "width": 1536,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_06_tokyo/cases/case_12/stage_now.webp",
+    "references": [
+      "s6_tokyo.asset.c12_stage_setup"
+    ],
+    "status": "planned",
+    "notes": [
+      "spot_difference 'after' (play.compare.after): the same view and size as stage_setup; four changes only, each well apart and at least 120 px wide."
+    ]
+  }
+]

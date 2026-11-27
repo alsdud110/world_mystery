@@ -2587,6 +2587,120 @@ class TracesPlan {
   }
 }
 
+/// A change between a [ComparePlan]'s two pictures (`PictureSpot`, its
+/// lines in `CompareScene.foundLines` and `.checklist`): the option it
+/// answers, and where it is — the same on both pictures.
+class CompareChangePlan {
+  const CompareChangePlan({required this.optionId, required this.area, required this.found, required this.checklist, this.label});
+
+  final String optionId;
+  final SceneRect area;
+
+  /// Said when it is found.
+  final String found;
+
+  /// The note's line ticked when it is found.
+  final String checklist;
+
+  /// Where it is, for screen readers (`PictureSpot.label`); the
+  /// [checklist] line when not given.
+  final String? label;
+
+  factory CompareChangePlan.fromJson(Object? json, String path) {
+    final r = _Reader(json, path);
+    final out = CompareChangePlan(
+      optionId: r.str('optionId'),
+      area: r.rect('area'),
+      found: r.str('found'),
+      checklist: r.str('checklist'),
+      label: r.optStr('label'),
+    );
+    r.done();
+    return out;
+  }
+
+  Map<String, Object?> toJson() => {'optionId': optionId, 'area': area.toJson(), 'found': found, 'checklist': checklist, 'label': ?label};
+}
+
+/// Two pictures of one view compared (`CompareScene`, table `compares`,
+/// `spot_difference`): every change is tapped, on either picture, in any
+/// order. Its changes are the options, the answer all of them.
+class ComparePlan {
+  const ComparePlan({
+    required this.before,
+    required this.after,
+    required this.beforeLabel,
+    required this.afterLabel,
+    required this.task,
+    required this.missLine,
+    required this.changes,
+    this.opening,
+    this.noteLabel,
+  });
+
+  /// The view as it was (`CompareScene.real`) and as it is now
+  /// (`.painted`): one size, every thing where it is on both.
+  final PicturePlan before;
+  final PicturePlan after;
+
+  /// The two pictures' names on their tabs.
+  final String beforeLabel;
+  final String afterLabel;
+  final String task;
+  final String missLine;
+  final List<CompareChangePlan> changes;
+
+  /// The part the page opens on, in the pictures' pixels; whole when not given.
+  final SceneRect? opening;
+
+  /// The name of the letter read again from the page (`CompareScene.noteLabel`);
+  /// "The Note" when not given.
+  final String? noteLabel;
+
+  factory ComparePlan.fromJson(Object? json, String path) {
+    final r = _Reader(json, path);
+    final size = r.obj('pixels', _pixels);
+    PicturePlan picture(Object? j, String p) {
+      final f = _Reader(j, p);
+      final out = PicturePlan(
+        file: f.str('file', pattern: PlanIds.assetFile),
+        width: size.$1,
+        height: size.$2,
+        measuredOn: f.optStr('measuredOn', pattern: PicturePlan._hash),
+      );
+      f.done();
+      return out;
+    }
+
+    final out = ComparePlan(
+      before: r.obj('before', picture),
+      after: r.obj('after', picture),
+      beforeLabel: r.str('beforeLabel'),
+      afterLabel: r.str('afterLabel'),
+      task: r.str('task'),
+      missLine: r.str('missLine'),
+      changes: r.objs('changes', CompareChangePlan.fromJson, min: 1),
+      opening: r.optRect('opening'),
+      noteLabel: r.optStr('noteLabel'),
+    );
+    r.done();
+    return out;
+  }
+
+  Map<String, Object?> toJson() => {
+    'before': {'file': before.file, 'measuredOn': ?before.measuredOn},
+    'after': {'file': after.file, 'measuredOn': ?after.measuredOn},
+    'pixels': {'width': before.width, 'height': before.height},
+    'beforeLabel': beforeLabel,
+    'afterLabel': afterLabel,
+    'task': task,
+    'missLine': missLine,
+    'changes': [for (final c in changes) c.toJson()],
+    'opening': ?opening?.toJson(),
+    'noteLabel': ?noteLabel,
+  };
+}
+
 /// The kinds of `InspectKind`.
 const inspectKinds = ['exhibit', 'match', 'label', 'hidden'];
 
@@ -3081,6 +3195,7 @@ class MissionPlayPlan {
     this.traces,
     this.inspect,
     this.records,
+    this.compare,
     this.interview,
     this.talk,
     this.discovery,
@@ -3145,6 +3260,9 @@ class MissionPlayPlan {
   final TracesPlan? traces;
   final InspectPlan? inspect;
   final RecordsPlan? records;
+
+  /// Two pictures of one view compared (table `compares`, `spot_difference`).
+  final ComparePlan? compare;
   final InterviewPlan? interview;
 
   /// The story around the puzzle (STEP 3-13B), each optional: without it the
@@ -3166,6 +3284,7 @@ class MissionPlayPlan {
     'deductions': ?traces,
     'inspections': ?inspect,
     'records': ?records,
+    'compares': ?compare,
     'talks': ?interview,
   };
 
@@ -3201,6 +3320,7 @@ class MissionPlayPlan {
       traces: r.optObj('traces', TracesPlan.fromJson),
       inspect: r.optObj('inspect', InspectPlan.fromJson),
       records: r.optObj('records', RecordsPlan.fromJson),
+      compare: r.optObj('compare', ComparePlan.fromJson),
       interview: r.optObj('interview', InterviewPlan.fromJson),
       talk: r.optObj('talk', MissionTalkPlan.fromJson),
       discovery: r.optObj('discovery', DiscoveryPlan.fromJson),
@@ -3241,6 +3361,7 @@ class MissionPlayPlan {
     if (traces case final s?) json['traces'] = s.toJson();
     if (inspect case final s?) json['inspect'] = s.toJson();
     if (records case final s?) json['records'] = s.toJson();
+    if (compare case final s?) json['compare'] = s.toJson();
     if (interview case final s?) json['interview'] = s.toJson();
     if (talk case final t?) json['talk'] = t.toJson();
     if (discovery case final d?) json['discovery'] = d.toJson();

@@ -1,0 +1,116 @@
+[
+  {
+    "assetId": "s6_tokyo.asset.c02_alley_search",
+    "type": "scene",
+    "use": "puzzle",
+    "subject": "s6_tokyo.c02_alley_search",
+    "caseIds": [
+      "s6_ep02"
+    ],
+    "description": "M2's search: the back alley behind Hoshi-ya on Saturday morning after a night of rain (the finds are cut-outs laid by the app).",
+    "prompt": "A narrow alley behind small old shops in Asakusa, Tokyo, early on a grey Saturday morning after a night of rain, seen across the alley so its far wall fills the picture. On the far left edge (0 to 12 percent of the width), the alley opens to a brighter street. Left of centre (13 to 36 percent of the width, from a quarter of the height down to the ground), a small old wooden shed with a wide sloping tin roof that sticks far out, the ground under the roof clearly dry and pale, darker wet ground all round it. In the middle (39 to 52 percent of the width), two blue plastic rubbish bins, the front one with its lid open, the inside just visible. Right of centre (54 to 69 percent of the width), a black bicycle leaning on the wall. On the right (75 to 88 percent of the width, from a quarter of the height to the ground), the plain wooden back door of a ramen shop with a white star painted small on it, a low stone step in front of it (76 to 88 percent, 78 to 87 percent of the height); high on the far right (89 to 99 percent, 23 to 41 percent of the height), the shop's small back window. Wet stone ground with a few puddles along the bottom edge; one wide puddle in front of the bins (38 to 53 percent, 81 to 93 percent of the height). Leave the open ground next to the back door, the step and the inside of the open bin plain (the game lays things there). No footprints, no people, no text, letters or numbers anywhere.",
+    "stylePreset": "tokyo_scene",
+    "width": 1536,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_06_tokyo/cases/case_02/alley_search.webp",
+    "references": [
+      "s6_tokyo.asset.back_alley"
+    ],
+    "status": "planned",
+    "notes": [
+      "Drawn for M2's search; the same alley as the place picture back_alley.webp (referenced for its look), but by morning light with this layout. alley_traces.webp (M3) is drawn from it.",
+      "UNMEASURED: the find areas and empty spots in s6_ep02_m2's play.search are where this prompt puts things; measure them on the made picture."
+    ]
+  },
+  {
+    "assetId": "s6_tokyo.asset.c02_alley_traces",
+    "type": "scene",
+    "use": "puzzle",
+    "subject": "s6_tokyo.c02_alley_traces",
+    "caseIds": [
+      "s6_ep02"
+    ],
+    "description": "M3's traces: the same alley with the man's wet prints drawn in (from the street to the shed, many under its roof).",
+    "prompt": "The same picture exactly (the same alley, shed, bins, bicycle, back door, step, window, light and colours, the same positions), with only these additions: (1) a clear trail of very large dark wet shoe prints coming in from the street on the far left edge along the bottom of the picture (0 to 22 percent of the width, 84 to 98 percent of the height) and walking to the shed; (2) on the dry pale ground under the shed's wide roof, many large shoe prints standing close together, as if someone waited there a long time; (3) the wide puddle in front of the bins stays smooth with no prints in it. Nothing else changes. No people, no text, letters or numbers anywhere.",
+    "stylePreset": "tokyo_scene",
+    "width": 1536,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_06_tokyo/cases/case_02/alley_traces.webp",
+    "references": [
+      "s6_tokyo.asset.c02_alley_search"
+    ],
+    "status": "planned",
+    "notes": [
+      "An edit of alley_search.webp so the M3 traces are in the picture. UNMEASURED: s6_ep02_m3's trace, place and other areas are where the prompts put things; measure them on the made picture."
+    ]
+  },
+  {
+    "assetId": "s6_tokyo.asset.c02_find_tape_roll",
+    "type": "object",
+    "use": "puzzle",
+    "subject": "s6_ep02_e2",
+    "caseIds": [
+      "s6_ep02"
+    ],
+    "description": "M2's find and e2: an empty grey cloth-tape roll with a small price sticker showing a blue pot (Nabe-ya's drawing).",
+    "prompt": "An empty cardboard core of a roll of grey cloth tape, with only a thin last turn of grey tape left on it, lying a little wet; on its side, a small white rectangular price sticker with a simple blue drawing of a round cooking pot with TWO small round handles, one on each side, and a lid with a small knob. The pot drawing is clear and large on the sticker. Alone on a plain flat pure white background with nothing else in the picture, the whole thing inside the frame with a clear white margin all round, to sit inside a blue rubbish bin. No letters or numbers.",
+    "stylePreset": "object",
+    "width": 1024,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_06_tokyo/cases/case_02/find_tape_roll.webp",
+    "references": [],
+    "status": "planned",
+    "notes": [
+      "The sticker's pot (two round handles and a lid) is the drawing Case 03 M1 matches on Nabe-ya's curtain (c03_shop_pot): keep the two the same drawing.",
+      "Trim to the object after making; the plan's pixels follow the trimmed file.",
+      "Made on a plain white background (gpt-image-2 makes no transparency); the background is cut away after making, before the search is measured: the game lays it on the scene as a cut-out."
+    ]
+  },
+  {
+    "assetId": "s6_tokyo.asset.c02_find_prints",
+    "type": "object",
+    "use": "puzzle",
+    "subject": "s6_tokyo.c02_find_prints",
+    "caseIds": [
+      "s6_ep02"
+    ],
+    "description": "M2's find: a short trail of big wet shoe prints walking left.",
+    "prompt": "A short trail of four very large dark wet shoe prints on the ground, seen from above at a low angle, each print clearly pointing to the left, the trail walking from right to left. Wet, dark, a little muddy. Alone on a plain flat pure white background with nothing else in the picture, the whole thing inside the frame with a clear white margin all round,, to lie on wet stone ground. No letters or numbers.",
+    "stylePreset": "object",
+    "width": 1024,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_06_tokyo/cases/case_02/find_prints.webp",
+    "references": [],
+    "status": "planned",
+    "notes": [
+      "Laid flat by the app (squash). Trim after making; the plan's pixels follow the trimmed file.",
+      "Made on a plain white background (gpt-image-2 makes no transparency); the background is cut away after making, before the search is measured: the game lays it on the scene as a cut-out."
+    ]
+  },
+  {
+    "assetId": "s6_tokyo.asset.c02_find_flour",
+    "type": "object",
+    "use": "puzzle",
+    "subject": "s6_tokyo.c02_find_flour",
+    "caseIds": [
+      "s6_ep02"
+    ],
+    "description": "M2's find: white flour spilled on a stone step, with the edge of a big floury shoe print.",
+    "prompt": "A small patch of spilled white flour, seen from above at a low angle, with the clear front half of one very large shoe print pressed in it. Alone on a plain flat pure white background with nothing else in the picture, the whole thing inside the frame with a clear white margin all round,, to lie on a grey stone step. No letters or numbers.",
+    "stylePreset": "object",
+    "width": 1024,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_06_tokyo/cases/case_02/find_flour.webp",
+    "references": [],
+    "status": "planned",
+    "notes": [
+      "Laid flat by the app (squash). Trim after making; the plan's pixels follow the trimmed file.",
+      "Made on a plain white background (gpt-image-2 makes no transparency); the background is cut away after making, before the search is measured: the game lays it on the scene as a cut-out."
+    ]
+  }
+]

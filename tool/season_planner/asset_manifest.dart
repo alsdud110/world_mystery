@@ -311,7 +311,10 @@ abstract final class AssetManifest {
           }
         case 'character':
           final pose = a['pose'];
-          if (subject != null && !charIds.contains(subject)) error('asset_character_unknown', '$at.subject', '$subject is not a character of season.plan.json');
+          // A season character, or a person of one case only (a witness: `<seasonId>.<name>`).
+          if (subject != null && !charIds.contains(subject) && !subject.startsWith('${season.seasonId}.')) {
+            error('asset_character_unknown', '$at.subject', '$subject is not a character of season.plan.json nor a ${season.seasonId}. person of one case');
+          }
           if (pose is! String || pose.isEmpty) {
             error('asset_field_missing', '$at.pose', 'base, or the pose it shows');
           } else if (subject != null && id != null) {

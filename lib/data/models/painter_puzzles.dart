@@ -29,6 +29,9 @@ class CompareScene {
     required this.foundLines,
     required this.checklist,
     this.opening = const Rect.fromLTRB(0, 0, 1, 1),
+    this.noteLabel = "Painter's Note",
+    this.realSemantics = 'The street as it really is',
+    this.paintedSemantics = 'The painting of the street',
   });
 
   /// The place as it is, and as it was painted.
@@ -56,6 +59,13 @@ class CompareScene {
 
   /// The part the page opens on (fractions).
   final Rect opening;
+
+  /// The name of the note read again from the page (the mission's letter).
+  final String noteLabel;
+
+  /// What each picture is, for screen readers.
+  final String realSemantics;
+  final String paintedSemantics;
 
   /// The change at [point] (fractions), within [slop] (fractions of the
   /// shorter side) for a fingertip; null for none.

@@ -1,0 +1,788 @@
+{
+  "schemaVersion": 1,
+  "caseId": "s6_ep07",
+  "seasonId": "s6_tokyo",
+  "number": 7,
+  "actId": "act2",
+  "title": "A Call from Shibuya",
+  "synopsis": [
+    "A quiet voice phoned Hoshi-ya from Shibuya.",
+    "\"The seventh step is safe. Trust me.\""
+  ],
+  "goal": "Find out who phoned Hoshi-ya from Shibuya.",
+  "characters": [
+    "hana_sato",
+    "chiyo_hoshi",
+    "taiga_hoshi"
+  ],
+  "locations": [
+    "shibuya"
+  ],
+  "missions": [
+    {
+      "missionId": "s6_ep07_m1",
+      "slot": "m1",
+      "placeId": "s6_tokyo.shibuya_crossing",
+      "puzzle": {
+        "paletteId": "witness_compare",
+        "surface": "mission",
+        "engineTable": "dialogues",
+        "missionType": "multipleChoice",
+        "answerSpec": {
+          "answer": "young_man",
+          "options": [
+            {
+              "id": "young_man",
+              "label": "A young man"
+            },
+            {
+              "id": "red_coat",
+              "label": "A woman in a red coat",
+              "feedback": "Yui came at 6 PM. Who was here at 5:15?"
+            },
+            {
+              "id": "grey_cap",
+              "label": "A tall man in a grey cap",
+              "feedback": "Nobody here saw a grey cap. Ask again."
+            }
+          ]
+        },
+        "assetNeeds": [
+          "s6_tokyo.asset.shibuya_crossing",
+          "s6_tokyo.asset.c07_mori_flower",
+          "s6_tokyo.asset.c07_endo_taxi",
+          "s6_tokyo.asset.c07_yui_student"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "Played as a talk (DialogueScene) by the green phone: Mrs. Mori (flower seller, there all day) and Mr. Endo (taxi driver, waiting every evening) both saw a young man use the phone at 5:15 PM; Yui (a student) came at 6 PM and saw another caller, a woman in a red coat.",
+          "Then: Mrs. Mori saw that his hands were white, like snow (mori.look): Mission 2 finds the flour.",
+          "The background is the place's own picture (locations/shibuya_crossing.webp); the three witnesses are made-up people with their own portraits (use: puzzle).",
+          "Hoshi-ya's phone shows the caller's number, so the message is known to come from this phone; the voice was too quiet for Grandma to know it (the crossing is loud)."
+        ]
+      },
+      "clueInputs": [],
+      "clueOutputs": {
+        "clue": "s6_ep07_c1",
+        "evidence": "s6_ep07_e1"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "comprehension",
+        "objective": "세 사람에게 같은 질문(Who used the green phone at 5:15 PM?)을 하고, 같은 사람을 말한 두 진술을 찾는다.",
+        "skill": "sentenceMeaning",
+        "expressions": [
+          "Who used the green phone?",
+          "at 5:15 PM"
+        ]
+      },
+      "play": {
+        "title": "The Green Phone",
+        "location": "SHIBUYA CROSSING",
+        "story": [
+          "The green phone is next to the dog statue.",
+          "Hana plays Grandma's message on her phone.",
+          "\"Someone called the shop from here,\" Hana says."
+        ],
+        "letterIntro": "The message at Hoshi-ya, Wednesday, 5:15 PM:",
+        "letter": "\"The seventh step is safe.\nTrust me.\nHoshi-ya will cook on Sunday.\"\nGrandma: \"The voice was very quiet. The street was loud.\nI do not know the voice.\"\nHoshi-ya's phone shows the number. It is this green phone.",
+        "question": "Who used the green phone at 5:15 PM?",
+        "hints": [
+          "Ask each person who used the phone.",
+          "Who was here at 5:15? Who came later?"
+        ],
+        "successMessage": "A young man phoned Hoshi-ya at 5:15!",
+        "transition": [
+          "The caller was a young man.",
+          "The flower seller saw white on his hands.",
+          "Hana looks at the phone. \"White powder!\""
+        ],
+        "mapX": 0.3,
+        "mapY": 0.62,
+        "clue": {
+          "title": "THE SEVENTH STEP IS SAFE",
+          "value": "GREEN PHONE · 5:15 PM · A YOUNG MAN",
+          "note": "A young man phoned from here. \"The seventh step is safe.\"",
+          "symbol": "letter"
+        },
+        "evidence": {
+          "name": "The Phone Message",
+          "icon": "letter",
+          "description": "Wednesday, 5:15 PM. A call to Hoshi-ya. It came from the green phone in Shibuya. The voice was very quiet.",
+          "inscription": "The seventh step is safe. Trust me. Hoshi-ya will cook on Sunday."
+        },
+        "dialogue": {
+          "place": "SHIBUYA CROSSING",
+          "background": "assets/seasons/season_06_tokyo/locations/shibuya_crossing.webp",
+          "goal": "Find out who used the green phone.",
+          "how": "Ask each person. Note their words.",
+          "guide": "Talk to a person by the phone.",
+          "questions": [
+            {
+              "id": "who",
+              "text": "Who used the green phone at 5:15 PM?"
+            },
+            {
+              "id": "voice",
+              "text": "How did the caller speak?"
+            },
+            {
+              "id": "look",
+              "text": "What did you see on the caller?"
+            }
+          ],
+          "witnesses": [
+            {
+              "id": "mori",
+              "name": "Mrs. Mori",
+              "title": "THE FLOWER SELLER",
+              "portrait": "assets/seasons/season_06_tokyo/characters/mori_flower.webp",
+              "description": "a woman with a flower cart by the dog statue",
+              "greeting": "I sell flowers here all day.",
+              "answers": {
+                "who": {
+                  "line": "At 5:15, a young man used it.",
+                  "thing": "a young man"
+                },
+                "voice": {
+                  "line": "Very quietly. His hand was over the phone.",
+                  "thing": "very quietly"
+                },
+                "look": {
+                  "line": "His hands were white, like snow.",
+                  "thing": "white hands"
+                }
+              }
+            },
+            {
+              "id": "endo",
+              "name": "Mr. Endo",
+              "title": "THE TAXI DRIVER",
+              "portrait": "assets/seasons/season_06_tokyo/characters/endo_taxi.webp",
+              "description": "a driver in white gloves by his taxi",
+              "greeting": "My taxi waits here every evening.",
+              "answers": {
+                "who": {
+                  "line": "A young man. He ran to the phone at 5:15.",
+                  "thing": "a young man"
+                },
+                "voice": {
+                  "line": "I could not hear. The street is loud.",
+                  "thing": "not heard"
+                },
+                "look": {
+                  "line": "He held a small notebook.",
+                  "thing": "a small notebook"
+                }
+              }
+            },
+            {
+              "id": "yui",
+              "name": "Yui",
+              "title": "A STUDENT",
+              "portrait": "assets/seasons/season_06_tokyo/characters/yui_student.webp",
+              "description": "a girl with a school bag, waiting for friends",
+              "greeting": "Hi! I am waiting for my friends.",
+              "answers": {
+                "who": {
+                  "line": "I came at 6 PM. A woman in a red coat used it.",
+                  "thing": "a woman in a red coat"
+                },
+                "voice": {
+                  "line": "She laughed a lot.",
+                  "thing": "laughing"
+                },
+                "look": {
+                  "line": "A red coat and a big hat.",
+                  "thing": "a red coat"
+                }
+              }
+            }
+          ],
+          "deduction": {
+            "topic": "who",
+            "pair": [
+              "mori.who",
+              "endo.who"
+            ],
+            "then": [
+              "mori.look"
+            ],
+            "askLine": "Ask a question.",
+            "anotherLine": "Ask another person.",
+            "readyLine": "Look at two answers.",
+            "compareGoal": "Find two that say the same.",
+            "compareHow": "Tap two answers. Are they the same?",
+            "matchLine": "Both saw a young man at 5:15.",
+            "offTopicLine": "These are not about who called.",
+            "checkLine": "Who does each one say?",
+            "differentLine": "These two say different people.",
+            "retryLine": "Try another pair.",
+            "thenGoal": "What did the young man look like?",
+            "thenHow": "Ask the flower seller what she saw.",
+            "doneLine": "White hands? Something white was on them.",
+            "notesLine": "Your notes are ready."
+          }
+        },
+        "discovery": {
+          "type": "clueFound",
+          "title": "A YOUNG MAN AT 5:15",
+          "detail": "Two people saw him. His hands were white. Why?"
+        }
+      }
+    },
+    {
+      "missionId": "s6_ep07_m2",
+      "slot": "m2",
+      "placeId": "s6_tokyo.shibuya_crossing",
+      "puzzle": {
+        "paletteId": "trace_deduction",
+        "surface": "mission",
+        "engineTable": "deductions",
+        "missionType": "multipleChoice",
+        "answerSpec": {
+          "answer": "steps",
+          "options": [
+            {
+              "id": "steps",
+              "label": "The station steps"
+            },
+            {
+              "id": "taxi",
+              "label": "The taxi stand",
+              "feedback": "No flour by the taxis. Look at the rail."
+            },
+            {
+              "id": "cart",
+              "label": "The flower cart",
+              "feedback": "The cart has no flour. Where is the handprint?"
+            }
+          ]
+        },
+        "assetNeeds": [
+          "s6_tokyo.asset.c07_phone_corner"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "Traces read (DeductionScene): flour on the phone, floury shoe marks on the phone box floor, a white handprint at the top of the station steps' rail. The marks go from the phone to the steps, where trains leave for Asakusa (Hana's line in the letter).",
+          "The traces and places were read off the made phone_corner.webp on its 50-pixel grid sheet (2026-11-27): the powder on the green phone, the white marks on the phone box floor, the white handprint on the wall at the top of the station steps. No two areas overlap.",
+          "The flour is a cook's (Hana says cooks use flour for noodles): it leads to Mission 3's apron. The marks are small and light; nothing here says size 28."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s6_ep07_c1",
+          "use": "textMention",
+          "note": "A young man phoned at 5:15; his hands were white."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s6_ep07_c2",
+        "evidence": "s6_ep07_e2"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "application",
+        "objective": "흔적 문장(White powder on the phone, Floury shoe marks on the floor, A white handprint on the rail)을 읽고 그림에서 흔적을 찾은 뒤 흔적이 가리키는 곳을 고른다.",
+        "skill": "grammarInContext",
+        "expressions": [
+          "on the floor of the phone box",
+          "on the rail of the station steps"
+        ]
+      },
+      "play": {
+        "title": "White Powder",
+        "location": "THE GREEN PHONE",
+        "story": [
+          "Hana shines her phone light on the green phone.",
+          "White powder is on it. It is flour.",
+          "Flour is a white powder. Cooks make noodles with it."
+        ],
+        "letterIntro": "Hana writes what you see:",
+        "letter": "White powder on the phone. It is flour.\nFloury shoe marks on the floor of the phone box.\nA white handprint on the rail of the station steps.\nHana: \"Cooks use flour for noodles.\"\n\"The station steps go to the trains to Asakusa.\"",
+        "question": "Where did the young man go after the call?",
+        "hints": [
+          "Tap the phone, the floor and the rail.",
+          "Follow the white marks. Where do they end?"
+        ],
+        "successMessage": "He went down the steps to the trains!",
+        "transition": [
+          "The flour goes to the trains to Asakusa.",
+          "\"A cook from Asakusa?\" Hana asks.",
+          "The taxi driver waves. \"I saw more!\""
+        ],
+        "mapX": 0.3,
+        "mapY": 0.62,
+        "clue": {
+          "title": "FLOUR BY THE PHONE",
+          "value": "FLOUR · STATION STEPS · TRAINS TO ASAKUSA",
+          "note": "The caller had flour on his hands. He took a train to Asakusa.",
+          "symbol": "footprint"
+        },
+        "evidence": {
+          "name": "The Floury Handprint",
+          "icon": "footprint",
+          "description": "Flour on the phone, the floor and the station rail. The caller works with flour."
+        },
+        "traces": {
+          "picture": {
+            "file": "assets/seasons/season_06_tokyo/cases/case_07/phone_corner.webp",
+            "pixels": {
+              "width": 1536,
+              "height": 1024
+            },
+            "measuredOn": "sha256:6578f4996b2b28936be0f1e357575a2d820eea7136463f263efd4249c71213bd"
+          },
+          "place": "By the green phone, Shibuya",
+          "task": "Look for three white marks.",
+          "chooseTask": "Where did he go? Tap the place.",
+          "missLine": "Nothing here. Look for white marks.",
+          "notPlaceLine": "Where could he go? Tap a place.",
+          "guideAt": [
+            540,
+            985
+          ],
+          "clues": [
+            {
+              "id": "phone",
+              "label": "Powder on the phone",
+              "areas": [
+                [
+                  75,
+                  340,
+                  250,
+                  600
+                ]
+              ],
+              "mark": [
+                120,
+                440
+              ],
+              "line": "White powder on the phone. It is flour."
+            },
+            {
+              "id": "floor",
+              "label": "Shoe marks on the floor",
+              "areas": [
+                [
+                  180,
+                  760,
+                  300,
+                  840
+                ]
+              ],
+              "mark": [
+                240,
+                800
+              ],
+              "line": "Floury shoe marks on the floor of the phone box."
+            },
+            {
+              "id": "rail",
+              "label": "A handprint on the rail",
+              "areas": [
+                [
+                  1015,
+                  540,
+                  1105,
+                  650
+                ]
+              ],
+              "mark": [
+                1062,
+                590
+              ],
+              "line": "A white handprint on the rail of the station steps."
+            }
+          ],
+          "places": [
+            {
+              "optionId": "steps",
+              "areas": [
+                [
+                  1110,
+                  560,
+                  1536,
+                  900
+                ]
+              ],
+              "mark": [
+                1330,
+                740
+              ]
+            },
+            {
+              "optionId": "taxi",
+              "areas": [
+                [
+                  555,
+                  320,
+                  890,
+                  500
+                ]
+              ],
+              "mark": [
+                720,
+                410
+              ]
+            },
+            {
+              "optionId": "cart",
+              "areas": [
+                [
+                  615,
+                  520,
+                  1010,
+                  970
+                ]
+              ],
+              "mark": [
+                800,
+                760
+              ]
+            }
+          ],
+          "others": [
+            {
+              "label": "The dog statue",
+              "areas": [
+                [
+                  350,
+                  350,
+                  540,
+                  720
+                ]
+              ],
+              "line": "The dog statue. No flour on him."
+            },
+            {
+              "label": "The crossing",
+              "areas": [
+                [
+                  900,
+                  300,
+                  1536,
+                  530
+                ]
+              ],
+              "line": "Many people cross. No marks here."
+            }
+          ],
+          "inside": [
+            10,
+            30,
+            1526,
+            1014
+          ],
+          "opening": [
+            10,
+            30,
+            1526,
+            1014
+          ],
+          "rereadLetter": true
+        },
+        "discovery": {
+          "type": "deduction",
+          "title": "A COOK FROM ASAKUSA?",
+          "detail": "Flour, and a train to Asakusa. Who was he?"
+        }
+      }
+    },
+    {
+      "missionId": "s6_ep07_m3",
+      "slot": "m3",
+      "placeId": "s6_tokyo.shibuya_crossing",
+      "puzzle": {
+        "paletteId": "picture_choice",
+        "surface": "mission",
+        "engineTable": null,
+        "missionType": "imageChoice",
+        "answerSpec": {
+          "answer": "star_headband",
+          "options": [
+            {
+              "id": "moon_headband",
+              "label": "The apron with a moon badge and a white headband",
+              "feedback": "That badge is a moon. The driver saw a star.",
+              "altText": "A blue apron, a moon badge, a white headband.",
+              "picture": "assets/seasons/season_06_tokyo/cases/case_07/apron_moon_headband.webp"
+            },
+            {
+              "id": "star_headband",
+              "label": "The apron with a star badge and a white headband",
+              "altText": "A blue apron, a star badge, a white headband.",
+              "picture": "assets/seasons/season_06_tokyo/cases/case_07/apron_star_headband.webp"
+            },
+            {
+              "id": "star_cap",
+              "label": "The apron with a star badge and a white cap",
+              "feedback": "A star, yes. But he wore a headband, not a cap.",
+              "altText": "A blue apron, a star badge, a tall white cap.",
+              "picture": "assets/seasons/season_06_tokyo/cases/case_07/apron_star_cap.webp"
+            }
+          ]
+        },
+        "assetNeeds": [
+          "s6_tokyo.asset.c07_apron_star_headband",
+          "s6_tokyo.asset.c07_apron_moon_headband",
+          "s6_tokyo.asset.c07_apron_star_cap"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "Three aprons from the Ramen Cup's page of shops (Hana's phone), names hidden (hideOptionNames). Each wrong one differs from the right one in one thing Mr. Endo names: the badge (a moon, not a star) or what is on the head (a tall cap, not a headband). Never colour alone: the three aprons are the same dark blue.",
+          "The two wrong pictures reference the right one and change only that one thing, so nothing else tells them apart.",
+          "Mr. Ono's tip (Case 06) is recalled first: ask the boy. The apron shows which shop the boy is from."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s6_ep06_e4",
+          "use": "recall",
+          "note": "Mr. Ono's tip: ask the boy; Taiga knows the seventh step."
+        },
+        {
+          "ref": "s6_ep07_c2",
+          "use": "textMention",
+          "note": "Flour on his hands: a cook."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s6_ep07_c3",
+        "evidence": "s6_ep07_e3"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "application",
+        "objective": "택시 기사의 말(a white headband, a dark blue apron, a white star badge)을 읽고 세 앞치마 그림 중 모든 조건이 맞는 것을 고른다.",
+        "skill": "vocabulary",
+        "expressions": [
+          "He wore a white headband.",
+          "The badge was a star."
+        ]
+      },
+      "play": {
+        "title": "The Star Badge",
+        "location": "THE TAXI STAND",
+        "story": [
+          "The taxi driver saw the young man up close.",
+          "An apron keeps a cook's clothes clean.",
+          "Hana opens the Ramen Cup page. Each shop has its own apron."
+        ],
+        "letterIntro": "The taxi driver says:",
+        "letter": "\"He was young and thin.\nHe wore a white headband.\nHis apron was dark blue.\nIt had a white badge. The badge was a star.\nHe ran past my taxi to the steps.\"",
+        "question": "Which apron did the young man wear?",
+        "hints": [
+          "Read what the driver saw: head, apron, badge.",
+          "Check the badge's shape. Check what is on the head."
+        ],
+        "successMessage": "A white headband and a star badge: Hoshi-ya's apron!",
+        "transition": [
+          "The star is Hoshi-ya's sign.",
+          "It is on the shop's blue curtain too.",
+          "Hana phones Grandma Chiyo. \"Who wears this apron?\""
+        ],
+        "mapX": 0.3,
+        "mapY": 0.62,
+        "clue": {
+          "title": "WHITE HEADBAND, STAR BADGE",
+          "value": "HOSHI-YA'S APRON",
+          "note": "The caller wore Hoshi-ya's apron. It has a white star badge.",
+          "symbol": "cloth"
+        },
+        "evidence": {
+          "name": "The Taxi Driver's Words",
+          "icon": "cloth",
+          "description": "The taxi driver saw the caller. He wore a white headband. His dark blue apron had a white star badge.",
+          "inscription": "The badge was a star."
+        },
+        "recall": {
+          "title": "Mr. Ono's Tip",
+          "prompt": "Who did Mr. Ono say to ask?",
+          "miss": "Find Mr. Ono's words from Shinjuku."
+        },
+        "hideOptionNames": true,
+        "discovery": {
+          "type": "clueFound",
+          "title": "HOSHI-YA'S STAR",
+          "detail": "The caller wore Hoshi-ya's apron. Who wears it?"
+        }
+      }
+    }
+  ],
+  "final": {
+    "missionId": "s6_ep07_final",
+    "slot": "final",
+    "placeId": "s6_tokyo.shibuya_crossing",
+    "puzzle": {
+      "paletteId": "word_entry",
+      "surface": "finalMission",
+      "engineTable": null,
+      "missionType": "wordInput",
+      "answerSpec": {
+        "answer": "TAIGA",
+        "acceptedAnswers": [
+          "TAIGA",
+          "TAIGA HOSHI",
+          "taiga",
+          "Taiga"
+        ]
+      },
+      "assetNeeds": [],
+      "status": "ready",
+      "notes": [
+        "Grandma's words on the phone: Hoshi-ya's apron and headband are Taiga's; she wears her blue jacket and is no young man. With the three missions (a young man at 5:15, flour and a train to Asakusa, Hoshi-ya's apron) and Mr. Ono's tip, only Taiga fits.",
+        "That Taiga took the seventh step is not said here: Case 08 tells it."
+      ]
+    },
+    "clueInputs": [
+      {
+        "ref": "s6_ep07_c1",
+        "use": "answerDerivation",
+        "note": "A young man phoned at 5:15."
+      },
+      {
+        "ref": "s6_ep07_c2",
+        "use": "answerDerivation",
+        "note": "Flour: a cook; a train to Asakusa."
+      },
+      {
+        "ref": "s6_ep07_c3",
+        "use": "answerDerivation",
+        "note": "Hoshi-ya's apron with the star badge and a white headband."
+      },
+      {
+        "ref": "s6_ep06_e4",
+        "use": "textMention",
+        "note": "Ask the boy. Taiga knows the seventh step."
+      }
+    ],
+    "clueOutputs": {
+      "evidence": "s6_ep07_e4"
+    },
+    "learning": {
+      "dependency": "essential",
+      "level": "application",
+      "objective": "할머니의 말(Taiga wears the apron and the white headband)과 세 미션의 단서를 이어 전화한 사람의 이름을 쓴다.",
+      "skill": "sentenceMeaning",
+      "expressions": [
+        "Taiga wears the apron.",
+        "I am not a young man!"
+      ]
+    },
+    "play": {
+      "title": "The Caller",
+      "location": "SHIBUYA CROSSING",
+      "story": [
+        "A young man called at 5:15.",
+        "He had flour on his hands.",
+        "He wore Hoshi-ya's apron with the star."
+      ],
+      "letterIntro": "Grandma Chiyo says on the phone:",
+      "letter": "\"Hoshi-ya has two cooks: me and Taiga.\nI wear my blue jacket. It has a star too.\nBut I am an old woman, not a young man!\nTaiga wears the apron and the white headband.\nAt 4 PM he went out. He did not say where.\"\nMika brings fish. She wears a black apron.\nMr. Ono said: \"Ask the boy. Taiga knows the seventh step.\"",
+      "question": "Who phoned Hoshi-ya from the green phone? Type the name.",
+      "prompt": "THE CALLER: _____",
+      "hints": [
+        "Read Grandma's words about the apron.",
+        "A young man in Hoshi-ya's apron. Who is he?"
+      ],
+      "successMessage": "The caller was Taiga!",
+      "transition": [
+        "Hana phones Taiga. He does not answer.",
+        "\"Why did he hide?\" Grandma asks.",
+        "Hana says, \"Taiga goes to Meiji Shrine early every Thursday.\"",
+        "\"We will meet him there at 7 AM.\""
+      ],
+      "feedback": {
+        "CHIYO": "Grandma was at the shop. She took the message.",
+        "GRANDMA": "Grandma was at the shop. She is not a young man.",
+        "MIKA": "Mika wears a black apron. The caller was a young man.",
+        "ONO": "Mr. Ono was in Shinjuku. He wears a white jacket.",
+        "HANA": "Hana was with you at 5:15."
+      },
+      "mapX": 0.3,
+      "mapY": 0.62,
+      "evidence": {
+        "name": "The Star Apron",
+        "icon": "cloth",
+        "description": "Hoshi-ya's dark blue apron has a white star badge. Taiga wears it with a white headband.",
+        "inscription": "Taiga wears the apron and the white headband."
+      },
+      "ending": [
+        {
+          "by": "speaker",
+          "text": "Taiga? My Taiga phoned the shop?",
+          "speaker": "chiyo_hoshi",
+          "portrait": "assets/seasons/season_06_tokyo/characters/chiyo_base.webp"
+        },
+        {
+          "by": "detective",
+          "text": "The flour, the train, and the star badge.",
+          "evidence": "s6_ep07_e3"
+        },
+        {
+          "by": "speaker",
+          "text": "But why phone from Shibuya, so far away?",
+          "speaker": "hana_sato",
+          "portrait": "assets/seasons/season_06_tokyo/characters/hana_base.webp"
+        }
+      ]
+    }
+  },
+  "hook": "A quiet call says the seventh step is safe.",
+  "learningGoal": {
+    "title": "Asking witnesses and reading a description",
+    "titleKo": "목격자에게 묻고 생김새 묘사 읽기"
+  },
+  "play": {
+    "objectives": [
+      "Ask who used the green phone.",
+      "Follow the white marks.",
+      "Find the apron the caller wore.",
+      "Name the caller."
+    ],
+    "intro": [
+      "Wednesday, 8 PM. Shibuya Crossing is bright and loud.",
+      "In Shinjuku, Mr. Ono said, \"Ask the boy.\"",
+      "Then Grandma Chiyo phoned Hana.",
+      "A strange message came to Hoshi-ya at 5:15 PM.",
+      "It came from a phone in Shibuya.",
+      "Now Hana stands by the green phone. She plays the message."
+    ],
+    "caseSummary": "On Wednesday, a young man phoned Hoshi-ya at 5:15 PM. He used the green phone in Shibuya. He said, \"The seventh step is safe.\" He had flour on his hands. He took a train to Asakusa. He wore Hoshi-ya's apron with the star badge. The caller was Taiga. Tomorrow at 7 AM, we go to Meiji Shrine.",
+    "place": "SHIBUYA CROSSING, TOKYO",
+    "keyWords": [
+      "phone",
+      "flour",
+      "apron",
+      "badge",
+      "headband"
+    ],
+    "glossary": {
+      "flour": "밀가루",
+      "apron": "앞치마",
+      "badge": "배지",
+      "headband": "머리띠",
+      "statue": "동상",
+      "crossing": "횡단보도",
+      "message": "메시지",
+      "caller": "전화 건 사람",
+      "powder": "가루",
+      "handprint": "손자국",
+      "rail": "난간",
+      "taxi": "택시",
+      "quiet": "조용한",
+      "quietly": "조용히",
+      "curtain": "가게 앞 천 가림막",
+      "shrine": "신사",
+      "seventh": "일곱 번째",
+      "trust": "믿다"
+    }
+  },
+  "notes": [
+    "Case 07 of Season 6, written to planning/CASE_CONTRACT.md: gives c1 THE SEVENTH STEP IS SAFE, c2 FLOUR BY THE PHONE, c3 WHITE HEADBAND, STAR BADGE and e1 The Phone Message; takes s6_ep06_e4 (Mr. Ono's tip) in Mission 3. Kinds as the contract's grid: witness_compare, trace_deduction, picture_choice, word_entry.",
+    "Opens where Case 06 ends (Wednesday ~7 PM, Ono cleared, Grandma's phone call about the 5:15 PM message) at Wednesday 8 PM by the green phone; ends on the 07→08 handoff (Wednesday ~9 PM: the caller is Taiga; he goes to Meiji Shrine early every Thursday).",
+    "Taiga is not seen in this case: he is described by witnesses and named in the final. Why he phoned, and that he took the seventh step, is Case 08's.",
+    "Mrs. Mori, Mr. Endo and Yui are made up and have their own portraits; every picture is planned in planning/assets_part_s6_ep07.json."
+  ]
+}

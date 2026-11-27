@@ -78,12 +78,14 @@ abstract final class PlayCheck {
     'lens_inspect_word': 'inspections',
     'record_mismatch': 'records',
     'evidence_talk': 'talks',
+    // Tokyo: two pictures of one view compared (the game's since Paris Case 02).
+    'spot_difference': 'compares',
   };
 
   /// The generatable puzzles that need pictures beyond the place's.
   static const pictured = {
     'picture_choice', 'scene_explore_choose', 'dark_room_search', 'witness_compare', //
-    'trace_deduction', 'lens_inspect_word', 'record_mismatch', 'evidence_talk', 'shape_match',
+    'trace_deduction', 'lens_inspect_word', 'record_mismatch', 'evidence_talk', 'shape_match', 'spot_difference',
   };
 
   /// A story picture (a talk's or an ending's face) not on disk: never
@@ -93,7 +95,7 @@ abstract final class PlayCheck {
   /// The `play` key a table's scene is written under.
   static const sceneKeys = {
     'explores': 'explore', 'investigations': 'search', 'dialogues': 'dialogue', 'timelines': 'timeline', 'syllables': 'syllables', 'shapes': 'shapes', //
-    'deductions': 'traces', 'inspections': 'inspect', 'records': 'records', 'talks': 'interview',
+    'deductions': 'traces', 'inspections': 'inspect', 'records': 'records', 'talks': 'interview', 'compares': 'compare',
   };
 
   static const _choiceTypes = {'multipleChoice', 'imageChoice', 'canvasChoice'};
@@ -223,6 +225,7 @@ abstract final class PlayCheck {
       _traces(m, at, root, out);
       _inspect(m, at, root, out);
       _records(m, at, root, out);
+      _compare(m, at, root, out);
       _interview(plan, m, at, root, out);
       _aroundPuzzle(plan, m, at, root, out);
 
@@ -804,6 +807,52 @@ abstract final class PlayCheck {
     }
   }
 
+  /// The shortest side of a change a fingertip finds, on a picture 1536
+  /// wide (the game's scene size): scaled with the picture's width.
+  static const compareMinSide = 80;
+
+  /// Two pictures of one view compared (`spot_difference`, table
+  /// `compares`): both pictures on disk at the one size, the changes
+  /// measured on each; 3 to 5 changes, one per option in the options'
+  /// order, each big enough for a fingertip and apart from the others (a
+  /// tap is one change); the answer every one of them.
+  static void _compare(MissionPlan m, String at, String root, List<PlayIssue> out) {
+    final s = m.play?.compare;
+    if (s == null || m.puzzle.engineTable != 'compares') return;
+    final sa = '$at.play.compare';
+    void issue(String code, String path, String message) => out.add(PlayIssue(code, path, message));
+    if (m.puzzle.missionType != 'spotDifferences') issue('play_range', '$at.puzzle.missionType', '${m.puzzle.missionType}: changes found are a spotDifferences');
+    if (s.before.file == s.after.file) issue('scene_invalid', '$sa.after.file', 'the two pictures are one file: nothing changed');
+    _scenePicture('$sa.before', s.before, root, out);
+    _scenePicture('$sa.after', s.after, root, out);
+    if (s.opening case final r?) _areas('$sa.opening', s.before, [r], out);
+    if (s.changes.length < 3 || s.changes.length > 5) issue('scene_invalid', '$sa.changes', '${s.changes.length} change(s): 3 to 5, each one to find');
+    _uniqueIds('$sa.changes', [for (final c in s.changes) c.optionId], 'change', out);
+    final options = [for (final o in m.puzzle.answerSpec.options) o.id];
+    final changed = [for (final c in s.changes) c.optionId];
+    if (options.join(',') != changed.join(',')) {
+      issue('scene_answer_mismatch', '$sa.changes', 'changes for ${changed.join(', ')}, but the options are ${options.join(', ')}: one change per option, in their order');
+    }
+    final answer = [for (final id in m.puzzle.answerSpec.answer.split(',')) id.trim()];
+    if (answer.length != options.length || !answer.toSet().containsAll(options)) {
+      issue('scene_answer_mismatch', '$at.puzzle.answerSpec.answer', '"${m.puzzle.answerSpec.answer}", but every change is to find: ${options.join(',')}');
+    }
+    final min = compareMinSide * s.before.width / 1536;
+    for (final (i, c) in s.changes.indexed) {
+      final r = c.area;
+      _areas('$sa.changes[$i].area', s.before, [r], out);
+      if (r.right - r.left < min || r.bottom - r.top < min) {
+        issue('scene_area_invalid', '$sa.changes[$i].area', '${r.right - r.left}x${r.bottom - r.top}: a change is at least ${min.round()} pixels each way, for a fingertip');
+      }
+      for (final (j, o) in s.changes.indexed.skip(i + 1)) {
+        final x = o.area;
+        if (r.left < x.right && x.left < r.right && r.top < x.bottom && x.top < r.bottom) {
+          issue('scene_ambiguous', '$sa.changes[$j].area', 'over the change "${c.optionId}": a tap there is one change or the other');
+        }
+      }
+    }
+  }
+
   /// A talk in which evidence is shown (`evidence_talk`, table `talks`):
   /// with a person of the case; its steps' ids its own and none the
   /// opening's; what opens a step and what finishes it steps of the talk;
@@ -1022,6 +1071,10 @@ abstract final class PlayCheck {
       if (w?.records case final s? when m.puzzle.engineTable == 'records') ...[
         ('.play.records.first.picture.file', s.first.picture.file),
         ('.play.records.second.picture.file', s.second.picture.file),
+      ],
+      if (w?.compare case final s? when m.puzzle.engineTable == 'compares') ...[
+        ('.play.compare.before.file', s.before.file),
+        ('.play.compare.after.file', s.after.file),
       ],
     ];
   }

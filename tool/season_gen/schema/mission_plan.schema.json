@@ -52,6 +52,7 @@
         "traces": { "$ref": "#/$defs/traces" },
         "inspect": { "$ref": "#/$defs/inspect" },
         "records": { "$ref": "#/$defs/records" },
+        "compare": { "$ref": "#/$defs/compare" },
         "interview": { "$ref": "#/$defs/interview" },
         "talk": { "$ref": "#/$defs/talk" },
         "discovery": { "$ref": "#/$defs/discovery" },
@@ -132,6 +133,49 @@
         "readTask": { "$ref": "common.schema.json#/$defs/text" },
         "compareTask": { "$ref": "common.schema.json#/$defs/text" },
         "checkLabel": { "$ref": "common.schema.json#/$defs/text" }
+      }
+    },
+    "compare": {
+      "description": "Two pictures of one view compared (CompareScene, table compares; spot_difference): every change is tapped, on either picture, in any order. Its changes are the options (one each), the answer all of them. The two pictures are one size, every thing where it is on both; areas are measured on the drawn files (measuredOn on each).",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["before", "after", "pixels", "beforeLabel", "afterLabel", "task", "missLine", "changes"],
+      "properties": {
+        "before": { "$ref": "#/$defs/comparePicture" },
+        "after": { "$ref": "#/$defs/comparePicture" },
+        "pixels": { "$ref": "#/$defs/pixels" },
+        "beforeLabel": { "$ref": "common.schema.json#/$defs/text" },
+        "afterLabel": { "$ref": "common.schema.json#/$defs/text" },
+        "task": { "$ref": "common.schema.json#/$defs/text" },
+        "missLine": { "$ref": "common.schema.json#/$defs/text" },
+        "opening": { "description": "The part the page opens on (CompareScene.opening), in the pictures' pixels. None: the whole picture.", "$ref": "#/$defs/rect" },
+        "noteLabel": { "description": "The name of the letter read again from the page (CompareScene.noteLabel). None: The Note.", "$ref": "common.schema.json#/$defs/text" },
+        "changes": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["optionId", "area", "found", "checklist"],
+            "properties": {
+              "optionId": { "type": "string", "minLength": 1 },
+              "area": { "$ref": "#/$defs/rect" },
+              "found": { "$ref": "common.schema.json#/$defs/text" },
+              "checklist": { "$ref": "common.schema.json#/$defs/text" },
+              "label": { "description": "Where it is, for screen readers (PictureSpot.label). None: the checklist line.", "$ref": "common.schema.json#/$defs/text" }
+            }
+          }
+        }
+      }
+    },
+    "comparePicture": {
+      "description": "One of a compare's two pictures: its file, and its hash when the changes were measured on it.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["file"],
+      "properties": {
+        "file": { "$ref": "common.schema.json#/$defs/assetFile" },
+        "measuredOn": { "type": "string", "pattern": "^sha256:[0-9a-f]{64}$" }
       }
     },
     "recordDoc": {

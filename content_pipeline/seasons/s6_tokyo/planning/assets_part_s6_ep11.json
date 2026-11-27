@@ -1,0 +1,141 @@
+[
+  {
+    "assetId": "s6_tokyo.asset.c11_wait_pillar_near",
+    "type": "scene",
+    "use": "puzzle",
+    "subject": "s6_tokyo.c11_wait_pillar_near",
+    "caseIds": [
+      "s6_ep11"
+    ],
+    "description": "Case 11 M1's right choice: a tall pillar right next to the Skytree deck's glass floor.",
+    "prompt": "Inside the observation deck of the Tokyo Skytree in late-afternoon light, huge curved windows with the city far below in the background. In the centre of the picture, a square glass floor panel set in the grey floor; right next to it, touching its right edge, a tall, wide, white round pillar from floor to ceiling, big enough for a man to stand behind unseen. No people. Calm and bright. No text, letters or numbers anywhere.",
+    "stylePreset": "tokyo_scene",
+    "width": 1536,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_06_tokyo/cases/case_11/wait_pillar_near.webp",
+    "references": [
+      "s6_tokyo.asset.skytree_deck"
+    ],
+    "status": "planned",
+    "notes": [
+      "A choice picture of M1's look round (explore.choices): drawn first; the two wrong places reference it so all three share the same view and light."
+    ]
+  },
+  {
+    "assetId": "s6_tokyo.asset.c11_wait_bench_near",
+    "type": "scene",
+    "use": "puzzle",
+    "subject": "s6_tokyo.c11_wait_bench_near",
+    "caseIds": [
+      "s6_ep11"
+    ],
+    "description": "Case 11 M1's wrong choice: a low bench right next to the glass floor (near, but nothing to hide behind).",
+    "prompt": "The same view as the reference, exactly: the Skytree observation deck with the square glass floor panel in the centre, with only this change: there is no pillar; right next to the glass floor, touching its right edge, stands a low, short wooden bench, only knee high, that could hide nobody. No people. No text, letters or numbers anywhere.",
+    "stylePreset": "tokyo_scene",
+    "width": 1536,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_06_tokyo/cases/case_11/wait_bench_near.webp",
+    "references": [
+      "s6_tokyo.asset.c11_wait_pillar_near"
+    ],
+    "status": "planned",
+    "notes": [
+      "Differs from the right picture only by what the plan names: a low bench instead of a tall pillar."
+    ]
+  },
+  {
+    "assetId": "s6_tokyo.asset.c11_wait_pillar_far",
+    "type": "scene",
+    "use": "puzzle",
+    "subject": "s6_tokyo.c11_wait_pillar_far",
+    "caseIds": [
+      "s6_ep11"
+    ],
+    "description": "Case 11 M1's wrong choice: a tall pillar by the lift doors, far from the glass floor.",
+    "prompt": "The same deck, light and style as the reference, seen from the far end: in the centre, closed silver lift doors in a wall, and right next to them the same tall, wide, white round pillar; the square glass floor panel is small and far away in the distance, near the windows. No people. No text, letters, numbers or signs anywhere.",
+    "stylePreset": "tokyo_scene",
+    "width": 1536,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_06_tokyo/cases/case_11/wait_pillar_far.webp",
+    "references": [
+      "s6_tokyo.asset.c11_wait_pillar_near"
+    ],
+    "status": "planned",
+    "notes": [
+      "Differs from the right picture only by what the plan names: the tall pillar is by the lift, far from the glass floor."
+    ]
+  },
+  {
+    "assetId": "s6_tokyo.asset.c11_strip_white_words",
+    "type": "object",
+    "use": "puzzle",
+    "subject": "s6_ep06_e2",
+    "caseIds": [
+      "s6_ep06",
+      "s6_ep11"
+    ],
+    "description": "Mr. Ono's own recipe strip (the decoy): a white paper strip with lines of brush writing. Case 11 M3's right choice.",
+    "prompt": "A single narrow strip of plain white Japanese paper, about as long as a hand, lying flat and straight on a plain light background, seen from above, with three short lines of black brush strokes that look like writing but are not readable. Soft shadow. No readable letters or numbers.",
+    "stylePreset": "object",
+    "width": 1024,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_06_tokyo/cases/case_11/strip_white_words.webp",
+    "references": [],
+    "status": "planned",
+    "notes": [
+      "Drawn first of the three strips; the other two reference it (same size, shape and view). If Case 06 plans its own picture of Ono's strip, one file should serve both (the lead keeps one)."
+    ]
+  },
+  {
+    "assetId": "s6_tokyo.asset.c11_strip_blue_words",
+    "type": "object",
+    "use": "puzzle",
+    "subject": "s6_ep08_e4",
+    "caseIds": [
+      "s6_ep08",
+      "s6_ep11",
+      "s6_ep12"
+    ],
+    "description": "Grandma's seventh step: the small blue paper strip with lines of brush writing. Case 11 M3's wrong choice (never given).",
+    "prompt": "The same strip as the reference, exactly, with only this change: the paper is soft blue instead of white, a little old. The same three short lines of black brush strokes, not readable. Plain light background, seen from above. No readable letters or numbers.",
+    "stylePreset": "object",
+    "width": 1024,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_06_tokyo/cases/case_11/strip_blue_words.webp",
+    "references": [
+      "s6_tokyo.asset.c11_strip_white_words"
+    ],
+    "status": "planned",
+    "notes": [
+      "Differs from the right strip by its colour only (the plan: never Grandma's strip). If Case 08 plans its own picture of the blue strip, one file should serve both."
+    ]
+  },
+  {
+    "assetId": "s6_tokyo.asset.c11_strip_white_blank",
+    "type": "object",
+    "use": "puzzle",
+    "subject": "s6_tokyo.c11_strip_white_blank",
+    "caseIds": [
+      "s6_ep11"
+    ],
+    "description": "Case 11 M3's wrong choice: a white paper strip with nothing on it.",
+    "prompt": "The same white strip as the reference, exactly, with only this change: there are no brush strokes at all; the paper is completely blank. Plain light background, seen from above.",
+    "stylePreset": "object",
+    "width": 1024,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_06_tokyo/cases/case_11/strip_white_blank.webp",
+    "references": [
+      "s6_tokyo.asset.c11_strip_white_words"
+    ],
+    "status": "planned",
+    "notes": [
+      "Differs from the right strip only by having no step written on it."
+    ]
+  }
+]

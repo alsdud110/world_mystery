@@ -1,0 +1,149 @@
+[
+  {
+    "assetId": "s6_tokyo.asset.c05_tasting_corner",
+    "type": "scene",
+    "use": "puzzle",
+    "subject": "s6_tokyo.c05_tasting_corner",
+    "caseIds": [
+      "s6_ep05"
+    ],
+    "description": "Case 05 M2's look round: the tasting corner of the Kaneda Noodles showroom, with the tasting board, the counter, a big screen and a shelf of three new cups.",
+    "prompt": "The tasting corner of a shiny modern noodle-company showroom in Ginza, Tokyo, seen straight on, bright and clean, nobody there. On the left, from a little above the middle down to three quarters of the height, a plain white board on a metal stand, about a seventh of the picture wide, with a small drawing of a steaming cup at its top and the rest blank. In the middle, a long white tasting counter across the lower part of the picture; on its left half, rows of small paper tasting cups, some half full; on its right half, a shiny steel kettle. On the back wall above the counter, a big screen showing a steaming bowl of noodles, from near the top to about a third of the height. In the right quarter, from a quarter of the height to two thirds, a small white shelf holding three cream-coloured cup-noodle cups side by side, their pictures too small to see clearly. A shiny white floor across the bottom. No writing, letters, numbers or logos anywhere.",
+    "stylePreset": "tokyo_scene",
+    "width": 1536,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_06_tokyo/cases/case_05/tasting_corner.webp",
+    "references": [
+      "s6_tokyo.asset.noodle_showroom"
+    ],
+    "status": "planned",
+    "notes": [
+      "UNMEASURED: the board [120,380,330,760], the kettle [820,450,980,600], the paper cups [420,600,780,800], the screen [480,80,1060,380] and the shelf of cups [1100,260,1460,700] are where the prompt puts them; measure on the made picture."
+    ]
+  },
+  {
+    "assetId": "s6_tokyo.asset.c05_cup_gate_rickshaw",
+    "type": "object",
+    "use": "puzzle",
+    "subject": "s6_ep05_e2",
+    "caseIds": [
+      "s6_ep05"
+    ],
+    "description": "The right picture of Case 05 M2 and the Old Tokyo cup itself: a cream cup with a red temple gate and a small rickshaw under it.",
+    "prompt": "One tall paper cup-noodle cup with its lid on, standing upright in the middle of the picture, seen from the front. The cup is cream-coloured. On its front is a simple drawing of a red Japanese temple gate with a dark roof, and under the gate a small black rickshaw with two big wheels. Plain light background, soft shadow. No writing, letters, numbers or logos anywhere.",
+    "stylePreset": "object",
+    "width": 1024,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_06_tokyo/cases/case_05/cup_gate_rickshaw.webp",
+    "references": [],
+    "status": "planned",
+    "notes": [
+      "Drawn first; the two wrong cups reference it."
+    ]
+  },
+  {
+    "assetId": "s6_tokyo.asset.c05_cup_gate_train",
+    "type": "object",
+    "use": "puzzle",
+    "subject": "s6_tokyo.c05_cup_gate_train",
+    "caseIds": [
+      "s6_ep05"
+    ],
+    "description": "A wrong picture of Case 05 M2: the same cream cup and red gate, but a small train under the gate, no rickshaw.",
+    "prompt": "The same picture exactly as the reference: the same cream cup-noodle cup with the same red temple gate, with only this change: under the gate there is a small green train, not a rickshaw. No rickshaw anywhere. No writing, letters, numbers or logos anywhere.",
+    "stylePreset": "object",
+    "width": 1024,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_06_tokyo/cases/case_05/cup_gate_train.webp",
+    "references": [
+      "s6_tokyo.asset.c05_cup_gate_rickshaw"
+    ],
+    "status": "planned"
+  },
+  {
+    "assetId": "s6_tokyo.asset.c05_cup_tower_rickshaw",
+    "type": "object",
+    "use": "puzzle",
+    "subject": "s6_tokyo.c05_cup_tower_rickshaw",
+    "caseIds": [
+      "s6_ep05"
+    ],
+    "description": "A wrong picture of Case 05 M2: the same cream cup and rickshaw, but a tall blue tower instead of the red gate.",
+    "prompt": "The same picture exactly as the reference: the same cream cup-noodle cup with the same small black rickshaw, with only this change: behind the rickshaw stands a tall thin pale blue tower, not a temple gate. No gate anywhere. No writing, letters, numbers or logos anywhere.",
+    "stylePreset": "object",
+    "width": 1024,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_06_tokyo/cases/case_05/cup_tower_rickshaw.webp",
+    "references": [
+      "s6_tokyo.asset.c05_cup_gate_rickshaw"
+    ],
+    "status": "planned"
+  },
+  {
+    "assetId": "s6_tokyo.asset.c05_bar_bowl_six",
+    "type": "scene",
+    "use": "puzzle",
+    "subject": "s6_tokyo.c05_bar_bowl_six",
+    "caseIds": [
+      "s6_ep05"
+    ],
+    "description": "The right picture of Case 05's final: Ono's bar from the alley, a red lantern with a white bowl on it, six stools inside.",
+    "prompt": "The open front of a tiny ramen bar in Omoide Yokocho, a narrow old alley in Shinjuku, Tokyo, in the early evening, seen straight on from the alley, the same bar as the reference. Hanging at the door, in the upper left, one big red paper lantern with a simple white bowl drawn on it. Inside, a short wooden counter with exactly six round wooden stools in a clear row, well apart and easy to count, a huge steaming pot behind the counter. Other red lanterns further along the alley are plain. Warm light, steam, nobody there. No writing, letters or numbers anywhere.",
+    "stylePreset": "tokyo_scene",
+    "width": 1536,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_06_tokyo/cases/case_05/bar_bowl_six.webp",
+    "references": [
+      "s6_tokyo.asset.ono_ramen"
+    ],
+    "status": "planned",
+    "notes": [
+      "Drawn from the place picture ono_ramen (Case 06 opens there); the two wrong bars reference this one."
+    ]
+  },
+  {
+    "assetId": "s6_tokyo.asset.c05_bar_fish_six",
+    "type": "scene",
+    "use": "puzzle",
+    "subject": "s6_tokyo.c05_bar_fish_six",
+    "caseIds": [
+      "s6_ep05"
+    ],
+    "description": "A wrong picture of Case 05's final: the same bar and six stools, but the lantern shows a white fish, not a bowl.",
+    "prompt": "The same picture exactly as the reference: the same alley, bar, counter, pot and six stools, with only this change: the big red lantern at the door has a simple white fish drawn on it, not a bowl. No bowl drawn anywhere. No writing, letters or numbers anywhere.",
+    "stylePreset": "tokyo_scene",
+    "width": 1536,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_06_tokyo/cases/case_05/bar_fish_six.webp",
+    "references": [
+      "s6_tokyo.asset.c05_bar_bowl_six"
+    ],
+    "status": "planned"
+  },
+  {
+    "assetId": "s6_tokyo.asset.c05_bar_bowl_three",
+    "type": "scene",
+    "use": "puzzle",
+    "subject": "s6_tokyo.c05_bar_bowl_three",
+    "caseIds": [
+      "s6_ep05"
+    ],
+    "description": "A wrong picture of Case 05's final: the same bar and bowl lantern, but only three stools inside.",
+    "prompt": "The same picture exactly as the reference: the same alley, bar, counter, pot and red lantern with the white bowl, with only this change: there are exactly three round wooden stools at the counter, well apart and easy to count, not six. No writing, letters or numbers anywhere.",
+    "stylePreset": "tokyo_scene",
+    "width": 1536,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_06_tokyo/cases/case_05/bar_bowl_three.webp",
+    "references": [
+      "s6_tokyo.asset.c05_bar_bowl_six"
+    ],
+    "status": "planned"
+  }
+]

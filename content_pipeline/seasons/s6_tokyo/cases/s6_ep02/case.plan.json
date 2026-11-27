@@ -1,0 +1,982 @@
+{
+  "schemaVersion": 1,
+  "caseId": "s6_ep02",
+  "seasonId": "s6_tokyo",
+  "number": 2,
+  "actId": "act1",
+  "title": "The Night Log",
+  "synopsis": [
+    "A police officer saw a tall man with a tube.",
+    "Wet shoe prints wait in the back alley."
+  ],
+  "goal": "Find out where the man with the star tube went.",
+  "characters": [
+    "hana_sato",
+    "ken_ishida"
+  ],
+  "locations": [
+    "asakusa"
+  ],
+  "missions": [
+    {
+      "missionId": "s6_ep02_m1",
+      "slot": "m1",
+      "placeId": "s6_tokyo.police_box",
+      "puzzle": {
+        "paletteId": "evidence_talk",
+        "surface": "mission",
+        "engineTable": "talks",
+        "missionType": "examine",
+        "answerSpec": {
+          "answer": "grey_cap"
+        },
+        "assetNeeds": [
+          "s6_tokyo.asset.police_box",
+          "s6_tokyo.asset.char_ken_base"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "A talk in which evidence is shown (TalkScene): Officer Ishida asks how big the thief was (the lacquer box card, which notes the size-28 print under its shelf) and how he got in (the taped latch). Each is picked from three Case 01 cards, the right one lit from the third miss. Then he reads his night log (11:20 PM: a tall man in a grey cap with a long black tube, towards Kappabashi).",
+          "The background is the place picture police_box.webp (its desk and notebook fit as it is)."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s6_ep01_c1",
+          "use": "answerDerivation",
+          "note": "The size-28 print: a tall man, like the man in the log."
+        },
+        {
+          "ref": "s6_ep01_e1",
+          "use": "talkPresent",
+          "note": "Shown for 'How big was he?': its card notes the size-28 print."
+        },
+        {
+          "ref": "s6_ep01_e4",
+          "use": "talkPresent",
+          "note": "Shown for 'How did he get in?'."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s6_ep02_c1",
+        "evidence": "s6_ep02_e1"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "comprehension",
+        "objective": "이시다 경관의 질문(How big was he? How did he get in?)을 듣고 맞는 증거를 보여 준 뒤, 야간 일지(11:20 PM: A tall man in a grey cap)를 읽는다.",
+        "skill": "sentenceMeaning",
+        "expressions": [
+          "a tall man in a grey cap",
+          "How did he get in?"
+        ]
+      },
+      "play": {
+        "title": "Officer Ishida's Night",
+        "location": "THE POLICE BOX",
+        "story": [
+          "Saturday, 8 AM. The police box is on the corner.",
+          "Officer Ishida yawns. His night shift is almost over.",
+          "His night log lies open on the desk."
+        ],
+        "letterIntro": "The night log says:",
+        "letter": "NIGHT LOG, FRIDAY. Officer Ken Ishida.\n10:00 PM: Hoshi-ya closes. All quiet.\n10:30 PM: Rain starts.\n11:20 PM: A tall man in a grey cap walks past.\nHe carries a long black tube.\nHe walks towards Kappabashi.",
+        "question": "What did Officer Ishida see last night?",
+        "hints": [
+          "Show the cards he asks for: size, then door.",
+          "The box card has the footprint. The latch card has the tape."
+        ],
+        "successMessage": "Officer Ishida saw the man with the tube!",
+        "transition": [
+          "A tall man in a grey cap, with our tube.",
+          "\"At 11:40 PM, I walked the back alley,\" says Ishida.",
+          "\"I wrote down what I saw. Come with me.\""
+        ],
+        "orderFeedback": "Show the card he asks for. Read his question again.",
+        "mapX": 0.64,
+        "mapY": 0.31,
+        "clue": {
+          "title": "The Man in the Grey Cap",
+          "value": "11:20 PM · TALL · GREY CAP · LONG BLACK TUBE",
+          "note": "At 11:20 PM, a tall man in a grey cap passed. He had a long black tube.",
+          "symbol": "watch"
+        },
+        "evidence": {
+          "name": "Officer Ishida's Night Log",
+          "icon": "letter",
+          "description": "The officer's neat log of Friday night, from 10 PM to 6 AM.",
+          "inscription": "11:20 PM: A tall man in a grey cap. A long black tube. Towards Kappabashi."
+        },
+        "interview": {
+          "speaker": "ken_ishida",
+          "portrait": "assets/seasons/season_06_tokyo/characters/ken_base.webp",
+          "goal": "Show Officer Ishida what you found.",
+          "opening": [
+            {
+              "by": "speaker",
+              "text": "Good morning. Is something wrong?"
+            },
+            {
+              "by": "detective",
+              "text": "Hoshi-ya's recipe scroll was taken last night."
+            },
+            {
+              "by": "speaker",
+              "text": "Grandma Chiyo's scroll? Oh no!"
+            }
+          ],
+          "questions": [
+            {
+              "id": "log",
+              "text": "Did you see anyone last night?",
+              "lines": [
+                {
+                  "by": "speaker",
+                  "text": "Let me read my night log."
+                },
+                {
+                  "by": "speaker",
+                  "text": "At 11:20 PM, a tall man walked past."
+                },
+                {
+                  "by": "speaker",
+                  "text": "He wore a grey cap."
+                },
+                {
+                  "by": "speaker",
+                  "text": "He had a long black tube."
+                },
+                {
+                  "by": "detective",
+                  "text": "Our star tube!"
+                }
+              ],
+              "requires": [
+                "p_size",
+                "p_door"
+              ]
+            }
+          ],
+          "presents": [
+            {
+              "id": "p_size",
+              "prompt": "Ishida asks: \"How big was the thief?\"",
+              "accepted": [
+                "s6_ep01_e1"
+              ],
+              "lines": [
+                {
+                  "by": "detective",
+                  "text": "He left a size-28 footprint."
+                },
+                {
+                  "by": "speaker",
+                  "text": "Size 28! A very tall man, then."
+                }
+              ],
+              "miss": "That card does not show his size.",
+              "offered": [
+                "s6_ep01_e2",
+                "s6_ep01_e1",
+                "s6_ep01_e3"
+              ],
+              "tell": "Which card has the footprint?",
+              "litAfter": 3
+            },
+            {
+              "id": "p_door",
+              "prompt": "Ishida asks: \"How did he get in?\"",
+              "accepted": [
+                "s6_ep01_e4"
+              ],
+              "lines": [
+                {
+                  "by": "detective",
+                  "text": "Tape on the latch. The back door did not lock."
+                },
+                {
+                  "by": "speaker",
+                  "text": "Clever. And very bad."
+                }
+              ],
+              "miss": "That card does not show a door.",
+              "offered": [
+                "s6_ep01_e3",
+                "s6_ep01_e2",
+                "s6_ep01_e4"
+              ],
+              "tell": "Which card shows the back door?",
+              "litAfter": 3,
+              "requires": [
+                "p_size"
+              ]
+            }
+          ],
+          "finishWhen": [
+            "p_size",
+            "p_door",
+            "log"
+          ],
+          "finishLabel": "READ THE NIGHT LOG"
+        },
+        "discovery": {
+          "type": "evidenceFound",
+          "title": "THE MAN IN THE GREY CAP",
+          "detail": "He walked towards Kappabashi at 11:20 PM. Where was he before?",
+          "showEvidence": true
+        }
+      }
+    },
+    {
+      "missionId": "s6_ep02_m2",
+      "slot": "m2",
+      "placeId": "s6_tokyo.back_alley",
+      "puzzle": {
+        "paletteId": "dark_room_search",
+        "surface": "mission",
+        "engineTable": "investigations",
+        "missionType": "multipleChoice",
+        "answerSpec": {
+          "answer": "prints",
+          "options": [
+            {
+              "id": "roll",
+              "label": "The empty tape roll",
+              "feedback": "The roll has a shop sticker. But which find goes somewhere?"
+            },
+            {
+              "id": "prints",
+              "label": "The big wet prints"
+            },
+            {
+              "id": "flour",
+              "label": "The flour on the step",
+              "feedback": "The flour shows he came out of Hoshi-ya. Which way then?"
+            }
+          ]
+        },
+        "assetNeeds": [
+          "s6_tokyo.asset.c02_alley_search",
+          "s6_tokyo.asset.c02_find_tape_roll",
+          "s6_tokyo.asset.c02_find_prints",
+          "s6_tokyo.asset.c02_find_flour"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "Played as a search (InvestigationScene) of the back alley this morning, by Officer Ishida's 11:40 PM log lines (in, next to, on). The three finds are cut-outs laid by the app: the empty grey tape roll with a small pot sticker in the open bin, big wet shoe prints next to Hoshi-ya's back door going left, white flour on Hoshi-ya's back step. Only the prints say where he went (left, out of the alley, the way to Kappabashi).",
+          "The sticker on the tape roll is e2: the tape on the latch came from a Kappabashi pot shop, so a sticker dropped in the alley before Nabe-ya's 11:42 PM sale is no contradiction. Hana reads its name: Nabe-ya, 'pot shop'.",
+          "The scene alley_search.webp is drawn for this search (morning after rain, Hoshi-ya's back door on the right, the bins in the middle, the shed on the left); areas are where its prompt puts things, to be measured on the made picture."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s6_ep02_c1",
+          "use": "textMention",
+          "note": "The man in the grey cap walked towards Kappabashi."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s6_ep02_c2",
+        "evidence": "s6_ep02_e2"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "application",
+        "objective": "이시다 경관의 순찰 기록에서 in, next to, on을 읽고 골목 그림에서 세 물건을 찾은 뒤, 남자가 간 방향(They go left.)을 보여 주는 것을 고른다.",
+        "skill": "grammarInContext",
+        "expressions": [
+          "in the open bin",
+          "next to Hoshi-ya's back door",
+          "They go left."
+        ]
+      },
+      "play": {
+        "title": "The Torch in the Alley",
+        "location": "THE BACK ALLEY",
+        "story": [
+          "Ishida walks you to the back alley.",
+          "The ground is still wet from the rain.",
+          "He opens his log at 11:40 PM."
+        ],
+        "letterIntro": "Ishida's log, 11:40 PM:",
+        "letter": "The back alley, with my torch.\nAn empty tape roll is in the open bin. A small sticker is on it.\nBig wet shoe prints are next to Hoshi-ya's back door. They go left.\nWhite flour is on Hoshi-ya's back step.",
+        "question": "Which find shows the way the man went?",
+        "hints": [
+          "Each line says where a thing is.",
+          "Only one find points a way. Which one goes left?"
+        ],
+        "successMessage": "The big wet prints go left!",
+        "transition": [
+          "Left is the way out, to the street.",
+          "\"But he came back after closing,\" says Hana.",
+          "\"Where was he before he went in?\""
+        ],
+        "mapX": 0.62,
+        "mapY": 0.3,
+        "clue": {
+          "title": "Wet Footprints to the Left",
+          "value": "SIZE 28 · TO THE LEFT",
+          "note": "Big wet prints go left from Hoshi-ya's back door. Left is the way to Kappabashi.",
+          "symbol": "footprint"
+        },
+        "evidence": {
+          "name": "A Kappabashi Price Sticker",
+          "icon": "ticket",
+          "description": "A small price sticker on an empty roll of grey tape. It has a blue pot with two round handles and a lid.",
+          "inscription": "Nabe-ya, Kappabashi Street."
+        },
+        "search": {
+          "picture": {
+            "file": "assets/seasons/season_06_tokyo/cases/case_02/alley_search.webp",
+            "pixels": {
+              "width": 1536,
+              "height": 1024
+            },
+            "measuredOn": "sha256:fc93ebba4f9b65ae84987848062ac2324b462474992587c477d66c3c13ba0766"
+          },
+          "task": "Find the three things in Ishida's log.",
+          "documentTitle": "ISHIDA'S LOG, 11:40 PM",
+          "missLine": "Nothing here. Where does the log put each thing?",
+          "doneLine": "All three things are found!",
+          "arrival": [
+            "The alley smells of rain and soup.",
+            "Ishida holds out his log."
+          ],
+          "guideAt": [
+            1200,
+            985
+          ],
+          "finds": [
+            {
+              "id": "roll",
+              "name": "The empty tape roll",
+              "title": "AN EMPTY TAPE ROLL",
+              "reportLine": "An empty tape roll is in the open bin. A small sticker is on it.",
+              "spot": "In the open bin",
+              "areas": [
+                [
+                  540,
+                  430,
+                  700,
+                  590
+                ]
+              ],
+              "foundLine": "Grey tape, like the latch tape! A pot sticker is on it.",
+              "picture": {
+                "file": "assets/seasons/season_06_tokyo/cases/case_02/find_tape_roll.webp",
+                "pixels": {
+                  "width": 825,
+                  "height": 589
+                }
+              },
+              "at": [
+                615,
+                545
+              ],
+              "width": 100
+            },
+            {
+              "id": "prints",
+              "name": "The big wet prints",
+              "title": "BIG WET PRINTS",
+              "reportLine": "Big wet shoe prints are next to Hoshi-ya's back door. They go left.",
+              "spot": "Next to Hoshi-ya's back door",
+              "areas": [
+                [
+                  820,
+                  840,
+                  1040,
+                  960
+                ]
+              ],
+              "foundLine": "Size 28! They go left, out of the alley.",
+              "picture": {
+                "file": "assets/seasons/season_06_tokyo/cases/case_02/find_prints.webp",
+                "pixels": {
+                  "width": 1006,
+                  "height": 157
+                }
+              },
+              "at": [
+                930,
+                900
+              ],
+              "width": 230
+            },
+            {
+              "id": "flour",
+              "name": "The flour on the step",
+              "title": "FLOUR ON THE STEP",
+              "reportLine": "White flour is on Hoshi-ya's back step.",
+              "spot": "On Hoshi-ya's back step",
+              "areas": [
+                [
+                  1100,
+                  820,
+                  1330,
+                  900
+                ]
+              ],
+              "foundLine": "Flour from Hoshi-ya's flour bag. He came out here.",
+              "picture": {
+                "file": "assets/seasons/season_06_tokyo/cases/case_02/find_flour.webp",
+                "pixels": {
+                  "width": 909,
+                  "height": 691
+                }
+              },
+              "at": [
+                1215,
+                860
+              ],
+              "width": 190
+            }
+          ],
+          "spots": [
+            {
+              "label": "The shed",
+              "areas": [
+                [
+                  130,
+                  280,
+                  535,
+                  760
+                ]
+              ],
+              "line": "An old shed with a wide roof. The log says nothing here."
+            },
+            {
+              "label": "The bicycle",
+              "areas": [
+                [
+                  750,
+                  460,
+                  1120,
+                  830
+                ]
+              ],
+              "line": "A bicycle. The roll is IN the bin, not here."
+            },
+            {
+              "label": "Hoshi-ya's back door",
+              "areas": [
+                [
+                  1150,
+                  150,
+                  1390,
+                  810
+                ]
+              ],
+              "line": "The back door. The prints are NEXT TO it."
+            },
+            {
+              "label": "The puddles",
+              "areas": [
+                [
+                  480,
+                  850,
+                  800,
+                  960
+                ]
+              ],
+              "line": "Just rain water. The flour is ON the back step."
+            }
+          ],
+          "opening": [
+            0,
+            200,
+            1536,
+            1024
+          ],
+          "inside": [
+            10,
+            10,
+            1526,
+            1014
+          ],
+          "startLabel": "SEARCH THE ALLEY"
+        },
+        "talk": {
+          "speaker": "hana_sato",
+          "portrait": "assets/seasons/season_06_tokyo/characters/hana_base.webp",
+          "goal": "Read the sticker.",
+          "after": {
+            "lines": [
+              {
+                "by": "speaker",
+                "text": "The sticker has Japanese words."
+              },
+              {
+                "by": "speaker",
+                "text": "It says Nabe-ya. That means pot shop."
+              },
+              {
+                "by": "speaker",
+                "text": "Pot shops are on Kappabashi Street!"
+              },
+              {
+                "by": "detective",
+                "text": "So the tape came from Kappabashi."
+              }
+            ]
+          }
+        },
+        "discovery": {
+          "type": "clueFound",
+          "title": "PRINTS TO THE LEFT",
+          "detail": "He went out to the left, towards Kappabashi."
+        }
+      }
+    },
+    {
+      "missionId": "s6_ep02_m3",
+      "slot": "m3",
+      "placeId": "s6_tokyo.back_alley",
+      "puzzle": {
+        "paletteId": "trace_deduction",
+        "surface": "mission",
+        "engineTable": "deductions",
+        "missionType": "multipleChoice",
+        "answerSpec": {
+          "answer": "shed",
+          "options": [
+            {
+              "id": "bins",
+              "label": "By the blue bins",
+              "feedback": "The puddle by the bins has no prints. Look again."
+            },
+            {
+              "id": "shed",
+              "label": "Under the shed roof"
+            },
+            {
+              "id": "bicycle",
+              "label": "Behind the bicycle",
+              "feedback": "The prints do not go to the bicycle. Follow them."
+            }
+          ]
+        },
+        "assetNeeds": [
+          "s6_tokyo.asset.c02_alley_traces"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "Traces read (DeductionScene) in the same alley, its picture alley_traces.webp an edit of alley_search.webp with the traces drawn in: a trail of big wet shoe prints from the street (left edge) to the shed, the untouched puddle in front of the bins, and Hoshi-ya's small back window, which faces the shed. They point to the dry ground under the shed's wide roof, where many big prints stand close together: he waited there in the rain (after 10:30 PM, so after the 10 PM close) until he went in.",
+          "Gives c3 AFTER CLOSING: 10 PM close, rain from 10:30 PM, the sighting at 11:20 PM. The planned rain time (10:30 PM) is this case's detail (the bible's alley is 'just after rain').",
+          "The grid's 'which way' is M2's (prints to the left); this mission reads the same prints for when he came, which the contract's c3 needs. The kind (trace_deduction) is the grid's.",
+          "Areas are where the prompt puts things; to be measured on the made picture."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s6_ep02_c2",
+          "use": "textMention",
+          "note": "The same big wet prints."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s6_ep02_c3",
+        "evidence": "s6_ep02_e3"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "application",
+        "objective": "하나의 메모(Big wet prints come in from the street. The puddle by the bins has no prints.)를 읽고 흔적을 모두 확인한 뒤, 남자가 비를 피해 기다린 곳을 고른다.",
+        "skill": "sentenceMeaning",
+        "expressions": [
+          "come in from the street",
+          "out of the rain"
+        ]
+      },
+      "play": {
+        "title": "Out of the Rain",
+        "location": "THE BACK ALLEY",
+        "story": [
+          "Hana kneels by the wet ground.",
+          "Some prints come in. Some prints go out.",
+          "She writes down what she sees."
+        ],
+        "letterIntro": "Hana's notes:",
+        "letter": "Rain started at 10:30 PM, after closing.\nBig wet prints come in from the street.\nThe puddle by the bins has no prints.\nHoshi-ya's back window faces the shed.\nHe waited out of the rain. Where?",
+        "question": "Where did the man wait before he went in?",
+        "hints": [
+          "Tap the prints, the puddle and the window.",
+          "Where do the prints stop? Where is it dry?"
+        ],
+        "successMessage": "He waited under the shed roof!",
+        "transition": [
+          "Many big prints stand under the shed roof.",
+          "He watched the back window go dark.",
+          "Then, in the rain, he went in."
+        ],
+        "mapX": 0.62,
+        "mapY": 0.3,
+        "clue": {
+          "title": "After Closing",
+          "value": "CLOSED 10 PM · RAIN 10:30 PM · SEEN 11:20 PM",
+          "note": "He waited in the rain after closing. Then he went in the back door.",
+          "symbol": "clock"
+        },
+        "evidence": {
+          "name": "The Dry Ground Under the Shed",
+          "icon": "footprint",
+          "description": "Dry ground under the shed's wide roof, with many size-28 prints. He waited here, out of the rain."
+        },
+        "traces": {
+          "picture": {
+            "file": "assets/seasons/season_06_tokyo/cases/case_02/alley_traces.webp",
+            "pixels": {
+              "width": 1536,
+              "height": 1024
+            },
+            "measuredOn": "sha256:8c759e7cb8763fce5cabee357139930651d2d946a778a518b2a8313e4a669eec"
+          },
+          "place": "The back alley behind Hoshi-ya",
+          "task": "Look for three things in Hana's notes.",
+          "chooseTask": "Where did he wait? Tap the place.",
+          "missLine": "Nothing here. Look at the ground and the walls.",
+          "notPlaceLine": "Where could a man wait? Tap a place.",
+          "guideAt": [
+            1000,
+            970
+          ],
+          "clues": [
+            {
+              "id": "trail",
+              "label": "Big wet prints",
+              "areas": [
+                [
+                  70,
+                  780,
+                  200,
+                  950
+                ]
+              ],
+              "mark": [
+                130,
+                860
+              ],
+              "line": "Big wet prints come in from the street."
+            },
+            {
+              "id": "puddle",
+              "label": "The puddle by the bins",
+              "areas": [
+                [
+                  500,
+                  850,
+                  800,
+                  960
+                ]
+              ],
+              "mark": [
+                650,
+                900
+              ],
+              "line": "The puddle by the bins has no prints."
+            },
+            {
+              "id": "window",
+              "label": "Hoshi-ya's back window",
+              "areas": [
+                [
+                  1410,
+                  160,
+                  1536,
+                  400
+                ]
+              ],
+              "mark": [
+                1470,
+                290
+              ],
+              "line": "Hoshi-ya's back window faces the shed."
+            }
+          ],
+          "places": [
+            {
+              "optionId": "bins",
+              "areas": [
+                [
+                  540,
+                  430,
+                  790,
+                  770
+                ]
+              ],
+              "mark": [
+                660,
+                650
+              ]
+            },
+            {
+              "optionId": "shed",
+              "areas": [
+                [
+                  130,
+                  280,
+                  535,
+                  770
+                ]
+              ],
+              "mark": [
+                330,
+                560
+              ]
+            },
+            {
+              "optionId": "bicycle",
+              "areas": [
+                [
+                  800,
+                  460,
+                  1120,
+                  830
+                ]
+              ],
+              "mark": [
+                950,
+                650
+              ]
+            }
+          ],
+          "others": [
+            {
+              "label": "The back door",
+              "areas": [
+                [
+                  1150,
+                  150,
+                  1390,
+                  810
+                ]
+              ],
+              "line": "He went in here later. Where did he wait first?"
+            }
+          ],
+          "inside": [
+            10,
+            10,
+            1526,
+            1014
+          ],
+          "opening": [
+            10,
+            200,
+            1526,
+            1014
+          ],
+          "rereadLetter": true
+        },
+        "talk": {
+          "speaker": "ken_ishida",
+          "portrait": "assets/seasons/season_06_tokyo/characters/ken_base.webp",
+          "goal": "Find where he waited.",
+          "before": {
+            "lines": [
+              {
+                "by": "speaker",
+                "text": "The rain began at 10:30 PM."
+              },
+              {
+                "by": "speaker",
+                "text": "I saw him at 11:20 PM."
+              },
+              {
+                "by": "detective",
+                "text": "So where was he before that?"
+              }
+            ]
+          }
+        },
+        "discovery": {
+          "type": "deduction",
+          "title": "HE CAME BACK AFTER CLOSING",
+          "detail": "He waited in the rain. The shop was dark."
+        }
+      }
+    }
+  ],
+  "final": {
+    "missionId": "s6_ep02_final",
+    "slot": "final",
+    "placeId": "s6_tokyo.back_alley",
+    "puzzle": {
+      "paletteId": "order_sequence",
+      "surface": "finalMission",
+      "engineTable": null,
+      "missionType": "sequence",
+      "answerSpec": {
+        "answer": "tape,close,rain,wait,seen",
+        "options": [
+          {
+            "id": "seen",
+            "label": "Ishida sees the man with the tube"
+          },
+          {
+            "id": "rain",
+            "label": "The rain starts"
+          },
+          {
+            "id": "tape",
+            "label": "K. tapes the latch"
+          },
+          {
+            "id": "wait",
+            "label": "He waits under the shed"
+          },
+          {
+            "id": "close",
+            "label": "Hoshi-ya closes"
+          }
+        ],
+        "codeLength": 5
+      },
+      "assetNeeds": [],
+      "status": "ready",
+      "notes": [
+        "The night's events in order, from Hana's notebook written out of order with times, before and after: the latch taped at dinner (8 PM, Case 01's c2), the close (10 PM), the rain (30 minutes after closing), the wait under the shed (in the rain), the sighting with the tube (11:20 PM, after he went in).",
+        "Its transition is the 02→03 handoff: Saturday about 9 AM in the back alley; the sticker says Nabe-ya, a pot shop on Kappabashi Street; the prints went that way; Nabe-ya opens at 10."
+      ]
+    },
+    "clueInputs": [
+      {
+        "ref": "s6_ep01_c2",
+        "use": "answerDerivation",
+        "note": "The tape went on at dinner, before closing."
+      },
+      {
+        "ref": "s6_ep02_c3",
+        "use": "answerDerivation",
+        "note": "Closed 10 PM, rain 10:30 PM, seen 11:20 PM."
+      }
+    ],
+    "clueOutputs": {
+      "evidence": "s6_ep02_e4"
+    },
+    "learning": {
+      "dependency": "essential",
+      "level": "application",
+      "objective": "하나의 수첩에서 시각과 before, after, 30 minutes after closing을 읽고 금요일 밤의 다섯 사건을 순서대로 놓는다.",
+      "skill": "grammarInContext",
+      "expressions": [
+        "30 minutes after closing",
+        "before closing"
+      ]
+    },
+    "play": {
+      "title": "The Night in Order",
+      "location": "THE BACK ALLEY",
+      "story": [
+        "The log, the prints, the dry ground: one night.",
+        "Hana opens her notebook.",
+        "\"Let's put the night in order.\""
+      ],
+      "letterIntro": "Hana's notebook says:",
+      "letter": "Ishida saw the man with the tube at 11:20 PM.\nHoshi-ya closed at 10 PM.\nThe rain started 30 minutes after closing.\nK. taped the latch at dinner, before closing.\nThe man waited under the shed in the rain.\nAfter his wait, he went in and took the tube.",
+      "question": "Put Friday night in order, from first to last.",
+      "hints": [
+        "Find the lines with times first.",
+        "The wait was in the rain. He had the tube when Ishida saw him."
+      ],
+      "successMessage": "Friday night is in order!",
+      "transition": [
+        "It is 9 AM. The prints went left, to Kappabashi.",
+        "The sticker says Nabe-ya, a pot shop on Kappabashi Street.",
+        "Hana says, \"Nabe-ya opens at 10. Let's go!\""
+      ],
+      "orderFeedback": "Not yet. Start with the time on the latch line: dinner.",
+      "mapX": 0.62,
+      "mapY": 0.3,
+      "evidence": {
+        "name": "The Way to Kappabashi",
+        "icon": "map",
+        "description": "Hana's note of his way: out of the alley, left, to Kappabashi Street.",
+        "inscription": "Left out of the alley. Ten minutes on foot. Nabe-ya opens at 10 AM."
+      },
+      "ending": [
+        {
+          "by": "speaker",
+          "text": "He came back after closing. And I saw him!",
+          "speaker": "ken_ishida",
+          "portrait": "assets/seasons/season_06_tokyo/characters/ken_base.webp"
+        },
+        {
+          "by": "detective",
+          "text": "The prints and the sticker point the same way.",
+          "evidence": "s6_ep02_e2"
+        },
+        {
+          "by": "speaker",
+          "text": "I must sleep now. Please be careful.",
+          "speaker": "ken_ishida",
+          "portrait": "assets/seasons/season_06_tokyo/characters/ken_base.webp"
+        },
+        {
+          "by": "speaker",
+          "text": "Kappabashi sells everything for a kitchen!",
+          "speaker": "hana_sato",
+          "portrait": "assets/seasons/season_06_tokyo/characters/hana_base.webp"
+        },
+        {
+          "by": "narrator",
+          "text": "What did a man with a tube buy at midnight?"
+        }
+      ]
+    }
+  },
+  "hook": "A police officer saw the man!",
+  "learningGoal": {
+    "title": "A night log, places and the order of a night",
+    "titleKo": "야간 일지·위치 표현·밤의 순서 읽기"
+  },
+  "play": {
+    "objectives": [
+      "Show Officer Ishida what you found.",
+      "Search the alley with his log.",
+      "Find where the man waited.",
+      "Put Friday night in order."
+    ],
+    "intro": [
+      "Saturday, 8 AM. Asakusa, Tokyo.",
+      "You walk to the police box on the corner.",
+      "Officer Ishida works at night.",
+      "He writes everything in his night log.",
+      "Did he see a tall man with a tube?"
+    ],
+    "caseSummary": "Officer Ishida's night log says it all. The shop shut at 10 PM. At 10:30 PM, rain started. A tall man waited under the shed roof. Then he went in and took the tube. At 11:20 PM, Ishida saw him. He had a grey cap and a tube. His wet prints went left, to Kappabashi. A Nabe-ya sticker was in the bin. Now you go to Kappabashi Street.",
+    "place": "THE POLICE BOX, ASAKUSA",
+    "keyWords": [
+      "log",
+      "cap",
+      "prints",
+      "left",
+      "sticker"
+    ],
+    "glossary": {
+      "log": "일지(기록장)",
+      "officer": "경관",
+      "shift": "근무 시간",
+      "torch": "손전등",
+      "sticker": "스티커",
+      "prints": "발자국들",
+      "puddle": "물웅덩이",
+      "shed": "헛간",
+      "roll": "두루마리(테이프 한 롤)",
+      "step": "계단, 문간",
+      "towards": "~ 쪽으로",
+      "kappabashi": "갓파바시(주방용품 거리)",
+      "kneels": "무릎을 꿇다",
+      "faces": "~을 마주 보다",
+      "yawns": "하품하다",
+      "clever": "영리한",
+      "careful": "조심하는",
+      "footprint": "발자국"
+    }
+  },
+  "notes": [
+    "Season 6 Case 02 (planned, not generated). Takes s6_ep01_c1 (M1: the size-28 print, shown on the lacquer box card) and s6_ep01_c2 (final: the tape went on at dinner). Gives c1 MAN IN THE GREY CAP (M1), c2 WET FOOTPRINTS TO THE LEFT (M2), c3 AFTER CLOSING (M3); e1 night log, e2 Kappabashi price sticker (on the empty tape roll), e3 the dry ground under the shed (alley), e4 the way to Kappabashi (route).",
+    "01→02: opens Saturday 8 AM at the police box, Ishida finishing his night shift, the log on the desk. 02→03: ends Saturday about 9 AM in the back alley; Nabe-ya ('pot shop') on Kappabashi opens at 10. Case 03 finds three shops named Nabe-ya and chooses by the sticker's drawing.",
+    "Details this case adds (true to the bible): rain from 10:30 PM; Ishida's 11:40 PM walk of the alley with his torch; the man waited under the shed roof before going in at 11:10 PM; the latch tape bought at Kappabashi (its roll and sticker in the bin)."
+  ]
+}

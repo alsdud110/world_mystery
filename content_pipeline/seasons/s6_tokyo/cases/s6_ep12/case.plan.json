@@ -1,0 +1,858 @@
+{
+  "schemaVersion": 1,
+  "caseId": "s6_ep12",
+  "seasonId": "s6_tokyo",
+  "number": 12,
+  "actId": "act3",
+  "title": "The Ramen Cup",
+  "synopsis": [
+    "Sunday, 5 AM. Tsukiji Market, then the Ramen Cup.",
+    "The seventh step is read at last.",
+    "Can Hoshi-ya cook all seven steps in time?"
+  ],
+  "goal": "Find the seventh step. Then cook all seven steps.",
+  "characters": [
+    "hana_sato",
+    "chiyo_hoshi",
+    "taiga_hoshi",
+    "mika_sasaki",
+    "kenji_kaneda",
+    "goro_ono",
+    "riku_aoki"
+  ],
+  "locations": [
+    "tsukiji_market",
+    "ueno_park"
+  ],
+  "missions": [
+    {
+      "missionId": "s6_ep12_m1",
+      "slot": "m1",
+      "placeId": "s6_tokyo.tsukiji_stalls",
+      "puzzle": {
+        "paletteId": "scene_explore_choose",
+        "surface": "mission",
+        "engineTable": "explores",
+        "missionType": "multipleChoice",
+        "answerSpec": {
+          "answer": "dried_sardines",
+          "options": [
+            {
+              "id": "fresh_sardines",
+              "label": "Small silver fish on ice",
+              "feedback": "Silver fish, yes. But they are on ice, not dried."
+            },
+            {
+              "id": "dried_shrimp",
+              "label": "Small dried pink shrimp",
+              "feedback": "Dried, yes. But shrimp are not silver fish."
+            },
+            {
+              "id": "dried_sardines",
+              "label": "Small dried silver fish"
+            }
+          ]
+        },
+        "assetNeeds": [
+          "s6_tokyo.asset.tsukiji_stalls",
+          "s6_tokyo.asset.c12_basket_fresh_sardines",
+          "s6_tokyo.asset.c12_basket_dried_shrimp",
+          "s6_tokyo.asset.c12_basket_dried_sardines"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "Played as a look round (ExploreScene) of the market's own place picture: at Mika's stall the blue strip is read at last (the season's one telling of step 7, contract: 'A handful of dried sardines from Mika's stall, cooked slowly at the end.'); Mika says what sardines are and what dried means; then one of three baskets is chosen.",
+          "Each wrong basket shares one thing with the right one (silver fish, or dried): both words of the strip decide. The three baskets are drawn the same size, view and light; the right one first, the others reference it.",
+          "Why a 1925 strip names Mika's stall: the stall was her grandmother's, also called Mika (her talk after). Grandma Chiyo's mother bought there.",
+          "Areas, marks and guideAt read off the remade tsukiji_stalls.webp (the three baskets covered, Mika at her stall) on 2026-11-27."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s6_ep08_e4",
+          "use": "recall",
+          "note": "The Seventh Step: the blue strip from Taiga's notebook, read at last."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s6_ep12_c1",
+        "evidence": "s6_ep12_e1"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "application",
+        "objective": "파란 띠의 dried sardines와 미카의 설명(Sardines are small silver fish. Dried ones are hard and dry, not on ice.)을 읽고 두 조건을 모두 갖춘 바구니를 고른다.",
+        "skill": "vocabulary",
+        "expressions": [
+          "A handful of dried sardines",
+          "Sardines are small silver fish."
+        ]
+      },
+      "play": {
+        "title": "The Seventh Step",
+        "location": "MIKA'S STALL, TSUKIJI",
+        "story": [
+          "The market is busy before the sun comes up.",
+          "Grandma holds the blue strip in her hand.",
+          "\"Read it with me, Detective. At last.\""
+        ],
+        "letterIntro": "The blue strip, and Mika's words:",
+        "letter": "Step 7: A handful of dried sardines from Mika's stall,\ncooked slowly at the end.\nMika: \"Sardines are small silver fish.\"\n\"Dried ones are hard and dry, not on ice.\"",
+        "question": "Which basket holds step 7?",
+        "hints": [
+          "Read the strip. Then read Mika's words.",
+          "It must be dried. It must be silver fish."
+        ],
+        "successMessage": "Dried sardines! Mika laughs out loud.",
+        "transition": [
+          "Mika fills a bag. \"From my stall, for Hoshi-ya!\"",
+          "On the bag is a little wooden tile: E.",
+          "Grandma winks. \"I hid five tiles today. Find them all.\""
+        ],
+        "mapX": 0.6,
+        "mapY": 0.66,
+        "clue": {
+          "title": "The Seventh Step",
+          "value": "DRIED SARDINES · TILE E",
+          "note": "Mika's dried sardines, cooked slowly at the end. Tile: E.",
+          "symbol": "bag"
+        },
+        "evidence": {
+          "name": "Mika's Dried Sardines",
+          "icon": "bag",
+          "description": "A bag of small dried silver fish from Mika's stall. They are Hoshi-ya's seventh step."
+        },
+        "recall": {
+          "title": "The Seventh Step",
+          "prompt": "Where is Grandma's seventh step?",
+          "miss": "Find the blue strip from Taiga's notebook."
+        },
+        "explore": {
+          "picture": {
+            "file": "assets/seasons/season_06_tokyo/locations/tsukiji_stalls.webp",
+            "pixels": {
+              "width": 1536,
+              "height": 1024
+            },
+            "measuredOn": "sha256:5532f171e5522f8902032059dc8cce6d5f31170ed6eb302dbc35a026abd2a2a8"
+          },
+          "place": "Tsukiji Outer Market at dawn",
+          "task": "Find Mika's stall. Read the strip there.",
+          "nextTask": "Which basket holds step 7?",
+          "missLine": "Nothing here. Find Mika's fish stall.",
+          "guideAt": [
+            900,
+            960
+          ],
+          "spots": [
+            {
+              "id": "mika",
+              "kind": "document",
+              "title": "MIKA'S STALL",
+              "label": "A fish stall with ice",
+              "areas": [
+                [
+                  0,
+                  560,
+                  760,
+                  695
+                ]
+              ],
+              "mark": [
+                400,
+                640
+              ]
+            },
+            {
+              "id": "omelette",
+              "kind": "note",
+              "title": "SWEET EGG ROLLS",
+              "label": "A stall of golden egg rolls",
+              "areas": [
+                [
+                  960,
+                  510,
+                  1320,
+                  650
+                ]
+              ],
+              "mark": [
+                1130,
+                570
+              ],
+              "line": "Golden egg rolls. Not fish."
+            },
+            {
+              "id": "seaweed",
+              "kind": "note",
+              "title": "SEAWEED",
+              "label": "A stall of dark seaweed",
+              "areas": [
+                [
+                  1130,
+                  660,
+                  1536,
+                  900
+                ]
+              ],
+              "mark": [
+                1330,
+                770
+              ],
+              "line": "Dark, dry seaweed. Not fish."
+            },
+            {
+              "id": "baskets",
+              "kind": "choice",
+              "title": "MIKA'S BASKETS",
+              "label": "Three baskets at the front of Mika's stall",
+              "areas": [
+                [
+                  100,
+                  700,
+                  860,
+                  950
+                ]
+              ],
+              "mark": [
+                480,
+                820
+              ],
+              "requires": "mika",
+              "lockedLine": "Read something first.",
+              "unreadLine": "Read the blue strip at Mika's stall first."
+            }
+          ],
+          "others": [
+            {
+              "label": "The lanterns",
+              "areas": [
+                [
+                  1240,
+                  130,
+                  1536,
+                  360
+                ]
+              ],
+              "line": "Paper lanterns. The sun is not up yet."
+            }
+          ],
+          "choiceTitle": "MIKA'S BASKETS",
+          "choiceHow": "Tap one basket.",
+          "choicePixels": {
+            "width": 1024,
+            "height": 1024
+          },
+          "choices": [
+            {
+              "optionId": "fresh_sardines",
+              "picture": "assets/seasons/season_06_tokyo/cases/case_12/basket_fresh_sardines.webp",
+              "description": "small silver fish lying on ice"
+            },
+            {
+              "optionId": "dried_shrimp",
+              "picture": "assets/seasons/season_06_tokyo/cases/case_12/basket_dried_shrimp.webp",
+              "description": "a basket of small dried pink shrimp"
+            },
+            {
+              "optionId": "dried_sardines",
+              "picture": "assets/seasons/season_06_tokyo/cases/case_12/basket_dried_sardines.webp",
+              "description": "a basket of small dried silver fish"
+            }
+          ],
+          "opening": [
+            0,
+            20,
+            1536,
+            1000
+          ]
+        },
+        "talk": {
+          "speaker": "mika_sasaki",
+          "portrait": "assets/seasons/season_06_tokyo/characters/mika_base.webp",
+          "goal": "Why does the strip name Mika's stall?",
+          "after": {
+            "lines": [
+              {
+                "by": "speaker",
+                "text": "My sardines? In Hoshi-ya's secret?"
+              },
+              {
+                "by": "speaker",
+                "text": "This stall was my grandma's. She was Mika too!"
+              },
+              {
+                "by": "speaker",
+                "text": "So that is why Chiyo buys them!"
+              }
+            ]
+          }
+        },
+        "discovery": {
+          "type": "storyDiscovery",
+          "title": "STEP 7 AT LAST",
+          "detail": "Dried sardines from Mika's stall. Now Hoshi-ya can cook all seven steps."
+        }
+      }
+    },
+    {
+      "missionId": "s6_ep12_m2",
+      "slot": "m2",
+      "placeId": "s6_tokyo.ramen_cup",
+      "puzzle": {
+        "paletteId": "spot_difference",
+        "surface": "mission",
+        "engineTable": "compares",
+        "missionType": "spotDifferences",
+        "answerSpec": {
+          "answer": "slow_pot,ladle,lid,bowls",
+          "options": [
+            {
+              "id": "slow_pot",
+              "label": "The small pot on its low fire is gone"
+            },
+            {
+              "id": "ladle",
+              "label": "The big ladle is gone"
+            },
+            {
+              "id": "lid",
+              "label": "The big pot has no lid"
+            },
+            {
+              "id": "bowls",
+              "label": "The stack of bowls is gone"
+            }
+          ]
+        },
+        "assetNeeds": [
+          "s6_tokyo.asset.c12_stage_setup",
+          "s6_tokyo.asset.c12_stage_now"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "Played as spot the difference (SpotDifferences, CompareScene; Paris Case 02 M1's engine, CASE_CONTRACT.md's plan shape). The generator does not make it yet: the lead adds it.",
+          "Before: Grandma's set-up picture of Hoshi-ya's stage, ready for all seven steps. After: the stage as it is this morning, with only four changes: the small clay pot on its low fire at the right end of the table, the big ladle on its hook, the lid of the big pot, the stack of bowls. Step 7 is cooked slowly at the end (s6_ep05_c1), so the small pot on a low fire is the change that matters most.",
+          "The four areas were read off the two made pictures (the same view, 1536x1024) on 2026-11-27."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s6_ep05_c1",
+          "use": "answerDerivation",
+          "note": "What step seven does: the deep taste, cooked slowly at the end. It needs its own small pot on a low fire."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s6_ep12_c2",
+        "evidence": "s6_ep12_e2"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "application",
+        "objective": "할머니의 메모(The last step is cooked slowly, at the end. It needs its own small pot on a low fire.)를 읽고, 준비 그림과 지금의 무대를 비교해 빠진 것을 모두 찾는다.",
+        "skill": "sentenceMeaning",
+        "expressions": [
+          "cooked slowly, at the end",
+          "its own small pot on a low fire"
+        ]
+      },
+      "play": {
+        "title": "What Is Missing?",
+        "location": "THE RAMEN CUP, UENO PARK",
+        "story": [
+          "Ueno Park, 6 AM. The tasting is at 2 PM.",
+          "Hoshi-ya's stage is ready. Or is it?",
+          "Grandma shows you her set-up picture."
+        ],
+        "letterIntro": "Grandma's note on her set-up picture:",
+        "letter": "My stage, ready to cook all seven steps.\nThe last step is cooked slowly, at the end.\nIt needs its own small pot on a low fire.\nFind what is still missing. Then we can cook.",
+        "question": "What is missing from Hoshi-ya's stage?",
+        "hints": [
+          "Look at each end of the long table.",
+          "Step 7 cooks slowly. What does it need?"
+        ],
+        "successMessage": "All four found! Hana and Taiga run to get them.",
+        "transition": [
+          "Mr. Ono brings his own small clay pot. \"Borrow it!\"",
+          "In the box of bowls: two tiles, A and S.",
+          "The stage is ready. The cooking can start."
+        ],
+        "mapX": 0.62,
+        "mapY": 0.24,
+        "clue": {
+          "title": "Ready to Cook",
+          "value": "SMALL POT, LOW FIRE · TILES A, S",
+          "note": "Step 7 needs a small pot on a low fire. Tiles: A and S.",
+          "symbol": "frame"
+        },
+        "evidence": {
+          "name": "Grandma's Set-up Picture",
+          "icon": "frame",
+          "description": "Grandma's picture of Hoshi-ya's stage. Big pots, a ladle, bowls. A small pot on a low fire."
+        },
+        "compare": {
+          "before": {
+            "file": "assets/seasons/season_06_tokyo/cases/case_12/stage_setup.webp",
+            "measuredOn": "sha256:4d9f054c8b9614a01cc45b2193f5ca80ddf049f163e9eb1640496d103baf3251"
+          },
+          "after": {
+            "file": "assets/seasons/season_06_tokyo/cases/case_12/stage_now.webp",
+            "measuredOn": "sha256:4cae174cdd50eec695b5de2c49e96c5f12c045fe239e724a81d3c39f7cf1d085"
+          },
+          "pixels": {
+            "width": 1536,
+            "height": 1024
+          },
+          "beforeLabel": "GRANDMA'S PICTURE",
+          "afterLabel": "THE STAGE NOW",
+          "task": "Tap each thing that is missing now.",
+          "missLine": "That is the same. Look again.",
+          "changes": [
+            {
+              "optionId": "slow_pot",
+              "area": [
+                1065,
+                530,
+                1245,
+                710
+              ],
+              "found": "The small pot on a low fire! For step 7.",
+              "checklist": "Small pot, low fire"
+            },
+            {
+              "optionId": "ladle",
+              "area": [
+                165,
+                255,
+                260,
+                600
+              ],
+              "found": "The big ladle. We need it to serve.",
+              "checklist": "Big ladle"
+            },
+            {
+              "optionId": "lid",
+              "area": [
+                380,
+                425,
+                620,
+                512
+              ],
+              "found": "The big pot's lid. It keeps the heat in.",
+              "checklist": "Pot lid"
+            },
+            {
+              "optionId": "bowls",
+              "area": [
+                875,
+                580,
+                1020,
+                705
+              ],
+              "found": "The bowls! The people need bowls.",
+              "checklist": "Stack of bowls"
+            }
+          ]
+        },
+        "talk": {
+          "speaker": "chiyo_hoshi",
+          "portrait": "assets/seasons/season_06_tokyo/characters/chiyo_base.webp",
+          "goal": "Get the stage ready for all seven steps.",
+          "before": {
+            "lines": [
+              {
+                "by": "speaker",
+                "text": "Step 7 is not quick, Detective."
+              },
+              {
+                "by": "speaker",
+                "text": "It cooks slowly, at the very end."
+              },
+              {
+                "by": "detective",
+                "text": "Then nothing must be missing."
+              }
+            ]
+          }
+        },
+        "discovery": {
+          "type": "deduction",
+          "title": "A POT FOR STEP 7",
+          "detail": "The last step cooks slowly on a low fire. Now the stage has everything."
+        }
+      }
+    },
+    {
+      "missionId": "s6_ep12_m3",
+      "slot": "m3",
+      "placeId": "s6_tokyo.ramen_cup",
+      "puzzle": {
+        "paletteId": "order_sequence",
+        "surface": "mission",
+        "engineTable": null,
+        "missionType": "sequence",
+        "answerSpec": {
+          "answer": "water,boil,onion,six,out,soy,sardines",
+          "options": [
+            {
+              "id": "soy",
+              "label": "Add soy sauce"
+            },
+            {
+              "id": "sardines",
+              "label": "Cook the sardines slowly"
+            },
+            {
+              "id": "onion",
+              "label": "Add onion and ginger"
+            },
+            {
+              "id": "sugar",
+              "label": "Add a cup of sugar"
+            },
+            {
+              "id": "water",
+              "label": "Put the bones in cold water"
+            },
+            {
+              "id": "out",
+              "label": "Take the bones out"
+            },
+            {
+              "id": "six",
+              "label": "Cook for six hours"
+            },
+            {
+              "id": "boil",
+              "label": "Boil the bones for one hour"
+            }
+          ],
+          "codeLength": 7
+        },
+        "assetNeeds": [],
+        "status": "ready",
+        "notes": [
+          "The seven steps as Case 05 M1 gives steps 1 to 6 (chicken bones in cold water; boil one hour; onion and ginger; six hours; bones out; soy sauce) and the blue strip gives step 7 (the dried sardines, cooked slowly at the end). Hana's sugar (Case 05's joke) is the extra option, left out.",
+          "Grandma says the steps out of order, each with its before/after words; the options are listed soy, sardines, onion, sugar, water, out, six, boil: never in the answer's order.",
+          "Case 05 ordered steps 1 to 6 from Grandma's quick notes; here the player cooks all seven for the first time, from her spoken words (different lines), with the new last step."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s6_ep12_c1",
+          "use": "answerDerivation",
+          "note": "Step 7: the dried sardines, cooked slowly at the end."
+        },
+        {
+          "ref": "s6_ep12_c2",
+          "use": "textMention",
+          "note": "The small pot on a low fire is ready."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s6_ep12_c3",
+        "evidence": "s6_ep12_e3"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "comprehension",
+        "objective": "할머니가 순서 없이 말한 요리 단계(first, then, after, last of all)를 읽고 일곱 단계를 순서대로 놓으며, 하나의 농담(설탕)은 뺀다.",
+        "skill": "sentenceMeaning",
+        "expressions": [
+          "Last of all, step 7",
+          "after the bones come out"
+        ]
+      },
+      "play": {
+        "title": "Seven Steps",
+        "location": "HOSHI-YA'S STAGE",
+        "story": [
+          "Taiga lights the fires.",
+          "Grandma talks while she cooks. Her steps come out mixed up.",
+          "\"Help Taiga, Detective. Put them in order.\""
+        ],
+        "letterIntro": "Grandma says, as she cooks:",
+        "letter": "\"Last of all, step 7: the sardines, slowly.\"\n\"First, the bones go in cold water.\"\n\"Then boil them for one hour.\"\n\"After that hour, the onion and ginger go in.\"\n\"Six hours of cooking come after the onion and ginger.\"\n\"Six hours done? Take the bones out.\"\n\"Soy sauce goes in after the bones come out.\"\n\"Sugar? Never! Hana is joking.\"",
+        "question": "Put Hoshi-ya's seven steps in order.",
+        "hints": [
+          "Find the words first, then and last of all.",
+          "Sugar is a joke. Leave one out."
+        ],
+        "successMessage": "All seven steps, in order! The broth smells wonderful.",
+        "transition": [
+          "The sardines cook slowly in Mr. Ono's small pot.",
+          "Under the soy sauce bottle: two tiles, H and R.",
+          "\"That makes five,\" says Hana. \"E, A, S, H, R.\""
+        ],
+        "orderFeedback": "Listen to Grandma again. What comes first? What comes last?",
+        "mapX": 0.62,
+        "mapY": 0.24,
+        "clue": {
+          "title": "All Seven Steps",
+          "value": "SEVEN STEPS · TILES H, R",
+          "note": "Bones, boil, onion and ginger, six hours. Bones out, soy sauce, sardines. Tiles: H and R.",
+          "symbol": "clock"
+        },
+        "evidence": {
+          "name": "Hoshi-ya's Broth",
+          "icon": "clock",
+          "description": "Hoshi-ya's broth, cooked with all seven steps. The last step is Mika's sardines, cooked slowly."
+        },
+        "discovery": {
+          "type": "deduction",
+          "title": "THE WHOLE RECIPE",
+          "detail": "Six steps from the scroll, one from the blue strip. The broth is whole again."
+        }
+      }
+    }
+  ],
+  "final": {
+    "missionId": "s6_ep12_final",
+    "slot": "final",
+    "placeId": "s6_tokyo.ramen_cup",
+    "puzzle": {
+      "paletteId": "letter_tile_lock",
+      "surface": "finalMission",
+      "engineTable": null,
+      "missionType": "letterLock",
+      "answerSpec": {
+        "answer": "SHARE",
+        "options": [
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "s",
+            "label": "S"
+          },
+          {
+            "id": "h",
+            "label": "H"
+          },
+          {
+            "id": "r",
+            "label": "R"
+          }
+        ]
+      },
+      "assetNeeds": [],
+      "status": "ready",
+      "notes": [
+        "The season's last letter-collecting final (CLAUDE.md §20): the five tiles Grandma hid and the detective found in this case's missions (M1: E on Mika's bag; M2: A and S in the box of bowls; M3: H and R under the soy sauce bottle) spell SHARE, read on her recipe box's lid: a recipe is for giving to others.",
+        "The tiles are listed E, A, S, H, R (the order found), so the letter never spells the answer. HEARS, HARES and SHEAR can be made too; each has its own line back to the lid.",
+        "The ending closes the season (story bible ending): the broth is cooked with all seven steps; Mr. Kaneda says sorry; Grandma gives every child a simple family recipe card."
+      ]
+    },
+    "clueInputs": [
+      {
+        "ref": "s6_ep12_c1",
+        "use": "answerDerivation",
+        "note": "Tile E, on Mika's bag."
+      },
+      {
+        "ref": "s6_ep12_c2",
+        "use": "answerDerivation",
+        "note": "Tiles A and S, in the box of bowls."
+      },
+      {
+        "ref": "s6_ep12_c3",
+        "use": "answerDerivation",
+        "note": "Tiles H and R, under the soy sauce bottle."
+      },
+      {
+        "ref": "s6_ep11_e4",
+        "use": "evidenceLink",
+        "note": "Mr. Kaneda's confession: he took what was not his; today he says sorry."
+      }
+    ],
+    "clueOutputs": {
+      "evidence": "s6_ep12_e4"
+    },
+    "learning": {
+      "dependency": "essential",
+      "level": "recall",
+      "objective": "상자 뚜껑의 A recipe is for giving to others를 읽고 다섯 타일로 SHARE를 만든다.",
+      "skill": "vocabulary",
+      "expressions": [
+        "A recipe is for giving to others.",
+        "You give some, and you keep some too."
+      ],
+      "recallFrom": "s6_ep12_m3"
+    },
+    "play": {
+      "title": "Grandma's Recipe Box",
+      "location": "THE RAMEN CUP, UENO PARK",
+      "story": [
+        "2 PM. People line up at Hoshi-ya's stage.",
+        "Grandma takes out a small wooden box.",
+        "\"My family recipe cards. The lock needs five letters.\""
+      ],
+      "letterIntro": "On the box lid, Grandma wrote:",
+      "letter": "Five tiles: E, A, S, H, R.\nA recipe is not for keeping in a box.\nIt is not for taking, either.\nA recipe is for giving to others.\nYou give some, and you keep some too.\nSpell what we do with a recipe.",
+      "question": "What do we do with a recipe? Use the five tiles.",
+      "hints": [
+        "Read the lid. A recipe is for others.",
+        "It starts with S. You give some, and keep some."
+      ],
+      "successMessage": "SHARE! The recipe box opens.",
+      "transition": [
+        "Every bowl at Hoshi-ya's stage is empty.",
+        "Taiga writes step 7 in his notebook. Grandma lets him.",
+        "Hoshi-ya will cook for a hundred more years."
+      ],
+      "feedback": {
+        "HEARS": "Hears? Read the lid again. What do we do with it?",
+        "HARES": "Hares are animals! What do we do with a recipe?",
+        "SHEAR": "Shear means cut. Read the lid again."
+      },
+      "orderFeedback": "All five tiles are right. Now put them in order.",
+      "mapX": 0.62,
+      "mapY": 0.24,
+      "evidence": {
+        "name": "A Family Recipe Card",
+        "icon": "letter",
+        "description": "A simple family recipe card. Grandma gave one to every child at the Cup.",
+        "inscription": "SHARE"
+      },
+      "evidenceLinkLine": "Mr. Kaneda took a recipe. Today, Grandma shares hers.",
+      "lockTitle": "GRANDMA'S RECIPE BOX",
+      "ending": [
+        {
+          "by": "narrator",
+          "text": "The broth is cooked with all seven steps."
+        },
+        {
+          "by": "speaker",
+          "text": "Step 7, slowly, at the end. Just like Grandma.",
+          "speaker": "taiga_hoshi",
+          "portrait": "assets/seasons/season_06_tokyo/characters/taiga_base.webp"
+        },
+        {
+          "by": "speaker",
+          "text": "My sardines, in the best broth in Tokyo!",
+          "speaker": "mika_sasaki",
+          "portrait": "assets/seasons/season_06_tokyo/characters/mika_base.webp"
+        },
+        {
+          "by": "speaker",
+          "text": "Mrs. Hoshi, I am sorry. I took what was not mine.",
+          "speaker": "kenji_kaneda",
+          "portrait": "assets/seasons/season_06_tokyo/characters/kenji_base.webp",
+          "evidence": "s6_ep11_e4"
+        },
+        {
+          "by": "speaker",
+          "text": "Then taste this, Mr. Kaneda. And make your own.",
+          "speaker": "chiyo_hoshi",
+          "portrait": "assets/seasons/season_06_tokyo/characters/chiyo_base.webp"
+        },
+        {
+          "by": "speaker",
+          "text": "Hmph. Not bad. Mine is still better!",
+          "speaker": "goro_ono",
+          "portrait": "assets/seasons/season_06_tokyo/characters/goro_base.webp"
+        },
+        {
+          "by": "speaker",
+          "text": "A second bowl for me, please!",
+          "speaker": "riku_aoki",
+          "portrait": "assets/seasons/season_06_tokyo/characters/riku_base.webp"
+        },
+        {
+          "by": "speaker",
+          "text": "A card for every child. Cook it at home!",
+          "speaker": "chiyo_hoshi",
+          "portrait": "assets/seasons/season_06_tokyo/characters/chiyo_base.webp"
+        },
+        {
+          "by": "detective",
+          "text": "A recipe is for sharing, not stealing.",
+          "evidence": "s6_ep12_e4"
+        },
+        {
+          "by": "speaker",
+          "text": "SHARE. Now, who wants a bowl? Let's go!",
+          "speaker": "hana_sato",
+          "portrait": "assets/seasons/season_06_tokyo/characters/hana_base.webp"
+        }
+      ]
+    }
+  },
+  "hook": "A blue strip, a bag of fish, a big pot.",
+  "learningGoal": {
+    "title": "Reading a recipe: first, then, after, last of all",
+    "titleKo": "요리법 읽기: first, then, after, last of all"
+  },
+  "play": {
+    "objectives": [
+      "Read the seventh step and find it.",
+      "Find what is missing from the stage.",
+      "Cook the seven steps in order.",
+      "Open Grandma's recipe box."
+    ],
+    "intro": [
+      "Sunday, 5 AM. Tsukiji Outer Market.",
+      "Steam rises from the little stalls.",
+      "Today is the Tokyo Ramen Cup.",
+      "Grandma Chiyo holds the blue strip. Taiga holds the big pot.",
+      "They walk to Mika's fish stall."
+    ],
+    "caseSummary": "At dawn, Grandma read the blue strip at last. Step 7: a handful of Mika's dried sardines. They cook slowly at the end. The stage needed a small pot on a low fire. Mr. Ono lent his. Taiga and Grandma cooked all seven steps in order. The five tiles spelled SHARE. Mr. Kaneda took the scroll on Friday night. He was the man in the grey cap, and K. in the guest book. He left it in locker 0815, so the search would stop. Taiga had hidden step 7 to keep it safe. He phoned from Shibuya. Mr. Ono was at the bath, not in Asakusa. Today Mr. Kaneda said sorry. Grandma gave every child a family recipe card.",
+    "place": "UENO PARK, TOKYO",
+    "keyWords": [
+      "first",
+      "then",
+      "after",
+      "last",
+      "share"
+    ],
+    "glossary": {
+      "sardines": "정어리",
+      "dried": "말린",
+      "handful": "한 줌",
+      "stall": "가판대, 노점",
+      "market": "시장",
+      "shrimp": "새우",
+      "silver": "은색의",
+      "ice": "얼음",
+      "basket": "바구니",
+      "tile": "타일, 글자 조각",
+      "tiles": "글자 조각들",
+      "stage": "무대",
+      "ladle": "국자",
+      "lid": "뚜껑",
+      "bowls": "그릇들",
+      "slowly": "천천히",
+      "broth": "국물",
+      "ginger": "생강",
+      "onion": "양파",
+      "bones": "뼈",
+      "soy": "간장(콩)",
+      "sauce": "소스",
+      "boil": "끓이다",
+      "recipe": "요리법",
+      "share": "나누다",
+      "lock": "자물쇠",
+      "tasting": "시식",
+      "dawn": "새벽",
+      "wonderful": "아주 좋은",
+      "hares": "산토끼들",
+      "shear": "(털을) 깎다",
+      "steam": "김",
+      "egg": "달걀",
+      "seaweed": "김, 해초"
+    }
+  },
+  "notes": [
+    "Season 6 Case 12, the season's last case (coreMystery.resolvedCase). Opens where Case 11 ends: 'Tomorrow at dawn, we go to Tsukiji.' Sunday 5 AM at Mika's stall, then the Tokyo Ramen Cup in Ueno Park.",
+    "Every season question is closed (story bible mysteryQuestions): the seventh step is read here (M1); Hoshi-ya cooks at the Cup with all seven steps (M3, final); the case summary and ending recall the others (the man in the grey cap and K. = Mr. Kaneda, locker 0815, Taiga hid step 7 and phoned, Mr. Ono cleared, why the locker, Mr. Kaneda's voice and his sorry).",
+    "Mr. Kaneda is never punished on screen: he says sorry, and Grandma offers him a bowl (kid-safe; theme: sharing, not stealing).",
+    "Reading count: M3 (order_sequence) and the final (letter_tile_lock), as the contract's grid. M2 is spot_difference (generator support added by the lead)."
+  ]
+}

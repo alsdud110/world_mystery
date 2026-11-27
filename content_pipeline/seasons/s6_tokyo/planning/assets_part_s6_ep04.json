@@ -1,0 +1,219 @@
+[
+  {
+    "assetId": "s6_tokyo.asset.c04_station_lockers",
+    "type": "scene",
+    "use": "puzzle",
+    "subject": "s6_tokyo.c04_station_lockers",
+    "caseIds": [
+      "s6_ep04"
+    ],
+    "description": "Case 04 M1's look round: the locker corner of Tokyo Station's domed hall, with the board by the lockers, a staff cart and the arch to the north side.",
+    "prompt": "Inside the domed entrance hall of Tokyo Station on a bright Tuesday morning, seen from the middle of the floor. The cream and gold octagonal dome with carved reliefs fills the top fifth of the picture. On the left, filling the left fifth of the width from a quarter of the height down to near the floor, a tall red-brick arch opens onto a lit corridor. In the lower middle, a little left of centre, a small grey staff cart with a few lost umbrellas and bags in it stands on the stone floor, about a sixth of the picture wide. In the right third, from a third of the height down to near the floor, a long wall of grey coin lockers with many small doors, some with a key in the lock and some without. Just left of the lockers, at chest height, a plain white board fixed to the wall, about a ninth of the picture wide, with a small dark green drawing of a locker door and a key at its top and the rest left blank. A few travellers far away, small. No writing, letters or numbers anywhere.",
+    "stylePreset": "tokyo_scene",
+    "width": 1536,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_06_tokyo/cases/case_04/station_lockers.webp",
+    "references": [
+      "s6_tokyo.asset.station_dome"
+    ],
+    "status": "planned",
+    "notes": [
+      "UNMEASURED: the board [790,330,960,560], the lockers [1000,300,1500,880], the cart [520,640,760,900] and the arch [60,250,380,860] are where the prompt puts them; measure on the made picture and correct the plan."
+    ]
+  },
+  {
+    "assetId": "s6_tokyo.asset.c04_door_clock_umbrella",
+    "type": "scene",
+    "use": "puzzle",
+    "subject": "s6_tokyo.c04_door_clock_umbrella",
+    "caseIds": [
+      "s6_ep04"
+    ],
+    "description": "The right picture of Case 04 M1: the Lost and Found door, an umbrella sign on it and a big round clock over it.",
+    "prompt": "In a red-brick corridor of Tokyo Station, one dark wooden door seen straight on in the middle of the picture, filling a third of the width and most of the height. Over the door, fixed to the bricks, a big round station clock with a white face, black hands and no numbers. On the door at eye height, a small square sign showing a simple white umbrella drawing on dark blue. Polished stone floor, warm lamps along the walls, nobody there. No writing, letters or numbers anywhere.",
+    "stylePreset": "tokyo_scene",
+    "width": 1536,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_06_tokyo/cases/case_04/door_clock_umbrella.webp",
+    "references": [],
+    "status": "planned",
+    "notes": [
+      "Drawn first; the two wrong doors reference it so only the named thing differs."
+    ]
+  },
+  {
+    "assetId": "s6_tokyo.asset.c04_door_lamp_umbrella",
+    "type": "scene",
+    "use": "puzzle",
+    "subject": "s6_tokyo.c04_door_lamp_umbrella",
+    "caseIds": [
+      "s6_ep04"
+    ],
+    "description": "A wrong picture of Case 04 M1: the same door with the umbrella sign, but a round lamp over it, no clock.",
+    "prompt": "The same picture exactly as the reference: the same red-brick corridor and the same dark wooden door with the same small white umbrella sign on dark blue, with only this change: over the door there is a round frosted glass lamp, not a clock. No clock anywhere. No writing, letters or numbers anywhere.",
+    "stylePreset": "tokyo_scene",
+    "width": 1536,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_06_tokyo/cases/case_04/door_lamp_umbrella.webp",
+    "references": [
+      "s6_tokyo.asset.c04_door_clock_umbrella"
+    ],
+    "status": "planned"
+  },
+  {
+    "assetId": "s6_tokyo.asset.c04_door_clock_bag",
+    "type": "scene",
+    "use": "puzzle",
+    "subject": "s6_tokyo.c04_door_clock_bag",
+    "caseIds": [
+      "s6_ep04"
+    ],
+    "description": "A wrong picture of Case 04 M1: the same door under the same big clock, but its sign shows a suitcase, not an umbrella.",
+    "prompt": "The same picture exactly as the reference: the same red-brick corridor, the same dark wooden door and the same big round clock over it, with only this change: the small square sign on the door shows a simple white suitcase drawing on dark blue, not an umbrella. No umbrella anywhere. No writing, letters or numbers anywhere.",
+    "stylePreset": "tokyo_scene",
+    "width": 1536,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_06_tokyo/cases/case_04/door_clock_bag.webp",
+    "references": [
+      "s6_tokyo.asset.c04_door_clock_umbrella"
+    ],
+    "status": "planned"
+  },
+  {
+    "assetId": "s6_tokyo.asset.c04_lost_found_shelves",
+    "type": "scene",
+    "use": "puzzle",
+    "subject": "s6_tokyo.c04_lost_found_shelves",
+    "caseIds": [
+      "s6_ep04"
+    ],
+    "description": "Case 04 M2's search: the back room of the Lost and Found, its shelves, a teddy bear, a window and the clerk's desk; the three long finds are laid by the app.",
+    "prompt": "The back room of a tidy Lost and Found office in a big Tokyo train station, seen straight on. Tall pale metal shelves fill the back wall across the left two thirds. On the top shelf, across the upper part of the picture, lost hats and handbags with blank paper tags. On the middle shelf, at the left, cardboard boxes of lost gloves; a little left of the centre, sitting on the middle shelf, a big brown teddy bear about a tenth of the picture wide, with an empty patch of shelf just to its right. The bottom shelf on the left is clear and empty, a long bare strip of shelf. On the right wall, high up, a window onto train platforms, and the patch of wall just left of the window is plain and empty down to the floor. In the lower right, a small clerk's desk with a few papers. No tubes and no umbrellas anywhere. Bright neutral light, nobody there. No writing, letters or numbers anywhere.",
+    "stylePreset": "tokyo_scene",
+    "width": 1536,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_06_tokyo/cases/case_04/lost_found_shelves.webp",
+    "references": [
+      "s6_tokyo.asset.lost_and_found"
+    ],
+    "status": "planned",
+    "notes": [
+      "UNMEASURED: the teddy bear [640,360,790,580], the empty patch to its right [800,360,980,520], the bare bottom shelf [160,740,560,880], the wall by the window [1110,300,1240,780], the window [1250,140,1490,520] and the desk [960,640,1100,900] are where the prompt puts them; measure on the made picture.",
+      "The grey tube, the umbrella and the star tube are cut-outs laid by the app (finds), so the scene shows none of them."
+    ]
+  },
+  {
+    "assetId": "s6_tokyo.asset.c04_find_grey_tube",
+    "type": "object",
+    "use": "puzzle",
+    "subject": "s6_tokyo.c04_find_grey_tube",
+    "caseIds": [
+      "s6_ep04"
+    ],
+    "description": "Case 04 M2's find: a plain grey cardboard poster tube, lying flat.",
+    "prompt": "A long plain grey cardboard poster tube with grey plastic end caps, no star and no decoration, lying flat on its side across the middle of the picture, seen a little from above, alone on a plain flat pure white background with nothing else in the picture, the whole thing inside the frame with a clear white margin all round, to lie on a metal shelf. No writing, letters or numbers.",
+    "stylePreset": "object",
+    "width": 1024,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_06_tokyo/cases/case_04/find_grey_tube.webp",
+    "references": [],
+    "status": "planned",
+    "notes": [
+      "Made on a plain white background (gpt-image-2 makes no transparency); the background is cut away after making, before the search is measured: the game lays it on the scene as a cut-out."
+    ]
+  },
+  {
+    "assetId": "s6_tokyo.asset.c04_find_umbrella",
+    "type": "object",
+    "use": "puzzle",
+    "subject": "s6_tokyo.c04_find_umbrella",
+    "caseIds": [
+      "s6_ep04"
+    ],
+    "description": "Case 04 M2's find: a long closed black umbrella, standing upright.",
+    "prompt": "A long closed black umbrella with a curved wooden handle, standing upright and leaning very slightly, filling the height of the picture in its middle, alone on a plain flat pure white background with nothing else in the picture, the whole thing inside the frame with a clear white margin all round, with a soft contact shadow at its tip, to stand against a wall. No writing, letters or numbers.",
+    "stylePreset": "object",
+    "width": 1024,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_06_tokyo/cases/case_04/find_umbrella.webp",
+    "references": [],
+    "status": "planned",
+    "notes": [
+      "Made on a plain white background (gpt-image-2 makes no transparency); the background is cut away after making, before the search is measured: the game lays it on the scene as a cut-out."
+    ]
+  },
+  {
+    "assetId": "s6_tokyo.asset.c04_find_star_tube",
+    "type": "object",
+    "use": "puzzle",
+    "subject": "s6_ep04_e2",
+    "caseIds": [
+      "s6_ep04"
+    ],
+    "description": "Case 04 M2's find and evidence: Hoshi-ya's long black lacquer tube with a small gold star on its cap, lying flat.",
+    "prompt": "A long black lacquer tube with a small gold star on its round cap, the same tube as the reference, lying flat on its side across the middle of the picture with the star cap at the right end and clearly seen, alone on a plain flat pure white background with nothing else in the picture, the whole thing inside the frame with a clear white margin all round, to lie on a metal shelf. No writing, letters or numbers.",
+    "stylePreset": "object",
+    "width": 1024,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_06_tokyo/cases/case_04/find_star_tube.webp",
+    "references": [
+      "s6_tokyo.asset.ev_recipe_scroll"
+    ],
+    "status": "planned",
+    "notes": [
+      "Made on a plain white background (gpt-image-2 makes no transparency); the background is cut away after making, before the search is measured: the game lays it on the scene as a cut-out."
+    ]
+  },
+  {
+    "assetId": "s6_tokyo.asset.c04_scroll_photo",
+    "type": "scene",
+    "use": "puzzle",
+    "subject": "s6_ep04_e3",
+    "caseIds": [
+      "s6_ep04"
+    ],
+    "description": "Case 04 M3's 'before': Grandma Chiyo's old photo of the open scroll, the blue strip in the roller's slot.",
+    "prompt": "Seen from straight above, an old Japanese paper scroll unrolled flat across a plain dark wooden counter. The cream paper runs from near the left edge to about seven tenths of the width, between a quarter and three quarters of the height, with six blocks of faint brush marks that cannot be read. At the scroll's left end, between three tenths and a half of the height, a red silk cord tied in a neat bow. At the right end, a round wooden roller standing up the picture at about three quarters of the width, from a third of the height down to four fifths; down the middle of the roller runs a thin straight slot, and a blue paper strip sits in that slot all the way down, its top end sticking out above the roller as a small blue tab between a seventh and a quarter of the height. Below the scroll, across the lower left, a long black lacquer tube with a small gold star on its round cap lies bare on the counter. Soft warm light. No letters or numbers anywhere.",
+    "stylePreset": "tokyo_scene",
+    "width": 1536,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_06_tokyo/cases/case_04/scroll_photo.webp",
+    "references": [
+      "s6_tokyo.asset.ev_recipe_scroll"
+    ],
+    "status": "planned",
+    "notes": [
+      "Drawn first; scroll_today references it and changes only four things.",
+      "UNMEASURED: the strip's tab [1080,140,1260,280], the slot [1100,330,1240,800], the tube [150,800,900,960] and the cord [60,300,260,560] are where the prompt puts them; measure on both made pictures."
+    ]
+  },
+  {
+    "assetId": "s6_tokyo.asset.c04_scroll_today",
+    "type": "scene",
+    "use": "puzzle",
+    "subject": "s6_tokyo.c04_scroll_today",
+    "caseIds": [
+      "s6_ep04"
+    ],
+    "description": "Case 04 M3's 'after': the found scroll on the counter today: the blue strip gone, the slot empty and clean, a rain cover on the tube, the cord untied.",
+    "prompt": "The same picture exactly as the reference, the same view, size, counter, scroll, roller and light, with only these changes: the blue paper strip is gone, so there is no blue tab above the roller and the thin slot down the roller is empty, clean bare wood, with no tear and no torn paper anywhere; the red silk cord at the scroll's left end lies loose and untied; the black tube with the gold star below now wears a clear plastic rain cover over its whole length. Nothing else changes. No letters or numbers anywhere.",
+    "stylePreset": "tokyo_scene",
+    "width": 1536,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_06_tokyo/cases/case_04/scroll_today.webp",
+    "references": [
+      "s6_tokyo.asset.c04_scroll_photo"
+    ],
+    "status": "planned"
+  }
+]

@@ -239,7 +239,7 @@ class _SpotDifferencesState extends State<SpotDifferences> {
         hints: widget.mission.hints,
         hintsShown: widget.hintsShown,
         onTip: widget.onHint,
-        documentLabel: "Painter's Note",
+        documentLabel: scene.noteLabel,
         onDocument: widget.onReread,
         onWhole: () => setState(() => _reset++),
       ),
@@ -278,7 +278,7 @@ class _ComparePicture extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Semantics(
-      label: painted ? 'The painting of the street' : 'The street as it really is',
+      label: painted ? scene.paintedSemantics : scene.realSemantics,
       child: GestureDetector(
         behavior: HitTestBehavior.opaque,
         onTapUp: (d) => onTap(Offset(d.localPosition.dx / size.width, d.localPosition.dy / size.height)),

@@ -1,0 +1,928 @@
+{
+  "schemaVersion": 1,
+  "caseId": "s6_ep11",
+  "seasonId": "s6_tokyo",
+  "number": 11,
+  "actId": "act3",
+  "title": "High Above Tokyo",
+  "synopsis": [
+    "Saturday, 3:30 PM. The Tokyo Skytree deck.",
+    "Mr. Kaneda wants the missing seventh step.",
+    "Can a paper strip catch him?"
+  ],
+  "goal": "Catch Mr. Kaneda with his own words. Find out why.",
+  "characters": [
+    "hana_sato",
+    "taiga_hoshi",
+    "kenji_kaneda",
+    "ken_ishida",
+    "goro_ono",
+    "chiyo_hoshi"
+  ],
+  "locations": [
+    "tokyo_skytree"
+  ],
+  "missions": [
+    {
+      "missionId": "s6_ep11_m1",
+      "slot": "m1",
+      "placeId": "s6_tokyo.skytree_deck",
+      "puzzle": {
+        "paletteId": "scene_explore_choose",
+        "surface": "mission",
+        "engineTable": "explores",
+        "missionType": "multipleChoice",
+        "answerSpec": {
+          "answer": "pillar_near",
+          "options": [
+            {
+              "id": "pillar_far",
+              "label": "Behind a tall pillar, by the lift",
+              "feedback": "Tall, yes. But the lift is far from the glass floor."
+            },
+            {
+              "id": "bench_near",
+              "label": "Behind a low bench, by the glass floor",
+              "feedback": "Near, yes. But a low bench hides nobody."
+            },
+            {
+              "id": "pillar_near",
+              "label": "Behind a tall pillar, by the glass floor"
+            }
+          ]
+        },
+        "assetNeeds": [
+          "s6_tokyo.asset.skytree_deck",
+          "s6_tokyo.asset.c11_wait_pillar_far",
+          "s6_tokyo.asset.c11_wait_bench_near",
+          "s6_tokyo.asset.c11_wait_pillar_near"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "Played as a look round (ExploreScene) of the deck's own place picture: the plan is read at the bench, then the places to wait are chosen. The message says 'missing': only the team and the thief knew step 7 was missing (s6_ep04_c3), so the meeting is a trap, and Officer Ishida must hear it unseen.",
+          "Each wrong place shares one thing with the right one (a tall pillar, or near the glass floor): both words of the plan's last line decide. The three choice pictures are drawn the same size and view; the right one is drawn first and the others reference it.",
+          "Areas, marks and guideAt read off the made picture on its 50-pixel grid sheet (2026-11-27)."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s6_ep04_c3",
+          "use": "answerDerivation",
+          "note": "The seventh step was taken out before the theft, and the team told nobody it was missing."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s6_ep11_c1",
+        "evidence": "s6_ep11_e1"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "application",
+        "objective": "메시지의 the missing seventh step이 범인만 아는 사실임을 읽고, 계획의 near the glass floor, behind something tall 두 조건을 모두 갖춘 기다릴 곳을 고른다.",
+        "skill": "grammarInContext",
+        "expressions": [
+          "near the glass floor",
+          "behind something tall"
+        ]
+      },
+      "play": {
+        "title": "Who Knew?",
+        "location": "THE SKYTREE DECK",
+        "story": [
+          "The deck is high above Tokyo.",
+          "Taiga holds his phone. His hands shake a little.",
+          "Mr. Ono lent Taiga his own recipe strip."
+        ],
+        "letterIntro": "Mr. Kaneda's message, and your plan:",
+        "letter": "Mr. Kaneda: \"Bring the missing seventh step to the Skytree deck.\"\n\"4 PM, Saturday. Meet me by the glass floor.\"\nWe told nobody that step 7 was missing.\nOnly we knew it. And the thief.\nOur plan: Officer Ishida must hear Mr. Kaneda.\nBut Mr. Kaneda must not see him.\nSo he waits near the glass floor, behind something tall.",
+        "question": "Where should Officer Ishida wait?",
+        "hints": [
+          "Read the last line of your plan.",
+          "He must be near. He must be hidden. Find both."
+        ],
+        "successMessage": "Behind the tall pillar. Close, and hidden!",
+        "transition": [
+          "Officer Ishida hides behind the pillar.",
+          "You, Hana and Taiga wait by the glass floor.",
+          "At 4 PM, the lift doors open. Mr. Kaneda!"
+        ],
+        "mapX": 0.82,
+        "mapY": 0.26,
+        "clue": {
+          "title": "The Missing Step",
+          "value": "\"THE MISSING SEVENTH STEP\"",
+          "note": "Mr. Kaneda knew step 7 was missing. Only the team and the thief knew.",
+          "symbol": "letter"
+        },
+        "evidence": {
+          "name": "Mr. Kaneda's Message",
+          "icon": "letter",
+          "description": "Sent to Taiga on Friday night. \"Bring the missing seventh step to the Skytree deck. 4 PM, Saturday.\""
+        },
+        "explore": {
+          "picture": {
+            "file": "assets/seasons/season_06_tokyo/locations/skytree_deck.webp",
+            "pixels": {
+              "width": 1536,
+              "height": 1024
+            },
+            "measuredOn": "sha256:3516ae966358d7a5fa58447a4a7d6b5567b94a407f208280f10796f73797d358"
+          },
+          "place": "The Skytree deck, high above Tokyo",
+          "task": "Find your plan on the bench.",
+          "nextTask": "Where should Officer Ishida wait?",
+          "missLine": "Nothing here. Read your plan first.",
+          "guideAt": [
+            950,
+            930
+          ],
+          "spots": [
+            {
+              "id": "plan",
+              "kind": "document",
+              "title": "YOUR PLAN",
+              "label": "The bench where Hana left the plan",
+              "areas": [
+                [
+                  50,
+                  690,
+                  515,
+                  990
+                ]
+              ],
+              "mark": [
+                280,
+                760
+              ]
+            },
+            {
+              "id": "glass",
+              "kind": "note",
+              "title": "THE GLASS FLOOR",
+              "label": "A square glass floor",
+              "areas": [
+                [
+                  530,
+                  640,
+                  1225,
+                  850
+                ]
+              ],
+              "mark": [
+                850,
+                740
+              ],
+              "line": "The street is far below your feet!"
+            },
+            {
+              "id": "telescope",
+              "kind": "note",
+              "title": "THE TELESCOPE",
+              "label": "A telescope by the window",
+              "areas": [
+                [
+                  105,
+                  420,
+                  220,
+                  665
+                ]
+              ],
+              "mark": [
+                160,
+                450
+              ],
+              "line": "You can see Asakusa. Hoshi-ya is there."
+            },
+            {
+              "id": "places",
+              "kind": "choice",
+              "title": "PLACES TO WAIT",
+              "label": "The far side of the deck",
+              "areas": [
+                [
+                  1140,
+                  30,
+                  1320,
+                  635
+                ]
+              ],
+              "mark": [
+                1230,
+                300
+              ],
+              "requires": "plan",
+              "lockedLine": "Read something first.",
+              "unreadLine": "Read your plan on the bench first."
+            }
+          ],
+          "others": [
+            {
+              "label": "The big windows",
+              "areas": [
+                [
+                  240,
+                  60,
+                  1130,
+                  410
+                ]
+              ],
+              "line": "All of Tokyo, small and far away."
+            }
+          ],
+          "choiceTitle": "PLACES TO WAIT",
+          "choiceHow": "Tap one place.",
+          "choicePixels": {
+            "width": 1536,
+            "height": 1024
+          },
+          "choices": [
+            {
+              "optionId": "pillar_far",
+              "picture": "assets/seasons/season_06_tokyo/cases/case_11/wait_pillar_far.webp",
+              "description": "a tall pillar by the lift doors, far away"
+            },
+            {
+              "optionId": "bench_near",
+              "picture": "assets/seasons/season_06_tokyo/cases/case_11/wait_bench_near.webp",
+              "description": "a low bench next to the glass floor"
+            },
+            {
+              "optionId": "pillar_near",
+              "picture": "assets/seasons/season_06_tokyo/cases/case_11/wait_pillar_near.webp",
+              "description": "a tall pillar next to the glass floor"
+            }
+          ],
+          "opening": [
+            0,
+            40,
+            1536,
+            1000
+          ]
+        },
+        "talk": {
+          "speaker": "taiga_hoshi",
+          "portrait": "assets/seasons/season_06_tokyo/characters/taiga_base.webp",
+          "goal": "Read Mr. Kaneda's message again.",
+          "before": {
+            "lines": [
+              {
+                "by": "speaker",
+                "text": "He wrote to me last night."
+              },
+              {
+                "by": "speaker",
+                "text": "He wants the seventh step. Today."
+              },
+              {
+                "by": "detective",
+                "text": "Then we read every word."
+              }
+            ]
+          }
+        },
+        "discovery": {
+          "type": "deduction",
+          "title": "ONLY THE THIEF KNEW",
+          "detail": "Nobody else knew step 7 was missing. Mr. Kaneda did."
+        }
+      }
+    },
+    {
+      "missionId": "s6_ep11_m2",
+      "slot": "m2",
+      "placeId": "s6_tokyo.skytree_deck",
+      "puzzle": {
+        "paletteId": "evidence_talk",
+        "surface": "mission",
+        "engineTable": "talks",
+        "missionType": "examine",
+        "answerSpec": {
+          "answer": "excuses"
+        },
+        "assetNeeds": [
+          "s6_tokyo.asset.char_kenji_base",
+          "s6_tokyo.asset.skytree_deck"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "Played as a talk in which evidence is shown (TalkScene) with Mr. Kaneda by the glass floor: four of his claims, each met by one card of the notebook (the grey cap, Nabe-ya's receipt, the transit card record, the water-bus ticket), three cards each, lit from the third miss. He answers each with an excuse and admits nothing yet: the decoy (M3) catches him.",
+          "His question line about the tube names 'a gold star' (Grandma's scroll card, s6_ep01_e3) though nobody said it: a first slip, noted by the detective. Taiga's line quotes the alley voice (s6_ep08_c3)."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s6_ep10_c1",
+          "use": "answerDerivation",
+          "note": "The grey cap on his coat stand: Officer Ishida knows it."
+        },
+        {
+          "ref": "s6_ep03_e1",
+          "use": "talkPresent",
+          "note": "Nabe-ya's receipt: a rain cover for a long tube, 11:42 PM."
+        },
+        {
+          "ref": "s6_ep10_e3",
+          "use": "talkPresent",
+          "note": "Transit card: Ginza 9:40, Tokyo 9:52 on Saturday."
+        },
+        {
+          "ref": "s6_ep09_e4",
+          "use": "talkPresent",
+          "note": "The broken alibi: his ticket is for the 7:20 PM boat."
+        },
+        {
+          "ref": "s6_ep08_c3",
+          "use": "textMention",
+          "note": "The voice in the alley: 'Our new cup noodle needs its secret.'"
+        },
+        {
+          "ref": "s6_ep01_e3",
+          "use": "textMention",
+          "note": "Grandma's scroll card: a black tube with a gold star."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s6_ep11_c2",
+        "evidence": "s6_ep11_e2"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "application",
+        "objective": "가네다의 말(I was not in Asakusa on Friday night. On Saturday morning, I was at home.)을 듣고, 그 말과 맞지 않는 증거 카드를 하나씩 보여 준다.",
+        "skill": "sentenceMeaning",
+        "expressions": [
+          "I was not in Asakusa on Friday night.",
+          "On Saturday morning, I was at home."
+        ]
+      },
+      "play": {
+        "title": "An Excuse for Everything",
+        "location": "THE GLASS FLOOR",
+        "story": [
+          "4 PM. Mr. Kaneda walks to the glass floor.",
+          "He sees you and smiles. \"Detective! What luck!\"",
+          "Taiga stands next to you."
+        ],
+        "letterIntro": "Your notebook says:",
+        "letter": "The grey cap: on his coat stand. Officer Ishida saw it.\nNabe-ya's receipt: a rain cover for a long tube, 11:42 PM.\nHis train card: Tokyo Station, Saturday, 9:52 AM.\nHis water-bus ticket: 7:20 PM, not 6:30.",
+        "question": "Show Mr. Kaneda the proof.",
+        "hints": [
+          "Listen to what he says. Then find the card against it.",
+          "A cap, a receipt, a train card, a ticket."
+        ],
+        "successMessage": "He has an excuse for everything. But no proof.",
+        "transition": [
+          "Mr. Kaneda stops smiling.",
+          "\"Enough! Taiga, give me the seventh step.\"",
+          "Taiga opens his notebook. Three paper strips are inside."
+        ],
+        "orderFeedback": "Answer what he says with one card.",
+        "mapX": 0.82,
+        "mapY": 0.26,
+        "clue": {
+          "title": "Only Excuses",
+          "value": "FOUR PROOFS, FOUR EXCUSES",
+          "note": "Cap, receipt, train card, ticket. Mr. Kaneda had only excuses.",
+          "symbol": "watch"
+        },
+        "evidence": {
+          "name": "Officer Ishida's Deck Notes",
+          "icon": "letter",
+          "description": "Behind the pillar, Officer Ishida wrote down each excuse. None of them fit the proof."
+        },
+        "interview": {
+          "speaker": "kenji_kaneda",
+          "portrait": "assets/seasons/season_06_tokyo/characters/kenji_base.webp",
+          "goal": "Show Mr. Kaneda what you know.",
+          "opening": [
+            {
+              "by": "speaker",
+              "text": "I only came to help Hoshi-ya!"
+            },
+            {
+              "by": "speaker",
+              "text": "The seventh step is safe with me."
+            },
+            {
+              "by": "detective",
+              "text": "First, a few questions, Mr. Kaneda."
+            }
+          ],
+          "questions": [
+            {
+              "id": "tube",
+              "text": "Do you know Hoshi-ya's scroll tube?",
+              "lines": [
+                {
+                  "by": "speaker",
+                  "text": "A black tube with a gold star?"
+                },
+                {
+                  "by": "speaker",
+                  "text": "No. I have never seen it."
+                },
+                {
+                  "by": "detective",
+                  "text": "I never said \"gold star,\" Mr. Kaneda."
+                }
+              ]
+            }
+          ],
+          "presents": [
+            {
+              "id": "cap",
+              "prompt": "Mr. Kaneda says: \"I was not in Asakusa on Friday night.\"",
+              "accepted": [
+                "s6_ep10_e1"
+              ],
+              "lines": [
+                {
+                  "by": "detective",
+                  "text": "Officer Ishida saw your grey cap at 11:20 PM."
+                },
+                {
+                  "by": "speaker",
+                  "text": "Many men have grey caps!"
+                }
+              ],
+              "miss": "That does not show Friday night.",
+              "offered": [
+                "s6_ep10_e3",
+                "s6_ep10_e1",
+                "s6_ep09_e4"
+              ],
+              "tell": "Which card came from his coat stand?",
+              "litAfter": 3
+            },
+            {
+              "id": "receipt",
+              "prompt": "He says: \"I never had a long tube.\"",
+              "accepted": [
+                "s6_ep03_e1"
+              ],
+              "lines": [
+                {
+                  "by": "detective",
+                  "text": "You bought a rain cover for a long tube."
+                },
+                {
+                  "by": "speaker",
+                  "text": "Lots of people buy rain covers."
+                }
+              ],
+              "miss": "That says nothing about a tube.",
+              "offered": [
+                "s6_ep03_e1",
+                "s6_ep10_e1",
+                "s6_ep10_e3"
+              ],
+              "tell": "Which paper came from Nabe-ya?",
+              "litAfter": 3,
+              "requires": [
+                "cap"
+              ]
+            },
+            {
+              "id": "station",
+              "prompt": "He says: \"On Saturday morning, I was at home.\"",
+              "accepted": [
+                "s6_ep10_e3"
+              ],
+              "lines": [
+                {
+                  "by": "detective",
+                  "text": "Your card was at Tokyo Station at 9:52."
+                },
+                {
+                  "by": "speaker",
+                  "text": "I... I take trains every day."
+                }
+              ],
+              "miss": "That does not show Saturday morning.",
+              "offered": [
+                "s6_ep09_e4",
+                "s6_ep10_e3",
+                "s6_ep03_e1"
+              ],
+              "tell": "Which card has his train times?",
+              "litAfter": 3,
+              "requires": [
+                "receipt"
+              ]
+            },
+            {
+              "id": "boat",
+              "prompt": "He says: \"Thursday, 6:30 PM: I was on the boat.\"",
+              "accepted": [
+                "s6_ep09_e4"
+              ],
+              "lines": [
+                {
+                  "by": "detective",
+                  "text": "Your ticket says 7:20 PM, not 6:30."
+                },
+                {
+                  "by": "detective",
+                  "text": "Taiga heard you: \"Our new cup noodle needs its secret.\""
+                },
+                {
+                  "by": "speaker",
+                  "text": "Boats are often late! Voices sound the same!"
+                }
+              ],
+              "miss": "That is not about the boat.",
+              "offered": [
+                "s6_ep10_e3",
+                "s6_ep10_e1",
+                "s6_ep09_e4"
+              ],
+              "tell": "Which card is the water-bus ticket?",
+              "litAfter": 3,
+              "requires": [
+                "station"
+              ]
+            }
+          ],
+          "finishWhen": [
+            "cap",
+            "receipt",
+            "station",
+            "boat"
+          ],
+          "finishLabel": "GO ON"
+        },
+        "discovery": {
+          "type": "newLead",
+          "title": "EXCUSES, NOT ANSWERS",
+          "detail": "He will not say it. But he still wants the seventh step."
+        }
+      }
+    },
+    {
+      "missionId": "s6_ep11_m3",
+      "slot": "m3",
+      "placeId": "s6_tokyo.skytree_deck",
+      "puzzle": {
+        "paletteId": "picture_choice",
+        "surface": "mission",
+        "engineTable": null,
+        "missionType": "imageChoice",
+        "answerSpec": {
+          "answer": "white_words",
+          "options": [
+            {
+              "id": "blue_words",
+              "label": "Strip A",
+              "feedback": "That is Grandma's blue strip! Never give him that.",
+              "altText": "a blue paper strip with lines of brush writing",
+              "picture": "assets/seasons/season_06_tokyo/cases/case_11/strip_blue_words.webp"
+            },
+            {
+              "id": "white_blank",
+              "label": "Strip B",
+              "feedback": "Nothing is on it. It must have a recipe step.",
+              "altText": "a white paper strip with nothing on it",
+              "picture": "assets/seasons/season_06_tokyo/cases/case_11/strip_white_blank.webp"
+            },
+            {
+              "id": "white_words",
+              "label": "Strip C",
+              "altText": "a white paper strip with lines of brush writing",
+              "picture": "assets/seasons/season_06_tokyo/cases/case_11/strip_white_words.webp"
+            }
+          ]
+        },
+        "assetNeeds": [
+          "s6_tokyo.asset.c11_strip_blue_words",
+          "s6_tokyo.asset.c11_strip_white_blank",
+          "s6_tokyo.asset.c11_strip_white_words"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "A picture choice with the names hidden: the plan says give Mr. Ono's strip (white, his soup's last step: s6_ep06_e2, recalled) with a recipe step on it, never Grandma's (the blue strip, s6_ep08_e4). Each wrong strip shares one thing with the right one (lines of writing, or white paper).",
+          "The three strips are drawn the same size, shape and view; Strip C (Mr. Ono's) is drawn first and the others reference it. If Case 06 or 08 plans pictures of these strips, the lead may use theirs here instead (same file for the same thing).",
+          "Mr. Kaneda reads Mr. Ono's strip and says 'This is not Hoshi-ya's seventh step': only someone who read steps 1 to 6 could tell. That is how he gives himself away (story bible, Case 11)."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s6_ep06_e2",
+          "use": "recall",
+          "note": "Mr. Ono's own recipe strip: white, his soup's last step."
+        },
+        {
+          "ref": "s6_ep08_e4",
+          "use": "answerDerivation",
+          "note": "Grandma's seventh step is on the blue strip, in Taiga's notebook: never give it."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s6_ep11_c3",
+        "evidence": "s6_ep11_e3"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "recall",
+        "objective": "계획(Give Mr. Kaneda Mr. Ono's strip. It must have a recipe step on it.)과 오노 씨의 띠 증거를 떠올려, 세 종이띠 중 가네다에게 줄 미끼를 고른다.",
+        "skill": "vocabulary",
+        "expressions": [
+          "It must have a recipe step on it.",
+          "Never give him Grandma's strip!"
+        ]
+      },
+      "play": {
+        "title": "The Decoy",
+        "location": "THE GLASS FLOOR",
+        "story": [
+          "Taiga's notebook holds three paper strips.",
+          "Mr. Kaneda holds out his hand.",
+          "Taiga looks at you."
+        ],
+        "letterIntro": "Your plan, from this morning:",
+        "letter": "Mr. Ono lent us his own recipe strip.\nGive Mr. Kaneda Mr. Ono's strip.\nIt must have a recipe step on it.\nNever give him Grandma's strip!",
+        "question": "Which strip must Taiga give Mr. Kaneda?",
+        "hints": [
+          "Open Mr. Ono's strip in your notebook.",
+          "What colour is Grandma's strip? Which strip has a step?"
+        ],
+        "successMessage": "Mr. Ono's strip. Mr. Kaneda reads it.",
+        "transition": [
+          "Mr. Kaneda reads the strip. His face goes red.",
+          "\"This is not Hoshi-ya's seventh step!\"",
+          "Officer Ishida steps out. \"How do you know, Mr. Kaneda?\""
+        ],
+        "mapX": 0.82,
+        "mapY": 0.26,
+        "clue": {
+          "title": "Not Hoshi-ya's Step",
+          "value": "\"THIS IS NOT HOSHI-YA'S SEVENTH STEP\"",
+          "note": "Mr. Kaneda read Mr. Ono's strip and knew. Only the thief could know.",
+          "symbol": "feather"
+        },
+        "evidence": {
+          "name": "The Decoy Strip",
+          "icon": "feather",
+          "description": "Mr. Ono's own recipe strip. Mr. Kaneda read it. He said: \"This is not Hoshi-ya's seventh step.\""
+        },
+        "recall": {
+          "title": "Mr. Ono's Strip",
+          "prompt": "What does Mr. Ono's strip look like?",
+          "miss": "Find the strip Mr. Ono gave you."
+        },
+        "hideOptionNames": true,
+        "talk": {
+          "speaker": "hana_sato",
+          "portrait": "assets/seasons/season_06_tokyo/characters/hana_base.webp",
+          "goal": "Why did his words give him away?",
+          "after": {
+            "lines": [
+              {
+                "by": "speaker",
+                "text": "How can he know that?"
+              },
+              {
+                "by": "speaker",
+                "text": "Only the thief read steps 1 to 6!"
+              },
+              {
+                "by": "detective",
+                "text": "So only the thief can tell."
+              }
+            ]
+          }
+        },
+        "discovery": {
+          "type": "deduction",
+          "title": "HE GAVE HIMSELF AWAY",
+          "detail": "To know it was not step 7, he read steps 1 to 6."
+        }
+      }
+    }
+  ],
+  "final": {
+    "missionId": "s6_ep11_final",
+    "slot": "final",
+    "placeId": "s6_tokyo.skytree_deck",
+    "puzzle": {
+      "paletteId": "order_sequence",
+      "surface": "finalMission",
+      "engineTable": null,
+      "missionType": "sequence",
+      "answerSpec": {
+        "answer": "latch,took,cover,six,locker",
+        "options": [
+          {
+            "id": "locker",
+            "label": "He left the tube in locker 0815"
+          },
+          {
+            "id": "latch",
+            "label": "He taped the back-door latch"
+          },
+          {
+            "id": "boat",
+            "label": "He ran for the water bus"
+          },
+          {
+            "id": "cover",
+            "label": "He bought a rain cover"
+          },
+          {
+            "id": "six",
+            "label": "He found only six steps"
+          },
+          {
+            "id": "took",
+            "label": "He took the star tube"
+          }
+        ],
+        "codeLength": 5
+      },
+      "assetNeeds": [],
+      "status": "ready",
+      "notes": [
+        "Mr. Kaneda's own words, written down by Officer Ishida, out of order: Friday dinner (the latch), 11:10 PM (the tube), 11:42 PM (the rain cover), after Kappabashi at home (only six steps), Saturday 9:58 AM (locker 0815). The Thursday boat is not Friday night to Saturday: an extra option, left out.",
+        "The options are listed locker, latch, boat, cover, six, took: never in the answer's order.",
+        "The ending gives his reasons (story bible): Old Tokyo tastes flat and his company is losing money; without step 7 the scroll was no use, and a found scroll would stop the search. He says sorry. Grandma Chiyo and Mr. Ono come up for the end, so Taiga gives Grandma the blue strip (the 11 -> 12 handoff)."
+      ]
+    },
+    "clueInputs": [
+      {
+        "ref": "s6_ep11_c1",
+        "use": "answerDerivation",
+        "note": "He knew step 7 was missing."
+      },
+      {
+        "ref": "s6_ep11_c2",
+        "use": "answerDerivation",
+        "note": "Cap, receipt, train card, ticket: only excuses."
+      },
+      {
+        "ref": "s6_ep11_c3",
+        "use": "answerDerivation",
+        "note": "\"This is not Hoshi-ya's seventh step.\""
+      }
+    ],
+    "clueOutputs": {
+      "evidence": "s6_ep11_e4"
+    },
+    "learning": {
+      "dependency": "essential",
+      "level": "comprehension",
+      "objective": "가네다가 털어놓은 말의 요일과 시각(Friday dinner, 11:10 PM, 11:42 PM, Saturday, 9:58 AM)을 읽고 금요일 밤부터 토요일 아침까지 순서대로 놓으며, 목요일 일은 뺀다.",
+      "skill": "sentenceMeaning",
+      "expressions": [
+        "Friday dinner: I put tape on the latch.",
+        "Saturday, 9:58 AM: I left the tube in a locker."
+      ]
+    },
+    "play": {
+      "title": "What Happened",
+      "location": "THE SKYTREE DECK",
+      "story": [
+        "Mr. Kaneda sits down on a bench.",
+        "\"Yes,\" he says quietly. \"It was me.\"",
+        "Officer Ishida writes down every word."
+      ],
+      "letterIntro": "Mr. Kaneda's words, out of order:",
+      "letter": "\"Saturday, 9:58 AM: I left the tube in a locker.\"\n\"Friday dinner: I put tape on the latch.\"\n\"11:42 PM: I bought a rain cover in Kappabashi.\"\n\"After Kappabashi, I went home. I opened the tube.\"\n\"Only six steps!\"\n\"11:10 PM: I came back and took the tube.\"\n\"Thursday, 7:20 PM: I ran for the boat.\"",
+      "question": "Put Friday night to Saturday morning in order.",
+      "hints": [
+        "Read the day and the time in each line.",
+        "Thursday is not Friday night. Leave one out."
+      ],
+      "successMessage": "That is what happened, step by step!",
+      "transition": [
+        "Taiga takes the blue strip from his notebook.",
+        "He gives it to Grandma. \"I kept it safe.\"",
+        "Grandma reads it and smiles.",
+        "\"Tomorrow at dawn, we go to Tsukiji.\""
+      ],
+      "orderFeedback": "Read the times again. Friday comes before Saturday.",
+      "mapX": 0.82,
+      "mapY": 0.26,
+      "evidence": {
+        "name": "Mr. Kaneda's Confession",
+        "icon": "seal",
+        "description": "Mr. Kaneda took the scroll on Friday night. He left it in locker 0815 on Saturday. He is sorry.",
+        "inscription": "LATCH · TUBE · COVER · SIX STEPS · LOCKER"
+      },
+      "ending": [
+        {
+          "by": "speaker",
+          "text": "Old Tokyo tastes flat. My company is losing money.",
+          "speaker": "kenji_kaneda",
+          "portrait": "assets/seasons/season_06_tokyo/characters/kenji_base.webp"
+        },
+        {
+          "by": "speaker",
+          "text": "I wanted Hoshi-ya's secret. I did not want to pay.",
+          "speaker": "kenji_kaneda",
+          "portrait": "assets/seasons/season_06_tokyo/characters/kenji_base.webp"
+        },
+        {
+          "by": "speaker",
+          "text": "Six steps only. The scroll was no use to me.",
+          "speaker": "kenji_kaneda",
+          "portrait": "assets/seasons/season_06_tokyo/characters/kenji_base.webp"
+        },
+        {
+          "by": "speaker",
+          "text": "In a locker, it would be found. The search would stop.",
+          "speaker": "kenji_kaneda",
+          "portrait": "assets/seasons/season_06_tokyo/characters/kenji_base.webp"
+        },
+        {
+          "by": "detective",
+          "text": "Only the thief knew step 7 was missing.",
+          "evidence": "s6_ep11_e1"
+        },
+        {
+          "by": "speaker",
+          "text": "I am sorry. I was wrong.",
+          "speaker": "kenji_kaneda",
+          "portrait": "assets/seasons/season_06_tokyo/characters/kenji_base.webp"
+        },
+        {
+          "by": "narrator",
+          "text": "Grandma Chiyo and Mr. Ono step out of the lift."
+        },
+        {
+          "by": "speaker",
+          "text": "My strip caught a thief. Not bad!",
+          "speaker": "goro_ono",
+          "portrait": "assets/seasons/season_06_tokyo/characters/goro_base.webp"
+        },
+        {
+          "by": "speaker",
+          "text": "Taiga. Is our seventh step safe?",
+          "speaker": "chiyo_hoshi",
+          "portrait": "assets/seasons/season_06_tokyo/characters/chiyo_base.webp"
+        }
+      ]
+    }
+  },
+  "hook": "A strip of paper can catch a thief.",
+  "learningGoal": {
+    "title": "Saying what happened: days, times and the right order",
+    "titleKo": "일어난 일 말하기: 요일·시각·순서"
+  },
+  "play": {
+    "objectives": [
+      "Find out who knew step 7 was missing.",
+      "Show Mr. Kaneda the proof.",
+      "Choose the strip for Mr. Kaneda.",
+      "Tell what happened, in order."
+    ],
+    "intro": [
+      "Saturday, 3:30 PM. The Tokyo Skytree.",
+      "The lift goes up and up.",
+      "Far below, Tokyo looks tiny.",
+      "Mr. Kaneda comes at 4 PM. Your plan is ready."
+    ],
+    "caseSummary": "Mr. Kaneda asked Taiga for the missing seventh step. Only the team and the thief knew it was missing. On the Skytree deck, Mr. Kaneda had only excuses. Cap, receipt, train card, ticket: an excuse for each. Then he read Mr. Ono's strip. He said it was not Hoshi-ya's seventh step. Only the thief could know that. He told everything. Old Tokyo tastes flat, and his company is losing money. Without step 7, the scroll was no use to him. He left it in a locker. Then the search would stop. He said sorry. Taiga gave Grandma the blue strip.",
+    "place": "TOKYO SKYTREE",
+    "keyWords": [
+      "missing",
+      "decoy",
+      "excuse",
+      "before",
+      "after"
+    ],
+    "glossary": {
+      "deck": "전망대",
+      "skytree": "스카이트리",
+      "lift": "엘리베이터",
+      "pillar": "기둥",
+      "telescope": "망원경",
+      "decoy": "미끼",
+      "excuse": "변명",
+      "excuses": "변명들",
+      "strip": "(종이) 띠",
+      "recipe": "요리법",
+      "missing": "없어진, 빠진",
+      "seventh": "일곱 번째",
+      "thief": "도둑",
+      "proof": "증거",
+      "receipt": "영수증",
+      "latch": "걸쇠",
+      "locker": "물품 보관함",
+      "confession": "자백",
+      "company": "회사",
+      "losing": "잃고 있는",
+      "lent": "빌려주었다 (lend의 과거)",
+      "hidden": "숨은",
+      "dawn": "새벽",
+      "glass": "유리",
+      "noodle": "국수, 면",
+      "scroll": "두루마리"
+    }
+  },
+  "notes": [
+    "Season 6 Case 11, the culprit's reveal (mainMystery.revealCase). Opens where Case 10 ends: Mr. Kaneda's message to Taiga ('Bring the missing seventh step to the Skytree deck. 4 PM, Saturday.'); Saturday 3:30 PM on the deck, the plan ready. Ends with the 11 -> 12 handoff: Taiga gives Grandma the blue strip; 'Tomorrow at dawn, we go to Tsukiji.' (the strip's words are read in Case 12).",
+    "Mr. Kaneda is caught by evidence and his own words, never by force; he admits it and says sorry (kid-safe).",
+    "Grandma Chiyo is added to this case's people for the ending only (the handoff needs her there); the story bible lists her cases as 01, 04, 05, 08, 12: the lead may add s6_ep11 to her cases.",
+    "Mr. Kaneda's message is written as two sentences ('... to the Skytree deck. 4 PM, Saturday.') so no Rookie sentence passes ten words; the words are the contract's.",
+    "Reading count: the final (order_sequence) is this case's one reading puzzle, as the contract's grid."
+  ]
+}

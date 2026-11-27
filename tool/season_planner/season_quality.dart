@@ -282,6 +282,8 @@ abstract final class SeasonQuality {
               out.error('feedback_missing', '$at.puzzle.answerSpec.options[$j]', '"${o.label}" is wrong, and says nothing to think again with', source: Source.puzzle);
             }
           }
+        } else if (p.missionType == 'spotDifferences') {
+          // Changes found: a tap on none is never wrong, and says its scene's own line (`play.compare.missLine`).
         } else if (w != null && w.feedback.isEmpty && w.orderFeedback == null) {
           out.warning('feedback_missing', '$at.play', 'no wrong-answer line (feedback, orderFeedback): only the game\'s own', source: Source.puzzle);
         }

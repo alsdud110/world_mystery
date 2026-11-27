@@ -1,0 +1,113 @@
+[
+  {
+    "assetId": "s6_tokyo.asset.c03_street_explore",
+    "type": "scene",
+    "use": "puzzle",
+    "subject": "s6_tokyo.c03_street_explore",
+    "caseIds": ["s6_ep03"],
+    "description": "M1's look round: Kappabashi Kitchen Street at 10 AM on Saturday, shutters going up, with the guide board, the knife shop, the giant chef, the plastic food window and three pot shops far down the street.",
+    "prompt": "Kappabashi Kitchen Street in Tokyo at ten on a bright Saturday morning, seen along the street from a corner, shop shutters half rolled up. On the left in the foreground (3 to 19 percent of the width, 37 to 84 percent of the height), a tall street guide board on two legs with a large blank white panel and a small drawing of a pot at its top. Next to it (21 to 42 percent of the width, 29 to 68 percent of the height), a knife shop window full of shining knives in rows; inside, clearly seen through the glass, a short bald old chef in a white jacket with a red towel round his neck and small wooden sandals, frowning at the knives. On a roof in the upper middle (46 to 62 percent of the width, the top quarter), a giant smiling chef's head statue with a tall white hat. Right of centre (64 to 81 percent of the width, 37 to 70 percent of the height), a shop window full of colourful plastic food samples: bowls of ramen, sushi, omelettes. Far down the street on the right (83 to 99 percent of the width, 29 to 62 percent of the height), three small pot shops side by side, each with a short blue curtain over its door, the curtains too far away to see their drawings. Open grey street along the bottom, a few people far away. No text, letters or numbers anywhere.",
+    "stylePreset": "tokyo_scene",
+    "width": 1536,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_06_tokyo/cases/case_03/street_explore.webp",
+    "references": ["s6_tokyo.asset.kappabashi_street", "s6_tokyo.asset.char_goro_base"],
+    "status": "planned",
+    "notes": [
+      "Drawn for M1's look round; the street's look from the place picture kappabashi_street.webp, Mr. Ono's from his portrait (both referenced).",
+      "UNMEASURED: the spot areas in s6_ep03_m1's play.explore are where this prompt puts things; measure them on the made picture."
+    ]
+  },
+  {
+    "assetId": "s6_tokyo.asset.c03_shop_pot",
+    "type": "scene",
+    "use": "puzzle",
+    "subject": "s6_tokyo.c03_shop_pot",
+    "caseIds": ["s6_ep03"],
+    "description": "M1's right choice: Mrs. Kubo's Nabe-ya, its curtain showing a pot with two round handles and a lid (the sticker's drawing).",
+    "prompt": "The front of a small old pot shop on Kappabashi Street, Tokyo, by morning light, seen straight on: stacks of steel and clay pots on low shelves either side of the door, a short dark blue cloth curtain hanging over the doorway; in the middle of the curtain, large and clear, a simple white drawing of a round cooking pot with TWO small round handles, one on each side, and a lid with a small knob on top. Shutter rolled up. No people, no text, letters or numbers anywhere.",
+    "stylePreset": "tokyo_scene",
+    "width": 1536,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_06_tokyo/cases/case_03/shop_pot.webp",
+    "references": ["s6_tokyo.asset.c02_find_tape_roll"],
+    "status": "planned",
+    "notes": [
+      "Drawn first; the two wrong shops are drawn from it. The curtain's pot must be the same drawing as the sticker on Case 02's tape roll (find_tape_roll.webp, referenced)."
+    ]
+  },
+  {
+    "assetId": "s6_tokyo.asset.c03_shop_pan",
+    "type": "scene",
+    "use": "puzzle",
+    "subject": "s6_tokyo.c03_shop_pan",
+    "caseIds": ["s6_ep03"],
+    "description": "M1's wrong choice: the same shop front, its curtain showing a pan with one long handle.",
+    "prompt": "The same picture exactly (the same shop front, pots, shelves, curtain, light and colours), with only one change: the white drawing on the curtain is a flat frying pan with ONE long straight handle to the side and no lid, the same size and place as the pot drawing. Nothing else differs. No people, no text, letters or numbers anywhere.",
+    "stylePreset": "tokyo_scene",
+    "width": 1536,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_06_tokyo/cases/case_03/shop_pan.webp",
+    "references": ["s6_tokyo.asset.c03_shop_pot"],
+    "status": "planned",
+    "notes": ["Differs from shop_pot.webp only by the curtain's drawing (one long handle, no lid)."]
+  },
+  {
+    "assetId": "s6_tokyo.asset.c03_shop_kettle",
+    "type": "scene",
+    "use": "puzzle",
+    "subject": "s6_tokyo.c03_shop_kettle",
+    "caseIds": ["s6_ep03"],
+    "description": "M1's wrong choice: the same shop front, its curtain showing a kettle with a spout.",
+    "prompt": "The same picture exactly (the same shop front, pots, shelves, curtain, light and colours), with only one change: the white drawing on the curtain is a round kettle with a curved spout on one side and one arched handle over the top, the same size and place as the pot drawing. Nothing else differs. No people, no text, letters or numbers anywhere.",
+    "stylePreset": "tokyo_scene",
+    "width": 1536,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_06_tokyo/cases/case_03/shop_kettle.webp",
+    "references": ["s6_tokyo.asset.c03_shop_pot"],
+    "status": "planned",
+    "notes": ["Differs from shop_pot.webp only by the curtain's drawing (a spout and a top handle)."]
+  },
+  {
+    "assetId": "s6_tokyo.asset.c03_kubo_base",
+    "type": "character",
+    "use": "puzzle",
+    "subject": "s6_tokyo.kubo",
+    "pose": "base",
+    "caseIds": ["s6_ep03"],
+    "description": "Mrs. Kubo, owner of Nabe-ya on Kappabashi (not a season character): M2's witness.",
+    "prompt": "Mrs. Kubo, a busy, kind Japanese woman in her fifties who owns a small pot shop, short grey-streaked hair tied back, reading glasses pushed up on her head, a dark blue work apron with a small white drawing of a round pot with two round handles and a lid, holding a little paper receipt pad, a warm, slightly tired smile.",
+    "stylePreset": "character",
+    "width": 1024,
+    "height": 1536,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_06_tokyo/characters/kubo_base.webp",
+    "references": [],
+    "status": "planned",
+    "notes": ["Made up. A witness of s6_ep03_m2 who is not a season character, so she has her own portrait."]
+  },
+  {
+    "assetId": "s6_tokyo.asset.c03_nabeya_counter",
+    "type": "scene",
+    "use": "puzzle",
+    "subject": "s6_tokyo.c03_nabeya_counter",
+    "caseIds": ["s6_ep03"],
+    "description": "M3's lens: Nabe-ya's wooden counter with three blank receipts in a row and a small note clipped to the right one.",
+    "prompt": "Inside a small old pot shop on Kappabashi Street, Tokyo, a close view of its long wooden counter, pots hanging on the wall behind in soft morning light. Laid in a row across the lower half of the counter, well apart, three small white paper receipts, each blank with faint empty lines: one on the left (12 to 30 percent of the width), one in the middle (40 to 59 percent), one on the right (69 to 88 percent), all at 51 to 84 percent of the height; the right one has a tiny blue pot drawing at its top and is a little damp. Clipped to the right edge of the right receipt (89 to 98 percent of the width, 55 to 74 percent of the height), a small square yellow note, its ink smudged by a drop of rain. An old wooden abacus and a cup of tea at the back of the counter. The upper part of the picture is the shop wall of pots. No people, no text, letters or numbers anywhere.",
+    "stylePreset": "tokyo_scene",
+    "width": 1536,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_06_tokyo/cases/case_03/nabeya_counter.webp",
+    "references": ["s6_tokyo.asset.ev_rain_cover_receipt"],
+    "status": "planned",
+    "notes": [
+      "The right receipt is the evidence receipt (rain_cover_receipt.webp, referenced) drawn small. The app writes each receipt's and the note's line.",
+      "UNMEASURED: the spot areas in s6_ep03_m3's play.inspect are where this prompt puts things; measure them on the made picture."
+    ]
+  }
+]
