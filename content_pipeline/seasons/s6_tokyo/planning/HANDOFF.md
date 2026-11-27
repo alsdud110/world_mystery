@@ -53,8 +53,10 @@ analyze 도중 메모리 부족으로 끊겨서 **경고가 사라졌는지 아�
 - **메모리**: 이 PC(31.7GB)에서 프로세스 합계는 7GB인데 여유가 0.5GB였습니다. 약 18GB가 프로세스 목록에 안 잡힙니다(커널/드라이버 쪽으로 추정, 원인 미확인).
   Hyper‑V VM을 꺼도 돌아오지 않았습니다. 재부팅 후 다른 무거운 프로그램을 띄우기 전에 팩토리를 돌리는 것이 안전합니다.
   Claude Code가 메모리 부족으로 백그라운드 작업을 끊으면, 사용자가 다시 하라고 할 때만 재시작합니다.
-- **`content_pipeline/asset_work/s6_tokyo/`는 Git에 없습니다**(`.gitignore`). 원본 PNG, 검토 시트, 격자 시트, 오려낸 PNG, `superseded/`, `pipeline_state.json`이 여기 있고 이 PC에만 있습니다.
-  다른 PC에서는 그림을 다시 만들거나 검증할 수 없습니다. 게임에 들어간 WebP는 `assets/seasons/season_06_tokyo/`에 커밋돼 있습니다.
+- **`content_pipeline/asset_work/s6_tokyo/`는 사용자 요청으로 `main`에 커밋돼 있습니다**(2026-11-27, 283개 파일 487MB).
+  원본 PNG, 검토 시트, 격자 시트, 오려낸 PNG, `superseded/`, `pipeline_state.json`이 들어 있습니다.
+  `asset_work/` 자체는 여전히 `.gitignore` 대상이라, 이 폴더에 **새로 생기는 파일은 자동으로 잡히지 않습니다**. 올리려면 `git add -f`가 필요합니다.
+  다른 시즌의 작업 폴더는 Git에 없습니다.
 - 오려낸 9장은 `pipeline_state.json`의 기록(sha, 크기, hasAlpha)을 손으로 맞췄습니다. 백업: `pipeline_state.before_cutouts.json`.
 - `season_factory.dart reviewed` / `reject`는 `.claude/settings.local.json`에 허용 규칙이 있어야 실행됩니다(이 PC에는 추가됨, Git에는 없음).
 - `test/puzzle_engine_collisions_test.dart`가 `mission_screen.dart`의 CRLF 때문에 1건 실패합니다. 이번 작업에서 건드리지 않은 파일이고, 이전부터 실패했는지는 확인하지 못했습니다.
