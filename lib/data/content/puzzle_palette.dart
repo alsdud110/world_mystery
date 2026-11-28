@@ -734,6 +734,7 @@ abstract final class PuzzlePalette {
             MissionType.letterLock,
             MissionType.finalCode,
             MissionType.matchPairs,
+            MissionType.spotDifferences,
           },
           surfaces: _both,
           role: PuzzleBindingRole.optional,

@@ -1,4 +1,4 @@
-# 게임 방식 카탈로그 (STEP 3-13)
+P 02-M1, S6 01-M1✅ | ✅ |# 게임 방식 카탈로그 (STEP 3-13)
 
 **작성:** 2026-10-29 · **근거:** 실제 코드. `SeasonCatalog.all`의 London 12 + Paris 12 Case, 미션·Final 98개를 하나씩 열어 등록된 테이블과 `PuzzleEngineDispatch`(화면이 엔진을 고르는 순서)로 실제 플레이되는 엔진을 집계했다. 목록을 먼저 정하고 맞춘 것이 아니라, 코드가 고르는 엔진을 그대로 분류했다.
 
@@ -88,7 +88,7 @@ Story Intro(타자기) → Map(핀) → 장소 도착 Story(INVESTIGATE)
 | `record_mismatch` | 두 기록을 읽고 다른 줄 한 쌍 선택 | `TowerRecords`, 모델 `RecordsScene` | `play.records`: first/second(빈 종이 그림, crop, sheet 네 모서리·레이아웃, lines) | 빈 기록 그림 2(측정) | `<id>:<id>`(`matchPairs`) | ✅ | ✅ | 같음 |
 | `evidence_talk` | 한 인물과 대화, 질문 후 요구된 증거 제시(오답 없음) | `CaseTalk`, 모델 `TalkScene` | `play.interview`: speaker, opening, questions, presents(accepted·offered·tell), finishWhen | 배경(장소) + 초상화(선택) | 대화 완료 시 answer(`examine`) | ✅ | ✅ | 같음 |
 
-`spot_difference`는 생성 지원하지 않는다: 같은 구도·크기로 정합된 그림 두 장과 차이 위치를 생성 도구가 보장할 수 없고(이미지 생성 결과의 픽셀 정합 불가), 영어가 정답에 거의 쓰이지 않는다.
+`spot_difference`는 시즌 6(도쿄 Case 01 M1)부터 생성 지원: `play.compare` → `compares` 표 → `CompareScene`(`SpotDifferences`). 뒤 그림은 앞 그림을 참조해 "같은 그림에 이 변화만"으로 그리고, 차이 위치(`changes[].area`)는 만들어진 그림 위에서 픽셀로 측정한다. 영어는 메모(편지)를 읽어 무엇이 달라졌는지 아는 데 쓰인다.
 
 ### 3.3 그림 위 상호작용 — 엔진은 재사용 가능, 생성은 아직
 
@@ -99,7 +99,7 @@ Story Intro(타자기) → Map(핀) → 장소 도착 Story(INVESTIGATE)
 | Type ID | 설명 | 사용 Case | Flutter 구현 | 핵심 데이터 | 이미지 | 정답 판정 | Gen | Plan |
 |---|---|---|---|---|---|---|---|---|
 | `object_decode` | 물건을 가까이 → 스캔 → 숨은 메시지 → 획득 | L 01-M5 | `SceneDecode`, `DecodeScene` | thing, code, cleared | 2(원본, 코드 지운 것) | 오답 없음 | ❌ | 기획만 |
-| `spot_difference` | 두 그림의 다른 곳 모두 찾기 | P 02-M1 | `SpotDifferences`, `CompareScene` | changes(rect) | 2(같은 구도) | 모두 찾으면 | ❌ | 기획만 |
+| `spot_difference` | 두 그림의 다른 곳 모두 찾기 | P 02-M1, S6 01-M1 | `SpotDifferences`, `CompareScene` | changes(rect) | 2(같은 구도) | 모두 찾으면 | ✅ | ✅ |
 | `room_find_match` | 방에서 그림 찾기 → 메모와 짝짓기 | P 02-M2 | `StudioMatch` | paintings, order | 방 + 그림 N | 짝 | ❌ | 기획만 |
 | `layer_reveal` | 위 그림을 밀어 아래 스케치 표시 → 표시 찾기 | P 02-M3 | `RevealLayer` | marks | 2(정합) | 표시 | ❌ | 기획만 |
 | `clue_filter_choice` | 후보를 모두 보고 모든 단서에 맞는 것 선택(Final) | P 02-F | `CanvasPicker` | canvases, back, message | 후보 N + 뒷면 | option id | ❌ | 기획만 |

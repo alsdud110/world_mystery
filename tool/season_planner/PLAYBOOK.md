@@ -1,3 +1,4 @@
+| `spot_difference` (Season 6) | `compares` · `spotDifferences` (missions) | reads the note, then taps every change between two pictures of the same place (before and after); a tap on no change is never wrong, it reads the note again | `play.compare`: `before`/`after` (the same view; the after drawn from the before with only the changes), `pixels`, `beforeLabel`/`afterLabel`, `task`, `missLine`, `changes` (one per option: `optionId`, `area` in pixels measured on the made picture, `found`, `checklist`), `opening` (pixels, optional). Options = the changes; `answer` = every option id, comma-joined |
 # Season planning playbook (for Claude Code)
 
 How Claude Code plans a whole new season when asked "시즌 3 로마 제작해" /

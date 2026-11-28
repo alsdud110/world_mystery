@@ -584,7 +584,7 @@ class ExploreActions extends StatelessWidget {
     required this.onDocument,
     required this.onTip,
     this.hintsHeight = 0.2,
-    this.padding = const EdgeInsets.fromLTRB(AppSpace.lg, AppSpace.sm, AppSpace.lg, AppSpace.xs),
+    this.padding = const EdgeInsets.fromLTRB(AppSpace.lg, AppSpace.xs, AppSpace.lg, AppSpace.xs), // xs above: two button rows fit the 320-wide phone's share
     this.fit = false,
   });
 
@@ -795,19 +795,22 @@ class _NoteCard extends StatelessWidget {
           child: PaperSheet(
             ruled: true,
             padding: const EdgeInsets.fromLTRB(AppSpace.lg, AppSpace.md, AppSpace.lg, AppSpace.lg),
-            child: Column(
-              mainAxisSize: MainAxisSize.min,
-              children: [
-                Text('NOTED', style: AppText.eyebrow()),
-                const SizedBox(height: AppSpace.sm),
-                Text(spot.title, textAlign: TextAlign.center, style: AppText.placeTitle(size: 28)),
-                const SizedBox(height: AppSpace.xs),
-                const OrnamentRule(),
-                const SizedBox(height: AppSpace.sm),
-                GlossaryText(spot.line, textAlign: TextAlign.center, style: AppText.letter(size: 18)),
-                const SizedBox(height: AppSpace.md),
-                Text('Tap to keep looking', textAlign: TextAlign.center, style: AppText.caption()),
-              ],
+            // Its words scroll on a short phone (a longer line at Junior or Master).
+            child: SingleChildScrollView(
+              child: Column(
+                mainAxisSize: MainAxisSize.min,
+                children: [
+                  Text('NOTED', style: AppText.eyebrow()),
+                  const SizedBox(height: AppSpace.sm),
+                  Text(spot.title, textAlign: TextAlign.center, style: AppText.placeTitle(size: 28)),
+                  const SizedBox(height: AppSpace.xs),
+                  const OrnamentRule(),
+                  const SizedBox(height: AppSpace.sm),
+                  GlossaryText(spot.line, textAlign: TextAlign.center, style: AppText.letter(size: 18)),
+                  const SizedBox(height: AppSpace.md),
+                  Text('Tap to keep looking', textAlign: TextAlign.center, style: AppText.caption()),
+                ],
+              ),
             ),
           ),
         ),

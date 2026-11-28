@@ -86,9 +86,9 @@ const s6TokyoMap = SeasonMap(
 const s6TokyoCover = SeasonCover(
   file: 'assets/seasons/season_06_tokyo/cover/season6_cover_tokyo.webp',
   pixels: Size(1024, 1536),
-  archiveLook: Alignment(0, 0),
+  archiveLook: Alignment(0, -0.2),
   crop: Alignment(0, 0),
-  push: Alignment(0, 0),
+  push: Alignment(0, -0.2),
 );
 
 /// Its city on the World Map.

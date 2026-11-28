@@ -160,7 +160,7 @@ are made. Plan it like this (the generator will read exactly this):
   `missLine` (a tap on no change), `changes`: `[{ "optionId", "area":
   [left, top, right, bottom] in the picture's pixels, "found": the line said
   when found, "checklist": the note's line ticked when found }]`, `opening`
-  (fractions, optional).
+  ([left, top, right, bottom] in the picture's pixels, optional).
 - Pictures: the `before` is drawn first; the `after` asset `references` the
   `before` and its prompt says "the same picture exactly, with only these
   changes: …" so nothing else differs. Each change big enough for a finger

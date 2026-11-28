@@ -2,6 +2,7 @@ import '../models/case_talk.dart';
 import '../models/dialogue.dart';
 import '../models/learning.dart';
 import '../models/mission.dart';
+import '../models/painter_puzzles.dart';
 import '../models/scene_explore.dart';
 import '../../puzzles_v2/core/syllable_rules.dart' show SyllableSpec;
 
@@ -57,7 +58,7 @@ abstract final class LearningCheck {
   /// and the asks evidence is shown for), and a note's groups
   /// (`syllable_compose`, Seoul): the line under each group that tells how
   /// it looked (`SyllableBoard`).
-  static String sceneText({DialogueScene? dialogue, TalkMission? talk, ExploreScene? explore, TalkScene? caseTalk, SyllableSpec? syllable}) => words([
+  static String sceneText({DialogueScene? dialogue, TalkMission? talk, ExploreScene? explore, TalkScene? caseTalk, SyllableSpec? syllable, CompareScene? compare}) => words([
         if (dialogue != null) ...[
           dialogue.goal,
           dialogue.how,
@@ -82,6 +83,16 @@ abstract final class LearningCheck {
         ],
         if (syllable != null)
           for (final b in syllable.blocks) b.line,
+        // Two pictures compared (spot_difference, Tokyo): its task, labels and what each change says.
+        if (compare != null) ...[
+          compare.task,
+          compare.missLine,
+          compare.realLabel,
+          compare.paintedLabel,
+          for (final c in compare.changes) c.label,
+          ...compare.foundLines.values,
+          ...compare.checklist.values,
+        ],
       ].join(' \n '));
 
   /// The expressions of [objective] found neither on [own]'s pages (its
