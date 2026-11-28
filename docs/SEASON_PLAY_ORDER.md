@@ -1,14 +1,16 @@
 # Season play order vs. season ids
 
-Since 2026-11-11 the seasons play in this order:
+Since 2026-11-28 the seasons play in this order (before it, from 2026-11-11:
+Seoul 3, Rome 4, New York 5, Tokyo 6):
 
 | Plays | Season id | Asset / R2 folder | City |
 |---|---|---|---|
 | 1 | `s1_london` | `season_01_london` | London |
 | 2 | `s2_paris` | `season_02_paris` | Paris |
 | 3 | `s5_seoul` | `season_05_seoul` | Seoul |
-| 4 | `s3_rome` | `season_03_rome` | Rome |
-| 5 | `s4_newyork` | `season_04_newyork` | New York |
+| 4 | `s6_tokyo` | `season_06_tokyo` | Tokyo |
+| 5 | `s3_rome` | `season_03_rome` | Rome |
+| 6 | `s4_newyork` | `season_04_newyork` | New York |
 
 ## What decides the order
 
@@ -48,4 +50,5 @@ The player would see exactly what they see now.
 - Changing the order again is one `number` per season, a regenerate, and
   the tests that spell the order out (`multi_season_test`,
   `rome_integration_test`, `world_archive_test`, `paris_case12_test`,
-  `difficulty_season_policy_test`, the catalog-order lists).
+  `difficulty_season_policy_test`, `world_map_test`, the catalog-order
+  lists).

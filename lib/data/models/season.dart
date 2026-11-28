@@ -170,17 +170,17 @@ abstract final class SeasonIds {
 
   static const paris = 's2_paris';
 
-  /// Rome, made from its plans (`content_pipeline/seasons/s3_rome`); plays fourth.
+  /// Rome, made from its plans (`content_pipeline/seasons/s3_rome`); plays fifth.
   static const rome = 's3_rome';
 
-  /// New York, made from its plans (`content_pipeline/seasons/s4_newyork`); plays fifth.
+  /// New York, made from its plans (`content_pipeline/seasons/s4_newyork`); plays sixth.
   static const newyork = 's4_newyork';
 
   /// Seoul, made from its plans (`content_pipeline/seasons/s5_seoul`, its
   /// Case 01 by hand in `lib/data/season5/`); plays third.
   static const seoul = 's5_seoul';
 
-  /// Tokyo, made from its plans (`content_pipeline/seasons/s6_tokyo`).
+  /// Tokyo, made from its plans (`content_pipeline/seasons/s6_tokyo`); plays fourth.
   static const tokyo = 's6_tokyo';
 }
 
@@ -243,7 +243,7 @@ class Season {
   /// "SEASON ONE".
   String get label => 'SEASON ${_words[number] ?? '$number'}';
 
-  static const _words = {1: 'ONE', 2: 'TWO', 3: 'THREE', 4: 'FOUR', 5: 'FIVE'};
+  static const _words = {1: 'ONE', 2: 'TWO', 3: 'THREE', 4: 'FOUR', 5: 'FIVE', 6: 'SIX'};
 
   /// The last figure revealed by the [solved] cases, or null (still a "?").
   SeasonFigure? figureFor(bool Function(String caseId) solved) {

@@ -293,7 +293,7 @@ final s4Ep06JuniorTalkMissions = <String, TalkMission>{
       ],
       finishWhen: const {},
       place: 'LIBERTY ISLAND',
-      background: 'assets/seasons/season_04_newyork/locations/liberty_island.webp',
+      background: 'assets/seasons/season_04_newyork/locations/postcard_stand.webp',
     ),
   ),
 };
@@ -638,7 +638,7 @@ final s4Ep06MasterTalkMissions = <String, TalkMission>{
       ],
       finishWhen: const {},
       place: 'LIBERTY ISLAND',
-      background: 'assets/seasons/season_04_newyork/locations/liberty_island.webp',
+      background: 'assets/seasons/season_04_newyork/locations/postcard_stand.webp',
     ),
   ),
 };

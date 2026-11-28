@@ -297,7 +297,7 @@ final s4Ep04JuniorTalkMissions = <String, TalkMission>{
       ],
       finishWhen: const {},
       place: 'THE BROOKLYN BRIDGE',
-      background: 'assets/seasons/season_04_newyork/locations/bridge_walkway.webp',
+      background: 'assets/seasons/season_04_newyork/locations/bridge_tower_arch.webp',
     ),
   ),
 };
@@ -649,7 +649,7 @@ final s4Ep04MasterTalkMissions = <String, TalkMission>{
       ],
       finishWhen: const {},
       place: 'THE BROOKLYN BRIDGE',
-      background: 'assets/seasons/season_04_newyork/locations/bridge_walkway.webp',
+      background: 'assets/seasons/season_04_newyork/locations/bridge_tower_arch.webp',
     ),
   ),
 };

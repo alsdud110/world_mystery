@@ -4,7 +4,7 @@
   "tool": "tool/season_planner/plan_season.dart check",
   "counts": {
     "ERROR": 0,
-    "WARNING": 34,
+    "WARNING": 70,
     "INFO": 15
   },
   "summary": {
@@ -17,7 +17,7 @@
       "englishReviews": 12
     },
     "assets": {
-      "total": 111,
+      "total": 147,
       "byType": {
         "cover": 1,
         "map": 1,
@@ -25,19 +25,19 @@
         "place": 30,
         "scene": 31,
         "character": 14,
-        "object": 29,
+        "object": 65,
         "document": 4
       },
       "backgrounds": 64,
       "characters": 14,
-      "objects": 33,
+      "objects": 69,
       "reusedAcrossCases": 15,
       "planned": 0,
-      "generated": 111,
+      "generated": 147,
       "shownBySeasonPlaces": 30,
       "model": "gpt-image-2",
       "quality": "medium",
-      "estimatedUsd": 9.509715,
+      "estimatedUsd": 11.43733,
       "estimateNote": "List prices of 2026-10-29 (image_pricing.dart), an estimate before any call, each reference picture priced as 8000 image input tokens; nothing was sent."
     },
     "generator": {
@@ -401,14 +401,14 @@
     {
       "level": "WARNING",
       "code": "asset_size_unusual",
-      "where": "assets.manifest.json $.assets[80].width",
+      "where": "assets.manifest.json $.assets[81].width",
       "source": "assets",
       "message": "1536x1024, object is made at 1024x1024"
     },
     {
       "level": "WARNING",
       "code": "asset_size_unusual",
-      "where": "assets.manifest.json $.assets[81].width",
+      "where": "assets.manifest.json $.assets[82].width",
       "source": "assets",
       "message": "1536x1024, object is made at 1024x1024"
     },
@@ -422,7 +422,259 @@
     {
       "level": "WARNING",
       "code": "asset_unused",
+      "where": "assets.manifest.json s6_tokyo.asset.ev_guest_book",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
       "where": "assets.manifest.json s6_tokyo.asset.ev_taped_latch",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s6_tokyo.asset.ev_night_log",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s6_tokyo.asset.ev_dry_ground_shed",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s6_tokyo.asset.ev_way_to_kappabashi",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s6_tokyo.asset.ev_grey_rain_cover",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s6_tokyo.asset.ev_small_wooden_sandals",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s6_tokyo.asset.ev_locker_board",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s6_tokyo.asset.ev_locker_record",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s6_tokyo.asset.ev_grandma_napkin",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s6_tokyo.asset.ev_ono_old_letter",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s6_tokyo.asset.ev_ono_bar",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s6_tokyo.asset.ev_framed_card",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s6_tokyo.asset.ev_ono_sandal_tag",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s6_tokyo.asset.ev_ono_tip",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s6_tokyo.asset.ev_phone_message",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s6_tokyo.asset.ev_floury_handprint",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s6_tokyo.asset.ev_taxi_driver_words",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s6_tokyo.asset.ev_star_apron",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s6_tokyo.asset.ev_wish_plaque",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s6_tokyo.asset.ev_taiga_note",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s6_tokyo.asset.ev_voice_slip",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s6_tokyo.asset.ev_pier_timetables",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s6_tokyo.asset.ev_ticket_window",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s6_tokyo.asset.ev_broken_alibi_ticket",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s6_tokyo.asset.ev_grey_cap",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s6_tokyo.asset.ev_old_tokyo_plan",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s6_tokyo.asset.ev_transit_card",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s6_tokyo.asset.ev_ishida_proof",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s6_tokyo.asset.ev_kaneda_message",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s6_tokyo.asset.ev_deck_notes",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s6_tokyo.asset.ev_decoy_strip",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s6_tokyo.asset.ev_kaneda_confession",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s6_tokyo.asset.ev_dried_sardines",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s6_tokyo.asset.ev_setup_picture",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s6_tokyo.asset.ev_hoshiya_broth",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s6_tokyo.asset.ev_family_recipe_card",
       "source": "assets",
       "message": "planned for a puzzle, but no scene or option of the cases shows it"
     },

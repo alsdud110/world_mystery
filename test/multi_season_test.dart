@@ -122,8 +122,8 @@ void main() {
   group('season ids and content', () {
     test('Season 1 keeps its cases, ids and content; Season 2 has its Cases 01 to 03, released', () {
       final seasons = container.read(seasonsProvider);
-      expect([for (final s in seasons) s.id], [SeasonIds.london, SeasonIds.paris, SeasonIds.seoul, SeasonIds.rome, SeasonIds.newyork, SeasonIds.tokyo],
-          reason: 'Rome since the Rome integration, Seoul (by hand) since 2026-11-05, whole from its plans since 2026-11-06');
+      expect([for (final s in seasons) s.id], [SeasonIds.london, SeasonIds.paris, SeasonIds.seoul, SeasonIds.tokyo, SeasonIds.rome, SeasonIds.newyork],
+          reason: 'Rome since the Rome integration, Seoul (by hand) since 2026-11-05, whole from its plans since 2026-11-06; Tokyo 4th since 2026-11-28');
       expect(seasons.first.title, 'Shadows over London');
       expect(seasons.first.label, 'SEASON ONE');
       expect(seasons[1].title, 'Paris Stands Still');
@@ -131,10 +131,12 @@ void main() {
       expect(seasons[1].label, 'SEASON TWO');
       expect(seasons[2].title, "The King's Letters of Seoul");
       expect(seasons[2].label, 'SEASON THREE');
-      expect(seasons[3].title, 'The Broken Map of Rome');
+      expect(seasons[3].title, 'The Secret Recipe of Tokyo');
       expect(seasons[3].label, 'SEASON FOUR');
+      expect(seasons[4].title, 'The Broken Map of Rome');
+      expect(seasons[4].label, 'SEASON FIVE');
       expect(seasons.last.title, 'The Silver Lark of New York');
-      expect(seasons.last.label, 'SEASON FIVE');
+      expect(seasons.last.label, 'SEASON SIX');
       expect(seasons.last.plannedCases, 12);
       expect(SeasonCatalog.byId(SeasonIds.seoul)!.episodes.keys, [for (var n = 1; n <= 12; n++) 's5_ep${n.toString().padLeft(2, '0')}'], reason: 'whole since 2026-11-06');
       expect(SeasonCatalog.byId(SeasonIds.seoul)!.released, isTrue);
@@ -162,7 +164,7 @@ void main() {
 
     test('every season orders its own cases from 01, season by season', () {
       final ordered = MockEpisodeRepository.inPlayOrder([parisCase(13), ...MockEpisodeRepository.bundled()]);
-      expect([for (final e in ordered) e.id], [...season1Ids, 's2_ep01', 's2_ep02', 's2_ep03', 's2_ep04', 's2_ep05', 's2_ep06', 's2_ep07', 's2_ep08', 's2_ep09', 's2_ep10', 's2_ep11', 's2_ep12', 's2_ep13', for (var n = 1; n <= 12; n++) 's5_ep${n.toString().padLeft(2, '0')}', for (var n = 1; n <= 12; n++) 's3_ep${n.toString().padLeft(2, '0')}', for (var n = 1; n <= 12; n++) 's4_ep${n.toString().padLeft(2, '0')}', for (var n = 1; n <= 12; n++) 's6_ep${n.toString().padLeft(2, '0')}']);
+      expect([for (final e in ordered) e.id], [...season1Ids, 's2_ep01', 's2_ep02', 's2_ep03', 's2_ep04', 's2_ep05', 's2_ep06', 's2_ep07', 's2_ep08', 's2_ep09', 's2_ep10', 's2_ep11', 's2_ep12', 's2_ep13', for (var n = 1; n <= 12; n++) 's5_ep${n.toString().padLeft(2, '0')}', for (var n = 1; n <= 12; n++) 's6_ep${n.toString().padLeft(2, '0')}', for (var n = 1; n <= 12; n++) 's3_ep${n.toString().padLeft(2, '0')}', for (var n = 1; n <= 12; n++) 's4_ep${n.toString().padLeft(2, '0')}']);
     });
 
     test('mission ids are never shared between seasons, so no reward is paid twice', () {
@@ -422,7 +424,7 @@ void main() {
       expect(ctrl().openSeason(SeasonIds.paris), isTrue);
     });
 
-    test('Season 5, New York: locked until Rome\'s Case 12 is solved, then open at once with its twelve cases', () async {
+    test('Season 6, New York: locked until Rome\'s Case 12 is solved, then open at once with its twelve cases', () async {
       ctrl().createDetective('Kim', DetectiveAvatar.boy);
       SeasonAvailability newYork() => container.read(seasonAvailabilityProvider(SeasonIds.newyork))!;
       List<String> casesOf(String season, int n) => [for (var i = 1; i <= n; i++) '${season}_ep${i.toString().padLeft(2, '0')}'];
@@ -431,6 +433,7 @@ void main() {
       saveSeason1(season1Finished);
       save(SeasonIds.paris, SeasonProgress(activeEpisodeId: 's2_ep12', solvedEpisodeIds: casesOf('s2', 12)));
       save(SeasonIds.seoul, SeasonProgress(activeEpisodeId: 's5_ep12', solvedEpisodeIds: casesOf('s5', 12)));
+      save(SeasonIds.tokyo, SeasonProgress(activeEpisodeId: 's6_ep12', solvedEpisodeIds: casesOf('s6', 12)));
       // Rome's Case 12 open, not solved.
       save(SeasonIds.rome, SeasonProgress(activeEpisodeId: 's3_ep12', solvedEpisodeIds: casesOf('s3', 11)));
       container.dispose();

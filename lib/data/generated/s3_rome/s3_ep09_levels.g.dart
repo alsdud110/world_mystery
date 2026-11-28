@@ -311,7 +311,7 @@ final s3Ep09JuniorTalkMissions = <String, TalkMission>{
       ],
       finishWhen: const {},
       place: 'THE ROMAN FORUM',
-      background: 'assets/seasons/season_03_rome/locations/forum_view.webp',
+      background: 'assets/seasons/season_03_rome/cases/case_09/forum_pine_edge.webp',
     ),
   ),
 };
@@ -682,7 +682,7 @@ final s3Ep09MasterTalkMissions = <String, TalkMission>{
       ],
       finishWhen: const {},
       place: 'THE ROMAN FORUM',
-      background: 'assets/seasons/season_03_rome/locations/forum_view.webp',
+      background: 'assets/seasons/season_03_rome/cases/case_09/forum_pine_edge.webp',
     ),
   ),
 };

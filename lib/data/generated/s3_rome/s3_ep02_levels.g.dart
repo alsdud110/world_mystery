@@ -328,7 +328,7 @@ final s3Ep02JuniorTalkMissions = <String, TalkMission>{
       ],
       finishWhen: const {},
       place: 'THE TREVI STEPS',
-      background: 'assets/seasons/season_03_rome/locations/trevi_fountain.webp',
+      background: 'assets/seasons/season_03_rome/cases/case_02/trevi_steps.webp',
     ),
   ),
 };
@@ -717,7 +717,7 @@ final s3Ep02MasterTalkMissions = <String, TalkMission>{
       ],
       finishWhen: const {},
       place: 'THE TREVI STEPS',
-      background: 'assets/seasons/season_03_rome/locations/trevi_fountain.webp',
+      background: 'assets/seasons/season_03_rome/cases/case_02/trevi_steps.webp',
     ),
   ),
 };

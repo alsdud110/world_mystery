@@ -1,12 +1,15 @@
 {
   "schemaVersion": 1,
-  "spentUsd": 2.985816,
+  "spentUsd": 4.637205999999999,
   "reviewed": [
     "s4_newyork.asset.bakery_lanterns",
     "s4_newyork.asset.belvedere_castle",
+    "s4_newyork.asset.bethesda_arcade",
     "s4_newyork.asset.bethesda_terrace",
     "s4_newyork.asset.bird_feet_down",
     "s4_newyork.asset.bird_wings_closed",
+    "s4_newyork.asset.bridge_bench_close",
+    "s4_newyork.asset.bridge_tower_arch",
     "s4_newyork.asset.bridge_walkway",
     "s4_newyork.asset.building_clock",
     "s4_newyork.asset.building_spire",
@@ -14,6 +17,8 @@
     "s4_newyork.asset.car_dome",
     "s4_newyork.asset.car_rail",
     "s4_newyork.asset.car_still",
+    "s4_newyork.asset.castle_east_wall",
+    "s4_newyork.asset.castle_parapet_view",
     "s4_newyork.asset.char_dexter_base",
     "s4_newyork.asset.char_frank_base",
     "s4_newyork.asset.char_grace_base",
@@ -25,8 +30,11 @@
     "s4_newyork.asset.char_sam_base",
     "s4_newyork.asset.city_map",
     "s4_newyork.asset.clock_shop",
+    "s4_newyork.asset.concourse_balcony",
     "s4_newyork.asset.coney_boardwalk",
+    "s4_newyork.asset.coney_ticket_booth",
     "s4_newyork.asset.cover",
+    "s4_newyork.asset.dexter_desk",
     "s4_newyork.asset.dragon_awning",
     "s4_newyork.asset.ellis_island",
     "s4_newyork.asset.ev_brass_bird",
@@ -38,29 +46,45 @@
     "s4_newyork.asset.ev_silver_lark",
     "s4_newyork.asset.ev_star_sole",
     "s4_newyork.asset.ev_torn_page",
+    "s4_newyork.asset.exhibit_case_close",
     "s4_newyork.asset.exhibit_hall",
+    "s4_newyork.asset.exhibit_worktable",
+    "s4_newyork.asset.fountain_rim",
     "s4_newyork.asset.glass_station",
+    "s4_newyork.asset.hart_hallway_door",
     "s4_newyork.asset.island_fort",
     "s4_newyork.asset.liberty_island",
+    "s4_newyork.asset.liberty_waterfront",
     "s4_newyork.asset.library_steps",
+    "s4_newyork.asset.lost_and_found_office",
     "s4_newyork.asset.main_concourse",
     "s4_newyork.asset.musician_cello",
     "s4_newyork.asset.musician_guitar",
     "s4_newyork.asset.musician_violin",
+    "s4_newyork.asset.otto_workbench",
     "s4_newyork.asset.planetarium",
+    "s4_newyork.asset.postcard_stand",
     "s4_newyork.asset.river_carousel",
     "s4_newyork.asset.sole_circles",
     "s4_newyork.asset.sole_no_line",
     "s4_newyork.asset.square_arch",
+    "s4_newyork.asset.square_shady_benches",
     "s4_newyork.asset.stone_lark_nest",
     "s4_newyork.asset.stone_lark_plain",
     "s4_newyork.asset.stone_owl_nest",
+    "s4_newyork.asset.studio_prop_shelf",
+    "s4_newyork.asset.tea_corner_table",
     "s4_newyork.asset.tea_house",
+    "s4_newyork.asset.tea_house_back_room",
     "s4_newyork.asset.tea_room",
+    "s4_newyork.asset.terrace_steps",
     "s4_newyork.asset.times_square",
+    "s4_newyork.asset.times_square_corner",
     "s4_newyork.asset.tin_moon_fish",
     "s4_newyork.asset.tin_sun_rabbit",
-    "s4_newyork.asset.tv_studio"
+    "s4_newyork.asset.tv_studio",
+    "s4_newyork.asset.tv_truck_inside",
+    "s4_newyork.asset.wonder_wheel_car"
   ],
   "rejected": [
     {
@@ -77,6 +101,26 @@
       "assetId": "s4_newyork.asset.car_dome",
       "sha256": "sha256:0281dea21c0247a99aac112484471533bc4789df4352241f5701dfcad081f3b5",
       "why": "its dome roof was low and close to the right car's flat roof; too hard to tell apart on a phone"
+    },
+    {
+      "assetId": "s4_newyork.asset.times_square_corner",
+      "sha256": "sha256:86ea853d1b5a59a6f40fe226f21d0384bdfd28741ba97dd2a1189bc3ad59edea",
+      "why": "two children drawn large in the foreground"
+    },
+    {
+      "assetId": "s4_newyork.asset.square_shady_benches",
+      "sha256": "sha256:4b5d767446530b5b507faa63015939cdf612e43a68da25e48e94aa591ae8c3d2",
+      "why": "a child with a magnifying glass drawn in the foreground"
+    },
+    {
+      "assetId": "s4_newyork.asset.bethesda_arcade",
+      "sha256": "sha256:4e36453d1f92119e747ecf5d900e01ef7e62bd735f506357e3c36425427bcfb3",
+      "why": "two children drawn large in the foreground"
+    },
+    {
+      "assetId": "s4_newyork.asset.terrace_steps",
+      "sha256": "sha256:7ea5dd28bd682b7c6a7c21d5e94ead6770c1af28c4a51d1052dc100db12328d4",
+      "why": "two children drawn large in the foreground"
     }
   ],
   "runs": [
@@ -119,20 +163,59 @@
       "at": "2026-10-30T09:24:25.056263Z",
       "calls": 1,
       "spentUsd": 0.061827
+    },
+    {
+      "at": "2026-11-28T10:01:44.366962Z",
+      "calls": 4,
+      "spentUsd": 0.219187
+    },
+    {
+      "at": "2026-11-28T10:07:28.855436Z",
+      "calls": 4,
+      "spentUsd": 0.219042
+    },
+    {
+      "at": "2026-11-28T11:45:41.738463Z",
+      "calls": 4,
+      "spentUsd": 0.332972
+    },
+    {
+      "at": "2026-11-28T11:49:16.532825Z",
+      "calls": 4,
+      "spentUsd": 0.218647
+    },
+    {
+      "at": "2026-11-28T11:52:38.055886Z",
+      "calls": 4,
+      "spentUsd": 0.193976
+    },
+    {
+      "at": "2026-11-28T11:55:34.161440Z",
+      "calls": 4,
+      "spentUsd": 0.218572
+    },
+    {
+      "at": "2026-11-28T12:21:03.601821Z",
+      "calls": 4,
+      "spentUsd": 0.194176
+    },
+    {
+      "at": "2026-11-28T12:22:12.169854Z",
+      "calls": 1,
+      "spentUsd": 0.054818
     }
   ],
-  "budgetUsd": 6.84,
+  "budgetUsd": 7.1,
   "deploy": {
     "folder": "season_04_newyork",
-    "version": "5e61f2a0873d8921",
-    "status": "deployed",
-    "files": 73,
-    "newPictures": 5,
-    "newBytes": 1466616,
+    "version": "8494edf490844f97",
+    "status": "staged",
+    "files": 97,
+    "newPictures": 24,
+    "newBytes": 13341588,
     "newManifest": true,
-    "stageDir": "build/season_packs/season_04_newyork/5e61f2a0873d8921",
-    "at": "2026-11-10T02:35:01.762278Z",
-    "sent": 6,
-    "verified": "HTTPS 200, size and SHA-256 of every object"
-  }
+    "stageDir": "build/season_packs/season_04_newyork/8494edf490844f97",
+    "at": "2026-11-28T12:37:51.840835Z"
+  },
+  "budgetFrom": "content_pipeline/image_budgets.json"
 }

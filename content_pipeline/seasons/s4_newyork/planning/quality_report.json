@@ -4,7 +4,7 @@
   "tool": "tool/season_planner/plan_season.dart check",
   "counts": {
     "ERROR": 0,
-    "WARNING": 55,
+    "WARNING": 59,
     "INFO": 13
   },
   "summary": {
@@ -17,27 +17,27 @@
       "englishReviews": 12
     },
     "assets": {
-      "total": 60,
+      "total": 84,
       "byType": {
         "cover": 1,
         "map": 1,
         "prologue": 1,
-        "place": 14,
+        "place": 38,
         "scene": 13,
         "character": 9,
         "object": 18,
         "document": 3
       },
-      "backgrounds": 30,
+      "backgrounds": 54,
       "characters": 9,
       "objects": 21,
       "reusedAcrossCases": 11,
       "planned": 0,
-      "generated": 60,
-      "shownBySeasonPlaces": 14,
+      "generated": 84,
+      "shownBySeasonPlaces": 38,
       "model": "gpt-image-2",
       "quality": "medium",
-      "estimatedUsd": 3.83471,
+      "estimatedUsd": 6.27667,
       "estimateNote": "List prices of 2026-10-29 (image_pricing.dart), an estimate before any call, each reference picture priced as 8000 image input tokens; nothing was sent."
     },
     "generator": {
@@ -74,7 +74,7 @@
     "evidenceLinks": 5,
     "characters": 9,
     "locations": 10,
-    "places": 14,
+    "places": 38,
     "picturesPending": 0,
     "apiCalls": 0
   },
@@ -547,6 +547,34 @@
       "where": "planning/story_bible.json s4_ep12",
       "source": "claudeReview",
       "message": "A2 (ages 9-11): Fits."
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_need_missing",
+      "where": "cases/s4_ep01 $.missions[2].puzzle.assetNeeds",
+      "source": "assets",
+      "message": "s4_newyork.asset.exhibit_hall is shown (assets/seasons/season_04_newyork/locations/exhibit_hall.webp) but not asked for"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_need_missing",
+      "where": "cases/s4_ep05 $.missions[1].puzzle.assetNeeds",
+      "source": "assets",
+      "message": "s4_newyork.asset.clock_shop is shown (assets/seasons/season_04_newyork/locations/clock_shop.webp) but not asked for"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_need_missing",
+      "where": "cases/s4_ep07 $.missions[2].puzzle.assetNeeds",
+      "source": "assets",
+      "message": "s4_newyork.asset.times_square is shown (assets/seasons/season_04_newyork/locations/times_square.webp) but not asked for"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_need_missing",
+      "where": "cases/s4_ep09 $.missions[1].puzzle.assetNeeds",
+      "source": "assets",
+      "message": "s4_newyork.asset.coney_boardwalk is shown (assets/seasons/season_04_newyork/locations/coney_boardwalk.webp) but not asked for"
     },
     {
       "level": "INFO",

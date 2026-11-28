@@ -431,7 +431,7 @@ final s3Ep10JuniorTalkMissions = <String, TalkMission>{
       ],
       finishWhen: const {},
       place: 'THE SITE GATE',
-      background: 'assets/seasons/season_03_rome/locations/civetta_square.webp',
+      background: 'assets/seasons/season_03_rome/cases/case_10/civetta_site_gate.webp',
     ),
   ),
 };
@@ -926,7 +926,7 @@ final s3Ep10MasterTalkMissions = <String, TalkMission>{
       ],
       finishWhen: const {},
       place: 'THE SITE GATE',
-      background: 'assets/seasons/season_03_rome/locations/civetta_square.webp',
+      background: 'assets/seasons/season_03_rome/cases/case_10/civetta_site_gate.webp',
     ),
   ),
 };
