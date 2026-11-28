@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "spentUsd": 5.178199999999999,
+  "spentUsd": 6.110030999999998,
   "reviewed": [
     "s6_tokyo.asset.back_alley",
     "s6_tokyo.asset.c01_shop_closing",
@@ -83,21 +83,35 @@
     "s6_tokyo.asset.ev_rain_cover_receipt",
     "s6_tokyo.asset.ev_recipe_scroll",
     "s6_tokyo.asset.ev_taped_latch",
+    "s6_tokyo.asset.hoshiya_back_table",
+    "s6_tokyo.asset.hoshiya_counter",
     "s6_tokyo.asset.hoshiya_shop",
+    "s6_tokyo.asset.kaneda_cork_board",
+    "s6_tokyo.asset.kaneda_desk",
     "s6_tokyo.asset.kaneda_office",
     "s6_tokyo.asset.kappabashi_street",
     "s6_tokyo.asset.lost_and_found",
     "s6_tokyo.asset.meiji_shrine",
+    "s6_tokyo.asset.nabeya_front",
+    "s6_tokyo.asset.nabeya_inside",
     "s6_tokyo.asset.noodle_showroom",
     "s6_tokyo.asset.ono_ramen",
+    "s6_tokyo.asset.pier_ticket_booth",
     "s6_tokyo.asset.police_box",
     "s6_tokyo.asset.prologue",
     "s6_tokyo.asset.public_bath",
     "s6_tokyo.asset.ramen_cup",
     "s6_tokyo.asset.shibuya_crossing",
+    "s6_tokyo.asset.shibuya_green_phone",
+    "s6_tokyo.asset.shibuya_taxi_stand",
+    "s6_tokyo.asset.showroom_prize_wall",
+    "s6_tokyo.asset.showroom_tasting",
     "s6_tokyo.asset.skytree_deck",
+    "s6_tokyo.asset.skytree_glass_floor",
+    "s6_tokyo.asset.skytree_window",
     "s6_tokyo.asset.station_dome",
     "s6_tokyo.asset.sumida_pier",
+    "s6_tokyo.asset.sumida_riverwalk",
     "s6_tokyo.asset.tsukiji_stalls"
   ],
   "rejected": [
@@ -120,6 +134,21 @@
       "assetId": "s6_tokyo.asset.tsukiji_stalls",
       "sha256": "sha256:9b69e76e00ff624976223a244b8271808497c85fd5aece0a3f7470af7dc97082",
       "why": "The three baskets show small dried silver fish, the answer of Case 12 M1 (which basket holds step 7), and a man keeps Mika's stall. The prompt now covers the baskets and draws Mika."
+    },
+    {
+      "assetId": "s6_tokyo.asset.showroom_tasting",
+      "sha256": "sha256:71af0d0b415bbc5d374d0bd812df52e37f39d6f7c377905291ca686caa1cdf73",
+      "why": "drawn at dusk with street lamps lit; Case 05 is Wednesday morning"
+    },
+    {
+      "assetId": "s6_tokyo.asset.showroom_prize_wall",
+      "sha256": "sha256:60d5c0ade6d6efd69fc0d6b4a99de305412f7e253a8e144aa533c9c76d6d3f12",
+      "why": "a wide showroom view, the trophies tiny in a corner; at dusk though Case 05 is morning"
+    },
+    {
+      "assetId": "s6_tokyo.asset.showroom_prize_wall",
+      "sha256": "sha256:10212e2ed37b267445ec46c8c0471d398a1446d8648da53f9a1c395e1ce413fa",
+      "why": "the six winners' photos all show the same face"
     }
   ],
   "runs": [
@@ -192,19 +221,44 @@
       "at": "2026-11-27T10:28:54.708722Z",
       "calls": 1,
       "spentUsd": 0.055268
+    },
+    {
+      "at": "2026-11-28T07:20:15.354371Z",
+      "calls": 4,
+      "spentUsd": 0.219307
+    },
+    {
+      "at": "2026-11-28T07:23:51.147237Z",
+      "calls": 4,
+      "spentUsd": 0.218967
+    },
+    {
+      "at": "2026-11-28T07:27:34.948845Z",
+      "calls": 4,
+      "spentUsd": 0.219262
+    },
+    {
+      "at": "2026-11-28T07:31:10.475020Z",
+      "calls": 4,
+      "spentUsd": 0.219157
+    },
+    {
+      "at": "2026-11-28T08:26:30.761340Z",
+      "calls": 1,
+      "spentUsd": 0.055138
     }
   ],
-  "budgetUsd": 0.0,
-  "budgetFrom": "--budget",
+  "budgetUsd": 12.0,
+  "budgetFrom": "content_pipeline/image_budgets.json",
   "deploy": {
     "folder": "season_06_tokyo",
-    "version": "736e468cdcae8ac7",
+    "version": "b500b770ceeadaca",
     "status": "staged",
-    "files": 111,
-    "newPictures": 111,
-    "newBytes": 76660792,
+    "files": 125,
+    "newPictures": 125,
+    "newBytes": 84379856,
     "newManifest": true,
-    "stageDir": "build/season_packs/season_06_tokyo/736e468cdcae8ac7",
-    "at": "2026-11-27T16:17:28.192092Z"
+    "stageDir": "build/season_packs/season_06_tokyo/b500b770ceeadaca",
+    "at": "2026-11-28T08:29:10.694275Z"
   }
 }

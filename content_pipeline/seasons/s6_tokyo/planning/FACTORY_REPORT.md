@@ -71,3 +71,23 @@ WebP 설정 (`pipeline_state.json`의 `optimized`, cwebp 1.6.0, policy v2):
 - 시즌 팩 업로드: `season_factory.dart upload content_pipeline/seasons/s6_tokyo --approved` (승인 후). 다음 앱 업데이트는 `lib/data/generated/s6_tokyo`와 `lib/core/assets/season_pack_manifests.g.dart`를 실어야 함.
 - `--write-baseline`은 시즌이 받아들여진 뒤.
 - 문서 갱신 완료: PLAYBOOK `spot_difference` 행, GAMEPLAY_CATALOG 지원 표시, CASE_CONTRACT `opening` 픽셀 단위.
+
+## 7. 미션 장소 추가 (2026-11-28, 같은 날 두 번째 작업)
+
+장소 하나로 M1–M3·최종을 모두 치르던 7개 케이스(C1, C3, C5, C7, C9, C10, C11)에 M2·M3 장소 그림 14장을 새로 넣음 (`locations/`, 모두 같은 장소의 기존 그림을 참조 그림으로 사용).
+
+| 케이스 | M2 | M3 |
+|---|---|---|
+| C1 | `hoshiya_back_table` (위치 이름 THE BACK-DOOR TABLE, 이야기 첫 줄 "sit at the back-door table") | `hoshiya_counter` |
+| C3 | `nabeya_front` | `nabeya_inside` (최종도) |
+| C5 | `showroom_tasting` | `showroom_prize_wall` (THE PRIZE WALL) |
+| C7 | `shibuya_green_phone` | `shibuya_taxi_stand` |
+| C9 | `sumida_riverwalk` (THE RIVER PATH) | `pier_ticket_booth` |
+| C10 | `kaneda_cork_board` | `kaneda_desk` |
+| C11 | `skytree_glass_floor` | `skytree_window` (BY THE WINDOW) |
+
+- API 호출 16번, 그중 거절 2장: `showroom_tasting`, `showroom_prize_wall` (저녁으로 그려짐, C5는 수요일 아침; 수상 벽 트로피가 너무 작음) → 프롬프트 고쳐 다시 만듦.
+- 비용: `spentUsd` 5.18 → 6.05 USD (이번 작업 약 0.88). 남은 예산 약 5.95 USD.
+- C1·C3·C9 M2 목격자 대화의 `dialogue.background`·`place`도 새 장소로 바꿈.
+- `season_factory.dart packs`로 팩 매니페스트를 다시 만듦 (안 하면 새 그림이 안 떠서 시즌 테스트 15개 실패). 팩 `season_06_tokyo va7f28e8ba8650070`: 125장 84,304,460 bytes, 업로드 전.
+- `flutter analyze` 통과, `generated_seasons_test.dart` 257 통과.

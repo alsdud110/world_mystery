@@ -375,8 +375,8 @@ const s6Ep03JuniorInvestigations = <String, InvestigationScene>{};
 /// Its missions played on `dialogues` at Junior.
 const s6Ep03JuniorDialogues = <String, DialogueScene>{
   's6_ep03_m2': DialogueScene(
-    place: 'KAPPABASHI STREET',
-    background: 'assets/seasons/season_06_tokyo/locations/kappabashi_street.webp',
+    place: 'OUTSIDE NABE-YA',
+    background: 'assets/seasons/season_06_tokyo/locations/nabeya_front.webp',
     goal: 'Find out who came to Nabe-ya during the night.',
     how: 'Ask each person a question. Their answers go into your notes.',
     guide: 'Choose a witness to talk to.',
@@ -625,7 +625,7 @@ final s6Ep03JuniorTalkMissions = <String, TalkMission>{
       ],
       finishWhen: const {},
       place: 'OUTSIDE NABE-YA',
-      background: 'assets/seasons/season_06_tokyo/locations/kappabashi_street.webp',
+      background: 'assets/seasons/season_06_tokyo/locations/nabeya_front.webp',
     ),
   ),
 };
@@ -660,12 +660,12 @@ const s6Ep03JuniorEndings = <String, List<EndingLine>>{
       voice: TalkVoice.speaker,
       name: 'HANA SATO',
       portrait: 'assets/seasons/season_06_tokyo/characters/hana_base.webp',
-      background: 'assets/seasons/season_06_tokyo/locations/kappabashi_street.webp',
+      background: 'assets/seasons/season_06_tokyo/locations/nabeya_inside.webp',
     ),
     EndingLine(
       'After that, the staff send it to the Lost and Found.',
       voice: TalkVoice.detective,
-      background: 'assets/seasons/season_06_tokyo/locations/kappabashi_street.webp',
+      background: 'assets/seasons/season_06_tokyo/locations/nabeya_inside.webp',
       evidenceId: 's6_ep03_e4',
     ),
     EndingLine(
@@ -673,18 +673,18 @@ const s6Ep03JuniorEndings = <String, List<EndingLine>>{
       voice: TalkVoice.speaker,
       name: 'RIKU AOKI',
       portrait: 'assets/seasons/season_06_tokyo/characters/riku_base.webp',
-      background: 'assets/seasons/season_06_tokyo/locations/kappabashi_street.webp',
+      background: 'assets/seasons/season_06_tokyo/locations/nabeya_inside.webp',
     ),
     EndingLine(
       'Thanks, Riku. But we are going on Tuesday.',
       voice: TalkVoice.speaker,
       name: 'HANA SATO',
       portrait: 'assets/seasons/season_06_tokyo/characters/hana_base.webp',
-      background: 'assets/seasons/season_06_tokyo/locations/kappabashi_street.webp',
+      background: 'assets/seasons/season_06_tokyo/locations/nabeya_inside.webp',
     ),
     EndingLine(
       'Will the scroll really be there on Tuesday?',
-      background: 'assets/seasons/season_06_tokyo/locations/kappabashi_street.webp',
+      background: 'assets/seasons/season_06_tokyo/locations/nabeya_inside.webp',
     ),
   ],
 };
@@ -1053,8 +1053,8 @@ const s6Ep03MasterInvestigations = <String, InvestigationScene>{};
 /// Its missions played on `dialogues` at Master.
 const s6Ep03MasterDialogues = <String, DialogueScene>{
   's6_ep03_m2': DialogueScene(
-    place: 'KAPPABASHI STREET',
-    background: 'assets/seasons/season_06_tokyo/locations/kappabashi_street.webp',
+    place: 'OUTSIDE NABE-YA',
+    background: 'assets/seasons/season_06_tokyo/locations/nabeya_front.webp',
     goal: 'Discover who visited Nabe-ya late last night.',
     how: 'Question each person; every answer is added to your notes.',
     guide: 'Choose a witness to question.',
@@ -1303,7 +1303,7 @@ final s6Ep03MasterTalkMissions = <String, TalkMission>{
       ],
       finishWhen: const {},
       place: 'OUTSIDE NABE-YA',
-      background: 'assets/seasons/season_06_tokyo/locations/kappabashi_street.webp',
+      background: 'assets/seasons/season_06_tokyo/locations/nabeya_front.webp',
     ),
   ),
 };
@@ -1338,12 +1338,12 @@ const s6Ep03MasterEndings = <String, List<EndingLine>>{
       voice: TalkVoice.speaker,
       name: 'HANA SATO',
       portrait: 'assets/seasons/season_06_tokyo/characters/hana_base.webp',
-      background: 'assets/seasons/season_06_tokyo/locations/kappabashi_street.webp',
+      background: 'assets/seasons/season_06_tokyo/locations/nabeya_inside.webp',
     ),
     EndingLine(
       'After that, the staff pass it on to the Lost and Found.',
       voice: TalkVoice.detective,
-      background: 'assets/seasons/season_06_tokyo/locations/kappabashi_street.webp',
+      background: 'assets/seasons/season_06_tokyo/locations/nabeya_inside.webp',
       evidenceId: 's6_ep03_e4',
     ),
     EndingLine(
@@ -1351,18 +1351,18 @@ const s6Ep03MasterEndings = <String, List<EndingLine>>{
       voice: TalkVoice.speaker,
       name: 'RIKU AOKI',
       portrait: 'assets/seasons/season_06_tokyo/characters/riku_base.webp',
-      background: 'assets/seasons/season_06_tokyo/locations/kappabashi_street.webp',
+      background: 'assets/seasons/season_06_tokyo/locations/nabeya_inside.webp',
     ),
     EndingLine(
       'Thank you, Riku, but Tuesday is our day.',
       voice: TalkVoice.speaker,
       name: 'HANA SATO',
       portrait: 'assets/seasons/season_06_tokyo/characters/hana_base.webp',
-      background: 'assets/seasons/season_06_tokyo/locations/kappabashi_street.webp',
+      background: 'assets/seasons/season_06_tokyo/locations/nabeya_inside.webp',
     ),
     EndingLine(
       'Will the scroll truly be waiting there on Tuesday?',
-      background: 'assets/seasons/season_06_tokyo/locations/kappabashi_street.webp',
+      background: 'assets/seasons/season_06_tokyo/locations/nabeya_inside.webp',
     ),
   ],
 };

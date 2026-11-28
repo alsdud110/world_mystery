@@ -229,7 +229,7 @@
     {
       "missionId": "s6_ep01_m2",
       "slot": "m2",
-      "placeId": "s6_tokyo.hoshiya_shop",
+      "placeId": "s6_tokyo.hoshiya_back_table",
       "puzzle": {
         "paletteId": "witness_compare",
         "surface": "mission",
@@ -255,7 +255,7 @@
           ]
         },
         "assetNeeds": [
-          "s6_tokyo.asset.hoshiya_shop",
+          "s6_tokyo.asset.hoshiya_back_table",
           "s6_tokyo.asset.char_chiyo_base",
           "s6_tokyo.asset.char_taiga_base",
           "s6_tokyo.asset.char_mika_base"
@@ -290,9 +290,9 @@
       },
       "play": {
         "title": "When Was It Last Seen?",
-        "location": "THE COUNTER",
+        "location": "THE BACK-DOOR TABLE",
         "story": [
-          "Grandma, Taiga and Mika stand by the counter.",
+          "Grandma, Taiga and Mika sit at the back-door table.",
           "Each one saw the shop at a different time.",
           "Ask them all the same questions."
         ],
@@ -324,8 +324,8 @@
           "inscription": "Friday, 8 PM, back-door table: K."
         },
         "dialogue": {
-          "place": "HOSHI-YA",
-          "background": "assets/seasons/season_06_tokyo/locations/hoshiya_shop.webp",
+          "place": "THE BACK-DOOR TABLE",
+          "background": "assets/seasons/season_06_tokyo/locations/hoshiya_back_table.webp",
           "goal": "Find out when the tube was last in the box.",
           "how": "Ask each person. Their answers go in your notes.",
           "guide": "Talk to a person.",
@@ -475,7 +475,7 @@
     {
       "missionId": "s6_ep01_m3",
       "slot": "m3",
-      "placeId": "s6_tokyo.hoshiya_shop",
+      "placeId": "s6_tokyo.hoshiya_counter",
       "puzzle": {
         "paletteId": "picture_choice",
         "surface": "mission",
