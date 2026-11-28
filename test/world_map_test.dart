@@ -207,7 +207,7 @@ void main() {
         'london': WorldCityStatus.playable,
         'paris': WorldCityStatus.locked,
         'rome': WorldCityStatus.locked, // Season 3 since the Rome integration: sealed by Paris
-        'tokyo': WorldCityStatus.comingSoon,
+        'tokyo': WorldCityStatus.locked, // Season 6 since the Tokyo factory run: sealed by New York
         'seoul': WorldCityStatus.locked, // Season 5: sealed by New York
         'newyork': WorldCityStatus.locked, // Season 4: sealed by Rome
       });
@@ -436,11 +436,11 @@ void main() {
       expect(find.byKey(const ValueKey('city-card-enter')), findsNothing);
       expect(path(), Routes.worldMap);
 
-      // Tokyo is east: the map is dragged there.
+      // Tokyo is east: the map is dragged there. Season 6, sealed by New York (no city is coming soon any more).
       await tapCity(t, 'tokyo');
-      expect(inCard('tokyo', 'TOKYO'), findsOneWidget);
-      expect(inCard('tokyo', 'Coming Soon'), findsOneWidget);
-      expect(inCard('tokyo', 'A new mystery is on its way.'), findsOneWidget);
+      expect(inCard('tokyo', 'SEASON 6 · TOKYO'), findsOneWidget);
+      expect(inCard('tokyo', 'The Secret Recipe of Tokyo'), findsOneWidget);
+      expect(inCard('tokyo', 'Complete New York to unlock.'), findsOneWidget);
       expect(find.byKey(const ValueKey('city-card-enter')), findsNothing);
 
       expect(appRef.read(selectedSeasonIdProvider), SeasonIds.london);

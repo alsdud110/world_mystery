@@ -179,6 +179,9 @@ abstract final class SeasonIds {
   /// Seoul, made from its plans (`content_pipeline/seasons/s5_seoul`, its
   /// Case 01 by hand in `lib/data/season5/`); plays third.
   static const seoul = 's5_seoul';
+
+  /// Tokyo, made from its plans (`content_pipeline/seasons/s6_tokyo`).
+  static const tokyo = 's6_tokyo';
 }
 
 /// A season: the bigger story the cases belong to. Its cases are the

@@ -384,7 +384,7 @@ const s6Ep12JuniorExplores = <String, ExploreScene>{
     ],
     pictureAspect: 1024 / 1024,
     guideAt: Offset(900 / 1536, 960 / 1024),
-    opening: Rect.fromLTRB(0 / 1536, 20 / 1024, 1536 / 1536, 1000 / 1024),
+    opening: Rect.fromLTRB(0 / 1536, 400 / 1024, 1536 / 1536, 1000 / 1024),
   ),
 };
 
@@ -990,7 +990,7 @@ const s6Ep12MasterExplores = <String, ExploreScene>{
     ],
     pictureAspect: 1024 / 1024,
     guideAt: Offset(900 / 1536, 960 / 1024),
-    opening: Rect.fromLTRB(0 / 1536, 20 / 1024, 1536 / 1536, 1000 / 1024),
+    opening: Rect.fromLTRB(0 / 1536, 400 / 1024, 1536 / 1536, 1000 / 1024),
   ),
 };
 

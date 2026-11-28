@@ -397,6 +397,7 @@ void main() {
             explore: SeasonCatalog.explore(m),
             caseTalk: SeasonCatalog.caseTalk(m),
             syllable: SeasonCatalog.syllable(m),
+            compare: SeasonCatalog.compare(m),
           );
           expect(LearningCheck.unmatched(l, m, recalled: recalled, scenes: scenes), isEmpty, reason: '${m.id} at ${level.name}');
         }

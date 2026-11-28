@@ -57,7 +57,7 @@ void main() {
 
   group('in the game', () {
     test('Rome is Season 4 of the catalog: 12 cases, released, after Seoul', () {
-      expect([for (final s in container.read(seasonsProvider)) s.id], [SeasonIds.london, SeasonIds.paris, SeasonIds.seoul, SeasonIds.rome, SeasonIds.newyork]);
+      expect([for (final s in container.read(seasonsProvider)) s.id], [SeasonIds.london, SeasonIds.paris, SeasonIds.seoul, SeasonIds.rome, SeasonIds.newyork, SeasonIds.tokyo]);
       final rome = SeasonCatalog.byId(SeasonIds.rome)!;
       expect(rome.released, isTrue);
       expect(rome.season.number, 4);

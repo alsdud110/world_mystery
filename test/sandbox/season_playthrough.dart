@@ -196,7 +196,7 @@ void seasonPlaythroughTests(String seasonId, {Difficulty level = Difficulty.stan
       if (v.contains(at)) return;
       await t.dragFrom(v.center, v.center - at);
       await wait(t, const Duration(milliseconds: 600));
-      expect(view(t).contains(engine.exploreAt(t, point)), isTrue, reason: 'dragged into view: $point');
+      expect(view(t).contains(engine.exploreAt(t, point)), isTrue, reason: 'dragged into view: $point at ${engine.exploreAt(t, point)}, view ${view(t)}');
     }
 
     /// The scale the look round opens at (1: the picture as wide as the screen).
@@ -250,6 +250,7 @@ void seasonPlaythroughTests(String seasonId, {Difficulty level = Difficulty.stan
       await inView(t, engine, explore.document!.areas.first.center);
       await engine.tapExplore(t, explore.document!.areas.first.center);
       if (engine.sealedLetter().evaluate().isNotEmpty) {
+        await t.ensureVisible(engine.sealedLetter()); // below a long intro on the smallest phone at Master
         await t.tap(engine.sealedLetter());
         await wait(t, const Duration(milliseconds: 1200));
       }
@@ -276,6 +277,8 @@ void seasonPlaythroughTests(String seasonId, {Difficulty level = Difficulty.stan
     /// the mission page's puzzle.
     bool playedOnItsEngine(Mission m) => [
           content.timelines,
+          content.compares,
+          content.talks,
           content.records,
           content.deductions,
           content.syllables,
@@ -332,11 +335,22 @@ void seasonPlaythroughTests(String seasonId, {Difficulty level = Difficulty.stan
         await play.toPlace(m);
         expect(shown(place), findsWidgets, reason: '${m.id}: its place\'s picture');
         await tapText(t, 'INVESTIGATE', after: const Duration(milliseconds: 900));
+        // The person's talk before the witnesses (Tokyo Case 03 M2), heard to its finish.
+        if (talk?.before case final before?) {
+          expect(find.byKey(const ValueKey('case-talk-goal')), findsOneWidget, reason: '${m.id}: the talk comes first: ${play.texts()}');
+          await hear(t, play, before);
+          await wait(t, const Duration(milliseconds: 1500));
+        }
         // Each statement heard in the level's words.
         await hearAndCompare(t, MissionPlay(), witnesses, onHeard: (s) {
           expect(findReadableContaining(s.text), findsWidgets, reason: '${m.id} ${s.id}: ${play.texts()}');
           onlyMine('${m.id} ${s.id}', [s.text], (cases, _) => [SeasonCatalog.dialogue(at(cases, m.id)!)!.statement(s.id).text]);
         });
+        // The person's talk after the statements (Tokyo Case 01 M2), heard to its finish.
+        if (talk?.after case final after?) {
+          await wait(t, const Duration(milliseconds: 600));
+          await hear(t, play, after);
+        }
       } else {
         await play.toPlace(m);
         expect(shown(place), findsWidgets, reason: '${m.id}: its place\'s picture');

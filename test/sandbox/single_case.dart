@@ -135,6 +135,27 @@ class CasePlayer {
         await _tap(find.byKey(const ValueKey('timeline-pile')));
       }
       await _tap(find.text('CHECK THE ORDER'));
+    } else if (season.talks[m.id] case final talk?) {
+      // A talk shown its evidence, a mission's own puzzle (Tokyo Case 02 M1):
+      // each step's first accepted card, in its order, as [solveFinal] does.
+      await heard();
+      for (final step in talk.finishWhen) {
+        // A question step is asked; an evidence step is answered with its first accepted card.
+        final p = talk.present(step);
+        final key = p != null ? 'case-talk-choice-${p.accepted.first}' : 'case-talk-q-$step';
+        await mp.tapKey(t, key, after: const Duration(milliseconds: 600));
+        await heard();
+      }
+      await mp.tapKey(t, 'case-talk-finish', after: const Duration(milliseconds: 1500));
+    } else if (season.compares[m.id] case final scene?) {
+      // Two pictures compared (spot_difference): every change tapped where it
+      // is on the real picture; the last one found completes the puzzle.
+      for (final c in scene.changes) {
+        final picture = t.getRect(find.byKey(const ValueKey('compare-picture-real')));
+        final at = c.area.center;
+        await t.tapAt(Offset(picture.left + at.dx * picture.width, picture.top + at.dy * picture.height));
+        await wait(t, const Duration(milliseconds: 500));
+      }
     } else if (season.records[m.id] case final scene?) {
       final [first, second] = a.split(':');
       for (final key in [
@@ -191,6 +212,10 @@ class CasePlayer {
     for (var i = 0; i < 30 && findText(finishLabel).evaluate().isEmpty; i++) {
       if (find.text('NEXT').evaluate().isNotEmpty) {
         await tapText(t, 'NEXT', after: const Duration(milliseconds: 400));
+      } else if (find.text('READ ALL').evaluate().isNotEmpty) {
+        // A long line's typing skipped; the button goes by itself once the line is typed.
+        await t.tap(find.text('READ ALL').last, warnIfMissed: false);
+        await wait(t, const Duration(milliseconds: 300));
       } else {
         await t.tapAt(const Offset(160, 300)); // its typing skipped
         await wait(t, const Duration(milliseconds: 600));
@@ -222,7 +247,9 @@ class CasePlayer {
       await tapText(t, 'OPEN THE FINAL CASE', after: const Duration(milliseconds: 2800));
       await heard();
       for (final step in talk.finishWhen) {
-        await mp.tapKey(t, 'case-talk-choice-${talk.present(step)!.accepted.first}', after: const Duration(milliseconds: 600));
+        // A question step is asked; an evidence step is answered with its first accepted card.
+        final p = talk.present(step);
+        await mp.tapKey(t, p != null ? 'case-talk-choice-${p.accepted.first}' : 'case-talk-q-$step', after: const Duration(milliseconds: 600));
         await heard();
       }
       await mp.tapKey(t, 'case-talk-finish', after: const Duration(milliseconds: 1500));

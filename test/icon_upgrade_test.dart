@@ -44,9 +44,9 @@ String? shownBy(String id) => ArtAssets.evidencePictures.containsKey(id)
 
 void main() {
   group('every piece of evidence is a picture', () {
-    test('the 242 of the five seasons, at every level: none left as an ink line', () {
-      expect(evidence, hasLength(242));
-      for (final s in ['ep', 's2_', 's3_', 's4_', 's5_']) {
+    test('the 290 of the six seasons, at every level: none left as an ink line', () {
+      expect(evidence, hasLength(290));
+      for (final s in ['ep', 's2_', 's3_', 's4_', 's5_', 's6_']) {
         expect(evidence.keys.where((id) => s == 'ep' ? !id.startsWith('s') : id.startsWith(s)), hasLength(s == 'ep' ? 50 : 48), reason: s);
       }
       for (final level in Difficulty.values) {
