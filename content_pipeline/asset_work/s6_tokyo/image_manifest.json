@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "totals": {
-    "apiCalls": 118,
-    "generated": 118,
-    "failed": 0,
-    "fromUsageUsd": 6.110031
+    "apiCalls": 159,
+    "generated": 156,
+    "failed": 3,
+    "fromUsageUsd": 8.140121
   },
   "entries": [
     {
@@ -5917,6 +5917,1955 @@
       "status": "generated",
       "completedAt": "2026-11-28T08:26:23.394873Z",
       "durationMs": 31146
+    },
+    {
+      "key": "sha256:4ba1766ad8a4d8873c30756e6b5ceb1ed90f38af133cd32ca9f85bc5d4cc9f6b",
+      "output": "content_pipeline/asset_work/s6_tokyo/raw/objects/guest_book.png",
+      "model": "gpt-image-2",
+      "size": "1024x1024",
+      "quality": "medium",
+      "background": "opaque",
+      "outputFormat": "png",
+      "style": "object",
+      "subject": "s6_ep01_e2",
+      "references": [],
+      "endpoint": "images/generations",
+      "prompt": "An old cloth-bound guest book lying open on a wooden ramen-shop counter, its pages filled with rows of small handwritten signatures drawn as unreadable squiggles, a simple black pen lying beside it. Warm shop light. No readable letters or numbers.\n\nStorybook illustration for a children's detective mystery game (ages 8-12): warm, inviting and gently mysterious, never scary. No text, letters, numbers, signatures, watermarks or logos anywhere in the image. Style: a single object drawn in detailed ink linework with colour washes and soft shading, centred with space around it, on plain aged parchment with no other objects.",
+      "requestedAt": "2026-11-28T15:07:26.735940Z",
+      "apiCalled": true,
+      "callNumber": 1,
+      "usage": {
+        "input_tokens": 133,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 133
+        },
+        "output_tokens": 1756,
+        "output_tokens_details": {
+          "image_tokens": 1756,
+          "text_tokens": 0
+        },
+        "total_tokens": 1889
+      },
+      "cost": {
+        "estimatedUsd": 0.053465,
+        "fromUsageUsd": 0.053345,
+        "note": "fromUsage: the response's usage at the list prices of 2026-10-29; the bill is OpenAI's"
+      },
+      "apiCreated": 1795878478,
+      "file": {
+        "bytes": 2363606,
+        "sha256": "sha256:7b287361c4f0ac5e4f007b4862dcde4669301bb64ac07ce093c147205b2cfbdb",
+        "width": 1024,
+        "height": 1024,
+        "bitDepth": 8,
+        "colorType": 2,
+        "hasAlpha": false,
+        "sizeAsAsked": true
+      },
+      "status": "generated",
+      "completedAt": "2026-11-28T15:07:59.733906Z",
+      "durationMs": 32997
+    },
+    {
+      "key": "sha256:ec683ed60bf29b79254ef2e0ef07ea28ecf99890d3c90b151fdfe9a860c60b62",
+      "output": "content_pipeline/asset_work/s6_tokyo/raw/objects/night_log.png",
+      "model": "gpt-image-2",
+      "size": "1024x1024",
+      "quality": "medium",
+      "background": "opaque",
+      "outputFormat": "png",
+      "style": "object",
+      "subject": "s6_ep02_e1",
+      "references": [],
+      "endpoint": "images/generations",
+      "prompt": "A small black police notebook lying open on a wooden desk under a desk lamp, neat rows of handwriting drawn as unreadable squiggles, a ballpoint pen and an officer's flat cap beside it, rainy night window behind. Plain soft background. No readable letters or numbers anywhere; any writing is drawn as unreadable squiggles. No people.\n\nStorybook illustration for a children's detective mystery game (ages 8-12): warm, inviting and gently mysterious, never scary. No text, letters, numbers, signatures, watermarks or logos anywhere in the image. Style: a single object drawn in detailed ink linework with colour washes and soft shading, centred with space around it, on plain aged parchment with no other objects.",
+      "requestedAt": "2026-11-28T15:20:15.164225Z",
+      "apiCalled": true,
+      "callNumber": 1,
+      "usage": {
+        "input_tokens": 154,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 154
+        },
+        "output_tokens": 1756,
+        "output_tokens_details": {
+          "image_tokens": 1756,
+          "text_tokens": 0
+        },
+        "total_tokens": 1910
+      },
+      "cost": {
+        "estimatedUsd": 0.05357,
+        "fromUsageUsd": 0.05345,
+        "note": "fromUsage: the response's usage at the list prices of 2026-10-29; the bill is OpenAI's"
+      },
+      "apiCreated": 1795879250,
+      "file": {
+        "bytes": 2159018,
+        "sha256": "sha256:8a2e2f65bbdb181d88f17851e38849604db97b061efa4e333b4eebc90e37d927",
+        "width": 1024,
+        "height": 1024,
+        "bitDepth": 8,
+        "colorType": 2,
+        "hasAlpha": false,
+        "sizeAsAsked": true
+      },
+      "status": "generated",
+      "completedAt": "2026-11-28T15:20:51.385803Z",
+      "durationMs": 36221
+    },
+    {
+      "key": "sha256:bc645db852e81eca5bec61f26af1958f86737bf19c0c353ca32e1588841ac883",
+      "output": "content_pipeline/asset_work/s6_tokyo/raw/objects/dry_ground_shed.png",
+      "model": "gpt-image-2",
+      "size": "1024x1024",
+      "quality": "medium",
+      "background": "opaque",
+      "outputFormat": "png",
+      "style": "object",
+      "subject": "s6_ep02_e3",
+      "references": [],
+      "endpoint": "images/generations",
+      "prompt": "Close view of dry dusty ground under the wide roof of an old wooden shed at night, many large shoe prints pressed in the dust, rain falling just beyond the roof's edge, wet shiny ground outside the dry patch. Plain soft background. No readable letters or numbers anywhere; any writing is drawn as unreadable squiggles. No people.\n\nStorybook illustration for a children's detective mystery game (ages 8-12): warm, inviting and gently mysterious, never scary. No text, letters, numbers, signatures, watermarks or logos anywhere in the image. Style: a single object drawn in detailed ink linework with colour washes and soft shading, centred with space around it, on plain aged parchment with no other objects.",
+      "requestedAt": "2026-11-28T15:20:54.229169Z",
+      "apiCalled": true,
+      "callNumber": 1,
+      "usage": {
+        "input_tokens": 152,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 152
+        },
+        "output_tokens": 1756,
+        "output_tokens_details": {
+          "image_tokens": 1756,
+          "text_tokens": 0
+        },
+        "total_tokens": 1908
+      },
+      "cost": {
+        "estimatedUsd": 0.053565,
+        "fromUsageUsd": 0.05344,
+        "note": "fromUsage: the response's usage at the list prices of 2026-10-29; the bill is OpenAI's"
+      },
+      "apiCreated": 1795879283,
+      "file": {
+        "bytes": 2076419,
+        "sha256": "sha256:c363efeaba64cb84b7a85a1243a59396fb6b909e7fdfce2717724acbf83acdbd",
+        "width": 1024,
+        "height": 1024,
+        "bitDepth": 8,
+        "colorType": 2,
+        "hasAlpha": false,
+        "sizeAsAsked": true
+      },
+      "status": "generated",
+      "completedAt": "2026-11-28T15:21:25.170085Z",
+      "durationMs": 30940
+    },
+    {
+      "key": "sha256:4cc40ab148b67deaf2f7ba45dda9a95cabba95ca21c59b04a0a25865d729bc15",
+      "output": "content_pipeline/asset_work/s6_tokyo/raw/objects/way_to_kappabashi.png",
+      "model": "gpt-image-2",
+      "size": "1024x1024",
+      "quality": "medium",
+      "background": "opaque",
+      "outputFormat": "png",
+      "style": "object",
+      "subject": "s6_ep02_e4",
+      "references": [],
+      "endpoint": "images/generations",
+      "prompt": "A small hand-drawn sketch map on a torn notebook page: a narrow alley, an arrow turning left onto a wide street lined with little shop shapes, a tiny cooking-pot drawing at the end, a pencil beside it. Only lines and arrows, no words. Plain soft background. No readable letters or numbers anywhere; any writing is drawn as unreadable squiggles. No people.\n\nStorybook illustration for a children's detective mystery game (ages 8-12): warm, inviting and gently mysterious, never scary. No text, letters, numbers, signatures, watermarks or logos anywhere in the image. Style: a single object drawn in detailed ink linework with colour washes and soft shading, centred with space around it, on plain aged parchment with no other objects.",
+      "requestedAt": "2026-11-28T15:21:27.874083Z",
+      "apiCalled": true,
+      "callNumber": 1,
+      "usage": {
+        "input_tokens": 161,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 161
+        },
+        "output_tokens": 1756,
+        "output_tokens_details": {
+          "image_tokens": 1756,
+          "text_tokens": 0
+        },
+        "total_tokens": 1917
+      },
+      "cost": {
+        "estimatedUsd": 0.0536,
+        "fromUsageUsd": 0.053485,
+        "note": "fromUsage: the response's usage at the list prices of 2026-10-29; the bill is OpenAI's"
+      },
+      "apiCreated": 1795879317,
+      "file": {
+        "bytes": 1970991,
+        "sha256": "sha256:ccb8124eaab82bc0c568042d28bb9561d7eca9851c868c07b82a6e9a2caf5f9c",
+        "width": 1024,
+        "height": 1024,
+        "bitDepth": 8,
+        "colorType": 2,
+        "hasAlpha": false,
+        "sizeAsAsked": true
+      },
+      "status": "generated",
+      "completedAt": "2026-11-28T15:21:58.984479Z",
+      "durationMs": 31110
+    },
+    {
+      "key": "sha256:b999cf46b482f54a945e9be693eae5de64f7160dd940dee0e492b3b770b0ef97",
+      "output": "content_pipeline/asset_work/s6_tokyo/raw/objects/grey_rain_cover.png",
+      "model": "gpt-image-2",
+      "size": "1024x1024",
+      "quality": "medium",
+      "background": "opaque",
+      "outputFormat": "png",
+      "style": "object",
+      "subject": "s6_ep03_e2",
+      "references": [],
+      "endpoint": "images/generations",
+      "prompt": "A long grey waterproof cloth rain cover, the kind made to keep a long cylindrical tube dry, lying on a kitchen-tool shop counter with a drawstring top, folded neatly, cooking pots on shelves behind. Plain soft background. No readable letters or numbers anywhere; any writing is drawn as unreadable squiggles. No people.\n\nStorybook illustration for a children's detective mystery game (ages 8-12): warm, inviting and gently mysterious, never scary. No text, letters, numbers, signatures, watermarks or logos anywhere in the image. Style: a single object drawn in detailed ink linework with colour washes and soft shading, centred with space around it, on plain aged parchment with no other objects.",
+      "requestedAt": "2026-11-28T15:22:01.659726Z",
+      "apiCalled": true,
+      "callNumber": 1,
+      "usage": {
+        "input_tokens": 149,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 149
+        },
+        "output_tokens": 1756,
+        "output_tokens_details": {
+          "image_tokens": 1756,
+          "text_tokens": 0
+        },
+        "total_tokens": 1905
+      },
+      "cost": {
+        "estimatedUsd": 0.053555,
+        "fromUsageUsd": 0.053425,
+        "note": "fromUsage: the response's usage at the list prices of 2026-10-29; the bill is OpenAI's"
+      },
+      "apiCreated": 1795879354,
+      "file": {
+        "bytes": 2047601,
+        "sha256": "sha256:3ed3f54b4f8dd2767bbe6a4a785c971023c230f64fc8b7aab76f60404d829d3e",
+        "width": 1024,
+        "height": 1024,
+        "bitDepth": 8,
+        "colorType": 2,
+        "hasAlpha": false,
+        "sizeAsAsked": true
+      },
+      "status": "generated",
+      "completedAt": "2026-11-28T15:22:36.982425Z",
+      "durationMs": 35322
+    },
+    {
+      "key": "sha256:e3222168989aeea3e3065de7ab2d45f19ca90e736a89d78c4c7962004adaa381",
+      "output": "content_pipeline/asset_work/s6_tokyo/raw/objects/small_wooden_sandals.png",
+      "model": "gpt-image-2",
+      "size": "1024x1024",
+      "quality": "medium",
+      "background": "opaque",
+      "outputFormat": "png",
+      "style": "object",
+      "subject": "s6_ep03_e3",
+      "references": [],
+      "endpoint": "images/generations",
+      "prompt": "A pair of small traditional wooden geta sandals with dark straps standing on the floor of a knife shop, rows of shiny chef knives in a glass case behind them. Plain soft background. No readable letters or numbers anywhere; any writing is drawn as unreadable squiggles. No people.\n\nStorybook illustration for a children's detective mystery game (ages 8-12): warm, inviting and gently mysterious, never scary. No text, letters, numbers, signatures, watermarks or logos anywhere in the image. Style: a single object drawn in detailed ink linework with colour washes and soft shading, centred with space around it, on plain aged parchment with no other objects.",
+      "requestedAt": "2026-11-28T15:23:28.419391Z",
+      "apiCalled": true,
+      "callNumber": 1,
+      "usage": {
+        "input_tokens": 140,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 140
+        },
+        "output_tokens": 1756,
+        "output_tokens_details": {
+          "image_tokens": 1756,
+          "text_tokens": 0
+        },
+        "total_tokens": 1896
+      },
+      "cost": {
+        "estimatedUsd": 0.053505,
+        "fromUsageUsd": 0.05338,
+        "note": "fromUsage: the response's usage at the list prices of 2026-10-29; the bill is OpenAI's"
+      },
+      "apiCreated": 1795879442,
+      "file": {
+        "bytes": 2258538,
+        "sha256": "sha256:54292d753b9d7b9bea3c7c313c92f33d12a8cfc220c36e08175ad105bbbd163b",
+        "width": 1024,
+        "height": 1024,
+        "bitDepth": 8,
+        "colorType": 2,
+        "hasAlpha": false,
+        "sizeAsAsked": true
+      },
+      "status": "generated",
+      "completedAt": "2026-11-28T15:24:01.632904Z",
+      "durationMs": 33213
+    },
+    {
+      "key": "sha256:8fc29715add6a174fb9b01ae1861ca3d1dec7711c1ec8bb2671db5c044ee3840",
+      "output": "content_pipeline/asset_work/s6_tokyo/raw/objects/locker_board.png",
+      "model": "gpt-image-2",
+      "size": "1024x1024",
+      "quality": "medium",
+      "background": "opaque",
+      "outputFormat": "png",
+      "style": "object",
+      "subject": "s6_ep04_e1",
+      "references": [],
+      "endpoint": "images/generations",
+      "prompt": "A dark blue information board on a wall beside a long row of grey coin lockers in the cream-coloured domed hall of an old Tokyo station, simple pictograms of a locker, a clock and a box on the board. Plain soft background. No readable letters or numbers anywhere; any writing is drawn as unreadable squiggles. No people.\n\nStorybook illustration for a children's detective mystery game (ages 8-12): warm, inviting and gently mysterious, never scary. No text, letters, numbers, signatures, watermarks or logos anywhere in the image. Style: a single object drawn in detailed ink linework with colour washes and soft shading, centred with space around it, on plain aged parchment with no other objects.",
+      "requestedAt": "2026-11-28T15:24:04.413651Z",
+      "apiCalled": true,
+      "callNumber": 1,
+      "usage": {
+        "input_tokens": 154,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 154
+        },
+        "output_tokens": 1756,
+        "output_tokens_details": {
+          "image_tokens": 1756,
+          "text_tokens": 0
+        },
+        "total_tokens": 1910
+      },
+      "cost": {
+        "estimatedUsd": 0.053555,
+        "fromUsageUsd": 0.05345,
+        "note": "fromUsage: the response's usage at the list prices of 2026-10-29; the bill is OpenAI's"
+      },
+      "apiCreated": 1795879497,
+      "file": {
+        "bytes": 2086819,
+        "sha256": "sha256:ad225f62b3840464ca919e2517b9687f9f81d711cf4c234fc843d36c141e27cc",
+        "width": 1024,
+        "height": 1024,
+        "bitDepth": 8,
+        "colorType": 2,
+        "hasAlpha": false,
+        "sizeAsAsked": true
+      },
+      "status": "generated",
+      "completedAt": "2026-11-28T15:24:57.348338Z",
+      "durationMs": 52934
+    },
+    {
+      "key": "sha256:6cee0a1c84c19508da756b512ae0c17eeb76b5059ae681d3bc9929faa57c9d75",
+      "output": "content_pipeline/asset_work/s6_tokyo/raw/objects/locker_record.png",
+      "model": "gpt-image-2",
+      "size": "1024x1024",
+      "quality": "medium",
+      "background": "opaque",
+      "outputFormat": "png",
+      "style": "object",
+      "subject": "s6_ep04_e4",
+      "references": [],
+      "endpoint": "images/generations",
+      "prompt": "A clipboard on a station office counter holding a printed record sheet with columns of unreadable squiggles, one row marked with a yellow highlighter, a small locker key on a numbered rubber tag beside it (the tag blank). Plain soft background. No readable letters or numbers anywhere; any writing is drawn as unreadable squiggles. No people.\n\nStorybook illustration for a children's detective mystery game (ages 8-12): warm, inviting and gently mysterious, never scary. No text, letters, numbers, signatures, watermarks or logos anywhere in the image. Style: a single object drawn in detailed ink linework with colour washes and soft shading, centred with space around it, on plain aged parchment with no other objects.",
+      "requestedAt": "2026-11-28T15:25:00.045849Z",
+      "apiCalled": true,
+      "callNumber": 1,
+      "usage": {
+        "input_tokens": 154,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 154
+        },
+        "output_tokens": 1756,
+        "output_tokens_details": {
+          "image_tokens": 1756,
+          "text_tokens": 0
+        },
+        "total_tokens": 1910
+      },
+      "cost": {
+        "estimatedUsd": 0.05358,
+        "fromUsageUsd": 0.05345,
+        "note": "fromUsage: the response's usage at the list prices of 2026-10-29; the bill is OpenAI's"
+      },
+      "apiCreated": 1795879536,
+      "file": {
+        "bytes": 2048353,
+        "sha256": "sha256:98bdb46d87ced37ad41dc9f464d93cd3d5914902f4635601ed4693911b03358b",
+        "width": 1024,
+        "height": 1024,
+        "bitDepth": 8,
+        "colorType": 2,
+        "hasAlpha": false,
+        "sizeAsAsked": true
+      },
+      "status": "generated",
+      "completedAt": "2026-11-28T15:25:35.818101Z",
+      "durationMs": 35772
+    },
+    {
+      "key": "sha256:e16983b2ae505d2c7d8bd6a2af89b3682a20f6d2a17553f159f35deb8df52a1f",
+      "output": "content_pipeline/asset_work/s6_tokyo/raw/objects/grandma_napkin.png",
+      "model": "gpt-image-2",
+      "size": "1024x1024",
+      "quality": "medium",
+      "background": "opaque",
+      "outputFormat": "png",
+      "style": "object",
+      "subject": "s6_ep05_e1",
+      "references": [],
+      "endpoint": "images/generations",
+      "prompt": "A paper napkin on a ramen-shop counter with a short hand-written list in pen drawn as unreadable squiggles, six lines and a last line ending in a big question mark shape, a small blue paper strip tucked beside it. Plain soft background. No readable letters or numbers anywhere; any writing is drawn as unreadable squiggles. No people.\n\nStorybook illustration for a children's detective mystery game (ages 8-12): warm, inviting and gently mysterious, never scary. No text, letters, numbers, signatures, watermarks or logos anywhere in the image. Style: a single object drawn in detailed ink linework with colour washes and soft shading, centred with space around it, on plain aged parchment with no other objects.",
+      "requestedAt": "2026-11-28T15:25:38.538884Z",
+      "apiCalled": true,
+      "callNumber": 1,
+      "usage": {
+        "input_tokens": 156,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 156
+        },
+        "output_tokens": 1756,
+        "output_tokens_details": {
+          "image_tokens": 1756,
+          "text_tokens": 0
+        },
+        "total_tokens": 1912
+      },
+      "cost": {
+        "estimatedUsd": 0.05357,
+        "fromUsageUsd": 0.05346,
+        "note": "fromUsage: the response's usage at the list prices of 2026-10-29; the bill is OpenAI's"
+      },
+      "apiCreated": 1795879571,
+      "file": {
+        "bytes": 2016157,
+        "sha256": "sha256:f11111eaf100f271652f3b49ea922968e2ade50d9dd87c7e4047a5d3be3845f9",
+        "width": 1024,
+        "height": 1024,
+        "bitDepth": 8,
+        "colorType": 2,
+        "hasAlpha": false,
+        "sizeAsAsked": true
+      },
+      "status": "generated",
+      "completedAt": "2026-11-28T15:26:11.184300Z",
+      "durationMs": 32645
+    },
+    {
+      "key": "sha256:665fb9ff127ee10f9f75c2d441debe0d54bd780fba1763a2279415e7988c737b",
+      "output": "content_pipeline/asset_work/s6_tokyo/raw/objects/ono_old_letter.png",
+      "model": "gpt-image-2",
+      "size": "1024x1024",
+      "quality": "medium",
+      "background": "opaque",
+      "outputFormat": "png",
+      "style": "object",
+      "subject": "s6_ep05_e3",
+      "references": [],
+      "endpoint": "images/generations",
+      "prompt": "An old yellowed folded letter on thin paper, opened, its handwriting drawn as unreadable squiggles, with its old envelope beside it, the paper's edges a little worn, on a wooden table. Plain soft background. No readable letters or numbers anywhere; any writing is drawn as unreadable squiggles. No people.\n\nStorybook illustration for a children's detective mystery game (ages 8-12): warm, inviting and gently mysterious, never scary. No text, letters, numbers, signatures, watermarks or logos anywhere in the image. Style: a single object drawn in detailed ink linework with colour washes and soft shading, centred with space around it, on plain aged parchment with no other objects.",
+      "requestedAt": "2026-11-28T15:26:59.238392Z",
+      "apiCalled": true,
+      "callNumber": 1,
+      "usage": {
+        "input_tokens": 150,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 150
+        },
+        "output_tokens": 1756,
+        "output_tokens_details": {
+          "image_tokens": 1756,
+          "text_tokens": 0
+        },
+        "total_tokens": 1906
+      },
+      "cost": {
+        "estimatedUsd": 0.053535,
+        "fromUsageUsd": 0.05343,
+        "note": "fromUsage: the response's usage at the list prices of 2026-10-29; the bill is OpenAI's"
+      },
+      "apiCreated": 1795879656,
+      "file": {
+        "bytes": 2215182,
+        "sha256": "sha256:db3337d840bfa70bb96fd4b7e70cbfd9e5f2fda6ad2b91fed70d89bd860d56c9",
+        "width": 1024,
+        "height": 1024,
+        "bitDepth": 8,
+        "colorType": 2,
+        "hasAlpha": false,
+        "sizeAsAsked": true
+      },
+      "status": "generated",
+      "completedAt": "2026-11-28T15:27:36.314613Z",
+      "durationMs": 37076
+    },
+    {
+      "key": "sha256:c45818b57b011fd29f0cd8d4c419b92cec909bacee2ef033acebcfb7bcec4a02",
+      "output": "content_pipeline/asset_work/s6_tokyo/raw/objects/ono_bar.png",
+      "model": "gpt-image-2",
+      "size": "1024x1024",
+      "quality": "medium",
+      "background": "opaque",
+      "outputFormat": "png",
+      "style": "object",
+      "subject": "s6_ep05_e4",
+      "references": [],
+      "endpoint": "images/generations",
+      "prompt": "The front of a tiny ramen bar in a narrow Shinjuku lantern alley at dusk: a red paper lantern shaped like a ramen bowl, six round stools at a short counter, a short noren curtain without writing. Plain soft background. No readable letters or numbers anywhere; any writing is drawn as unreadable squiggles. No people.\n\nStorybook illustration for a children's detective mystery game (ages 8-12): warm, inviting and gently mysterious, never scary. No text, letters, numbers, signatures, watermarks or logos anywhere in the image. Style: a single object drawn in detailed ink linework with colour washes and soft shading, centred with space around it, on plain aged parchment with no other objects.",
+      "requestedAt": "2026-11-28T15:27:39.139443Z",
+      "apiCalled": true,
+      "callNumber": 1,
+      "usage": {
+        "input_tokens": 152,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 152
+        },
+        "output_tokens": 1756,
+        "output_tokens_details": {
+          "image_tokens": 1756,
+          "text_tokens": 0
+        },
+        "total_tokens": 1908
+      },
+      "cost": {
+        "estimatedUsd": 0.05355,
+        "fromUsageUsd": 0.05344,
+        "note": "fromUsage: the response's usage at the list prices of 2026-10-29; the bill is OpenAI's"
+      },
+      "apiCreated": 1795879689,
+      "file": {
+        "bytes": 2053360,
+        "sha256": "sha256:c1869e7d7b64c9027edb2e334fd15180ca4b0a083437eec14145dd095519b01a",
+        "width": 1024,
+        "height": 1024,
+        "bitDepth": 8,
+        "colorType": 2,
+        "hasAlpha": false,
+        "sizeAsAsked": true
+      },
+      "status": "generated",
+      "completedAt": "2026-11-28T15:28:09.517727Z",
+      "durationMs": 30378
+    },
+    {
+      "key": "sha256:ee340c626e294d55b0b0f2995ff347eef660bd6c4d20ab35025bedb96ffed706",
+      "output": "content_pipeline/asset_work/s6_tokyo/raw/objects/framed_card.png",
+      "model": "gpt-image-2",
+      "size": "1024x1024",
+      "quality": "medium",
+      "background": "opaque",
+      "outputFormat": "png",
+      "style": "object",
+      "subject": "s6_ep06_e1",
+      "references": [],
+      "endpoint": "images/generations",
+      "prompt": "A small plain black picture frame hanging on a wooden bar wall, holding a small white card with one short bold brush word drawn as an unreadable brush stroke, a lantern glowing beside it. Plain soft background. No readable letters or numbers anywhere; any writing is drawn as unreadable squiggles. No people.\n\nStorybook illustration for a children's detective mystery game (ages 8-12): warm, inviting and gently mysterious, never scary. No text, letters, numbers, signatures, watermarks or logos anywhere in the image. Style: a single object drawn in detailed ink linework with colour washes and soft shading, centred with space around it, on plain aged parchment with no other objects.",
+      "requestedAt": "2026-11-28T15:28:12.189664Z",
+      "apiCalled": true,
+      "callNumber": 1,
+      "usage": {
+        "input_tokens": 146,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 146
+        },
+        "output_tokens": 1756,
+        "output_tokens_details": {
+          "image_tokens": 1756,
+          "text_tokens": 0
+        },
+        "total_tokens": 1902
+      },
+      "cost": {
+        "estimatedUsd": 0.05354,
+        "fromUsageUsd": 0.05341,
+        "note": "fromUsage: the response's usage at the list prices of 2026-10-29; the bill is OpenAI's"
+      },
+      "apiCreated": 1795879723,
+      "file": {
+        "bytes": 2114657,
+        "sha256": "sha256:e2267b9372308b36c4e4e395b354b6d09fdec85083ca8dead57bf297765b6b3c",
+        "width": 1024,
+        "height": 1024,
+        "bitDepth": 8,
+        "colorType": 2,
+        "hasAlpha": false,
+        "sizeAsAsked": true
+      },
+      "status": "generated",
+      "completedAt": "2026-11-28T15:28:43.122081Z",
+      "durationMs": 30932
+    },
+    {
+      "key": "sha256:5dbe6d0259cb105d5de9bc96b849ffe1204e6ace66a67cfc0f95dbfdcc76be53",
+      "output": "content_pipeline/asset_work/s6_tokyo/raw/objects/ono_sandal_tag.png",
+      "model": "gpt-image-2",
+      "size": "1024x1024",
+      "quality": "medium",
+      "background": "opaque",
+      "outputFormat": "png",
+      "style": "object",
+      "subject": "s6_ep06_e3",
+      "references": [],
+      "endpoint": "images/generations",
+      "prompt": "A single small traditional wooden geta sandal on its side, a little paper shop tag tied to its strap with string, the tag blank, on a plain wooden floor. Plain soft background. No readable letters or numbers anywhere; any writing is drawn as unreadable squiggles. No people.\n\nStorybook illustration for a children's detective mystery game (ages 8-12): warm, inviting and gently mysterious, never scary. No text, letters, numbers, signatures, watermarks or logos anywhere in the image. Style: a single object drawn in detailed ink linework with colour washes and soft shading, centred with space around it, on plain aged parchment with no other objects.",
+      "requestedAt": "2026-11-28T15:28:45.783487Z",
+      "apiCalled": true,
+      "callNumber": 1,
+      "usage": {
+        "input_tokens": 141,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 141
+        },
+        "output_tokens": 1756,
+        "output_tokens_details": {
+          "image_tokens": 1756,
+          "text_tokens": 0
+        },
+        "total_tokens": 1897
+      },
+      "cost": {
+        "estimatedUsd": 0.053495,
+        "fromUsageUsd": 0.053385,
+        "note": "fromUsage: the response's usage at the list prices of 2026-10-29; the bill is OpenAI's"
+      },
+      "apiCreated": 1795879773,
+      "file": {
+        "bytes": 2166831,
+        "sha256": "sha256:ce0fad13a266d98cc47e9477af7426ddbccaa3412db9ffc85e1b540ef77f461f",
+        "width": 1024,
+        "height": 1024,
+        "bitDepth": 8,
+        "colorType": 2,
+        "hasAlpha": false,
+        "sizeAsAsked": true
+      },
+      "status": "generated",
+      "completedAt": "2026-11-28T15:29:32.550913Z",
+      "durationMs": 46767
+    },
+    {
+      "key": "sha256:ba2d1fb76a25d59f935876667a7511f68d59ca9f4b0e468a17c11451456b9316",
+      "output": "content_pipeline/asset_work/s6_tokyo/raw/objects/ono_tip.png",
+      "model": "gpt-image-2",
+      "size": "1024x1024",
+      "quality": "medium",
+      "background": "opaque",
+      "outputFormat": "png",
+      "style": "object",
+      "subject": "s6_ep06_e4",
+      "references": [],
+      "endpoint": "images/generations",
+      "prompt": "A ramen bar counter seen close: a steaming bowl of ramen, a pair of chopsticks resting on it, a small folded paper slip pushed across the counter, warm lantern light. Plain soft background. No readable letters or numbers anywhere; any writing is drawn as unreadable squiggles. No people.\n\nStorybook illustration for a children's detective mystery game (ages 8-12): warm, inviting and gently mysterious, never scary. No text, letters, numbers, signatures, watermarks or logos anywhere in the image. Style: a single object drawn in detailed ink linework with colour washes and soft shading, centred with space around it, on plain aged parchment with no other objects.",
+      "requestedAt": "2026-11-28T15:30:21.290854Z",
+      "apiCalled": true,
+      "callNumber": 1,
+      "usage": {
+        "input_tokens": 144,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 144
+        },
+        "output_tokens": 1756,
+        "output_tokens_details": {
+          "image_tokens": 1756,
+          "text_tokens": 0
+        },
+        "total_tokens": 1900
+      },
+      "cost": {
+        "estimatedUsd": 0.053515,
+        "fromUsageUsd": 0.0534,
+        "note": "fromUsage: the response's usage at the list prices of 2026-10-29; the bill is OpenAI's"
+      },
+      "apiCreated": 1795879853,
+      "file": {
+        "bytes": 2042063,
+        "sha256": "sha256:eb79f4a70cece23c0e27132176d6fc7faa9d120ef9b3ad7193d058ed6edd05ce",
+        "width": 1024,
+        "height": 1024,
+        "bitDepth": 8,
+        "colorType": 2,
+        "hasAlpha": false,
+        "sizeAsAsked": true
+      },
+      "status": "generated",
+      "completedAt": "2026-11-28T15:31:19.126251Z",
+      "durationMs": 57835
+    },
+    {
+      "key": "sha256:cea32fb05e9255fa0b29a97a3a949fa69e9be6a7c73434d908f07b5a7c8255fb",
+      "output": "content_pipeline/asset_work/s6_tokyo/raw/objects/phone_message.png",
+      "model": "gpt-image-2",
+      "size": "1024x1024",
+      "quality": "medium",
+      "background": "opaque",
+      "outputFormat": "png",
+      "style": "object",
+      "subject": "s6_ep07_e1",
+      "references": [],
+      "endpoint": "images/generations",
+      "prompt": "An old beige telephone on the wall of a ramen shop, its handset hanging, a small message pad below it with a hastily written note drawn as unreadable squiggles, a pencil on the pad. Plain soft background. No readable letters or numbers anywhere; any writing is drawn as unreadable squiggles. No people.\n\nStorybook illustration for a children's detective mystery game (ages 8-12): warm, inviting and gently mysterious, never scary. No text, letters, numbers, signatures, watermarks or logos anywhere in the image. Style: a single object drawn in detailed ink linework with colour washes and soft shading, centred with space around it, on plain aged parchment with no other objects.",
+      "requestedAt": "2026-11-28T15:31:21.949423Z",
+      "apiCalled": true,
+      "callNumber": 1,
+      "usage": {
+        "input_tokens": 150,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 150
+        },
+        "output_tokens": 1756,
+        "output_tokens_details": {
+          "image_tokens": 1756,
+          "text_tokens": 0
+        },
+        "total_tokens": 1906
+      },
+      "cost": {
+        "estimatedUsd": 0.05353,
+        "fromUsageUsd": 0.05343,
+        "note": "fromUsage: the response's usage at the list prices of 2026-10-29; the bill is OpenAI's"
+      },
+      "apiCreated": 1795879919,
+      "file": {
+        "bytes": 2057479,
+        "sha256": "sha256:e3fa0f84268d30a71b334c227d255765b01aea53091c0dc048d3c270045abf68",
+        "width": 1024,
+        "height": 1024,
+        "bitDepth": 8,
+        "colorType": 2,
+        "hasAlpha": false,
+        "sizeAsAsked": true
+      },
+      "status": "generated",
+      "completedAt": "2026-11-28T15:31:58.779817Z",
+      "durationMs": 36830
+    },
+    {
+      "key": "sha256:27c11a142fd922e4eaadfbb0431956d2868ccbbb82571c4ad8714ec3f8961ac7",
+      "output": "content_pipeline/asset_work/s6_tokyo/raw/objects/floury_handprint.png",
+      "model": "gpt-image-2",
+      "size": "1024x1024",
+      "quality": "medium",
+      "background": "opaque",
+      "outputFormat": "png",
+      "style": "object",
+      "subject": "s6_ep07_e2",
+      "references": [],
+      "endpoint": "images/generations",
+      "prompt": "Close view of a green public telephone in a city street booth: white flour handprints on the handset and on the metal shelf, a light dusting of flour on the floor below. Plain soft background. No readable letters or numbers anywhere; any writing is drawn as unreadable squiggles. No people.\n\nStorybook illustration for a children's detective mystery game (ages 8-12): warm, inviting and gently mysterious, never scary. No text, letters, numbers, signatures, watermarks or logos anywhere in the image. Style: a single object drawn in detailed ink linework with colour washes and soft shading, centred with space around it, on plain aged parchment with no other objects.",
+      "requestedAt": "2026-11-28T15:33:46.138864Z",
+      "apiCalled": true,
+      "callNumber": 1,
+      "usage": {
+        "input_tokens": 145,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 145
+        },
+        "output_tokens": 1756,
+        "output_tokens_details": {
+          "image_tokens": 1756,
+          "text_tokens": 0
+        },
+        "total_tokens": 1901
+      },
+      "cost": {
+        "estimatedUsd": 0.053515,
+        "fromUsageUsd": 0.053405,
+        "note": "fromUsage: the response's usage at the list prices of 2026-10-29; the bill is OpenAI's"
+      },
+      "apiCreated": 1795880065,
+      "file": {
+        "bytes": 2064580,
+        "sha256": "sha256:4c2c368314996f7a8b106b21a1900761066e27fac49daf35a22a034d7dbbc1f8",
+        "width": 1024,
+        "height": 1024,
+        "bitDepth": 8,
+        "colorType": 2,
+        "hasAlpha": false,
+        "sizeAsAsked": true
+      },
+      "status": "generated",
+      "completedAt": "2026-11-28T15:34:24.962253Z",
+      "durationMs": 38823
+    },
+    {
+      "key": "sha256:bb1b2663e792c25500404f030324bbf7e8269d0c9ffb3922d416c1e256215b7f",
+      "output": "content_pipeline/asset_work/s6_tokyo/raw/objects/taxi_driver_words.png",
+      "model": "gpt-image-2",
+      "size": "1024x1024",
+      "quality": "medium",
+      "background": "opaque",
+      "outputFormat": "png",
+      "style": "object",
+      "subject": "s6_ep07_e3",
+      "references": [],
+      "endpoint": "images/generations",
+      "prompt": "The inside of a Tokyo taxi seen from the back seat: white lace seat covers, the driver's white gloves on the wheel, a small notebook on the passenger seat with unreadable squiggles, city lights through the windscreen. The driver seen only as hands. Plain soft background. No readable letters or numbers anywhere; any writing is drawn as unreadable squiggles. No people.\n\nStorybook illustration for a children's detective mystery game (ages 8-12): warm, inviting and gently mysterious, never scary. No text, letters, numbers, signatures, watermarks or logos anywhere in the image. Style: a single object drawn in detailed ink linework with colour washes and soft shading, centred with space around it, on plain aged parchment with no other objects.",
+      "requestedAt": "2026-11-28T15:34:27.659258Z",
+      "apiCalled": true,
+      "callNumber": 1,
+      "error": {
+        "message": "no answer within 300s"
+      },
+      "cost": {
+        "estimatedUsd": 0.053615,
+        "fromUsageUsd": null,
+        "note": "failed: billed only if OpenAI made the image"
+      },
+      "status": "failed",
+      "completedAt": "2026-11-28T15:39:39.048097Z",
+      "durationMs": 311388
+    },
+    {
+      "key": "sha256:bb1b2663e792c25500404f030324bbf7e8269d0c9ffb3922d416c1e256215b7f",
+      "output": "content_pipeline/asset_work/s6_tokyo/raw/objects/taxi_driver_words.png",
+      "model": "gpt-image-2",
+      "size": "1024x1024",
+      "quality": "medium",
+      "background": "opaque",
+      "outputFormat": "png",
+      "style": "object",
+      "subject": "s6_ep07_e3",
+      "references": [],
+      "endpoint": "images/generations",
+      "prompt": "The inside of a Tokyo taxi seen from the back seat: white lace seat covers, the driver's white gloves on the wheel, a small notebook on the passenger seat with unreadable squiggles, city lights through the windscreen. The driver seen only as hands. Plain soft background. No readable letters or numbers anywhere; any writing is drawn as unreadable squiggles. No people.\n\nStorybook illustration for a children's detective mystery game (ages 8-12): warm, inviting and gently mysterious, never scary. No text, letters, numbers, signatures, watermarks or logos anywhere in the image. Style: a single object drawn in detailed ink linework with colour washes and soft shading, centred with space around it, on plain aged parchment with no other objects.",
+      "requestedAt": "2026-11-28T15:40:28.778738Z",
+      "apiCalled": true,
+      "callNumber": 2,
+      "usage": {
+        "input_tokens": 161,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 161
+        },
+        "output_tokens": 1756,
+        "output_tokens_details": {
+          "image_tokens": 1756,
+          "text_tokens": 0
+        },
+        "total_tokens": 1917
+      },
+      "cost": {
+        "estimatedUsd": 0.053615,
+        "fromUsageUsd": 0.053485,
+        "note": "fromUsage: the response's usage at the list prices of 2026-10-29; the bill is OpenAI's"
+      },
+      "apiCreated": 1795880468,
+      "file": {
+        "bytes": 2134801,
+        "sha256": "sha256:46ebffcda34479720b161afc2d2d90ea8b6bec116c1ef3b20fb15b935228ba08",
+        "width": 1024,
+        "height": 1024,
+        "bitDepth": 8,
+        "colorType": 2,
+        "hasAlpha": false,
+        "sizeAsAsked": true
+      },
+      "status": "generated",
+      "completedAt": "2026-11-28T15:41:08.458325Z",
+      "durationMs": 39679
+    },
+    {
+      "key": "sha256:eda0b8d2156898d1507250c5f3ec98c8710aec82be06d560a8713faa14632c5e",
+      "output": "content_pipeline/asset_work/s6_tokyo/raw/objects/star_apron.png",
+      "model": "gpt-image-2",
+      "size": "1024x1024",
+      "quality": "medium",
+      "background": "opaque",
+      "outputFormat": "png",
+      "style": "object",
+      "subject": "s6_ep07_e4",
+      "references": [],
+      "endpoint": "images/generations",
+      "prompt": "A dark blue cook's apron hanging on a hook in a ramen-shop kitchen, a round white badge with a simple star on its chest, a white twisted cotton headband hanging over the same hook. Plain soft background. No readable letters or numbers anywhere; any writing is drawn as unreadable squiggles. No people.\n\nStorybook illustration for a children's detective mystery game (ages 8-12): warm, inviting and gently mysterious, never scary. No text, letters, numbers, signatures, watermarks or logos anywhere in the image. Style: a single object drawn in detailed ink linework with colour washes and soft shading, centred with space around it, on plain aged parchment with no other objects.",
+      "requestedAt": "2026-11-28T15:41:11.337692Z",
+      "apiCalled": true,
+      "callNumber": 1,
+      "usage": {
+        "input_tokens": 148,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 148
+        },
+        "output_tokens": 1756,
+        "output_tokens_details": {
+          "image_tokens": 1756,
+          "text_tokens": 0
+        },
+        "total_tokens": 1904
+      },
+      "cost": {
+        "estimatedUsd": 0.05353,
+        "fromUsageUsd": 0.05342,
+        "note": "fromUsage: the response's usage at the list prices of 2026-10-29; the bill is OpenAI's"
+      },
+      "apiCreated": 1795880509,
+      "file": {
+        "bytes": 1985118,
+        "sha256": "sha256:97fe36b126a60faced2796e6b8842cd247c3974c64f09c1dda25cb16c58249f7",
+        "width": 1024,
+        "height": 1024,
+        "bitDepth": 8,
+        "colorType": 2,
+        "hasAlpha": false,
+        "sizeAsAsked": true
+      },
+      "status": "generated",
+      "completedAt": "2026-11-28T15:41:48.219961Z",
+      "durationMs": 36882
+    },
+    {
+      "key": "sha256:27d0af1b53178b7b5fc3551a78a76c48e6457d0b487ad65f6e554fe82012593a",
+      "output": "content_pipeline/asset_work/s6_tokyo/raw/objects/wish_plaque.png",
+      "model": "gpt-image-2",
+      "size": "1024x1024",
+      "quality": "medium",
+      "background": "opaque",
+      "outputFormat": "png",
+      "style": "object",
+      "subject": "s6_ep08_e1",
+      "references": [],
+      "endpoint": "images/generations",
+      "prompt": "A small pentagon-shaped wooden ema wish plaque hanging by a red string at a shrine, drawn with a simple star and a ramen bowl in ink, a few ink lines of unreadable squiggles with two little circles drawn in them. Plain soft background. No readable letters or numbers anywhere; any writing is drawn as unreadable squiggles. No people.\n\nStorybook illustration for a children's detective mystery game (ages 8-12): warm, inviting and gently mysterious, never scary. No text, letters, numbers, signatures, watermarks or logos anywhere in the image. Style: a single object drawn in detailed ink linework with colour washes and soft shading, centred with space around it, on plain aged parchment with no other objects.",
+      "requestedAt": "2026-11-28T15:41:51.025720Z",
+      "apiCalled": true,
+      "callNumber": 1,
+      "usage": {
+        "input_tokens": 156,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 156
+        },
+        "output_tokens": 1756,
+        "output_tokens_details": {
+          "image_tokens": 1756,
+          "text_tokens": 0
+        },
+        "total_tokens": 1912
+      },
+      "cost": {
+        "estimatedUsd": 0.05357,
+        "fromUsageUsd": 0.05346,
+        "note": "fromUsage: the response's usage at the list prices of 2026-10-29; the bill is OpenAI's"
+      },
+      "apiCreated": 1795880549,
+      "file": {
+        "bytes": 1898882,
+        "sha256": "sha256:d2b08f30101276e15f764f30d5677a6c6a624929fc17d5a95df98b6c0c5c723c",
+        "width": 1024,
+        "height": 1024,
+        "bitDepth": 8,
+        "colorType": 2,
+        "hasAlpha": false,
+        "sizeAsAsked": true
+      },
+      "status": "generated",
+      "completedAt": "2026-11-28T15:42:28.339481Z",
+      "durationMs": 37313
+    },
+    {
+      "key": "sha256:a7da07d21e8222b990bfff41192772126b0e5fe8e29eeea2547c04320065e9f3",
+      "output": "content_pipeline/asset_work/s6_tokyo/raw/objects/taiga_note.png",
+      "model": "gpt-image-2",
+      "size": "1024x1024",
+      "quality": "medium",
+      "background": "opaque",
+      "outputFormat": "png",
+      "style": "object",
+      "subject": "s6_ep08_e2",
+      "references": [],
+      "endpoint": "images/generations",
+      "prompt": "A folded child's note on lined paper, opened, a few lines of a child's handwriting drawn as unreadable squiggles with two small circles drawn around marks, lying on a kitchen table beside a ramen bowl. Plain soft background. No readable letters or numbers anywhere; any writing is drawn as unreadable squiggles. No people.\n\nStorybook illustration for a children's detective mystery game (ages 8-12): warm, inviting and gently mysterious, never scary. No text, letters, numbers, signatures, watermarks or logos anywhere in the image. Style: a single object drawn in detailed ink linework with colour washes and soft shading, centred with space around it, on plain aged parchment with no other objects.",
+      "requestedAt": "2026-11-28T15:42:31.001537Z",
+      "apiCalled": true,
+      "callNumber": 1,
+      "usage": {
+        "input_tokens": 150,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 150
+        },
+        "output_tokens": 1756,
+        "output_tokens_details": {
+          "image_tokens": 1756,
+          "text_tokens": 0
+        },
+        "total_tokens": 1906
+      },
+      "cost": {
+        "estimatedUsd": 0.053555,
+        "fromUsageUsd": 0.05343,
+        "note": "fromUsage: the response's usage at the list prices of 2026-10-29; the bill is OpenAI's"
+      },
+      "apiCreated": 1795880586,
+      "file": {
+        "bytes": 2279682,
+        "sha256": "sha256:ecbd793f0784fe6b79bc3bba04d5466d9754d9ffbb1d8750366be72faf440ef7",
+        "width": 1024,
+        "height": 1024,
+        "bitDepth": 8,
+        "colorType": 2,
+        "hasAlpha": false,
+        "sizeAsAsked": true
+      },
+      "status": "generated",
+      "completedAt": "2026-11-28T15:43:05.604339Z",
+      "durationMs": 34602
+    },
+    {
+      "key": "sha256:b2a1cec8bb1e141225aa977d998765ce20c20d6076ff4e12fce678ccb0181f86",
+      "output": "content_pipeline/asset_work/s6_tokyo/raw/objects/voice_slip.png",
+      "model": "gpt-image-2",
+      "size": "1024x1024",
+      "quality": "medium",
+      "background": "opaque",
+      "outputFormat": "png",
+      "style": "object",
+      "subject": "s6_ep08_e3",
+      "references": [],
+      "endpoint": "images/generations",
+      "prompt": "A small torn paper slip with a child's pencil writing drawn as unreadable squiggles and a little drawing of a grey cap in the corner, one mark circled in pencil. Plain soft background. No readable letters or numbers anywhere; any writing is drawn as unreadable squiggles. No people.\n\nStorybook illustration for a children's detective mystery game (ages 8-12): warm, inviting and gently mysterious, never scary. No text, letters, numbers, signatures, watermarks or logos anywhere in the image. Style: a single object drawn in detailed ink linework with colour washes and soft shading, centred with space around it, on plain aged parchment with no other objects.",
+      "requestedAt": "2026-11-28T15:43:56.645684Z",
+      "apiCalled": true,
+      "callNumber": 1,
+      "usage": {
+        "input_tokens": 144,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 144
+        },
+        "output_tokens": 1756,
+        "output_tokens_details": {
+          "image_tokens": 1756,
+          "text_tokens": 0
+        },
+        "total_tokens": 1900
+      },
+      "cost": {
+        "estimatedUsd": 0.053505,
+        "fromUsageUsd": 0.0534,
+        "note": "fromUsage: the response's usage at the list prices of 2026-10-29; the bill is OpenAI's"
+      },
+      "apiCreated": 1795880667,
+      "file": {
+        "bytes": 1967311,
+        "sha256": "sha256:e68892afc395b93611ab0685446ee6d41fb18051932cdeb4b53f48252b5a52df",
+        "width": 1024,
+        "height": 1024,
+        "bitDepth": 8,
+        "colorType": 2,
+        "hasAlpha": false,
+        "sizeAsAsked": true
+      },
+      "status": "generated",
+      "completedAt": "2026-11-28T15:44:26.627384Z",
+      "durationMs": 29981
+    },
+    {
+      "key": "sha256:bbb20b6ece0372fa48870f0aedd0d7b81b260628b090e0b2ea3c6e6027442c4c",
+      "output": "content_pipeline/asset_work/s6_tokyo/raw/objects/pier_timetables.png",
+      "model": "gpt-image-2",
+      "size": "1024x1024",
+      "quality": "medium",
+      "background": "opaque",
+      "outputFormat": "png",
+      "style": "object",
+      "subject": "s6_ep09_e1",
+      "references": [],
+      "endpoint": "images/generations",
+      "prompt": "A water-bus timetable board on a wooden pier post by the Sumida River, two columns of time rows drawn as unreadable squiggles, a little boat pictogram at the top, the river behind. Plain soft background. No readable letters or numbers anywhere; any writing is drawn as unreadable squiggles. No people.\n\nStorybook illustration for a children's detective mystery game (ages 8-12): warm, inviting and gently mysterious, never scary. No text, letters, numbers, signatures, watermarks or logos anywhere in the image. Style: a single object drawn in detailed ink linework with colour washes and soft shading, centred with space around it, on plain aged parchment with no other objects.",
+      "requestedAt": "2026-11-28T15:44:29.359533Z",
+      "apiCalled": true,
+      "callNumber": 1,
+      "usage": {
+        "input_tokens": 151,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 151
+        },
+        "output_tokens": 1756,
+        "output_tokens_details": {
+          "image_tokens": 1756,
+          "text_tokens": 0
+        },
+        "total_tokens": 1907
+      },
+      "cost": {
+        "estimatedUsd": 0.05353,
+        "fromUsageUsd": 0.053435,
+        "note": "fromUsage: the response's usage at the list prices of 2026-10-29; the bill is OpenAI's"
+      },
+      "apiCreated": 1795880708,
+      "file": {
+        "bytes": 2079029,
+        "sha256": "sha256:1f19504607804aa17a9bf448464d1c75cf7ff262abf7f82da3293201eb6dcfec",
+        "width": 1024,
+        "height": 1024,
+        "bitDepth": 8,
+        "colorType": 2,
+        "hasAlpha": false,
+        "sizeAsAsked": true
+      },
+      "status": "generated",
+      "completedAt": "2026-11-28T15:45:07.708197Z",
+      "durationMs": 38348
+    },
+    {
+      "key": "sha256:1f1391f0a2fafa2e8e6994cc8e744af29cd807c0f8f5e2aa9528200215ef04b0",
+      "output": "content_pipeline/asset_work/s6_tokyo/raw/objects/ticket_window.png",
+      "model": "gpt-image-2",
+      "size": "1024x1024",
+      "quality": "medium",
+      "background": "opaque",
+      "outputFormat": "png",
+      "style": "object",
+      "subject": "s6_ep09_e2",
+      "references": [],
+      "endpoint": "images/generations",
+      "prompt": "The small window of a pier ticket booth: a little tray with a paper ticket and some coins, a rubber stamp beside it, the river glinting behind the booth. The seller not shown. Plain soft background. No readable letters or numbers anywhere; any writing is drawn as unreadable squiggles. No people.\n\nStorybook illustration for a children's detective mystery game (ages 8-12): warm, inviting and gently mysterious, never scary. No text, letters, numbers, signatures, watermarks or logos anywhere in the image. Style: a single object drawn in detailed ink linework with colour washes and soft shading, centred with space around it, on plain aged parchment with no other objects.",
+      "requestedAt": "2026-11-28T15:45:10.414080Z",
+      "apiCalled": true,
+      "callNumber": 1,
+      "usage": {
+        "input_tokens": 148,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 148
+        },
+        "output_tokens": 1756,
+        "output_tokens_details": {
+          "image_tokens": 1756,
+          "text_tokens": 0
+        },
+        "total_tokens": 1904
+      },
+      "cost": {
+        "estimatedUsd": 0.053525,
+        "fromUsageUsd": 0.05342,
+        "note": "fromUsage: the response's usage at the list prices of 2026-10-29; the bill is OpenAI's"
+      },
+      "apiCreated": 1795880741,
+      "file": {
+        "bytes": 2047337,
+        "sha256": "sha256:4ee3d013e4663eaf67fe2fdfeda1314769395c223266cdc17a9e38e79b7187df",
+        "width": 1024,
+        "height": 1024,
+        "bitDepth": 8,
+        "colorType": 2,
+        "hasAlpha": false,
+        "sizeAsAsked": true
+      },
+      "status": "generated",
+      "completedAt": "2026-11-28T15:45:40.918905Z",
+      "durationMs": 30504
+    },
+    {
+      "key": "sha256:0e9942f20082e525583f68e395af77c41745bc3bff567b6867cfc07fc5265c46",
+      "output": "content_pipeline/asset_work/s6_tokyo/raw/objects/broken_alibi_ticket.png",
+      "model": "gpt-image-2",
+      "size": "1024x1024",
+      "quality": "medium",
+      "background": "opaque",
+      "outputFormat": "png",
+      "style": "object",
+      "subject": "s6_ep09_e4",
+      "references": [],
+      "endpoint": "images/generations",
+      "prompt": "A single small water-bus paper ticket lying on a dark coat pocket flap, a little boat picture printed on it, its printed lines unreadable squiggles, a torn corner. Plain soft background. No readable letters or numbers anywhere; any writing is drawn as unreadable squiggles. No people.\n\nStorybook illustration for a children's detective mystery game (ages 8-12): warm, inviting and gently mysterious, never scary. No text, letters, numbers, signatures, watermarks or logos anywhere in the image. Style: a single object drawn in detailed ink linework with colour washes and soft shading, centred with space around it, on plain aged parchment with no other objects.",
+      "requestedAt": "2026-11-28T15:45:43.618199Z",
+      "apiCalled": true,
+      "callNumber": 1,
+      "usage": {
+        "input_tokens": 145,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 145
+        },
+        "output_tokens": 1756,
+        "output_tokens_details": {
+          "image_tokens": 1756,
+          "text_tokens": 0
+        },
+        "total_tokens": 1901
+      },
+      "cost": {
+        "estimatedUsd": 0.05351,
+        "fromUsageUsd": 0.053405,
+        "note": "fromUsage: the response's usage at the list prices of 2026-10-29; the bill is OpenAI's"
+      },
+      "apiCreated": 1795880780,
+      "file": {
+        "bytes": 2214912,
+        "sha256": "sha256:9cd3b97f934ac2e09bed6f71508d2f8b1277dabc316d9c6da37f5683331e8261",
+        "width": 1024,
+        "height": 1024,
+        "bitDepth": 8,
+        "colorType": 2,
+        "hasAlpha": false,
+        "sizeAsAsked": true
+      },
+      "status": "generated",
+      "completedAt": "2026-11-28T15:46:19.510516Z",
+      "durationMs": 35892
+    },
+    {
+      "key": "sha256:6ecaf20f5f003619bd255e4d77ec231a535890cf548f1a09dfd4168d88f41259",
+      "output": "content_pipeline/asset_work/s6_tokyo/raw/objects/grey_cap.png",
+      "model": "gpt-image-2",
+      "size": "1024x1024",
+      "quality": "medium",
+      "background": "opaque",
+      "outputFormat": "png",
+      "style": "object",
+      "subject": "s6_ep10_e1",
+      "references": [],
+      "endpoint": "images/generations",
+      "prompt": "A grey flat cap hanging on a wooden coat stand in an office, a little white flour dust on its brim, a dark coat on the next hook. Plain soft background. No readable letters or numbers anywhere; any writing is drawn as unreadable squiggles. No people.\n\nStorybook illustration for a children's detective mystery game (ages 8-12): warm, inviting and gently mysterious, never scary. No text, letters, numbers, signatures, watermarks or logos anywhere in the image. Style: a single object drawn in detailed ink linework with colour washes and soft shading, centred with space around it, on plain aged parchment with no other objects.",
+      "requestedAt": "2026-11-28T15:47:12.272803Z",
+      "apiCalled": true,
+      "callNumber": 1,
+      "usage": {
+        "input_tokens": 139,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 139
+        },
+        "output_tokens": 1756,
+        "output_tokens_details": {
+          "image_tokens": 1756,
+          "text_tokens": 0
+        },
+        "total_tokens": 1895
+      },
+      "cost": {
+        "estimatedUsd": 0.053465,
+        "fromUsageUsd": 0.053375,
+        "note": "fromUsage: the response's usage at the list prices of 2026-10-29; the bill is OpenAI's"
+      },
+      "apiCreated": 1795880869,
+      "file": {
+        "bytes": 2089032,
+        "sha256": "sha256:9849bcaa6194ecd3395baca3f9bc4df8bfb2f992b22096b3ba9e4adf6b97207d",
+        "width": 1024,
+        "height": 1024,
+        "bitDepth": 8,
+        "colorType": 2,
+        "hasAlpha": false,
+        "sizeAsAsked": true
+      },
+      "status": "generated",
+      "completedAt": "2026-11-28T15:47:49.029477Z",
+      "durationMs": 36756
+    },
+    {
+      "key": "sha256:45f50943f6cbb561fe1b253f4283fca2c3f0dc6c290c131968948624de4ea291",
+      "output": "content_pipeline/asset_work/s6_tokyo/raw/objects/old_tokyo_plan.png",
+      "model": "gpt-image-2",
+      "size": "1024x1024",
+      "quality": "medium",
+      "background": "opaque",
+      "outputFormat": "png",
+      "style": "object",
+      "subject": "s6_ep10_e2",
+      "references": [],
+      "endpoint": "images/generations",
+      "prompt": "A large plan sheet on an office desk: a drawn cup noodle cup, six small boxes in a row with ticks and a seventh box with a big question mark shape, the writing unreadable squiggles, a red pen beside it. Plain soft background. No readable letters or numbers anywhere; any writing is drawn as unreadable squiggles. No people.\n\nStorybook illustration for a children's detective mystery game (ages 8-12): warm, inviting and gently mysterious, never scary. No text, letters, numbers, signatures, watermarks or logos anywhere in the image. Style: a single object drawn in detailed ink linework with colour washes and soft shading, centred with space around it, on plain aged parchment with no other objects.",
+      "requestedAt": "2026-11-28T15:47:51.845270Z",
+      "apiCalled": true,
+      "callNumber": 1,
+      "usage": {
+        "input_tokens": 156,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 156
+        },
+        "output_tokens": 1756,
+        "output_tokens_details": {
+          "image_tokens": 1756,
+          "text_tokens": 0
+        },
+        "total_tokens": 1912
+      },
+      "cost": {
+        "estimatedUsd": 0.05356,
+        "fromUsageUsd": 0.05346,
+        "note": "fromUsage: the response's usage at the list prices of 2026-10-29; the bill is OpenAI's"
+      },
+      "apiCreated": 1795880904,
+      "file": {
+        "bytes": 1895011,
+        "sha256": "sha256:ff4d12b0fd900aa518e16daa72f28c2545a478480e073e43fd084e00af38514f",
+        "width": 1024,
+        "height": 1024,
+        "bitDepth": 8,
+        "colorType": 2,
+        "hasAlpha": false,
+        "sizeAsAsked": true
+      },
+      "status": "generated",
+      "completedAt": "2026-11-28T15:48:24.138455Z",
+      "durationMs": 32293
+    },
+    {
+      "key": "sha256:32e26e58e6d91756983fa371c4f8aa04a1152541fafb8051191a75505b159b55",
+      "output": "content_pipeline/asset_work/s6_tokyo/raw/objects/transit_card.png",
+      "model": "gpt-image-2",
+      "size": "1024x1024",
+      "quality": "medium",
+      "background": "opaque",
+      "outputFormat": "png",
+      "style": "object",
+      "subject": "s6_ep10_e3",
+      "references": [],
+      "endpoint": "images/generations",
+      "prompt": "A plain blue train transit card next to a small printed receipt strip with two short rows drawn as unreadable squiggles, on a dark leather wallet. Plain soft background. No readable letters or numbers anywhere; any writing is drawn as unreadable squiggles. No people.\n\nStorybook illustration for a children's detective mystery game (ages 8-12): warm, inviting and gently mysterious, never scary. No text, letters, numbers, signatures, watermarks or logos anywhere in the image. Style: a single object drawn in detailed ink linework with colour washes and soft shading, centred with space around it, on plain aged parchment with no other objects.",
+      "requestedAt": "2026-11-28T15:48:26.845707Z",
+      "apiCalled": true,
+      "callNumber": 1,
+      "usage": {
+        "input_tokens": 139,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 139
+        },
+        "output_tokens": 1756,
+        "output_tokens_details": {
+          "image_tokens": 1756,
+          "text_tokens": 0
+        },
+        "total_tokens": 1895
+      },
+      "cost": {
+        "estimatedUsd": 0.05349,
+        "fromUsageUsd": 0.053375,
+        "note": "fromUsage: the response's usage at the list prices of 2026-10-29; the bill is OpenAI's"
+      },
+      "apiCreated": 1795880943,
+      "file": {
+        "bytes": 2200261,
+        "sha256": "sha256:4776fcde5e1e5ee376546c078640b5a77ff499aa2702ccca25efd6d327ced893",
+        "width": 1024,
+        "height": 1024,
+        "bitDepth": 8,
+        "colorType": 2,
+        "hasAlpha": false,
+        "sizeAsAsked": true
+      },
+      "status": "generated",
+      "completedAt": "2026-11-28T15:49:03.161123Z",
+      "durationMs": 36315
+    },
+    {
+      "key": "sha256:8c2a9d3ee980fb3bcdec72f8fd9c9522cbb5d8b7c115050035eb8430d1ab2e0c",
+      "output": "content_pipeline/asset_work/s6_tokyo/raw/objects/ishida_proof.png",
+      "model": "gpt-image-2",
+      "size": "1024x1024",
+      "quality": "medium",
+      "background": "opaque",
+      "outputFormat": "png",
+      "style": "object",
+      "subject": "s6_ep10_e4",
+      "references": [],
+      "endpoint": "images/generations",
+      "prompt": "A police evidence tray on a table holding three things side by side: a grey flat cap, a rolled plan sheet, and a plain blue train card, each with a small blank paper tag. Plain soft background. No readable letters or numbers anywhere; any writing is drawn as unreadable squiggles. No people.\n\nStorybook illustration for a children's detective mystery game (ages 8-12): warm, inviting and gently mysterious, never scary. No text, letters, numbers, signatures, watermarks or logos anywhere in the image. Style: a single object drawn in detailed ink linework with colour washes and soft shading, centred with space around it, on plain aged parchment with no other objects.",
+      "requestedAt": "2026-11-28T15:49:05.841292Z",
+      "apiCalled": true,
+      "callNumber": 1,
+      "usage": {
+        "input_tokens": 147,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 147
+        },
+        "output_tokens": 1756,
+        "output_tokens_details": {
+          "image_tokens": 1756,
+          "text_tokens": 0
+        },
+        "total_tokens": 1903
+      },
+      "cost": {
+        "estimatedUsd": 0.05352,
+        "fromUsageUsd": 0.053415,
+        "note": "fromUsage: the response's usage at the list prices of 2026-10-29; the bill is OpenAI's"
+      },
+      "apiCreated": 1795880983,
+      "file": {
+        "bytes": 2185323,
+        "sha256": "sha256:610ce6f2964dc790e5cf8935b193555ea875ff0a028b460d435928dba1855e1d",
+        "width": 1024,
+        "height": 1024,
+        "bitDepth": 8,
+        "colorType": 2,
+        "hasAlpha": false,
+        "sizeAsAsked": true
+      },
+      "status": "generated",
+      "completedAt": "2026-11-28T15:49:42.531834Z",
+      "durationMs": 36690
+    },
+    {
+      "key": "sha256:b4577f2f19df0bbbcc9c0fce99aa1caa7840bf2ffaa5a193c120fff206348d9a",
+      "output": "content_pipeline/asset_work/s6_tokyo/raw/objects/kaneda_message.png",
+      "model": "gpt-image-2",
+      "size": "1024x1024",
+      "quality": "medium",
+      "background": "opaque",
+      "outputFormat": "png",
+      "style": "object",
+      "subject": "s6_ep11_e1",
+      "references": [],
+      "endpoint": "images/generations",
+      "prompt": "A smartphone lying on a wooden table, its screen lit with one chat bubble of unreadable squiggles and a tiny tall-tower icon, night light around it. Plain soft background. No readable letters or numbers anywhere; any writing is drawn as unreadable squiggles. No people.\n\nStorybook illustration for a children's detective mystery game (ages 8-12): warm, inviting and gently mysterious, never scary. No text, letters, numbers, signatures, watermarks or logos anywhere in the image. Style: a single object drawn in detailed ink linework with colour washes and soft shading, centred with space around it, on plain aged parchment with no other objects.",
+      "requestedAt": "2026-11-28T15:50:35.767336Z",
+      "apiCalled": true,
+      "callNumber": 1,
+      "usage": {
+        "input_tokens": 142,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 142
+        },
+        "output_tokens": 1756,
+        "output_tokens_details": {
+          "image_tokens": 1756,
+          "text_tokens": 0
+        },
+        "total_tokens": 1898
+      },
+      "cost": {
+        "estimatedUsd": 0.05349,
+        "fromUsageUsd": 0.05339,
+        "note": "fromUsage: the response's usage at the list prices of 2026-10-29; the bill is OpenAI's"
+      },
+      "apiCreated": 1795881067,
+      "file": {
+        "bytes": 2266075,
+        "sha256": "sha256:0a8ea5e19277e767a1ec21c51fb4fe8a779f7278e54bd3ecc440e8cbd3eb7094",
+        "width": 1024,
+        "height": 1024,
+        "bitDepth": 8,
+        "colorType": 2,
+        "hasAlpha": false,
+        "sizeAsAsked": true
+      },
+      "status": "generated",
+      "completedAt": "2026-11-28T15:51:07.154084Z",
+      "durationMs": 31386
+    },
+    {
+      "key": "sha256:15973754fb73aad7862faaf84b87ec048db6249ce632a65ffca897eba3f13781",
+      "output": "content_pipeline/asset_work/s6_tokyo/raw/objects/deck_notes.png",
+      "model": "gpt-image-2",
+      "size": "1024x1024",
+      "quality": "medium",
+      "background": "opaque",
+      "outputFormat": "png",
+      "style": "object",
+      "subject": "s6_ep11_e2",
+      "references": [],
+      "endpoint": "images/generations",
+      "prompt": "A small black police notebook held open against a white pillar on a high glass observation deck, unreadable squiggles in neat rows, Tokyo's rooftops far below through the glass. Plain soft background. No readable letters or numbers anywhere; any writing is drawn as unreadable squiggles. No people.\n\nStorybook illustration for a children's detective mystery game (ages 8-12): warm, inviting and gently mysterious, never scary. No text, letters, numbers, signatures, watermarks or logos anywhere in the image. Style: a single object drawn in detailed ink linework with colour washes and soft shading, centred with space around it, on plain aged parchment with no other objects.",
+      "requestedAt": "2026-11-28T15:51:09.931107Z",
+      "apiCalled": true,
+      "callNumber": 1,
+      "error": {
+        "message": "no answer within 300s"
+      },
+      "cost": {
+        "estimatedUsd": 0.053525,
+        "fromUsageUsd": null,
+        "note": "failed: billed only if OpenAI made the image"
+      },
+      "status": "failed",
+      "completedAt": "2026-11-28T16:07:54.259212Z",
+      "durationMs": 1004328
+    },
+    {
+      "key": "sha256:15973754fb73aad7862faaf84b87ec048db6249ce632a65ffca897eba3f13781",
+      "output": "content_pipeline/asset_work/s6_tokyo/raw/objects/deck_notes.png",
+      "model": "gpt-image-2",
+      "size": "1024x1024",
+      "quality": "medium",
+      "background": "opaque",
+      "outputFormat": "png",
+      "style": "object",
+      "subject": "s6_ep11_e2",
+      "references": [],
+      "endpoint": "images/generations",
+      "prompt": "A small black police notebook held open against a white pillar on a high glass observation deck, unreadable squiggles in neat rows, Tokyo's rooftops far below through the glass. Plain soft background. No readable letters or numbers anywhere; any writing is drawn as unreadable squiggles. No people.\n\nStorybook illustration for a children's detective mystery game (ages 8-12): warm, inviting and gently mysterious, never scary. No text, letters, numbers, signatures, watermarks or logos anywhere in the image. Style: a single object drawn in detailed ink linework with colour washes and soft shading, centred with space around it, on plain aged parchment with no other objects.",
+      "requestedAt": "2026-11-28T16:08:45.468680Z",
+      "apiCalled": true,
+      "callNumber": 2,
+      "error": {
+        "status": 429,
+        "type": "insufficient_quota",
+        "code": "organization_spend_limit_exceeded",
+        "message": "Your organization has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/organization/limits."
+      },
+      "cost": {
+        "estimatedUsd": 0.053525,
+        "fromUsageUsd": null,
+        "note": "failed: billed only if OpenAI made the image"
+      },
+      "status": "failed",
+      "completedAt": "2026-11-28T16:08:46.555279Z",
+      "durationMs": 1086
+    },
+    {
+      "key": "sha256:15973754fb73aad7862faaf84b87ec048db6249ce632a65ffca897eba3f13781",
+      "output": "content_pipeline/asset_work/s6_tokyo/raw/objects/deck_notes.png",
+      "model": "gpt-image-2",
+      "size": "1024x1024",
+      "quality": "medium",
+      "background": "opaque",
+      "outputFormat": "png",
+      "style": "object",
+      "subject": "s6_ep11_e2",
+      "references": [],
+      "endpoint": "images/generations",
+      "prompt": "A small black police notebook held open against a white pillar on a high glass observation deck, unreadable squiggles in neat rows, Tokyo's rooftops far below through the glass. Plain soft background. No readable letters or numbers anywhere; any writing is drawn as unreadable squiggles. No people.\n\nStorybook illustration for a children's detective mystery game (ages 8-12): warm, inviting and gently mysterious, never scary. No text, letters, numbers, signatures, watermarks or logos anywhere in the image. Style: a single object drawn in detailed ink linework with colour washes and soft shading, centred with space around it, on plain aged parchment with no other objects.",
+      "requestedAt": "2026-11-28T16:39:43.679420Z",
+      "apiCalled": true,
+      "callNumber": 3,
+      "usage": {
+        "input_tokens": 145,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 145
+        },
+        "output_tokens": 1756,
+        "output_tokens_details": {
+          "image_tokens": 1756,
+          "text_tokens": 0
+        },
+        "total_tokens": 1901
+      },
+      "cost": {
+        "estimatedUsd": 0.053525,
+        "fromUsageUsd": 0.053405,
+        "note": "fromUsage: the response's usage at the list prices of 2026-10-29; the bill is OpenAI's"
+      },
+      "apiCreated": 1795884018,
+      "file": {
+        "bytes": 1960397,
+        "sha256": "sha256:150db8f3da248028d1d841fd168263541a4761cb94157a2ef5d3c4bc78f12bae",
+        "width": 1024,
+        "height": 1024,
+        "bitDepth": 8,
+        "colorType": 2,
+        "hasAlpha": false,
+        "sizeAsAsked": true
+      },
+      "status": "generated",
+      "completedAt": "2026-11-28T16:40:19.534502Z",
+      "durationMs": 35855
+    },
+    {
+      "key": "sha256:368c9d0b6917bbff6b36f9bf67bd8df2a06b1e6664f8dec5311ebcc38d694ad4",
+      "output": "content_pipeline/asset_work/s6_tokyo/raw/objects/decoy_strip.png",
+      "model": "gpt-image-2",
+      "size": "1024x1024",
+      "quality": "medium",
+      "background": "opaque",
+      "outputFormat": "png",
+      "style": "object",
+      "subject": "s6_ep11_e3",
+      "references": [],
+      "endpoint": "images/generations",
+      "prompt": "A narrow strip of white paper with a few brush marks drawn as unreadable squiggles, lying on a glass deck rail with Tokyo far below, a small paper clip on its end. Plain soft background. No readable letters or numbers anywhere; any writing is drawn as unreadable squiggles. No people.\n\nStorybook illustration for a children's detective mystery game (ages 8-12): warm, inviting and gently mysterious, never scary. No text, letters, numbers, signatures, watermarks or logos anywhere in the image. Style: a single object drawn in detailed ink linework with colour washes and soft shading, centred with space around it, on plain aged parchment with no other objects.",
+      "requestedAt": "2026-11-28T16:40:22.367203Z",
+      "apiCalled": true,
+      "callNumber": 1,
+      "usage": {
+        "input_tokens": 146,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 146
+        },
+        "output_tokens": 1756,
+        "output_tokens_details": {
+          "image_tokens": 1756,
+          "text_tokens": 0
+        },
+        "total_tokens": 1902
+      },
+      "cost": {
+        "estimatedUsd": 0.05351,
+        "fromUsageUsd": 0.05341,
+        "note": "fromUsage: the response's usage at the list prices of 2026-10-29; the bill is OpenAI's"
+      },
+      "apiCreated": 1795884069,
+      "file": {
+        "bytes": 2040781,
+        "sha256": "sha256:5f660e6977e231d20843f59acc24f9dcb737401f9faa9fc2bcd224acb7394dec",
+        "width": 1024,
+        "height": 1024,
+        "bitDepth": 8,
+        "colorType": 2,
+        "hasAlpha": false,
+        "sizeAsAsked": true
+      },
+      "status": "generated",
+      "completedAt": "2026-11-28T16:41:10.528780Z",
+      "durationMs": 48161
+    },
+    {
+      "key": "sha256:e41a63ae2af08f77afa03bbc95e69878d77927e196f5ccb38cef51304f2a5f35",
+      "output": "content_pipeline/asset_work/s6_tokyo/raw/objects/kaneda_confession.png",
+      "model": "gpt-image-2",
+      "size": "1024x1024",
+      "quality": "medium",
+      "background": "opaque",
+      "outputFormat": "png",
+      "style": "object",
+      "subject": "s6_ep11_e4",
+      "references": [],
+      "endpoint": "images/generations",
+      "prompt": "A signed sheet of paper on an office desk, its lines unreadable squiggles and a signature scrawl at the bottom, a fountain pen laid across it, a grey cap beside the desk lamp. Plain soft background. No readable letters or numbers anywhere; any writing is drawn as unreadable squiggles. No people.\n\nStorybook illustration for a children's detective mystery game (ages 8-12): warm, inviting and gently mysterious, never scary. No text, letters, numbers, signatures, watermarks or logos anywhere in the image. Style: a single object drawn in detailed ink linework with colour washes and soft shading, centred with space around it, on plain aged parchment with no other objects.",
+      "requestedAt": "2026-11-28T16:41:13.229189Z",
+      "apiCalled": true,
+      "callNumber": 1,
+      "usage": {
+        "input_tokens": 149,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 149
+        },
+        "output_tokens": 1756,
+        "output_tokens_details": {
+          "image_tokens": 1756,
+          "text_tokens": 0
+        },
+        "total_tokens": 1905
+      },
+      "cost": {
+        "estimatedUsd": 0.053525,
+        "fromUsageUsd": 0.053425,
+        "note": "fromUsage: the response's usage at the list prices of 2026-10-29; the bill is OpenAI's"
+      },
+      "apiCreated": 1795884117,
+      "file": {
+        "bytes": 2014056,
+        "sha256": "sha256:27f879bea15c6f09687824716111c611a1fa45d638bf707dde382656027b620f",
+        "width": 1024,
+        "height": 1024,
+        "bitDepth": 8,
+        "colorType": 2,
+        "hasAlpha": false,
+        "sizeAsAsked": true
+      },
+      "status": "generated",
+      "completedAt": "2026-11-28T16:41:58.150480Z",
+      "durationMs": 44921
+    },
+    {
+      "key": "sha256:c87a38ad21b1929e958f62169d7efa41447ffed45d4ec60741550066eeb48171",
+      "output": "content_pipeline/asset_work/s6_tokyo/raw/objects/dried_sardines.png",
+      "model": "gpt-image-2",
+      "size": "1024x1024",
+      "quality": "medium",
+      "background": "opaque",
+      "outputFormat": "png",
+      "style": "object",
+      "subject": "s6_ep12_e1",
+      "references": [],
+      "endpoint": "images/generations",
+      "prompt": "An open paper bag spilling small dried silver sardines onto a wooden market counter, a little scoop beside them. Plain soft background. No readable letters or numbers anywhere; any writing is drawn as unreadable squiggles. No people.\n\nStorybook illustration for a children's detective mystery game (ages 8-12): warm, inviting and gently mysterious, never scary. No text, letters, numbers, signatures, watermarks or logos anywhere in the image. Style: a single object drawn in detailed ink linework with colour washes and soft shading, centred with space around it, on plain aged parchment with no other objects.",
+      "requestedAt": "2026-11-28T16:42:00.877523Z",
+      "apiCalled": true,
+      "callNumber": 1,
+      "usage": {
+        "input_tokens": 130,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 130
+        },
+        "output_tokens": 1756,
+        "output_tokens_details": {
+          "image_tokens": 1756,
+          "text_tokens": 0
+        },
+        "total_tokens": 1886
+      },
+      "cost": {
+        "estimatedUsd": 0.053445,
+        "fromUsageUsd": 0.05333,
+        "note": "fromUsage: the response's usage at the list prices of 2026-10-29; the bill is OpenAI's"
+      },
+      "apiCreated": 1795884156,
+      "file": {
+        "bytes": 2247449,
+        "sha256": "sha256:06756464fda1fd9c4f7c042f1f3720f19c781e06289f2aa97cb0ff354d82b5c2",
+        "width": 1024,
+        "height": 1024,
+        "bitDepth": 8,
+        "colorType": 2,
+        "hasAlpha": false,
+        "sizeAsAsked": true
+      },
+      "status": "generated",
+      "completedAt": "2026-11-28T16:42:37.914757Z",
+      "durationMs": 37037
+    },
+    {
+      "key": "sha256:aabe6eb7659f7f4493d68b6387897c026766fc5d8fcc9bbd19e61119143bd4f2",
+      "output": "content_pipeline/asset_work/s6_tokyo/raw/objects/setup_picture.png",
+      "model": "gpt-image-2",
+      "size": "1024x1024",
+      "quality": "medium",
+      "background": "opaque",
+      "outputFormat": "png",
+      "style": "object",
+      "subject": "s6_ep12_e2",
+      "references": [],
+      "endpoint": "images/generations",
+      "prompt": "A simple coloured-pencil drawing on paper: a cooking stage with big pots and a ladle, rows of bowls, and one small pot on a low flame, the paper pinned on a corkboard, no words. Plain soft background. No readable letters or numbers anywhere; any writing is drawn as unreadable squiggles. No people.\n\nStorybook illustration for a children's detective mystery game (ages 8-12): warm, inviting and gently mysterious, never scary. No text, letters, numbers, signatures, watermarks or logos anywhere in the image. Style: a single object drawn in detailed ink linework with colour washes and soft shading, centred with space around it, on plain aged parchment with no other objects.",
+      "requestedAt": "2026-11-28T16:43:35.097926Z",
+      "apiCalled": true,
+      "callNumber": 1,
+      "usage": {
+        "input_tokens": 151,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 151
+        },
+        "output_tokens": 1756,
+        "output_tokens_details": {
+          "image_tokens": 1756,
+          "text_tokens": 0
+        },
+        "total_tokens": 1907
+      },
+      "cost": {
+        "estimatedUsd": 0.053525,
+        "fromUsageUsd": 0.053435,
+        "note": "fromUsage: the response's usage at the list prices of 2026-10-29; the bill is OpenAI's"
+      },
+      "apiCreated": 1795884248,
+      "file": {
+        "bytes": 2399833,
+        "sha256": "sha256:d414cf037870bcc5d98e564a89f8f4f9e7e1504d227c378759928a596091974f",
+        "width": 1024,
+        "height": 1024,
+        "bitDepth": 8,
+        "colorType": 2,
+        "hasAlpha": false,
+        "sizeAsAsked": true
+      },
+      "status": "generated",
+      "completedAt": "2026-11-28T16:44:09.844516Z",
+      "durationMs": 34746
+    },
+    {
+      "key": "sha256:4f1eda1a4038244aee122ae00e1a790936c409e920c9f530b41522c1d3df7260",
+      "output": "content_pipeline/asset_work/s6_tokyo/raw/objects/hoshiya_broth.png",
+      "model": "gpt-image-2",
+      "size": "1024x1024",
+      "quality": "medium",
+      "background": "opaque",
+      "outputFormat": "png",
+      "style": "object",
+      "subject": "s6_ep12_e3",
+      "references": [],
+      "endpoint": "images/generations",
+      "prompt": "A big steaming pot of clear golden ramen broth on a stove, a wooden ladle lifting broth, a few dried silver sardines on a plate beside the pot. Plain soft background. No readable letters or numbers anywhere; any writing is drawn as unreadable squiggles. No people.\n\nStorybook illustration for a children's detective mystery game (ages 8-12): warm, inviting and gently mysterious, never scary. No text, letters, numbers, signatures, watermarks or logos anywhere in the image. Style: a single object drawn in detailed ink linework with colour washes and soft shading, centred with space around it, on plain aged parchment with no other objects.",
+      "requestedAt": "2026-11-28T16:44:12.693589Z",
+      "apiCalled": true,
+      "callNumber": 1,
+      "usage": {
+        "input_tokens": 141,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 141
+        },
+        "output_tokens": 1756,
+        "output_tokens_details": {
+          "image_tokens": 1756,
+          "text_tokens": 0
+        },
+        "total_tokens": 1897
+      },
+      "cost": {
+        "estimatedUsd": 0.053485,
+        "fromUsageUsd": 0.053385,
+        "note": "fromUsage: the response's usage at the list prices of 2026-10-29; the bill is OpenAI's"
+      },
+      "apiCreated": 1795884288,
+      "file": {
+        "bytes": 2235682,
+        "sha256": "sha256:62e0845ef1ca1ced74f914a39c64bdfbb91222dc37412b8d4e9d0fbcd9e34d9d",
+        "width": 1024,
+        "height": 1024,
+        "bitDepth": 8,
+        "colorType": 2,
+        "hasAlpha": false,
+        "sizeAsAsked": true
+      },
+      "status": "generated",
+      "completedAt": "2026-11-28T16:44:49.965815Z",
+      "durationMs": 37272
+    },
+    {
+      "key": "sha256:af6eed8bb000ff493ba59d2bf3ed2cb15b5873dc300d50175f74a3798d9c6da2",
+      "output": "content_pipeline/asset_work/s6_tokyo/raw/objects/family_recipe_card.png",
+      "model": "gpt-image-2",
+      "size": "1024x1024",
+      "quality": "medium",
+      "background": "opaque",
+      "outputFormat": "png",
+      "style": "object",
+      "subject": "s6_ep12_e4",
+      "references": [],
+      "endpoint": "images/generations",
+      "prompt": "A small cream recipe card with a little star and ramen bowl drawing at the top, its lines unreadable squiggles, tied with a red ribbon, lying on a festival table. Plain soft background. No readable letters or numbers anywhere; any writing is drawn as unreadable squiggles. No people.\n\nStorybook illustration for a children's detective mystery game (ages 8-12): warm, inviting and gently mysterious, never scary. No text, letters, numbers, signatures, watermarks or logos anywhere in the image. Style: a single object drawn in detailed ink linework with colour washes and soft shading, centred with space around it, on plain aged parchment with no other objects.",
+      "requestedAt": "2026-11-28T16:44:52.678921Z",
+      "apiCalled": true,
+      "callNumber": 1,
+      "usage": {
+        "input_tokens": 145,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 145
+        },
+        "output_tokens": 1756,
+        "output_tokens_details": {
+          "image_tokens": 1756,
+          "text_tokens": 0
+        },
+        "total_tokens": 1901
+      },
+      "cost": {
+        "estimatedUsd": 0.05351,
+        "fromUsageUsd": 0.053405,
+        "note": "fromUsage: the response's usage at the list prices of 2026-10-29; the bill is OpenAI's"
+      },
+      "apiCreated": 1795884328,
+      "file": {
+        "bytes": 2042940,
+        "sha256": "sha256:a341f363ecab056bfb7bce38f239acb5a6960023ffc874bef97ae0b296812d35",
+        "width": 1024,
+        "height": 1024,
+        "bitDepth": 8,
+        "colorType": 2,
+        "hasAlpha": false,
+        "sizeAsAsked": true
+      },
+      "status": "generated",
+      "completedAt": "2026-11-28T16:45:29.988504Z",
+      "durationMs": 37309
+    },
+    {
+      "key": "sha256:ed86d192edbe5c00e78f2beb5482879e4eae777ce41a6ba31fc2733dd461b8fa",
+      "output": "content_pipeline/asset_work/s6_tokyo/raw/objects/night_log.png",
+      "model": "gpt-image-2",
+      "size": "1024x1024",
+      "quality": "medium",
+      "background": "opaque",
+      "outputFormat": "png",
+      "style": "object",
+      "subject": "s6_ep02_e1",
+      "references": [],
+      "endpoint": "images/generations",
+      "prompt": "A small black police notebook lying open on a wooden desk under a desk lamp, neat rows of handwriting drawn as unreadable squiggles, a ballpoint pen and a Japanese police officer's navy-blue peaked cap beside it (plain navy band with a small gold badge, no checkered band, not a British police cap), rainy night window behind. Plain soft background. No readable letters or numbers anywhere; any writing is drawn as unreadable squiggles. No people.\n\nStorybook illustration for a children's detective mystery game (ages 8-12): warm, inviting and gently mysterious, never scary. No text, letters, numbers, signatures, watermarks or logos anywhere in the image. Style: a single object drawn in detailed ink linework with colour washes and soft shading, centred with space around it, on plain aged parchment with no other objects.",
+      "requestedAt": "2026-11-28T16:53:28.197772Z",
+      "apiCalled": true,
+      "callNumber": 1,
+      "usage": {
+        "input_tokens": 178,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 178
+        },
+        "output_tokens": 1756,
+        "output_tokens_details": {
+          "image_tokens": 1756,
+          "text_tokens": 0
+        },
+        "total_tokens": 1934
+      },
+      "cost": {
+        "estimatedUsd": 0.053715,
+        "fromUsageUsd": 0.05357,
+        "note": "fromUsage: the response's usage at the list prices of 2026-10-29; the bill is OpenAI's"
+      },
+      "apiCreated": 1795884845,
+      "file": {
+        "bytes": 2265095,
+        "sha256": "sha256:8fd077172a77b67125d7335bcb4922063d0bf3fae5a460b695aebd17f971198c",
+        "width": 1024,
+        "height": 1024,
+        "bitDepth": 8,
+        "colorType": 2,
+        "hasAlpha": false,
+        "sizeAsAsked": true
+      },
+      "status": "generated",
+      "completedAt": "2026-11-28T16:54:06.745500Z",
+      "durationMs": 38547
+    },
+    {
+      "key": "sha256:f2a754dce2801f120bd7f079a13e7046b295d940f6f91bf252a809b91fc22a28",
+      "output": "content_pipeline/asset_work/s6_tokyo/raw/objects/grey_cap.png",
+      "model": "gpt-image-2",
+      "size": "1024x1024",
+      "quality": "medium",
+      "background": "opaque",
+      "outputFormat": "png",
+      "style": "object",
+      "subject": "s6_ep10_e1",
+      "references": [],
+      "endpoint": "images/generations",
+      "prompt": "A grey flat cap hanging on a wooden coat stand in an office, its front brim clearly dusted with white flour, a few white flour fingerprints on the brim, a little flour fallen on the floor below, a dark coat on the next hook. Plain soft background. No readable letters or numbers anywhere; any writing is drawn as unreadable squiggles. No people.\n\nStorybook illustration for a children's detective mystery game (ages 8-12): warm, inviting and gently mysterious, never scary. No text, letters, numbers, signatures, watermarks or logos anywhere in the image. Style: a single object drawn in detailed ink linework with colour washes and soft shading, centred with space around it, on plain aged parchment with no other objects.",
+      "requestedAt": "2026-11-28T16:54:09.651850Z",
+      "apiCalled": true,
+      "callNumber": 1,
+      "usage": {
+        "input_tokens": 158,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 158
+        },
+        "output_tokens": 1756,
+        "output_tokens_details": {
+          "image_tokens": 1756,
+          "text_tokens": 0
+        },
+        "total_tokens": 1914
+      },
+      "cost": {
+        "estimatedUsd": 0.053585,
+        "fromUsageUsd": 0.05347,
+        "note": "fromUsage: the response's usage at the list prices of 2026-10-29; the bill is OpenAI's"
+      },
+      "apiCreated": 1795884885,
+      "file": {
+        "bytes": 1978488,
+        "sha256": "sha256:f8f102db926d37542cdd0ded2ae14959fcdf00f48891a3b2b7ecdfdb171ecda3",
+        "width": 1024,
+        "height": 1024,
+        "bitDepth": 8,
+        "colorType": 2,
+        "hasAlpha": false,
+        "sizeAsAsked": true
+      },
+      "status": "generated",
+      "completedAt": "2026-11-28T16:54:47.043940Z",
+      "durationMs": 37392
     }
   ]
 }

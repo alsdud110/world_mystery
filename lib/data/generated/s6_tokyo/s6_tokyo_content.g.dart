@@ -7,7 +7,7 @@ import 's6_tokyo_cases.g.dart';
 import 's6_tokyo_levels.g.dart';
 import 's6_tokyo_season.g.dart';
 
-/// Season 6, The Secret Recipe of Tokyo: its content as the game plays it, released
+/// Season 4, The Secret Recipe of Tokyo: its content as the game plays it, released
 /// (`SeasonCatalog.all`, listed by `generated_seasons.g.dart`).
 final s6TokyoContent = SeasonContent(
   info: s6TokyoInfoJson,

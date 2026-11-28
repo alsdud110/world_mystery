@@ -1,9 +1,43 @@
 {
   "schemaVersion": 1,
-  "spentUsd": 0,
-  "reviewed": [],
+  "spentUsd": 0.827763,
+  "reviewed": [
+    "s3_rome.asset.civetta_fence_gap",
+    "s3_rome.asset.civetta_site_gate",
+    "s3_rome.asset.fiori_box_row",
+    "s3_rome.asset.fiori_lemon_crates",
+    "s3_rome.asset.forum_pine_edge",
+    "s3_rome.asset.forum_sacred_road",
+    "s3_rome.asset.office_window",
+    "s3_rome.asset.steps_flower_pots",
+    "s3_rome.asset.steps_view_down",
+    "s3_rome.asset.trevi_steps",
+    "s3_rome.asset.trevi_third_step",
+    "s3_rome.asset.valli_desk"
+  ],
   "rejected": [],
-  "runs": [],
+  "runs": [
+    {
+      "at": "2026-11-28T09:59:19.938570Z",
+      "calls": 4,
+      "spentUsd": 0.220042
+    },
+    {
+      "at": "2026-11-28T10:04:54.599232Z",
+      "calls": 4,
+      "spentUsd": 0.219287
+    },
+    {
+      "at": "2026-11-28T11:16:50.702592Z",
+      "calls": 3,
+      "spentUsd": 0.278743
+    },
+    {
+      "at": "2026-11-28T11:47:43.731804Z",
+      "calls": 2,
+      "spentUsd": 0.109691
+    }
+  ],
   "before": [
     {
       "step": "STEP 3-12B",
@@ -29,18 +63,17 @@
     }
   ],
   "note": "Rome was carried by hand through the same tools before the factory existed (the steps above); the factory now finds it whole: every picture the game shows is in the game, everything measured, generated and registered.",
-  "budgetUsd": 0.0,
+  "budgetUsd": 2.1,
   "deploy": {
     "folder": "season_03_rome",
-    "version": "1e1c0ac0af953650",
-    "status": "deployed",
-    "files": 74,
-    "newPictures": 8,
-    "newBytes": 2139556,
+    "version": "eefd9d814f280a2f",
+    "status": "staged",
+    "files": 86,
+    "newPictures": 12,
+    "newBytes": 6950000,
     "newManifest": true,
-    "stageDir": "build/season_packs/season_03_rome/1e1c0ac0af953650",
-    "at": "2026-11-10T02:34:19.472869Z",
-    "sent": 9,
-    "verified": "HTTPS 200, size and SHA-256 of every object"
-  }
+    "stageDir": "build/season_packs/season_03_rome/eefd9d814f280a2f",
+    "at": "2026-11-28T12:36:48.554149Z"
+  },
+  "budgetFrom": "content_pipeline/image_budgets.json"
 }

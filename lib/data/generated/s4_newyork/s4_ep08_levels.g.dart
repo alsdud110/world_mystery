@@ -301,7 +301,7 @@ final s4Ep08JuniorTalkMissions = <String, TalkMission>{
       ],
       finishWhen: const {},
       place: 'WASHINGTON SQUARE PARK',
-      background: 'assets/seasons/season_04_newyork/locations/square_arch.webp',
+      background: 'assets/seasons/season_04_newyork/locations/fountain_rim.webp',
     ),
   ),
 };
@@ -664,7 +664,7 @@ final s4Ep08MasterTalkMissions = <String, TalkMission>{
       ],
       finishWhen: const {},
       place: 'WASHINGTON SQUARE PARK',
-      background: 'assets/seasons/season_04_newyork/locations/square_arch.webp',
+      background: 'assets/seasons/season_04_newyork/locations/fountain_rim.webp',
     ),
   ),
 };

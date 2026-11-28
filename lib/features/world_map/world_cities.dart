@@ -81,13 +81,13 @@ abstract final class WorldCities {
     name: 'Seoul',
     latitude: 37.57,
     longitude: 126.98,
-    // Season 5 (made from its plans: its own place in [generatedWorldCities]).
+    // Made from its plans: its own place in [generatedWorldCities].
     seasonId: SeasonIds.seoul,
     mapAt: Offset(1633 / 1983, 325 / 793),
   );
 
   /// The cities drawn on the map, a season's or coming soon.
-  static const _drawn = [london, paris, rome, tokyo, seoul];
+  static const _drawn = [london, paris, seoul, tokyo, rome];
 
   /// Every city: one whose season is made from its plans (Rome on,
   /// [generatedWorldCities]) takes its season in its own place in the

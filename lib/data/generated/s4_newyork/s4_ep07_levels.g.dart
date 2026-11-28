@@ -365,7 +365,7 @@ const s4Ep07JuniorInvestigations = <String, InvestigationScene>{};
 const s4Ep07JuniorDialogues = <String, DialogueScene>{
   's4_ep07_m2': DialogueScene(
     place: 'TIMES SQUARE',
-    background: 'assets/seasons/season_04_newyork/locations/times_square.webp',
+    background: 'assets/seasons/season_04_newyork/locations/times_square_corner.webp',
     goal: 'Find out where Dexter really was on Sunday morning.',
     how: 'Ask every person. Note down what they tell you.',
     guide: 'Speak to a witness.',
@@ -570,7 +570,7 @@ const s4Ep07JuniorEndings = <String, List<EndingLine>>{
     EndingLine(
       'The person who wrote this has the brass bird.',
       voice: TalkVoice.detective,
-      background: 'assets/seasons/season_04_newyork/locations/times_square.webp',
+      background: 'assets/seasons/season_04_newyork/locations/tv_truck_inside.webp',
       evidenceId: 's4_ep04_e2',
     ),
     EndingLine(
@@ -578,18 +578,18 @@ const s4Ep07JuniorEndings = <String, List<EndingLine>>{
       voice: TalkVoice.speaker,
       name: 'MAYA CHEN',
       portrait: 'assets/seasons/season_04_newyork/characters/maya_base.webp',
-      background: 'assets/seasons/season_04_newyork/locations/times_square.webp',
+      background: 'assets/seasons/season_04_newyork/locations/tv_truck_inside.webp',
     ),
     EndingLine(
       'Rosa plays an old song every day. Just like the one Otto hummed!',
       voice: TalkVoice.speaker,
       name: 'MAYA CHEN',
       portrait: 'assets/seasons/season_04_newyork/characters/maya_base.webp',
-      background: 'assets/seasons/season_04_newyork/locations/times_square.webp',
+      background: 'assets/seasons/season_04_newyork/locations/tv_truck_inside.webp',
     ),
     EndingLine(
       'The crew is coming on Monday at 4 PM. You have to get there first.',
-      background: 'assets/seasons/season_04_newyork/locations/times_square.webp',
+      background: 'assets/seasons/season_04_newyork/locations/tv_truck_inside.webp',
     ),
   ],
 };
@@ -954,7 +954,7 @@ const s4Ep07MasterInvestigations = <String, InvestigationScene>{};
 const s4Ep07MasterDialogues = <String, DialogueScene>{
   's4_ep07_m2': DialogueScene(
     place: 'TIMES SQUARE',
-    background: 'assets/seasons/season_04_newyork/locations/times_square.webp',
+    background: 'assets/seasons/season_04_newyork/locations/times_square_corner.webp',
     goal: 'Discover where Dexter truly was on Sunday morning.',
     how: 'Question each person and record their answers.',
     guide: 'Approach a witness.',
@@ -1159,7 +1159,7 @@ const s4Ep07MasterEndings = <String, List<EndingLine>>{
     EndingLine(
       'Whoever penned this note has the brass bird.',
       voice: TalkVoice.detective,
-      background: 'assets/seasons/season_04_newyork/locations/times_square.webp',
+      background: 'assets/seasons/season_04_newyork/locations/tv_truck_inside.webp',
       evidenceId: 's4_ep04_e2',
     ),
     EndingLine(
@@ -1167,18 +1167,18 @@ const s4Ep07MasterEndings = <String, List<EndingLine>>{
       voice: TalkVoice.speaker,
       name: 'MAYA CHEN',
       portrait: 'assets/seasons/season_04_newyork/characters/maya_base.webp',
-      background: 'assets/seasons/season_04_newyork/locations/times_square.webp',
+      background: 'assets/seasons/season_04_newyork/locations/tv_truck_inside.webp',
     ),
     EndingLine(
       'Rosa plays an old song every single day. Precisely like the tune Otto hummed!',
       voice: TalkVoice.speaker,
       name: 'MAYA CHEN',
       portrait: 'assets/seasons/season_04_newyork/characters/maya_base.webp',
-      background: 'assets/seasons/season_04_newyork/locations/times_square.webp',
+      background: 'assets/seasons/season_04_newyork/locations/tv_truck_inside.webp',
     ),
     EndingLine(
       'The crew arrives on Monday at 4 PM. You must reach her before they do.',
-      background: 'assets/seasons/season_04_newyork/locations/times_square.webp',
+      background: 'assets/seasons/season_04_newyork/locations/tv_truck_inside.webp',
     ),
   ],
 };

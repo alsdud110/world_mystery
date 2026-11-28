@@ -4,7 +4,7 @@
   "tool": "tool/asset_pipeline/asset_pipeline.dart --wiring --write",
   "checkedAgainst": "lib/ as of 2026-10-30 (SeasonContent.places, explores, investigations, dialogues, talkMissions, endings, ChoiceOption.picture, ArtAssets.seasonCovers, SeasonMap.bySeason, ArtAssets.evidencePictures, SeasonContent.storyScenes); wired: in assets/ now",
   "counts": {
-    "wired": 52,
+    "wired": 76,
     "wired_when_made": 0,
     "ready_to_wire": 8,
     "blocked": 0,
@@ -60,9 +60,7 @@
       "field": "season.plan.json places[s4_newyork.exhibit_hall].file → SeasonContent.places['s4_newyork.exhibit_hall'] (ScenePlace); missions name it by sceneKey",
       "via": "generator",
       "missions": [
-        "s4_ep01_m1",
-        "s4_ep01_m2",
-        "s4_ep01_m3"
+        "s4_ep01_m1"
       ],
       "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
     },
@@ -97,8 +95,6 @@
       "via": "generator",
       "missions": [
         "s4_ep02_m1",
-        "s4_ep02_m2",
-        "s4_ep02_m3",
         "s4_ep02_final"
       ],
       "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
@@ -133,9 +129,7 @@
       "field": "season.plan.json places[s4_newyork.tea_room].file → SeasonContent.places['s4_newyork.tea_room'] (ScenePlace); missions name it by sceneKey",
       "via": "generator",
       "missions": [
-        "s4_ep03_m1",
-        "s4_ep03_m2",
-        "s4_ep03_m3"
+        "s4_ep03_m1"
       ],
       "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
     },
@@ -153,8 +147,6 @@
       "via": "generator",
       "missions": [
         "s4_ep04_m1",
-        "s4_ep04_m2",
-        "s4_ep04_m3",
         "s4_ep04_final"
       ],
       "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
@@ -173,8 +165,6 @@
       "via": "generator",
       "missions": [
         "s4_ep05_m1",
-        "s4_ep05_m2",
-        "s4_ep05_m3",
         "s4_ep05_final"
       ],
       "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
@@ -193,8 +183,6 @@
       "via": "generator",
       "missions": [
         "s4_ep06_m1",
-        "s4_ep06_m2",
-        "s4_ep06_m3",
         "s4_ep06_final"
       ],
       "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
@@ -212,10 +200,7 @@
       "field": "season.plan.json places[s4_newyork.times_square].file → SeasonContent.places['s4_newyork.times_square'] (ScenePlace); missions name it by sceneKey",
       "via": "generator",
       "missions": [
-        "s4_ep07_m1",
-        "s4_ep07_m2",
-        "s4_ep07_m3",
-        "s4_ep07_final"
+        "s4_ep07_m1"
       ],
       "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
     },
@@ -233,8 +218,6 @@
       "via": "generator",
       "missions": [
         "s4_ep08_m1",
-        "s4_ep08_m2",
-        "s4_ep08_m3",
         "s4_ep08_final"
       ],
       "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
@@ -253,8 +236,6 @@
       "via": "generator",
       "missions": [
         "s4_ep09_m1",
-        "s4_ep09_m2",
-        "s4_ep09_m3",
         "s4_ep09_final"
       ],
       "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
@@ -273,8 +254,6 @@
       "via": "generator",
       "missions": [
         "s4_ep10_m1",
-        "s4_ep10_m2",
-        "s4_ep10_m3",
         "s4_ep10_final"
       ],
       "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
@@ -293,8 +272,6 @@
       "via": "generator",
       "missions": [
         "s4_ep11_m1",
-        "s4_ep11_m2",
-        "s4_ep11_m3",
         "s4_ep11_final"
       ],
       "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
@@ -313,8 +290,6 @@
       "via": "generator",
       "missions": [
         "s4_ep12_m1",
-        "s4_ep12_m2",
-        "s4_ep12_m3",
         "s4_ep12_final"
       ],
       "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
@@ -1124,6 +1099,415 @@
         "s4_ep12_final"
       ],
       "note": "No SeasonContent table holds evidence pictures: a generated season needs one lib/ line per evidence id, or an engine table the generator could write."
+    },
+    {
+      "assetId": "s4_newyork.asset.exhibit_case_close",
+      "type": "place",
+      "subject": "s4_newyork.exhibit_case_close",
+      "caseIds": [
+        "s4_ep01"
+      ],
+      "outputPath": "assets/seasons/season_04_newyork/locations/exhibit_case_close.webp",
+      "status": "wired",
+      "screen": "Mission scene: the place picture of its missions (PlaceArt, LandmarkArt.ofScene, PlaceScenery.scene)",
+      "field": "season.plan.json places[s4_newyork.exhibit_case_close].file → SeasonContent.places['s4_newyork.exhibit_case_close'] (ScenePlace); missions name it by sceneKey",
+      "via": "generator",
+      "missions": [
+        "s4_ep01_m2"
+      ],
+      "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
+    },
+    {
+      "assetId": "s4_newyork.asset.exhibit_worktable",
+      "type": "place",
+      "subject": "s4_newyork.exhibit_worktable",
+      "caseIds": [
+        "s4_ep01"
+      ],
+      "outputPath": "assets/seasons/season_04_newyork/locations/exhibit_worktable.webp",
+      "status": "wired",
+      "screen": "Mission scene: the place picture of its missions (PlaceArt, LandmarkArt.ofScene, PlaceScenery.scene)",
+      "field": "season.plan.json places[s4_newyork.exhibit_worktable].file → SeasonContent.places['s4_newyork.exhibit_worktable'] (ScenePlace); missions name it by sceneKey",
+      "via": "generator",
+      "missions": [
+        "s4_ep01_m3"
+      ],
+      "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
+    },
+    {
+      "assetId": "s4_newyork.asset.lost_and_found_office",
+      "type": "place",
+      "subject": "s4_newyork.lost_and_found_office",
+      "caseIds": [
+        "s4_ep02"
+      ],
+      "outputPath": "assets/seasons/season_04_newyork/locations/lost_and_found_office.webp",
+      "status": "wired",
+      "screen": "Mission scene: the place picture of its missions (PlaceArt, LandmarkArt.ofScene, PlaceScenery.scene)",
+      "field": "season.plan.json places[s4_newyork.lost_and_found_office].file → SeasonContent.places['s4_newyork.lost_and_found_office'] (ScenePlace); missions name it by sceneKey",
+      "via": "generator",
+      "missions": [
+        "s4_ep02_m2"
+      ],
+      "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
+    },
+    {
+      "assetId": "s4_newyork.asset.concourse_balcony",
+      "type": "place",
+      "subject": "s4_newyork.concourse_balcony",
+      "caseIds": [
+        "s4_ep02"
+      ],
+      "outputPath": "assets/seasons/season_04_newyork/locations/concourse_balcony.webp",
+      "status": "wired",
+      "screen": "Mission scene: the place picture of its missions (PlaceArt, LandmarkArt.ofScene, PlaceScenery.scene)",
+      "field": "season.plan.json places[s4_newyork.concourse_balcony].file → SeasonContent.places['s4_newyork.concourse_balcony'] (ScenePlace); missions name it by sceneKey",
+      "via": "generator",
+      "missions": [
+        "s4_ep02_m3"
+      ],
+      "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
+    },
+    {
+      "assetId": "s4_newyork.asset.tea_corner_table",
+      "type": "place",
+      "subject": "s4_newyork.tea_corner_table",
+      "caseIds": [
+        "s4_ep03"
+      ],
+      "outputPath": "assets/seasons/season_04_newyork/locations/tea_corner_table.webp",
+      "status": "wired",
+      "screen": "Mission scene: the place picture of its missions (PlaceArt, LandmarkArt.ofScene, PlaceScenery.scene)",
+      "field": "season.plan.json places[s4_newyork.tea_corner_table].file → SeasonContent.places['s4_newyork.tea_corner_table'] (ScenePlace); missions name it by sceneKey",
+      "via": "generator",
+      "missions": [
+        "s4_ep03_m2"
+      ],
+      "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
+    },
+    {
+      "assetId": "s4_newyork.asset.tea_house_back_room",
+      "type": "place",
+      "subject": "s4_newyork.tea_house_back_room",
+      "caseIds": [
+        "s4_ep03"
+      ],
+      "outputPath": "assets/seasons/season_04_newyork/locations/tea_house_back_room.webp",
+      "status": "wired",
+      "screen": "Mission scene: the place picture of its missions (PlaceArt, LandmarkArt.ofScene, PlaceScenery.scene)",
+      "field": "season.plan.json places[s4_newyork.tea_house_back_room].file → SeasonContent.places['s4_newyork.tea_house_back_room'] (ScenePlace); missions name it by sceneKey",
+      "via": "generator",
+      "missions": [
+        "s4_ep03_m3"
+      ],
+      "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
+    },
+    {
+      "assetId": "s4_newyork.asset.bridge_bench_close",
+      "type": "place",
+      "subject": "s4_newyork.bridge_bench_close",
+      "caseIds": [
+        "s4_ep04"
+      ],
+      "outputPath": "assets/seasons/season_04_newyork/locations/bridge_bench_close.webp",
+      "status": "wired",
+      "screen": "Mission scene: the place picture of its missions (PlaceArt, LandmarkArt.ofScene, PlaceScenery.scene)",
+      "field": "season.plan.json places[s4_newyork.bridge_bench_close].file → SeasonContent.places['s4_newyork.bridge_bench_close'] (ScenePlace); missions name it by sceneKey",
+      "via": "generator",
+      "missions": [
+        "s4_ep04_m2"
+      ],
+      "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
+    },
+    {
+      "assetId": "s4_newyork.asset.bridge_tower_arch",
+      "type": "place",
+      "subject": "s4_newyork.bridge_tower_arch",
+      "caseIds": [
+        "s4_ep04"
+      ],
+      "outputPath": "assets/seasons/season_04_newyork/locations/bridge_tower_arch.webp",
+      "status": "wired",
+      "screen": "Mission scene: the place picture of its missions (PlaceArt, LandmarkArt.ofScene, PlaceScenery.scene)",
+      "field": "season.plan.json places[s4_newyork.bridge_tower_arch].file → SeasonContent.places['s4_newyork.bridge_tower_arch'] (ScenePlace); missions name it by sceneKey",
+      "via": "generator",
+      "missions": [
+        "s4_ep04_m3"
+      ],
+      "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
+    },
+    {
+      "assetId": "s4_newyork.asset.hart_hallway_door",
+      "type": "place",
+      "subject": "s4_newyork.hart_hallway_door",
+      "caseIds": [
+        "s4_ep05"
+      ],
+      "outputPath": "assets/seasons/season_04_newyork/locations/hart_hallway_door.webp",
+      "status": "wired",
+      "screen": "Mission scene: the place picture of its missions (PlaceArt, LandmarkArt.ofScene, PlaceScenery.scene)",
+      "field": "season.plan.json places[s4_newyork.hart_hallway_door].file → SeasonContent.places['s4_newyork.hart_hallway_door'] (ScenePlace); missions name it by sceneKey",
+      "via": "generator",
+      "missions": [
+        "s4_ep05_m2"
+      ],
+      "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
+    },
+    {
+      "assetId": "s4_newyork.asset.otto_workbench",
+      "type": "place",
+      "subject": "s4_newyork.otto_workbench",
+      "caseIds": [
+        "s4_ep05"
+      ],
+      "outputPath": "assets/seasons/season_04_newyork/locations/otto_workbench.webp",
+      "status": "wired",
+      "screen": "Mission scene: the place picture of its missions (PlaceArt, LandmarkArt.ofScene, PlaceScenery.scene)",
+      "field": "season.plan.json places[s4_newyork.otto_workbench].file → SeasonContent.places['s4_newyork.otto_workbench'] (ScenePlace); missions name it by sceneKey",
+      "via": "generator",
+      "missions": [
+        "s4_ep05_m3"
+      ],
+      "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
+    },
+    {
+      "assetId": "s4_newyork.asset.postcard_stand",
+      "type": "place",
+      "subject": "s4_newyork.postcard_stand",
+      "caseIds": [
+        "s4_ep06"
+      ],
+      "outputPath": "assets/seasons/season_04_newyork/locations/postcard_stand.webp",
+      "status": "wired",
+      "screen": "Mission scene: the place picture of its missions (PlaceArt, LandmarkArt.ofScene, PlaceScenery.scene)",
+      "field": "season.plan.json places[s4_newyork.postcard_stand].file → SeasonContent.places['s4_newyork.postcard_stand'] (ScenePlace); missions name it by sceneKey",
+      "via": "generator",
+      "missions": [
+        "s4_ep06_m2"
+      ],
+      "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
+    },
+    {
+      "assetId": "s4_newyork.asset.liberty_waterfront",
+      "type": "place",
+      "subject": "s4_newyork.liberty_waterfront",
+      "caseIds": [
+        "s4_ep06"
+      ],
+      "outputPath": "assets/seasons/season_04_newyork/locations/liberty_waterfront.webp",
+      "status": "wired",
+      "screen": "Mission scene: the place picture of its missions (PlaceArt, LandmarkArt.ofScene, PlaceScenery.scene)",
+      "field": "season.plan.json places[s4_newyork.liberty_waterfront].file → SeasonContent.places['s4_newyork.liberty_waterfront'] (ScenePlace); missions name it by sceneKey",
+      "via": "generator",
+      "missions": [
+        "s4_ep06_m3"
+      ],
+      "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
+    },
+    {
+      "assetId": "s4_newyork.asset.times_square_corner",
+      "type": "place",
+      "subject": "s4_newyork.times_square_corner",
+      "caseIds": [
+        "s4_ep07"
+      ],
+      "outputPath": "assets/seasons/season_04_newyork/locations/times_square_corner.webp",
+      "status": "wired",
+      "screen": "Mission scene: the place picture of its missions (PlaceArt, LandmarkArt.ofScene, PlaceScenery.scene)",
+      "field": "season.plan.json places[s4_newyork.times_square_corner].file → SeasonContent.places['s4_newyork.times_square_corner'] (ScenePlace); missions name it by sceneKey",
+      "via": "generator",
+      "missions": [
+        "s4_ep07_m2"
+      ],
+      "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
+    },
+    {
+      "assetId": "s4_newyork.asset.tv_truck_inside",
+      "type": "place",
+      "subject": "s4_newyork.tv_truck_inside",
+      "caseIds": [
+        "s4_ep07"
+      ],
+      "outputPath": "assets/seasons/season_04_newyork/locations/tv_truck_inside.webp",
+      "status": "wired",
+      "screen": "Mission scene: the place picture of its missions (PlaceArt, LandmarkArt.ofScene, PlaceScenery.scene)",
+      "field": "season.plan.json places[s4_newyork.tv_truck_inside].file → SeasonContent.places['s4_newyork.tv_truck_inside'] (ScenePlace); missions name it by sceneKey",
+      "via": "generator",
+      "missions": [
+        "s4_ep07_m3",
+        "s4_ep07_final"
+      ],
+      "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
+    },
+    {
+      "assetId": "s4_newyork.asset.square_shady_benches",
+      "type": "place",
+      "subject": "s4_newyork.square_shady_benches",
+      "caseIds": [
+        "s4_ep08"
+      ],
+      "outputPath": "assets/seasons/season_04_newyork/locations/square_shady_benches.webp",
+      "status": "wired",
+      "screen": "Mission scene: the place picture of its missions (PlaceArt, LandmarkArt.ofScene, PlaceScenery.scene)",
+      "field": "season.plan.json places[s4_newyork.square_shady_benches].file → SeasonContent.places['s4_newyork.square_shady_benches'] (ScenePlace); missions name it by sceneKey",
+      "via": "generator",
+      "missions": [
+        "s4_ep08_m2"
+      ],
+      "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
+    },
+    {
+      "assetId": "s4_newyork.asset.fountain_rim",
+      "type": "place",
+      "subject": "s4_newyork.fountain_rim",
+      "caseIds": [
+        "s4_ep08"
+      ],
+      "outputPath": "assets/seasons/season_04_newyork/locations/fountain_rim.webp",
+      "status": "wired",
+      "screen": "Mission scene: the place picture of its missions (PlaceArt, LandmarkArt.ofScene, PlaceScenery.scene)",
+      "field": "season.plan.json places[s4_newyork.fountain_rim].file → SeasonContent.places['s4_newyork.fountain_rim'] (ScenePlace); missions name it by sceneKey",
+      "via": "generator",
+      "missions": [
+        "s4_ep08_m3"
+      ],
+      "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
+    },
+    {
+      "assetId": "s4_newyork.asset.coney_ticket_booth",
+      "type": "place",
+      "subject": "s4_newyork.coney_ticket_booth",
+      "caseIds": [
+        "s4_ep09"
+      ],
+      "outputPath": "assets/seasons/season_04_newyork/locations/coney_ticket_booth.webp",
+      "status": "wired",
+      "screen": "Mission scene: the place picture of its missions (PlaceArt, LandmarkArt.ofScene, PlaceScenery.scene)",
+      "field": "season.plan.json places[s4_newyork.coney_ticket_booth].file → SeasonContent.places['s4_newyork.coney_ticket_booth'] (ScenePlace); missions name it by sceneKey",
+      "via": "generator",
+      "missions": [
+        "s4_ep09_m2"
+      ],
+      "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
+    },
+    {
+      "assetId": "s4_newyork.asset.wonder_wheel_car",
+      "type": "place",
+      "subject": "s4_newyork.wonder_wheel_car",
+      "caseIds": [
+        "s4_ep09"
+      ],
+      "outputPath": "assets/seasons/season_04_newyork/locations/wonder_wheel_car.webp",
+      "status": "wired",
+      "screen": "Mission scene: the place picture of its missions (PlaceArt, LandmarkArt.ofScene, PlaceScenery.scene)",
+      "field": "season.plan.json places[s4_newyork.wonder_wheel_car].file → SeasonContent.places['s4_newyork.wonder_wheel_car'] (ScenePlace); missions name it by sceneKey",
+      "via": "generator",
+      "missions": [
+        "s4_ep09_m3"
+      ],
+      "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
+    },
+    {
+      "assetId": "s4_newyork.asset.bethesda_arcade",
+      "type": "place",
+      "subject": "s4_newyork.bethesda_arcade",
+      "caseIds": [
+        "s4_ep10"
+      ],
+      "outputPath": "assets/seasons/season_04_newyork/locations/bethesda_arcade.webp",
+      "status": "wired",
+      "screen": "Mission scene: the place picture of its missions (PlaceArt, LandmarkArt.ofScene, PlaceScenery.scene)",
+      "field": "season.plan.json places[s4_newyork.bethesda_arcade].file → SeasonContent.places['s4_newyork.bethesda_arcade'] (ScenePlace); missions name it by sceneKey",
+      "via": "generator",
+      "missions": [
+        "s4_ep10_m2"
+      ],
+      "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
+    },
+    {
+      "assetId": "s4_newyork.asset.terrace_steps",
+      "type": "place",
+      "subject": "s4_newyork.terrace_steps",
+      "caseIds": [
+        "s4_ep10"
+      ],
+      "outputPath": "assets/seasons/season_04_newyork/locations/terrace_steps.webp",
+      "status": "wired",
+      "screen": "Mission scene: the place picture of its missions (PlaceArt, LandmarkArt.ofScene, PlaceScenery.scene)",
+      "field": "season.plan.json places[s4_newyork.terrace_steps].file → SeasonContent.places['s4_newyork.terrace_steps'] (ScenePlace); missions name it by sceneKey",
+      "via": "generator",
+      "missions": [
+        "s4_ep10_m3"
+      ],
+      "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
+    },
+    {
+      "assetId": "s4_newyork.asset.studio_prop_shelf",
+      "type": "place",
+      "subject": "s4_newyork.studio_prop_shelf",
+      "caseIds": [
+        "s4_ep11"
+      ],
+      "outputPath": "assets/seasons/season_04_newyork/locations/studio_prop_shelf.webp",
+      "status": "wired",
+      "screen": "Mission scene: the place picture of its missions (PlaceArt, LandmarkArt.ofScene, PlaceScenery.scene)",
+      "field": "season.plan.json places[s4_newyork.studio_prop_shelf].file → SeasonContent.places['s4_newyork.studio_prop_shelf'] (ScenePlace); missions name it by sceneKey",
+      "via": "generator",
+      "missions": [
+        "s4_ep11_m2"
+      ],
+      "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
+    },
+    {
+      "assetId": "s4_newyork.asset.dexter_desk",
+      "type": "place",
+      "subject": "s4_newyork.dexter_desk",
+      "caseIds": [
+        "s4_ep11"
+      ],
+      "outputPath": "assets/seasons/season_04_newyork/locations/dexter_desk.webp",
+      "status": "wired",
+      "screen": "Mission scene: the place picture of its missions (PlaceArt, LandmarkArt.ofScene, PlaceScenery.scene)",
+      "field": "season.plan.json places[s4_newyork.dexter_desk].file → SeasonContent.places['s4_newyork.dexter_desk'] (ScenePlace); missions name it by sceneKey",
+      "via": "generator",
+      "missions": [
+        "s4_ep11_m3"
+      ],
+      "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
+    },
+    {
+      "assetId": "s4_newyork.asset.castle_east_wall",
+      "type": "place",
+      "subject": "s4_newyork.castle_east_wall",
+      "caseIds": [
+        "s4_ep12"
+      ],
+      "outputPath": "assets/seasons/season_04_newyork/locations/castle_east_wall.webp",
+      "status": "wired",
+      "screen": "Mission scene: the place picture of its missions (PlaceArt, LandmarkArt.ofScene, PlaceScenery.scene)",
+      "field": "season.plan.json places[s4_newyork.castle_east_wall].file → SeasonContent.places['s4_newyork.castle_east_wall'] (ScenePlace); missions name it by sceneKey",
+      "via": "generator",
+      "missions": [
+        "s4_ep12_m2"
+      ],
+      "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
+    },
+    {
+      "assetId": "s4_newyork.asset.castle_parapet_view",
+      "type": "place",
+      "subject": "s4_newyork.castle_parapet_view",
+      "caseIds": [
+        "s4_ep12"
+      ],
+      "outputPath": "assets/seasons/season_04_newyork/locations/castle_parapet_view.webp",
+      "status": "wired",
+      "screen": "Mission scene: the place picture of its missions (PlaceArt, LandmarkArt.ofScene, PlaceScenery.scene)",
+      "field": "season.plan.json places[s4_newyork.castle_parapet_view].file → SeasonContent.places['s4_newyork.castle_parapet_view'] (ScenePlace); missions name it by sceneKey",
+      "via": "generator",
+      "missions": [
+        "s4_ep12_m3"
+      ],
+      "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
     }
   ]
 }

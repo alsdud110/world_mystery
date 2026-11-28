@@ -6,7 +6,7 @@
   "counts": {
     "wired": 105,
     "wired_when_made": 0,
-    "ready_to_wire": 6,
+    "ready_to_wire": 42,
     "blocked": 0,
     "not_supported": 0
   },
@@ -570,6 +570,23 @@
       "via": "libEdit",
       "missions": [
         "s6_ep01_m1"
+      ],
+      "note": "No SeasonContent table holds evidence pictures: a generated season needs one lib/ line per evidence id, or an engine table the generator could write."
+    },
+    {
+      "assetId": "s6_tokyo.asset.ev_guest_book",
+      "type": "object",
+      "subject": "s6_ep01_e2",
+      "caseIds": [
+        "s6_ep01"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/objects/guest_book.webp",
+      "status": "ready_to_wire",
+      "screen": "Notebook evidence card and its close look (EvidenceCard)",
+      "field": "ArtAssets.evidencePictures['s6_ep01_e2'] in lib/widgets/art_assets.dart (square: the round frame; no evidencePrints entry)",
+      "via": "libEdit",
+      "missions": [
+        "s6_ep01_m2"
       ],
       "note": "No SeasonContent table holds evidence pictures: a generated season needs one lib/ line per evidence id, or an engine table the generator could write."
     },
@@ -1992,6 +2009,601 @@
         "s6_ep11_m3"
       ],
       "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
+    },
+    {
+      "assetId": "s6_tokyo.asset.ev_night_log",
+      "type": "object",
+      "subject": "s6_ep02_e1",
+      "caseIds": [
+        "s6_ep02"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/objects/night_log.webp",
+      "status": "ready_to_wire",
+      "screen": "Notebook evidence card and its close look (EvidenceCard)",
+      "field": "ArtAssets.evidencePictures['s6_ep02_e1'] in lib/widgets/art_assets.dart (square: the round frame; no evidencePrints entry)",
+      "via": "libEdit",
+      "missions": [
+        "s6_ep02_m1"
+      ],
+      "note": "No SeasonContent table holds evidence pictures: a generated season needs one lib/ line per evidence id, or an engine table the generator could write."
+    },
+    {
+      "assetId": "s6_tokyo.asset.ev_dry_ground_shed",
+      "type": "object",
+      "subject": "s6_ep02_e3",
+      "caseIds": [
+        "s6_ep02"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/objects/dry_ground_shed.webp",
+      "status": "ready_to_wire",
+      "screen": "Notebook evidence card and its close look (EvidenceCard)",
+      "field": "ArtAssets.evidencePictures['s6_ep02_e3'] in lib/widgets/art_assets.dart (square: the round frame; no evidencePrints entry)",
+      "via": "libEdit",
+      "missions": [
+        "s6_ep02_m3"
+      ],
+      "note": "No SeasonContent table holds evidence pictures: a generated season needs one lib/ line per evidence id, or an engine table the generator could write."
+    },
+    {
+      "assetId": "s6_tokyo.asset.ev_way_to_kappabashi",
+      "type": "object",
+      "subject": "s6_ep02_e4",
+      "caseIds": [
+        "s6_ep02"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/objects/way_to_kappabashi.webp",
+      "status": "ready_to_wire",
+      "screen": "Notebook evidence card and its close look (EvidenceCard)",
+      "field": "ArtAssets.evidencePictures['s6_ep02_e4'] in lib/widgets/art_assets.dart (square: the round frame; no evidencePrints entry)",
+      "via": "libEdit",
+      "missions": [
+        "s6_ep02_final"
+      ],
+      "note": "No SeasonContent table holds evidence pictures: a generated season needs one lib/ line per evidence id, or an engine table the generator could write."
+    },
+    {
+      "assetId": "s6_tokyo.asset.ev_grey_rain_cover",
+      "type": "object",
+      "subject": "s6_ep03_e2",
+      "caseIds": [
+        "s6_ep03"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/objects/grey_rain_cover.webp",
+      "status": "ready_to_wire",
+      "screen": "Notebook evidence card and its close look (EvidenceCard)",
+      "field": "ArtAssets.evidencePictures['s6_ep03_e2'] in lib/widgets/art_assets.dart (square: the round frame; no evidencePrints entry)",
+      "via": "libEdit",
+      "missions": [
+        "s6_ep03_m1"
+      ],
+      "note": "No SeasonContent table holds evidence pictures: a generated season needs one lib/ line per evidence id, or an engine table the generator could write."
+    },
+    {
+      "assetId": "s6_tokyo.asset.ev_small_wooden_sandals",
+      "type": "object",
+      "subject": "s6_ep03_e3",
+      "caseIds": [
+        "s6_ep03"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/objects/small_wooden_sandals.webp",
+      "status": "ready_to_wire",
+      "screen": "Notebook evidence card and its close look (EvidenceCard)",
+      "field": "ArtAssets.evidencePictures['s6_ep03_e3'] in lib/widgets/art_assets.dart (square: the round frame; no evidencePrints entry)",
+      "via": "libEdit",
+      "missions": [
+        "s6_ep03_m2"
+      ],
+      "note": "No SeasonContent table holds evidence pictures: a generated season needs one lib/ line per evidence id, or an engine table the generator could write."
+    },
+    {
+      "assetId": "s6_tokyo.asset.ev_locker_board",
+      "type": "object",
+      "subject": "s6_ep04_e1",
+      "caseIds": [
+        "s6_ep04"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/objects/locker_board.webp",
+      "status": "ready_to_wire",
+      "screen": "Notebook evidence card and its close look (EvidenceCard)",
+      "field": "ArtAssets.evidencePictures['s6_ep04_e1'] in lib/widgets/art_assets.dart (square: the round frame; no evidencePrints entry)",
+      "via": "libEdit",
+      "missions": [
+        "s6_ep04_m1"
+      ],
+      "note": "No SeasonContent table holds evidence pictures: a generated season needs one lib/ line per evidence id, or an engine table the generator could write."
+    },
+    {
+      "assetId": "s6_tokyo.asset.ev_locker_record",
+      "type": "object",
+      "subject": "s6_ep04_e4",
+      "caseIds": [
+        "s6_ep04"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/objects/locker_record.webp",
+      "status": "ready_to_wire",
+      "screen": "Notebook evidence card and its close look (EvidenceCard)",
+      "field": "ArtAssets.evidencePictures['s6_ep04_e4'] in lib/widgets/art_assets.dart (square: the round frame; no evidencePrints entry)",
+      "via": "libEdit",
+      "missions": [
+        "s6_ep04_final"
+      ],
+      "note": "No SeasonContent table holds evidence pictures: a generated season needs one lib/ line per evidence id, or an engine table the generator could write."
+    },
+    {
+      "assetId": "s6_tokyo.asset.ev_grandma_napkin",
+      "type": "object",
+      "subject": "s6_ep05_e1",
+      "caseIds": [
+        "s6_ep05"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/objects/grandma_napkin.webp",
+      "status": "ready_to_wire",
+      "screen": "Notebook evidence card and its close look (EvidenceCard)",
+      "field": "ArtAssets.evidencePictures['s6_ep05_e1'] in lib/widgets/art_assets.dart (square: the round frame; no evidencePrints entry)",
+      "via": "libEdit",
+      "missions": [
+        "s6_ep05_m1"
+      ],
+      "note": "No SeasonContent table holds evidence pictures: a generated season needs one lib/ line per evidence id, or an engine table the generator could write."
+    },
+    {
+      "assetId": "s6_tokyo.asset.ev_ono_old_letter",
+      "type": "object",
+      "subject": "s6_ep05_e3",
+      "caseIds": [
+        "s6_ep05"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/objects/ono_old_letter.webp",
+      "status": "ready_to_wire",
+      "screen": "Notebook evidence card and its close look (EvidenceCard)",
+      "field": "ArtAssets.evidencePictures['s6_ep05_e3'] in lib/widgets/art_assets.dart (square: the round frame; no evidencePrints entry)",
+      "via": "libEdit",
+      "missions": [
+        "s6_ep05_m3"
+      ],
+      "note": "No SeasonContent table holds evidence pictures: a generated season needs one lib/ line per evidence id, or an engine table the generator could write."
+    },
+    {
+      "assetId": "s6_tokyo.asset.ev_ono_bar",
+      "type": "object",
+      "subject": "s6_ep05_e4",
+      "caseIds": [
+        "s6_ep05"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/objects/ono_bar.webp",
+      "status": "ready_to_wire",
+      "screen": "Notebook evidence card and its close look (EvidenceCard)",
+      "field": "ArtAssets.evidencePictures['s6_ep05_e4'] in lib/widgets/art_assets.dart (square: the round frame; no evidencePrints entry)",
+      "via": "libEdit",
+      "missions": [
+        "s6_ep05_final"
+      ],
+      "note": "No SeasonContent table holds evidence pictures: a generated season needs one lib/ line per evidence id, or an engine table the generator could write."
+    },
+    {
+      "assetId": "s6_tokyo.asset.ev_framed_card",
+      "type": "object",
+      "subject": "s6_ep06_e1",
+      "caseIds": [
+        "s6_ep06"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/objects/framed_card.webp",
+      "status": "ready_to_wire",
+      "screen": "Notebook evidence card and its close look (EvidenceCard)",
+      "field": "ArtAssets.evidencePictures['s6_ep06_e1'] in lib/widgets/art_assets.dart (square: the round frame; no evidencePrints entry)",
+      "via": "libEdit",
+      "missions": [
+        "s6_ep06_m1"
+      ],
+      "note": "No SeasonContent table holds evidence pictures: a generated season needs one lib/ line per evidence id, or an engine table the generator could write."
+    },
+    {
+      "assetId": "s6_tokyo.asset.ev_ono_sandal_tag",
+      "type": "object",
+      "subject": "s6_ep06_e3",
+      "caseIds": [
+        "s6_ep06"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/objects/ono_sandal_tag.webp",
+      "status": "ready_to_wire",
+      "screen": "Notebook evidence card and its close look (EvidenceCard)",
+      "field": "ArtAssets.evidencePictures['s6_ep06_e3'] in lib/widgets/art_assets.dart (square: the round frame; no evidencePrints entry)",
+      "via": "libEdit",
+      "missions": [
+        "s6_ep06_m3"
+      ],
+      "note": "No SeasonContent table holds evidence pictures: a generated season needs one lib/ line per evidence id, or an engine table the generator could write."
+    },
+    {
+      "assetId": "s6_tokyo.asset.ev_ono_tip",
+      "type": "object",
+      "subject": "s6_ep06_e4",
+      "caseIds": [
+        "s6_ep06"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/objects/ono_tip.webp",
+      "status": "ready_to_wire",
+      "screen": "Notebook evidence card and its close look (EvidenceCard)",
+      "field": "ArtAssets.evidencePictures['s6_ep06_e4'] in lib/widgets/art_assets.dart (square: the round frame; no evidencePrints entry)",
+      "via": "libEdit",
+      "missions": [
+        "s6_ep06_final"
+      ],
+      "note": "No SeasonContent table holds evidence pictures: a generated season needs one lib/ line per evidence id, or an engine table the generator could write."
+    },
+    {
+      "assetId": "s6_tokyo.asset.ev_phone_message",
+      "type": "object",
+      "subject": "s6_ep07_e1",
+      "caseIds": [
+        "s6_ep07"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/objects/phone_message.webp",
+      "status": "ready_to_wire",
+      "screen": "Notebook evidence card and its close look (EvidenceCard)",
+      "field": "ArtAssets.evidencePictures['s6_ep07_e1'] in lib/widgets/art_assets.dart (square: the round frame; no evidencePrints entry)",
+      "via": "libEdit",
+      "missions": [
+        "s6_ep07_m1"
+      ],
+      "note": "No SeasonContent table holds evidence pictures: a generated season needs one lib/ line per evidence id, or an engine table the generator could write."
+    },
+    {
+      "assetId": "s6_tokyo.asset.ev_floury_handprint",
+      "type": "object",
+      "subject": "s6_ep07_e2",
+      "caseIds": [
+        "s6_ep07"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/objects/floury_handprint.webp",
+      "status": "ready_to_wire",
+      "screen": "Notebook evidence card and its close look (EvidenceCard)",
+      "field": "ArtAssets.evidencePictures['s6_ep07_e2'] in lib/widgets/art_assets.dart (square: the round frame; no evidencePrints entry)",
+      "via": "libEdit",
+      "missions": [
+        "s6_ep07_m2"
+      ],
+      "note": "No SeasonContent table holds evidence pictures: a generated season needs one lib/ line per evidence id, or an engine table the generator could write."
+    },
+    {
+      "assetId": "s6_tokyo.asset.ev_taxi_driver_words",
+      "type": "object",
+      "subject": "s6_ep07_e3",
+      "caseIds": [
+        "s6_ep07"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/objects/taxi_driver_words.webp",
+      "status": "ready_to_wire",
+      "screen": "Notebook evidence card and its close look (EvidenceCard)",
+      "field": "ArtAssets.evidencePictures['s6_ep07_e3'] in lib/widgets/art_assets.dart (square: the round frame; no evidencePrints entry)",
+      "via": "libEdit",
+      "missions": [
+        "s6_ep07_m3"
+      ],
+      "note": "No SeasonContent table holds evidence pictures: a generated season needs one lib/ line per evidence id, or an engine table the generator could write."
+    },
+    {
+      "assetId": "s6_tokyo.asset.ev_star_apron",
+      "type": "object",
+      "subject": "s6_ep07_e4",
+      "caseIds": [
+        "s6_ep07"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/objects/star_apron.webp",
+      "status": "ready_to_wire",
+      "screen": "Notebook evidence card and its close look (EvidenceCard)",
+      "field": "ArtAssets.evidencePictures['s6_ep07_e4'] in lib/widgets/art_assets.dart (square: the round frame; no evidencePrints entry)",
+      "via": "libEdit",
+      "missions": [
+        "s6_ep07_final"
+      ],
+      "note": "No SeasonContent table holds evidence pictures: a generated season needs one lib/ line per evidence id, or an engine table the generator could write."
+    },
+    {
+      "assetId": "s6_tokyo.asset.ev_wish_plaque",
+      "type": "object",
+      "subject": "s6_ep08_e1",
+      "caseIds": [
+        "s6_ep08"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/objects/wish_plaque.webp",
+      "status": "ready_to_wire",
+      "screen": "Notebook evidence card and its close look (EvidenceCard)",
+      "field": "ArtAssets.evidencePictures['s6_ep08_e1'] in lib/widgets/art_assets.dart (square: the round frame; no evidencePrints entry)",
+      "via": "libEdit",
+      "missions": [
+        "s6_ep08_m1"
+      ],
+      "note": "No SeasonContent table holds evidence pictures: a generated season needs one lib/ line per evidence id, or an engine table the generator could write."
+    },
+    {
+      "assetId": "s6_tokyo.asset.ev_taiga_note",
+      "type": "object",
+      "subject": "s6_ep08_e2",
+      "caseIds": [
+        "s6_ep08"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/objects/taiga_note.webp",
+      "status": "ready_to_wire",
+      "screen": "Notebook evidence card and its close look (EvidenceCard)",
+      "field": "ArtAssets.evidencePictures['s6_ep08_e2'] in lib/widgets/art_assets.dart (square: the round frame; no evidencePrints entry)",
+      "via": "libEdit",
+      "missions": [
+        "s6_ep08_m2"
+      ],
+      "note": "No SeasonContent table holds evidence pictures: a generated season needs one lib/ line per evidence id, or an engine table the generator could write."
+    },
+    {
+      "assetId": "s6_tokyo.asset.ev_voice_slip",
+      "type": "object",
+      "subject": "s6_ep08_e3",
+      "caseIds": [
+        "s6_ep08"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/objects/voice_slip.webp",
+      "status": "ready_to_wire",
+      "screen": "Notebook evidence card and its close look (EvidenceCard)",
+      "field": "ArtAssets.evidencePictures['s6_ep08_e3'] in lib/widgets/art_assets.dart (square: the round frame; no evidencePrints entry)",
+      "via": "libEdit",
+      "missions": [
+        "s6_ep08_m3"
+      ],
+      "note": "No SeasonContent table holds evidence pictures: a generated season needs one lib/ line per evidence id, or an engine table the generator could write."
+    },
+    {
+      "assetId": "s6_tokyo.asset.ev_pier_timetables",
+      "type": "object",
+      "subject": "s6_ep09_e1",
+      "caseIds": [
+        "s6_ep09"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/objects/pier_timetables.webp",
+      "status": "ready_to_wire",
+      "screen": "Notebook evidence card and its close look (EvidenceCard)",
+      "field": "ArtAssets.evidencePictures['s6_ep09_e1'] in lib/widgets/art_assets.dart (square: the round frame; no evidencePrints entry)",
+      "via": "libEdit",
+      "missions": [
+        "s6_ep09_m1"
+      ],
+      "note": "No SeasonContent table holds evidence pictures: a generated season needs one lib/ line per evidence id, or an engine table the generator could write."
+    },
+    {
+      "assetId": "s6_tokyo.asset.ev_ticket_window",
+      "type": "object",
+      "subject": "s6_ep09_e2",
+      "caseIds": [
+        "s6_ep09"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/objects/ticket_window.webp",
+      "status": "ready_to_wire",
+      "screen": "Notebook evidence card and its close look (EvidenceCard)",
+      "field": "ArtAssets.evidencePictures['s6_ep09_e2'] in lib/widgets/art_assets.dart (square: the round frame; no evidencePrints entry)",
+      "via": "libEdit",
+      "missions": [
+        "s6_ep09_m2"
+      ],
+      "note": "No SeasonContent table holds evidence pictures: a generated season needs one lib/ line per evidence id, or an engine table the generator could write."
+    },
+    {
+      "assetId": "s6_tokyo.asset.ev_broken_alibi_ticket",
+      "type": "object",
+      "subject": "s6_ep09_e4",
+      "caseIds": [
+        "s6_ep09"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/objects/broken_alibi_ticket.webp",
+      "status": "ready_to_wire",
+      "screen": "Notebook evidence card and its close look (EvidenceCard)",
+      "field": "ArtAssets.evidencePictures['s6_ep09_e4'] in lib/widgets/art_assets.dart (square: the round frame; no evidencePrints entry)",
+      "via": "libEdit",
+      "missions": [
+        "s6_ep09_final"
+      ],
+      "note": "No SeasonContent table holds evidence pictures: a generated season needs one lib/ line per evidence id, or an engine table the generator could write."
+    },
+    {
+      "assetId": "s6_tokyo.asset.ev_grey_cap",
+      "type": "object",
+      "subject": "s6_ep10_e1",
+      "caseIds": [
+        "s6_ep10"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/objects/grey_cap.webp",
+      "status": "ready_to_wire",
+      "screen": "Notebook evidence card and its close look (EvidenceCard)",
+      "field": "ArtAssets.evidencePictures['s6_ep10_e1'] in lib/widgets/art_assets.dart (square: the round frame; no evidencePrints entry)",
+      "via": "libEdit",
+      "missions": [
+        "s6_ep10_m1"
+      ],
+      "note": "No SeasonContent table holds evidence pictures: a generated season needs one lib/ line per evidence id, or an engine table the generator could write."
+    },
+    {
+      "assetId": "s6_tokyo.asset.ev_old_tokyo_plan",
+      "type": "object",
+      "subject": "s6_ep10_e2",
+      "caseIds": [
+        "s6_ep10"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/objects/old_tokyo_plan.webp",
+      "status": "ready_to_wire",
+      "screen": "Notebook evidence card and its close look (EvidenceCard)",
+      "field": "ArtAssets.evidencePictures['s6_ep10_e2'] in lib/widgets/art_assets.dart (square: the round frame; no evidencePrints entry)",
+      "via": "libEdit",
+      "missions": [
+        "s6_ep10_m2"
+      ],
+      "note": "No SeasonContent table holds evidence pictures: a generated season needs one lib/ line per evidence id, or an engine table the generator could write."
+    },
+    {
+      "assetId": "s6_tokyo.asset.ev_transit_card",
+      "type": "object",
+      "subject": "s6_ep10_e3",
+      "caseIds": [
+        "s6_ep10"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/objects/transit_card.webp",
+      "status": "ready_to_wire",
+      "screen": "Notebook evidence card and its close look (EvidenceCard)",
+      "field": "ArtAssets.evidencePictures['s6_ep10_e3'] in lib/widgets/art_assets.dart (square: the round frame; no evidencePrints entry)",
+      "via": "libEdit",
+      "missions": [
+        "s6_ep10_m3"
+      ],
+      "note": "No SeasonContent table holds evidence pictures: a generated season needs one lib/ line per evidence id, or an engine table the generator could write."
+    },
+    {
+      "assetId": "s6_tokyo.asset.ev_ishida_proof",
+      "type": "object",
+      "subject": "s6_ep10_e4",
+      "caseIds": [
+        "s6_ep10"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/objects/ishida_proof.webp",
+      "status": "ready_to_wire",
+      "screen": "Notebook evidence card and its close look (EvidenceCard)",
+      "field": "ArtAssets.evidencePictures['s6_ep10_e4'] in lib/widgets/art_assets.dart (square: the round frame; no evidencePrints entry)",
+      "via": "libEdit",
+      "missions": [
+        "s6_ep10_final"
+      ],
+      "note": "No SeasonContent table holds evidence pictures: a generated season needs one lib/ line per evidence id, or an engine table the generator could write."
+    },
+    {
+      "assetId": "s6_tokyo.asset.ev_kaneda_message",
+      "type": "object",
+      "subject": "s6_ep11_e1",
+      "caseIds": [
+        "s6_ep11"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/objects/kaneda_message.webp",
+      "status": "ready_to_wire",
+      "screen": "Notebook evidence card and its close look (EvidenceCard)",
+      "field": "ArtAssets.evidencePictures['s6_ep11_e1'] in lib/widgets/art_assets.dart (square: the round frame; no evidencePrints entry)",
+      "via": "libEdit",
+      "missions": [
+        "s6_ep11_m1"
+      ],
+      "note": "No SeasonContent table holds evidence pictures: a generated season needs one lib/ line per evidence id, or an engine table the generator could write."
+    },
+    {
+      "assetId": "s6_tokyo.asset.ev_deck_notes",
+      "type": "object",
+      "subject": "s6_ep11_e2",
+      "caseIds": [
+        "s6_ep11"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/objects/deck_notes.webp",
+      "status": "ready_to_wire",
+      "screen": "Notebook evidence card and its close look (EvidenceCard)",
+      "field": "ArtAssets.evidencePictures['s6_ep11_e2'] in lib/widgets/art_assets.dart (square: the round frame; no evidencePrints entry)",
+      "via": "libEdit",
+      "missions": [
+        "s6_ep11_m2"
+      ],
+      "note": "No SeasonContent table holds evidence pictures: a generated season needs one lib/ line per evidence id, or an engine table the generator could write."
+    },
+    {
+      "assetId": "s6_tokyo.asset.ev_decoy_strip",
+      "type": "object",
+      "subject": "s6_ep11_e3",
+      "caseIds": [
+        "s6_ep11"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/objects/decoy_strip.webp",
+      "status": "ready_to_wire",
+      "screen": "Notebook evidence card and its close look (EvidenceCard)",
+      "field": "ArtAssets.evidencePictures['s6_ep11_e3'] in lib/widgets/art_assets.dart (square: the round frame; no evidencePrints entry)",
+      "via": "libEdit",
+      "missions": [
+        "s6_ep11_m3"
+      ],
+      "note": "No SeasonContent table holds evidence pictures: a generated season needs one lib/ line per evidence id, or an engine table the generator could write."
+    },
+    {
+      "assetId": "s6_tokyo.asset.ev_kaneda_confession",
+      "type": "object",
+      "subject": "s6_ep11_e4",
+      "caseIds": [
+        "s6_ep11"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/objects/kaneda_confession.webp",
+      "status": "ready_to_wire",
+      "screen": "Notebook evidence card and its close look (EvidenceCard)",
+      "field": "ArtAssets.evidencePictures['s6_ep11_e4'] in lib/widgets/art_assets.dart (square: the round frame; no evidencePrints entry)",
+      "via": "libEdit",
+      "missions": [
+        "s6_ep11_final"
+      ],
+      "note": "No SeasonContent table holds evidence pictures: a generated season needs one lib/ line per evidence id, or an engine table the generator could write."
+    },
+    {
+      "assetId": "s6_tokyo.asset.ev_dried_sardines",
+      "type": "object",
+      "subject": "s6_ep12_e1",
+      "caseIds": [
+        "s6_ep12"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/objects/dried_sardines.webp",
+      "status": "ready_to_wire",
+      "screen": "Notebook evidence card and its close look (EvidenceCard)",
+      "field": "ArtAssets.evidencePictures['s6_ep12_e1'] in lib/widgets/art_assets.dart (square: the round frame; no evidencePrints entry)",
+      "via": "libEdit",
+      "missions": [
+        "s6_ep12_m1"
+      ],
+      "note": "No SeasonContent table holds evidence pictures: a generated season needs one lib/ line per evidence id, or an engine table the generator could write."
+    },
+    {
+      "assetId": "s6_tokyo.asset.ev_setup_picture",
+      "type": "object",
+      "subject": "s6_ep12_e2",
+      "caseIds": [
+        "s6_ep12"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/objects/setup_picture.webp",
+      "status": "ready_to_wire",
+      "screen": "Notebook evidence card and its close look (EvidenceCard)",
+      "field": "ArtAssets.evidencePictures['s6_ep12_e2'] in lib/widgets/art_assets.dart (square: the round frame; no evidencePrints entry)",
+      "via": "libEdit",
+      "missions": [
+        "s6_ep12_m2"
+      ],
+      "note": "No SeasonContent table holds evidence pictures: a generated season needs one lib/ line per evidence id, or an engine table the generator could write."
+    },
+    {
+      "assetId": "s6_tokyo.asset.ev_hoshiya_broth",
+      "type": "object",
+      "subject": "s6_ep12_e3",
+      "caseIds": [
+        "s6_ep12"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/objects/hoshiya_broth.webp",
+      "status": "ready_to_wire",
+      "screen": "Notebook evidence card and its close look (EvidenceCard)",
+      "field": "ArtAssets.evidencePictures['s6_ep12_e3'] in lib/widgets/art_assets.dart (square: the round frame; no evidencePrints entry)",
+      "via": "libEdit",
+      "missions": [
+        "s6_ep12_m3"
+      ],
+      "note": "No SeasonContent table holds evidence pictures: a generated season needs one lib/ line per evidence id, or an engine table the generator could write."
+    },
+    {
+      "assetId": "s6_tokyo.asset.ev_family_recipe_card",
+      "type": "object",
+      "subject": "s6_ep12_e4",
+      "caseIds": [
+        "s6_ep12"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/objects/family_recipe_card.webp",
+      "status": "ready_to_wire",
+      "screen": "Notebook evidence card and its close look (EvidenceCard)",
+      "field": "ArtAssets.evidencePictures['s6_ep12_e4'] in lib/widgets/art_assets.dart (square: the round frame; no evidencePrints entry)",
+      "via": "libEdit",
+      "missions": [
+        "s6_ep12_final"
+      ],
+      "note": "No SeasonContent table holds evidence pictures: a generated season needs one lib/ line per evidence id, or an engine table the generator could write."
     }
   ]
 }

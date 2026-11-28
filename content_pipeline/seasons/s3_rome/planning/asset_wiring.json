@@ -4,7 +4,7 @@
   "tool": "tool/asset_pipeline/asset_pipeline.dart --wiring --write",
   "checkedAgainst": "lib/ as of 2026-10-30 (SeasonContent.places, explores, investigations, dialogues, talkMissions, endings, ChoiceOption.picture, ArtAssets.seasonCovers, SeasonMap.bySeason, ArtAssets.evidencePictures, SeasonContent.storyScenes); wired: in assets/ now",
   "counts": {
-    "wired": 47,
+    "wired": 59,
     "wired_when_made": 0,
     "ready_to_wire": 15,
     "blocked": 0,
@@ -101,8 +101,6 @@
       "via": "generator",
       "missions": [
         "s3_ep02_m1",
-        "s3_ep02_m2",
-        "s3_ep02_m3",
         "s3_ep02_final"
       ],
       "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
@@ -121,8 +119,6 @@
       "via": "generator",
       "missions": [
         "s3_ep03_m1",
-        "s3_ep03_m2",
-        "s3_ep03_m3",
         "s3_ep03_final"
       ],
       "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
@@ -249,8 +245,6 @@
       "via": "generator",
       "missions": [
         "s3_ep07_m1",
-        "s3_ep07_m2",
-        "s3_ep07_m3",
         "s3_ep07_final"
       ],
       "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
@@ -303,9 +297,7 @@
       "field": "season.plan.json places[s3_rome.forum_view].file → SeasonContent.places['s3_rome.forum_view'] (ScenePlace); missions name it by sceneKey",
       "via": "generator",
       "missions": [
-        "s3_ep09_m1",
-        "s3_ep09_m2",
-        "s3_ep09_m3"
+        "s3_ep09_m1"
       ],
       "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
     },
@@ -341,8 +333,6 @@
       "via": "generator",
       "missions": [
         "s3_ep10_m1",
-        "s3_ep10_m2",
-        "s3_ep10_m3",
         "s3_ep10_final",
         "s3_ep12_m1"
       ],
@@ -362,8 +352,6 @@
       "via": "generator",
       "missions": [
         "s3_ep11_m1",
-        "s3_ep11_m2",
-        "s3_ep11_m3",
         "s3_ep11_final"
       ],
       "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
@@ -1176,6 +1164,210 @@
       "field": "SeasonContent.storyScenes[<missionId>] (StoryScenes.place / after / next: StoryPicture)",
       "via": "generatorExtension",
       "note": "The table is a SeasonContent one, but the generator writes no storyScenes yet and the manifest names no mission for it (cases s3_ep08)."
+    },
+    {
+      "assetId": "s3_rome.asset.trevi_steps",
+      "type": "place",
+      "subject": "s3_rome.trevi_steps",
+      "caseIds": [
+        "s3_ep02"
+      ],
+      "outputPath": "assets/seasons/season_03_rome/cases/case_02/trevi_steps.webp",
+      "status": "wired",
+      "screen": "Mission scene: the place picture of its missions (PlaceArt, LandmarkArt.ofScene, PlaceScenery.scene)",
+      "field": "season.plan.json places[s3_rome.trevi_steps].file → SeasonContent.places['s3_rome.trevi_steps'] (ScenePlace); missions name it by sceneKey",
+      "via": "generator",
+      "missions": [
+        "s3_ep02_m2"
+      ],
+      "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
+    },
+    {
+      "assetId": "s3_rome.asset.trevi_third_step",
+      "type": "place",
+      "subject": "s3_rome.trevi_third_step",
+      "caseIds": [
+        "s3_ep02"
+      ],
+      "outputPath": "assets/seasons/season_03_rome/cases/case_02/trevi_third_step.webp",
+      "status": "wired",
+      "screen": "Mission scene: the place picture of its missions (PlaceArt, LandmarkArt.ofScene, PlaceScenery.scene)",
+      "field": "season.plan.json places[s3_rome.trevi_third_step].file → SeasonContent.places['s3_rome.trevi_third_step'] (ScenePlace); missions name it by sceneKey",
+      "via": "generator",
+      "missions": [
+        "s3_ep02_m3"
+      ],
+      "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
+    },
+    {
+      "assetId": "s3_rome.asset.fiori_box_row",
+      "type": "place",
+      "subject": "s3_rome.fiori_box_row",
+      "caseIds": [
+        "s3_ep03"
+      ],
+      "outputPath": "assets/seasons/season_03_rome/cases/case_03/fiori_box_row.webp",
+      "status": "wired",
+      "screen": "Mission scene: the place picture of its missions (PlaceArt, LandmarkArt.ofScene, PlaceScenery.scene)",
+      "field": "season.plan.json places[s3_rome.fiori_box_row].file → SeasonContent.places['s3_rome.fiori_box_row'] (ScenePlace); missions name it by sceneKey",
+      "via": "generator",
+      "missions": [
+        "s3_ep03_m2"
+      ],
+      "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
+    },
+    {
+      "assetId": "s3_rome.asset.fiori_lemon_crates",
+      "type": "place",
+      "subject": "s3_rome.fiori_lemon_crates",
+      "caseIds": [
+        "s3_ep03"
+      ],
+      "outputPath": "assets/seasons/season_03_rome/cases/case_03/fiori_lemon_crates.webp",
+      "status": "wired",
+      "screen": "Mission scene: the place picture of its missions (PlaceArt, LandmarkArt.ofScene, PlaceScenery.scene)",
+      "field": "season.plan.json places[s3_rome.fiori_lemon_crates].file → SeasonContent.places['s3_rome.fiori_lemon_crates'] (ScenePlace); missions name it by sceneKey",
+      "via": "generator",
+      "missions": [
+        "s3_ep03_m3"
+      ],
+      "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
+    },
+    {
+      "assetId": "s3_rome.asset.steps_flower_pots",
+      "type": "place",
+      "subject": "s3_rome.steps_flower_pots",
+      "caseIds": [
+        "s3_ep07"
+      ],
+      "outputPath": "assets/seasons/season_03_rome/cases/case_07/steps_flower_pots.webp",
+      "status": "wired",
+      "screen": "Mission scene: the place picture of its missions (PlaceArt, LandmarkArt.ofScene, PlaceScenery.scene)",
+      "field": "season.plan.json places[s3_rome.steps_flower_pots].file → SeasonContent.places['s3_rome.steps_flower_pots'] (ScenePlace); missions name it by sceneKey",
+      "via": "generator",
+      "missions": [
+        "s3_ep07_m2"
+      ],
+      "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
+    },
+    {
+      "assetId": "s3_rome.asset.steps_view_down",
+      "type": "place",
+      "subject": "s3_rome.steps_view_down",
+      "caseIds": [
+        "s3_ep07"
+      ],
+      "outputPath": "assets/seasons/season_03_rome/cases/case_07/steps_view_down.webp",
+      "status": "wired",
+      "screen": "Mission scene: the place picture of its missions (PlaceArt, LandmarkArt.ofScene, PlaceScenery.scene)",
+      "field": "season.plan.json places[s3_rome.steps_view_down].file → SeasonContent.places['s3_rome.steps_view_down'] (ScenePlace); missions name it by sceneKey",
+      "via": "generator",
+      "missions": [
+        "s3_ep07_m3"
+      ],
+      "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
+    },
+    {
+      "assetId": "s3_rome.asset.forum_sacred_road",
+      "type": "place",
+      "subject": "s3_rome.forum_sacred_road",
+      "caseIds": [
+        "s3_ep09"
+      ],
+      "outputPath": "assets/seasons/season_03_rome/cases/case_09/forum_sacred_road.webp",
+      "status": "wired",
+      "screen": "Mission scene: the place picture of its missions (PlaceArt, LandmarkArt.ofScene, PlaceScenery.scene)",
+      "field": "season.plan.json places[s3_rome.forum_sacred_road].file → SeasonContent.places['s3_rome.forum_sacred_road'] (ScenePlace); missions name it by sceneKey",
+      "via": "generator",
+      "missions": [
+        "s3_ep09_m2"
+      ],
+      "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
+    },
+    {
+      "assetId": "s3_rome.asset.forum_pine_edge",
+      "type": "place",
+      "subject": "s3_rome.forum_pine_edge",
+      "caseIds": [
+        "s3_ep09"
+      ],
+      "outputPath": "assets/seasons/season_03_rome/cases/case_09/forum_pine_edge.webp",
+      "status": "wired",
+      "screen": "Mission scene: the place picture of its missions (PlaceArt, LandmarkArt.ofScene, PlaceScenery.scene)",
+      "field": "season.plan.json places[s3_rome.forum_pine_edge].file → SeasonContent.places['s3_rome.forum_pine_edge'] (ScenePlace); missions name it by sceneKey",
+      "via": "generator",
+      "missions": [
+        "s3_ep09_m3"
+      ],
+      "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
+    },
+    {
+      "assetId": "s3_rome.asset.civetta_fence_gap",
+      "type": "place",
+      "subject": "s3_rome.civetta_fence_gap",
+      "caseIds": [
+        "s3_ep10"
+      ],
+      "outputPath": "assets/seasons/season_03_rome/cases/case_10/civetta_fence_gap.webp",
+      "status": "wired",
+      "screen": "Mission scene: the place picture of its missions (PlaceArt, LandmarkArt.ofScene, PlaceScenery.scene)",
+      "field": "season.plan.json places[s3_rome.civetta_fence_gap].file → SeasonContent.places['s3_rome.civetta_fence_gap'] (ScenePlace); missions name it by sceneKey",
+      "via": "generator",
+      "missions": [
+        "s3_ep10_m2"
+      ],
+      "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
+    },
+    {
+      "assetId": "s3_rome.asset.civetta_site_gate",
+      "type": "place",
+      "subject": "s3_rome.civetta_site_gate",
+      "caseIds": [
+        "s3_ep10"
+      ],
+      "outputPath": "assets/seasons/season_03_rome/cases/case_10/civetta_site_gate.webp",
+      "status": "wired",
+      "screen": "Mission scene: the place picture of its missions (PlaceArt, LandmarkArt.ofScene, PlaceScenery.scene)",
+      "field": "season.plan.json places[s3_rome.civetta_site_gate].file → SeasonContent.places['s3_rome.civetta_site_gate'] (ScenePlace); missions name it by sceneKey",
+      "via": "generator",
+      "missions": [
+        "s3_ep10_m3"
+      ],
+      "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
+    },
+    {
+      "assetId": "s3_rome.asset.office_window",
+      "type": "place",
+      "subject": "s3_rome.office_window",
+      "caseIds": [
+        "s3_ep11"
+      ],
+      "outputPath": "assets/seasons/season_03_rome/cases/case_11/office_window.webp",
+      "status": "wired",
+      "screen": "Mission scene: the place picture of its missions (PlaceArt, LandmarkArt.ofScene, PlaceScenery.scene)",
+      "field": "season.plan.json places[s3_rome.office_window].file → SeasonContent.places['s3_rome.office_window'] (ScenePlace); missions name it by sceneKey",
+      "via": "generator",
+      "missions": [
+        "s3_ep11_m2"
+      ],
+      "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
+    },
+    {
+      "assetId": "s3_rome.asset.valli_desk",
+      "type": "place",
+      "subject": "s3_rome.valli_desk",
+      "caseIds": [
+        "s3_ep11"
+      ],
+      "outputPath": "assets/seasons/season_03_rome/cases/case_11/valli_desk.webp",
+      "status": "wired",
+      "screen": "Mission scene: the place picture of its missions (PlaceArt, LandmarkArt.ofScene, PlaceScenery.scene)",
+      "field": "season.plan.json places[s3_rome.valli_desk].file → SeasonContent.places['s3_rome.valli_desk'] (ScenePlace); missions name it by sceneKey",
+      "via": "generator",
+      "missions": [
+        "s3_ep11_m3"
+      ],
+      "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
     }
   ]
 }

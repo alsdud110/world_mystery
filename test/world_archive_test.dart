@@ -160,7 +160,7 @@ void main() {
     });
 
     testWidgets('three seasons or more: the archives scroll to every file', (t) async {
-      // After Tokyo (Season 6, in the game since 2026-11-28): a seventh.
+      // After New York (Season 6; Tokyo plays fourth since 2026-11-28): a seventh.
       const third = Season(id: 's7_test', number: 7, title: 'A Seventh City', tagline: 'ONE MORE', prologue: SeasonPrologue(), outro: [], figures: []);
       await pumpApp(t, seasonSaves(0), extra: [
         seasonsProvider.overrideWithValue([
@@ -173,11 +173,11 @@ void main() {
       await reveal(t, file(SeasonIds.seoul));
       expect(find.text('SEASON THREE'), findsOneWidget);
       expect(find.text("THE KING'S LETTERS OF SEOUL"), findsNothing, reason: 'sealed: Paris is not solved');
-      await reveal(t, file(SeasonIds.rome));
-      expect(find.text('SEASON FOUR'), findsOneWidget);
-      await reveal(t, file(SeasonIds.newyork));
-      expect(find.text('SEASON FIVE'), findsOneWidget);
       await reveal(t, file(SeasonIds.tokyo));
+      expect(find.text('SEASON FOUR'), findsOneWidget);
+      await reveal(t, file(SeasonIds.rome));
+      expect(find.text('SEASON FIVE'), findsOneWidget);
+      await reveal(t, file(SeasonIds.newyork));
       expect(find.text('SEASON SIX'), findsOneWidget);
       await reveal(t, file('s7_test'));
       expect(findText(third.label), findsOneWidget);
@@ -430,9 +430,9 @@ void main() {
     final c = ProviderContainer(overrides: await testOverridesFor(await SharedPreferences.getInstance()));
     addTearDown(c.dispose);
     final files = c.read(seasonFilesProvider);
-    expect([for (final f in files) f.season.id], [SeasonIds.london, SeasonIds.paris, SeasonIds.seoul, SeasonIds.rome, SeasonIds.newyork, SeasonIds.tokyo]);
+    expect([for (final f in files) f.season.id], [SeasonIds.london, SeasonIds.paris, SeasonIds.seoul, SeasonIds.tokyo, SeasonIds.rome, SeasonIds.newyork]);
     // Seoul, two files on, never names Paris while London is under way;
-    // Rome, three on, never names Seoul; New York, four on, never Rome.
+    // Tokyo, three on, never names Seoul; Rome and New York neither.
     expect(files[2].unsealNote, 'Solve the season before it to unseal this file.');
     expect(files[3].unsealNote, 'Solve the season before it to unseal this file.');
     expect(files.last.unsealNote, 'Solve the season before it to unseal this file.');

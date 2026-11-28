@@ -284,7 +284,7 @@ final s3Ep07JuniorTalkMissions = <String, TalkMission>{
       ],
       finishWhen: const {},
       place: 'THE SPANISH STEPS',
-      background: 'assets/seasons/season_03_rome/locations/spanish_steps.webp',
+      background: 'assets/seasons/season_03_rome/cases/case_07/steps_view_down.webp',
       finishLabel: 'LISTEN',
     ),
     after: TalkScene(
@@ -310,7 +310,7 @@ final s3Ep07JuniorTalkMissions = <String, TalkMission>{
       ],
       finishWhen: const {},
       place: 'THE SPANISH STEPS',
-      background: 'assets/seasons/season_03_rome/locations/spanish_steps.webp',
+      background: 'assets/seasons/season_03_rome/cases/case_07/steps_view_down.webp',
     ),
   ),
 };
@@ -651,7 +651,7 @@ final s3Ep07MasterTalkMissions = <String, TalkMission>{
       ],
       finishWhen: const {},
       place: 'THE SPANISH STEPS',
-      background: 'assets/seasons/season_03_rome/locations/spanish_steps.webp',
+      background: 'assets/seasons/season_03_rome/cases/case_07/steps_view_down.webp',
       finishLabel: 'LISTEN',
     ),
     after: TalkScene(
@@ -677,7 +677,7 @@ final s3Ep07MasterTalkMissions = <String, TalkMission>{
       ],
       finishWhen: const {},
       place: 'THE SPANISH STEPS',
-      background: 'assets/seasons/season_03_rome/locations/spanish_steps.webp',
+      background: 'assets/seasons/season_03_rome/cases/case_07/steps_view_down.webp',
     ),
   ),
 };

@@ -309,7 +309,7 @@ final s3Ep03JuniorTalkMissions = <String, TalkMission>{
       ],
       finishWhen: const {},
       place: 'CAMPO DE\' FIORI',
-      background: 'assets/seasons/season_03_rome/locations/flower_market.webp',
+      background: 'assets/seasons/season_03_rome/cases/case_03/fiori_lemon_crates.webp',
     ),
   ),
 };
@@ -680,7 +680,7 @@ final s3Ep03MasterTalkMissions = <String, TalkMission>{
       ],
       finishWhen: const {},
       place: 'CAMPO DE\' FIORI',
-      background: 'assets/seasons/season_03_rome/locations/flower_market.webp',
+      background: 'assets/seasons/season_03_rome/cases/case_03/fiori_lemon_crates.webp',
     ),
   ),
 };
