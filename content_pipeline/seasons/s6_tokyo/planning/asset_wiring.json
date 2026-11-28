@@ -4,7 +4,7 @@
   "tool": "tool/asset_pipeline/asset_pipeline.dart --wiring --write",
   "checkedAgainst": "lib/ as of 2026-10-30 (SeasonContent.places, explores, investigations, dialogues, talkMissions, endings, ChoiceOption.picture, ArtAssets.seasonCovers, SeasonMap.bySeason, ArtAssets.evidencePictures, SeasonContent.storyScenes); wired: in assets/ now",
   "counts": {
-    "wired": 91,
+    "wired": 105,
     "wired_when_made": 0,
     "ready_to_wire": 6,
     "blocked": 0,
@@ -62,8 +62,6 @@
       "via": "generator",
       "missions": [
         "s6_ep01_m1",
-        "s6_ep01_m2",
-        "s6_ep01_m3",
         "s6_ep01_final",
         "s6_ep08_final"
       ],
@@ -118,10 +116,7 @@
       "field": "season.plan.json places[s6_tokyo.kappabashi_street].file → SeasonContent.places['s6_tokyo.kappabashi_street'] (ScenePlace); missions name it by sceneKey",
       "via": "generator",
       "missions": [
-        "s6_ep03_m1",
-        "s6_ep03_m2",
-        "s6_ep03_m3",
-        "s6_ep03_final"
+        "s6_ep03_m1"
       ],
       "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
     },
@@ -175,8 +170,6 @@
       "via": "generator",
       "missions": [
         "s6_ep05_m1",
-        "s6_ep05_m2",
-        "s6_ep05_m3",
         "s6_ep05_final"
       ],
       "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
@@ -195,8 +188,6 @@
       "via": "generator",
       "missions": [
         "s6_ep10_m1",
-        "s6_ep10_m2",
-        "s6_ep10_m3",
         "s6_ep10_final"
       ],
       "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
@@ -251,8 +242,6 @@
       "via": "generator",
       "missions": [
         "s6_ep07_m1",
-        "s6_ep07_m2",
-        "s6_ep07_m3",
         "s6_ep07_final"
       ],
       "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
@@ -290,8 +279,6 @@
       "via": "generator",
       "missions": [
         "s6_ep09_m1",
-        "s6_ep09_m2",
-        "s6_ep09_m3",
         "s6_ep09_final"
       ],
       "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
@@ -310,8 +297,6 @@
       "via": "generator",
       "missions": [
         "s6_ep11_m1",
-        "s6_ep11_m2",
-        "s6_ep11_m3",
         "s6_ep11_final"
       ],
       "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
@@ -1768,6 +1753,245 @@
         "s6_ep12_m2"
       ],
       "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s6_tokyo.asset.hoshiya_back_table",
+      "type": "place",
+      "subject": "s6_tokyo.hoshiya_back_table",
+      "caseIds": [
+        "s6_ep01"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/locations/hoshiya_back_table.webp",
+      "status": "wired",
+      "screen": "Mission scene: the place picture of its missions (PlaceArt, LandmarkArt.ofScene, PlaceScenery.scene)",
+      "field": "season.plan.json places[s6_tokyo.hoshiya_back_table].file → SeasonContent.places['s6_tokyo.hoshiya_back_table'] (ScenePlace); missions name it by sceneKey",
+      "via": "generator",
+      "missions": [
+        "s6_ep01_m2"
+      ],
+      "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
+    },
+    {
+      "assetId": "s6_tokyo.asset.hoshiya_counter",
+      "type": "place",
+      "subject": "s6_tokyo.hoshiya_counter",
+      "caseIds": [
+        "s6_ep01"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/locations/hoshiya_counter.webp",
+      "status": "wired",
+      "screen": "Mission scene: the place picture of its missions (PlaceArt, LandmarkArt.ofScene, PlaceScenery.scene)",
+      "field": "season.plan.json places[s6_tokyo.hoshiya_counter].file → SeasonContent.places['s6_tokyo.hoshiya_counter'] (ScenePlace); missions name it by sceneKey",
+      "via": "generator",
+      "missions": [
+        "s6_ep01_m3"
+      ],
+      "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
+    },
+    {
+      "assetId": "s6_tokyo.asset.nabeya_front",
+      "type": "place",
+      "subject": "s6_tokyo.nabeya_front",
+      "caseIds": [
+        "s6_ep03"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/locations/nabeya_front.webp",
+      "status": "wired",
+      "screen": "Mission scene: the place picture of its missions (PlaceArt, LandmarkArt.ofScene, PlaceScenery.scene)",
+      "field": "season.plan.json places[s6_tokyo.nabeya_front].file → SeasonContent.places['s6_tokyo.nabeya_front'] (ScenePlace); missions name it by sceneKey",
+      "via": "generator",
+      "missions": [
+        "s6_ep03_m2"
+      ],
+      "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
+    },
+    {
+      "assetId": "s6_tokyo.asset.nabeya_inside",
+      "type": "place",
+      "subject": "s6_tokyo.nabeya_inside",
+      "caseIds": [
+        "s6_ep03"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/locations/nabeya_inside.webp",
+      "status": "wired",
+      "screen": "Mission scene: the place picture of its missions (PlaceArt, LandmarkArt.ofScene, PlaceScenery.scene)",
+      "field": "season.plan.json places[s6_tokyo.nabeya_inside].file → SeasonContent.places['s6_tokyo.nabeya_inside'] (ScenePlace); missions name it by sceneKey",
+      "via": "generator",
+      "missions": [
+        "s6_ep03_m3",
+        "s6_ep03_final"
+      ],
+      "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
+    },
+    {
+      "assetId": "s6_tokyo.asset.showroom_tasting",
+      "type": "place",
+      "subject": "s6_tokyo.showroom_tasting",
+      "caseIds": [
+        "s6_ep05"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/locations/showroom_tasting.webp",
+      "status": "wired",
+      "screen": "Mission scene: the place picture of its missions (PlaceArt, LandmarkArt.ofScene, PlaceScenery.scene)",
+      "field": "season.plan.json places[s6_tokyo.showroom_tasting].file → SeasonContent.places['s6_tokyo.showroom_tasting'] (ScenePlace); missions name it by sceneKey",
+      "via": "generator",
+      "missions": [
+        "s6_ep05_m2"
+      ],
+      "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
+    },
+    {
+      "assetId": "s6_tokyo.asset.showroom_prize_wall",
+      "type": "place",
+      "subject": "s6_tokyo.showroom_prize_wall",
+      "caseIds": [
+        "s6_ep05"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/locations/showroom_prize_wall.webp",
+      "status": "wired",
+      "screen": "Mission scene: the place picture of its missions (PlaceArt, LandmarkArt.ofScene, PlaceScenery.scene)",
+      "field": "season.plan.json places[s6_tokyo.showroom_prize_wall].file → SeasonContent.places['s6_tokyo.showroom_prize_wall'] (ScenePlace); missions name it by sceneKey",
+      "via": "generator",
+      "missions": [
+        "s6_ep05_m3"
+      ],
+      "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
+    },
+    {
+      "assetId": "s6_tokyo.asset.shibuya_green_phone",
+      "type": "place",
+      "subject": "s6_tokyo.shibuya_green_phone",
+      "caseIds": [
+        "s6_ep07"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/locations/shibuya_green_phone.webp",
+      "status": "wired",
+      "screen": "Mission scene: the place picture of its missions (PlaceArt, LandmarkArt.ofScene, PlaceScenery.scene)",
+      "field": "season.plan.json places[s6_tokyo.shibuya_green_phone].file → SeasonContent.places['s6_tokyo.shibuya_green_phone'] (ScenePlace); missions name it by sceneKey",
+      "via": "generator",
+      "missions": [
+        "s6_ep07_m2"
+      ],
+      "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
+    },
+    {
+      "assetId": "s6_tokyo.asset.shibuya_taxi_stand",
+      "type": "place",
+      "subject": "s6_tokyo.shibuya_taxi_stand",
+      "caseIds": [
+        "s6_ep07"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/locations/shibuya_taxi_stand.webp",
+      "status": "wired",
+      "screen": "Mission scene: the place picture of its missions (PlaceArt, LandmarkArt.ofScene, PlaceScenery.scene)",
+      "field": "season.plan.json places[s6_tokyo.shibuya_taxi_stand].file → SeasonContent.places['s6_tokyo.shibuya_taxi_stand'] (ScenePlace); missions name it by sceneKey",
+      "via": "generator",
+      "missions": [
+        "s6_ep07_m3"
+      ],
+      "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
+    },
+    {
+      "assetId": "s6_tokyo.asset.sumida_riverwalk",
+      "type": "place",
+      "subject": "s6_tokyo.sumida_riverwalk",
+      "caseIds": [
+        "s6_ep09"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/locations/sumida_riverwalk.webp",
+      "status": "wired",
+      "screen": "Mission scene: the place picture of its missions (PlaceArt, LandmarkArt.ofScene, PlaceScenery.scene)",
+      "field": "season.plan.json places[s6_tokyo.sumida_riverwalk].file → SeasonContent.places['s6_tokyo.sumida_riverwalk'] (ScenePlace); missions name it by sceneKey",
+      "via": "generator",
+      "missions": [
+        "s6_ep09_m2"
+      ],
+      "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
+    },
+    {
+      "assetId": "s6_tokyo.asset.pier_ticket_booth",
+      "type": "place",
+      "subject": "s6_tokyo.pier_ticket_booth",
+      "caseIds": [
+        "s6_ep09"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/locations/pier_ticket_booth.webp",
+      "status": "wired",
+      "screen": "Mission scene: the place picture of its missions (PlaceArt, LandmarkArt.ofScene, PlaceScenery.scene)",
+      "field": "season.plan.json places[s6_tokyo.pier_ticket_booth].file → SeasonContent.places['s6_tokyo.pier_ticket_booth'] (ScenePlace); missions name it by sceneKey",
+      "via": "generator",
+      "missions": [
+        "s6_ep09_m3"
+      ],
+      "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
+    },
+    {
+      "assetId": "s6_tokyo.asset.kaneda_cork_board",
+      "type": "place",
+      "subject": "s6_tokyo.kaneda_cork_board",
+      "caseIds": [
+        "s6_ep10"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/locations/kaneda_cork_board.webp",
+      "status": "wired",
+      "screen": "Mission scene: the place picture of its missions (PlaceArt, LandmarkArt.ofScene, PlaceScenery.scene)",
+      "field": "season.plan.json places[s6_tokyo.kaneda_cork_board].file → SeasonContent.places['s6_tokyo.kaneda_cork_board'] (ScenePlace); missions name it by sceneKey",
+      "via": "generator",
+      "missions": [
+        "s6_ep10_m2"
+      ],
+      "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
+    },
+    {
+      "assetId": "s6_tokyo.asset.kaneda_desk",
+      "type": "place",
+      "subject": "s6_tokyo.kaneda_desk",
+      "caseIds": [
+        "s6_ep10"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/locations/kaneda_desk.webp",
+      "status": "wired",
+      "screen": "Mission scene: the place picture of its missions (PlaceArt, LandmarkArt.ofScene, PlaceScenery.scene)",
+      "field": "season.plan.json places[s6_tokyo.kaneda_desk].file → SeasonContent.places['s6_tokyo.kaneda_desk'] (ScenePlace); missions name it by sceneKey",
+      "via": "generator",
+      "missions": [
+        "s6_ep10_m3"
+      ],
+      "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
+    },
+    {
+      "assetId": "s6_tokyo.asset.skytree_glass_floor",
+      "type": "place",
+      "subject": "s6_tokyo.skytree_glass_floor",
+      "caseIds": [
+        "s6_ep11"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/locations/skytree_glass_floor.webp",
+      "status": "wired",
+      "screen": "Mission scene: the place picture of its missions (PlaceArt, LandmarkArt.ofScene, PlaceScenery.scene)",
+      "field": "season.plan.json places[s6_tokyo.skytree_glass_floor].file → SeasonContent.places['s6_tokyo.skytree_glass_floor'] (ScenePlace); missions name it by sceneKey",
+      "via": "generator",
+      "missions": [
+        "s6_ep11_m2"
+      ],
+      "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
+    },
+    {
+      "assetId": "s6_tokyo.asset.skytree_window",
+      "type": "place",
+      "subject": "s6_tokyo.skytree_window",
+      "caseIds": [
+        "s6_ep11"
+      ],
+      "outputPath": "assets/seasons/season_06_tokyo/locations/skytree_window.webp",
+      "status": "wired",
+      "screen": "Mission scene: the place picture of its missions (PlaceArt, LandmarkArt.ofScene, PlaceScenery.scene)",
+      "field": "season.plan.json places[s6_tokyo.skytree_window].file → SeasonContent.places['s6_tokyo.skytree_window'] (ScenePlace); missions name it by sceneKey",
+      "via": "generator",
+      "missions": [
+        "s6_ep11_m3"
+      ],
+      "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
     }
   ]
 }

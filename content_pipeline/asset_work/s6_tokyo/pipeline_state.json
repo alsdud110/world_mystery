@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "seasonId": "s6_tokyo",
   "counts": {
-    "validated": 97
+    "validated": 111
   },
   "assets": {
     "s6_tokyo.asset.back_alley": {
@@ -3502,6 +3502,88 @@
       },
       "updatedAt": "2026-11-27T09:23:41.264148Z"
     },
+    "s6_tokyo.asset.hoshiya_back_table": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:883916e49e1c077ff4026ffcb95e856be36f0eba2f989df24e45121cda102e05",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/locations/hoshiya_back_table.png",
+        "sha256": "sha256:fecb71e8205376427940eba39811f7d8f263ddcb26e4282f3482a633551844a1",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/locations/hoshiya_back_table.webp",
+        "sha256": "sha256:3620c9cbd0c89fb2b3642870ee58b32968861054049f5dc14414944d47bb4494",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "scene",
+        "format": "webp",
+        "setting": "-q 88 -sharp_yuv",
+        "quality": {
+          "psnr": 37.11,
+          "ssim": 0.97679,
+          "alphaMaxDiff": 0
+        },
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false,
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.1127,
+        "conservativeUsd": 0.16905,
+        "fromUsageUsd": 0.054918
+      },
+      "updatedAt": "2026-11-28T07:18:24.483404Z"
+    },
+    "s6_tokyo.asset.hoshiya_counter": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:b06b5e047597e971aceda4e4d3bbb4f1c3f1438e7b77a0a4fb6b532ed3739b3b",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/locations/hoshiya_counter.png",
+        "sha256": "sha256:bac541f426628772e74c9be9fcdaa802ed226b260043a0e1caf9520227f9342f",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/locations/hoshiya_counter.webp",
+        "sha256": "sha256:9138248ed88ebeb4c423e48ffd71051f4dd279434e89a0134085e4d64404984f",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "scene",
+        "format": "webp",
+        "setting": "-q 88 -sharp_yuv",
+        "quality": {
+          "psnr": 37.45,
+          "ssim": 0.98154,
+          "alphaMaxDiff": 0
+        },
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false,
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.112565,
+        "conservativeUsd": 0.168847,
+        "fromUsageUsd": 0.054813
+      },
+      "updatedAt": "2026-11-28T07:19:00.295100Z"
+    },
     "s6_tokyo.asset.hoshiya_shop": {
       "status": "validated",
       "attempts": 1,
@@ -3542,6 +3624,88 @@
         "fromUsageUsd": 0.042345
       },
       "updatedAt": "2026-11-27T08:56:34.712912Z"
+    },
+    "s6_tokyo.asset.kaneda_cork_board": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:6b41f6e565d6c130b4ccbd047cddc6a6657a7c654bec2831f7ff9b252b6f924b",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/locations/kaneda_cork_board.png",
+        "sha256": "sha256:0b82eb84137bb2b0daac7460c57014707266c04399edb058677dbdcc9a831c01",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/locations/kaneda_cork_board.webp",
+        "sha256": "sha256:2cb840c0010dd688e5eeb67f438159d667b53d4d6d2750f288e84a9269fb1b71",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "scene",
+        "format": "webp",
+        "setting": "-q 88 -sharp_yuv",
+        "quality": {
+          "psnr": 35.96,
+          "ssim": 0.97708,
+          "alphaMaxDiff": 0
+        },
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false,
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.112545,
+        "conservativeUsd": 0.168818,
+        "fromUsageUsd": 0.054798
+      },
+      "updatedAt": "2026-11-28T07:29:20.083111Z"
+    },
+    "s6_tokyo.asset.kaneda_desk": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:b29ef07540ddcf34557b11d908d8adfba9643be4d6f80b88e7c243614cf79f92",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/locations/kaneda_desk.png",
+        "sha256": "sha256:b2ba91dbe1e423df6ba97008d990c12c638585307ec78bd56de9064c84f4e218",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/locations/kaneda_desk.webp",
+        "sha256": "sha256:a5229272a989fd75bae2316709de55bdf3b208af0d119398b0567cba836783d0",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "scene",
+        "format": "webp",
+        "setting": "-q 88 -sharp_yuv",
+        "quality": {
+          "psnr": 36.91,
+          "ssim": 0.97544,
+          "alphaMaxDiff": 0
+        },
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false,
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.112445,
+        "conservativeUsd": 0.168667,
+        "fromUsageUsd": 0.054718
+      },
+      "updatedAt": "2026-11-28T07:29:53.089605Z"
     },
     "s6_tokyo.asset.kaneda_office": {
       "status": "validated",
@@ -3707,6 +3871,88 @@
       },
       "updatedAt": "2026-11-27T09:10:26.597141Z"
     },
+    "s6_tokyo.asset.nabeya_front": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:3a5d90a8817ce6b8ff9ddecbf07a5962d413656c9aba42a4d0d527c65968b2e8",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/locations/nabeya_front.png",
+        "sha256": "sha256:6bfdd74aa8988a21a5e07b4220dcb5c73daf5549fa6196b60ce30d18313283fe",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/locations/nabeya_front.webp",
+        "sha256": "sha256:6c24ef1562d17b27335736d1a7ff6429da76e4c0270450bd44de509d86b0f355",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "scene",
+        "format": "webp",
+        "setting": "-q 88 -sharp_yuv",
+        "quality": {
+          "psnr": 34.73,
+          "ssim": 0.9911,
+          "alphaMaxDiff": 0
+        },
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false,
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.112545,
+        "conservativeUsd": 0.168818,
+        "fromUsageUsd": 0.054813
+      },
+      "updatedAt": "2026-11-28T07:19:36.949336Z"
+    },
+    "s6_tokyo.asset.nabeya_inside": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:a760c8c40f863a06b8918b9c3156152ca44e86782ac6122633c4e73a5d80491d",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/locations/nabeya_inside.png",
+        "sha256": "sha256:575c9ee161a08851b63d1835f3cf29c348f866c4786fbea679acac32a1dc7db9",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/locations/nabeya_inside.webp",
+        "sha256": "sha256:96c1ea01bcf200f2be0ecf1a2b7fce0d183b1cf71ba81ee8a99d5de9350d0374",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "scene",
+        "format": "webp",
+        "setting": "-q 88 -sharp_yuv",
+        "quality": {
+          "psnr": 36.7,
+          "ssim": 0.9892,
+          "alphaMaxDiff": 0
+        },
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false,
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.11252,
+        "conservativeUsd": 0.16878,
+        "fromUsageUsd": 0.054763
+      },
+      "updatedAt": "2026-11-28T07:20:15.332657Z"
+    },
     "s6_tokyo.asset.noodle_showroom": {
       "status": "validated",
       "attempts": 1,
@@ -3791,6 +4037,50 @@
         "fromUsageUsd": 0.04237
       },
       "updatedAt": "2026-11-27T09:08:50.830378Z"
+    },
+    "s6_tokyo.asset.pier_ticket_booth": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:9814ae4c1070521b6feef96c00a2f8f06e649d8964f48eef5e72f4ee4f0ded46",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/locations/pier_ticket_booth.png",
+        "sha256": "sha256:b826850b6f868008e102342302cf4993aa4984e68cc58d7f76f6474b315a42a0",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/locations/pier_ticket_booth.webp",
+        "sha256": "sha256:5bd16247d06c8fb77807e2c86882c8712f8e7e9baad5e0e3d81701f4fef49a82",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "scene",
+        "format": "webp",
+        "setting": "-q 92 -sharp_yuv",
+        "quality": {
+          "psnr": 36.9,
+          "ssim": 0.98621,
+          "alphaMaxDiff": 0
+        },
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false,
+        "tried": [
+          "-q 88 -sharp_yuv: PSNR 35.85 / SSIM 0.9731 under 30.0 / 0.975"
+        ],
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.11248,
+        "conservativeUsd": 0.16872,
+        "fromUsageUsd": 0.054748
+      },
+      "updatedAt": "2026-11-28T07:27:34.937005Z"
     },
     "s6_tokyo.asset.police_box": {
       "status": "validated",
@@ -4000,6 +4290,176 @@
       },
       "updatedAt": "2026-11-27T09:09:51.801438Z"
     },
+    "s6_tokyo.asset.shibuya_green_phone": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:30534e73759e884563627a58804909c0c3c18a4aaf5abdccd27bf21cbabf7642",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/locations/shibuya_green_phone.png",
+        "sha256": "sha256:46bbeeecb542537c847f3b627284996e971e6dfc887f6ebb4d787f58b65370d8",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/locations/shibuya_green_phone.webp",
+        "sha256": "sha256:9f49e2863d32d08e6a3c619f8836b217c15eff1975d9bd799b8178ac8613d8e6",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "scene",
+        "format": "webp",
+        "setting": "-q 88 -sharp_yuv",
+        "quality": {
+          "psnr": 36.34,
+          "ssim": 0.98384,
+          "alphaMaxDiff": 0
+        },
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false,
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.112505,
+        "conservativeUsd": 0.168758,
+        "fromUsageUsd": 0.054743
+      },
+      "updatedAt": "2026-11-28T07:23:12.199917Z"
+    },
+    "s6_tokyo.asset.shibuya_taxi_stand": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:48fc7a6f22ac26e63a045757f786054824883e22381a00fac045e12f287389c5",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/locations/shibuya_taxi_stand.png",
+        "sha256": "sha256:63013f848aa6351df81a473cb8472716be5337f514b49f64ebfeb2ac1e47af60",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/locations/shibuya_taxi_stand.webp",
+        "sha256": "sha256:ea1f011eff8f0561338aa15096c7ea7b8cdabbb58c1f1e9061a9a51a815eda0b",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "scene",
+        "format": "webp",
+        "setting": "-q 88 -sharp_yuv",
+        "quality": {
+          "psnr": 36.18,
+          "ssim": 0.98637,
+          "alphaMaxDiff": 0
+        },
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false,
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.11248,
+        "conservativeUsd": 0.16872,
+        "fromUsageUsd": 0.054713
+      },
+      "updatedAt": "2026-11-28T07:23:51.119140Z"
+    },
+    "s6_tokyo.asset.showroom_prize_wall": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:3e47d4bac30aad6d5bc057a79c1a939205bdc95032b502b7803d08abe7441dfb",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/locations/showroom_prize_wall.png",
+        "sha256": "sha256:d2966bfca65d9cc8f99cf1517d8b9dc6eb6ce47dab60f147a0a73ac90283fe41",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/locations/showroom_prize_wall.webp",
+        "sha256": "sha256:1a33876e730b213e2d3d68eb3061b33b0658cc793df34bef58302ecc21269207",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "scene",
+        "format": "webp",
+        "setting": "-q 92 -sharp_yuv",
+        "quality": {
+          "psnr": 39.19,
+          "ssim": 0.98375,
+          "alphaMaxDiff": 0
+        },
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false,
+        "tried": [
+          "-q 88 -sharp_yuv: PSNR 37.75 / SSIM 0.9724 under 30.0 / 0.975"
+        ],
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.11299,
+        "conservativeUsd": 0.169485,
+        "fromUsageUsd": 0.055138
+      },
+      "updatedAt": "2026-11-28T08:26:30.729449Z"
+    },
+    "s6_tokyo.asset.showroom_tasting": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:2e223ed035927ce2c9d2418f20a8548a0532e82c82427258d8f2603181bffd50",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/locations/showroom_tasting.png",
+        "sha256": "sha256:e834248a16b1d151369425718f87e32dc2aa4ce9ee12694be8b79d44318942eb",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/locations/showroom_tasting.webp",
+        "sha256": "sha256:dc1d8c8e1aa8d3212f1f393d1e78b6a78a53d9ad51e0d6ee5dd3d8876f48da73",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "scene",
+        "format": "webp",
+        "setting": "-q 92 -sharp_yuv",
+        "quality": {
+          "psnr": 39.9,
+          "ssim": 0.98503,
+          "alphaMaxDiff": 0
+        },
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false,
+        "tried": [
+          "-q 88 -sharp_yuv: PSNR 38.29 / SSIM 0.9737 under 30.0 / 0.975"
+        ],
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.11267,
+        "conservativeUsd": 0.169005,
+        "fromUsageUsd": 0.054858
+      },
+      "updatedAt": "2026-11-28T07:25:56.784050Z"
+    },
     "s6_tokyo.asset.skytree_deck": {
       "status": "validated",
       "attempts": 1,
@@ -4040,6 +4500,88 @@
         "fromUsageUsd": 0.04259
       },
       "updatedAt": "2026-11-27T09:13:25.766224Z"
+    },
+    "s6_tokyo.asset.skytree_glass_floor": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:1a087284ed94bf77e21299a5d62c378f8a1598885671ba5f783d8f24f62a4ab0",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/locations/skytree_glass_floor.png",
+        "sha256": "sha256:6d450d9c20e55b5d7a3c23847df9b10cc66e5910b43bafd2693d927dc55739a7",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/locations/skytree_glass_floor.webp",
+        "sha256": "sha256:55fea3149a3d1cd3bf486c1939b2fe9993b9ad0404a81df00b15aee3d4af53bf",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "scene",
+        "format": "webp",
+        "setting": "-q 88 -sharp_yuv",
+        "quality": {
+          "psnr": 35.49,
+          "ssim": 0.98725,
+          "alphaMaxDiff": 0
+        },
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false,
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.11261,
+        "conservativeUsd": 0.168915,
+        "fromUsageUsd": 0.054878
+      },
+      "updatedAt": "2026-11-28T07:30:39.576503Z"
+    },
+    "s6_tokyo.asset.skytree_window": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:8efaaac18ab9fe0bb8a663f8f6aaccb7a4eeec8b365f1f4c75dd526e900f92fe",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/locations/skytree_window.png",
+        "sha256": "sha256:1a90ec97e0dcd830e63fb8056ceb97a50fb344c5044a1ef288ac5367389edaa6",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/locations/skytree_window.webp",
+        "sha256": "sha256:0fe4a003e6a4c00994a5eb5b0a4875b658841d746022ad795d38ef3596a0cbdd",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "scene",
+        "format": "webp",
+        "setting": "-q 88 -sharp_yuv",
+        "quality": {
+          "psnr": 36.45,
+          "ssim": 0.98198,
+          "alphaMaxDiff": 0
+        },
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false,
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.112485,
+        "conservativeUsd": 0.168728,
+        "fromUsageUsd": 0.054763
+      },
+      "updatedAt": "2026-11-28T07:31:10.464911Z"
     },
     "s6_tokyo.asset.station_dome": {
       "status": "validated",
@@ -4122,6 +4664,47 @@
         "fromUsageUsd": 0.042235
       },
       "updatedAt": "2026-11-27T09:10:58.877301Z"
+    },
+    "s6_tokyo.asset.sumida_riverwalk": {
+      "status": "validated",
+      "attempts": 1,
+      "requestKey": "sha256:792a6a4532b87c4887db86487d22204690bd0de9ce5b1e3a3c7a9ee0e57c4bf6",
+      "raw": {
+        "path": "content_pipeline/asset_work/s6_tokyo/raw/locations/sumida_riverwalk.png",
+        "sha256": "sha256:aec46ffdcdeffe81a0e65302c26898ec37f3a34e7b8cf82cbe6813242d759f96",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "game": {
+        "path": "content_pipeline/asset_work/s6_tokyo/game/locations/sumida_riverwalk.webp",
+        "sha256": "sha256:8f807a20b7fd6e6e96562d52efb7ed0cd513b11fdec44abb75579cc62f51ee99",
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false
+      },
+      "transformed": false,
+      "optimized": {
+        "kind": "scene",
+        "format": "webp",
+        "setting": "-q 88 -sharp_yuv",
+        "quality": {
+          "psnr": 34.7,
+          "ssim": 0.98799,
+          "alphaMaxDiff": 0
+        },
+        "width": 1536,
+        "height": 1024,
+        "hasAlpha": false,
+        "encoder": "cwebp 1.6.0",
+        "policyVersion": 2
+      },
+      "cost": {
+        "estimatedUsd": 0.112515,
+        "conservativeUsd": 0.168772,
+        "fromUsageUsd": 0.054803
+      },
+      "updatedAt": "2026-11-28T07:27:00.771015Z"
     },
     "s6_tokyo.asset.tsukiji_stalls": {
       "status": "validated",
@@ -5028,6 +5611,101 @@
       ],
       "apiCalls": 1,
       "spentUsd": 0.055268,
+      "spentNote": "usage at list prices; a call with no usage, or a failed one, at its conservative estimate. The bill is OpenAI's."
+    },
+    {
+      "startedAt": "2026-11-28T07:17:51.730830Z",
+      "endedAt": "2026-11-28T07:20:15.340873Z",
+      "maxBudgetUsd": 6.821800000000001,
+      "maxCalls": 4,
+      "only": [
+        "s6_tokyo.asset.hoshiya_back_table",
+        "s6_tokyo.asset.hoshiya_counter",
+        "s6_tokyo.asset.kaneda_cork_board",
+        "s6_tokyo.asset.kaneda_desk",
+        "s6_tokyo.asset.nabeya_front",
+        "s6_tokyo.asset.nabeya_inside",
+        "s6_tokyo.asset.pier_ticket_booth",
+        "s6_tokyo.asset.shibuya_green_phone",
+        "s6_tokyo.asset.shibuya_taxi_stand",
+        "s6_tokyo.asset.showroom_prize_wall",
+        "s6_tokyo.asset.showroom_tasting",
+        "s6_tokyo.asset.skytree_glass_floor",
+        "s6_tokyo.asset.skytree_window",
+        "s6_tokyo.asset.sumida_riverwalk"
+      ],
+      "apiCalls": 4,
+      "spentUsd": 0.219307,
+      "spentNote": "usage at list prices; a call with no usage, or a failed one, at its conservative estimate. The bill is OpenAI's.",
+      "stopped": "the run's 4 call(s) are made (--max-calls)"
+    },
+    {
+      "startedAt": "2026-11-28T07:21:26.351987Z",
+      "endedAt": "2026-11-28T07:23:51.131358Z",
+      "maxBudgetUsd": 6.602493000000002,
+      "maxCalls": 4,
+      "only": [
+        "s6_tokyo.asset.kaneda_cork_board",
+        "s6_tokyo.asset.kaneda_desk",
+        "s6_tokyo.asset.pier_ticket_booth",
+        "s6_tokyo.asset.shibuya_green_phone",
+        "s6_tokyo.asset.shibuya_taxi_stand",
+        "s6_tokyo.asset.showroom_prize_wall",
+        "s6_tokyo.asset.showroom_tasting",
+        "s6_tokyo.asset.skytree_glass_floor",
+        "s6_tokyo.asset.skytree_window",
+        "s6_tokyo.asset.sumida_riverwalk"
+      ],
+      "apiCalls": 4,
+      "spentUsd": 0.218967,
+      "spentNote": "usage at list prices; a call with no usage, or a failed one, at its conservative estimate. The bill is OpenAI's.",
+      "stopped": "the run's 4 call(s) are made (--max-calls)"
+    },
+    {
+      "startedAt": "2026-11-28T07:25:22.461482Z",
+      "endedAt": "2026-11-28T07:27:34.941328Z",
+      "maxBudgetUsd": 6.383526000000002,
+      "maxCalls": 4,
+      "only": [
+        "s6_tokyo.asset.kaneda_cork_board",
+        "s6_tokyo.asset.kaneda_desk",
+        "s6_tokyo.asset.pier_ticket_booth",
+        "s6_tokyo.asset.showroom_prize_wall",
+        "s6_tokyo.asset.showroom_tasting",
+        "s6_tokyo.asset.skytree_glass_floor",
+        "s6_tokyo.asset.skytree_window",
+        "s6_tokyo.asset.sumida_riverwalk"
+      ],
+      "apiCalls": 4,
+      "spentUsd": 0.219262,
+      "spentNote": "usage at list prices; a call with no usage, or a failed one, at its conservative estimate. The bill is OpenAI's.",
+      "stopped": "the run's 4 call(s) are made (--max-calls)"
+    },
+    {
+      "startedAt": "2026-11-28T07:28:45.088763Z",
+      "endedAt": "2026-11-28T07:31:10.469355Z",
+      "maxBudgetUsd": 6.164264000000002,
+      "maxCalls": 4,
+      "only": [
+        "s6_tokyo.asset.kaneda_cork_board",
+        "s6_tokyo.asset.kaneda_desk",
+        "s6_tokyo.asset.skytree_glass_floor",
+        "s6_tokyo.asset.skytree_window"
+      ],
+      "apiCalls": 4,
+      "spentUsd": 0.219157,
+      "spentNote": "usage at list prices; a call with no usage, or a failed one, at its conservative estimate. The bill is OpenAI's."
+    },
+    {
+      "startedAt": "2026-11-28T08:25:51.422586Z",
+      "endedAt": "2026-11-28T08:26:30.743344Z",
+      "maxBudgetUsd": 5.945107000000002,
+      "maxCalls": 4,
+      "only": [
+        "s6_tokyo.asset.showroom_prize_wall"
+      ],
+      "apiCalls": 1,
+      "spentUsd": 0.055138,
       "spentNote": "usage at list prices; a call with no usage, or a failed one, at its conservative estimate. The bill is OpenAI's."
     }
   ]
