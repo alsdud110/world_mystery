@@ -6,6 +6,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 import 'app.dart';
 import 'core/assets/season_pack_downloads.dart';
 import 'core/assets/season_pack_local.dart';
+import 'core/utils/app_update.dart';
 import 'data/repositories/episode_repository.dart';
 import 'data/repositories/profile_store.dart';
 import 'features/game/game_providers.dart';
@@ -44,6 +45,11 @@ Future<void> main() async {
   final local = await LocalSeasonPacks.forThisRun();
   final packs = local == null ? await SeasonPackSetup.fromEnvironment(prefs) : null;
   final packsInApp = local != null || await seasonPacksInApp(rootBundle);
+  // Whether a newer build is in the stores: read from the same bucket.
+  final bucket = Uri.tryParse(const String.fromEnvironment('SEASON_PACK_URL', defaultValue: SeasonPackSetup.defaultUrl));
+  final updates = kIsWeb || bucket == null || bucket.scheme != 'https'
+      ? null
+      : AppUpdateCheck(prefs: prefs, fetch: AppUpdateCheck.httpFetch(bucket));
 
   runApp(
     DeviceDetectiveGate(
@@ -56,6 +62,7 @@ Future<void> main() async {
         seasonPackSetupProvider.overrideWithValue(packs),
         seasonPacksInAppProvider.overrideWithValue(packsInApp),
         localSeasonPacksProvider.overrideWithValue(local),
+        appUpdateCheckProvider.overrideWithValue(updates),
       ],
       child: const WorldMysteryApp(),
     ),

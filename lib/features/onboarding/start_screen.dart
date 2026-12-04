@@ -11,6 +11,7 @@ import '../../core/router/app_router.dart';
 import '../../core/theme/app_colors.dart';
 import '../../core/theme/app_text.dart';
 import '../../core/theme/app_tokens.dart';
+import '../../core/utils/app_update.dart';
 import '../../core/utils/audio_service.dart';
 import '../../widgets/text_motion.dart';
 import '../../widgets/game_button.dart';
@@ -107,6 +108,7 @@ class _StartScreenState extends ConsumerState<StartScreen>
 
   /// The title's words and the ambience, once the room is shown.
   void _enter() {
+    _askUpdate();
     if (_introduced) {
       _intro.value = 1;
     } else {
@@ -117,6 +119,52 @@ class _StartScreenState extends ConsumerState<StartScreen>
       const Duration(milliseconds: 2400),
       () => _setAmbient(true),
     );
+  }
+
+  bool _updateAsked = false;
+
+  /// Once a launch, when a newer build is in the stores: UPDATE or Later,
+  /// or UPDATE only when this build is too old to play on.
+  Future<void> _askUpdate() async {
+    final updates = ref.read(appUpdateCheckProvider);
+    if (_updateAsked || updates == null) return;
+    _updateAsked = true;
+    final need = await updates.check();
+    if (need == AppUpdateNeed.none || !mounted) return;
+    final required = need == AppUpdateNeed.required;
+    final update = await showGamePopup<bool>(
+      context: context,
+      barrierDismissible: !required,
+      builder: (context) => PopScope(
+        canPop: !required,
+        child: GameDialog(
+          title: 'A New Version',
+          content: Text(
+            required
+                ? 'Please update World Mystery to keep playing.\n계속하려면 업데이트해 주세요.'
+                : 'A new version of World Mystery is ready.\n새 버전이 나왔어요.',
+            textAlign: TextAlign.center,
+            style: AppText.bodyText(size: 16),
+          ),
+          actions: [
+            GameButton(
+              label: 'UPDATE',
+              // Required: the popup stays until the new build is installed.
+              onPressed: required ? AppUpdateCheck.openStore : () => Navigator.of(context).pop(true),
+            ),
+            if (!required) ...[
+              const SizedBox(height: AppSpace.xs),
+              InkTextButton(label: 'Later', color: AppColors.inkBrown, onPressed: () => Navigator.of(context).pop(false)),
+            ],
+          ],
+        ),
+      ),
+    );
+    if (update == true) {
+      await AppUpdateCheck.openStore();
+    } else if (!required) {
+      await updates.later();
+    }
   }
 
   bool _glassReleased = false;

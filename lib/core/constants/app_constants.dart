@@ -82,6 +82,10 @@ abstract final class AppConstants {
   /// is the device's, not one detective's, and NEW ADVENTURE keeps it.
   static const reviewClosedCasesKey = 'lm.review.closedCases.v1';
 
+  /// When "Later" was last tapped on the update popup ([AppUpdateCheck]):
+  /// the device's, like the review.
+  static const updateLaterKey = 'lm.update.later.v1';
+
   /// Whether the detective has been through How to Play (the first-play
   /// guide). Outside [profilePrefix] on purpose: NEW ADVENTURE clears the
   /// detective's saves, not that the player has learnt how to play.
