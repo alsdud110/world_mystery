@@ -6,9 +6,9 @@
   "actId": "act3",
   "title": "The Library Under the Owl",
   "synopsis": [
-    "The work has stopped. A ladder goes down under the owl square.",
-    "Livia has one last Owl game: seven gold letter tiles to find.",
-    "What has Rome kept under its streets for so long?"
+    "The work has stopped. A ladder goes down. It goes under the owl square.",
+    "Livia has one last Owl game. Find her seven gold letter tiles!",
+    "What is under Rome's streets? Rome kept it for so long."
   ],
   "goal": "Go down into the old room, find Livia's seven gold tiles, and spell what the map gave back to Rome.",
   "characters": [
@@ -59,7 +59,7 @@
         "assetNeeds": [],
         "status": "ready",
         "notes": [
-          "Letter: the inspector's safety card (First, Next, Then, Last). Livia's game: the first two gold tiles, H and I, are by the ladder."
+          "Letter: the inspector's safety card (First, Next, Then, Last). Livia's game: the first two gold tiles, Y and T, are on the ladder."
         ]
       },
       "clueInputs": [
@@ -92,7 +92,7 @@
         "title": "Safety First",
         "location": "PIAZZA DELLA CIVETTA",
         "story": [
-          "The machines are quiet. In the middle of the square is a hole with a ladder.",
+          "The machines are quiet. A hole is in the middle. A ladder goes down into it.",
           "The inspector hands you a card. \"Nobody goes down without reading this.\""
         ],
         "letterIntro": "The safety card says:",
@@ -100,12 +100,12 @@
         "question": "Put the safety steps in order.",
         "hints": [
           "Find First and Last.",
-          "Next comes before Then on this card."
+          "Helmet is First. Lamp is Last. Next is the rope."
         ],
         "successMessage": "You are ready to go down!",
         "transition": [
           "Helmet, rope, ladder, lamp.",
-          "On the top step of the ladder, two gold tiles shine: Y and T.",
+          "Look at the top step. Two gold tiles shine there. They are Y and T.",
           "You go down, slowly. Then you turn on your lamp."
         ],
         "orderFeedback": "Read First, Next, Then and Last again.",
@@ -114,7 +114,7 @@
         "clue": {
           "title": "Gold Tiles by the Ladder",
           "value": "GOLD TILES: Y · T",
-          "note": "Two of Livia's gold tiles were on the ladder: Y and T.",
+          "note": "Two tiles were on the ladder. They were Y and T.",
           "symbol": "gem"
         },
         "evidence": {
@@ -135,11 +135,11 @@
               },
               {
                 "by": "speaker",
-                "text": "I hid seven gold letter tiles today."
+                "text": "Today, I hid seven gold tiles."
               },
               {
                 "by": "speaker",
-                "text": "Find them all, and spell my last word."
+                "text": "Find them all. Then spell my last word."
               }
             ],
             "finishLabel": "READ THE SAFETY CARD"
@@ -148,7 +148,7 @@
         "discovery": {
           "type": "clueFound",
           "title": "TWO GOLD TILES: Y AND T",
-          "detail": "Five more tiles are hidden down below. Go down slowly!"
+          "detail": "Five more tiles are down below. They are hidden. Go down slowly!"
         }
       }
     },
@@ -176,14 +176,14 @@
             {
               "id": "water",
               "label": "Pools of water",
-              "feedback": "Pools are for baths, and they are in the floor, not in the walls."
+              "feedback": "Pools are for baths. They are in the floor, not the walls."
             }
           ]
         },
         "assetNeeds": [],
         "status": "ready",
         "notes": [
-          "Recall: the real piece (Case 11), to match the room. Letter: Aldo's card on Roman libraries. Two more gold tiles: S and T."
+          "Recall: the real piece (Case 11), to match the room. Letter: Aldo's card on Roman libraries. Two more gold tiles: H and O."
         ]
       },
       "clueInputs": [
@@ -221,20 +221,20 @@
         "title": "Holes in the Walls",
         "location": "THE ROMAN LIBRARY",
         "story": [
-          "Your lamp shines on old walls full of small square holes.",
+          "Your lamp shines on the old walls. They are full of small square holes.",
           "Aldo climbs down after you."
         ],
         "letterIntro": "Aldo's card says:",
-        "letter": "IN A ROMAN LIBRARY\nBooks were not like our books.\nThey were scrolls: long pages, rolled up.\nScrolls were kept in square holes in the walls.\nRoman baths had pools of water, not holes in the walls.",
+        "letter": "IN A ROMAN LIBRARY\nBooks were not like our books.\nThey were scrolls: long pages, rolled up.\nScrolls were kept in square holes in the walls.\nRoman baths had pools of water.\nBaths had no holes in the walls.",
         "question": "What did the Romans keep in these square holes?",
         "hints": [
           "This room is a library. What did Roman books look like?",
-          "Find the line about square holes on Aldo's card."
+          "Read Aldo's card. Scrolls were kept in square holes."
         ],
         "successMessage": "You understand the old library!",
         "transition": [
           "Each square hole once held scrolls.",
-          "In one hole, you find two gold tiles: H and O.",
+          "In one hole are two gold tiles. They are H and O.",
           "Livia points to the floor. \"Look at the middle of the room.\""
         ],
         "mapX": 0.5,
@@ -242,7 +242,7 @@
         "clue": {
           "title": "The Scroll Holes",
           "value": "GOLD TILES: H · O",
-          "note": "Two gold tiles were in a scroll hole: H and O.",
+          "note": "A scroll hole had two gold tiles. They were H and O.",
           "symbol": "letter"
         },
         "evidence": {
@@ -253,8 +253,8 @@
         },
         "recall": {
           "title": "Is this the room?",
-          "prompt": "Which thing in your Notebook shows this room on the old map?",
-          "miss": "Find the real map piece from Valli's box room."
+          "prompt": "Look in your Notebook. What shows this room on the old map?",
+          "miss": "Find the real map piece. It was in Valli's box room."
         },
         "talk": {
           "speaker": "aldo_rinaldi",
@@ -300,7 +300,7 @@
         "assetNeeds": [],
         "status": "ready",
         "notes": [
-          "Letter: the owl mosaic's Latin word SAPIENTIA and Aldo's word box (wisdom, wealth, weather). Three more gold tiles: O, R, Y."
+          "Letter: the owl mosaic's Latin word SAPIENTIA and Aldo's word box (wisdom, wealth, weather). Three more gold tiles: S, I, R."
         ]
       },
       "clueInputs": [
@@ -333,7 +333,7 @@
         "title": "The Owl in the Floor",
         "location": "THE ROMAN LIBRARY",
         "story": [
-          "In the middle of the floor is an owl made of tiny stone tiles.",
+          "Look at the middle of the floor. There is an owl. It is made of tiny stone tiles.",
           "Around it are Latin letters: SAPIENTIA."
         ],
         "letterIntro": "Aldo's word box says:",
@@ -342,12 +342,12 @@
         "prompt": "SAPIENTIA means ______.",
         "hints": [
           "Read what SAPIENTIA means on Aldo's card.",
-          "Find the word in the word box with the same meaning."
+          "Look at the word box. It is the first word."
         ],
         "successMessage": "You read the owl's word!",
         "transition": [
           "SAPIENTIA means wisdom.",
-          "Under the owl's eye, three gold tiles are waiting: S, I and R.",
+          "Three gold tiles are under the owl's eye. They are S, I and R.",
           "\"That makes seven,\" says Giulia. \"Let's go back to the museum.\""
         ],
         "feedback": {
@@ -360,7 +360,7 @@
         "clue": {
           "title": "The Owl's Word",
           "value": "GOLD TILES: S · I · R",
-          "note": "Three gold tiles were under the owl's eye: S, I and R.",
+          "note": "Three gold tiles were under the owl's eye. They were S, I and R.",
           "symbol": "feather"
         },
         "evidence": {
@@ -393,7 +393,7 @@
         "discovery": {
           "type": "deduction",
           "title": "SAPIENTIA MEANS WISDOM",
-          "detail": "The Romans called the owl the bird of wisdom. Now you have all seven tiles."
+          "detail": "To the Romans, the owl meant wisdom. Now you have all seven tiles."
         }
       }
     }
@@ -451,17 +451,17 @@
       {
         "ref": "s3_ep12_c1",
         "use": "answerDerivation",
-        "note": "Gold tiles H and I."
+        "note": "Gold tiles Y and T."
       },
       {
         "ref": "s3_ep12_c2",
         "use": "answerDerivation",
-        "note": "Gold tiles S and T."
+        "note": "Gold tiles H and O."
       },
       {
         "ref": "s3_ep12_c3",
         "use": "answerDerivation",
-        "note": "Gold tiles O, R and Y."
+        "note": "Gold tiles S, I and R."
       },
       {
         "ref": "s3_ep11_e1",
@@ -489,21 +489,21 @@
       "story": [
         "The map hall is full of people.",
         "The real piece is back in its glass case.",
-        "A new label says: \"Found again, with help from Livia Conti.\"",
-        "Enzo, Pia, Carla and Aldo are all here. Livia gives you one last owl card, and a little lock with seven empty slots."
+        "There is a new label. \"Found again, with help from Livia Conti.\"",
+        "Enzo, Pia, Carla and Aldo are all here. Livia gives you one last owl card. She also gives you a little lock. It has seven empty slots."
       ],
       "letterIntro": "The Owl's last card says:",
-      "letter": "Dear Detective,\nYou found my seven gold tiles: Y, T, H, O, S, I, R.\nPut them in order to spell what the old map gave back to Rome.\nIt is not money.\nIt is the story of the past.\n— The Owl (Livia)",
+      "letter": "Dear Detective,\nYou found my seven gold tiles.\nY, T, H, O, S, I, R.\nPut them in order.\nSpell what the old map gave back to Rome.\nIt is not money.\nIt is the story of the past.\n— The Owl (Livia)",
       "question": "Spell the word with your seven gold tiles.",
       "hints": [
         "The word means the story of the past.",
-        "It starts with the first tile you found in the scroll hole."
+        "It starts with H. It ends with Y."
       ],
       "successMessage": "The last lock opens. Everyone claps!",
       "transition": [
-        "The city will make Piazza della Civetta a small museum.",
-        "The old library below it will be open to everyone.",
-        "Bruno Valli must answer to the city for what he did.",
+        "The city has a plan. Piazza della Civetta will be a small museum.",
+        "The old library is below it. Everyone can visit.",
+        "Bruno Valli did wrong. He must answer to the city.",
         "Giulia smiles at you. \"You found one more story, piece by piece.\""
       ],
       "orderFeedback": "All seven tiles are right. Which word means the story of the past?",
@@ -531,7 +531,7 @@
         },
         {
           "by": "speaker",
-          "text": "And now it is back where it belongs.",
+          "text": "And now it is back home.",
           "speaker": "sofia_ferri",
           "portrait": "assets/seasons/season_03_rome/characters/sofia_base.webp"
         },
@@ -556,7 +556,7 @@
       ]
     }
   },
-  "hook": "The broken map of Rome is whole again. Where will your next case take you?",
+  "hook": "Rome's broken map is whole again. Where will you go next?",
   "learningGoal": {
     "title": "The story of the past: scrolls, wisdom, history",
     "titleKo": "과거의 이야기: scrolls, wisdom, history"
@@ -569,10 +569,10 @@
     ],
     "intro": [
       "The concrete never came.",
-      "This morning, the city opened a small hole in the middle of Piazza della Civetta.",
-      "Everyone wants to see what is under the owl square."
+      "This morning, the city made a hole. It is small. It is in the middle of Piazza della Civetta.",
+      "Everyone wants to see. What is under the owl square?"
     ],
-    "caseSummary": "Under Piazza della Civetta, you found the old Roman library from the map. Its walls have square holes for scrolls. Its owl mosaic says SAPIENTIA: wisdom. Livia's seven gold tiles spelled HISTORY. The real piece is back in its glass case. The library will become a museum.",
+    "caseSummary": "You went under Piazza della Civetta. You found the old Roman library. It was on the map. Its walls have square holes for scrolls. Its owl mosaic says SAPIENTIA. That means wisdom. Livia's seven gold tiles spelled HISTORY. The real piece is back in its glass case. The library will become a museum.",
     "place": "PIAZZA DELLA CIVETTA",
     "keyWords": [
       "safely",

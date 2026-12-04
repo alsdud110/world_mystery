@@ -6,9 +6,9 @@
   "actId": "act2",
   "title": "A Code on the Spanish Steps",
   "synopsis": [
-    "A new owl card sends you to the Spanish Steps.",
-    "The Owl leaves a secret code in chalk.",
-    "And the show's smiling sponsor has a story to tell."
+    "A new owl card comes. Go to the Spanish Steps!",
+    "The Owl left a code. It is in chalk.",
+    "The show's sponsor smiles a lot. He has a story to tell."
   ],
   "goal": "Read the Owl's code, check the sponsor's story, and open the Owl's box.",
   "characters": [
@@ -76,21 +76,21 @@
         "title": "Up the Steps",
         "location": "THE SPANISH STEPS",
         "story": [
-          "This morning, an owl card was under Giulia's door.",
-          "It sent you to the Spanish Steps, 135 wide stone steps.",
-          "People sit on them and eat gelato in the sun."
+          "An owl card came this morning. It was under Giulia's door.",
+          "Here are the Spanish Steps. They have 135 wide stone steps.",
+          "People sit in the sun. They eat gelato."
         ],
         "letterIntro": "The owl card says:",
-        "letter": "The church is at the very top of the steps.\nThe boat fountain is at the very bottom.\nThe flower pots are in the middle.\nMy sign is just above the flowers.\n— The Owl",
-        "question": "Put the places in order, from the bottom of the steps to the top.",
+        "letter": "The church is at the very top.\nThe boat fountain is at the very bottom.\nThe flower pots are in the middle.\nMy sign is just above the flowers.\n— The Owl",
+        "question": "Put the places in order. Start at the bottom. End at the top.",
         "hints": [
           "Start at the very bottom.",
-          "Just above the flowers means right after them, going up."
+          "Just above means right after, going up."
         ],
-        "successMessage": "You climbed the steps the right way!",
+        "successMessage": "You climbed the right way!",
         "transition": [
           "Boat, flowers, the Owl's sign, church.",
-          "Just above the flower pots, you find a little owl drawn in chalk.",
+          "Look just above the flower pots. A little chalk owl is there!",
           "Under it are seven strange letters."
         ],
         "orderFeedback": "Start at the bottom. Read middle and just above again.",
@@ -99,7 +99,7 @@
         "clue": {
           "title": "Up the Steps",
           "value": "BOAT · FLOWERS · OWL SIGN · CHURCH",
-          "note": "The Owl's sign is just above the flower pots on the Spanish Steps.",
+          "note": "The Owl's sign is just above the flower pots.",
           "symbol": "footprint"
         },
         "evidence": {
@@ -111,7 +111,7 @@
         "discovery": {
           "type": "newLead",
           "title": "THE CHALK OWL",
-          "detail": "Just above the flower pots, the Owl drew a sign. Under it: seven strange letters."
+          "detail": "The Owl drew a sign. It is just above the flower pots. Under it are seven strange letters."
         }
       }
     },
@@ -130,7 +130,7 @@
         "assetNeeds": [],
         "status": "ready",
         "notes": [
-          "Letter: the Owl's chalk code UVFTEBZ, each letter moved forward by one. Back by one: TUESDAY."
+          "Letter: the Owl's chalk code UVFTEBZ, each letter moved forward by one, with a CODE = REAL strip (B=A … A=Z). Back by one: TUESDAY."
         ]
       },
       "clueInputs": [
@@ -159,25 +159,25 @@
         "location": "THE SPANISH STEPS",
         "story": [
           "The chalk owl has big round eyes.",
-          "Under it, the Owl wrote a code, and how to read it."
+          "Under it, the Owl wrote a code. It also wrote how to read it."
         ],
         "letterIntro": "The chalk says:",
-        "letter": "UVFTEBZ\n\nHow to read it: B means A. C means B. D means C.\nMove each letter back by one.\nWatch the man who borrowed the piece on this day.\n— The Owl",
+        "letter": "UVFTEBZ\n\nHOW TO READ IT:\nCODE = REAL\nB=A  C=B  D=C  E=D  F=E\nG=F  H=G  I=H  J=I  K=J\nL=K  M=L  N=M  O=N  P=O\nQ=P  R=Q  S=R  T=S  U=T\nV=U  W=V  X=W  Y=X  Z=Y\nA=Z\nMove each letter back by one.\nWatch the man who borrowed the piece.\nHe took it on this day.\n— The Owl",
         "question": "What does the Owl's code say?",
         "prompt": "The code says _______.",
         "hints": [
-          "U moves back to T. V moves back to U.",
-          "The word is a day of the week."
+          "Find each code letter on the strip. The real letter is after the = sign.",
+          "U is T. V is U. F is E. It is a day: T U E _ _ _ Y."
         ],
         "successMessage": "You broke the Owl's code!",
         "transition": [
           "UVFTEBZ means TUESDAY.",
           "\"Someone borrowed the piece on Tuesday?\" says Giulia.",
-          "Then a big, smiling man in a fine suit walks down the steps to you."
+          "A big man comes down the steps. He wears a fine suit. He smiles a lot."
         ],
         "feedback": {
           "UVFTEBZ": "That is the code itself. Move each letter back by one.",
-          "THURSDAY": "Check the letters one by one. U moves back to T. V moves back to U."
+          "THURSDAY": "Check each letter on the strip. U is T. V is U. F is E."
         },
         "orderFeedback": "Those letters are right. Check their order in the code.",
         "mapX": 0.62,
@@ -185,7 +185,7 @@
         "clue": {
           "title": "The Owl's Code",
           "value": "UVFTEBZ = A DAY",
-          "note": "The Owl says: watch the man who borrowed the piece on Tuesday.",
+          "note": "The Owl says: watch the man. He borrowed the piece on Tuesday.",
           "symbol": "letter"
         },
         "evidence": {
@@ -215,7 +215,7 @@
           "options": [
             {
               "id": "yes_wanted",
-              "label": "Yes. Aldo wanted the piece, so he took it.",
+              "label": "Yes. Aldo wanted the piece. He took it.",
               "feedback": "Wanting a thing is not taking it. Where was Aldo at midnight?"
             },
             {
@@ -265,27 +265,27 @@
         "title": "The Smiling Sponsor",
         "location": "THE SPANISH STEPS",
         "story": [
-          "The man stops in front of you, all smiles.",
+          "The man stops and smiles at you.",
           "He shakes your hand hard."
         ],
         "letterIntro": "Signor Valli says:",
-        "letter": "\"On Friday at midnight, I walked past the museum.\nI saw Professor Aldo at the back door.\nHe carried a heavy box out of the museum!\nHe wanted that piece so much. It was him, I am sure.\"",
+        "letter": "\"It was Friday at midnight. I walked past the museum.\nI saw Professor Aldo. He was at the back door.\nHe carried a heavy box out of the museum!\nHe wanted that piece so much. It was him. I am sure.\"",
         "question": "Is Signor Valli telling the truth?",
         "hints": [
           "Check your Notebook. Where was Aldo at midnight on Friday?",
-          "Could Aldo be in two places at the same time?"
+          "Look at the Hall B door log. Midnight is 12:00 AM. At 12:00 AM, Aldo was in Hall B. Can he be at the museum too?"
         ],
-        "successMessage": "You caught a story that is not true!",
+        "successMessage": "That story is not true. You caught it!",
         "transition": [
-          "Why would the sponsor tell a story that is not true?",
-          "On his card, there is a little gold crane."
+          "Why did the sponsor lie?",
+          "His card has a little gold crane."
         ],
         "mapX": 0.62,
         "mapY": 0.18,
         "clue": {
           "title": "A Story That Is Not True",
           "value": "VALLI BLAMED ALDO",
-          "note": "Bruno Valli said Aldo carried a box out at midnight. Aldo was in Hall B. Why did he say it?",
+          "note": "Bruno Valli said: Aldo carried out a box at midnight. But Aldo was in Hall B. Why did he say it?",
           "symbol": "mask"
         },
         "evidence": {
@@ -296,8 +296,8 @@
         },
         "recall": {
           "title": "Check his story",
-          "prompt": "Which thing in your Notebook shows where Aldo was at midnight?",
-          "miss": "Look for the log of Friday night at the university."
+          "prompt": "Where was Aldo at midnight? Find it in your Notebook.",
+          "miss": "Look for the Hall B door log. It is from Friday night."
         },
         "talk": {
           "speaker": "bruno_valli",
@@ -332,7 +332,7 @@
               },
               {
                 "by": "narrator",
-                "text": "He gives you his card and walks away fast."
+                "text": "He gives you his card. Then he walks away fast."
               }
             ]
           }
@@ -340,7 +340,7 @@
         "discovery": {
           "type": "deduction",
           "title": "A STORY THAT IS NOT TRUE",
-          "detail": "Aldo was in Hall B at midnight. So why did Signor Valli blame him?"
+          "detail": "Aldo was in Hall B at midnight. Why did Signor Valli blame him?"
         }
       }
     }
@@ -398,26 +398,26 @@
       "title": "The Box by the Church",
       "location": "THE TOP OF THE STEPS",
       "story": [
-        "At the very top, by the church, there is a small box with three dials.",
-        "It has an owl stamp on the lid.",
-        "Far down the side steps, a young woman with an owl ring is watching you."
+        "At the very top is the church. By it is a small box. It has three dials.",
+        "The lid has an owl stamp.",
+        "A young woman watches you. She is far down the side steps. She has an owl ring."
       ],
       "letterIntro": "The lid says:",
-      "letter": "Three numbers from today:\nFirst: How many places did you put in order on the steps?\nSecond: Which day is in my code? Monday is day 1.\nThird: How many letters are in my code word?\n— The Owl",
+      "letter": "Three numbers from today:\nFirst: How many places did you put in order?\nSecond: Which day is in my code? Monday is day 1.\nThird: How many letters are in my code word?\n— The Owl",
       "question": "Turn the dials to the Owl's three numbers. Then open the box.",
       "hints": [
-        "Count the places from the boat fountain to the church.",
-        "Count the days from Monday. Then count the letters of the day."
+        "Count the places on the steps. Start at the boat fountain.",
+        "Boat, flowers, sign, church: 4 places. Monday 1, Tuesday 2. Now count the letters of TUESDAY."
       ],
       "successMessage": "The Owl's box opens!",
       "transition": [
-        "The young woman with the owl ring is gone.",
+        "The woman with the owl ring is gone.",
         "Under the page is one more owl card.",
         "At last, the Owl wants to meet you."
       ],
       "feedback": {
         "327": "Count the places on the steps again. The Owl's sign is one of them.",
-        "426": "Count the letters of the code word again.",
+        "426": "Count the letters again.",
         "437": "Tuesday is day 2. Count from Monday."
       },
       "orderFeedback": "All three numbers fit. Places first, then the day, then the letters.",
@@ -438,7 +438,7 @@
         },
         {
           "by": "narrator",
-          "text": "Inside is a copied page from the lab's loan book."
+          "text": "Inside is a copy of a page. It is from the lab's loan book."
         },
         {
           "by": "narrator",
@@ -458,7 +458,7 @@
       ]
     }
   },
-  "hook": "B.V. took the piece out on Tuesday, and the Owl knew. Who is the Owl?",
+  "hook": "B.V. took the piece out on Tuesday. The Owl knew. Who is the Owl?",
   "learningGoal": {
     "title": "Up and down, codes and days: just above, back by one",
     "titleKo": "위치와 암호: just above, back by one"
@@ -470,11 +470,11 @@
       "Check the sponsor's story."
     ],
     "intro": [
-      "This morning, an owl card was under Giulia's door.",
-      "\"The Spanish Steps hold my next sign,\" it said.",
+      "An owl card came this morning. It was under Giulia's door.",
+      "\"Go to the Spanish Steps,\" it said. \"My next sign is there.\"",
       "\"The Owl is watching us,\" says Giulia. \"But who is it?\""
     ],
-    "caseSummary": "The Owl's chalk code said TUESDAY. Bruno Valli, the show's sponsor, said he saw Aldo with a box at midnight. But Aldo was in Hall B. The Owl's box held a page of the loan book. On Tuesday, B.V. took the piece out of the lab for three hours.",
+    "caseSummary": "The Owl's code said TUESDAY. Bruno Valli pays for the show. Valli told a story. In it, Aldo had a box at midnight. But Aldo was in Hall B. The Owl's box held a page. It was from the loan book. On Tuesday, B.V. took the piece out of the lab. He had it for three hours.",
     "place": "THE SPANISH STEPS",
     "keyWords": [
       "above",

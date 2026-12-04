@@ -53,6 +53,9 @@ const screens = [
 /// itself (`playedEpisodesProvider`, `SeasonCatalog`'s tables at the
 /// mission's level). Every line expected is the level's; the same lines of
 /// the other levels, where theirs differ, are never on screen.
+/// The app in a `shot` boundary, for [playShot] (`LM_SHOTS`).
+Widget _shot(Widget app) => RepaintBoundary(key: const ValueKey('shot'), child: app);
+
 void seasonPlaythroughTests(String seasonId, {Difficulty level = Difficulty.standard}) {
   final content = SeasonCatalog.byId(seasonId)!;
   final base = [for (final json in content.episodes.values) Episode.fromJson({...json, 'seasonId': seasonId})];
@@ -114,7 +117,7 @@ void seasonPlaythroughTests(String seasonId, {Difficulty level = Difficulty.stan
       ctrl.createDetective('Kim', DetectiveAvatar.girl, difficulty: level);
       expect(ctrl.openSeason(seasonId), isTrue);
       playsAt(c);
-      await t.pumpWidget(UncontrolledProviderScope(container: c, child: const WorldMysteryApp()));
+      await t.pumpWidget(_shot(UncontrolledProviderScope(container: c, child: const WorldMysteryApp())));
       await wait(t);
       return (c, prefs, start);
     }
@@ -122,7 +125,7 @@ void seasonPlaythroughTests(String seasonId, {Difficulty level = Difficulty.stan
     /// The app opened again on [c], at the map.
     Future<void> reopen(WidgetTester t, ProviderContainer c) async {
       await t.pumpWidget(const SizedBox());
-      await t.pumpWidget(UncontrolledProviderScope(container: c, child: const WorldMysteryApp()));
+      await t.pumpWidget(_shot(UncontrolledProviderScope(container: c, child: const WorldMysteryApp())));
       await wait(t);
       c.read(routerProvider).go(Routes.map);
       await wait(t, const Duration(milliseconds: 2500));
@@ -246,6 +249,7 @@ void seasonPlaythroughTests(String seasonId, {Difficulty level = Difficulty.stan
       await tapText(t, 'Get a Free Hint', after: const Duration(milliseconds: 800));
       expect(c.read(gameControllerProvider).hintsFor(m.id), 1);
       expect(findReadableContaining(m.hints.first), findsWidgets, reason: '${m.id} hint: ${play.texts()}');
+      await playShot(t, '${m.id}_c_hint');
       onlyMine('${m.id} hint', [m.hints.first], (cases, _) => [at(cases, m.id)!.hints.first]);
       await inView(t, engine, explore.document!.areas.first.center);
       await engine.tapExplore(t, explore.document!.areas.first.center);
@@ -364,10 +368,12 @@ void seasonPlaythroughTests(String seasonId, {Difficulty level = Difficulty.stan
         nothingGivenAway('${m.id} letter');
         await tapText(t, 'TAP TO OPEN', after: const Duration(milliseconds: 1800));
         expect(findReadableContaining(m.letter.split('\n').first), findsWidgets, reason: '${m.id} letter: ${play.texts()}');
+        await playShot(t, '${m.id}_a_letter');
         onlyMine('${m.id} letter', m.letter.split('\n'), (cases, _) => at(cases, m.id)!.letter.split('\n'));
         nothingGivenAway('${m.id} letter open');
         await tapText(t, 'SOLVE THE PUZZLE', after: const Duration(milliseconds: 900));
         expect(findReadable(m.question), findsOneWidget, reason: '${m.id}: ${play.texts()}');
+        await playShot(t, '${m.id}_b_puzzle');
         onlyMine('${m.id} question', [m.question], (cases, _) => [at(cases, m.id)!.question]);
         if (m.type == MissionType.imageChoice) {
           // The choice page: here, and only here, the right picture is first seen.
@@ -414,6 +420,7 @@ void seasonPlaythroughTests(String seasonId, {Difficulty level = Difficulty.stan
         }
         unrevealed.remove(fin.options.firstWhere((o) => o.id == fin.answer).picture);
       }
+      if (!talkFirst) await playShot(t, '${fin.id}_b_puzzle');
       if (!talkFirst) await play.answer(fin, fin.answer);
       await wait(t, const Duration(milliseconds: 1500));
       expect(find.byKey(const ValueKey('final-ending')), findsOneWidget, reason: '${e.id}: ${play.texts()}');
@@ -436,7 +443,8 @@ void seasonPlaythroughTests(String seasonId, {Difficulty level = Difficulty.stan
 
     testWidgets('the whole season in order on a phone: Cases 01 to 12, every mission from the map, each final and ending, '
         'saves kept across restarts, the season complete, a solved case opened again', (t) async {
-      var (c, prefs, start) = await open(t, const Size(1170, 2532), 3);
+      // A taller phone when saving pictures (`LM_SHOTS`): a whole letter or puzzle in one.
+      var (c, prefs, start) = await open(t, Platform.environment['LM_SHOTS'] == null ? const Size(1170, 2532) : const Size(1170, 4200), 3);
       final play = SandboxPlay(t);
       SeasonNotifier season() => c.read(seasonProvider.notifier);
       // A case written at the level plays its own words, never the base's;

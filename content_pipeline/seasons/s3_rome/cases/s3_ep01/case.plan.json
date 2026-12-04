@@ -6,8 +6,8 @@
   "actId": "act1",
   "title": "The Empty Glass Case",
   "synopsis": [
-    "Today the museum will show a new piece of Rome's ancient marble map.",
-    "But this morning, its glass case is empty.",
+    "The museum has a new piece. It is from Rome's old marble map.",
+    "But this morning, its case is empty.",
     "Who took it, and when?"
   ],
   "goal": "Find out when the piece went missing, and what the thief left behind.",
@@ -41,7 +41,7 @@
             {
               "id": "alarm",
               "label": "An alarm rang in the hall.",
-              "feedback": "Nobody talked about an alarm. Find two people who say the same thing."
+              "feedback": "Nobody talked about an alarm. Find two people who agree."
             },
             {
               "id": "power",
@@ -82,37 +82,38 @@
         "title": "The Night Log",
         "location": "THE GUARD ROOM",
         "story": [
-          "Director Sofia Ferri meets you at the door.",
+          "Sofia Ferri meets you at the door.",
           "\"The new map piece is gone!\" she says.",
-          "Three people can tell you about last night."
+          "\"Livia said strange things about it yesterday. But she was tired.\"",
+          "Three people saw last night."
         ],
         "letterIntro": "Your notes say:",
-        "letter": "Ask each person what they saw.\nFind two people who say the same thing about midnight.",
-        "question": "What happened in the map hall at midnight?",
+        "letter": "Ask each person what they saw.\nFind two people who agree about midnight.",
+        "question": "What happened in the hall at midnight?",
         "hints": [
-          "Ask every person the same question: What happened at midnight?",
+          "Ask each person: What happened at midnight?",
           "Two people saw the same thing. Compare their answers."
         ],
         "successMessage": "Two witnesses saw the same thing!",
         "transition": [
-          "At midnight, the hall was dark for ten minutes.",
-          "Someone could take the piece then, and nobody would see.",
+          "At midnight, the hall was dark. It was dark for ten minutes.",
+          "Someone could take the piece then. Nobody would see.",
           "Enzo hands you his night log.",
-          "Giulia, your guide, waves from the map hall. \"Come and look at the floor!\""
+          "Giulia is your guide. She waves from the map hall. \"Come and look at the floor!\""
         ],
         "mapX": 0.22,
         "mapY": 0.3,
         "clue": {
           "title": "The Dark Ten Minutes",
           "value": "12:00 AM · LIGHTS OFF",
-          "note": "Enzo and Livia saw the lights go off at midnight, for ten minutes.",
+          "note": "Enzo and Livia saw the lights go off. It was midnight. It was dark for ten minutes.",
           "symbol": "watch"
         },
         "evidence": {
           "name": "Enzo's Night Log",
           "icon": "watch",
           "description": "The night guard's log book for the map hall.",
-          "inscription": "12:00 AM — The lights went off for ten minutes!"
+          "inscription": "Thursday, 11 PM — The sponsor checks the lights. · Last night, 12:00 AM — The lights went off for ten minutes!"
         },
         "dialogue": {
           "place": "GUARD ROOM",
@@ -140,7 +141,7 @@
               "name": "Enzo Greco",
               "title": "THE NIGHT GUARD",
               "portrait": "assets/seasons/season_03_rome/characters/enzo_base.webp",
-              "description": "an old guard with a grey moustache, a cap and a thermos of coffee",
+              "description": "an old guard with a grey moustache. He has a cap and a coffee flask.",
               "greeting": "I was on duty all night. Ask me.",
               "answers": {
                 "last": {
@@ -162,15 +163,15 @@
               "name": "Sofia Ferri",
               "title": "THE DIRECTOR",
               "portrait": "assets/seasons/season_03_rome/characters/sofia_base.webp",
-              "description": "a director in a navy suit, with reading glasses on a chain",
-              "greeting": "I came as soon as Enzo called me.",
+              "description": "a director in a blue suit. Her glasses hang on a chain.",
+              "greeting": "I came fast. Enzo called me.",
               "answers": {
                 "last": {
                   "line": "At six, when I locked my office.",
                   "thing": "at six in the evening"
                 },
                 "midnight": {
-                  "line": "The power box says the power stayed on.",
+                  "line": "The power box says: the power stayed on.",
                   "thing": "the power stayed on"
                 },
                 "where": {
@@ -184,7 +185,7 @@
               "name": "Livia Conti",
               "title": "THE RESTORER",
               "portrait": "assets/seasons/season_03_rome/characters/livia_base.webp",
-              "description": "a young restorer in a white lab coat, with a long brown braid and a silver owl ring",
+              "description": "a young woman who fixes old things. She has a white coat. She has a long braid. She wears a silver owl ring.",
               "greeting": "Oh... yes. I can help, I think.",
               "answers": {
                 "last": {
@@ -214,9 +215,9 @@
             "askLine": "Ask a question.",
             "anotherLine": "Ask another person.",
             "readyLine": "Compare two answers.",
-            "compareGoal": "Find two people who saw the same thing at midnight.",
+            "compareGoal": "Find two people who saw the same thing.",
             "compareHow": "Tap two answers to compare them.",
-            "matchLine": "Both saw the lights go off at midnight.",
+            "matchLine": "Both saw the lights go off.",
             "offTopicLine": "These answers are not about midnight.",
             "checkLine": "Look for what happened at midnight.",
             "differentLine": "These two say different things.",
@@ -268,7 +269,7 @@
         "assetNeeds": [],
         "status": "ready",
         "notes": [
-          "Letter: Giulia's notes on a trail of white dust, written out of order with starts, ends, after and before."
+          "Letter: Giulia's notes on a trail of white dust, written in order (starts, after, after, last); only forward 'after' sentences."
         ]
       },
       "clueInputs": [
@@ -290,37 +291,37 @@
         "expressions": [
           "It starts at the empty case.",
           "After the case, it goes past the big statue.",
-          "Before the back door, it goes down the stairs."
+          "After the statue, it goes down the stairs."
         ]
       },
       "play": {
         "title": "The Dust Trail",
         "location": "THE MAP HALL",
         "story": [
-          "On the floor, there is a line of fine white dust.",
-          "Livia Conti, a young restorer, kneels down. \"Strange,\" she says softly.",
+          "White dust is on the floor. It makes a line.",
+          "Livia Conti kneels down. She fixes old things at the museum. \"Strange,\" she says softly.",
           "Giulia writes down where the dust goes."
         ],
         "letterIntro": "Giulia's notes say:",
-        "letter": "The dust trail ends at the back door.\nIt starts at the empty case.\nAfter the case, it goes past the big statue.\nBefore the back door, it goes down the stairs.",
-        "question": "Follow the dust. Put the places in order, from start to end.",
+        "letter": "It starts at the empty case.\nAfter the case, it goes past the big statue.\nAfter the statue, it goes down the stairs.\nLast, the dust trail ends at the back door.",
+        "question": "Follow the dust. Put the places in order.",
         "hints": [
-          "One line tells you where the trail starts.",
-          "Before the back door means just before the end."
+          "Read Giulia's notes from the top. Each line is the next place.",
+          "The case, the statue, the stairs. The back door is last."
         ],
         "successMessage": "You followed the dust trail!",
         "transition": [
           "Case, statue, stairs, back door.",
-          "The dust is soft, like chalk. Livia looks at it for a long time.",
-          "At the back door, something small is waiting."
+          "The dust is soft, like chalk. Livia looks at it a long time.",
+          "Something small waits at the back door."
         ],
-        "orderFeedback": "Find where the trail starts. Then read After and Before.",
+        "orderFeedback": "Read the notes again from the top.",
         "mapX": 0.25,
         "mapY": 0.34,
         "clue": {
           "title": "The Dust Trail",
           "value": "CASE · STATUE · STAIRS · BACK DOOR",
-          "note": "A trail of fine white dust runs from the empty case to the back door.",
+          "note": "White dust goes from the case to the back door.",
           "symbol": "footprint"
         },
         "evidence": {
@@ -345,7 +346,7 @@
               },
               {
                 "by": "speaker",
-                "text": "I wrote it down. But my notes are all mixed up!"
+                "text": "I wrote it down. Put the places in order!"
               }
             ],
             "finishLabel": "READ GIULIA'S NOTES"
@@ -373,7 +374,7 @@
             {
               "id": "pantheon",
               "label": "The Pantheon",
-              "feedback": "This place has a round hole in its roof. Where do people throw coins?"
+              "feedback": "This place has a hole in its roof. Where do people throw coins?"
             },
             {
               "id": "trevi",
@@ -382,7 +383,7 @@
             {
               "id": "colosseum",
               "label": "The Colosseum",
-              "feedback": "This is where the old games were. Where do people make a wish?"
+              "feedback": "The old games were here. Where do people make a wish?"
             }
           ]
         },
@@ -424,29 +425,29 @@
         "title": "The Owl's Card",
         "location": "THE BACK DOOR",
         "story": [
-          "The dust trail ends at the heavy back door.",
-          "Something small and white lies on the floor there.",
+          "The dust ends at the back door.",
+          "Something small and white is there.",
           "An owl card? Or just a ticket?"
         ],
-        "letterIntro": "Under the back door, a card with an owl stamp:",
+        "letterIntro": "An owl card is under the door:",
         "letter": "Dear Detective,\nThe piece is not lost.\nGo where people throw coins and make a wish.\nLook under the second shell.\n— The Owl",
-        "question": "Where does the Owl want you to go?",
+        "question": "Where does the Owl want you now?",
         "hints": [
-          "Find the card at the back door and read it first.",
-          "Look at each picture on the visitor map. Where are people throwing coins?"
+          "Find the card at the back door. Read it first.",
+          "Look at the visitor map. Where do people throw coins?"
         ],
         "successMessage": "You read the Owl's card!",
         "transition": [
-          "The Owl wants you at the fountain of wishes.",
+          "The Owl wants you at the fountain.",
           "\"The piece is not lost?\" Sofia says. \"Then where is it?\"",
-          "Behind her, Signor Bruno Valli, the show's sponsor, is red in the face."
+          "Signor Bruno Valli stands behind her. He pays for the show. His face is red."
         ],
         "mapX": 0.25,
         "mapY": 0.34,
         "clue": {
           "title": "The Owl's Card",
           "value": "THE FOUNTAIN OF WISHES · SECOND SHELL",
-          "note": "The Owl says the piece is not lost, and sends you to the Trevi Fountain.",
+          "note": "The Owl says the piece is not lost. Go to the Trevi Fountain.",
           "symbol": "seal"
         },
         "evidence": {
@@ -466,7 +467,7 @@
           },
           "place": "The map hall",
           "task": "Look around the map hall. Where does the dust trail end?",
-          "nextTask": "Where does the Owl want you to go? Check the visitor map.",
+          "nextTask": "Where must you go? Look at the visitor map.",
           "missLine": "Nothing here. Follow the dust to the back door.",
           "guideAt": [
             1358,
@@ -527,7 +528,7 @@
                 965,
                 100
               ],
-              "line": "White dust on the statue's foot. The trail went past it."
+              "line": "White dust is on the statue's foot. The trail went past it."
             },
             {
               "id": "stairs",
@@ -546,7 +547,7 @@
                 1250,
                 610
               ],
-              "line": "Dust on every step. The trail goes down to the door."
+              "line": "Dust is on every step. The trail goes down to the door."
             },
             {
               "id": "map",
@@ -566,7 +567,7 @@
                 395
               ],
               "requires": "card",
-              "lockedLine": "The museum's visitor map. But where should you go? Find a clue first.",
+              "lockedLine": "It is the museum's visitor map. Where should you go? Find a clue first.",
               "unreadLine": "Read the Owl's card first."
             }
           ],
@@ -624,17 +625,17 @@
             {
               "optionId": "pantheon",
               "picture": "assets/seasons/season_03_rome/locations/pantheon_hall.webp",
-              "description": "inside a round temple, sunlight falling through a round hole in the roof"
+              "description": "a round temple. Sun comes in through a hole in the roof."
             },
             {
               "optionId": "trevi",
               "picture": "assets/seasons/season_03_rome/locations/trevi_fountain.webp",
-              "description": "a great fountain of rushing water, a girl throwing a coin into it"
+              "description": "a big fountain of water. A girl throws a coin into it."
             },
             {
               "optionId": "colosseum",
               "picture": "assets/seasons/season_03_rome/cases/case_01/colosseum.webp",
-              "description": "a huge round stone arena with rows of arches"
+              "description": "a huge round stone arena. It has rows of arches."
             }
           ],
           "opening": [
@@ -647,7 +648,7 @@
         "discovery": {
           "type": "clueFound",
           "title": "THE FOUNTAIN OF WISHES",
-          "detail": "The Owl says the piece is not lost. Next stop: the Trevi Fountain."
+          "detail": "The piece is not lost, says the Owl. Next: the Trevi Fountain."
         }
       }
     }
@@ -710,30 +711,30 @@
       "title": "The Light Box",
       "location": "THE GUARD ROOM",
       "story": [
-        "The big light box is in the guard room.",
-        "Someone put a new lock on it, with three dials.",
-        "A tag with an owl stamp hangs from the lock."
+        "The light box is in the guard room.",
+        "It has a new lock. The lock has three dials.",
+        "An owl tag hangs from the lock."
       ],
       "letterIntro": "The owl tag says:",
       "letter": "My lock is made of your first clues, Detective.\nFirst number: How many places did my dust trail pass?\nSecond number: How many people saw the lights go off at midnight?\nThird number: Which shell did I write about on my card?\n— The Owl",
-      "question": "Turn the dials to the Owl's three numbers. Then open the light box.",
+      "question": "Turn the dials to the Owl's numbers. Open the light box.",
       "hints": [
         "Your notebook has the dust trail. Count its places.",
-        "Open your witness notes. Who saw the lights go off?"
+        "Enzo and Livia saw the lights go off. The trail passed four places: case, statue, stairs, door."
       ],
       "successMessage": "The light box opens!",
       "transition": [
-        "White dust on the switch, and an owl card at the door.",
+        "Dust on the switch. A card at the door.",
         "Somebody planned the dark ten minutes.",
-        "Giulia holds up the Owl's card. \"To the Trevi Fountain!\""
+        "Giulia holds up the Owl's card. \"Let's go to the Trevi Fountain!\""
       ],
       "feedback": {
         "322": "Count the places on the trail again. The empty case is one of them.",
-        "412": "Open your witness notes. More than one person saw the lights go off.",
+        "412": "More than one person saw the lights go off. Look at your notes.",
         "423": "Read the Owl's card again. Which shell?",
         "432": "Count again. Who saw the lights go off? Not Sofia."
       },
-      "orderFeedback": "These numbers fit, but not in this order. Trail, witnesses, then the shell.",
+      "orderFeedback": "Good numbers, wrong order. Trail first. Then people. Then the shell.",
       "mapX": 0.22,
       "mapY": 0.3,
       "evidence": {
@@ -760,13 +761,13 @@
         },
         {
           "by": "speaker",
-          "text": "So this was a plan, not an accident.",
+          "text": "So it was a plan. It was not an accident.",
           "speaker": "sofia_ferri",
           "portrait": "assets/seasons/season_03_rome/characters/sofia_base.webp"
         },
         {
           "by": "narrator",
-          "text": "There is white dust on the switch, too."
+          "text": "White dust is on the switch, too."
         },
         {
           "by": "speaker",
@@ -777,7 +778,7 @@
       ]
     }
   },
-  "hook": "Who is the Owl, and why does the Owl say the piece is not lost?",
+  "hook": "Who is the Owl? The Owl says the piece is not lost. Why?",
   "learningGoal": {
     "title": "When and where: at midnight, after, before",
     "titleKo": "시간과 순서: at midnight, after, before"
@@ -789,12 +790,12 @@
       "Open the light box."
     ],
     "intro": [
-      "Rome. The morning sun is warm on the old stones.",
-      "Today the Capitoline Museums will show a new piece of an ancient marble map.",
+      "Rome. The sun warms the old stones.",
+      "The Capitoline Museums have a new piece today. It is part of an old marble map.",
       "But the glass case is empty!",
-      "\"Please, Detective,\" says Director Sofia Ferri. \"Help us find it!\""
+      "\"Please help us, Detective,\" says Sofia Ferri. \"Find it!\""
     ],
-    "caseSummary": "The piece went missing at midnight, in ten dark minutes. Enzo and Livia saw the lights go off. But the power stayed on: someone turned the lights off by hand. A white dust trail led to the back door. There, the Owl left a card: the piece is not lost.",
+    "caseSummary": "The piece went missing at midnight. The hall was dark for ten minutes. Enzo and Livia saw the lights go off. But the power stayed on. Someone turned the lights off by hand. White dust led to the back door. There, the Owl left a card. It said: the piece is not lost.",
     "place": "CAPITOLINE MUSEUMS",
     "keyWords": [
       "midnight",

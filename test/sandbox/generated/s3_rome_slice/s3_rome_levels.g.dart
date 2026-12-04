@@ -92,12 +92,12 @@ const s3RomeInfoLevels = <Difficulty, Map<String, List<String>>>{
       'Your first investigation\nawaits at the museum.',
     ],
     'outro': [
-      'At last, the genuine piece rests once more in its glass case.',
-      'Beneath Piazza della Civetta, a long-forgotten Roman library emerges into the light once more.',
+      'At last, the genuine piece rests once more in its glass case, exactly where it belongs.',
+      'Beneath Piazza della Civetta, a long-forgotten Roman library emerges into the light once more, after centuries of darkness.',
     ],
     'finale': [
-      'Rome keeps its oldest stories buried beneath its streets.',
-      'This time, you brought one back to light, piece by piece.',
+      'Rome has always kept its oldest and most precious stories buried beneath its bustling streets.',
+      'This time, painstakingly and piece by piece, you brought one of them back to light.',
     ],
   },
 };

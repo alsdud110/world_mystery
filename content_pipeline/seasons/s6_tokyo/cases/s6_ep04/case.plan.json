@@ -87,7 +87,7 @@
         "story": [
           "Tuesday, 10:30 AM. You stand under the big dome.",
           "Grandma Chiyo and Hana are with you.",
-          "On Friday night, the man asked about lockers here."
+          "The man asked about lockers here. That was on Friday night."
         ],
         "letterIntro": "The board by the lockers says:",
         "letter": "COIN LOCKERS\nThings can stay here for 3 days.\nAfter 3 days, staff open the locker.\nThen the things go to the Lost and Found.\nLOST AND FOUND: Go to the north side.\nLook for the door with an umbrella sign.\nA big round clock is over that door.",
@@ -96,7 +96,7 @@
           "Find the board next to the lockers. Read its last two lines.",
           "Look at each door. Is there an umbrella sign? Is there a big clock?"
         ],
-        "successMessage": "You found the way to the Lost and Found!",
+        "successMessage": "You found the right door!",
         "transition": [
           "The door under the clock opens.",
           "Behind it are long shelves of lost things.",
@@ -368,8 +368,8 @@
         "title": "Long Lost Things",
         "location": "THE LOST AND FOUND",
         "story": [
-          "The Lost and Found keeps lost things for people.",
-          "\"We opened the old lockers at 10:05 AM,\" says the clerk.",
+          "The Lost and Found keeps lost things.",
+          "The clerk says, \"We opened the old lockers. That was at 10:05 AM.\"",
           "Grandma Chiyo looks at the shelves. Her hands shake."
         ],
         "letterIntro": "The clerk's list says:",
@@ -377,7 +377,7 @@
         "question": "Which one is Hoshi-ya's tube?",
         "hints": [
           "Read the list. Each line says where one thing is.",
-          "Open the scroll card. What colour is the tube? What is on its cap?"
+          "The scroll card says: a long black tube. A gold star is on its cap. Find it."
         ],
         "successMessage": "The star tube is here!",
         "transition": [
@@ -390,7 +390,7 @@
         "clue": {
           "title": "The Star Tube Is Found",
           "value": "BLACK TUBE · GOLD STAR",
-          "note": "Hoshi-ya's black tube with the gold star was behind the teddy bear.",
+          "note": "Hoshi-ya's black star tube was behind the teddy bear.",
           "symbol": "seal"
         },
         "evidence": {
@@ -584,7 +584,7 @@
         "discovery": {
           "type": "evidenceFound",
           "title": "THE STAR TUBE",
-          "detail": "It came out of a locker at 10:05 AM today. Is the scroll inside?",
+          "detail": "It left a locker today. That was at 10:05 AM. Is the scroll inside?",
           "showEvidence": true
         }
       }
@@ -669,7 +669,7 @@
         "letter": "Look at my photo. Then look at the scroll today.\nFind every change. Tap each one.",
         "question": "What is different on the scroll today?",
         "hints": [
-          "Look at the wooden roller on the right first.",
+          "First, look at the wooden roller. It is on the right.",
           "Now look at the tube and the cord. There are four changes."
         ],
         "successMessage": "You found every change!",
@@ -683,7 +683,7 @@
         "clue": {
           "title": "The Seventh Step Was Taken Out Neatly",
           "value": "SLOT EMPTY · NO TEAR · BEFORE THE THEFT",
-          "note": "The blue strip of step 7 was slid out with care, before the theft. The team will tell nobody.",
+          "note": "The blue strip of step 7 came out with care. That was before the theft. The team will tell nobody.",
           "symbol": "seal"
         },
         "evidence": {
@@ -729,7 +729,7 @@
                 1280,
                 815
               ],
-              "found": "The slot is empty and clean. No tear, no cut.",
+              "found": "The slot is empty and clean. There is no tear.",
               "checklist": "The slot: empty and clean"
             },
             {
@@ -740,7 +740,7 @@
                 790,
                 980
               ],
-              "found": "A clear rain cover, like the one from Nabe-ya.",
+              "found": "A clear rain cover. It is like the one from Nabe-ya.",
               "checklist": "The tube: a rain cover"
             },
             {
@@ -804,7 +804,7 @@
         "discovery": {
           "type": "deduction",
           "title": "GONE BEFORE THE THEFT",
-          "detail": "The strip came out with care, before Friday night. Nobody must know it is missing."
+          "detail": "The strip came out with care. That was before Friday night. Nobody must know it is missing."
         }
       }
     }
@@ -831,7 +831,7 @@
       "assetNeeds": [],
       "status": "ready",
       "notes": [
-        "The claim box opens with the locker number the tube came from. Two lines of the record say 'a black tube': the Locker Rule Card (Case 03, 3 days) shows the Monday one cannot be here yet, so the tube found behind the teddy bear came from locker 0815 (locked Saturday 9:58 AM). The grey tube and the umbrella are the other finds of M2."
+        "The claim box opens with the locker number the tube came from. Two lines of the record say 'a black tube'. The record says TODAY: TUESDAY and writes the day count out (things stay 3 days; locked Saturday comes on Tuesday, locked Monday on Thursday), so the Monday one cannot be here yet and the tube found behind the teddy bear came from locker 0815 (locked Saturday 9:58 AM). The grey tube and the umbrella are the other finds of M2."
       ]
     },
     "clueInputs": [
@@ -865,14 +865,14 @@
       "story": [
         "The star tube is here. But step 7 is not.",
         "Grandma Chiyo wants to take the tube home.",
-        "\"First, the claim box needs its locker number,\" says the clerk."
+        "The clerk points to a claim box. \"First, it needs the locker number.\""
       ],
       "letterIntro": "The clerk's record book says:",
-      "letter": "LOCKER RECORD — NORTH SIDE\nLocker 0402: a grey tube. Locked Saturday, 7:30 AM.\nLocker 0815: a black tube. Locked Saturday, 9:58 AM.\nLocker 0921: a black tube. Locked Monday, 4:10 PM.\nLocker 1130: a black umbrella. Locked Saturday, 11:45 AM.",
+      "letter": "LOCKER RECORD — NORTH SIDE\nTODAY: TUESDAY\nThings can stay here for 3 days.\nLocker 0402: a grey tube. Locked Saturday, 7:30 AM.\nLocker 0815: a black tube. Locked Saturday, 9:58 AM.\nLocker 0921: a black tube. Locked Monday, 4:10 PM.\nLocker 1130: a black umbrella. Locked Saturday, 11:45 AM.\nThings stay 3 days in a locker.\nLocked Saturday: comes here on Tuesday.\nLocked Monday: comes here on Thursday.",
       "question": "Which locker did the star tube come from? Turn the dials.",
       "hints": [
         "Two lines say a black tube. Read their days.",
-        "Open the Locker Rule Card. Things stay 3 days. Which tube is here today?"
+        "Today is Tuesday. The Monday tube comes on Thursday. So which black tube is here?"
       ],
       "successMessage": "The claim box opens!",
       "transition": [
@@ -882,7 +882,7 @@
       ],
       "feedback": {
         "1130": "Locker 1130 had an umbrella, not a tube.",
-        "0921": "Locker 0921 was locked on Monday. Is 3 days over yet?",
+        "0921": "Locker 0921 was locked on Monday. It comes here on Thursday.",
         "0402": "Locker 0402 had a grey tube. Hoshi-ya's tube is black."
       },
       "orderFeedback": "The right numbers, but not in this order. Read the locker number again.",
@@ -941,7 +941,7 @@
       ]
     }
   },
-  "hook": "Who slid the seventh step out of the scroll, and where is it now?",
+  "hook": "Someone slid step seven out of the scroll. Who? And where is it now?",
   "learningGoal": {
     "title": "Signs, places and days: next to, behind, after 3 days",
     "titleKo": "표지판·위치·요일: next to, behind, after 3 days"
@@ -955,12 +955,12 @@
     ],
     "intro": [
       "Tuesday, 10:30 AM. Tokyo Station is big and busy.",
-      "A locker is a small cupboard with a key.",
+      "A locker is a small cupboard. It has a key.",
       "Things stay in a locker for 3 days.",
       "After that, staff take them to the Lost and Found.",
       "Grandma Chiyo holds her bag tight. \"Is my scroll here?\""
     ],
-    "caseSummary": "The board by the lockers led to the door under the big clock. Behind the teddy bear was Hoshi-ya's star tube. It came from locker 0815. Someone locked it on Saturday at 9:58 AM. But the blue strip of step 7 was gone. The slot was clean. There was no tear. Someone slid the strip out with care, before the theft. The team will tell nobody. Then Mr. Kaneda phoned. He wants to help.",
+    "caseSummary": "The board by the lockers showed the way. It was the door under the big clock. Behind the teddy bear was Hoshi-ya's star tube. It came from locker 0815. Someone locked it on Saturday at 9:58 AM. But the blue strip of step 7 was gone. The slot was clean. There was no tear. Someone slid the strip out with care. That was before the theft. The team will tell nobody. Then Mr. Kaneda phoned. He wants to help.",
     "place": "TOKYO STATION",
     "keyWords": [
       "locker",

@@ -6,9 +6,9 @@
   "actId": "act2",
   "title": "The Green Lady's Island",
   "synopsis": [
-    "Otto says he was on Liberty Island when the bird was taken.",
-    "His sister sells postcards there, under the great statue.",
-    "Is his story true, and if not Otto, then who?"
+    "The bird was taken on Sunday. Otto says he was on Liberty Island.",
+    "His sister sells postcards there. Her stand is under the statue.",
+    "Is his story true? If not Otto, then who?"
   ],
   "goal": "Check Otto's morning, clear or catch him, and find who else knew about the bench.",
   "characters": [
@@ -57,7 +57,7 @@
         "assetNeeds": [],
         "status": "ready",
         "notes": [
-          "Letter: Otto's ferry ticket, the timetable and his sister's words. 'Otto goes back to the bridge' is a decoy: nobody says he did."
+          "Letter: Otto's ticket, the timetable (a clock-like list: 9:00 the boat waits, 9:30 it leaves, 9:45 it reaches the island) and his sister's words. Otto sat on the bench 'half an hour before my boat': the 9:00 line, read off the list, not computed. 'Otto goes back to the bridge' is a decoy: nobody says he did."
         ]
       },
       "clueInputs": [
@@ -74,7 +74,7 @@
       "learning": {
         "dependency": "essential",
         "level": "comprehension",
-        "objective": "배표와 시간표(leaves at 9:30, takes fifteen minutes)를 읽고 오토의 오전을 순서대로 놓는다.",
+        "objective": "시간표의 시각 목록(9:00, 9:30, 9:45)에서 'half an hour before 9:30'을 찾고, 오토의 오전을 순서대로 놓는다.",
         "skill": "grammarInContext",
         "expressions": [
           "The trip takes fifteen minutes.",
@@ -85,22 +85,22 @@
         "title": "Otto's Morning",
         "location": "LIBERTY ISLAND",
         "story": [
-          "The ferry crosses the harbor in the wind.",
-          "The Statue of Liberty grows bigger and bigger.",
-          "Otto's sister waves from her postcard stand."
+          "The ferry crosses the windy harbor.",
+          "The statue grows bigger and bigger.",
+          "Otto's sister waves from her stand."
         ],
         "letterIntro": "Otto's ticket, the timetable and his sister say:",
-        "letter": "TICKET: Battery Park to Liberty Island. The boat leaves at 9:30 AM.\nTIMETABLE: The trip takes fifteen minutes.\nSISTER: \"Otto came to my stand as soon as his boat arrived.\nWe ate lunch together at noon.\"\nOTTO: \"I sat on the bench half an hour before my boat.\"",
-        "question": "Put Otto's Sunday morning in order.",
+        "letter": "TICKET: Battery Park to Liberty Island. The boat leaves at 9:30 AM.\nTIMETABLE:\n9:00 AM · The boat waits.\n9:30 AM · The boat leaves.\n9:45 AM · The boat reaches the island.\nThe trip takes fifteen minutes.\nSISTER: \"Otto came as soon as his boat arrived.\nWe ate lunch together at noon.\"\nOTTO: \"I sat on the bench half an hour before my boat.\"",
+        "question": "Put his morning in order.",
         "hints": [
-          "Half an hour before 9:30 is the earliest time.",
-          "Does anyone say Otto went back to the bridge?"
+          "Nobody says Otto went back.",
+          "Half an hour before 9:30 is 9:00: the bench. Then follow the boat to lunch."
         ],
         "successMessage": "Otto's morning is in order!",
         "transition": [
           "9:00, the bench. 9:30, the boat. 9:45, the island. Noon, lunch.",
-          "\"He never left my stand,\" his sister says.",
-          "\"Look, I took a photo of him with a seagull at ten!\""
+          "\"He never left,\" his sister says.",
+          "\"Look! I took his photo at ten. A seagull was with him!\""
         ],
         "orderFeedback": "Find the earliest time first. Then follow the boat.",
         "mapX": 0.18,
@@ -108,7 +108,7 @@
         "clue": {
           "title": "Otto's Morning",
           "value": "9:00 BENCH · 9:30 BOAT · 9:45 ISLAND · NOON",
-          "note": "Otto was on the boat at 9:30 and on Liberty Island from 9:45 until lunch.",
+          "note": "Otto was on the boat at 9:30. Then he was on the island. He stayed from 9:45 until lunch.",
           "symbol": "ticket"
         },
         "evidence": {
@@ -120,7 +120,7 @@
         "discovery": {
           "type": "clueFound",
           "title": "ON THE ISLAND AT 9:45",
-          "detail": "Otto's ticket and his sister tell the same story."
+          "detail": "His ticket and his sister agree."
         }
       }
     },
@@ -176,28 +176,28 @@
         "location": "LIBERTY ISLAND",
         "story": [
           "Otto's sister shows you her photo.",
-          "Otto, a seagull on his hat, the statue behind him.",
+          "Otto has a seagull on his hat. The statue is behind him.",
           "Maya writes fast in her notebook."
         ],
         "letterIntro": "Maya's notes say:",
-        "letter": "The bird was taken between 9:30 and 11:30.\nOtto's boat left at 9:30.\nFrom 9:45 until noon, he was with his sister on the island.\nHis boots have no stars.\nWhen you can prove you were in another place, you have an alibi.",
+        "letter": "The bird was taken between 9:30 and 11:30.\nOtto's boat left at 9:30.\nAt 9:45, he was on the island. He stayed until noon. His sister was with him.\nHis boots have no stars.\nWhen you can prove you were in another place, you have an alibi.",
         "question": "What does Otto have now?",
         "prompt": "Otto has an _____.",
         "hints": [
           "Read the last line. It tells you the word.",
-          "Otto can prove he was on the island. What is that called?"
+          "Otto can prove it. He was on the island. What is that called?"
         ],
         "successMessage": "Otto has an alibi!",
         "transition": [
-          "Otto was on the island while the paint was wet.",
-          "He did not take the brass bird.",
+          "Otto was on the island. The paint was wet then.",
+          "He did not take the bird.",
           "Otto lets out a long breath. \"Thank you.\""
         ],
         "feedback": {
-          "EXCUSE": "An excuse is just a reason. Otto has proof he was in another place.",
+          "EXCUSE": "An excuse is just a reason. Otto has proof. He was in another place.",
           "TICKET": "The ticket is part of the proof. What is all the proof called?"
         },
-        "orderFeedback": "Check your spelling: it is the word in the last line.",
+        "orderFeedback": "Check your spelling. The word is in the last line.",
         "mapX": 0.18,
         "mapY": 0.85,
         "clue": {
@@ -224,11 +224,11 @@
               },
               {
                 "by": "speaker",
-                "text": "I only wanted Eleanor's bird to come home."
+                "text": "I wanted Eleanor's bird to come home."
               },
               {
                 "by": "detective",
-                "text": "Then help us find who took it."
+                "text": "Help us find who took it."
               }
             ]
           }
@@ -236,7 +236,7 @@
         "discovery": {
           "type": "deduction",
           "title": "NOT OTTO",
-          "detail": "Otto has an alibi. Someone else was at the bench in star boots."
+          "detail": "Otto has an alibi. Someone else was at the bench. They wore star boots."
         }
       }
     },
@@ -304,29 +304,29 @@
         "title": "Who Heard the Note?",
         "location": "LIBERTY ISLAND",
         "story": [
-          "You sit on a bench by the water.",
-          "\"Only a few people heard the tin note,\" Maya says.",
+          "You sit by the water.",
+          "\"Few people heard the tin note,\" says Maya.",
           "She makes a list."
         ],
         "letterIntro": "Maya's list says:",
-        "letter": "Who heard the tin note at the tea house?\nMrs. Lee. She never leaves her shop on Sundays.\nMaya and the detective. We were at the library on Sunday morning.\nDexter Vance and Nora Bell, the TV crew.\nThey said they would film the bridge.",
-        "question": "Who could have reached the bench first?",
+        "letter": "Who heard the tin note?\nMrs. Lee. She never leaves her shop on Sundays.\nMaya and the detective. We were at the library.\nOtto knew the bench too. But he was on Liberty Island.\nRosa played music at Grand Central. She was there all Sunday morning.\nDexter Vance and Nora Bell, the TV crew.\nThey said they would film the bridge.",
+        "question": "Who could reach the bench first?",
         "hints": [
-          "Cross out each person who was somewhere else.",
-          "Who said they would go to the bridge?"
+          "Cross out people who were somewhere else.",
+          "Who would go to the bridge?"
         ],
         "successMessage": "You found who could have done it!",
         "transition": [
-          "Only the TV crew is left on the list.",
-          "\"But Dexter is so nice on TV!\" Maya says.",
-          "\"And Nora looked so worried at the tea house.\""
+          "Only the TV crew is left.",
+          "\"But Dexter is nice on TV!\" says Maya.",
+          "\"Nora looked worried at the tea house.\""
         ],
         "mapX": 0.18,
         "mapY": 0.85,
         "clue": {
           "title": "The TV Crew",
           "value": "THEY HEARD THE TIN NOTE",
-          "note": "Only Dexter Vance and Nora Bell heard the tin note and have no alibi.",
+          "note": "Only Dexter and Nora are left. They heard the tin note. They have no alibi.",
           "symbol": "frame"
         },
         "evidence": {
@@ -338,7 +338,7 @@
         "discovery": {
           "type": "newLead",
           "title": "THE TV CREW",
-          "detail": "Dexter and Nora heard the tin note. Where were they on Sunday morning?"
+          "detail": "Dexter and Nora heard the tin note. Where were they that morning?"
         }
       }
     }
@@ -404,22 +404,22 @@
       "title": "The Notes on the Wing",
       "location": "LIBERTY ISLAND",
       "story": [
-        "Otto takes a small notebook from his sister's stand.",
+        "Otto takes a little book.",
         "\"My grandfather's pocket book. It has a letter lock.\"",
-        "\"Karl drew Eleanor's bird in it. With the notes on its wing.\""
+        "\"Karl drew the bird in it. And the notes on its wing.\""
       ],
       "letterIntro": "Otto says:",
-      "letter": "I said hello to that bird every Sunday.\nThree notes are carved on its wing.\nMusic notes have letter names, from A to G.\nThese three notes spell a word:\nthe thing Grace gave you at Grand Central.\nKarl's book opens with that word.",
-      "question": "Spell the three notes on the bird's wing.",
+      "letter": "I visited that bird every Sunday.\nThree notes are carved on its wing.\nMusic notes have letter names, from A to G.\nThese three notes spell a word:\nthe thing Grace gave you at Grand Central.\nKarl's book opens with that word.",
+      "question": "Spell the three notes.",
       "hints": [
-        "What did Grace give you at the Lost and Found?",
-        "Look at your Notebook: it was made of brass."
+        "What did Grace give you?",
+        "What did Grace give you? Spell that thing!"
       ],
       "successMessage": "Karl's pocket book opens!",
       "transition": [
-        "Karl's drawing shows the bird and its wing: E, G, G.",
+        "Karl's drawing shows the wing: E, G, G.",
         "\"The song's first half,\" Maya says. \"The thief has it too.\"",
-        "\"Then we need the second half,\" says Otto. \"Eleanor's family.\""
+        "\"We need the second half,\" says Otto. \"Eleanor's family.\""
       ],
       "orderFeedback": "The three tiles fit. What did Grace give you?",
       "mapX": 0.18,
@@ -434,13 +434,13 @@
       "ending": [
         {
           "by": "speaker",
-          "text": "E, G, G. Now we know the song's first half.",
+          "text": "E, G, G. That is the song's first half.",
           "speaker": "maya_chen",
           "portrait": "assets/seasons/season_04_newyork/characters/maya_base.webp"
         },
         {
           "by": "detective",
-          "text": "The other half is with Eleanor's family.",
+          "text": "Eleanor's family has the other half.",
           "evidence": "s4_ep03_e3"
         },
         {
@@ -451,12 +451,12 @@
         },
         {
           "by": "narrator",
-          "text": "Across the water, Times Square's lights begin to shine."
+          "text": "Times Square's lights begin to shine."
         }
       ]
     }
   },
-  "hook": "Otto is cleared. Where were Dexter Vance and Nora Bell on Sunday morning?",
+  "hook": "Otto is cleared. Where were Dexter and Nora that morning?",
   "learningGoal": {
     "title": "Times, a timetable and an alibi",
     "titleKo": "시간표 읽기와 알리바이"
@@ -464,15 +464,15 @@
   "play": {
     "objectives": [
       "Put Otto's morning in order.",
-      "Find out if Otto has an alibi.",
+      "Does Otto have an alibi?",
       "Open Karl's pocket book."
     ],
     "intro": [
       "Liberty Island, in New York Harbor.",
-      "The Statue of Liberty holds her torch high.",
-      "Otto's sister sells postcards here every day."
+      "Lady Liberty holds her torch high.",
+      "His sister sells postcards here."
     ],
-    "caseSummary": "Otto's boat left at 9:30. He reached the island at 9:45 and stayed until lunch. The bench paint was wet then, so Otto has an alibi. Only the TV crew heard the tin note and has no alibi. Karl's book gave the song's start: E, G, G.",
+    "caseSummary": "Otto's boat left at 9:30. He reached the island at 9:45. He stayed until lunch. The bench paint was wet then. So Otto has an alibi. Only the TV crew heard the tin note. They have no alibi. Karl's book gave the song's start: E, G, G.",
     "place": "STATUE OF LIBERTY",
     "keyWords": [
       "ticket",

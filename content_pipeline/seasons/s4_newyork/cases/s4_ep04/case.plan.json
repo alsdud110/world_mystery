@@ -6,9 +6,9 @@
   "actId": "act1",
   "title": "The Empty Bench",
   "synopsis": [
-    "On the Brooklyn Bridge, Eleanor's bench waits under the first stone tower.",
+    "Eleanor's bench is on the Brooklyn Bridge. It waits under the first stone tower.",
     "But the brass bird is gone.",
-    "Someone is following Eleanor's trail, one step ahead of you."
+    "Someone else is on Eleanor's trail. They are one step ahead of you."
   ],
   "goal": "Find out when the brass bird was taken, what it looks like, and who was there.",
   "characters": [
@@ -43,14 +43,15 @@
             {
               "id": "after",
               "label": "After 11:30 AM",
-              "feedback": "After 11:30 the paint was dry. Can a boot print stay in dry paint?"
+              "feedback": "After 11:30 the paint was dry. Does dry paint keep a boot print?"
             }
           ]
         },
         "assetNeeds": [],
         "status": "ready",
         "notes": [
-          "Letter: the park's wet paint sign and the painter's line. The star prints are pressed into the paint, so the thief came while it was wet: 9:30 to 11:30. This window clears Otto in Case 06 (he was on the 9:30 ferry)."
+          "Letter: the park's wet paint sign and the painter's line. The star prints are pressed into the paint, so the thief came while it was wet: 9:30 to 11:30. This window clears Otto in Case 06 (he was on the 9:30 ferry).",
+          "Level fix: the last hint says the paint was wet from 9:30 to 11:30, so a stuck child can finish."
         ]
       },
       "clueInputs": [
@@ -83,29 +84,29 @@
         "title": "Wet Paint",
         "location": "THE BROOKLYN BRIDGE",
         "story": [
-          "You walk the bridge to the first stone tower.",
+          "You walk to the first stone tower.",
           "There is the bench. But the brass bird is gone!",
-          "Only four screw holes, and star prints pressed into green paint."
+          "Four screw holes are left. Star prints are in the green paint."
         ],
         "letterIntro": "A sign on the bench says:",
-        "letter": "WET PAINT\nThis bench was painted at 9:30 AM.\nThe paint takes two hours to dry.\nPlease do not touch it until 11:30 AM.\nPainter's note: I painted around the little brass bird.",
-        "question": "The star prints are pressed into the wet paint. When was the bird taken?",
+        "letter": "WET PAINT\nThis bench was painted at 9:30 AM.\nThe paint takes two hours to dry.\nDo not touch it until 11:30 AM.\nPainter's note: I painted around the brass bird.",
+        "question": "The prints are in wet paint. When was the bird taken?",
         "hints": [
           "When did the paint go on? When was it dry?",
-          "A boot can only leave a print while the paint is wet."
+          "Only wet paint keeps a print. It was wet from 9:30 to 11:30."
         ],
         "successMessage": "You found when the bird was taken!",
         "transition": [
           "The bird was still there at 9:30. The painter painted around it.",
-          "Someone in star boots took it before 11:30.",
-          "\"The same stars as at Grand Central!\" Maya says."
+          "Someone took it before 11:30. They wore star boots.",
+          "\"Same stars as Grand Central!\" Maya says."
         ],
         "mapX": 0.62,
         "mapY": 0.72,
         "clue": {
           "title": "Prints in Wet Paint",
           "value": "9:30 – 11:30 AM · STAR PRINTS",
-          "note": "The bird was taken while the paint was wet, between 9:30 and 11:30 on Sunday morning.",
+          "note": "It was Sunday morning. The paint was wet from 9:30 to 11:30. The bird was taken then.",
           "symbol": "footprint"
         },
         "evidence": {
@@ -118,7 +119,7 @@
         "discovery": {
           "type": "deduction",
           "title": "ONE STEP AHEAD",
-          "detail": "Someone heard the tin note and came here first. Their boots have stars."
+          "detail": "Someone heard the tin note. They came here first. Their boots have stars."
         }
       }
     },
@@ -137,21 +138,21 @@
             {
               "id": "feet_down",
               "label": "The bird standing on both feet",
-              "feedback": "Its wings are open. But the tag says one foot is up.",
-              "altText": "a small brass songbird with its wings wide open, standing on both feet, its beak open",
+              "feedback": "Its wings are open. But one foot should be up.",
+              "altText": "A brass bird. Its wings are wide open. It stands on both feet. Its beak is open.",
               "picture": "assets/seasons/season_04_newyork/cases/case_04/bird_feet_down.webp"
             },
             {
               "id": "dancing",
               "label": "The bird with one foot up",
-              "altText": "a small brass songbird with its wings wide open, one foot lifted and its beak open",
+              "altText": "A brass bird. Its wings are wide open. One foot is up. Its beak is open.",
               "picture": "assets/seasons/season_04_newyork/objects/brass_bird.webp"
             },
             {
               "id": "wings_closed",
               "label": "The bird with folded wings",
               "feedback": "One foot is up. But the tag says its wings are wide open.",
-              "altText": "a small brass songbird with its wings folded, one foot lifted, its beak open",
+              "altText": "A brass bird. Its wings are folded. One foot is up. Its beak is open.",
               "picture": "assets/seasons/season_04_newyork/cases/case_04/bird_wings_closed.webp"
             }
           ]
@@ -197,21 +198,21 @@
         "title": "The Missing Bird",
         "location": "THE BROOKLYN BRIDGE",
         "story": [
-          "Under the bench, a small brass tag is still screwed on.",
+          "A small brass tag is under the bench. It is still screwed on.",
           "The thief did not see it.",
-          "\"Now we know what the bird looks like,\" Maya says."
+          "Maya smiles. \"Now we know what it looks like.\""
         ],
         "letterIntro": "Eleanor's brass tag says:",
         "letter": "Here sits my brass bird.\nIts wings are wide open.\nOne foot is up, as if it dances.\nIts beak is open to sing the first three notes of my song.",
         "question": "Which one is Eleanor's brass bird?",
         "hints": [
-          "The tag gives three things: the wings, the feet and the beak.",
+          "The tag tells three things. Look at the wings, feet and beak.",
           "Check all three on each bird."
         ],
         "successMessage": "Now you know Eleanor's brass bird!",
         "transition": [
           "Wings open, one foot up, beak open to sing.",
-          "If you ever see this bird again, you will know it.",
+          "You will know this bird again.",
           "A painter waves from the railing. \"I saw someone this morning!\""
         ],
         "mapX": 0.62,
@@ -219,7 +220,7 @@
         "clue": {
           "title": "The Dancing Bird",
           "value": "WINGS OPEN · ONE FOOT UP · BEAK OPEN",
-          "note": "Eleanor's brass bird dances on one foot, its wings wide open.",
+          "note": "Eleanor's bird dances on one foot. Its wings are wide open.",
           "symbol": "feather"
         },
         "evidence": {
@@ -232,7 +233,7 @@
         "discovery": {
           "type": "clueFound",
           "title": "THE DANCING BIRD",
-          "detail": "The thief has the first half of the song now. Remember this bird."
+          "detail": "The thief has the first notes now. Remember this bird."
         }
       }
     },
@@ -289,22 +290,22 @@
           "Maya reads it with you."
         ],
         "letterIntro": "The painter's note says:",
-        "letter": "At nine, an old man sat on this bench.\nHe wore a leather apron and carried a toolbox.\nA little magnifying glass sat on his forehead.\nHe looked at the brass bird. He said he fixes clocks.\nA person who makes and fixes clocks has one job name.",
+        "letter": "At nine, an old man sat on this bench.\nHe wore a leather apron. He had a toolbox.\nA little magnifying glass sat on his forehead.\nHe looked at the brass bird. He said he fixes clocks.\nFrom 9:45 to 11, I painted the far tower.\nA person who makes and fixes clocks has one job name.",
         "question": "What is the old man's job?",
         "prompt": "He is a __________.",
         "hints": [
           "What does the old man fix?",
-          "Put two words together: what he fixes, and a person who makes things."
+          "Join two words. First, what he fixes. Then, a person who makes things."
         ],
         "successMessage": "You know the old man's job!",
         "transition": [
-          "A clockmaker with a toolbox and bushy eyebrows.",
+          "A clockmaker with a toolbox. And bushy eyebrows.",
           "\"Otto Brandt!\" Maya says. \"He was at Grand Central too.\"",
           "But Otto came at nine. The paint went on at 9:30."
         ],
         "feedback": {
           "PAINTER": "The painter wrote this note. What does the old man fix?",
-          "WATCHMAKER": "Close! But the note says he fixes clocks."
+          "WATCHMAKER": "Close! But he fixes clocks."
         },
         "orderFeedback": "Check your spelling: clock + maker.",
         "mapX": 0.62,
@@ -312,7 +313,7 @@
         "clue": {
           "title": "The Man with the Toolbox",
           "value": "9 AM · AN OLD CLOCKMAKER",
-          "note": "An old clockmaker looked at the bird at nine, before the paint. Was it Otto?",
+          "note": "At nine, an old clockmaker saw the bird. That was before the paint. Was it Otto?",
           "symbol": "gear"
         },
         "evidence": {
@@ -387,7 +388,8 @@
       "assetNeeds": [],
       "status": "ready",
       "notes": [
-        "Eleanor's spare box under the bench, missed by the thief. Its word is what shines on the ceiling of the great hall of trains (the rubbing, Case 01). Inside: her spare note, the one that leads to Rosa in Case 08."
+        "Eleanor's spare box under the bench, missed by the thief. Its word is what shines on the ceiling of the great hall of trains (the rubbing, Case 01). Inside: her spare note, the one that leads to Rosa in Case 08.",
+        "Level fix: the hints say Case 01's clue again (Grand Central's green ceiling, gold ones that shine in the night sky); the last hint shows S _ _ _ S."
       ]
     },
     "clueInputs": [
@@ -418,7 +420,7 @@
       "title": "Eleanor's Spare Box",
       "location": "THE BROOKLYN BRIDGE",
       "story": [
-        "Behind the brass tag is a tiny box with five letter rings.",
+        "A tiny box is behind the brass tag. It has five letter rings.",
         "Eleanor thought of everything.",
         "A line is written on the lid."
       ],
@@ -426,13 +428,13 @@
       "letter": "Clever reader!\nMy little box opens with a word:\nwhat shines on the ceiling of the great hall of trains.",
       "question": "Spell the word that opens Eleanor's spare box.",
       "hints": [
-        "Think of your first clue: the great hall of trains.",
-        "What is painted on its green ceiling? More than one!"
+        "Remember Grand Central? Look up at its green ceiling.",
+        "Gold ones are painted there. They shine in the night sky. S _ _ _ S."
       ],
       "successMessage": "Eleanor's spare box opens!",
       "transition": [
         "Inside is a folded note from 1926.",
-        "\"If my bird is lost, my song still lives,\" Maya reads.",
+        "Maya reads it. \"If my bird is lost, my song still lives.\"",
         "\"My family plays it on strings, with a bow.\""
       ],
       "orderFeedback": "The five tiles fit. What is painted on the ceiling? More than one.",
@@ -448,13 +450,13 @@
       "ending": [
         {
           "by": "speaker",
-          "text": "Someone heard the tin note and came first.",
+          "text": "Someone heard the tin note. They came first.",
           "speaker": "maya_chen",
           "portrait": "assets/seasons/season_04_newyork/characters/maya_base.webp"
         },
         {
           "by": "detective",
-          "text": "Someone in star boots, while the paint was wet.",
+          "text": "Someone in star boots. The paint was still wet.",
           "evidence": "s4_ep04_e1"
         },
         {
@@ -465,7 +467,7 @@
         },
         {
           "by": "narrator",
-          "text": "Far below, a ferry sails toward the Statue of Liberty."
+          "text": "Far below, a ferry sails. It goes to the Statue of Liberty."
         },
         {
           "by": "narrator",
@@ -474,7 +476,7 @@
       ]
     }
   },
-  "hook": "Someone is one step ahead on Eleanor's trail. Is it Otto the clockmaker?",
+  "hook": "Someone is one step ahead of you. Is it Otto the clockmaker?",
   "learningGoal": {
     "title": "Reading times: at 9:30, two hours, until",
     "titleKo": "시간 읽기: at 9:30, two hours, until"
@@ -486,11 +488,11 @@
       "Open Eleanor's spare box."
     ],
     "intro": [
-      "The Brooklyn Bridge. Stone towers, steel wires and the wind.",
+      "The Brooklyn Bridge. Stone towers, steel wires and wind.",
       "Below, boats sail on the East River.",
-      "Eleanor's brass bird should be on a bench here."
+      "Eleanor's brass bird should be here. It sits on a bench."
     ],
-    "caseSummary": "The brass bird is gone. Star prints in wet paint show when: between 9:30 and 11:30. Eleanor's tag tells what the bird looks like. A clockmaker sat on the bench at nine. Eleanor's spare box opened with STARS. Her family plays her song on strings.",
+    "caseSummary": "The brass bird is gone. Star prints are in the wet paint. So it was taken between 9:30 and 11:30. Eleanor's tag shows what the bird looks like. A clockmaker sat on the bench at nine. The spare box opened with STARS. Her family plays her song on strings.",
     "place": "BROOKLYN BRIDGE",
     "keyWords": [
       "wet",

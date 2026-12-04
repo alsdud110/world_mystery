@@ -6,9 +6,9 @@
   "actId": "act3",
   "title": "The Lark's Song",
   "synopsis": [
-    "Belvedere Castle stands on its rock above the pond.",
-    "You have Eleanor's egg. Rosa has Eleanor's song.",
-    "After a hundred years, the Silver Lark is waiting."
+    "Belvedere Castle stands on its rock. Below it is the pond.",
+    "You have Eleanor's egg. Rosa has her song.",
+    "The Silver Lark has waited a hundred years."
   ],
   "goal": "Follow Eleanor's last steps, wake the Silver Lark and decide what to do with it.",
   "characters": [
@@ -36,12 +36,12 @@
             {
               "id": "owl_nest",
               "label": "The owl with a nest",
-              "feedback": "A round nest, yes. But the plate says a lark, not an owl."
+              "feedback": "A round nest, yes. But the plate says a lark. This is an owl."
             },
             {
               "id": "lark_plain",
               "label": "The lark with no nest",
-              "feedback": "A lark with open wings, yes. But where would the egg go?"
+              "feedback": "A lark with open wings, yes. But where is the nest?"
             },
             {
               "id": "lark_nest",
@@ -92,29 +92,29 @@
         "title": "The East Wall",
         "location": "BELVEDERE CASTLE",
         "story": [
-          "You climb the castle tower, step by step.",
-          "At the top, the whole park spreads out below.",
-          "\"Now face the wall the egg named,\" Rosa says. \"East!\""
+          "You climb the castle tower. Step by step.",
+          "At the top, you see the whole park.",
+          "Rosa says, \"Now face the wall the egg named. East!\""
         ],
         "letterIntro": "A small brass plate in the floor says:",
-        "letter": "Three stone birds sit on my east wall.\nMy Lark's door is under one of them.\nIt is a lark, with its wings open.\nBelow it is a round nest the size of an egg.\n— E. H.",
+        "letter": "Three stone birds sit on my east wall.\nMy Lark's door is under one of them.\nIt is a lark. Its wings are open.\nBelow it is a round nest the size of an egg.\n— E. H.",
         "question": "Which stone bird hides the Lark's door?",
         "hints": [
-          "Find the brass plate in the floor and read it first.",
-          "Check two things on each bird: is it a lark? Is there a nest?"
+          "Find the brass plate in the floor. Read it first.",
+          "Check each bird. Is it a lark? Is there a nest?"
         ],
         "successMessage": "You found the stone lark!",
         "transition": [
-          "Under the stone lark is a round nest, just the size of an egg.",
-          "In the nest lie two small silver letters: R and O.",
-          "\"Eleanor's last puzzle has begun,\" Maya says."
+          "Under the stone lark is a round nest. It is just the size of an egg.",
+          "Two small silver letters lie in the nest. They are R and O.",
+          "Maya says, \"Eleanor's last puzzle has begun.\""
         ],
         "mapX": 0.45,
         "mapY": 0.12,
         "clue": {
           "title": "The Stone Lark",
           "value": "THE EAST WALL · SILVER LETTERS R, O",
-          "note": "The stone lark's nest fits the brass egg. Two silver letters lay in it: R and O.",
+          "note": "The stone lark's nest fits the brass egg. Two silver letters lay in it. They were R and O.",
           "symbol": "feather"
         },
         "evidence": {
@@ -133,9 +133,9 @@
             "measuredOn": "sha256:d14949828bc917205ab99f4c1da93ebac3bf5e8d6ef5df30aa0a3517cc0af04e"
           },
           "place": "The castle tower",
-          "task": "Look around the top of the tower. What did Eleanor leave here?",
+          "task": "Look around the top of the tower. What did Eleanor leave?",
           "nextTask": "Which stone bird is the Lark's door? Look at the east wall.",
-          "missLine": "Nothing here. Find Eleanor's brass plate in the floor.",
+          "missLine": "Nothing here. Find the brass plate in the floor.",
           "guideAt": [
             795,
             900
@@ -195,13 +195,13 @@
                 985,
                 707
               ],
-              "line": "This is the west wall. The egg named the opposite way."
+              "line": "This is the west wall. The egg named the other way."
             },
             {
               "id": "east",
               "kind": "choice",
               "title": "THE EAST WALL",
-              "label": "The stone wall on the right, with carved birds",
+              "label": "The stone wall on the right. It has carved birds.",
               "areas": [
                 [
                   1100,
@@ -215,7 +215,7 @@
                 152
               ],
               "requires": "plate",
-              "lockedLine": "Carved stone birds. But which one? Find Eleanor's words first.",
+              "lockedLine": "Carved stone birds. But which one? Read Eleanor's words first.",
               "unreadLine": "Read the brass plate first."
             }
           ],
@@ -230,11 +230,11 @@
                   690
                 ]
               ],
-              "line": "The pond, the trees and the city's towers far away."
+              "line": "The pond, the trees and the city far away."
             }
           ],
           "choiceTitle": "THE EAST WALL",
-          "choiceHow": "Which stone bird is a lark with open wings and a round nest below it? Tap one bird.",
+          "choiceHow": "Find a lark with open wings. A round nest is below it. Tap one bird.",
           "choicePixels": {
             "width": 1024,
             "height": 1024
@@ -243,17 +243,17 @@
             {
               "optionId": "owl_nest",
               "picture": "assets/seasons/season_04_newyork/cases/case_12/stone_owl_nest.webp",
-              "description": "a carved stone owl with folded wings, a round nest below it"
+              "description": "A stone owl. Its wings are folded. A round nest is below it."
             },
             {
               "optionId": "lark_plain",
               "picture": "assets/seasons/season_04_newyork/cases/case_12/stone_lark_plain.webp",
-              "description": "a carved stone lark with open wings, plain stone below it"
+              "description": "A stone lark. Its wings are open. Plain stone is below it."
             },
             {
               "optionId": "lark_nest",
               "picture": "assets/seasons/season_04_newyork/cases/case_12/stone_lark_nest.webp",
-              "description": "a carved stone lark with open wings, a round nest below it"
+              "description": "A stone lark. Its wings are open. A round nest is below it."
             }
           ],
           "opening": [
@@ -266,7 +266,7 @@
         "discovery": {
           "type": "clueFound",
           "title": "THE LARK'S DOOR",
-          "detail": "The nest is the size of the brass egg. And it holds two silver letters."
+          "detail": "The nest is the size of the brass egg. It holds two silver letters."
         }
       }
     },
@@ -308,7 +308,7 @@
         "assetNeeds": [],
         "status": "ready",
         "notes": [
-          "Letter: the three things the team knows. Before the song, the egg (Eleanor's steps, Case 09); the song starts with the bird's notes (Karl, Case 06) and ends with the family's (Grandma Ana, Case 08). 'Ring the castle bell' and 'Play C, A, B' are decoys. Three more silver letters (E, D, M) appear when the stone opens."
+          "Letter: the three things the team knows. First the egg, then the song (Eleanor's steps, Case 09); the song starts with the bird's notes, E, G, G (Karl, Case 06), and ends with the family's, D, A, D (Grandma Ana, Case 08) — both said again here so nobody must recall them from many missions back. 'Ring the castle bell' and 'Play C, A, B' are decoys. Three more silver letters (E, D, M) appear when the stone opens."
         ]
       },
       "clueInputs": [
@@ -335,41 +335,41 @@
       "learning": {
         "dependency": "essential",
         "level": "application",
-        "objective": "starts with, ends with, before를 읽고 달걀과 노래의 앞·뒤 절반을 순서대로 놓는다.",
+        "objective": "First, Then, starts with, end를 읽고 달걀과 노래의 앞·뒤 절반을 순서대로 놓는다.",
         "skill": "grammarInContext",
         "expressions": [
           "The song starts with the notes on the bird's wing.",
-          "Before the song, put my brass egg in the nest."
+          "First, put my brass egg in the nest."
         ]
       },
       "play": {
         "title": "The Whole Song",
         "location": "BELVEDERE CASTLE",
         "story": [
-          "Rosa lifts her violin to her chin.",
-          "You hold the brass egg over the stone nest.",
-          "\"Let's do it the way Eleanor wrote it,\" Maya says."
+          "Rosa lifts her violin.",
+          "You hold the egg over the nest.",
+          "Maya says, \"Let's do it Eleanor's way.\""
         ],
         "letterIntro": "Your Notebook says:",
-        "letter": "ELEANOR: Before the song, put my brass egg in the nest.\nKARL: The song starts with the notes on the bird's wing.\nGRANDMA ANA: Our family keeps the end of the song.\nMAYA: Dexter guessed C, A, B. He was wrong.",
+        "letter": "ELEANOR: First, put my brass egg in the nest. Then play my song.\nKARL: The song starts with the notes on the bird's wing. They are E, G, G.\nGRANDMA ANA: Our family keeps the end of the song. It is D, A, D.\nMAYA: Dexter guessed C, A, B. He was wrong.",
         "question": "Wake the Lark. Put the steps in order.",
         "hints": [
-          "Eleanor says what comes before the song.",
-          "Which notes start the song? Which notes end it?"
+          "Eleanor says what comes first.",
+          "The egg first. Then E, G, G. Last, D, A, D."
         ],
         "successMessage": "The stone slides open!",
         "transition": [
-          "The egg clicks into the nest. Rosa plays: E, G, G... D, A, D.",
-          "With a deep sound, a stone in the wall slides open.",
-          "Inside, something silver shines. And three more letters: E, D, M."
+          "The egg clicks into the nest. Rosa plays. E, G, G... D, A, D.",
+          "There is a deep sound. A stone in the wall slides open.",
+          "Inside, something silver shines. There are three more letters: E, D, M."
         ],
-        "orderFeedback": "Start with what comes before the song. Then the start, then the end.",
+        "orderFeedback": "The egg first. Then the start, then the end.",
         "mapX": 0.45,
         "mapY": 0.12,
         "clue": {
           "title": "The Song Is Played",
           "value": "EGG · E, G, G · D, A, D · LETTERS E, D, M",
-          "note": "The egg in the nest and the whole song opened the wall. Three more silver letters: E, D, M.",
+          "note": "The egg and the song opened the wall. Three more silver letters: E, D, M.",
           "symbol": "feather"
         },
         "evidence": {
@@ -394,7 +394,7 @@
               },
               {
                 "by": "detective",
-                "text": "Then we follow her words, one by one."
+                "text": "Then we follow her words. One by one."
               }
             ],
             "finishLabel": "READ YOUR NOTEBOOK"
@@ -403,7 +403,7 @@
         "discovery": {
           "type": "storyDiscovery",
           "title": "THE WALL OPENS",
-          "detail": "Eleanor's machine still works after a hundred years."
+          "detail": "Eleanor's machine still works. It is a hundred years old!"
         }
       }
     },
@@ -458,35 +458,35 @@
         "title": "Eleanor's Letter",
         "location": "BELVEDERE CASTLE",
         "story": [
-          "Inside the wall sits a small silver cage.",
-          "In it, a silver bird with folded wings sleeps.",
-          "A letter is tied to the cage with a red ribbon."
+          "A small silver cage sits inside the wall.",
+          "A silver bird sleeps in it. Its wings are folded.",
+          "A letter is tied to the cage. It has a red ribbon."
         ],
         "letterIntro": "Eleanor's letter says:",
-        "letter": "To the child who found me,\nYou read every clue carefully. Thank you.\nDo not keep my Lark. Do not sell it.\nLet every child of the city hear its song.\nWhen you give something to everyone, you share it.\n— Eleanor Hart",
+        "letter": "To the child who found me,\nYou read every clue. Thank you.\nDo not keep my Lark. Do not sell it.\nLet every child of the city hear its song.\nWhen you give something to everyone, you share it.\n— Eleanor Hart",
         "question": "What does Eleanor want you to do with the Lark?",
         "prompt": "_____ it with every child of the city.",
         "hints": [
-          "Read the line that says what not to do. Then the next line.",
+          "Find the line about what not to do. Then read the next line.",
           "The last line tells you the word."
         ],
         "successMessage": "You know Eleanor's wish!",
         "transition": [
-          "Rosa reads the letter twice, smiling and crying.",
-          "Two more silver letters fall from it: F and E.",
-          "The little cage has a letter lock on its door."
+          "Rosa reads the letter twice. She smiles and cries.",
+          "Two more silver letters fall out: F and E.",
+          "The little cage has a letter lock."
         ],
         "feedback": {
           "KEEP": "Eleanor says: do not keep my Lark. Read the next line.",
-          "SELL": "Eleanor says: do not sell it. What does she want instead?"
+          "SELL": "Eleanor says: do not sell it. What does she want?"
         },
-        "orderFeedback": "Check your spelling. It is the word in the last line.",
+        "orderFeedback": "Check your spelling. The word is in the last line.",
         "mapX": 0.45,
         "mapY": 0.12,
         "clue": {
           "title": "Eleanor's Wish",
           "value": "SHARE IT · LETTERS F, E",
-          "note": "Eleanor wants the Lark shared with every child of the city. Two silver letters: F and E.",
+          "note": "Eleanor wants the Lark shared. It is for every child of the city. Two silver letters: F and E.",
           "symbol": "letter"
         },
         "evidence": {
@@ -498,7 +498,7 @@
         "discovery": {
           "type": "storyDiscovery",
           "title": "A GIFT FOR EVERYONE",
-          "detail": "The Lark was never meant to be owned. It was meant to be heard."
+          "detail": "No one should own the Lark. It is for everyone to hear."
         }
       }
     }
@@ -591,8 +591,8 @@
       "location": "BELVEDERE CASTLE",
       "story": [
         "The cage door has seven letter rings.",
-        "You lay the silver letters on the stone, one by one.",
-        "A line is written on the cage's tiny door."
+        "You lay the silver letters on the stone. One by one.",
+        "A line is written on the tiny door."
       ],
       "letterIntro": "The cage door says:",
       "letter": "You found my seven silver letters: R, O, E, D, M, F, E.\nMy cage opens with what every bird needs most.\nThe green lady in the harbor stands for it.\nHer name, Liberty, means the same thing.",
@@ -603,9 +603,9 @@
       ],
       "successMessage": "The cage opens. The Silver Lark sings!",
       "transition": [
-        "The Lark opens its silver wings and sings: E, G, G, D, A, D.",
-        "People in the park stop and look up at the tower.",
-        "After a hundred years, Eleanor's song is free."
+        "The Lark opens its silver wings. It sings: E, G, G, D, A, D.",
+        "People in the park look up at the tower.",
+        "Eleanor's song is free. It waited a hundred years."
       ],
       "orderFeedback": "The seven letters fit. What does Liberty mean?",
       "mapX": 0.45,
@@ -626,7 +626,7 @@
         },
         {
           "by": "speaker",
-          "text": "A hundred years, and it still sings. Wonderful work.",
+          "text": "A hundred years, and it still sings. Good work.",
           "speaker": "otto_brandt",
           "portrait": "assets/seasons/season_04_newyork/characters/otto_base.webp"
         },
@@ -637,7 +637,7 @@
         },
         {
           "by": "speaker",
-          "text": "Then it will sing in the library, every Saturday.",
+          "text": "Then it will sing in the library. Every Saturday.",
           "speaker": "harold_brooks",
           "portrait": "assets/seasons/season_04_newyork/characters/harold_base.webp"
         },
@@ -649,12 +649,12 @@
         },
         {
           "by": "narrator",
-          "text": "Over Central Park, a real lark answers the silver one."
+          "text": "A real lark answers the silver one. It sings over Central Park."
         }
       ]
     }
   },
-  "hook": "The Silver Lark sings again. What other songs is New York keeping?",
+  "hook": "The Silver Lark sings again. What other songs does New York keep?",
   "learningGoal": {
     "title": "Starts with, ends with: putting it all together",
     "titleKo": "starts with, ends with: 모든 단서 모으기"
@@ -667,10 +667,10 @@
     ],
     "intro": [
       "Central Park, early in the morning.",
-      "Belvedere Castle stands on its rock above the pond.",
-      "Rosa has her violin. You have the brass egg."
+      "Belvedere Castle stands on its rock. Below it is the pond.",
+      "Rosa has her violin. You have the egg."
     ],
-    "caseSummary": "On the castle's east wall, the stone lark's nest fit the brass egg. Rosa played the whole song, E, G, G, D, A, D, and the wall opened. Eleanor's letter asked you to share the Lark with every child of the city. Seven silver letters spelled FREEDOM, and the Silver Lark sang again.",
+    "caseSummary": "On the castle's east wall is a stone lark. Its nest fit the brass egg. Rosa played the whole song. It was E, G, G, D, A, D. The wall opened. Eleanor's letter asked you to share the Lark. It is for every child of the city. Seven silver letters spelled FREEDOM. The Silver Lark sang again.",
     "place": "CENTRAL PARK",
     "keyWords": [
       "east",

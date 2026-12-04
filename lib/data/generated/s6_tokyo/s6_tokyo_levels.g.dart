@@ -148,12 +148,12 @@ const s6TokyoInfoLevels = <Difficulty, Map<String, List<String>>>{
       'Your first case begins\nin an old ramen shop in Asakusa.',
     ],
     'outro': [
-      'Once again, Hoshi-ya\'s broth is made with every one of its seven steps.',
-      'The recipe is safe at last, and one day it will be Taiga who cooks it.',
+      'Once again, Hoshi-ya\'s celebrated broth simmers through every one of its seven steps, exactly as the recipe intended.',
+      'The recipe is safe at last, and one day it will be Taiga, the young apprentice, who faithfully cooks it.',
     ],
     'finale': [
-      'Tokyo moves fast and looks to the future, yet it holds on to its old flavours.',
-      'This time, the trail you followed was a recipe, one careful step at a time.',
+      'Although Tokyo races relentlessly towards the future, it still cherishes the flavours of its past.',
+      'This time, the trail you pursued was an inherited recipe, which you reconstructed one painstaking step at a time.',
     ],
   },
 };

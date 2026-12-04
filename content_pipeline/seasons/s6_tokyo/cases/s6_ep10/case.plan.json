@@ -99,6 +99,8 @@
         "story": [
           "You wait upstairs in Mr. Kaneda's office.",
           "Officer Ishida stands by the door.",
+          "Officer Ishida remembers Friday night.",
+          "\"At 11:20 PM, I saw a tall man. He wore a grey cap.\"",
           "A note lies on the desk."
         ],
         "letterIntro": "A note on the desk:",
@@ -106,7 +108,7 @@
         "question": "Which find did Officer Ishida see at 11:20 PM?",
         "hints": [
           "Read each line of the note. Find each thing.",
-          "Think of Officer Ishida's words. What did the man wear?"
+          "Officer Ishida saw a grey cap at 11:20 PM."
         ],
         "successMessage": "The grey cap! Officer Ishida knows it.",
         "transition": [
@@ -654,11 +656,11 @@
           "Officer Ishida reads it. His eyes go wide."
         ],
         "letterIntro": "The travel sheet, and your notebook:",
-        "letter": "Guest book: Friday, 8 PM, back-door table: K.\nRiku: near midnight, the man told a taxi \"Ginza.\"\nTravel sheet: Saturday, in at Ginza 9:40 AM.\nThen out at Tokyo, 9:52 AM.\nLocker 0815 was locked six minutes later.\nLockers keep things 3 days. Then the Lost and Found.",
+        "letter": "Guest book: Friday, 8 PM, back-door table: K.\nRiku: Friday, near midnight, the man told a taxi \"Ginza.\"\nTravel sheet: Saturday, in at Ginza 9:40 AM.\nThen out at Tokyo, 9:52 AM.\nLocker 0815 was locked at 9:58 AM, six minutes later.\nLockers keep things 3 days. Then the Lost and Found.",
         "question": "Put Friday night and Saturday morning in order.",
         "hints": [
-          "Two cards have times. Read the sheet's times.",
-          "Friday comes before Saturday. Is 9:40 before 9:52?"
+          "Every card shows its day and time.",
+          "Friday: 8 PM, then the taxi. Saturday: 9:40, 9:52, 9:58."
         ],
         "successMessage": "Six minutes before the locker, he was at Tokyo Station!",
         "transition": [
@@ -691,34 +693,34 @@
             {
               "id": "ginza",
               "title": "In at Ginza",
-              "text": "His train card goes in at Ginza."
+              "text": "Sat 9:40 AM · His train card goes in at Ginza."
             },
             {
               "id": "boat",
               "title": "The 7:20 PM boat",
-              "text": "A water-bus ticket. It is from Thursday.",
+              "text": "Thu 7:20 PM · A water-bus ticket. It is from Thursday.",
               "discard": true
             },
             {
               "id": "dinner",
               "title": "K. by the back door",
-              "text": "K. eats at the back-door table.",
+              "text": "Fri 8 PM · K. eats at the back-door table.",
               "anchor": "FRI 8 PM"
             },
             {
               "id": "tokyo",
               "title": "Out at Tokyo",
-              "text": "His train card comes out at Tokyo Station."
+              "text": "Sat 9:52 AM · His train card comes out at Tokyo Station."
             },
             {
               "id": "taxi",
               "title": "A taxi to Ginza",
-              "text": "The man with the tube takes a taxi."
+              "text": "Fri, near midnight · The man with the tube takes a taxi."
             },
             {
               "id": "locker",
               "title": "Locker 0815",
-              "text": "Locker 0815 is locked.",
+              "text": "Sat 9:58 AM · Locker 0815 is locked.",
               "anchor": "SAT 9:58 AM"
             }
           ],
@@ -726,7 +728,7 @@
             {
               "earlier": "dinner",
               "later": "taxi",
-              "line": "Riku: near midnight, the man told a taxi \"Ginza.\""
+              "line": "Riku: Friday, near midnight, the man told a taxi \"Ginza.\""
             },
             {
               "earlier": "taxi",
@@ -741,7 +743,7 @@
             {
               "earlier": "tokyo",
               "later": "locker",
-              "line": "Locker 0815 was locked six minutes later."
+              "line": "Locker 0815 was locked at 9:58 AM, six minutes later."
             }
           ]
         },

@@ -6,9 +6,9 @@
   "actId": "act3",
   "title": "The Stolen Song",
   "synopsis": [
-    "Rosa plays at Bethesda Terrace in Central Park.",
-    "The TV crew films her. Ten minutes later, her music box is gone.",
-    "Who took the song, and where did they go?"
+    "Rosa plays at Bethesda Terrace. It is in Central Park.",
+    "The TV crew films her. At 2:10, her music box is gone.",
+    "Who took the song? Where did they go?"
   ],
   "goal": "Find who took Rosa's music box, where they went and what they still do not know.",
   "characters": [
@@ -36,12 +36,12 @@
             {
               "id": "maya",
               "label": "Maya, by the fountain",
-              "feedback": "Maya stood by the fountain, far from the case. Who stood right next to it?"
+              "feedback": "Maya stood by the fountain. That is far from the case. Who stood right next to it?"
             },
             {
               "id": "nora",
               "label": "Nora, on the steps",
-              "feedback": "Nora was up on the steps with her camera, far away. Read again."
+              "feedback": "Nora was up on the steps. That is far away. Read again."
             },
             {
               "id": "dexter",
@@ -86,19 +86,19 @@
         "location": "BETHESDA TERRACE",
         "story": [
           "Rosa plays by the angel fountain. A crowd listens.",
-          "Dexter's crew films her, smiling and clapping.",
+          "Dexter's crew films her. Dexter smiles and claps.",
           "Then Rosa cries out. \"My music box! It's gone!\""
         ],
         "letterIntro": "Rosa's notes say:",
-        "letter": "At 2:00, I put my music box in my open violin case.\nMaya stood by the fountain, far from my case.\nNora was up on the steps with her camera, far away.\nDexter stood behind my violin case, right next to it.\nAt 2:10, the box was gone.",
-        "question": "Who was close enough to take the box?",
+        "letter": "At 2:00, I put my music box down. It was in my open violin case.\nMaya stood by the fountain, far from my case.\nNora was up on the steps with her camera, far away.\nDexter stood behind my violin case, right next to it.\nAt 2:10, the box was gone.",
+        "question": "Who was close to the box?",
         "hints": [
-          "Find the words 'far' in the notes. Those people were not close.",
-          "Who stood right next to the case?"
+          "Find the word 'far'. Those people were not close.",
+          "Who stood next to the case?"
         ],
-        "successMessage": "You found who was close to the box!",
+        "successMessage": "You found who was close!",
         "transition": [
-          "Only Dexter stood right next to the case.",
+          "Only Dexter was next to the case.",
           "And now Dexter is gone. So is his black bag.",
           "Wet star prints run up the terrace steps."
         ],
@@ -107,7 +107,7 @@
         "clue": {
           "title": "Behind the Case",
           "value": "2:00 – 2:10 · DEXTER NEXT TO THE CASE",
-          "note": "Dexter stood right next to Rosa's violin case when her music box went missing.",
+          "note": "Rosa's music box went missing. Dexter stood right by her case.",
           "symbol": "bag"
         },
         "evidence": {
@@ -119,7 +119,7 @@
         "discovery": {
           "type": "deduction",
           "title": "THE SONG IS STOLEN",
-          "detail": "Dexter was next to the case, and now he is gone. Where did he go?"
+          "detail": "Dexter was next to the case. Now he is gone. Where did he go?"
         }
       }
     },
@@ -138,21 +138,21 @@
             {
               "id": "clock",
               "label": "The building with a clock on top",
-              "feedback": "This roof has a big round clock. Nora says a glass star.",
-              "altText": "a tall building near Times Square with a big round clock on its roof",
+              "feedback": "This roof has a round clock. Nora says a glass star.",
+              "altText": "a tall building near Times Square. On top: a big round clock.",
               "picture": "assets/seasons/season_04_newyork/cases/case_10/building_clock.webp"
             },
             {
               "id": "star",
               "label": "The building with a star on top",
-              "altText": "a tall building near Times Square with a big glass star on its roof",
+              "altText": "a tall building near Times Square. On top: a big glass star.",
               "picture": "assets/seasons/season_04_newyork/cases/case_10/building_star.webp"
             },
             {
               "id": "spire",
               "label": "The building with a needle on top",
-              "feedback": "This roof has a tall needle. Nora says a glass star.",
-              "altText": "a tall building near Times Square with a tall thin needle on its roof",
+              "feedback": "This roof has a tall needle. Nora says a star.",
+              "altText": "a tall building near Times Square. On top: a thin needle.",
               "picture": "assets/seasons/season_04_newyork/cases/case_10/building_spire.webp"
             }
           ]
@@ -192,29 +192,29 @@
         "title": "Nora's Message",
         "location": "BETHESDA TERRACE",
         "story": [
-          "Nora runs down the steps, her camera bumping.",
+          "Nora runs down the steps. Her camera bumps.",
           "\"I can't stay. He will see me,\" she whispers.",
-          "A minute later, a message comes to Maya's phone."
+          "Then Maya's phone beeps. It is a message."
         ],
         "letterIntro": "Nora's message says:",
         "letter": "I'm sorry. I should have told you before.\nDexter took a taxi to our studio.\nIt is near Times Square,\nin the building with a big glass star on its roof.\nPlease come. — Nora",
         "question": "Which building is Dexter's studio?",
         "hints": [
-          "Read what is on the studio's roof.",
-          "Look at the top of each building."
+          "What is on the studio's roof?",
+          "Look at each building's top."
         ],
         "successMessage": "You found Dexter's studio!",
         "transition": [
-          "A tall building with a big glass star on its roof.",
-          "\"Nora wants to help us,\" Maya says.",
-          "By the steps, Rosa picks up a page that someone dropped."
+          "A tall building. On top: a big glass star.",
+          "\"Nora wants to help,\" Maya says.",
+          "A page lies by the steps. Someone dropped it. Rosa picks it up."
         ],
         "mapX": 0.45,
         "mapY": 0.15,
         "clue": {
           "title": "The Glass Star",
           "value": "THE STUDIO WITH A GLASS STAR ON ITS ROOF",
-          "note": "Dexter took a taxi to his studio, near Times Square, under a big glass star.",
+          "note": "Dexter took a taxi to his studio. It is near Times Square. It has a big glass star.",
           "symbol": "frame"
         },
         "evidence": {
@@ -227,7 +227,7 @@
         "discovery": {
           "type": "newLead",
           "title": "NORA'S CHOICE",
-          "detail": "Nora is on your side now. Dexter is at the studio with the glass star."
+          "detail": "Nora is on your side now. Dexter is under the glass star."
         }
       }
     },
@@ -284,9 +284,9 @@
         "title": "The Dropped Page",
         "location": "BETHESDA TERRACE",
         "story": [
-          "The page is torn from a small pocket notebook.",
+          "The page is torn. It is from a small notebook.",
           "The writing is fast and messy.",
-          "\"I have seen this writing before,\" Maya says."
+          "\"I know this writing,\" Maya says."
         ],
         "letterIntro": "The dropped page says:",
         "letter": "The bird: E, G, G. Got it.\nThe girl's box: the end of the song. Got it today!\nThe last place: ??? The keeper would not tell me.\nI said 'palace'. Wrong!\nI still need the last place.",
@@ -294,25 +294,25 @@
         "prompt": "He does not know the last _____.",
         "hints": [
           "Which line has question marks?",
-          "Read the last line of the page."
+          "Read the page's last line."
         ],
         "successMessage": "You know what he is missing!",
         "transition": [
-          "He has the bird and the box, but not the castle.",
-          "The writing is the same as the note in the TV truck.",
+          "He has the bird and the box. He does not know the castle.",
+          "It matches the TV truck note.",
           "Dexter wrote both."
         ],
         "feedback": {
-          "SONG": "He says he got the song's end today. Read the third line.",
+          "SONG": "He got the song's end today. Read the third line.",
           "BIRD": "He says 'Got it' for the bird. What has question marks?"
         },
-        "orderFeedback": "Check your spelling. It is the word in the last line.",
+        "orderFeedback": "Check your spelling. Look at the last line.",
         "mapX": 0.45,
         "mapY": 0.15,
         "clue": {
           "title": "Dexter's Page",
           "value": "HE HAS THE SONG · NOT THE PLACE",
-          "note": "Dexter has the bird and Rosa's box. But he does not know the castle.",
+          "note": "Dexter has the bird and Rosa's box. He does not know the castle.",
           "symbol": "letter"
         },
         "evidence": {
@@ -393,19 +393,19 @@
       "story": [
         "Rosa wipes her eyes. Then she smiles a little.",
         "\"He thinks he has the only copy,\" she says.",
-        "She opens a small pocket inside her violin case. It has a letter lock."
+        "Her case has a small pocket. It has a letter lock."
       ],
       "letterIntro": "Rosa says:",
-      "letter": "I know the end of the song by heart.\nGrandma Ana wrote it in her note: three notes.\nMy case opens with those three notes.\nInside, I keep a copy of the whole song.",
+      "letter": "I know the end of the song by heart.\nGrandma Ana wrote it down. It is three notes.\nMy case opens with those three notes.\nInside is a copy of the song.",
       "question": "Spell the three notes that open Rosa's violin case.",
       "hints": [
-        "Open Grandma Ana's note in your Notebook.",
-        "The end of Eleanor's song: three letters."
+        "Open Grandma Ana's note.",
+        "Read Grandma Ana's note again. It says the end of the song."
       ],
       "successMessage": "Rosa's case opens!",
       "transition": [
         "Inside is a folded page: E, G, G, D, A, D.",
-        "\"We still have the whole song,\" Rosa says.",
+        "\"We still have the song,\" Rosa says.",
         "\"Now let's get my box back.\""
       ],
       "orderFeedback": "The three tiles fit. What did Grandma Ana's note say?",
@@ -427,45 +427,45 @@
         },
         {
           "by": "detective",
-          "text": "Dexter was right next to your case.",
+          "text": "Dexter was next to your case.",
           "evidence": "s4_ep10_e1"
         },
         {
           "by": "speaker",
-          "text": "And Nora told us where he went.",
+          "text": "Nora told us where he went.",
           "speaker": "maya_chen",
           "portrait": "assets/seasons/season_04_newyork/characters/maya_base.webp"
         },
         {
           "by": "speaker",
-          "text": "I will open the studio door for you. Hurry!",
+          "text": "I will open the studio door. Hurry!",
           "speaker": "nora_bell",
           "portrait": "assets/seasons/season_04_newyork/characters/nora_base.webp"
         },
         {
           "by": "narrator",
-          "text": "Above Times Square, a glass star shines."
+          "text": "A glass star shines. It is above Times Square."
         }
       ]
     }
   },
-  "hook": "Dexter has the bird and the box. Can you prove he took the page, too?",
+  "hook": "Dexter has the bird and box. Did he take the page, too? Prove it.",
   "learningGoal": {
     "title": "Where people stand: behind, next to, far from",
     "titleKo": "위치 표현: behind, next to, far from"
   },
   "play": {
     "objectives": [
-      "Find who was next to the music box.",
+      "Find who stood by the box.",
       "Find Dexter's studio.",
       "Read the dropped page."
     ],
     "intro": [
-      "Central Park. Green trees, a lake and an angel on a fountain.",
+      "Central Park. Green trees and a lake. An angel stands on a fountain.",
       "Rosa plays here on Wednesdays.",
-      "Today, Dexter's crew has come to film her."
+      "Today, Dexter's crew is here. They film her."
     ],
-    "caseSummary": "Rosa's music box vanished while Dexter stood next to it. Nora sent you to his studio. His dropped page is in the same writing as the truck note. He has the bird and the box, but not the castle. Rosa still has a copy of the song.",
+    "caseSummary": "Rosa's music box was lost. Dexter stood next to it. Nora sent you to his studio. His dropped page matches the truck note. He has the bird and the box. He does not know the castle. Rosa has a copy of the song.",
     "place": "CENTRAL PARK",
     "keyWords": [
       "behind",
