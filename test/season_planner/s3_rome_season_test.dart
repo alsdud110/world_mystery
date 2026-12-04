@@ -171,6 +171,9 @@ void main() {
         'ev_order_card', 'ev_aldo_photo', 'ev_loan_page', 'ev_livia_drawing', 'ev_city_plan', 'ev_owl_mosaic',
         // Its opening's city at night.
         'prologue',
+        // Tokyo-style places for M2/M3 (2026-11-28, ac9658a).
+        'trevi_steps', 'trevi_third_step', 'fiori_box_row', 'fiori_lemon_crates', 'steps_flower_pots', 'steps_view_down',
+        'forum_sacred_road', 'forum_pine_edge', 'civetta_fence_gap', 'civetta_site_gate', 'office_window', 'valli_desk',
       };
       for (final a in assets) {
         final isMade = made.contains('${a['assetId']}'.split('.').last);
@@ -194,11 +197,11 @@ void main() {
       }
     });
 
-    test('the planner calls no API, and the cost is an estimate; the 61 made by the asset pipeline are counted', () {
+    test('the planner calls no API, and the cost is an estimate; the 73 made by the asset pipeline are counted', () {
       final a = report.summary['assets'] as Map;
       expect(report.summary['apiCalls'], 0);
       expect(a['estimatedUsd'], isA<double>());
-      expect(a['generated'], 61);
+      expect(a['generated'], 73);
       expect(a['planned'], 2, reason: 'the gold tiles and the owl scene: no screen shows them');
       expect(Directory(dir).listSync(recursive: true).whereType<File>().any((f) => f.path.endsWith('image_manifest.json')), isFalse);
     });

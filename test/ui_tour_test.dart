@@ -413,15 +413,13 @@ void main() {
     expect(find.text('6 / 6'), findsOneWidget);
     expect(find.text('5 / 5'), findsOneWidget); // clues
     expect(find.text('3'), findsOneWidget); // hints: 1 + 2
-    // The parent report asks a grown-up first.
+    // The parent report opens straight away (no gate since b4f47c4).
     await tapText(
       t,
       'VIEW MY DETECTIVE REPORT',
-      after: const Duration(milliseconds: 600),
+      after: const Duration(milliseconds: 1200),
     );
-    await shot('parent_gate');
-    await t.enterText(find.byType(TextField), gateAnswer(t));
-    await tapText(t, 'OK', after: const Duration(milliseconds: 1200));
+    expect(find.text('For grown-ups'), findsNothing, reason: 'no gate');
     await shot('report');
     await reveal(t, find.text('Words Checked'));
     expect(find.text('Words Checked'), findsOneWidget);

@@ -87,6 +87,9 @@ void main() {
 
       // C. The right code (7924, turned up from 0000), then OPEN THE BOX.
       Finder up(int i) => find.byTooltip('Lock ${i + 1} up');
+      // The page grew (its help line, Words): the arrows above OPEN THE BOX into view first.
+      await t.ensureVisible(up(0));
+      await t.pump();
       for (final (i, n) in const [(0, 7), (1, 9), (2, 2), (3, 4)]) {
         for (var k = 0; k < n; k++) {
           await t.tap(up(i));
@@ -98,6 +101,8 @@ void main() {
       expect([for (var i = 0; i < 4; i++) drum(i)], ['7', '9', '2', '4']);
       expect(showing(ArtAssets.royalBox.open), isFalse, reason: 'not open before OPEN THE BOX');
       await capture(t, 'final_code_$tag');
+      await t.ensureVisible(open);
+      await t.pump();
       await t.tap(open);
       // D. Mid-opening: shut and open pictures crossfade in exactly the same place.
       // (the scroll up, 500 ms, then the shake; the lid swings at 0.2–0.5 of 2.4 s)

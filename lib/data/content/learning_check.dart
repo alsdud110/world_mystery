@@ -80,6 +80,10 @@ abstract final class LearningCheck {
           for (final l in caseTalk.opening) l.text,
           for (final q in caseTalk.questions) q.text,
           for (final p in caseTalk.presents) p.prompt,
+          // The replies to the steps the talk cannot finish without: always heard.
+          for (final s in [...caseTalk.questions.map((q) => (q.id, q.beat)), ...caseTalk.presents.map((p) => (p.id, p.beat))])
+            if (caseTalk.finishWhen.contains(s.$1))
+              for (final l in s.$2) l.text,
         ],
         if (syllable != null)
           for (final b in syllable.blocks) b.line,
