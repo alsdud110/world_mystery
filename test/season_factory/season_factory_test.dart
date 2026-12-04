@@ -26,7 +26,7 @@ void main() {
     expect(needed, contains(id('prologue')), reason: 'its opening\'s city at night (prologue.hero)');
     expect(needed, isNot(contains(id('ev_gold_tiles'))), reason: 'the game writes the tiles');
     expect(needed, isNot(contains(id('scene_owl_reveal'))), reason: 'a story scene the generator has no table for');
-    expect(needed, hasLength(61));
+    expect(needed, hasLength(73), reason: '61, and the 12 M2/M3 places of 2026-11-28');
     for (final a in plan.assets.where((a) => needed.contains(a.assetId))) {
       expect(File(a.outputPath).existsSync(), isTrue, reason: '${a.assetId}: Rome has every picture it shows');
     }
@@ -145,7 +145,7 @@ void main() {
       expect(ImageBudgets.of('s7_seoulpilot'), 1.00);
       expect(ImageBudgets.of('s5_seoul'), 12.00, reason: 'Season 5 whole, approved 2026-11-06');
       expect(ImageBudgets.of('s6_unlisted'), isNull);
-      expect(ImageBudgets.of('s3_rome'), isNull, reason: 'Seasons 1–4 are made: none is listed');
+      expect(ImageBudgets.of('s3_rome'), 2.1, reason: 'its 12 M2/M3 places, approved 2026-11-28');
     });
 
     test('a file missing, or a budget that is not a number, never gives a budget', () {

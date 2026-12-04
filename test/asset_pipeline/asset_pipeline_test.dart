@@ -400,20 +400,21 @@ void main() {
     final plan = AssetPlan.load(manifest);
 
     // STEP 3-14: 47 pictures + 16 a puzzle shows (choice pictures of the
-    // looks round and picture choices).
-    test('63 pictures read, checked, no error', () {
+    // looks round and picture choices); + 12 M2/M3 places (2026-11-28).
+    test('75 pictures read, checked, no error', () {
       expect(plan.ok, isTrue, reason: plan.errors.join('\n'));
-      expect(plan.assets, hasLength(63));
+      expect(plan.assets, hasLength(75));
       expect(plan.seasonId, 's3_rome');
     });
 
     test('every reference made before the pictures drawn from it', () {
       final order = plan.schedule!.order;
-      expect(order, hasLength(63));
+      expect(order, hasLength(75));
       final drawn = plan.assets.where((a) => a.references.isNotEmpty).toList();
-      // 13 since the Rome integration: Livia's drawing is drawn on paper, not from the stone.
-      expect(drawn, hasLength(13));
-      expect(drawn.expand((a) => a.references), hasLength(14));
+      // 13 since the Rome integration: Livia's drawing is drawn on paper, not from the stone;
+      // + the 12 M2/M3 places, each drawn from its location.
+      expect(drawn, hasLength(25));
+      expect(drawn.expand((a) => a.references), hasLength(26));
       for (final a in drawn) {
         for (final r in a.references) {
           expect(order.indexOf(r), lessThan(order.indexOf(a.assetId)), reason: '$r before ${a.assetId}');
@@ -430,10 +431,10 @@ void main() {
       expect(total, greaterThan(2.0));
     });
 
-    test('the 18 place pictures wired at the files their case plans show; the others by what the game can show', () {
+    test('the 30 place pictures wired at the files their case plans show; the others by what the game can show', () {
       final wiring = AssetWiring.of(plan);
       final places = wiring.where((w) => w.asset.type == 'place').toList();
-      expect(places, hasLength(18));
+      expect(places, hasLength(30), reason: '18, and the 12 M2/M3 places of 2026-11-28');
       for (final w in places) {
         expect(plan.season!.places.singleWhere((p) => p.placeId == w.asset.subject).file, w.asset.outputPath);
         expect(w.missions, isNotEmpty, reason: w.asset.assetId);
@@ -444,7 +445,7 @@ void main() {
       // By where a case plan names the file, not by its type (STEP 3-15A):
       // every picture a generated mission shows (scene, choice, witness,
       // talk or ending face) goes in through the generator.
-      expect(AssetWiring.counts(wiring), {'wired': 47, 'wired_when_made': 0, 'ready_to_wire': 15, 'blocked': 0, 'not_supported': 1});
+      expect(AssetWiring.counts(wiring), {'wired': 59, 'wired_when_made': 0, 'ready_to_wire': 15, 'blocked': 0, 'not_supported': 1});
       expect({for (final w in wiring) if (w.status == WiringStatus.wired) w.asset.assetId.split('.').last}, {
         'cat_ruins', 'cast_workshop', 'cat_tito', 'cat_rosso', 'cat_luna', //
         'pantheon_hall', 'floor_stone_ship', 'floor_stone_lion', 'floor_stone_book', 'floor_stone_key', //
@@ -456,6 +457,9 @@ void main() {
         'char_bruno_base', 'char_bruno_site', 'char_pia_base', //
         'ev_real_piece', 'ev_yellow_helmet', 'room_bath', 'room_theatre', 'helmet_white_crane', 'helmet_yellow_plain', 'stone_lion', 'stone_street',
         'prologue', // the opening's city at night (prologue.hero)
+        // The M2/M3 places (2026-11-28).
+        'trevi_steps', 'trevi_third_step', 'fiori_box_row', 'fiori_lemon_crates', 'steps_flower_pots', 'steps_view_down',
+        'forum_sacred_road', 'forum_pine_edge', 'civetta_fence_gap', 'civetta_site_gate', 'office_window', 'valli_desk',
       }, reason: 'every picture a case or the opening shows, in assets/ (STEP 3-15A, 3-15B B1–B3)');
       final characters = wiring.where((w) => w.asset.type == 'character');
       for (final w in characters) {
@@ -567,7 +571,7 @@ void main() {
       expect(await AssetPipeline(plan: plan, studio: ImageStudio(api: api, editApi: api, findKey: () => null, log: log.add), log: log.add).run(), 0);
       expect(api.calls, 0);
       expect(_listing(Directory('content_pipeline')), before);
-      expect(log.join('\n'), contains('13 drawn from references'));
+      expect(log.join('\n'), contains('25 drawn from references'));
     });
   });
 

@@ -16,7 +16,6 @@ import 'package:world_mystery/features/game/game_providers.dart'
     show sharedPreferencesProvider;
 
 import 'helpers.dart';
-import 'parent_gate_test.dart' show gateAnswer;
 import 'reading_finders.dart';
 
 /// Pumps frames for [d] without waiting for looping animations to settle.
@@ -516,15 +515,13 @@ void main() {
       expect(find.text('6 / 6'), findsOneWidget);
       expect(find.text('5 / 5'), findsOneWidget); // clues
       expect(find.text('3'), findsOneWidget); // hints: 1 + 2
-      // The parent report asks a grown-up first.
+      // The parent report opens straight away (no gate since b4f47c4).
       await tapText(
         t,
         'VIEW MY DETECTIVE REPORT',
-        after: const Duration(milliseconds: 600),
+        after: const Duration(milliseconds: 1200),
       );
-      expect(find.text('For grown-ups'), findsOneWidget);
-      await t.enterText(find.byType(TextField), gateAnswer(t));
-      await tapText(t, 'OK', after: const Duration(milliseconds: 1200));
+      expect(find.text('For grown-ups'), findsNothing, reason: 'no gate');
       expect(find.text('Episode 01 Result'), findsOneWidget);
       await reveal(t, find.text('Words Checked'));
       expect(find.text('Words Checked'), findsOneWidget);
