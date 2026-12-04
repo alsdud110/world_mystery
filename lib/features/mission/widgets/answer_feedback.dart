@@ -7,6 +7,7 @@ import '../../../core/theme/app_tokens.dart';
 import '../../../core/utils/audio_service.dart';
 import '../../../data/models/discovery.dart';
 import '../../../data/models/mission.dart';
+import '../../../widgets/text_motion.dart';
 import '../../../widgets/banner_ad_area.dart';
 import '../../../widgets/detective_character.dart';
 import '../../../widgets/evidence_card.dart';
@@ -234,8 +235,9 @@ class _DiscoveryMomentState extends State<_DiscoveryMoment> with SingleTickerPro
                                     PlayerDetective(moment: moment, size: detectiveSize, entrance: false, halo: true),
                                     const SizedBox(height: AppSpace.xs),
                                   ],
-                                  Text(readingLines(d.type.cheer),
-                                      textAlign: TextAlign.center,
+                                  // Its letters rise one after another, a little longer than the label.
+                                  LetterRise(readingLines(d.type.cheer),
+                                      progress: _c.value / 0.35,
                                       style: AppText.cinematicPrompt(size: 28, color: AppColors.goldLight)),
                                   const SizedBox(height: AppSpace.sm),
                                   const OrnamentRule(color: AppColors.goldLight),

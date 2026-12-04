@@ -14,6 +14,7 @@ import '../../core/utils/audio_service.dart';
 import '../../data/mock/season1/season1_sounds.dart';
 import '../../data/mock/season_catalog.dart';
 import '../../data/models/mission_speech.dart';
+import '../../widgets/text_motion.dart';
 import '../../widgets/mission_words.dart';
 import '../../data/models/abbesses_puzzles.dart';
 import '../../data/models/case_talk.dart';
@@ -1889,8 +1890,13 @@ class _FinalMissionScreenState extends ConsumerState<FinalMissionScreen>
 
   Widget _solvedActions() => AnimatedBuilder(
     animation: _open,
-    builder: (context, child) =>
-        Opacity(opacity: ((_open.value - 0.8) / 0.2).clamp(0, 1), child: child),
+    builder: (context, _) => _solvedColumn(((_open.value - 0.8) / 0.2).clamp(0, 1)),
+  );
+
+  /// What follows a solve, as [shown] (0 → 1) of it has come in: the cheer's
+  /// letters rise and the reward counts up while it does.
+  Widget _solvedColumn(double shown) => Opacity(
+    opacity: shown,
     child: Column(
       mainAxisSize: MainAxisSize.min,
       crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -1899,18 +1905,18 @@ class _FinalMissionScreenState extends ConsumerState<FinalMissionScreen>
         // it paid, as the Discovery Moment shows it. No coins when none were
         // added; a case solved before earns nothing new and says so.
         if (_solvedNow && _xpEarned > 0) ...[
-          Text(
+          LetterRise(
             'You Made It!',
             key: const ValueKey('final-cheer'),
-            textAlign: TextAlign.center,
+            progress: shown,
             style: AppText.cinematicPrompt(size: 28, color: AppColors.goldLight),
           ),
           const SizedBox(height: AppSpace.sm),
           _firstSolve
-              ? Text(
+              ? CountUpText(
                   '+$_xpEarned XP${_coinsEarned > 0 ? '   ·   +$_coinsEarned COINS' : ''}',
-                  key: const ValueKey('final-reward'),
-                  textAlign: TextAlign.center,
+                  textKey: const ValueKey('final-reward'),
+                  progress: shown,
                   style: AppText.style(
                     AppText.body,
                     size: 16,

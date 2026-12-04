@@ -12,6 +12,7 @@ import '../../core/theme/app_colors.dart';
 import '../../core/theme/app_text.dart';
 import '../../core/theme/app_tokens.dart';
 import '../../core/utils/audio_service.dart';
+import '../../widgets/text_motion.dart';
 import '../../widgets/game_button.dart';
 import '../../widgets/art_assets.dart';
 import '../../widgets/game_dialog.dart';
@@ -780,29 +781,34 @@ class _TitleBlock extends StatelessWidget {
             _RiseIn(
               intro: intro,
               from: 0.12,
-              child: ConstrainedBox(
-                constraints: BoxConstraints(maxWidth: width * 0.58),
-                child: Column(
-                  children: [
-                    for (final word in const ['WORLD', 'MYSTERY'])
-                      FittedBox(
-                        fit: BoxFit.scaleDown,
-                        child: Text(
-                          word,
-                          maxLines: 1,
-                          softWrap: false,
-                          style:
-                              AppText.logo(
-                                size: size,
-                                color: AppColors.creamGold,
-                              ).copyWith(
-                                letterSpacing: size * 0.08,
-                                height: 1.08,
-                                shadows: lift,
-                              ),
+              // The name comes out of the haze, a little after it rises.
+              child: AnimatedBuilder(
+                animation: intro,
+                builder: (context, child) => BlurIn(progress: (intro.value - 0.12) / 0.7, child: child!),
+                child: ConstrainedBox(
+                  constraints: BoxConstraints(maxWidth: width * 0.58),
+                  child: Column(
+                    children: [
+                      for (final word in const ['WORLD', 'MYSTERY'])
+                        FittedBox(
+                          fit: BoxFit.scaleDown,
+                          child: Text(
+                            word,
+                            maxLines: 1,
+                            softWrap: false,
+                            style:
+                                AppText.logo(
+                                  size: size,
+                                  color: AppColors.creamGold,
+                                ).copyWith(
+                                  letterSpacing: size * 0.08,
+                                  height: 1.08,
+                                  shadows: lift,
+                                ),
+                          ),
                         ),
-                      ),
-                  ],
+                    ],
+                  ),
                 ),
               ),
             ),

@@ -15,6 +15,7 @@ import '../../data/models/difficulty.dart';
 import '../../data/models/history_reveal.dart';
 import '../../data/models/mission.dart';
 import '../../data/models/season.dart';
+import '../../widgets/text_motion.dart';
 import '../../widgets/art_assets.dart';
 import '../../widgets/badge_medal.dart';
 import '../../widgets/detective_character.dart';
@@ -166,6 +167,10 @@ class _CaseSolvedScreenState extends ConsumerState<CaseSolvedScreen> with Single
     // before the stamp comes down.
     final detective = _iv(0.15, 0.38);
     final stamp = _iv(0.3, 0.45, Curves.easeInCubic);
+    // The pen underlines the title once the paper is down, before the stamp.
+    final underline = _iv(0.12, 0.32, Curves.linear);
+    // One light over SEASON COMPLETE as it comes in.
+    final sheen = _iv(0.84, 1, Curves.linear);
     final xp = _iv(0.4, 0.75);
     final badge = _iv(0.6, 0.85);
     final footer = _iv(0.8, 1);
@@ -192,6 +197,7 @@ class _CaseSolvedScreenState extends ConsumerState<CaseSolvedScreen> with Single
                           city: season.city,
                           detective: detective.value,
                           stamp: stamp.value,
+                          underline: underline.value,
                           xpShown: (report.xp * xp.value).round(),
                           badgePop: badge.value,
                           history: ref.watch(historyRevealProvider(report.episode.id)),
@@ -219,11 +225,14 @@ class _CaseSolvedScreenState extends ConsumerState<CaseSolvedScreen> with Single
                             if (seasonDone) ...[
                               // The whole season solved: said so, with its
                               // last words, and the way to the archives.
-                              Text(
-                                '${season.label} COMPLETE',
-                                key: const ValueKey('season-complete'),
-                                style: AppText.mark(color: AppColors.goldLight, size: 20),
-                                textAlign: TextAlign.center,
+                              GoldSheen(
+                                progress: sheen.value,
+                                child: Text(
+                                  '${season.label} COMPLETE',
+                                  key: const ValueKey('season-complete'),
+                                  style: AppText.mark(color: AppColors.goldLight, size: 20),
+                                  textAlign: TextAlign.center,
+                                ),
                               ),
                               const SizedBox(height: AppSpace.sm),
                               for (final line in season.finale.isEmpty ? season.outro : season.finale)
@@ -463,6 +472,7 @@ class _CaseFile extends StatelessWidget {
     required this.city,
     required this.detective,
     required this.stamp,
+    this.underline = 1,
     required this.xpShown,
     required this.badgePop,
     this.history,
@@ -481,6 +491,9 @@ class _CaseFile extends StatelessWidget {
   /// How far the detective has come in (0..1).
   final double detective;
   final double stamp;
+
+  /// How much of the line under CASE CLOSED the pen has drawn (0 → 1).
+  final double underline;
   final int xpShown;
   final double badgePop;
 
@@ -548,7 +561,7 @@ class _CaseFile extends StatelessWidget {
                 style: AppText.logo(size: 36, color: AppColors.navy),
                 textAlign: TextAlign.center,
               ),
-              const _Rule(),
+              DrawIn(progress: underline, child: const _Rule()),
               Row(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
