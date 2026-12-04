@@ -1,11 +1,40 @@
+import 'dart:io';
+import 'dart:ui' as ui;
+
 import 'package:flutter/material.dart';
+import 'package:flutter/rendering.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:world_mystery/data/models/mission.dart';
 import 'package:world_mystery/features/mission/widgets/question_widgets.dart' show PuzzleKey;
 
+import '../easy_play.dart' show loadGameFonts;
 import '../full_playthrough_test.dart' show reveal, tapText, wait;
 import '../helpers.dart';
 import '../reading_finders.dart';
+
+/// With `LM_SHOTS` set to a folder: the screen as it is now saved there as
+/// [name].png (the app wrapped in a `shot` RepaintBoundary), to look at.
+var _fontsLoaded = false;
+Future<void> playShot(WidgetTester t, String name) async {
+  final shots = Platform.environment['LM_SHOTS'];
+  if (shots == null || find.byKey(const ValueKey('shot')).evaluate().isEmpty) return;
+  await t.runAsync(() async {
+    if (!_fontsLoaded) {
+      await loadGameFonts();
+      _fontsLoaded = true;
+    }
+    for (final e in find.byType(Image).evaluate()) {
+      await precacheImage((e.widget as Image).image, e);
+    }
+    await Future<void>.delayed(const Duration(milliseconds: 300));
+  });
+  await t.pump();
+  await t.runAsync(() async {
+    final image = await t.renderObject<RenderRepaintBoundary>(find.byKey(const ValueKey('shot'))).toImage(pixelRatio: 1.5);
+    final png = await image.toByteData(format: ui.ImageByteFormat.png);
+    File('$shots/$name.png').writeAsBytesSync(png!.buffer.asUint8List());
+  });
+}
 
 /// A generated sandbox case played in the real app as a child plays it
 /// (STEP 3-9): from the map to each puzzle, its answer put in with the

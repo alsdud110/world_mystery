@@ -7,7 +7,7 @@
   "title": "The Empty Lacquer Box",
   "synopsis": [
     "Grandma Chiyo's recipe box is empty!",
-    "A big floury footprint waits under the shelf."
+    "A big footprint waits under the shelf. It is floury."
   ],
   "goal": "Find out when and how the recipe scroll was taken.",
   "characters": [
@@ -81,20 +81,20 @@
         "location": "HOSHI-YA",
         "story": [
           "Mika holds her fish box. \"The box is empty!\" she cries.",
-          "Grandma Chiyo looks up at the high shelf.",
+          "Grandma Chiyo looks at the high shelf.",
           "Taiga quietly holds out his phone."
         ],
         "letterIntro": "Taiga's photo, and the shop now:",
-        "letter": "Taiga took this photo last night, at closing.\nIt is for the shop's page.\nNow look at the shop this morning.\nFind every change.",
-        "question": "What changed in the shop since last night?",
+        "letter": "Taiga took this photo last night.\nIt was at closing.\nIt is for the shop's page.\nNow look at the shop this morning.\nFind every change.",
+        "question": "What changed since last night?",
         "hints": [
-          "Look at the shelf, the back door and the floor.",
+          "Look at the shelf. Look at the back door and the floor.",
           "Check one part at a time. Is it the same in the photo?"
         ],
         "successMessage": "You found all four changes!",
         "transition": [
-          "Someone big came in through the back door.",
-          "But when was the tube last in its box?",
+          "Someone big came in. He used the back door.",
+          "But when was the tube last there?",
           "Grandma, Taiga and Mika are all here. Ask them."
         ],
         "mapX": 0.62,
@@ -102,7 +102,7 @@
         "clue": {
           "title": "The Big Footprint",
           "value": "SIZE 28 · FLOURY",
-          "note": "A floury size-28 shoe print is under the shelf. A tall man?",
+          "note": "A size-28 shoe print is under the shelf. It has flour on it. A tall man?",
           "symbol": "footprint"
         },
         "evidence": {
@@ -271,7 +271,7 @@
         {
           "ref": "s6_ep01_c1",
           "use": "textMention",
-          "note": "Someone big came in through the back door."
+          "note": "Someone big came in. He used the back door."
         }
       ],
       "clueOutputs": {
@@ -292,8 +292,8 @@
         "title": "When Was It Last Seen?",
         "location": "THE BACK-DOOR TABLE",
         "story": [
-          "Grandma, Taiga and Mika sit at the back-door table.",
-          "Each one saw the shop at a different time.",
+          "Grandma, Taiga and Mika sit down. They are at the back-door table.",
+          "They were here at different times.",
           "Ask them all the same questions."
         ],
         "letterIntro": "Your notes say:",
@@ -305,16 +305,16 @@
         ],
         "successMessage": "Two people saw the tube at closing!",
         "transition": [
-          "At closing, the scroll was safe in its tube.",
+          "At closing, the scroll was safe. It was in its tube.",
           "Hana says, \"We must know the tube well.\"",
-          "Grandma Chiyo opens a drawer by the counter."
+          "Grandma Chiyo opens a drawer. It is by the counter."
         ],
         "mapX": 0.62,
         "mapY": 0.3,
         "clue": {
           "title": "Tape on the Latch",
           "value": "TAPED AT DINNER",
-          "note": "The back door could not lock. The tape went on at dinner, by the back-door table.",
+          "note": "The back door could not lock. Tape went on at dinner. It was by the back-door table.",
           "symbol": "key"
         },
         "evidence": {
@@ -326,7 +326,7 @@
         "dialogue": {
           "place": "THE BACK-DOOR TABLE",
           "background": "assets/seasons/season_06_tokyo/locations/hoshiya_back_table.webp",
-          "goal": "Find out when the tube was last in the box.",
+          "goal": "When was the tube last in the box? Find out.",
           "how": "Ask each person. Their answers go in your notes.",
           "guide": "Talk to a person.",
           "questions": [
@@ -425,14 +425,14 @@
             "readyLine": "Compare two answers.",
             "compareGoal": "Find two people who agree about the tube.",
             "compareHow": "Tap two answers to compare them.",
-            "matchLine": "Both saw the tube in the box at closing.",
+            "matchLine": "Both saw the tube at closing. It was in the box.",
             "offTopicLine": "These answers are not about the tube.",
-            "checkLine": "Look for when the tube was last seen.",
+            "checkLine": "When was the tube last seen? Look for it.",
             "differentLine": "These two say different things.",
             "retryLine": "Try another pair.",
-            "thenGoal": "Find out who sat by the back door.",
+            "thenGoal": "Who sat by the back door? Find out.",
             "thenHow": "Ask Grandma about the back-door table.",
-            "doneLine": "A tall man sat by the back door at 8 PM.",
+            "doneLine": "A tall man sat by the back door. It was 8 PM.",
             "notesLine": "Your witness notes are ready."
           }
         },
@@ -448,6 +448,10 @@
               },
               {
                 "by": "speaker",
+                "text": "I was at the soup. I never saw his face."
+              },
+              {
+                "by": "speaker",
                 "text": "I lock the back door at closing."
               },
               {
@@ -456,7 +460,7 @@
               },
               {
                 "by": "detective",
-                "text": "But the tape was already on the latch."
+                "text": "But tape was on the latch already."
               },
               {
                 "by": "speaker",
@@ -522,7 +526,7 @@
         {
           "ref": "s6_ep01_c2",
           "use": "textMention",
-          "note": "At closing, the scroll was safe in its tube."
+          "note": "At closing, the scroll was safe. It was in its tube."
         }
       ],
       "clueOutputs": {
@@ -543,12 +547,12 @@
         "title": "Grandma's Scroll Card",
         "location": "THE COUNTER",
         "story": [
-          "Grandma Chiyo takes a small card from the drawer.",
-          "Taiga has photos of the shop's old tubes.",
+          "Grandma Chiyo takes out a small card.",
+          "Taiga has photos. They show the shop's old tubes.",
           "Which one held the scroll?"
         ],
         "letterIntro": "Grandma's scroll card says:",
-        "letter": "HOSHI-YA RECIPE SCROLL, 1925\nSeven steps for our broth.\nSteps 1 to 6 are on the scroll.\nStep 7 is on a small blue strip.\nThe strip sits in a slot in the wooden roller.\nThe scroll lives in a long black tube.\nA gold star is on the tube's cap.",
+        "letter": "HOSHI-YA RECIPE SCROLL, 1925\nSeven steps for our broth.\nSteps 1 to 6 are on the scroll.\nStep 7 is on a small blue strip.\nThe strip sits in a slot.\nThe slot is in the wooden roller.\nThe scroll lives in a long black tube.\nA gold star is on the tube's cap.",
         "question": "Which photo shows Hoshi-ya's scroll tube?",
         "hints": [
           "Read the last two lines of the card.",
@@ -557,7 +561,7 @@
         "successMessage": "That is Hoshi-ya's star tube!",
         "transition": [
           "The scroll left in its black star tube.",
-          "Hana points at a small sign on the front door.",
+          "Hana points at a sign. It is on the front door.",
           "\"Now, when did the thief come in?\""
         ],
         "mapX": 0.62,
@@ -587,7 +591,7 @@
               },
               {
                 "by": "speaker",
-                "text": "It has seven steps for our broth."
+                "text": "Our broth has seven steps."
               },
               {
                 "by": "speaker",
@@ -629,7 +633,7 @@
       "assetNeeds": [],
       "status": "ready",
       "notes": [
-        "A time read in words: the tube was in the box at closing (M2), and the door sign says the shop closes at 10 PM, so the thief came in after 10:00 (HHMM 1000). 8 PM is dinner (K. at the back-door table), 9:30 PM the last bowl (guests still there), 6 AM Mika's empty box.",
+        "A time read in words: the notebook, in time order (First 8 PM, Then closing, Last 6 AM), says the tube was still in the box at closing, and the door sign says the shop closes at 10 PM, so the tube was last safe at 10:00 and the thief came in after it (HHMM 1000). The question asks plainly when the tube was last safe (never 'after what time'). 8 PM is dinner (K. at the back-door table), 9:30 PM the last bowl (guests still there), 6 AM Mika's empty box.",
         "Closes the case's question: when (after 10 PM closing) and how (through the back door, its latch taped at dinner). Its transition is the 01→02 handoff: Saturday about 7 AM, Grandma sends the detective to Officer Ishida's police box on the corner."
       ]
     },
@@ -651,7 +655,7 @@
     "learning": {
       "dependency": "essential",
       "level": "application",
-      "objective": "문 안내판(Last bowl 9:30 PM. Closed 10 PM.)과 수첩을 읽고, 통이 마지막으로 있었던 때(at closing)를 시각으로 바꿔 도둑이 들어온 시각의 시작(10:00)을 넣는다.",
+      "objective": "문 안내판(Last bowl 9:30 PM. Closed 10 PM.)과 시간 순서대로 쓴 수첩(First … Then … Last …)을 읽고, 통이 마지막으로 안전했던 때(at closing)를 시각(10:00)으로 넣는다.",
       "skill": "sentenceMeaning",
       "expressions": [
         "after closing"
@@ -663,20 +667,20 @@
       "story": [
         "A big footprint. Tape on the latch. The star tube, gone.",
         "You know how he came in. Now you need when.",
-        "A small sign hangs on the front door."
+        "A sign hangs on the front door."
       ],
       "letterIntro": "The door sign, and your notebook:",
-      "letter": "DOOR SIGN\nOpen: 11 AM.\nLast bowl: 9:30 PM.\nClosed: 10 PM.\n\nNOTEBOOK\nK. sat at the back-door table at 8 PM.\nThe tube was in the box at closing.\nMika found the box empty at 6 AM.\nThe taped back door did not lock.",
-      "question": "After what time did the thief come in? Use four numbers, like 08:00.",
+      "letter": "DOOR SIGN\nOpen: 11 AM.\nLast bowl: 9:30 PM.\nClosed: 10 PM.\n\nNOTEBOOK\nFirst, at 8 PM, K. sat at the back-door table.\nThen the shop closed. At closing, the tube was still in the box.\nLast, at 6 AM, Mika found the box empty.\nThe taped back door did not lock.\nSomeone took it after closing.",
+      "question": "When was the tube last safe in the box? Use four numbers, like 08:00.",
       "hints": [
-        "Find when the tube was last in the box. Then read the sign.",
-        "At closing, the tube was safe. When does Hoshi-ya close?"
+        "The tube was safe at closing. Read the sign.",
+        "The sign says: Closed: 10 PM. Use those numbers."
       ],
       "successMessage": "The thief came in after 10 PM!",
       "transition": [
         "It is 7 AM now. The case is clear.",
-        "After closing, a tall man came in the back door.",
-        "Grandma Chiyo says, \"Officer Ishida works at night.\"",
+        "After closing, a tall man came in. He used the back door.",
+        "Grandma says, \"Officer Ishida works at night.\"",
         "\"His police box is on the corner.\""
       ],
       "feedback": {
@@ -721,7 +725,7 @@
         },
         {
           "by": "narrator",
-          "text": "Who saw a tall man with a tube at night?"
+          "text": "A tall man with a tube, at night. Who saw him?"
         }
       ]
     }
@@ -734,7 +738,7 @@
   "play": {
     "objectives": [
       "Find what changed in the shop.",
-      "Find when the tube was last in the box.",
+      "When was the tube last in its box?",
       "Find Hoshi-ya's scroll tube.",
       "Find when the thief came in."
     ],
@@ -742,11 +746,11 @@
       "Saturday, 6 AM. Asakusa, Tokyo.",
       "Hoshi-ya is a tiny ramen shop. It is 100 years old.",
       "Ramen is a noodle soup.",
-      "Mika the fish seller brings fish every morning.",
-      "Today she finds Grandma Chiyo by an empty box.",
+      "Mika sells fish. She comes every morning.",
+      "Today, Grandma Chiyo stands by an empty box.",
       "Your friend Hana runs in. \"Let's go!\""
     ],
-    "caseSummary": "On Friday at 8 PM, a guest called K. sat by the back door. Tape went on the latch at dinner. The door did not lock. Hoshi-ya closed at 10 PM. After closing, a tall man came in. He left a size-28 footprint. He took the scroll in its black star tube. Now Grandma sends you to Officer Ishida's police box.",
+    "caseSummary": "Friday, 8 PM. A guest called K. sat by the back door. Tape went on the latch at dinner. The door did not lock. Hoshi-ya closed at 10 PM. After closing, a tall man came in. He left a size-28 footprint. He took the scroll. It was in its black star tube. Grandma sends you to a police box. It is Officer Ishida's.",
     "place": "HOSHI-YA, ASAKUSA",
     "keyWords": [
       "footprint",

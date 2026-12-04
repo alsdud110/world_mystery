@@ -111,7 +111,7 @@ const s4NewyorkInfoLevels = <Difficulty, Map<String, List<String>>>{
       'Your first investigation\nbegins at the library.',
     ],
     'outro': [
-      'The Silver Lark sings once more in the library\'s great hall.',
+      'The Silver Lark sings once more. Its song fills the library\'s great hall.',
       'Every Saturday, the children of New York gather to listen to its song.',
     ],
     'finale': [
@@ -136,12 +136,12 @@ const s4NewyorkInfoLevels = <Difficulty, Map<String, List<String>>>{
       'Your first investigation\nawaits at the library.',
     ],
     'outro': [
-      'Once again, the Silver Lark\'s voice rings out through the library\'s great hall.',
-      'Each Saturday, the children of New York crowd in to hear its long-silent song.',
+      'Once again, the Silver Lark\'s clear voice rings out through the library\'s great hall, exactly as Eleanor intended.',
+      'Each Saturday, the children of New York crowd into the hall to hear a song that was silent for a hundred years.',
     ],
     'finale': [
-      'New York is a loud, restless city, brimming with songs of every kind.',
-      'This time, it was you who heard the oldest of them all.',
+      'New York is a loud, restless city, brimming with songs of every imaginable kind.',
+      'This time, however, it was you who heard the oldest and most elusive of them all.',
     ],
   },
 };

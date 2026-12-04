@@ -105,7 +105,7 @@
         },
         "recall": {
           "title": "Ono's Old Letter",
-          "prompt": "Which thing in your Notebook brought you to Mr. Ono?",
+          "prompt": "Which Notebook page led you to Mr. Ono?",
           "miss": "That is not from Mr. Ono. Find the letter Mr. Kaneda gave you."
         },
         "inspect": {
@@ -327,7 +327,7 @@
         "letter": "Ask each person about Friday night.\nFind two people who say the same thing.",
         "question": "Where was Mr. Ono at the time of the theft?",
         "hints": [
-          "Ask every person the same question: Where was Mr. Ono on Friday night?",
+          "Ask everyone: Where was Mr. Ono on Friday night?",
           "Two answers give the same times. Compare them."
         ],
         "successMessage": "Two answers agree!",
@@ -447,7 +447,7 @@
             "askLine": "Ask a question.",
             "anotherLine": "Ask another person.",
             "readyLine": "Compare two answers.",
-            "compareGoal": "Find two people who say the same thing about Friday night.",
+            "compareGoal": "Find two people who agree about Friday night.",
             "compareHow": "Tap two answers. Do they agree?",
             "matchLine": "Both say 10:35 PM to midnight, at the bath.",
             "offTopicLine": "These answers are not about Friday night.",
@@ -573,7 +573,7 @@
         "clue": {
           "title": "Size 24, Not 28",
           "value": "ONO: SIZE 24 · FOOTPRINT: SIZE 28",
-          "note": "Mr. Ono is short. His sandals are size 24, too small for the footprint.",
+          "note": "Mr. Ono is short. His sandals are size 24. That is too small for the footprint.",
           "symbol": "footprint"
         },
         "evidence": {
@@ -654,8 +654,8 @@
       "letter": "The tall man was seen at 11:20 PM.\nThe footprint at Hoshi-ya was size 28.",
       "question": "Show Mr. Ono what you found.",
       "hints": [
-        "Show him the page with the time the tall man was seen.",
-        "Then show him what proves his feet are small."
+        "Show him Officer Ishida's Night Log. It says 11:20 PM.",
+        "Then show him Ono's Sandal. It says size 24."
       ],
       "successMessage": "Mr. Ono is not the thief.",
       "transition": [
@@ -818,7 +818,7 @@
     ],
     "intro": [
       "Wednesday, 5 PM. Shinjuku Station is very busy.",
-      "Next to it is Omoide Yokocho, a tiny old alley of bars.",
+      "Next to it is Omoide Yokocho. It is a tiny old alley of bars.",
       "Red lanterns glow. Steam comes from every door.",
       "Is grumpy Mr. Ono the man in the grey cap?"
     ],

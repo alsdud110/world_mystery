@@ -6,7 +6,7 @@
   "actId": "act2",
   "title": "The Professor's Alibi",
   "synopsis": [
-    "Carla says Professor Aldo came to her workshop on Tuesday too.",
+    "Professor Aldo came to Carla's workshop too. That was on Tuesday.",
     "He wanted the piece. Did he take it?",
     "It is time to check his story."
   ],
@@ -85,28 +85,28 @@
         "title": "Big Man, Small Man",
         "location": "PIAZZA NAVONA",
         "story": [
-          "Professor Aldo sits by a big fountain with four stone giants.",
-          "He is drawing in his green notebook again."
+          "Professor Aldo sits by a big fountain. It has four stone giants.",
+          "He draws in his green notebook again."
         ],
         "letterIntro": "Giulia's notes say:",
         "letter": "GIULIA'S NOTES — PROFESSOR ALDO RINALDI\nHe is small and thin.\nHe always wears a green hat.\nHis fingers are green with ink.\nHe was at the Bassi workshop on Tuesday afternoon.",
-        "question": "Could Aldo be the man Pia saw on Thursday night?",
+        "question": "Could Aldo be Pia's Thursday man?",
         "hints": [
-          "Read Pia's story again. What did the man look like?",
-          "Compare: big or small? Helmet or hat?"
+          "Pia's man was big. He wore a yellow helmet. Is Aldo like him?",
+          "Aldo is small and thin, with a green hat. Pia's man was big. So, probably not."
         ],
         "successMessage": "You compared the two men!",
         "transition": [
-          "Pia saw a big man in a yellow helmet. Aldo is small, with a green hat.",
-          "But Aldo still wanted the piece. Was he at the museum on Friday at midnight?",
-          "\"Come to my hall,\" Aldo snaps. \"I can prove where I was!\""
+          "Pia saw a big man in a yellow helmet. Aldo is small. He has a green hat.",
+          "But Aldo still wanted the piece. Where was he on Friday at midnight?",
+          "\"Come to my hall,\" Aldo says. \"I can prove where I was!\""
         ],
         "mapX": 0.3,
         "mapY": 0.42,
         "clue": {
           "title": "Not the Helmet Man",
           "value": "SMALL · THIN · GREEN HAT",
-          "note": "Aldo does not look like the big man in the yellow helmet.",
+          "note": "Aldo does not look like the big man. That man wore a yellow helmet.",
           "symbol": "feather"
         },
         "evidence": {
@@ -117,8 +117,8 @@
         },
         "recall": {
           "title": "What did Pia see?",
-          "prompt": "Which thing in your Notebook tells you about the man Pia saw?",
-          "miss": "Find what Pia told you about Thursday night."
+          "prompt": "Which Notebook thing is about Pia's man?",
+          "miss": "What did Pia tell you about Thursday night?"
         },
         "talk": {
           "speaker": "giulia_marino",
@@ -128,11 +128,11 @@
             "lines": [
               {
                 "by": "speaker",
-                "text": "Carla says he was at her workshop on Tuesday."
+                "text": "He came to Carla's shop on Tuesday."
               },
               {
                 "by": "detective",
-                "text": "Is he the man Pia saw on Thursday?"
+                "text": "Pia saw a big man in a yellow helmet. Is that Aldo?"
               },
               {
                 "by": "speaker",
@@ -183,7 +183,7 @@
         "assetNeeds": [],
         "status": "ready",
         "notes": [
-          "Letter: Hall B's door log for Friday night. PM before midnight, AM after: 9:00 PM, 11:15 PM, 12:00 AM, 1:00 AM."
+          "Letter: Hall B's door log for Friday night, written First/Then/Last with (night)/(midnight) beside each time: 9:00 PM, 11:15 PM, 12:00 AM, 1:00 AM."
         ]
       },
       "clueInputs": [
@@ -217,42 +217,42 @@
         "title": "The Door Log of Hall B",
         "location": "UNIVERSITY HALL B",
         "story": [
-          "Hall B is a big room with rows of wooden seats.",
-          "A guard keeps a log by the door every night."
+          "Hall B is a big room. It has rows of wooden seats.",
+          "A guard keeps a log by the door. He writes in it each night."
         ],
         "letterIntro": "The door log says:",
-        "letter": "HALL B — FRIDAY NIGHT\n11:15 PM — Prof. Rinaldi showed photos of old maps.\n9:00 PM — Prof. Rinaldi started his talk.\n1:00 AM — The talk ended. Prof. Rinaldi locked Hall B.\n12:00 AM — Students asked questions. The professor answered for an hour.",
+        "letter": "HALL B — FRIDAY NIGHT\nFirst: 9:00 PM (night) — Prof. Rinaldi started his talk.\nThen: 11:15 PM (late night) — Prof. Rinaldi showed photos of old maps.\nThen: 12:00 AM (midnight) — Students asked questions. The professor answered for an hour.\nLast: 1:00 AM (very late) — The talk ended. Prof. Rinaldi locked Hall B.",
         "question": "Put Aldo's Friday night in order.",
         "hints": [
-          "PM times come before midnight. AM times come after it.",
-          "12:00 AM is midnight. 1:00 AM is one hour later."
+          "The log goes from First to Last. 12:00 AM is midnight.",
+          "The talk starts. Then the photos. Then the questions. Last, the talk ends."
         ],
         "successMessage": "You put Aldo's night in order!",
         "transition": [
-          "At midnight on Friday, Aldo was answering questions in Hall B.",
-          "And Pia's Thursday man was big, not small and thin.",
-          "\"So it was not me,\" says Aldo. Then, quietly: \"But I saw something on Tuesday.\""
+          "At midnight on Friday, Aldo was in Hall B. He answered questions there.",
+          "And Pia's Thursday man was big. Aldo is small and thin.",
+          "\"So it was not me,\" says Aldo. Then, quietly: \"But I saw something. It was on Tuesday.\""
         ],
-        "orderFeedback": "Read the times again. Which ones are PM, and which are AM?",
+        "orderFeedback": "Read the log again: First, Then, Then, Last.",
         "mapX": 0.8,
         "mapY": 0.4,
         "clue": {
           "title": "Aldo's Friday Night",
           "value": "9 PM – 1 AM · HALL B",
-          "note": "At midnight on Friday, Aldo was answering questions in Hall B.",
+          "note": "At midnight on Friday, Aldo was in Hall B. He answered questions there.",
           "symbol": "clock"
         },
         "evidence": {
           "name": "The Hall B Door Log",
           "icon": "clock",
           "description": "The university's door log for Friday night.",
-          "inscription": "12:00 AM — Students asked questions. The professor answered for an hour."
+          "inscription": "12:00 AM (midnight) — Students asked questions. The professor answered for an hour."
         },
         "evidenceLinkLine": "Aldo's notebook page said the same: Friday, 9:00 PM to 1:00 AM.",
         "talk": {
           "speaker": "aldo_rinaldi",
           "portrait": "assets/seasons/season_03_rome/characters/aldo_base.webp",
-          "goal": "Check where Aldo was on Friday at midnight.",
+          "goal": "Where was Aldo on Friday at midnight?",
           "before": {
             "lines": [
               {
@@ -274,7 +274,7 @@
         "discovery": {
           "type": "clueFound",
           "title": "IN HALL B AT MIDNIGHT",
-          "detail": "Forty students saw Aldo at midnight. He did not carry the copy out."
+          "detail": "Forty students saw Aldo at midnight. He did not take the copy out."
         }
       }
     },
@@ -326,8 +326,8 @@
         "title": "The Word in the Mirror",
         "location": "PIAZZA NAVONA",
         "story": [
-          "Back at the fountain, Aldo opens his notebook.",
-          "\"On Tuesday, I went to Carla's workshop to buy a plaster lion for my class.\"",
+          "Aldo opens his notebook at the fountain.",
+          "\"On Tuesday, I went to Carla's workshop. I wanted a plaster lion for my class.\"",
           "\"A big man carried a box out. I saw it in her big mirror.\""
         ],
         "letterIntro": "Aldo's sketch says:",
@@ -336,24 +336,24 @@
         "prompt": "The word on the box was ________.",
         "hints": [
           "Start at the last letter, B, and read to the left.",
-          "The word has to do with houses and walls."
+          "The word is about houses and walls."
         ],
         "successMessage": "You read the mirror word!",
         "transition": [
-          "Read from the right end, GNIDLIUB is BUILDING.",
-          "A yellow helmet with a crane. A box that says BUILDING.",
-          "Aldo taps his pencil. \"I think I know what kind of man he is.\""
+          "Read GNIDLIUB from the right end. It is BUILDING.",
+          "A yellow helmet with a crane. A BUILDING box.",
+          "Aldo taps his pencil. \"I know his kind of job.\""
         ],
         "feedback": {
           "GNIDLIUB": "That is the word in the mirror. Read it from the right end."
         },
-        "orderFeedback": "Those letters are right, but read them from the right end.",
+        "orderFeedback": "Those letters are right. Read them from the right end.",
         "mapX": 0.3,
         "mapY": 0.42,
         "clue": {
           "title": "The Mirror Word",
           "value": "A BOX THAT SAYS BUILDING",
-          "note": "On Tuesday, the big man carried a box out of the Bassi workshop. It said BUILDING.",
+          "note": "On Tuesday, the big man had a box. He carried it out of the workshop. It said BUILDING.",
           "symbol": "bag"
         },
         "evidence": {
@@ -365,7 +365,7 @@
         "discovery": {
           "type": "clueFound",
           "title": "A BOX THAT SAYS BUILDING",
-          "detail": "The big man's box came from a building company. What is his job?"
+          "detail": "The box came from a building company. What is the man's job?"
         }
       }
     }
@@ -447,21 +447,21 @@
       "title": "What Is His Job?",
       "location": "UNIVERSITY HALL B",
       "story": [
-        "Aldo writes three lines on the big blackboard.",
-        "Under them, he draws seven empty boxes.",
-        "\"A detective must put clues together,\" he says. \"Go on.\""
+        "Aldo writes three lines on the blackboard.",
+        "Under them, he draws seven boxes.",
+        "\"A detective puts clues together,\" he says. \"Go on.\""
       ],
       "letterIntro": "The blackboard says:",
       "letter": "THE MAN WE ARE LOOKING FOR:\n1. A yellow helmet with a crane on it.\n2. A heavy box with BUILDING on it.\n3. Big, strong hands.\n\nWhat is his job? A _______ builds houses, walls and roads.",
       "question": "Put the clues together. What is the man's job? Spell it.",
       "hints": [
-        "Who wears a helmet and works with cranes?",
-        "The job is made from the word build."
+        "Who wears a helmet? Who works with cranes?",
+        "The job comes from the word build."
       ],
       "successMessage": "You found the man's job!",
       "transition": [
-        "Aldo was rude, but now he is on your side.",
-        "That night, an owl card slides under Giulia's door.",
+        "Aldo was rude. But now he is on your side.",
+        "That night, a card slides under Giulia's door. It has an owl.",
         "\"The Spanish Steps,\" she reads. \"Tomorrow morning.\""
       ],
       "orderFeedback": "All seven letters fit. A ____ builds houses.",
@@ -470,7 +470,7 @@
       "evidence": {
         "name": "Aldo's Old Photo",
         "icon": "frame",
-        "description": "Aldo's photo of the real piece, on the day it was found. It shows a street, an owl and a crack.",
+        "description": "Aldo's newspaper photo of the real piece, on the day it was found. It shows a street, an owl and a crack.",
         "inscription": "The real piece has a crack shaped like a Y."
       },
       "lockTitle": "THE BLACKBOARD",
@@ -488,7 +488,7 @@
         },
         {
           "by": "speaker",
-          "text": "Here. I took this photo of the real piece.",
+          "text": "Here. A newspaper took this photo of the real piece.",
           "speaker": "aldo_rinaldi",
           "portrait": "assets/seasons/season_03_rome/characters/aldo_base.webp"
         },
@@ -513,7 +513,7 @@
       ]
     }
   },
-  "hook": "A builder had the real piece. But why would a builder want an old map?",
+  "hook": "A builder had the real piece. Why would a builder want an old map?",
   "learningGoal": {
     "title": "Compare and check: big and small, PM and AM",
     "titleKo": "비교와 확인: big/small, PM/AM"
@@ -525,11 +525,11 @@
       "Read the word in the mirror."
     ],
     "intro": [
-      "\"The professor came on Tuesday too,\" Carla told you.",
-      "Aldo wanted the piece, and Sofia said no.",
+      "\"The professor came too,\" Carla said. \"On Tuesday.\"",
+      "Aldo wanted the piece. Sofia said no.",
       "Today you must check his story."
     ],
-    "caseSummary": "Aldo is small and thin, and he was in Hall B all Friday night. He did not take the piece. On Tuesday, he saw a big man carry a BUILDING box out of the workshop. The man is a builder. Aldo's old photo shows the real piece's Y-shaped crack.",
+    "caseSummary": "Aldo is small and thin. He was in Hall B all Friday night. He did not take the piece. On Tuesday, he saw a big man. The man had a BUILDING box. He carried it out of the workshop. The man is a builder. Aldo has an old photo of the piece. It shows a Y-shaped crack.",
     "place": "PIAZZA NAVONA",
     "keyWords": [
       "compare",

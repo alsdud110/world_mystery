@@ -6,7 +6,7 @@
   "actId": "act3",
   "title": "The Studio with the Glass Star",
   "synopsis": [
-    "Nora opens the studio door for you.",
+    "Nora opens the studio door.",
     "Dexter smiles for his cameras. \"I found everything fair and square!\"",
     "Now you need proof."
   ],
@@ -94,21 +94,21 @@
         "title": "Friday Night",
         "location": "THE TV STUDIO",
         "story": [
-          "The studio is full of lights, cameras and fake treasure.",
-          "Dr. Brooks and Frank, the night guard, come in behind you.",
+          "Lights and cameras are everywhere. There is fake treasure, too.",
+          "Dr. Brooks comes in behind you. So does Frank, the night guard.",
           "Dexter spreads his arms. \"Welcome to my show!\""
         ],
         "letterIntro": "Your notes say:",
-        "letter": "The page was cut out on Friday, between nine and 10:05 PM.\nAsk each person where Dexter was on Friday at ten.\nFind two people who say the same thing.",
+        "letter": "The page was cut out on Friday night.\nIt was between 9:00 PM and 10:05 PM.\nWhere was Dexter on Friday at ten?\nAsk each person.\nFind two people who agree.",
         "question": "Where was Dexter on Friday night at ten?",
         "hints": [
-          "Ask everyone the same question about Friday at ten.",
-          "Dexter tells his own story. Do Nora and Frank tell the same one?"
+          "Ask everyone about Friday at ten.",
+          "Dexter tells his own story. Do Nora and Frank say the same?"
         ],
-        "successMessage": "Two people say the same thing about Friday!",
+        "successMessage": "Two people agree about Friday!",
         "transition": [
           "Dexter was still in the library at ten.",
-          "He left at 10:05, with his black bag. Just as Sam saw.",
+          "He left at 10:05. He had his black bag. Sam saw that too.",
           "Dexter's smile gets smaller."
         ],
         "mapX": 0.4,
@@ -116,7 +116,7 @@
         "clue": {
           "title": "Dexter on Friday",
           "value": "IN THE LIBRARY AT 10 PM · OUT AT 10:05",
-          "note": "Nora and Frank show Dexter stayed in the library after nine and left at 10:05.",
+          "note": "Nora and Frank agree. Nora left at nine. Dexter stayed. He left at 10:05.",
           "symbol": "watch"
         },
         "evidence": {
@@ -151,7 +151,7 @@
               "name": "Dexter Vance",
               "title": "THE TREASURE HUNTER",
               "portrait": "assets/seasons/season_04_newyork/characters/dexter_base.webp",
-              "description": "a tall man with a big smile, a safari vest and sunglasses on his head",
+              "description": "a smiling man in a safari vest and sunglasses",
               "greeting": "Ask me anything. The cameras love me!",
               "answers": {
                 "friday": {
@@ -173,7 +173,7 @@
               "name": "Nora Bell",
               "title": "THE CAMERA OPERATOR",
               "portrait": "assets/seasons/season_04_newyork/characters/nora_base.webp",
-              "description": "a young woman in a black cap, headphones round her neck",
+              "description": "a woman in a black cap and headphones",
               "greeting": "I'm done keeping his secrets. Ask me.",
               "answers": {
                 "friday": {
@@ -195,8 +195,8 @@
               "name": "Frank Russo",
               "title": "THE NIGHT GUARD",
               "portrait": "assets/seasons/season_04_newyork/characters/frank_base.webp",
-              "description": "a big, friendly guard in a blue uniform, with a torch on his belt",
-              "greeting": "I brought the library's pass list.",
+              "description": "a big, friendly guard in blue, with a torch",
+              "greeting": "I checked the pass list only today. Here it is.",
               "answers": {
                 "friday": {
                   "line": "His pass shows he left the library at 10:05.",
@@ -225,14 +225,14 @@
             "askLine": "Ask a question.",
             "anotherLine": "Ask another person.",
             "readyLine": "Compare two answers.",
-            "compareGoal": "Find two people who say the same thing about Friday at ten.",
+            "compareGoal": "Who agrees about Friday at ten? Find two people.",
             "compareHow": "Tap two answers to compare them.",
-            "matchLine": "Both say Dexter was still in the library at ten.",
-            "offTopicLine": "These answers are not about Friday at ten.",
-            "checkLine": "Look for where Dexter was on Friday at ten.",
+            "matchLine": "Both agree. Dexter was in the library at ten.",
+            "offTopicLine": "These answers are about something else.",
+            "checkLine": "Where was Dexter at ten?",
             "differentLine": "These two say different things.",
             "retryLine": "Try another pair.",
-            "thenGoal": "Find out what was in the black bag.",
+            "thenGoal": "What was in the black bag?",
             "thenHow": "Ask Nora what Dexter's bag held.",
             "doneLine": "A small knife for cutting tape. And papers.",
             "notesLine": "Your witness notes are ready."
@@ -241,7 +241,7 @@
         "discovery": {
           "type": "deduction",
           "title": "THE MAN WITH THE BLACK BAG",
-          "detail": "Dexter was the man Sam saw at 10:05. His bag held a small knife."
+          "detail": "Sam saw a man at 10:05. It was Dexter. His bag held a small knife."
         }
       }
     },
@@ -260,21 +260,21 @@
             {
               "id": "wings_closed",
               "label": "The bird with folded wings",
-              "feedback": "Eleanor's bird has its wings wide open. Look at your Notebook.",
-              "altText": "a small brass songbird with its wings folded, one foot lifted, its beak open",
+              "feedback": "Eleanor's bird has open wings. Check your Notebook.",
+              "altText": "A brass bird. Wings folded. One foot up. Beak open.",
               "picture": "assets/seasons/season_04_newyork/cases/case_04/bird_wings_closed.webp"
             },
             {
               "id": "feet_down",
               "label": "The bird standing on both feet",
               "feedback": "Eleanor's bird dances on one foot. Look again.",
-              "altText": "a small brass songbird with its wings wide open, standing on both feet, its beak open",
+              "altText": "A brass bird. Wings wide open. Both feet down. Beak open.",
               "picture": "assets/seasons/season_04_newyork/cases/case_04/bird_feet_down.webp"
             },
             {
               "id": "dancing",
               "label": "The bird with one foot up",
-              "altText": "a small brass songbird with its wings wide open, one foot lifted and its beak open",
+              "altText": "A brass bird. Wings wide open. One foot up. Beak open.",
               "picture": "assets/seasons/season_04_newyork/objects/brass_bird.webp"
             }
           ]
@@ -320,7 +320,7 @@
         "title": "The Prop Shelf",
         "location": "THE TV STUDIO",
         "story": [
-          "A long shelf is full of fake treasure for the show.",
+          "Fake treasure fills a long shelf.",
           "Three brass birds stand among plastic gold.",
           "\"Props!\" Dexter says. \"All fake!\""
         ],
@@ -328,13 +328,13 @@
         "letter": "Here sits my brass bird.\nIts wings are wide open.\nOne foot is up, as if it dances.\nIts beak is open to sing the first three notes of my song.",
         "question": "Which bird on the shelf is Eleanor's?",
         "hints": [
-          "Check the wings, the feet and the beak.",
-          "Eleanor's bird looks as if it dances."
+          "Check wings, feet and beak.",
+          "Her bird looks like it dances."
         ],
         "successMessage": "You found Eleanor's brass bird!",
         "transition": [
           "On its wing, three notes are carved: E, G, G.",
-          "Four screw holes in its feet, as wide as a finger.",
+          "Its feet have four screw holes. Each is as wide as a finger.",
           "\"That's no prop,\" says Dr. Brooks. \"That's Eleanor's.\""
         ],
         "mapX": 0.4,
@@ -342,7 +342,7 @@
         "clue": {
           "title": "The Bird on the Shelf",
           "value": "ELEANOR'S BIRD · IN DEXTER'S STUDIO",
-          "note": "Eleanor's brass bird from the bridge was on Dexter's prop shelf.",
+          "note": "Eleanor's bird was on Dexter's shelf. It came from the bridge.",
           "symbol": "feather"
         },
         "evidence": {
@@ -353,14 +353,14 @@
         },
         "recall": {
           "title": "Eleanor's Bird",
-          "prompt": "Which thing in your Notebook tells you what Eleanor's bird looks like?",
-          "miss": "That is not about the bird. Find what you learned on the bridge."
+          "prompt": "Which clue shows her bird?",
+          "miss": "That is not about the bird. Look at the bridge clue."
         },
         "hideOptionNames": true,
         "discovery": {
           "type": "evidenceFound",
           "title": "NO PROP",
-          "detail": "The bird from the Brooklyn Bridge was hidden among fake treasure.",
+          "detail": "The Brooklyn Bridge bird was here. It hid in fake treasure.",
           "showEvidence": true
         }
       }
@@ -430,20 +430,20 @@
         "location": "THE TV STUDIO",
         "story": [
           "Nora points at Dexter's desk. \"Second drawer.\"",
-          "Inside is an old page in a plastic sleeve.",
-          "Maya puts it next to a photo of the notebook's stub."
+          "Inside is an old page. It is in a plastic sleeve.",
+          "Maya puts it next to a photo. The photo shows the notebook's stub."
         ],
         "letterIntro": "Maya's notes say:",
-        "letter": "The page in the drawer is in Eleanor's writing.\nIts edge is a zigzag with three points.\nThe stub left in the notebook has a zigzag with three points.\nThe two edges fit together like a puzzle.\nThe words are the same as on my pencil rubbing.",
+        "letter": "This page is in Eleanor's writing.\nIts edge is a zigzag with three points.\nThe notebook's stub is a zigzag too. It has three points.\nThe two edges fit together like a puzzle.\nThe words match my pencil rubbing.",
         "question": "What does the page in the drawer prove?",
         "hints": [
-          "Compare the edge of the page and the edge of the stub.",
+          "Compare the two edges.",
           "Do they fit together? Then where did the page come from?"
         ],
         "successMessage": "The page fits the notebook!",
         "transition": [
-          "It is Eleanor's last page, cut out on Friday night.",
-          "Dexter's face goes red under the studio lights.",
+          "It is Eleanor's last page. It was cut out on Friday night.",
+          "Dexter's face goes red.",
           "He backs away toward a big metal safe."
         ],
         "mapX": 0.4,
@@ -451,7 +451,7 @@
         "clue": {
           "title": "The Torn Page",
           "value": "IT FITS THE STUB",
-          "note": "The page in Dexter's drawer is the page cut from Eleanor's notebook.",
+          "note": "Dexter's drawer held a page. It was cut from Eleanor's notebook.",
           "symbol": "frame"
         },
         "evidence": {
@@ -555,15 +555,15 @@
         "Nora steps forward. \"I think we can.\""
       ],
       "letterIntro": "Nora says:",
-      "letter": "His safe opens with one word.\nOn every show, Dexter shouts the same two words: \"Finders ...!\"\nThe second word opens the safe.\nThe saying means: the one who finds a thing can keep it.",
+      "letter": "His safe opens with one word.\nOn every show, Dexter shouts: \"Finders ...!\"\nThe second word opens the safe.\nWhat does it mean? The one who finds a thing can keep it.",
       "question": "Spell the word that opens Dexter's safe.",
       "hints": [
-        "What did Nora and Frank say Dexter always shouts?",
+        "What does Dexter always shout?",
         "Finders... what? The one who finds it, keeps it."
       ],
       "successMessage": "The safe swings open!",
       "transition": [
-        "Inside is Rosa's music box, safe and sound.",
+        "Rosa's music box is inside. It is safe.",
         "Rosa holds it to her heart.",
         "Two police officers come in with Dr. Brooks."
       ],
@@ -592,7 +592,7 @@
         },
         {
           "by": "speaker",
-          "text": "And you cut a page from a treasure of this library.",
+          "text": "You also cut a page. It was a library treasure.",
           "speaker": "harold_brooks",
           "portrait": "assets/seasons/season_04_newyork/characters/harold_base.webp"
         },
@@ -609,23 +609,23 @@
       ]
     }
   },
-  "hook": "Dexter is caught. Now, at last: the castle, the egg and the whole song.",
+  "hook": "Dexter is caught. Next comes the castle. Then the egg. Then the whole song.",
   "learningGoal": {
     "title": "A saying and proof: finders keepers",
     "titleKo": "관용 표현과 증거: finders keepers"
   },
   "play": {
     "objectives": [
-      "Find out where Dexter was on Friday night.",
+      "Check Dexter's Friday night.",
       "Find Eleanor's brass bird.",
       "Open Dexter's safe."
     ],
     "intro": [
-      "Near Times Square, a glass star shines on a roof.",
+      "A glass star shines on a roof. It is near Times Square.",
       "Under it is Dexter Vance's TV studio.",
-      "Nora is waiting at the back door."
+      "Nora waits at the back door."
     ],
-    "caseSummary": "Nora and Frank put Dexter in the library at ten on Friday. Eleanor's bird was on his prop shelf. The page in his desk fits the notebook's stub. His safe opened with KEEPERS and held Rosa's music box. Dexter Vance is caught.",
+    "caseSummary": "Dexter was in the library. Nora and Frank say so. It was ten on Friday. Eleanor's bird was on his shelf. A page was in his desk. It fits the notebook's stub. His safe opened with KEEPERS. Rosa's music box was inside. Dexter Vance is caught.",
     "place": "TIMES SQUARE",
     "keyWords": [
       "proof",

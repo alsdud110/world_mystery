@@ -6,9 +6,9 @@
   "actId": "act2",
   "title": "The Violin in Washington Square",
   "synopsis": [
-    "By the white arch, musicians play every afternoon.",
-    "One of them knows Eleanor's old song.",
-    "You must reach her before the TV crew does."
+    "Musicians play by the white arch. They play every afternoon.",
+    "One knows Eleanor's old song.",
+    "Get to her first. The TV crew is coming."
   ],
   "goal": "Find the violin girl, earn her trust and learn her family's secret.",
   "characters": [
@@ -35,21 +35,21 @@
             {
               "id": "guitar",
               "label": "The guitar player",
-              "feedback": "A guitar has strings. But is it played with a bow?",
-              "altText": "a young man playing a guitar with his fingers, no bow",
+              "feedback": "A guitar has strings. Does it use a bow?",
+              "altText": "a young man with a guitar. He plays with his fingers. No bow.",
               "picture": "assets/seasons/season_04_newyork/cases/case_08/musician_guitar.webp"
             },
             {
               "id": "violin",
               "label": "The violin player",
-              "altText": "a young woman in a green beret playing a violin with a bow, the violin under her chin",
+              "altText": "a young woman in a green beret. She plays a violin with a bow. The violin is under her chin.",
               "picture": "assets/seasons/season_04_newyork/cases/case_08/musician_violin.webp"
             },
             {
               "id": "cello",
               "label": "The cello player",
-              "feedback": "Strings and a bow, yes. But a cello stands on the floor, not under the chin.",
-              "altText": "an old man playing a big cello with a bow, the cello standing on the floor",
+              "feedback": "Strings and a bow, yes. But a cello stands on the floor.",
+              "altText": "an old man with a big cello. He plays it with a bow. The cello stands on the floor.",
               "picture": "assets/seasons/season_04_newyork/cases/case_08/musician_cello.webp"
             }
           ]
@@ -94,21 +94,21 @@
         "title": "Three Musicians",
         "location": "WASHINGTON SQUARE PARK",
         "story": [
-          "It is 3 PM. The white arch shines in the sun.",
+          "It is 3 PM. The white arch shines.",
           "Three musicians play around the fountain.",
-          "The TV crew comes at four. There is no time to lose."
+          "The TV crew comes at four. Hurry!"
         ],
         "letterIntro": "Eleanor's spare note and Maya say:",
         "letter": "ELEANOR: My family plays my song on strings, with a bow.\nMAYA: And the violin is small. It sits under the chin.",
         "question": "Which musician plays Eleanor's song?",
         "hints": [
           "Look for strings AND a bow.",
-          "Where does each one sit: on the floor, or under the chin?"
+          "Where does each one sit? On the floor, or under the chin?"
         ],
         "successMessage": "You found the violin girl!",
         "transition": [
-          "It is Rosa, the violinist from Grand Central.",
-          "She plays the same slow, old tune.",
+          "It is Rosa! She played at Grand Central.",
+          "She plays the same slow old tune.",
           "When she sees you, she stops."
         ],
         "mapX": 0.42,
@@ -116,7 +116,7 @@
         "clue": {
           "title": "The Violinist",
           "value": "STRINGS · A BOW · UNDER THE CHIN",
-          "note": "The violin girl is Rosa Diaz. She plays the same old song everywhere on the trail.",
+          "note": "The violin girl is Rosa Diaz. She plays the old song on the trail.",
           "symbol": "feather"
         },
         "evidence": {
@@ -129,7 +129,7 @@
         "discovery": {
           "type": "newLead",
           "title": "THE SAME OLD TUNE",
-          "detail": "Rosa played it at Grand Central too. Was she watching the trail?"
+          "detail": "Rosa played it at Grand Central. Was she watching the trail?"
         }
       }
     },
@@ -148,7 +148,7 @@
             {
               "id": "tv",
               "label": "Because you are on TV.",
-              "feedback": "Grandma Ana says never tell strangers. What will the careful reader bring?"
+              "feedback": "Grandma Ana says: never tell strangers. What will the careful reader bring?"
             },
             {
               "id": "egg",
@@ -157,7 +157,7 @@
             {
               "id": "money",
               "label": "Because you paid her.",
-              "feedback": "Grandma Ana says never sell it. Read who Rosa may play for."
+              "feedback": "Grandma Ana says: never sell it. Who may Rosa play for?"
             }
           ]
         },
@@ -199,28 +199,28 @@
         "location": "WASHINGTON SQUARE PARK",
         "story": [
           "Rosa holds her violin close.",
-          "\"Everyone wants my song today,\" she says.",
-          "\"Show me what Eleanor's first friend gave you.\""
+          "\"Everyone wants my song,\" she says.",
+          "\"Eleanor's first friend gave you something. Show me.\""
         ],
-        "letterIntro": "Rosa takes a note from her violin case:",
+        "letterIntro": "Rosa takes out a note:",
         "letter": "To my Rosa,\nOur family keeps the end of Eleanor's song: D, A, D.\nNever sell it. Never tell strangers.\nOne day, a careful reader will bring Eleanor's brass egg.\nFor that reader, and only that reader, play the whole song.\n— Grandma Ana",
         "question": "Why does Rosa trust you?",
         "hints": [
           "What will the careful reader bring?",
-          "Look at what you showed Rosa from your Notebook."
+          "What did you show Rosa?"
         ],
         "successMessage": "Rosa trusts you!",
         "transition": [
           "Rosa smiles for the first time.",
-          "\"The end of the song is D, A, D,\" she says.",
-          "\"Now I can tell you who I am.\""
+          "\"The end is D, A, D,\" she says.",
+          "\"Now I can tell you a secret.\""
         ],
         "mapX": 0.42,
         "mapY": 0.55,
         "clue": {
           "title": "The Last Three Notes",
           "value": "D, A, D",
-          "note": "The end of Eleanor's song, kept by her family: D, A, D.",
+          "note": "The end of Eleanor's song: D, A, D. Her family keeps it.",
           "symbol": "feather"
         },
         "evidence": {
@@ -231,13 +231,13 @@
         },
         "recall": {
           "title": "Show Rosa",
-          "prompt": "Which thing in your Notebook did Eleanor's first friend give you?",
-          "miss": "That is not from the Lost and Found. What did Grace give you?"
+          "prompt": "Eleanor's first friend gave you something. Which thing in your Notebook?",
+          "miss": "That is from the Lost and Found. What did Grace give you?"
         },
         "discovery": {
           "type": "clueFound",
           "title": "THE END OF THE SONG",
-          "detail": "D, A, D. With E, G, G, you now know the whole song."
+          "detail": "D, A, D. Add E, G, G. Now you know the whole song."
         }
       }
     },
@@ -290,8 +290,8 @@
         "title": "Rosa's Secret",
         "location": "WASHINGTON SQUARE PARK",
         "story": [
-          "Rosa sits on the edge of the fountain.",
-          "She draws a little family tree in Maya's notebook.",
+          "Rosa sits by the fountain.",
+          "She draws her family tree for you.",
           "Otto comes running across the square."
         ],
         "letterIntro": "Rosa's family tree says:",
@@ -299,18 +299,18 @@
         "question": "What is Eleanor to Rosa? Finish the sentence.",
         "prompt": "Eleanor is Rosa's great-___________.",
         "hints": [
-          "Read the last line of the family tree.",
-          "Your mother's mother is one step back. Eleanor is one more step back."
+          "Read the last line of the tree.",
+          "Your mother's mother is one step back. Eleanor is one more."
         ],
         "successMessage": "You found Rosa's secret!",
         "transition": [
           "Rosa is Eleanor Hart's great-granddaughter!",
-          "\"Baby Ruth in Karl's photo was my grandma's mother,\" Rosa says.",
-          "\"I played our song on the trail to watch over it.\""
+          "\"See baby Ruth in Karl's photo? She was my grandma's mother,\" Rosa says.",
+          "\"I played our song on the trail. I watched over it.\""
         ],
         "feedback": {
-          "MOTHER": "Eleanor is further back than Rosa's mother. Read the tree again.",
-          "AUNT": "An aunt is not in this tree. Count back: Rosa, Ana, Ruth, Eleanor."
+          "MOTHER": "Eleanor is further back. Read the tree again.",
+          "AUNT": "There is no aunt here. Count back: Rosa, Ana, Ruth, Eleanor."
         },
         "orderFeedback": "Check your spelling: grand + mother.",
         "mapX": 0.42,
@@ -318,7 +318,7 @@
         "clue": {
           "title": "Rosa's Secret",
           "value": "ELEANOR'S GREAT-GRANDDAUGHTER",
-          "note": "Rosa Diaz is Eleanor Hart's great-granddaughter. Her family keeps the song's end.",
+          "note": "Rosa Diaz is Eleanor Hart's great-granddaughter. Her family keeps the end.",
           "symbol": "crown"
         },
         "evidence": {
@@ -335,7 +335,7 @@
             "lines": [
               {
                 "by": "speaker",
-                "text": "Grandma said the Lark is for a child of the city."
+                "text": "Grandma said: the Lark is for a city child."
               },
               {
                 "by": "speaker",
@@ -343,11 +343,11 @@
               },
               {
                 "by": "detective",
-                "text": "And you watched the trail with your song."
+                "text": "And you watched the trail."
               },
               {
                 "by": "speaker",
-                "text": "Yes. I hoped the right reader would hear it."
+                "text": "Yes. I hoped the right reader would come."
               }
             ]
           }
@@ -355,7 +355,7 @@
         "discovery": {
           "type": "storyDiscovery",
           "title": "ELEANOR'S FAMILY",
-          "detail": "Rosa kept quiet to keep Eleanor's promise. The Lark is for a child of the city."
+          "detail": "Rosa kept quiet. She kept Eleanor's promise. The Lark is for a city child."
         }
       }
     }
@@ -425,24 +425,24 @@
       "title": "Rosa's Music Box",
       "location": "WASHINGTON SQUARE PARK",
       "story": [
-        "Rosa takes a small wooden box from her bag.",
-        "\"Eleanor made this music box in 1926,\" she says.",
-        "\"It has a letter lock. I will let you open it.\""
+        "Rosa takes out a small wooden box.",
+        "\"Eleanor made this box in 1926,\" she says.",
+        "\"It has a letter lock. You can open it.\""
       ],
       "letterIntro": "Rosa says:",
-      "letter": "My music box is locked. It opens with our family's old name.\nMy name is Diaz now. But a long time ago, it was different.\nIt is the name on the building where Eleanor made her toys.",
+      "letter": "My music box is locked. It opens with our family's old name.\nMy name is Diaz now. Long ago, it was not.\nIt is the name on the building where Eleanor made her toys.",
       "question": "Spell the word that opens Rosa's music box.",
       "hints": [
         "What was Eleanor's family name?",
-        "Otto's letter talks about the building. What is it called?"
+        "Eleanor's full name is Eleanor H _ R T. The building has the same name."
       ],
       "successMessage": "The music box opens and plays!",
       "transition": [
         "E, G, G, D, A, D. The whole song plays at last.",
-        "Inside the lid is a tiny painting: a big wheel by the sea.",
-        "Then a TV truck stops at the edge of the park."
+        "Inside the lid is a tiny painting. It shows a big wheel by the sea.",
+        "Then a TV truck stops by the park."
       ],
-      "orderFeedback": "The four tiles fit. What is the name of Eleanor's building?",
+      "orderFeedback": "The four tiles fit. What is Eleanor's building called?",
       "mapX": 0.42,
       "mapY": 0.55,
       "evidence": {
@@ -461,29 +461,39 @@
         },
         {
           "by": "detective",
-          "text": "The first half was on the bird: E, G, G.",
+          "text": "The first half was on the bird. E, G, G.",
           "evidence": "s4_ep06_e4"
         },
         {
           "by": "speaker",
-          "text": "Yesterday Dexter Vance offered me money for this box.",
+          "text": "I never play the last three notes.",
           "speaker": "rosa_diaz",
           "portrait": "assets/seasons/season_04_newyork/characters/rosa_base.webp"
         },
         {
           "by": "speaker",
-          "text": "I said no. He did not smile then.",
+          "text": "Dexter Vance came this morning. He wanted to buy this box.",
+          "speaker": "rosa_diaz",
+          "portrait": "assets/seasons/season_04_newyork/characters/rosa_base.webp"
+        },
+        {
+          "by": "speaker",
+          "text": "I said no. He stopped smiling.",
           "speaker": "rosa_diaz",
           "portrait": "assets/seasons/season_04_newyork/characters/rosa_base.webp"
         },
         {
           "by": "narrator",
           "text": "Dexter waves from the truck. His boots have little stars."
+        },
+        {
+          "by": "narrator",
+          "text": "He was close. He heard Maya say 'Coney Island'."
         }
       ]
     }
   },
-  "hook": "Rosa's music box shows a wheel by the sea. And Dexter Vance wants that box. Why?",
+  "hook": "Rosa's music box shows a wheel. It is by the sea. Dexter Vance wants that box. Why?",
   "learningGoal": {
     "title": "Family words: daughter, grandmother, great-grandmother",
     "titleKo": "가족 단어: daughter, grandmother, great-grandmother"
@@ -495,11 +505,11 @@
       "Open Rosa's music box."
     ],
     "intro": [
-      "Washington Square Park. A white arch, a fountain and music everywhere.",
-      "The TV crew will come at four.",
+      "Washington Square Park. An arch, a fountain, music.",
+      "The TV crew comes at four.",
       "You come at three."
     ],
-    "caseSummary": "The violin girl is Rosa. She played the same song at Grand Central. She trusted you because you carry the brass egg. Her family keeps the song's end: D, A, D. Rosa is Eleanor's great-granddaughter. Her music box opened with HART and showed a wheel by the sea.",
+    "caseSummary": "The violin girl is Rosa. She played at Grand Central too. She trusted you. You carry the brass egg. Her family keeps the end: D, A, D. Rosa is Eleanor's great-granddaughter. Her music box opened with HART. Inside: a wheel by the sea.",
     "place": "WASHINGTON SQUARE PARK",
     "keyWords": [
       "daughter",

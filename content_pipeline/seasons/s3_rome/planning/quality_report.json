@@ -4,7 +4,7 @@
   "tool": "tool/season_planner/plan_season.dart check",
   "counts": {
     "ERROR": 0,
-    "WARNING": 28,
+    "WARNING": 41,
     "INFO": 14
   },
   "summary": {
@@ -273,6 +273,97 @@
       "where": "cases/s3_ep12 $.missions[2].clueOutputs.evidence",
       "source": "plan",
       "message": "s3_ep12_e3 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "en_repeated",
+      "where": "cases/s3_ep01 $.hook",
+      "source": "englishHeuristic",
+      "message": "\"the owl says the piece is not lost.\" 3 times in the season (cases/s3_ep01 $.missions[2].play.clue.note; cases/s3_ep04 $.missions[1].play.discovery.detail…)"
+    },
+    {
+      "level": "WARNING",
+      "code": "en_repeated",
+      "where": "cases/s3_ep01 $.play.caseSummary",
+      "source": "englishHeuristic",
+      "message": "\"enzo and livia saw the lights go off.\" 3 times in the season (cases/s3_ep01 $.missions[0].play.clue.note; cases/s3_ep01 $.final.play.hints[1]…)"
+    },
+    {
+      "level": "WARNING",
+      "code": "en_repeated",
+      "where": "cases/s3_ep01 $.missions[1].play.question",
+      "source": "englishHeuristic",
+      "message": "\"put the places in order.\" 3 times in the season (cases/s3_ep07 $.missions[0].play.question; cases/s3_ep09 $.missions[1].play.question…)"
+    },
+    {
+      "level": "WARNING",
+      "code": "en_repeated",
+      "where": "cases/s3_ep02 $.missions[1].play.discovery.detail",
+      "source": "englishHeuristic",
+      "message": "\"aldo wanted the piece.\" 3 times in the season (cases/s3_ep06 $.play.intro[1]; cases/s3_ep07 $.missions[2].puzzle.answerSpec.options[0].label…)"
+    },
+    {
+      "level": "WARNING",
+      "code": "en_repeated",
+      "where": "cases/s3_ep03 $.missions[0].play.letter",
+      "source": "englishHeuristic",
+      "message": "\"she had an owl ring.\" 3 times in the season (cases/s3_ep03 $.missions[0].play.clue.note; cases/s3_ep03 $.missions[0].play.evidence.inscription…)"
+    },
+    {
+      "level": "WARNING",
+      "code": "en_repeated",
+      "where": "cases/s3_ep03 $.missions[2].play.letter",
+      "source": "englishHeuristic",
+      "message": "\"he wore a yellow helmet.\" 3 times in the season (cases/s3_ep05 $.play.caseSummary; cases/s3_ep06 $.missions[0].play.hints[0]…)"
+    },
+    {
+      "level": "WARNING",
+      "code": "en_repeated",
+      "where": "cases/s3_ep03 $.missions[2].play.transition[0]",
+      "source": "englishHeuristic",
+      "message": "\"a yellow helmet with a crane.\" 3 times in the season (cases/s3_ep03 $.missions[2].play.evidence.inscription; cases/s3_ep06 $.missions[2].play.transition[1]…)"
+    },
+    {
+      "level": "WARNING",
+      "code": "en_repeated",
+      "where": "cases/s3_ep06 $.play.caseSummary",
+      "source": "englishHeuristic",
+      "message": "\"aldo is small and thin.\" 3 times in the season (cases/s3_ep06 $.missions[0].play.discovery.detail; cases/s3_ep06 $.missions[1].play.transition[1]…)"
+    },
+    {
+      "level": "WARNING",
+      "code": "en_repeated",
+      "where": "cases/s3_ep06 $.missions[0].play.transition[0]",
+      "source": "englishHeuristic",
+      "message": "\"pia saw a big man in a yellow helmet.\" 3 times in the season (cases/s3_ep06 $.missions[0].play.talk.before.lines[1]; cases/s3_ep10 $.missions[2].play.letter…)"
+    },
+    {
+      "level": "WARNING",
+      "code": "en_repeated",
+      "where": "cases/s3_ep06 $.missions[1].play.transition[0]",
+      "source": "englishHeuristic",
+      "message": "\"at midnight on friday, aldo was in hall b.\" 3 times in the season (cases/s3_ep06 $.missions[1].play.clue.note; cases/s3_ep07 $.missions[2].puzzle.answerSpec.options[2].label…)"
+    },
+    {
+      "level": "WARNING",
+      "code": "en_repeated",
+      "where": "cases/s3_ep09 $.missions[0].play.recall.prompt",
+      "source": "englishHeuristic",
+      "message": "\"look in your notebook.\" 4 times in the season (cases/s3_ep10 $.missions[1].play.letter; cases/s3_ep11 $.missions[0].play.recall.prompt; cases/s3_ep12 $.missions[1].play.recall.prompt…)"
+    },
+    {
+      "level": "WARNING",
+      "code": "en_repeated",
+      "where": "cases/s3_ep09 $.missions[1].play.question",
+      "source": "englishHeuristic",
+      "message": "\"start at the forum.\" 3 times in the season (cases/s3_ep09 $.missions[1].play.orderFeedback; cases/s3_ep09 $.final.play.feedback.649…)"
+    },
+    {
+      "level": "WARNING",
+      "code": "en_repeated",
+      "where": "cases/s3_ep11 $.play.caseSummary",
+      "source": "englishHeuristic",
+      "message": "\"the market is closed on sunday.\" 4 times in the season (cases/s3_ep11 $.missions[1].puzzle.answerSpec.options[0].label; cases/s3_ep11 $.missions[1].play.transition[0]; cases/s3_ep11 $.missions[1].play.clue.note…)"
     },
     {
       "level": "INFO",

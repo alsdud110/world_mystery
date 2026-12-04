@@ -31,7 +31,7 @@
         "engineTable": "timelines",
         "missionType": "sequence",
         "answerSpec": {
-          "answer": "water,boil,onion,six,out,soy,seven",
+          "answer": "water,boil,onion,out,seven",
           "options": [
             {
               "id": "water",
@@ -46,16 +46,8 @@
               "label": "ONION AND GINGER"
             },
             {
-              "id": "six",
-              "label": "SIX HOURS"
-            },
-            {
               "id": "out",
               "label": "BONES OUT"
-            },
-            {
-              "id": "soy",
-              "label": "SOY SAUCE"
             },
             {
               "id": "seven",
@@ -66,12 +58,12 @@
               "label": "SUGAR"
             }
           ],
-          "codeLength": 7
+          "codeLength": 5
         },
         "assetNeeds": [],
         "status": "ready",
         "notes": [
-          "Letter: Grandma's quick notes on a napkin, the six steps written out of order with 'after'. Step 1 and step 7 are fixed (anchors STEP 1, STEP 7); five cards are placed; Hana's joke (sugar) is not part of it. Exactly one order (TimelineRules): each placed card follows the one an 'after' line names.",
+          "Letter: Grandma's quick notes on a napkin, the six steps written in time order (Then …, After the bones boil, … — never an 'after' line to reverse). Six cards (cut from eight): steps 2-6 sit on three cards (BOIL; ONION AND GINGER with the six hours; BONES OUT with the soy sauce). Step 1 and step 7 are fixed (anchors STEP 1, STEP 7); three cards are placed; Hana's joke (sugar) is not part of it. Exactly one order (TimelineRules).",
           "The season's broth steps 1-6 are fixed here (bones in cold water; boil one hour; onion and ginger; six hours; bones out; soy sauce). Case 12's cooking puzzle must use the same six, then step 7 (Mika's dried sardines, cooked slowly at the end)."
         ]
       },
@@ -89,11 +81,11 @@
       "learning": {
         "dependency": "essential",
         "level": "comprehension",
-        "objective": "냅킨 메모의 after 문장을 읽고 육수 1~6단계를 순서대로 놓고, 레시피와 관계없는 줄(설탕)을 뺀다.",
+        "objective": "시간 순서대로 쓴 냅킨 메모(Then …, After the bones boil, …)를 읽고 육수 1~6단계를 카드 네 장으로 순서대로 놓고, 레시피와 관계없는 줄(설탕)을 뺀다.",
         "skill": "grammarInContext",
         "expressions": [
-          "Add onion and ginger after the bones boil.",
-          "Take the bones out after the six hours."
+          "After the bones boil, add onion and ginger.",
+          "After the six hours, take the bones out."
         ]
       },
       "play": {
@@ -101,15 +93,15 @@
         "location": "THE SHOWROOM",
         "story": [
           "Mr. Kaneda is on the phone upstairs.",
-          "Grandma Chiyo takes a paper napkin and a pen.",
+          "Grandma Chiyo takes a napkin and a pen.",
           "\"I will write my six steps,\" she says. \"Fast, before I forget.\""
         ],
         "letterIntro": "Grandma's napkin says:",
-        "letter": "HOSHI-YA BROTH (my quick notes)\nStep 1: put chicken bones in cold water.\nAdd onion and ginger after the bones boil.\nBoil the bones for one hour.\nCook the soup for six hours after the onion and ginger.\nTake the bones out after the six hours.\nAdd soy sauce after the bones come out.\nStep 7: ??? Only the blue strip says.\nHana wrote: Add a cup of sugar!",
+        "letter": "HOSHI-YA BROTH (my quick notes)\nStep 1: put chicken bones in cold water.\nThen boil the bones for one hour.\nAfter the bones boil, add onion and ginger.\nCook the soup for six hours.\nAfter the six hours, take the bones out.\nThen add soy sauce.\nStep 7: ??? Only the blue strip says.\nHana wrote: Add a cup of sugar!",
         "question": "Put Grandma's broth steps in order.",
         "hints": [
-          "Read each line with the word after. It tells you what comes next.",
-          "Step 1 is fixed. What do the bones do first? Is sugar in Grandma's broth?"
+          "Read the napkin from the top. It is in order.",
+          "Cold water, boil, onion and ginger, bones out. Sugar is not Grandma's!"
         ],
         "successMessage": "The six steps are in order!",
         "transition": [
@@ -117,7 +109,7 @@
           "Upstairs, a door opens. Footsteps come down.",
           "Hana looks at the shelves. \"Is that Mr. Kaneda's new cup?\""
         ],
-        "orderFeedback": "Read the napkin again. What comes after each step?",
+        "orderFeedback": "Read the napkin from the top again. Which step comes next?",
         "mapX": 0.6,
         "mapY": 0.58,
         "clue": {
@@ -148,22 +140,12 @@
             {
               "id": "onion",
               "title": "ONION AND GINGER",
-              "text": "Add onion and ginger."
-            },
-            {
-              "id": "six",
-              "title": "SIX HOURS",
-              "text": "Cook the soup for six hours."
+              "text": "Add onion and ginger. Cook for six hours."
             },
             {
               "id": "out",
               "title": "BONES OUT",
-              "text": "Take the bones out."
-            },
-            {
-              "id": "soy",
-              "title": "SOY SAUCE",
-              "text": "Add soy sauce."
+              "text": "Take the bones out. Add soy sauce."
             },
             {
               "id": "seven",
@@ -182,22 +164,12 @@
             {
               "earlier": "boil",
               "later": "onion",
-              "line": "Add onion and ginger after the bones boil."
+              "line": "After the bones boil, add onion and ginger."
             },
             {
               "earlier": "onion",
-              "later": "six",
-              "line": "Cook the soup for six hours after the onion and ginger."
-            },
-            {
-              "earlier": "six",
               "later": "out",
-              "line": "Take the bones out after the six hours."
-            },
-            {
-              "earlier": "out",
-              "later": "soy",
-              "line": "Add soy sauce after the bones come out."
+              "line": "After the six hours, take the bones out."
             }
           ]
         },
@@ -245,7 +217,7 @@
         "discovery": {
           "type": "clueFound",
           "title": "WHAT STEP SEVEN DOES",
-          "detail": "It gives the deep taste, slowly, at the end. Without the strip, Hoshi-ya cannot cook it."
+          "detail": "It gives the deep taste. It cooks slowly at the end. Without the strip, Hoshi-ya cannot cook it."
         }
       }
     },
@@ -269,7 +241,7 @@
             {
               "id": "tower_rickshaw",
               "label": "The cup with a tower and a rickshaw",
-              "feedback": "A rickshaw, yes. But the board says a red temple gate, not a tower."
+              "feedback": "A rickshaw, yes. But the board says a temple gate. Not a tower."
             },
             {
               "id": "gate_rickshaw",
@@ -324,7 +296,7 @@
         "question": "Which cup is Old Tokyo?",
         "hints": [
           "Find the tasting board by the counter. Read how the cup looks.",
-          "Look for two things on the cup: the gate, and what is under it."
+          "Find two things on the cup. The gate, and what is under it."
         ],
         "successMessage": "You found the Old Tokyo cup!",
         "transition": [
@@ -485,17 +457,17 @@
             {
               "optionId": "gate_train",
               "picture": "assets/seasons/season_06_tokyo/cases/case_05/cup_gate_train.webp",
-              "description": "a cream cup with a red temple gate and a small train under it"
+              "description": "a cream cup with a red temple gate. A small train is under it."
             },
             {
               "optionId": "tower_rickshaw",
               "picture": "assets/seasons/season_06_tokyo/cases/case_05/cup_tower_rickshaw.webp",
-              "description": "a cream cup with a tall blue tower and a small rickshaw under it"
+              "description": "a cream cup with a tall blue tower. A small rickshaw is under it."
             },
             {
               "optionId": "gate_rickshaw",
               "picture": "assets/seasons/season_06_tokyo/cases/case_05/cup_gate_rickshaw.webp",
-              "description": "a cream cup with a red temple gate and a small rickshaw under it"
+              "description": "a cream cup with a red temple gate. A small rickshaw is under it."
             }
           ],
           "opening": [
@@ -537,7 +509,7 @@
         "discovery": {
           "type": "clueFound",
           "title": "OLD TOKYO TASTES FLAT",
-          "detail": "Kaneda's new cup has no deep taste at the end. A last step is missing."
+          "detail": "Kaneda's new cup is flat at the end. No deep taste. A last step is missing."
         }
       }
     },
@@ -594,19 +566,19 @@
         "location": "THE PRIZE WALL",
         "story": [
           "Mr. Kaneda shakes Grandma Chiyo's hand.",
-          "He gives the Ramen Cup its prize money every year.",
+          "Every year, he gives the Ramen Cup prize.",
           "\"Tell me everything,\" he says. \"I want to help.\""
         ],
         "letterIntro": "Your notebook says:",
         "letter": "The thief ate at the back-door table on Friday.\nThe star tube was in the Lost and Found.",
         "question": "Show Mr. Kaneda what you know.",
         "hints": [
-          "Show him the page about Friday's dinner first.",
-          "Then show him what you found at Tokyo Station."
+          "Show him the Guest Book first. Friday, 8 PM, the back-door table.",
+          "Then show him the Star Tube. You found it at Tokyo Station."
         ],
         "successMessage": "Mr. Kaneda gives you an old letter.",
         "transition": [
-          "The letter is from Goro Ono, a chef in Shinjuku.",
+          "The letter is from Goro Ono. He is a chef in Shinjuku.",
           "\"Ono!\" says Grandma Chiyo. \"My old rival.\"",
           "Hana reads the letter again. \"Where is his bar?\""
         ],
@@ -616,7 +588,7 @@
         "clue": {
           "title": "Ono Once Wanted the Recipe",
           "value": "GORO ONO · TEN YEARS AGO",
-          "note": "Ten years ago, Goro Ono wrote to buy Hoshi-ya's recipe.",
+          "note": "Goro Ono wrote ten years ago. He wanted Hoshi-ya's recipe.",
           "symbol": "letter"
         },
         "evidence": {
@@ -710,7 +682,7 @@
                 "s6_ep01_e2",
                 "s6_ep01_e1"
               ],
-              "tell": "The guest book shows who ate by the back door."
+              "tell": "The guest book shows the back-door table."
             },
             {
               "id": "found",
@@ -753,7 +725,7 @@
         "discovery": {
           "type": "newLead",
           "title": "ONO ONCE WANTED THE RECIPE",
-          "detail": "Ten years ago, Goro Ono wrote to buy it. Is the grumpy chef the thief?"
+          "detail": "Goro Ono wrote ten years ago. He wanted to buy it. Is the grumpy chef the thief?"
         }
       }
     }
@@ -774,20 +746,20 @@
             "id": "fish_six",
             "label": "The bar with a fish lantern",
             "feedback": "Six stools, yes. But look at the lantern. What is on it?",
-            "altText": "a tiny bar in a narrow alley, a red lantern with a white fish on it, six stools inside",
+            "altText": "a tiny bar in a narrow alley. A red lantern with a white fish on it. Six stools inside.",
             "picture": "assets/seasons/season_06_tokyo/cases/case_05/bar_fish_six.webp"
           },
           {
             "id": "bowl_six",
             "label": "The bar with a bowl lantern and six stools",
-            "altText": "a tiny bar in a narrow alley, a red lantern with a white bowl on it, six stools inside",
+            "altText": "a tiny bar in a narrow alley. A red lantern with a white bowl on it. Six stools inside.",
             "picture": "assets/seasons/season_06_tokyo/cases/case_05/bar_bowl_six.webp"
           },
           {
             "id": "bowl_three",
             "label": "The bar with a bowl lantern and three stools",
             "feedback": "The bowl lantern is right. Now count the stools. Read the letter again.",
-            "altText": "a tiny bar in a narrow alley, a red lantern with a white bowl on it, three stools inside",
+            "altText": "a tiny bar in a narrow alley. A red lantern with a white bowl on it. Three stools inside.",
             "picture": "assets/seasons/season_06_tokyo/cases/case_05/bar_bowl_three.webp"
           }
         ]
@@ -835,7 +807,7 @@
       "story": [
         "Step 7 gives the deep taste. Old Tokyo has none.",
         "And ten years ago, Goro Ono wanted the recipe.",
-        "Hana's phone shows three tiny bars in Shinjuku. Which one is his?"
+        "Hana's phone shows three tiny bars. They are in Shinjuku. Which one is his?"
       ],
       "letterIntro": "Ono's old letter says:",
       "letter": "Chiyo,\nI want to buy your broth recipe. I will pay well.\nCome to my bar and talk. It is in Omoide Yokocho, Shinjuku.\nA red lantern with a white bowl on it hangs at my door.\nInside, there are six stools.\nI open at 5 PM.\n— Goro Ono",
@@ -907,12 +879,12 @@
       "Find Mr. Ono's bar."
     ],
     "intro": [
-      "Wednesday, 10 AM. Ginza has big shops of shiny glass.",
+      "Wednesday, 10 AM. Ginza has big glass shops.",
       "Kaneda Noodles has a white showroom here.",
       "Mr. Kaneda gives the Ramen Cup its prize every year.",
       "He smiles at the door. \"Welcome! One minute, please. A phone call!\""
     ],
-    "caseSummary": "Grandma's napkin put the six steps in order. Step 7 gives the broth its deep taste, slowly, at the end. Mr. Kaneda's new cup, Old Tokyo, tastes flat. Mr. Kaneda asked, \"Is it all there?\" Grandma kept the secret. Then he gave you an old letter. Ten years ago, Goro Ono wanted to buy the recipe. His bar has a bowl lantern and six stools. It opens at 5 PM.",
+    "caseSummary": "Grandma's napkin gave the six steps. Step 7 gives the deep taste. It cooks slowly at the end. Mr. Kaneda's new cup, Old Tokyo, tastes flat. Mr. Kaneda asked, \"Is it all there?\" Grandma kept the secret. Then he gave you an old letter. Ten years ago, Goro Ono wanted to buy the recipe. His bar has a bowl lantern. It has six stools. It opens at 5 PM.",
     "place": "GINZA",
     "keyWords": [
       "after",

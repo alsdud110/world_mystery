@@ -6,7 +6,7 @@
   "actId": "act1",
   "title": "The Night Log",
   "synopsis": [
-    "A police officer saw a tall man with a tube.",
+    "A police officer saw a tall man. He had a tube.",
     "Wet shoe prints wait in the back alley."
   ],
   "goal": "Find out where the man with the star tube went.",
@@ -83,13 +83,13 @@
         "letter": "NIGHT LOG, FRIDAY. Officer Ken Ishida.\n10:00 PM: Hoshi-ya closes. All quiet.\n10:30 PM: Rain starts.\n11:20 PM: A tall man in a grey cap walks past.\nHe carries a long black tube.\nHe walks towards Kappabashi.",
         "question": "What did Officer Ishida see last night?",
         "hints": [
-          "Show the cards he asks for: size, then door.",
+          "Show the cards he asks for. First size, then door.",
           "The box card has the footprint. The latch card has the tape."
         ],
         "successMessage": "Officer Ishida saw the man with the tube!",
         "transition": [
-          "A tall man in a grey cap, with our tube.",
-          "\"At 11:40 PM, I walked the back alley,\" says Ishida.",
+          "A tall man in a grey cap. He has our tube.",
+          "\"At 11:40 PM, I walked the back alley.\" Ishida says.",
           "\"I wrote down what I saw. Come with me.\""
         ],
         "orderFeedback": "Show the card he asks for. Read his question again.",
@@ -98,7 +98,7 @@
         "clue": {
           "title": "The Man in the Grey Cap",
           "value": "11:20 PM · TALL · GREY CAP · LONG BLACK TUBE",
-          "note": "At 11:20 PM, a tall man in a grey cap passed. He had a long black tube.",
+          "note": "At 11:20 PM, a tall man passed. He had a grey cap. He had a long black tube.",
           "symbol": "watch"
         },
         "evidence": {
@@ -251,7 +251,7 @@
             {
               "id": "flour",
               "label": "The flour on the step",
-              "feedback": "The flour shows he came out of Hoshi-ya. Which way then?"
+              "feedback": "The flour is from Hoshi-ya. He came out here. Which way then?"
             }
           ]
         },
@@ -316,7 +316,7 @@
         "clue": {
           "title": "Wet Footprints to the Left",
           "value": "SIZE 28 · TO THE LEFT",
-          "note": "Big wet prints go left from Hoshi-ya's back door. Left is the way to Kappabashi.",
+          "note": "Big wet prints go left from the back door. Left is the way to Kappabashi.",
           "symbol": "footprint"
         },
         "evidence": {
@@ -598,7 +598,7 @@
         ],
         "letterIntro": "Hana's notes:",
         "letter": "Rain started at 10:30 PM, after closing.\nBig wet prints come in from the street.\nThe puddle by the bins has no prints.\nHoshi-ya's back window faces the shed.\nHe waited out of the rain. Where?",
-        "question": "Where did the man wait before he went in?",
+        "question": "He waited before he went in. Where?",
         "hints": [
           "Tap the prints, the puddle and the window.",
           "Where do the prints stop? Where is it dry?"
@@ -811,23 +811,23 @@
         "options": [
           {
             "id": "seen",
-            "label": "Ishida sees the man with the tube"
+            "label": "11:20 PM · Ishida sees the man with the tube"
           },
           {
             "id": "rain",
-            "label": "The rain starts"
+            "label": "10:30 PM · The rain starts"
           },
           {
             "id": "tape",
-            "label": "K. tapes the latch"
+            "label": "8 PM · K. tapes the latch"
           },
           {
             "id": "wait",
-            "label": "He waits under the shed"
+            "label": "Until 11:10 PM · He waits under the shed"
           },
           {
             "id": "close",
-            "label": "Hoshi-ya closes"
+            "label": "10 PM · Hoshi-ya closes"
           }
         ],
         "codeLength": 5
@@ -835,7 +835,7 @@
       "assetNeeds": [],
       "status": "ready",
       "notes": [
-        "The night's events in order, from Hana's notebook written out of order with times, before and after: the latch taped at dinner (8 PM, Case 01's c2), the close (10 PM), the rain (30 minutes after closing), the wait under the shed (in the rain), the sighting with the tube (11:20 PM, after he went in).",
+        "The night's events in order. Each card shows its real clock time (8 PM latch taped at dinner, Case 01's c2; 10 PM close; 10:30 PM rain, 30 minutes after closing; until 11:10 PM the wait under the shed; 11:20 PM the sighting with the tube), and Hana's notebook lists them in time order, so the player compares clock times instead of computing them.",
         "Its transition is the 02→03 handoff: Saturday about 9 AM in the back alley; the sticker says Nabe-ya, a pot shop on Kappabashi Street; the prints went that way; Nabe-ya opens at 10."
       ]
     },
@@ -857,7 +857,7 @@
     "learning": {
       "dependency": "essential",
       "level": "application",
-      "objective": "하나의 수첩에서 시각과 before, after, 30 minutes after closing을 읽고 금요일 밤의 다섯 사건을 순서대로 놓는다.",
+      "objective": "하나의 수첩(시간 순서, 30 minutes after closing, before closing)과 카드의 시각을 읽고 금요일 밤의 다섯 사건을 순서대로 놓는다.",
       "skill": "grammarInContext",
       "expressions": [
         "30 minutes after closing",
@@ -868,24 +868,24 @@
       "title": "The Night in Order",
       "location": "THE BACK ALLEY",
       "story": [
-        "The log, the prints, the dry ground: one night.",
+        "The log, the prints, the dry ground. It was all one night.",
         "Hana opens her notebook.",
         "\"Let's put the night in order.\""
       ],
       "letterIntro": "Hana's notebook says:",
-      "letter": "Ishida saw the man with the tube at 11:20 PM.\nHoshi-ya closed at 10 PM.\nThe rain started 30 minutes after closing.\nK. taped the latch at dinner, before closing.\nThe man waited under the shed in the rain.\nAfter his wait, he went in and took the tube.",
-      "question": "Put Friday night in order, from first to last.",
+      "letter": "8 PM, at dinner, before closing: K. taped the latch.\n10 PM: Hoshi-ya closed.\n10:30 PM, 30 minutes after closing: the rain started.\nThe man waited under the shed in the rain.\n11:10 PM: he went in and took the tube.\n11:20 PM: Ishida saw the man with the tube.",
+      "question": "Put Friday night in order. Go from first to last.",
       "hints": [
-        "Find the lines with times first.",
-        "The wait was in the rain. He had the tube when Ishida saw him."
+        "Each card has a time. Start with the earliest one: 8 PM.",
+        "8 PM. Then 10 PM. Then 10:30 PM. Then until 11:10 PM. Then 11:20 PM."
       ],
       "successMessage": "Friday night is in order!",
       "transition": [
         "It is 9 AM. The prints went left, to Kappabashi.",
-        "The sticker says Nabe-ya, a pot shop on Kappabashi Street.",
+        "The sticker says Nabe-ya. It is a pot shop on Kappabashi Street.",
         "Hana says, \"Nabe-ya opens at 10. Let's go!\""
       ],
-      "orderFeedback": "Not yet. Start with the time on the latch line: dinner.",
+      "orderFeedback": "Not yet. Read the times on the cards. Start with 8 PM.",
       "mapX": 0.62,
       "mapY": 0.3,
       "evidence": {
@@ -903,7 +903,7 @@
         },
         {
           "by": "detective",
-          "text": "The prints and the sticker point the same way.",
+          "text": "The prints point one way. The sticker points the same way.",
           "evidence": "s6_ep02_e2"
         },
         {
@@ -920,7 +920,7 @@
         },
         {
           "by": "narrator",
-          "text": "What did a man with a tube buy at midnight?"
+          "text": "A man with a tube. What did he buy at midnight?"
         }
       ]
     }
@@ -939,12 +939,12 @@
     ],
     "intro": [
       "Saturday, 8 AM. Asakusa, Tokyo.",
-      "You walk to the police box on the corner.",
+      "You walk to the police box. It is on the corner.",
       "Officer Ishida works at night.",
       "He writes everything in his night log.",
-      "Did he see a tall man with a tube?"
+      "A tall man with a tube. Did he see him?"
     ],
-    "caseSummary": "Officer Ishida's night log says it all. The shop shut at 10 PM. At 10:30 PM, rain started. A tall man waited under the shed roof. Then he went in and took the tube. At 11:20 PM, Ishida saw him. He had a grey cap and a tube. His wet prints went left, to Kappabashi. A Nabe-ya sticker was in the bin. Now you go to Kappabashi Street.",
+    "caseSummary": "Officer Ishida's night log says it all. The shop shut at 10 PM. At 10:30 PM, rain started. A tall man waited under the shed. Then he went in. He took the tube. At 11:20 PM, Ishida saw him. He had a grey cap. He had a tube. His wet prints went left. That is the way to Kappabashi. A Nabe-ya sticker was in the bin. Now you go to Kappabashi Street.",
     "place": "THE POLICE BOX, ASAKUSA",
     "keyWords": [
       "log",

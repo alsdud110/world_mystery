@@ -7,10 +7,10 @@
   "title": "The Fence at Piazza della Civetta",
   "synopsis": [
     "A tall fence stands around the owl square.",
-    "Behind it, a building site, a yellow helmet and a locked office.",
+    "Behind it is a building site. There is a yellow helmet. And there is a locked office.",
     "In two days, the concrete comes."
   ],
-  "goal": "Find out whose site this is, what came here on Thursday night, and tell Sofia why the work must stop.",
+  "goal": "Find out whose helmet Pia saw, what came here on Thursday night, and tell Sofia why the work must stop.",
   "characters": [
     "giulia_marino",
     "livia_conti",
@@ -35,12 +35,12 @@
             {
               "id": "worker",
               "label": "The white helmet with a crane",
-              "feedback": "This one has a crane, but it is white. Pia saw a yellow helmet."
+              "feedback": "It has a crane. But it is white. Pia saw a yellow helmet."
             },
             {
               "id": "visitor",
               "label": "The yellow helmet with no picture",
-              "feedback": "This one is yellow, but it has no crane on it."
+              "feedback": "This one is yellow. But it has no crane."
             },
             {
               "id": "boss",
@@ -59,7 +59,8 @@
         "notes": [
           "Played as a look round (ExploreScene) of the site fence: the site rules are read, then the three helmets by the gate. Each wrong helmet shares one thing with Pia's (the crane, or the yellow): colour and picture together decide.",
           "Replaces the work-plan order: the concrete date is already the city plan's (Case 09 final).",
-          "Coordinates measured on the made civetta_square.webp (1536x1024, sha256 baed25cdbb5a5310…) with a 50/100px grid overlay, STEP 3-15B B3: the notice board [197-400, 595-780], the crane (jib and tower), the site office cabin, the three helmets [970-1265, 590-750] (white with a crane, plain yellow, yellow with a crane, left to right), the chained gate. No two areas overlap; the fence is the rest of the boards."
+          "Coordinates measured on the made civetta_square.webp (1536x1024, sha256 baed25cdbb5a5310…) with a 50/100px grid overlay, STEP 3-15B B3: the notice board [197-400, 595-780], the crane (jib and tower), the site office cabin, the three helmets [970-1265, 590-750] (white with a crane, plain yellow, yellow with a crane, left to right), the chained gate. No two areas overlap; the fence is the rest of the boards.",
+          "Level fix: the story restates Pia's Thursday-night helmet (yellow, with a crane, Case 03); the last hint names the yellow helmet with a crane."
         ]
       },
       "clueInputs": [
@@ -97,29 +98,31 @@
         "title": "The Helmet on the Hook",
         "location": "THE SITE FENCE",
         "story": [
-          "Today is 8 May. Piazza della Civetta is hidden behind a tall fence.",
+          "Today is 8 May. A tall fence hides Piazza della Civetta.",
           "Behind it, a crane stands still.",
-          "This is Signor Valli's building site."
+          "This is Signor Valli's building site.",
+          "On Thursday night, Pia saw a big man.",
+          "His yellow helmet had a crane on it."
         ],
         "letterIntro": "On the site notice board:",
         "letter": "VALLI BUILDING — SITE RULES\nEveryone must wear a helmet.\nWorkers wear WHITE helmets with our crane.\nVisitors wear YELLOW helmets with no picture.\nThe BOSS wears a YELLOW helmet with our crane.\nNobody opens the box room. Boss's orders!",
-        "question": "Which helmet did the man Pia saw wear?",
+        "question": "Pia saw a man. Which helmet did he wear?",
         "hints": [
-          "Find the notice board on the fence and read it first.",
-          "Pia saw a yellow helmet with a crane. Check the colour AND the picture."
+          "Find the notice board on the fence. Read it first.",
+          "Pia saw a yellow helmet. It had a crane. Tap the yellow one with a crane."
         ],
         "successMessage": "You found the boss's helmet!",
         "transition": [
           "The boss's helmet: yellow, with a crane.",
-          "Just like the helmet Pia saw on Thursday night.",
-          "Inside it, there is a name strip, torn in two."
+          "Pia saw one just like it. That was on Thursday night.",
+          "Inside is a name strip. It is torn in two."
         ],
         "mapX": 0.5,
         "mapY": 0.5,
         "clue": {
           "title": "The Boss's Helmet",
           "value": "YELLOW · A CRANE · THE BOSS",
-          "note": "At this site, only the boss wears a yellow helmet with a crane.",
+          "note": "Only the boss wears a yellow crane helmet here.",
           "symbol": "gear"
         },
         "evidence": {
@@ -360,7 +363,7 @@
         "discovery": {
           "type": "deduction",
           "title": "THE BOSS'S HELMET",
-          "detail": "Pia's man wore the boss's helmet. Who is the boss?"
+          "detail": "Pia's man wore the boss's helmet. Whose name is inside it?"
         }
       }
     },
@@ -435,21 +438,21 @@
         "location": "THE SITE FENCE",
         "story": [
           "You reach through the fence for the yellow helmet.",
-          "It has a little crane on the front, just like Pia said.",
+          "A little crane is on the front. Just like Pia said.",
           "Inside the helmet is a name strip, torn in two."
         ],
         "letterIntro": "The helmet's name strip says:",
-        "letter": "Left piece: B. VAL\nRight piece: LI\n\nThe helmet's little crane looks like the crane on a card in your Notebook.",
+        "letter": "Left piece: B. VAL\nRight piece: LI\n\nThe helmet has a little crane.\nYou saw the same crane on a business card.\nLook in your Notebook.",
         "question": "Put the torn name back together. Spell the family name.",
         "hints": [
           "The left piece comes first.",
-          "Look at the business card with the same crane on it."
+          "First VAL, then LI. Put them together."
         ],
         "successMessage": "You found the helmet's owner!",
         "transition": [
           "B. VALLI. Bruno Valli, the show's sponsor.",
-          "The big man Pia saw on Thursday night wore this helmet.",
-          "A young worker sees you at the fence. He looks around, then comes closer."
+          "Pia saw a big man on Thursday night. He wore this helmet.",
+          "A young worker sees you at the fence. He looks around. Then he comes closer."
         ],
         "orderFeedback": "All five letters fit. Put the left piece first.",
         "mapX": 0.51,
@@ -468,8 +471,8 @@
         },
         "recall": {
           "title": "The same crane",
-          "prompt": "Which thing in your Notebook has the same little crane?",
-          "miss": "Look for a card with a crane on it."
+          "prompt": "What in your Notebook has the same crane?",
+          "miss": "Look for a card with a crane."
         },
         "lockTitle": "THE NAME STRIP",
         "discovery": {
@@ -494,7 +497,7 @@
             {
               "id": "bricks",
               "label": "Bricks for the car park",
-              "feedback": "Bricks came on Wednesday morning, in the open. Why would bricks be a secret?"
+              "feedback": "Bricks came on Wednesday morning. Everyone saw them. Why would bricks be a secret?"
             },
             {
               "id": "real",
@@ -503,14 +506,15 @@
             {
               "id": "copy",
               "label": "The plaster copy",
-              "feedback": "The copy was in the museum until Friday at midnight. You found it at the bookshop."
+              "feedback": "The copy stayed in the museum. It left on Friday at midnight. You found it at the bookshop."
             }
           ]
         },
         "assetNeeds": [],
         "status": "ready",
         "notes": [
-          "Letter: the worker's words and the site's gate log. Thursday 11:50 PM is twenty minutes after Pia saw the heavy box, the night of the swap."
+          "Letter: the worker's words and the site's gate log. Thursday 11:50 PM is twenty minutes after Pia saw the heavy box, the night of the swap.",
+          "Level fix: the letter adds YOUR NOTEBOOK in First/Then/Last order: Valli at the museum at 11 PM and the swap (Case 08), Pia's 11:30 PM heavy box (Case 03), the copy leaving the museum on Friday at midnight and found at the bookshop (Cases 01/04). The last hint: the copy stayed in the museum."
         ]
       },
       "clueInputs": [
@@ -549,27 +553,27 @@
         "location": "THE SITE GATE",
         "story": [
           "\"I am new here,\" the worker whispers. \"Something is strange.\"",
-          "He shows you the gate log, and tells you about his boss."
+          "He shows you the gate log. He tells you about his boss."
         ],
-        "letterIntro": "The worker and the gate log say:",
-        "letter": "THE WORKER:\n\"The boss keeps a heavy box in his office. Nobody may open it.\"\n\nTHE SITE GATE LOG:\nWEDNESDAY, 8:00 AM — Bricks, 200.\nTHURSDAY, 11:50 PM — B. Valli. One heavy box.\nFRIDAY, 7:30 AM — Sand, 3 bags.",
+        "letterIntro": "Here is what you know:",
+        "letter": "THE WORKER:\n\"The boss keeps a heavy box in his office. Nobody may open it.\"\n\nTHE SITE GATE LOG:\nWEDNESDAY, 8:00 AM — Bricks, 200.\nTHURSDAY, 11:50 PM — B. Valli. One heavy box.\nFRIDAY, 7:30 AM — Sand, 3 bags.\n\nYOUR NOTEBOOK:\nFirst: Thursday, 11 PM. Valli came to the museum. That night, someone swapped the real piece. A copy took its place.\nThen: Thursday, 11:30 PM. Pia saw a big man in a yellow helmet. He had a heavy box. He came from the museum road.\nLast: Friday, midnight. The copy left the museum. You found it at the bookshop.",
         "question": "What is most likely in Signor Valli's heavy box?",
         "hints": [
-          "Pia saw the big man with a heavy box on Thursday at 11:30 PM.",
-          "What was taken from the museum on Thursday night?"
+          "Pia saw the box at 11:30 PM. That was the night of the swap.",
+          "The copy stayed in the museum. So which piece was in the box?"
         ],
         "successMessage": "You put the times together!",
         "transition": [
           "At 11:30 PM, Pia saw the heavy box.",
           "At 11:50 PM, it came through this gate.",
-          "Livia's hands shake as she holds the gate log."
+          "Livia's hands shake. She holds the gate log."
         ],
         "mapX": 0.5,
         "mapY": 0.5,
         "clue": {
           "title": "Thursday, 11:50 PM",
           "value": "B. VALLI · ONE HEAVY BOX",
-          "note": "On Thursday at 11:50 PM, Valli brought a heavy box to the site. Nobody may open it.",
+          "note": "On Thursday at 11:50 PM, a heavy box came to the site. Valli brought it. Nobody may open it.",
           "symbol": "bag"
         },
         "evidence": {
@@ -581,7 +585,7 @@
         "talk": {
           "speaker": "livia_conti",
           "portrait": "assets/seasons/season_03_rome/characters/livia_base.webp",
-          "goal": "Find out what the heavy box is.",
+          "goal": "What is in the heavy box?",
           "after": {
             "lines": [
               {
@@ -665,20 +669,20 @@
       "location": "PIAZZA DELLA CIVETTA",
       "story": [
         "Giulia calls Director Sofia on her phone.",
-        "\"I need one word to make the city listen,\" Sofia says."
+        "\"I need one word,\" Sofia says. \"Then the city will listen.\""
       ],
       "letterIntro": "Sofia's message and your notes say:",
-      "letter": "SOFIA:\n\"I can bring the city inspector tomorrow.\nBut I must tell him why the work must stop.\nWhat is under the square?\"\n\nYOUR NOTES:\nThe real piece shows a room under the owl square.\nThe room's Latin name is BIBLIOTHECA.",
+      "letter": "SOFIA:\n\"I can bring the city inspector tomorrow.\nHe will ask: why must the work stop?\nWhat is under the square?\"\n\nYOUR NOTES:\nThe real piece shows a room.\nThe room is under the owl square.\nIts Latin name is BIBLIOTHECA.\nAldo's Latin card: BIBLIOTHECA — a room for books.",
       "question": "Answer Sofia. What is under the square?",
       "prompt": "Under the square, there is an old Roman _______.",
       "hints": [
         "Look at Aldo's Latin card in your Notebook.",
-        "The room is a room for books."
+        "A room for books starts with L and ends with Y."
       ],
       "successMessage": "Your message is sent!",
       "transition": [
         "Signor Valli will say there is nothing down there.",
-        "In the site office, behind the fence, a light is still on."
+        "Behind the fence is the site office. A light is still on."
       ],
       "feedback": {
         "BATH": "A bath is BALNEUM in Latin. Look at your notes again.",
@@ -702,7 +706,7 @@
         },
         {
           "by": "detective",
-          "text": "BIBLIOTHECA. A room for books, on the old map.",
+          "text": "BIBLIOTHECA. A room for books. It is on the old map.",
           "evidence": "s3_ep09_e1"
         },
         {
@@ -739,10 +743,10 @@
     ],
     "intro": [
       "Piazza della Civetta is a small, quiet square.",
-      "Or it was. Now there is a tall fence all around it.",
+      "Or it was. Now a tall fence goes around it.",
       "\"Two more days,\" Livia says. \"Then the concrete comes.\""
     ],
-    "caseSummary": "At Valli's site, only the boss wears a yellow helmet with a crane. Pia saw that helmet. The helmet is B. Valli's. On Thursday at 11:50 PM, Valli brought a heavy box to the site: the real piece. You told Sofia an old Roman library is under the square.",
+    "caseSummary": "Pia saw a yellow helmet with a crane. At Valli's site, only the boss wears it. The helmet is B. Valli's. On Thursday at 11:50 PM, Valli brought a heavy box. It came to the site. It held the real piece. You told Sofia about the square. An old Roman library is under it.",
     "place": "PIAZZA DELLA CIVETTA",
     "keyWords": [
       "yellow",

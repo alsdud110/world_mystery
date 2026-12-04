@@ -7,8 +7,8 @@
   "title": "The Builder's Box Room",
   "synopsis": [
     "Sofia comes with the city inspector.",
-    "Signor Valli smiles and says, \"Search all you like!\"",
-    "Three stones, one story that is not true, and one dropped pass."
+    "Signor Valli smiles. \"Search all you like!\"",
+    "There are three stones. One story is not true. And one pass was dropped."
   ],
   "goal": "Find the real piece in Valli's office and prove what he did.",
   "characters": [
@@ -38,21 +38,21 @@
             {
               "id": "stone_a",
               "label": "Stone A",
-              "feedback": "This stone has a lion, not a street and an owl.",
-              "altText": "a grey marble stone carved with a lion's head",
+              "feedback": "This stone has a lion. Look for a street and an owl.",
+              "altText": "a grey marble stone with a lion's head",
               "picture": "assets/seasons/season_03_rome/cases/case_11/stone_lion.webp"
             },
             {
               "id": "stone_b",
               "label": "Stone B",
-              "feedback": "It has street lines. But look for the tiny owl and the crack.",
-              "altText": "a grey marble stone carved with street lines, with no owl and no crack",
+              "feedback": "It has street lines. But where is the tiny owl? Where is the crack?",
+              "altText": "a grey stone with street lines, but no owl or crack",
               "picture": "assets/seasons/season_03_rome/cases/case_11/stone_street.webp"
             },
             {
               "id": "stone_c",
               "label": "Stone C",
-              "altText": "a grey marble stone carved with street lines, a tiny owl and a crack shaped like a Y",
+              "altText": "a grey stone with street lines, a tiny owl and a Y crack",
               "picture": "assets/seasons/season_03_rome/objects/real_map_piece.webp"
             }
           ]
@@ -101,16 +101,16 @@
         "title": "Three Stones",
         "location": "VALLI'S SITE OFFICE",
         "story": [
-          "Sofia arrives with the city inspector, a tall woman with a clipboard.",
-          "Signor Valli opens his office with a big smile. \"Search all you like!\"",
-          "In his box room, there are three grey stones on a shelf."
+          "Sofia arrives with the city inspector. The inspector is tall. She has a clipboard.",
+          "Signor Valli opens his office. He has a big smile. \"Search all you like!\"",
+          "Look in his box room. Three grey stones sit on a shelf."
         ],
         "letterIntro": "The inspector's notes say:",
         "letter": "THE BOX ROOM — THREE STONES\nAll three are grey marble.\nAll three weigh about 12 kg.\nOnly one is the real map piece.\nCheck them against Aldo's photo.",
         "question": "Which stone is the real map piece?",
         "hints": [
           "Open Aldo's photo. What marks does the real piece have?",
-          "Look at each stone for a tiny owl and a crack shaped like a Y."
+          "Look at each stone. Find a tiny owl. Find a crack shaped like a Y."
         ],
         "successMessage": "You found the real piece!",
         "transition": [
@@ -123,7 +123,7 @@
         "clue": {
           "title": "The Real Piece",
           "value": "STONE C · THE Y CRACK",
-          "note": "The real map piece was in Valli's box room, next to a second plaster copy.",
+          "note": "The real map piece was in Valli's box room. Two other marble stones were next to it.",
           "symbol": "gem"
         },
         "evidence": {
@@ -134,8 +134,8 @@
         },
         "recall": {
           "title": "Which one is real?",
-          "prompt": "Which thing in your Notebook shows the real piece's mark?",
-          "miss": "Find the old photo Aldo gave you."
+          "prompt": "What shows the real piece's mark? Look in your Notebook.",
+          "miss": "Find Aldo's old photo."
         },
         "hideOptionNames": true,
         "talk": {
@@ -150,15 +150,15 @@
               },
               {
                 "by": "speaker",
-                "text": "I bought it last Sunday, at Campo de' Fiori."
+                "text": "I bought it last Sunday. It was at Campo de' Fiori."
               },
               {
                 "by": "speaker",
-                "text": "A man called Leo sold it to me."
+                "text": "A man sold it to me. His name is Leo."
               },
               {
                 "by": "detective",
-                "text": "Then we will ask the flower seller."
+                "text": "Let's ask the flower seller."
               }
             ]
           }
@@ -166,7 +166,7 @@
         "discovery": {
           "type": "evidenceFound",
           "title": "THE REAL MAP PIECE",
-          "detail": "The street, the owl and the Y crack, just like Aldo's photo.",
+          "detail": "The street, the owl, the Y crack. Just like Aldo's photo.",
           "showEvidence": true
         }
       }
@@ -242,16 +242,16 @@
         "title": "A Market on Sunday?",
         "location": "VALLI'S SITE OFFICE",
         "story": [
-          "Pia comes in with Giulia, her arms full of roses.",
-          "Signor Valli smiles, but his eyes do not.",
+          "Pia comes in with Giulia. Her arms are full of roses.",
+          "Signor Valli smiles. His eyes do not.",
           "Director Sofia stands by the window."
         ],
         "letterIntro": "Your notes say:",
-        "letter": "Signor Valli says he bought the stone at the market.\nAsk everyone about the market.\nFind two people who say the same thing about Sunday.",
+        "letter": "Valli says he bought the stone at the market.\nAsk everyone about the market.\nFind two people who agree about Sunday.",
         "question": "What is true about the market on Sunday?",
         "hints": [
           "Ask everyone the same question about Sunday.",
-          "Two people agree. One person does not."
+          "Pia and Sofia agree. Signor Valli does not."
         ],
         "successMessage": "Two people agree about Sunday!",
         "transition": [
@@ -264,7 +264,7 @@
         "clue": {
           "title": "The Closed Market",
           "value": "CLOSED ON SUNDAY · NO LEO",
-          "note": "Pia and Sofia say the market is closed on Sunday. And there is no Leo.",
+          "note": "Pia and Sofia agree. The market is closed on Sunday. And there is no Leo.",
           "symbol": "umbrella"
         },
         "evidence": {
@@ -299,7 +299,7 @@
               "name": "Bruno Valli",
               "title": "THE BUILDER",
               "portrait": "assets/seasons/season_03_rome/characters/bruno_site.webp",
-              "description": "a big man in a yellow helmet with a small crane sticker, arms crossed",
+              "description": "a big man in a yellow helmet. It has a crane sticker. His arms are crossed.",
               "greeting": "Ask me anything! I have nothing to hide.",
               "answers": {
                 "stone": {
@@ -321,7 +321,7 @@
               "name": "Pia Ricci",
               "title": "THE FLOWER SELLER",
               "portrait": "assets/seasons/season_03_rome/characters/pia_base.webp",
-              "description": "a cheerful flower seller in a flowered apron and a red scarf",
+              "description": "a happy flower seller. She wears a flowered apron and a red scarf.",
               "greeting": "I came as fast as I could!",
               "answers": {
                 "stone": {
@@ -343,7 +343,7 @@
               "name": "Sofia Ferri",
               "title": "THE DIRECTOR",
               "portrait": "assets/seasons/season_03_rome/characters/sofia_base.webp",
-              "description": "a director in a navy suit, with reading glasses on a chain",
+              "description": "a director in a navy suit. Her glasses hang on a chain.",
               "greeting": "I want the truth, Detective.",
               "answers": {
                 "stone": {
@@ -372,7 +372,7 @@
             "askLine": "Ask a question.",
             "anotherLine": "Ask someone else.",
             "readyLine": "Compare two answers.",
-            "compareGoal": "Find two people who say the same thing about Sunday.",
+            "compareGoal": "Find two people who agree about Sunday.",
             "compareHow": "Tap two answers to compare them.",
             "matchLine": "Both say the market is closed on Sunday.",
             "offTopicLine": "These answers are not about Sunday.",
@@ -406,19 +406,19 @@
           "options": [
             {
               "id": "swap",
-              "label": "He swapped the copy into the glass case"
+              "label": "Thursday, 11:00 PM — Signor Valli \"checks the lights\" in the map hall."
             },
             {
               "id": "site",
-              "label": "He carried the real piece to his site"
+              "label": "Thursday, 11:50 PM — a heavy box comes to the site."
             },
             {
               "id": "loan",
-              "label": "He took the real piece out for photos"
+              "label": "Tuesday, 2 PM — the real piece leaves the museum lab."
             },
             {
               "id": "mould",
-              "label": "He had a mould made from it"
+              "label": "Tuesday, 3 PM — a mould is made from the real piece."
             }
           ],
           "codeLength": 4
@@ -426,7 +426,8 @@
         "assetNeeds": [],
         "status": "ready",
         "notes": [
-          "Letter: the inspector's list of the evidence, out of order: loan book (Tue 2 PM), Carla (Tue 3 PM), Enzo (Thu 11 PM), gate log (Thu 11:50 PM)."
+          "Letter: the inspector's list of the evidence, out of order: loan book (Tue 2 PM), Carla (Tue 3 PM), Enzo (Thu 11 PM), gate log (Thu 11:50 PM).",
+          "Cards carry the list's own words, day and time (children match words and compare clock times)."
         ]
       },
       "clueInputs": [
@@ -469,19 +470,19 @@
         "title": "Valli's Plan, Step by Step",
         "location": "VALLI'S SITE OFFICE",
         "story": [
-          "The inspector puts every piece of evidence on Valli's desk.",
-          "\"Detective,\" she says, \"tell me what happened, in order.\""
+          "The inspector has all the evidence. She puts it on Valli's desk.",
+          "\"Detective, what happened?\" she asks. \"Tell me in order.\""
         ],
         "letterIntro": "The inspector's list says:",
-        "letter": "THE GATE LOG: Thursday, 11:50 PM — a heavy box comes to the site.\nTHE LOAN BOOK: Tuesday, 2 PM — the real piece leaves the museum lab.\nCARLA BASSI: Tuesday, 3 PM — a mould is made from the real piece.\nENZO: Thursday, 11:00 PM — Signor Valli \"checks the lights\" in the map hall.",
+        "letter": "THE GATE LOG: Thursday, 11:50 PM — a heavy box comes to the site.\nTHE LOAN BOOK: Tuesday, 2 PM — the real piece leaves the museum lab.\nCARLA BASSI: Tuesday, 3 PM — a mould is made from the real piece.\nENZO'S NIGHT LOG: Thursday, 11:00 PM — Signor Valli \"checks the lights\" in the map hall.",
         "question": "Put Signor Valli's plan in order.",
         "hints": [
           "Put the days first: Tuesday comes before Thursday.",
-          "On the same day, look at the times: 2 PM is before 3 PM."
+          "Tuesday: 2 PM, then 3 PM. Thursday: 11 PM, then 11:50 PM."
         ],
         "successMessage": "You told the whole plan!",
         "transition": [
-          "Tuesday: he took the piece and had a mould made. Thursday: he swapped in the copy and carried the real piece here.",
+          "On Tuesday, he took the piece. He had a mould made. On Thursday, he swapped in the copy. He carried the real piece here.",
           "The inspector nods. \"It all fits.\"",
           "Signor Valli is not smiling any more."
         ],
@@ -491,7 +492,7 @@
         "clue": {
           "title": "Valli's Plan",
           "value": "LOAN · MOULD · SWAP · SITE",
-          "note": "Tuesday: loan and mould. Thursday: the swap at 11 PM, the site at 11:50 PM.",
+          "note": "Tuesday: loan and mould. Thursday: the swap at 11 PM. Then the site at 11:50 PM.",
           "symbol": "seal"
         },
         "evidence": {
@@ -545,7 +546,8 @@
       "assetNeeds": [],
       "status": "ready",
       "notes": [
-        "Recall: the museum pass Valli dropped on Thursday (Case 03). Letter: his confession, its last word left for the player."
+        "Recall: the museum pass Valli dropped on Thursday (Case 03). Letter: his confession, its last word left for the player.",
+        "The pass number No. 17 is restated in the story, the confession letter and the recall miss line."
       ]
     },
     "clueInputs": [
@@ -587,16 +589,17 @@
       "title": "The Pass He Dropped",
       "location": "VALLI'S SITE OFFICE",
       "story": [
-        "\"You have no proof I was at the museum on Thursday,\" says Signor Valli.",
+        "Signor Valli laughs. \"I was at the museum on Thursday? You have no proof!\"",
         "You open your Notebook.",
+        "The pass is from Pia's cash box. It says No. 17. Sofia's list says: No. 17 is Signor Valli.",
         "Then he sits down, very slowly."
       ],
       "letterIntro": "Signor Valli says:",
-      "letter": "\"All right. There is no Leo.\nThat pass is mine. I dropped it on Thursday night.\nI saw the library on the new piece, before the show.\nIf people saw it, the city would stop my car park.\nI paid for the land. I paid for the machines.\nI did not want to lose my . . . . .\"",
+      "letter": "\"All right. There is no Leo.\nThat pass, No. 17, is mine. I dropped it on Thursday night.\nI saw the new piece before the show. It showed the library.\nIf people saw it, the city would stop my car park.\nI paid for the land. I paid for the machines.\nI did not want to lose my . . . . .\"",
       "question": "What did Signor Valli not want to lose? Spell it.",
       "hints": [
         "He paid for the land and the machines. What do you pay with?",
-        "It is in your purse or your piggy bank."
+        "It is in your purse or piggy bank. It starts with M."
       ],
       "successMessage": "Signor Valli told the truth at last.",
       "transition": [
@@ -615,8 +618,8 @@
       },
       "recall": {
         "title": "Show him the proof",
-        "prompt": "Which thing in your Notebook did Signor Valli drop on Thursday night?",
-        "miss": "Find the museum pass from Pia's cash box."
+        "prompt": "Signor Valli dropped something on Thursday night. Find it in your Notebook.",
+        "miss": "Find pass No. 17. It was in Pia's cash box."
       },
       "lockTitle": "THE LAST WORD",
       "ending": [
@@ -645,12 +648,12 @@
         },
         {
           "by": "narrator",
-          "text": "Under the fence, the old library is waiting."
+          "text": "The old library waits under the fence."
         }
       ]
     }
   },
-  "hook": "The work has stopped. Tomorrow, you will see what is under the owl square.",
+  "hook": "The work has stopped. What is under the owl square? Tomorrow, you will see.",
   "learningGoal": {
     "title": "Proof and order: Monday to Saturday, step by step",
     "titleKo": "증거와 순서: Monday to Saturday, step by step"
@@ -663,10 +666,10 @@
     ],
     "intro": [
       "It is the morning of 9 May. The concrete comes tomorrow.",
-      "Director Sofia arrives with the city inspector.",
-      "\"Signor Valli,\" says the inspector, \"we would like to see your office.\""
+      "Director Sofia arrives. The city inspector is with her.",
+      "The inspector speaks. \"Signor Valli, we want to see your office.\""
     ],
-    "caseSummary": "The real piece was in Valli's box room. It has the owl and the Y-shaped crack. Pia and Sofia agreed: the market is closed on Sunday. So Valli's story was not true. Step by step, the evidence showed his plan. Then the pass he dropped made him tell the truth. He did not want to lose his money.",
+    "caseSummary": "The real piece was in Valli's box room. It has the owl and the Y-shaped crack. Pia and Sofia agreed. The market is closed on Sunday. So Valli's story was not true. Step by step, the evidence showed his plan. Then he saw the pass he dropped. So he told the truth. He did not want to lose his money.",
     "place": "PIAZZA DELLA CIVETTA",
     "keyWords": [
       "real",

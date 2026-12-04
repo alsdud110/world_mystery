@@ -115,8 +115,11 @@ class CasePlayer {
     await tapText(t, 'INVESTIGATE', after: const Duration(milliseconds: 1200));
     // The person's talk before the puzzle, heard to its finish.
     if (SeasonCatalog.talkMission(m)?.before case final before?) await _heardTo(before.finishLabel);
-    for (final step in ['TAP TO OPEN', 'SOLVE THE PUZZLE']) {
-      if (findText(step).evaluate().isNotEmpty) await tapText(t, step, after: const Duration(milliseconds: 1500));
+    for (final (i, step) in ['TAP TO OPEN', 'SOLVE THE PUZZLE'].indexed) {
+      if (findText(step).evaluate().isNotEmpty) {
+        await tapText(t, step, after: const Duration(milliseconds: 1500));
+        await playShot(t, '${m.id}_${i == 0 ? 'a_letter' : 'b_puzzle'}');
+      }
     }
   }
 

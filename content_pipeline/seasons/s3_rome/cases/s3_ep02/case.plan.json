@@ -6,9 +6,9 @@
   "actId": "act1",
   "title": "Under the Second Shell",
   "synopsis": [
-    "The Owl's card sends you to the Trevi Fountain.",
+    "The card sends you to the Trevi Fountain.",
     "A riddle waits under a stone shell.",
-    "And a grumpy professor wants the missing piece very much."
+    "And a grumpy professor wants the piece. He wants it a lot."
   ],
   "goal": "Follow the Owl's trail at the Trevi Fountain and find where it leads next.",
   "characters": [
@@ -74,22 +74,22 @@
         "location": "THE TREVI FOUNTAIN",
         "story": [
           "The Trevi Fountain is loud and bright.",
-          "Stone shells line the edge of the water.",
-          "Coins shine at the bottom of the pool."
+          "Stone shells line the water.",
+          "Coins shine in the pool."
         ],
-        "letterIntro": "Under the second shell, a dry paper roll says:",
+        "letterIntro": "A paper roll is under the second shell. It says:",
         "letter": "Well done, Detective. Here is my riddle.\nI have streets, but no cars.\nI have rooms, but no doors.\nI am made of stone, and now I am in pieces.\nWhat am I?\nMy tin waits under the third step.\n— The Owl",
         "question": "What is the Owl's riddle about?",
         "prompt": "It is a ___.",
         "hints": [
-          "Each line is one clue. What has streets and rooms, but they are only drawn?",
-          "Think about what is missing from the museum."
+          "Each line is one clue. What has streets and rooms? They are only drawn.",
+          "What is missing from the museum?"
         ],
         "successMessage": "You solved the Owl's riddle!",
         "transition": [
           "A stone map! The riddle is about the missing piece.",
-          "The Owl's tin is under the third step.",
-          "But a man in a green hat is sitting on the steps."
+          "The Owl's tin is under step three.",
+          "But a man in a green hat sits there."
         ],
         "feedback": {
           "HOUSE": "A house has doors. This thing has rooms, but no doors.",
@@ -101,7 +101,7 @@
         "clue": {
           "title": "The Owl's Riddle",
           "value": "A STONE MAP · THE THIRD STEP",
-          "note": "The riddle is about the missing map piece. The Owl's tin is under the third step.",
+          "note": "The riddle is about the map piece. The tin is under step three.",
           "symbol": "map"
         },
         "evidence": {
@@ -136,7 +136,7 @@
         "discovery": {
           "type": "clueFound",
           "title": "A STONE MAP",
-          "detail": "Streets but no cars, rooms but no doors: the old marble map."
+          "detail": "Streets but no cars. Rooms but no doors. It is the old marble map."
         }
       }
     },
@@ -164,7 +164,7 @@
             {
               "id": "museum",
               "label": "He was in the museum at midnight.",
-              "feedback": "Read his page. Where does he say he was on Friday night?"
+              "feedback": "Read his page. Where was he on Friday night?"
             }
           ]
         },
@@ -199,30 +199,30 @@
         "title": "The Professor's Notebook",
         "location": "THE TREVI STEPS",
         "story": [
-          "The man in the green hat is drawing the fountain. His fingers are green with ink.",
+          "The man in the green hat draws. His fingers are green with ink.",
           "\"That piece should be in MY book!\" he mutters.",
           "\"That is Professor Aldo Rinaldi,\" Giulia whispers. \"He writes about old maps.\"",
-          "He stands up, and a page falls out of his notebook."
+          "He stands up. A page falls out of his notebook."
         ],
         "letterIntro": "The notebook page says:",
         "letter": "MY BOOK — CHAPTER 12: THE NEW PIECE\nI MUST see the piece before the show!\nI asked Sofia two times. She said no two times.\nFriday night: my talk at the university, 9:00 PM to 1:00 AM.\nSaturday: the show. Too late for my book!",
         "question": "Why could Professor Aldo be a suspect?",
         "hints": [
-          "A suspect is a person who may have done it. Why?",
-          "What did the professor ask for, and what did Sofia say?"
+          "A suspect may have done it. Why him?",
+          "What did he ask for? What did Sofia say?"
         ],
-        "successMessage": "You see why the professor is a suspect.",
+        "successMessage": "Now you see why he is a suspect.",
         "transition": [
-          "\"We must check his story later,\" says Giulia.",
+          "\"We must check his story,\" says Giulia.",
           "Aldo walks away, grumbling.",
-          "Now, the Owl's tin under the third step."
+          "Now, the Owl's tin under step three."
         ],
         "mapX": 0.55,
         "mapY": 0.3,
         "clue": {
           "title": "The Professor's Wish",
           "value": "HE WANTED THE PIECE",
-          "note": "Aldo Rinaldi wanted to see the piece for his book. Sofia said no.",
+          "note": "Aldo wanted the piece for his book. Sofia said no.",
           "symbol": "feather"
         },
         "evidence": {
@@ -234,7 +234,7 @@
         "talk": {
           "speaker": "aldo_rinaldi",
           "portrait": "assets/seasons/season_03_rome/characters/aldo_base.webp",
-          "goal": "Find out why the professor wants the piece.",
+          "goal": "Why does the professor want the piece?",
           "after": {
             "lines": [
               {
@@ -251,7 +251,7 @@
               },
               {
                 "by": "speaker",
-                "text": "On Friday night, I was at my talk. Ask anyone!"
+                "text": "On Friday night, I gave my talk. Ask anyone!"
               }
             ]
           }
@@ -259,7 +259,7 @@
         "discovery": {
           "type": "newLead",
           "title": "A SUSPECT IN A GREEN HAT",
-          "detail": "Aldo wanted the piece, and Sofia said no. But where was he on Friday night?"
+          "detail": "Aldo wanted the piece. Sofia said no. But where was he on Friday night?"
         }
       }
     },
@@ -337,16 +337,16 @@
         "title": "The Owl's Tin",
         "location": "THE THIRD STEP",
         "story": [
-          "Under the third step, there is a small tin box.",
-          "It has a letter lock with six tiles.",
-          "A museum label is glued to the lid."
+          "A small tin box is under step three.",
+          "It has a lock with six letter tiles.",
+          "A museum label is on the lid."
         ],
         "letterIntro": "The tin's lid says:",
         "letter": "Spell the stone the REAL piece is made of.\nNot the soft white dust!\n— The Owl\n\nMUSEUM LABEL:\nTHE OLD MAP OF ROME\nCarved in marble about 1,800 years ago.\nOnly some pieces are left.",
         "question": "What is the real piece made of? Spell it to open the tin.",
         "hints": [
           "Read the museum label. What was the map carved in?",
-          "It is a kind of hard, white stone."
+          "It is a hard, white stone."
         ],
         "successMessage": "The tin opens!",
         "transition": [
@@ -373,7 +373,7 @@
         "discovery": {
           "type": "evidenceFound",
           "title": "A LITTLE BRASS KEY",
-          "detail": "A key for a box. But which box, and where in Rome?",
+          "detail": "A key for a box. But which box? Where in Rome?",
           "showEvidence": true
         }
       }
@@ -413,7 +413,7 @@
       "assetNeeds": [],
       "status": "ready",
       "notes": [
-        "Letter: the Owl's route card, its four lines out of order (First, After, Before, Finally)."
+        "Letter: the Owl's route card, four lines in order (First, After, Then, Finally); no reversed 'before' sentence."
       ]
     },
     "clueInputs": [
@@ -438,7 +438,7 @@
       "skill": "grammarInContext",
       "expressions": [
         "First, walk down the street with the gelato shop.",
-        "Before the flower stall, walk across the big market square.",
+        "Then walk across the big market square.",
         "Finally, find Box 7."
       ]
     },
@@ -446,24 +446,24 @@
       "title": "The Owl's Route",
       "location": "THE TREVI FOUNTAIN",
       "story": [
-        "The last card in the tin is a route.",
-        "But the Owl wrote it in pieces, like the broken map.",
+        "The last card is a route.",
+        "Each line is one step.",
         "Giulia laughs. \"This Owl loves puzzles!\""
       ],
       "letterIntro": "The route card says:",
-      "letter": "Finally, find Box 7 at the flower stall with the red roof.\nFirst, walk down the street with the gelato shop.\nAfter the gelato shop, go past the big round Pantheon.\nBefore the flower stall, walk across the big market square.\n— The Owl",
-      "question": "Put the Owl's route in order, from the fountain to Box 7.",
+      "letter": "First, walk down the street with the gelato shop.\nAfter the gelato shop, go past the big round Pantheon.\nThen walk across the big market square.\nFinally, find Box 7 at the flower stall with the red roof.\n— The Owl",
+      "question": "Put the Owl's route in order. Start at the fountain. End at Box 7.",
       "hints": [
-        "Find the line that says First, and the line that says Finally.",
-        "Before the flower stall means just before the last step."
+        "Read the card from the top: First, After, Then, Finally.",
+        "Gelato street, then the Pantheon, then the square. The flower stall is last."
       ],
       "successMessage": "You put the Owl's route together!",
       "transition": [
-        "You walk past the gelato shop and the great Pantheon.",
-        "The market square is full of flowers and lemons.",
-        "At the far end, there is a stall with a red roof."
+        "You walk past the gelato shop. Then the great Pantheon.",
+        "The market square is full of flowers.",
+        "A stall with a red roof is at the end."
       ],
-      "orderFeedback": "Start with First and end with Finally. Then read After and Before.",
+      "orderFeedback": "Read the card again from the top: First, After, Then, Finally.",
       "mapX": 0.55,
       "mapY": 0.3,
       "evidence": {
@@ -498,7 +498,7 @@
         },
         {
           "by": "narrator",
-          "text": "Behind you, the man in the green hat is watching."
+          "text": "The green hat man is watching you."
         }
       ]
     }
@@ -511,15 +511,15 @@
   "play": {
     "objectives": [
       "Solve the Owl's riddle.",
-      "Find out why the professor is a suspect.",
-      "Open the Owl's tin and follow its route."
+      "Why is the professor a suspect?",
+      "Open the Owl's tin. Follow its route."
     ],
     "intro": [
       "The Trevi Fountain shines in the sun.",
-      "People throw coins over their shoulders and make a wish.",
-      "\"The Owl said the second shell,\" says Giulia. \"Let's count!\""
+      "People throw coins and make a wish.",
+      "\"The second shell,\" says Giulia. \"Let's count!\""
     ],
-    "caseSummary": "Under the second shell, the Owl's riddle pointed to the stone map. Professor Aldo wanted the piece and became a suspect. The Owl's marble tin held a key, FIORI 7, and a route to the flower market.",
+    "caseSummary": "The Owl's riddle was under the second shell. It was about the stone map. Professor Aldo wanted the piece. So he became a suspect. The Owl's tin held a key, FIORI 7. It also held a route to the flowers.",
     "place": "TREVI FOUNTAIN",
     "keyWords": [
       "riddle",

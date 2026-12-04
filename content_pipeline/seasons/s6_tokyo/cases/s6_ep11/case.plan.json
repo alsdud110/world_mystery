@@ -306,7 +306,7 @@
         "status": "awaitingAssets",
         "notes": [
           "Played as a talk in which evidence is shown (TalkScene) with Mr. Kaneda by the glass floor: four of his claims, each met by one card of the notebook (the grey cap, Nabe-ya's receipt, the transit card record, the water-bus ticket), three cards each, lit from the third miss. He answers each with an excuse and admits nothing yet: the decoy (M3) catches him.",
-          "His question line about the tube names 'a gold star' (Grandma's scroll card, s6_ep01_e3) though nobody said it: a first slip, noted by the detective. Taiga's line quotes the alley voice (s6_ep08_c3)."
+          "His question line about the tube names 'the empty roller slot' (Grandma's scroll card, s6_ep01_e3, shows step 7 in the roller) though the team told nobody (s6_ep04_c3) and in Case 05 Grandma told him 'All there': a first slip, noted by the detective. He saw the star tube card in Case 05, so the gold star is no slip. Taiga's line quotes the alley voice (s6_ep08_c3)."
         ]
       },
       "clueInputs": [
@@ -338,7 +338,7 @@
         {
           "ref": "s6_ep01_e3",
           "use": "textMention",
-          "note": "Grandma's scroll card: a black tube with a gold star."
+          "note": "Grandma's scroll card: step seven is a blue strip in the roller."
         }
       ],
       "clueOutputs": {
@@ -415,7 +415,7 @@
               "lines": [
                 {
                   "by": "speaker",
-                  "text": "A black tube with a gold star?"
+                  "text": "The scroll with the empty roller slot?"
                 },
                 {
                   "by": "speaker",
@@ -423,7 +423,7 @@
                 },
                 {
                   "by": "detective",
-                  "text": "I never said \"gold star,\" Mr. Kaneda."
+                  "text": "We told nobody about that slot, Mr. Kaneda."
                 }
               ]
             }
@@ -601,7 +601,7 @@
         "notes": [
           "A picture choice with the names hidden: the plan says give Mr. Ono's strip (white, his soup's last step: s6_ep06_e2, recalled) with a recipe step on it, never Grandma's (the blue strip, s6_ep08_e4). Each wrong strip shares one thing with the right one (lines of writing, or white paper).",
           "The three strips are drawn the same size, shape and view; Strip C (Mr. Ono's) is drawn first and the others reference it. If Case 06 or 08 plans pictures of these strips, the lead may use theirs here instead (same file for the same thing).",
-          "Mr. Kaneda reads Mr. Ono's strip and says 'This is not Hoshi-ya's seventh step': only someone who read steps 1 to 6 could tell. That is how he gives himself away (story bible, Case 11)."
+          "Mr. Kaneda reads Mr. Ono's strip and says 'This is not Hoshi-ya's seventh step': only someone who read steps 1 to 6 could tell: Mr. Ono's step is for a pork soup, and Hoshi-ya's steps 1 to 6 (Case 05) use chicken bones. That is how he gives himself away (story bible, Case 11)."
         ]
       },
       "clueInputs": [
@@ -639,11 +639,11 @@
           "Taiga looks at you."
         ],
         "letterIntro": "Your plan, from this morning:",
-        "letter": "Mr. Ono lent us his own recipe strip.\nGive Mr. Kaneda Mr. Ono's strip.\nIt must have a recipe step on it.\nNever give him Grandma's strip!",
+        "letter": "Mr. Ono lent us his own recipe strip.\nMr. Ono's strip is white.\nGrandma's strip is blue.\nGive Mr. Kaneda Mr. Ono's strip.\nIt must have a recipe step on it.\nNever give him Grandma's strip!",
         "question": "Which strip must Taiga give Mr. Kaneda?",
         "hints": [
           "Open Mr. Ono's strip in your notebook.",
-          "What colour is Grandma's strip? Which strip has a step?"
+          "Not blue. White, with writing on it."
         ],
         "successMessage": "Mr. Ono's strip. Mr. Kaneda reads it.",
         "transition": [
@@ -682,11 +682,11 @@
               },
               {
                 "by": "speaker",
-                "text": "Only the thief read steps 1 to 6!"
+                "text": "Mr. Ono's step uses pork. Steps 1 to 6 use chicken!"
               },
               {
                 "by": "detective",
-                "text": "So only the thief can tell."
+                "text": "Only the thief read steps 1 to 6."
               }
             ]
           }
@@ -694,7 +694,7 @@
         "discovery": {
           "type": "deduction",
           "title": "HE GAVE HIMSELF AWAY",
-          "detail": "To know it was not step 7, he read steps 1 to 6."
+          "detail": "He knew it was not step 7. So he read steps 1 to 6."
         }
       }
     }
@@ -713,27 +713,27 @@
         "options": [
           {
             "id": "locker",
-            "label": "He left the tube in locker 0815"
+            "label": "Sat 9:58 AM · He left the tube in locker 0815"
           },
           {
             "id": "latch",
-            "label": "He taped the back-door latch"
+            "label": "Fri 8 PM · He taped the back-door latch"
           },
           {
             "id": "boat",
-            "label": "He ran for the water bus"
+            "label": "Thu 7:20 PM · He ran for the water bus"
           },
           {
             "id": "cover",
-            "label": "He bought a rain cover"
+            "label": "Fri 11:42 PM · He bought a rain cover"
           },
           {
             "id": "six",
-            "label": "He found only six steps"
+            "label": "Sat 12:30 AM · He found only six steps"
           },
           {
             "id": "took",
-            "label": "He took the star tube"
+            "label": "Fri 11:10 PM · He took the star tube"
           }
         ],
         "codeLength": 5
@@ -741,9 +741,9 @@
       "assetNeeds": [],
       "status": "ready",
       "notes": [
-        "Mr. Kaneda's own words, written down by Officer Ishida, out of order: Friday dinner (the latch), 11:10 PM (the tube), 11:42 PM (the rain cover), after Kappabashi at home (only six steps), Saturday 9:58 AM (locker 0815). The Thursday boat is not Friday night to Saturday: an extra option, left out.",
+        "Mr. Kaneda's own words, written down by Officer Ishida, in First/Then/Last order, and each card shows its day and time: Fri 8 PM (the latch), Fri 11:10 PM (the tube), Fri 11:42 PM (the rain cover), Sat 12:30 AM at home (only six steps), Sat 9:58 AM (locker 0815). The Thursday boat is not Friday night to Saturday: an extra option, left out.",
         "The options are listed locker, latch, boat, cover, six, took: never in the answer's order.",
-        "The ending gives his reasons (story bible): Old Tokyo tastes flat and his company is losing money; without step 7 the scroll was no use, and a found scroll would stop the search. He says sorry. Grandma Chiyo and Mr. Ono come up for the end, so Taiga gives Grandma the blue strip (the 11 -> 12 handoff)."
+        "The ending gives his reasons (story bible): Old Tokyo tastes flat and his company is losing money; at first he only meant to hide the tube for days (the 11:42 PM rain cover); without step 7 the scroll was no use, so he wanted it found, to stop the search; he phoned the Lost and Found every day (so he heard it was found, Case 04); he saw Taiga in the alley on Thursday, so he was sure Taiga had step 7 (his message, Case 10). He says sorry. Grandma Chiyo and Mr. Ono come up for the end, so Taiga gives Grandma the blue strip (the 11 -> 12 handoff)."
       ]
     },
     "clueInputs": [
@@ -784,18 +784,18 @@
         "\"Yes,\" he says quietly. \"It was me.\"",
         "Officer Ishida writes down every word."
       ],
-      "letterIntro": "Mr. Kaneda's words, out of order:",
-      "letter": "\"Saturday, 9:58 AM: I left the tube in a locker.\"\n\"Friday dinner: I put tape on the latch.\"\n\"11:42 PM: I bought a rain cover in Kappabashi.\"\n\"After Kappabashi, I went home. I opened the tube.\"\n\"Only six steps!\"\n\"11:10 PM: I came back and took the tube.\"\n\"Thursday, 7:20 PM: I ran for the boat.\"",
+      "letterIntro": "Mr. Kaneda's words, in order:",
+      "letter": "\"Thursday, 7:20 PM: I ran for the boat.\"\n\"First, Friday dinner: I put tape on the latch.\"\n\"Then, Friday 11:10 PM: I came back and took the tube.\"\n\"Then, Friday 11:42 PM: I bought a rain cover in Kappabashi.\"\n\"Then I went home. Saturday, 12:30 AM: I opened the tube.\"\n\"Only six steps!\"\n\"Last, Saturday, 9:58 AM: I left the tube in a locker.\"",
       "question": "Put Friday night to Saturday morning in order.",
       "hints": [
-        "Read the day and the time in each line.",
-        "Thursday is not Friday night. Leave one out."
+        "Read the day and time on each card.",
+        "Leave Thursday out. Fri 8 PM, 11:10, 11:42, Sat 12:30 AM, 9:58 AM."
       ],
       "successMessage": "That is what happened, step by step!",
       "transition": [
         "Taiga takes the blue strip from his notebook.",
         "He gives it to Grandma. \"I kept it safe.\"",
-        "Grandma reads it and smiles.",
+        "Grandma holds it tight and smiles.",
         "\"Tomorrow at dawn, we go to Tsukiji.\""
       ],
       "orderFeedback": "Read the times again. Friday comes before Saturday.",
@@ -822,6 +822,12 @@
         },
         {
           "by": "speaker",
+          "text": "At first, I only wanted to hide it for days.",
+          "speaker": "kenji_kaneda",
+          "portrait": "assets/seasons/season_06_tokyo/characters/kenji_base.webp"
+        },
+        {
+          "by": "speaker",
           "text": "Six steps only. The scroll was no use to me.",
           "speaker": "kenji_kaneda",
           "portrait": "assets/seasons/season_06_tokyo/characters/kenji_base.webp"
@@ -829,6 +835,24 @@
         {
           "by": "speaker",
           "text": "In a locker, it would be found. The search would stop.",
+          "speaker": "kenji_kaneda",
+          "portrait": "assets/seasons/season_06_tokyo/characters/kenji_base.webp"
+        },
+        {
+          "by": "speaker",
+          "text": "I phoned the Lost and Found every day.",
+          "speaker": "kenji_kaneda",
+          "portrait": "assets/seasons/season_06_tokyo/characters/kenji_base.webp"
+        },
+        {
+          "by": "speaker",
+          "text": "On Thursday, Taiga was in the alley. He heard me.",
+          "speaker": "kenji_kaneda",
+          "portrait": "assets/seasons/season_06_tokyo/characters/kenji_base.webp"
+        },
+        {
+          "by": "speaker",
+          "text": "So I was sure he had step 7.",
           "speaker": "kenji_kaneda",
           "portrait": "assets/seasons/season_06_tokyo/characters/kenji_base.webp"
         },
@@ -915,7 +939,12 @@
       "dawn": "새벽",
       "glass": "유리",
       "noodle": "국수, 면",
-      "scroll": "두루마리"
+      "scroll": "두루마리",
+      "roller": "두루마리를 감는 나무 막대",
+      "slot": "가늘고 긴 홈",
+      "pork": "돼지고기",
+      "chicken": "닭고기",
+      "alley": "골목"
     }
   },
   "notes": [
