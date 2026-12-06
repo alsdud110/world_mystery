@@ -205,6 +205,9 @@ void main() {
       await wait(t);
       final label = find.text('전체 사건 열기 (OPERATOR MODE)');
       await t.dragUntilVisible(label, find.byType(ListView).last, const Offset(0, -200));
+      // A longer tools list (a seventh season) can leave it half under the bottom edge.
+      await t.ensureVisible(label);
+      await t.pumpAndSettle();
       // What it does, as it really does it (plan A, 2026-10-13).
       expect(
         findText('Operator Mode lets you open cases for testing. '

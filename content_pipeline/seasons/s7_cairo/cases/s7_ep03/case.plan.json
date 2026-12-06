@@ -1,0 +1,1049 @@
+{
+  "schemaVersion": 1,
+  "caseId": "s7_ep03",
+  "seasonId": "s7_cairo",
+  "number": 3,
+  "actId": "act1",
+  "title": "The Blue Lotus Shop",
+  "synopsis": [
+    "The lotus mark leads to the old bazaar.",
+    "Uncle Farid made the copy. Who bought it?"
+  ],
+  "goal": "Find who made the copy, and who bought it.",
+  "characters": [
+    "nour_hassan",
+    "farid_aziz"
+  ],
+  "locations": [
+    "khan_el_khalili"
+  ],
+  "missions": [
+    {
+      "missionId": "s7_ep03_m1",
+      "slot": "m1",
+      "placeId": "s7_cairo.bazaar_lane",
+      "puzzle": {
+        "paletteId": "scene_explore_choose",
+        "surface": "mission",
+        "engineTable": "explores",
+        "missionType": "multipleChoice",
+        "answerSpec": {
+          "answer": "lotus",
+          "options": [
+            {
+              "id": "papyrus",
+              "label": "The shop with a papyrus sign",
+              "feedback": "Papyrus is a tall plant with a broom top. Ours has round petals."
+            },
+            {
+              "id": "lotus",
+              "label": "The shop with a lotus sign"
+            },
+            {
+              "id": "eye",
+              "label": "The shop with an eye sign",
+              "feedback": "An eye is not a flower. Look for round petals."
+            }
+          ]
+        },
+        "assetNeeds": [
+          "s7_cairo.asset.c03_lane_explore",
+          "s7_cairo.asset.c03_sign_papyrus",
+          "s7_cairo.asset.c03_sign_lotus",
+          "s7_cairo.asset.c03_sign_eye"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "Played as a look round (ExploreScene) in a lane of Khan el-Khalili: the guide board (the document) says every copy maker paints a picture mark under each copy and hangs it on the shop sign. Once it is read, the row of copy shops opens the choice board.",
+          "The three shop pictures are the same shop front; only the sign's picture differs, all in the same blue paint: a lotus with round petals (Farid's), a tall papyrus plant with a broom top, an eye. Told apart by shape (Case 01 M2's sketchbook lines), never by colour. The wrong ones are drawn from the right one (references).",
+          "Note spots: the tea seller (Uncle Saber) and the scarf seller (Mrs. Hoda), both met in M2.",
+          "Areas, marks and guideAt read off the made lane_explore.webp on its 50-pixel grid sheet (2026-12-06): the blank guide board top left, the tea tray on its stool, the hanging scarves and the cloth piles, the brass lamps under the roof, the row of shops with hanging signs on the right; no two areas overlap."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s7_ep01_c2",
+          "use": "answerDerivation",
+          "note": "The blue lotus painted under the copy."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s7_ep03_c1",
+        "evidence": "s7_ep03_e3"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "application",
+        "objective": "골목 안내판(Each shop has its mark on its sign.)과 복제품 밑 그림 묘사(a blue lotus with round petals)를 읽고, 같은 표시를 단 가게를 고른다.",
+        "skill": "sentenceMeaning",
+        "expressions": [
+          "The mark is a small picture, not a name",
+          "round petals"
+        ]
+      },
+      "play": {
+        "title": "The Lane of Copy Makers",
+        "location": "KHAN EL-KHALILI",
+        "story": [
+          "The lane smells of mint tea and spices.",
+          "Tiny shops sell copies of old things.",
+          "Nour turns the copy over. The blue lotus shines."
+        ],
+        "letterIntro": "The lane's guide board says:",
+        "letter": "COPY MAKERS' LANE\nEvery copy maker paints a mark under each copy.\nThe mark is a small picture, not a name.\nEach shop has its mark on its sign.\nThree copy shops are in this lane.",
+        "question": "Under our copy: a blue lotus with round petals. Which shop made it?",
+        "hints": [
+          "Start with the guide board at the corner. Then look at the shop signs.",
+          "Look at the shape on each sign. Which one has round petals?"
+        ],
+        "successMessage": "The shop with the lotus sign!",
+        "transition": [
+          "A big man in a red cap comes out.",
+          "\"Welcome! I am Farid. My copies are the best!\"",
+          "He sees the copy in Nour's hand. He stops smiling."
+        ],
+        "mapX": 0.66,
+        "mapY": 0.48,
+        "clue": {
+          "title": "Farid's Blue Lotus Shop",
+          "value": "KHAN EL-KHALILI · THE LOTUS SIGN",
+          "note": "The blue lotus is the mark of Farid's copy shop.",
+          "symbol": "map"
+        },
+        "evidence": {
+          "name": "The Blue Lotus Sign",
+          "icon": "frame",
+          "description": "The wooden sign over Uncle Farid's shop. A blue lotus is painted on it. It is his mark."
+        },
+        "explore": {
+          "picture": {
+            "file": "assets/seasons/season_07_cairo/cases/case_03/lane_explore.webp",
+            "pixels": {
+              "width": 1536,
+              "height": 1024
+            },
+            "measuredOn": "sha256:467d0c271d12009c400364b036d6897827f488280f4acbec35ac6d9f922aaed4"
+          },
+          "place": "Copy Makers' Lane",
+          "task": "Look around the lane. Find the guide board.",
+          "nextTask": "Which shop made our copy? Check the copy shops.",
+          "missLine": "Nothing here. Find the guide board first.",
+          "guideAt": [
+            1000,
+            960
+          ],
+          "spots": [
+            {
+              "id": "guide",
+              "kind": "document",
+              "title": "THE GUIDE BOARD",
+              "label": "A guide board at the lane's corner",
+              "areas": [
+                [
+                  70,
+                  40,
+                  340,
+                  435
+                ]
+              ],
+              "mark": [
+                205,
+                240
+              ]
+            },
+            {
+              "id": "tea",
+              "kind": "note",
+              "title": "THE TEA SELLER",
+              "label": "A tray of tea glasses on a stool",
+              "areas": [
+                [
+                  390,
+                  690,
+                  630,
+                  985
+                ]
+              ],
+              "mark": [
+                510,
+                750
+              ],
+              "line": "An old tea seller pours mint tea. He sees everyone pass."
+            },
+            {
+              "id": "scarves",
+              "kind": "note",
+              "title": "THE SCARF SHOP",
+              "label": "Piles of bright scarves",
+              "areas": [
+                [
+                  380,
+                  130,
+                  630,
+                  685
+                ],
+                [
+                  635,
+                  300,
+                  830,
+                  800
+                ]
+              ],
+              "mark": [
+                700,
+                560
+              ],
+              "line": "Bright scarves in piles. A cheerful woman sells them."
+            },
+            {
+              "id": "lamps",
+              "kind": "note",
+              "title": "BRASS LAMPS",
+              "label": "Brass lamps over the lane",
+              "areas": [
+                [
+                  720,
+                  30,
+                  1250,
+                  215
+                ]
+              ],
+              "mark": [
+                940,
+                120
+              ],
+              "line": "Brass lamps glow over the lane. No marks up there."
+            },
+            {
+              "id": "shops",
+              "kind": "choice",
+              "title": "THE COPY SHOPS",
+              "label": "Three copy shops down the lane",
+              "areas": [
+                [
+                  1160,
+                  225,
+                  1536,
+                  720
+                ]
+              ],
+              "mark": [
+                1300,
+                350
+              ],
+              "requires": "guide",
+              "lockedLine": "Three copy shops. Which one? Read the guide board first.",
+              "unreadLine": "Read the guide board first."
+            }
+          ],
+          "others": [
+            {
+              "label": "The lane",
+              "areas": [
+                [
+                  640,
+                  820,
+                  1536,
+                  1024
+                ]
+              ],
+              "line": "People walk by. Look at the shops."
+            }
+          ],
+          "choiceTitle": "THREE COPY SHOPS",
+          "choiceHow": "Which sign has our mark? Tap one shop.",
+          "choicePixels": {
+            "width": 1536,
+            "height": 1024
+          },
+          "choices": [
+            {
+              "optionId": "papyrus",
+              "picture": "assets/seasons/season_07_cairo/cases/case_03/sign_papyrus.webp",
+              "description": "a shop sign with a tall papyrus plant. Its top looks like a broom."
+            },
+            {
+              "optionId": "lotus",
+              "picture": "assets/seasons/season_07_cairo/cases/case_03/sign_lotus.webp",
+              "description": "a shop sign with a lotus, round petals on water"
+            },
+            {
+              "optionId": "eye",
+              "picture": "assets/seasons/season_07_cairo/cases/case_03/sign_eye.webp",
+              "description": "a shop sign with one big eye"
+            }
+          ],
+          "opening": [
+            20,
+            20,
+            1516,
+            1004
+          ]
+        },
+        "discovery": {
+          "type": "newLead",
+          "title": "THE LOTUS SHOP",
+          "detail": "Uncle Farid paints the lotus. Who did he sell this copy to?"
+        }
+      }
+    },
+    {
+      "missionId": "s7_ep03_m2",
+      "slot": "m2",
+      "placeId": "s7_cairo.bazaar_lane",
+      "puzzle": {
+        "paletteId": "witness_compare",
+        "surface": "mission",
+        "engineTable": "dialogues",
+        "missionType": "multipleChoice",
+        "answerSpec": {
+          "answer": "safari",
+          "options": [
+            {
+              "id": "ladies",
+              "label": "Some ladies who bought scarves",
+              "feedback": "The scarf seller saw only ladies. Two people saw the buyer."
+            },
+            {
+              "id": "safari",
+              "label": "A tall man in a safari hat"
+            },
+            {
+              "id": "farid",
+              "label": "Farid himself",
+              "feedback": "Farid sold it. Who did two people see buy it?"
+            }
+          ]
+        },
+        "assetNeeds": [
+          "s7_cairo.asset.bazaar_lane",
+          "s7_cairo.asset.char_farid_base",
+          "s7_cairo.asset.c03_saber_base",
+          "s7_cairo.asset.c03_hoda_base"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "Played as a talk (DialogueScene) in the lane (its place picture as background): Farid and Uncle Saber the tea seller agree the buyer was a tall man in a safari hat; Mrs. Hoda saw only ladies. Only that pair says 'a man in a safari hat'.",
+          "Heard after the deduction (then): Farid says he paid cash and asked for a plain box (clue c2 with Farid's 'Sunday, at 5 PM').",
+          "Takes the cat note's word HAT (thread s7_ep02_e4 → s7_ep03_m2). Farid does not yet remember the wristband or the British voice (Case 06).",
+          "Uncle Saber and Mrs. Hoda are made up, not season characters: portraits in this case's assets part."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s7_ep02_e4",
+          "use": "answerDerivation",
+          "note": "The cat note says HAT: look for someone in a hat."
+        },
+        {
+          "ref": "s7_ep03_c1",
+          "use": "textMention",
+          "note": "Farid's lotus shop made the copy."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s7_ep03_c2",
+        "evidence": "s7_ep03_e2"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "comprehension",
+        "objective": "세 사람에게 같은 질문(Who bought a scarab copy on Sunday?)을 하고, 같은 사람(a man in a safari hat)을 말한 두 진술을 찾는다. 이어서 파리드에게 값을 어떻게 냈는지 듣는다.",
+        "skill": "sentenceMeaning",
+        "expressions": [
+          "a wide safari hat",
+          "big sunglasses",
+          "my heaviest copy"
+        ]
+      },
+      "play": {
+        "title": "Who Bought It?",
+        "location": "OUTSIDE THE LOTUS SHOP",
+        "story": [
+          "Farid looks at the copy. \"Yes, that is mine.\"",
+          "\"I sold it. But I did not steal anything!\"",
+          "The tea seller and the scarf seller come to listen."
+        ],
+        "letterIntro": "Your notes say:",
+        "letter": "Ask each person the same questions.\nFind two answers that agree about the buyer.\nThe cat note said HAT.",
+        "question": "Who bought this copy?",
+        "hints": [
+          "Ask all three about the buyer.",
+          "Two people saw the buyer. What do they both say?"
+        ],
+        "successMessage": "Two people saw a man in a safari hat!",
+        "transition": [
+          "A tall man in a safari hat. Sunday, 5 PM.",
+          "He paid cash for a plain box.",
+          "Farid opens the door of his workshop."
+        ],
+        "mapX": 0.66,
+        "mapY": 0.48,
+        "clue": {
+          "title": "The Safari-Hat Buyer",
+          "value": "SUNDAY 5 PM · SAFARI HAT · SUNGLASSES",
+          "note": "Sunday, 5 PM. A tall man bought the copy. He wore a safari hat and big sunglasses. He paid cash.",
+          "symbol": "mask"
+        },
+        "evidence": {
+          "name": "Farid's Price Card",
+          "icon": "ticket",
+          "description": "The card on Farid's counter. It lists his three scarab copies by weight.",
+          "inscription": "Light 18 g. Middle 24 g. Heaviest 31 g."
+        },
+        "dialogue": {
+          "place": "OUTSIDE THE LOTUS SHOP",
+          "background": "assets/seasons/season_07_cairo/locations/bazaar_lane.webp",
+          "goal": "Find out who bought the copy.",
+          "how": "Ask each person. Their answers go in your notes.",
+          "guide": "Talk to a person.",
+          "questions": [
+            {
+              "id": "buyer",
+              "text": "Who bought a scarab copy on Sunday?"
+            },
+            {
+              "id": "time",
+              "text": "When was it?"
+            },
+            {
+              "id": "pay",
+              "text": "How did he pay?"
+            }
+          ],
+          "witnesses": [
+            {
+              "id": "farid",
+              "name": "Uncle Farid",
+              "title": "THE COPY MAKER",
+              "portrait": "assets/seasons/season_07_cairo/characters/farid_base.webp",
+              "description": "a round man in a red knit cap",
+              "greeting": "Ask! Ask! I have nothing to hide!",
+              "answers": {
+                "buyer": {
+                  "line": "A tall man in a wide safari hat. Big sunglasses too.",
+                  "thing": "a man in a safari hat"
+                },
+                "time": {
+                  "line": "Sunday, at 5 PM. I was closing my shop.",
+                  "thing": "Sunday, 5 PM"
+                },
+                "pay": {
+                  "line": "Cash. And he asked for a plain box.",
+                  "thing": "cash and a plain box"
+                }
+              }
+            },
+            {
+              "id": "saber",
+              "name": "Uncle Saber",
+              "title": "THE TEA SELLER",
+              "portrait": "assets/seasons/season_07_cairo/characters/saber_base.webp",
+              "description": "a thin old man with a tray of tea glasses",
+              "greeting": "Tea? No? Then ask me something.",
+              "answers": {
+                "buyer": {
+                  "line": "A tall man in a big safari hat. He hid his eyes.",
+                  "thing": "a man in a safari hat"
+                },
+                "time": {
+                  "line": "Sunday, near sunset. I was pouring tea.",
+                  "thing": "near sunset"
+                },
+                "pay": {
+                  "line": "I don't know. I sell tea, not scarabs!",
+                  "thing": "he does not know"
+                }
+              }
+            },
+            {
+              "id": "hoda",
+              "name": "Mrs. Hoda",
+              "title": "THE SCARF SELLER",
+              "portrait": "assets/seasons/season_07_cairo/characters/hoda_base.webp",
+              "description": "a cheerful woman in a bright scarf",
+              "greeting": "Quick, quick. My scarves need me.",
+              "answers": {
+                "buyer": {
+                  "line": "Only ladies came to my shop. They bought scarves.",
+                  "thing": "only ladies"
+                },
+                "time": {
+                  "line": "I closed early on Sunday, at 3 PM.",
+                  "thing": "3 PM"
+                },
+                "pay": {
+                  "line": "My ladies always pay by card.",
+                  "thing": "by card"
+                }
+              }
+            }
+          ],
+          "deduction": {
+            "topic": "buyer",
+            "pair": [
+              "farid.buyer",
+              "saber.buyer"
+            ],
+            "then": [
+              "farid.pay"
+            ],
+            "askLine": "Ask a question.",
+            "anotherLine": "Ask another person.",
+            "readyLine": "Compare two answers.",
+            "compareGoal": "Find two people who agree about the buyer.",
+            "compareHow": "Tap two answers to compare them.",
+            "matchLine": "Both saw him: a tall man in a safari hat.",
+            "offTopicLine": "These answers are not about that.",
+            "checkLine": "Who was the buyer? Look for it.",
+            "differentLine": "These two say different things.",
+            "retryLine": "Try another pair.",
+            "thenGoal": "How did he pay? Find out.",
+            "thenHow": "Ask Farid how the man paid.",
+            "doneLine": "Cash and a plain box. No lotus on the box.",
+            "notesLine": "Your witness notes are ready."
+          }
+        },
+        "talk": {
+          "speaker": "farid_aziz",
+          "portrait": "assets/seasons/season_07_cairo/characters/farid_base.webp",
+          "goal": "Hear about the copy he sold.",
+          "after": {
+            "lines": [
+              {
+                "by": "speaker",
+                "text": "He bought my heaviest copy. My best one!"
+              },
+              {
+                "by": "speaker",
+                "text": "Look at my price card. It weighs 31 grams."
+              },
+              {
+                "by": "detective",
+                "text": "The copy in the museum weighs 31 grams too."
+              },
+              {
+                "by": "speaker",
+                "text": "Hmm. Come inside. I will show you."
+              }
+            ]
+          }
+        },
+        "discovery": {
+          "type": "deduction",
+          "title": "A MAN IN A SAFARI HAT",
+          "detail": "The cat note said HAT. He hid his face. Why?"
+        }
+      }
+    },
+    {
+      "missionId": "s7_ep03_m3",
+      "slot": "m3",
+      "placeId": "s7_cairo.farid_workshop",
+      "puzzle": {
+        "paletteId": "dark_room_search",
+        "surface": "mission",
+        "engineTable": "investigations",
+        "missionType": "multipleChoice",
+        "answerSpec": {
+          "answer": "mould",
+          "options": [
+            {
+              "id": "mould",
+              "label": "The scarab mould"
+            },
+            {
+              "id": "book",
+              "label": "The sales book",
+              "feedback": "The book says who bought a copy. Which find gives a copy its shape?"
+            },
+            {
+              "id": "scale",
+              "label": "The scale",
+              "feedback": "The scale weighs copies. Which find gives a copy its shape?"
+            }
+          ]
+        },
+        "assetNeeds": [
+          "s7_cairo.asset.c03_workshop_search",
+          "s7_cairo.asset.c03_find_mould",
+          "s7_cairo.asset.c03_find_sales_book",
+          "s7_cairo.asset.c03_find_scale"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "Played as a search (InvestigationScene) of Farid's workshop by his own words (above, on, next to). The three finds are cut-outs laid by the app: the rubber scarab mould on the hook above the bench, the sales book open on its stand (e1: 'Sunday, 5 PM. The heaviest scarab copy, 31 g. Cash. Plain box.'), the scale next to the paint pots with a heaviest copy on it (31 g, thread s7_ep01_c1). Only the mould shows he could make a perfect copy (c3).",
+          "Farid made the mould from the real scarab ten years ago, for the museum shop's copies, and fills in the chip on the leg: why the copy has all legs whole. If the lead or the Case 06 writer needs another mould story, change only that line.",
+          "Areas, at, width and guideAt read off the made workshop_search.webp on its 50-pixel grid sheet (2026-12-06): the mould hangs from the empty wall hook above the bench, the book on the slanted reading stand right, the scale on the bench just right of the paint pots; no two areas overlap."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s7_ep01_c1",
+          "use": "answerDerivation",
+          "note": "The copy weighs 31 g, not 52 g, and has no chip."
+        },
+        {
+          "ref": "s7_ep03_c2",
+          "use": "textMention",
+          "note": "Sunday, 5 PM: the man in a safari hat."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s7_ep03_c3",
+        "evidence": "s7_ep03_e1"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "application",
+        "objective": "파리드의 말(on the hook above the bench, on its stand, next to the paint pots)을 읽고 작업실 그림에서 세 물건을 찾은 뒤, 똑같은 복제품을 만들 수 있다는 것을 보여 주는 물건(틀)을 고른다.",
+        "skill": "grammarInContext",
+        "expressions": [
+          "above the bench",
+          "next to the paint pots"
+        ]
+      },
+      "play": {
+        "title": "Farid's Workshop",
+        "location": "FARID'S WORKSHOP",
+        "story": [
+          "Farid's workshop is tiny and full of copies.",
+          "Gold paint, brushes and little camels are everywhere.",
+          "\"Look at everything!\" says Farid proudly."
+        ],
+        "letterIntro": "Farid says:",
+        "letter": "My scarab mould hangs on the hook above the bench.\nI made it from the real scarab, ten years ago.\nMy sales book is open on its stand.\nMy scale is next to the paint pots.\nThe scale weighs every copy.",
+        "question": "Which find shows Farid could make a perfect copy?",
+        "hints": [
+          "Each line says where a thing is.",
+          "Only one find gives a copy its shape."
+        ],
+        "successMessage": "The mould of the real scarab!",
+        "transition": [
+          "The mould has the real scarab's shape.",
+          "\"I fill in the chip on the leg,\" says Farid. \"My copies are perfect.\"",
+          "Nour whispers, \"So he could make one. Is he our thief?\""
+        ],
+        "mapX": 0.66,
+        "mapY": 0.48,
+        "clue": {
+          "title": "Farid Has the Mould",
+          "value": "A MOULD OF THE REAL SCARAB",
+          "note": "Farid's mould has the real scarab's shape. He could make a perfect copy. Is he a suspect?",
+          "symbol": "gear"
+        },
+        "evidence": {
+          "name": "Farid's Sales Book",
+          "icon": "letter",
+          "description": "Farid's old sales book. A blue lotus is in the corner.",
+          "inscription": "Sunday, 5 PM. The heaviest scarab copy, 31 g. Cash. Plain box."
+        },
+        "search": {
+          "picture": {
+            "file": "assets/seasons/season_07_cairo/cases/case_03/workshop_search.webp",
+            "pixels": {
+              "width": 1536,
+              "height": 1024
+            },
+            "measuredOn": "sha256:b93f14d71950ae74819bca2aaac08619f572e06eb14319322aac3218cdcdbb7b"
+          },
+          "task": "Find the three things Farid talks about.",
+          "documentTitle": "FARID'S WORDS",
+          "missLine": "Nothing here. Where does Farid put each thing?",
+          "doneLine": "All three things are found!",
+          "arrival": [
+            "The workshop smells of paint.",
+            "Farid points around with a brush."
+          ],
+          "guideAt": [
+            800,
+            980
+          ],
+          "finds": [
+            {
+              "id": "mould",
+              "name": "The scarab mould",
+              "title": "THE SCARAB MOULD",
+              "reportLine": "My scarab mould hangs on the hook above the bench.",
+              "spot": "On the hook above the bench",
+              "areas": [
+                [
+                  660,
+                  90,
+                  820,
+                  335
+                ]
+              ],
+              "foundLine": "A rubber mould. It has the real scarab's shape!",
+              "picture": {
+                "file": "assets/seasons/season_07_cairo/cases/case_03/find_mould.webp",
+                "pixels": {
+                  "width": 755,
+                  "height": 830
+                }
+              },
+              "at": [
+                742,
+                255
+              ],
+              "width": 160
+            },
+            {
+              "id": "book",
+              "name": "The sales book",
+              "title": "THE SALES BOOK",
+              "reportLine": "My sales book is open on its stand.",
+              "spot": "On its stand",
+              "areas": [
+                [
+                  950,
+                  490,
+                  1365,
+                  780
+                ]
+              ],
+              "foundLine": "Sunday, 5 PM: the heaviest copy. Cash. Plain box.",
+              "picture": {
+                "file": "assets/seasons/season_07_cairo/cases/case_03/find_sales_book.webp",
+                "pixels": {
+                  "width": 935,
+                  "height": 779
+                }
+              },
+              "at": [
+                1150,
+                625
+              ],
+              "width": 300
+            },
+            {
+              "id": "scale",
+              "name": "The scale",
+              "title": "THE SCALE",
+              "reportLine": "My scale is next to the paint pots.",
+              "spot": "Next to the paint pots",
+              "areas": [
+                [
+                  380,
+                  660,
+                  580,
+                  880
+                ]
+              ],
+              "foundLine": "The heaviest copy is on the scale: 31 grams. Like the museum's!",
+              "picture": {
+                "file": "assets/seasons/season_07_cairo/cases/case_03/find_scale.webp",
+                "pixels": {
+                  "width": 584,
+                  "height": 886
+                }
+              },
+              "at": [
+                470,
+                770
+              ],
+              "width": 220
+            }
+          ],
+          "spots": [
+            {
+              "label": "The shelves",
+              "areas": [
+                [
+                  215,
+                  10,
+                  655,
+                  530
+                ]
+              ],
+              "line": "Copies of camels, masks and scarabs. The mould hangs ON A HOOK."
+            },
+            {
+              "label": "The paint pots",
+              "areas": [
+                [
+                  0,
+                  535,
+                  375,
+                  930
+                ]
+              ],
+              "line": "Gold, blue and red paint. The scale is NEXT TO the pots."
+            },
+            {
+              "label": "The bench",
+              "areas": [
+                [
+                  600,
+                  790,
+                  1240,
+                  960
+                ]
+              ],
+              "line": "Brushes everywhere. The mould is ABOVE the bench."
+            },
+            {
+              "label": "The lotus on the wall",
+              "areas": [
+                [
+                  830,
+                  110,
+                  1060,
+                  485
+                ]
+              ],
+              "line": "Farid's blue lotus. The book is ON ITS STAND."
+            },
+            {
+              "label": "The old moulds",
+              "areas": [
+                [
+                  1190,
+                  40,
+                  1536,
+                  480
+                ],
+                [
+                  1370,
+                  480,
+                  1536,
+                  680
+                ]
+              ],
+              "line": "Old moulds of masks and camels. The scarab mould hangs ON A HOOK."
+            }
+          ],
+          "opening": [
+            0,
+            60,
+            1536,
+            1024
+          ],
+          "inside": [
+            10,
+            10,
+            1526,
+            1014
+          ],
+          "startLabel": "SEARCH THE WORKSHOP"
+        },
+        "discovery": {
+          "type": "deduction",
+          "title": "FARID HAS THE MOULD",
+          "detail": "Farid could copy the scarab exactly. But did he swap it?"
+        }
+      }
+    }
+  ],
+  "final": {
+    "missionId": "s7_ep03_final",
+    "slot": "final",
+    "placeId": "s7_cairo.farid_workshop",
+    "puzzle": {
+      "paletteId": "text_choice",
+      "surface": "finalMission",
+      "engineTable": null,
+      "missionType": "multipleChoice",
+      "answerSpec": {
+        "answer": "real",
+        "options": [
+          {
+            "id": "cheap",
+            "label": "Because it is the cheapest",
+            "feedback": "Read the price card. The heaviest copy costs the most."
+          },
+          {
+            "id": "keyring",
+            "label": "To hang on a key ring",
+            "feedback": "Key rings get the light copies. Read the card again."
+          },
+          {
+            "id": "real",
+            "label": "So it feels real in the hand"
+          },
+          {
+            "id": "chip",
+            "label": "Because it has a chip on its leg",
+            "feedback": "Farid fills in the chip. His copies have all legs whole."
+          }
+        ]
+      },
+      "assetNeeds": [],
+      "status": "ready",
+      "notes": [
+        "Read Farid's price card and his words: light copies feel like toys; the heaviest (31 g, the most expensive) feels real when you hold it. The buyer chose it so nobody would notice the swap by hand; only a scale shows it (52 g vs 31 g). Gives e4 'Why the heaviest copy'.",
+        "Farid stays a suspect (c3); he is cleared in Case 06. Its transition is the 03→04 handoff: Wednesday 7 AM, a new gold note on the door of Bab Zuweila (contract: tied at 6 AM Wednesday)."
+      ]
+    },
+    "clueInputs": [
+      {
+        "ref": "s7_ep03_c2",
+        "use": "answerDerivation",
+        "note": "He bought the heaviest copy, for cash."
+      },
+      {
+        "ref": "s7_ep03_c3",
+        "use": "textMention",
+        "note": "Farid has the mould."
+      }
+    ],
+    "clueOutputs": {
+      "evidence": "s7_ep03_e4"
+    },
+    "learning": {
+      "dependency": "essential",
+      "level": "application",
+      "objective": "파리드의 가격표와 말(My heaviest copy feels real when you hold it.)을 읽고, 산 사람이 가장 무거운 복제품을 고른 이유를 고른다.",
+      "skill": "sentenceMeaning",
+      "expressions": [
+        "the heaviest",
+        "feels real",
+        "our best and most expensive"
+      ]
+    },
+    "play": {
+      "title": "Why the Heaviest Copy?",
+      "location": "FARID'S WORKSHOP",
+      "story": [
+        "Sunday, 5 PM. A man in a safari hat.",
+        "He bought the heaviest copy, for cash.",
+        "Farid taps his price card. \"Why that one?\""
+      ],
+      "letterIntro": "Farid's price card, and his words:",
+      "letter": "FARID'S SCARAB COPIES\nLight copy, 18 g: for key rings.\nMiddle copy, 24 g: for gifts.\nHeaviest copy, 31 g: our best and most expensive.\n\nFarid says:\n\"A real scarab is heavy in your hand.\nLight copies feel like toys.\nMy heaviest copy feels real when you hold it.\"",
+      "question": "Why did the buyer want the heaviest copy?",
+      "hints": [
+        "Read Farid's words, line by line.",
+        "Who would hold the copy in the museum? What must it feel like?"
+      ],
+      "successMessage": "So it feels real in the hand!",
+      "transition": [
+        "The thief wanted nobody to notice the swap.",
+        "A heavy copy feels real. Only a scale tells the truth.",
+        "Wednesday, 7 AM. Nour phones you.",
+        "\"A new gold note is on Bab Zuweila's door!\""
+      ],
+      "mapX": 0.66,
+      "mapY": 0.48,
+      "evidence": {
+        "name": "Why the Heaviest Copy",
+        "icon": "gem",
+        "description": "The buyer chose the heaviest copy. It feels real in the hand. Only a scale shows it is light.",
+        "inscription": "The copy: 31 g. The real scarab: 52 g."
+      },
+      "ending": [
+        {
+          "by": "speaker",
+          "text": "I make copies. I do not steal!",
+          "speaker": "farid_aziz",
+          "portrait": "assets/seasons/season_07_cairo/characters/farid_base.webp"
+        },
+        {
+          "by": "detective",
+          "text": "Someone used your copy to trick the museum.",
+          "evidence": "s7_ep03_e4"
+        },
+        {
+          "by": "speaker",
+          "text": "But you have the mould, Uncle Farid.",
+          "speaker": "nour_hassan",
+          "portrait": "assets/seasons/season_07_cairo/characters/nour_base.webp"
+        },
+        {
+          "by": "speaker",
+          "text": "Detective! You think it was me?",
+          "speaker": "farid_aziz",
+          "portrait": "assets/seasons/season_07_cairo/characters/farid_base.webp"
+        },
+        {
+          "by": "narrator",
+          "text": "Is it Farid, or the man in the safari hat?"
+        }
+      ]
+    }
+  },
+  "hook": "Who paints a blue lotus under every copy?",
+  "learningGoal": {
+    "title": "Matching a mark, agreeing answers, heavier and lighter",
+    "titleKo": "표시 맞추기·같은 진술 찾기·무게 비교하기"
+  },
+  "play": {
+    "objectives": [
+      "Find the shop with the lotus sign.",
+      "Who bought the copy on Sunday?",
+      "Find the mould, the book and the scale.",
+      "Why did he buy the heaviest copy?"
+    ],
+    "intro": [
+      "Tuesday, 4 PM. Khan el-Khalili, the old bazaar.",
+      "Brass lamps glow over narrow lanes.",
+      "Shops sell scarves, spices and copies of old things.",
+      "A copy is a new thing made to look old.",
+      "Nour holds up the copy. \"Find the lotus. Yalla!\""
+    ],
+    "caseSummary": "The blue lotus is the mark of Farid's copy shop. On Sunday, a tall man bought his heaviest copy. It was 5 PM. He wore a wide safari hat and big sunglasses. The copy weighs 31 grams. He paid cash and asked for a plain box. He chose it because it feels real in the hand. Farid has a mould of the real scarab. Is he a suspect?",
+    "place": "KHAN EL-KHALILI",
+    "keyWords": [
+      "mould",
+      "copy",
+      "bazaar",
+      "heaviest",
+      "buyer"
+    ],
+    "glossary": {
+      "bazaar": "전통 시장",
+      "copy": "복제품",
+      "mark": "표시",
+      "sign": "간판",
+      "lotus": "연꽃",
+      "petals": "꽃잎",
+      "mould": "틀(거푸집)",
+      "workshop": "작업실",
+      "bench": "작업대",
+      "hook": "고리",
+      "stand": "받침대",
+      "scale": "저울",
+      "heaviest": "가장 무거운",
+      "expensive": "비싼",
+      "cash": "현금",
+      "plain": "아무 표시 없는",
+      "safari": "사파리(탐험용)",
+      "sunglasses": "선글라스",
+      "buyer": "산 사람",
+      "suspect": "용의자",
+      "spices": "향신료",
+      "scarves": "스카프들",
+      "brass": "놋쇠",
+      "scarab": "스카라베(풍뎅이 모양 장식)",
+      "papyrus": "파피루스(옛 이집트 종이)",
+      "detective": "탐정",
+      "grams": "그램",
+      "swap": "바꿔치기하다",
+      "whispers": "속삭이다",
+      "witness": "목격자",
+      "tray": "쟁반",
+      "lane": "좁은 길, 골목",
+      "glow": "은은하게 빛나다",
+      "narrow": "좁은",
+      "mint": "박하",
+      "stool": "등받이 없는 의자",
+      "pours": "(차를) 따르다",
+      "cheerful": "쾌활한",
+      "proudly": "자랑스럽게",
+      "rubber": "고무",
+      "sunset": "해 질 녘",
+      "knit": "뜨개질한",
+      "thief": "도둑",
+      "counter": "계산대",
+      "trick": "속임수",
+      "yalla": "가자!(아랍어)",
+      "copies": "복제품"
+    }
+  },
+  "notes": [
+    "Season 7 Case 03 (planned, not generated). Facts from CASE_CONTRACT.md: the copy is Farid's 'heaviest copy', 31 g, a blue lotus underneath (his mark on every copy); bought Sunday 5 PM, cash, a plain box, by a tall man in a wide safari hat and big sunglasses. The wristband and the British voice are kept for Case 06.",
+    "Gives: c1 FARID'S BLUE LOTUS SHOP (M1), c2 THE SAFARI-HAT BUYER (M2), c3 FARID HAS THE MOULD (M3); e3 The Blue Lotus Sign (M1, no picture), e2 Farid's Price Card (M2, no picture), e1 Farid's Sales Book (M3, objects/sales_book.webp), e4 Why the Heaviest Copy (final).",
+    "Made-up facts added here (tell later writers): the price card (light 18 g, middle 24 g, heaviest 31 g, the heaviest the most expensive); Farid made his mould from the real scarab ten years ago and fills in the chip; Uncle Saber the tea seller and Mrs. Hoda the scarf seller.",
+    "Takes s7_ep01_c2 (M1), s7_ep02_e4 (M2) and s7_ep01_c1 (M3), as the bible's clueThreads say. 03→04 handoff: the final's transition (Wednesday 7 AM, a note on Bab Zuweila)."
+  ]
+}

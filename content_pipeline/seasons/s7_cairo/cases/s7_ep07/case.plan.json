@@ -1,0 +1,981 @@
+{
+  "schemaVersion": 1,
+  "caseId": "s7_ep07",
+  "seasonId": "s7_cairo",
+  "number": 7,
+  "actId": "act2",
+  "title": "The Felucca at Night",
+  "synopsis": [
+    "A cat drawing is on a dock by the Nile.",
+    "Who sails here, and who draws the cats?"
+  ],
+  "goal": "Find out who writes the cat notes, and why they are on this boat.",
+  "characters": [
+    "nour_hassan",
+    "mahmoud_ali",
+    "salma_mahmoud"
+  ],
+  "locations": [
+    "nile_corniche"
+  ],
+  "missions": [
+    {
+      "missionId": "s7_ep07_m1",
+      "slot": "m1",
+      "placeId": "s7_cairo.felucca_dock",
+      "puzzle": {
+        "paletteId": "dark_room_search",
+        "surface": "mission",
+        "engineTable": "investigations",
+        "missionType": "multipleChoice",
+        "answerSpec": {
+          "answer": "book",
+          "options": [
+            {
+              "id": "book",
+              "label": "The booking book"
+            },
+            {
+              "id": "crayons",
+              "label": "The orange crayons",
+              "feedback": "Crayons draw cats. But do crayons say who sailed on Monday?"
+            },
+            {
+              "id": "drawing",
+              "label": "The cat drawing",
+              "feedback": "The cat is like the notes' cat. But who was on the boat on Monday?"
+            }
+          ]
+        },
+        "assetNeeds": [
+          "s7_cairo.asset.c07_dock_search",
+          "s7_cairo.asset.c07_find_booking_book",
+          "s7_cairo.asset.c07_find_crayons",
+          "s7_cairo.asset.c07_find_cat_drawing"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "Played as a search (InvestigationScene) of the felucca dock by Captain Mahmoud's note on his hut door (on, in, next to, under). The three finds are cut-outs laid by the app: the booking book on the bench by the hut, a handful of orange crayons in the basket next to the rope, a crayon cat drawing pinned under the lantern on the dock post. Only the booking book says who was on the boat on Monday night (its found line: Monday, 9 PM, Lost Treasures TV crew, two hours).",
+          "The cat drawing is a page of the same sketchbook paper as the cat notes, with the same small sitting cat in orange crayon (no signs on it): it ties the cat notes to this boat. The third cat note itself (signature and English line) is found in M3, in the sail bag; the contract's 'cat note' at the dock is this drawing, so the note's words stay for M3 and the final.",
+          "The scene dock_search.webp is drawn for this search; areas, at, width and guideAt read off the made picture on its 50-pixel grid sheet (2026-12-06): the book laid on the bench top, the crayons in the basket's mouth, the drawing on the post under the lantern."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s7_ep05_c3",
+          "use": "textMention",
+          "note": "Lost Treasures is Rex's show; its crew is in the booking book."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s7_ep07_c1",
+        "evidence": "s7_ep07_e1"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "application",
+        "objective": "선장의 쪽지에서 on, in, next to, under를 읽고 선착장 그림에서 세 물건을 찾은 뒤, 월요일 밤 배에 누가 탔는지 알려 주는 것(예약 장부)을 고른다.",
+        "skill": "grammarInContext",
+        "expressions": [
+          "on the bench by my hut",
+          "in the basket, next to the rope",
+          "under the lantern"
+        ]
+      },
+      "play": {
+        "title": "A Cat on the Dock Post",
+        "location": "THE FELUCCA DOCK",
+        "story": [
+          "White sails move slowly on the Nile.",
+          "A small hut stands at the end of the dock.",
+          "A note is pinned on its door."
+        ],
+        "letterIntro": "The note on the hut door says:",
+        "letter": "I am out on the river. Back at 4:30 PM.\nMy booking book is on the bench by my hut.\nOrange crayons are in the basket, next to the rope.\nA cat drawing is under the lantern on the post.\nUnder it, someone wrote: For the museum detective.\nCaptain Mahmoud",
+        "question": "Which find shows who sailed on Monday night?",
+        "hints": [
+          "Each line of the note says where a thing is.",
+          "Which find has days, times and names in it?"
+        ],
+        "successMessage": "The booking book: Monday, 9 PM!",
+        "transition": [
+          "Monday, 9 PM: the Lost Treasures TV crew.",
+          "Nour taps the page. \"Monday night, after the dark!\"",
+          "A white sail comes in. The captain is back."
+        ],
+        "mapX": 0.4,
+        "mapY": 0.48,
+        "clue": {
+          "title": "The TV Crew on the Boat",
+          "value": "MONDAY · 9 PM · LOST TREASURES TV CREW",
+          "note": "The booking book says: Monday, 9 PM. The Lost Treasures TV crew. Two hours.",
+          "symbol": "letter"
+        },
+        "evidence": {
+          "name": "The Booking Book",
+          "icon": "letter",
+          "description": "Captain Mahmoud's careful booking book. Every trip is in it. A small cat is in the corner of Monday's page.",
+          "inscription": "Monday, 9 PM. Lost Treasures TV crew. Two hours."
+        },
+        "search": {
+          "picture": {
+            "file": "assets/seasons/season_07_cairo/cases/case_07/dock_search.webp",
+            "pixels": {
+              "width": 1536,
+              "height": 1024
+            },
+            "measuredOn": "sha256:ed41bc5dbb16654b498df383c478cab25e159b758b0c16f093d92bf3be74de82"
+          },
+          "task": "Find the three things in the captain's note.",
+          "documentTitle": "THE NOTE ON THE HUT DOOR",
+          "missLine": "Nothing here. Where does the note put each thing?",
+          "doneLine": "All three things are found!",
+          "arrival": [
+            "The dock smells of river water and rope.",
+            "Nour reads the note on the hut door."
+          ],
+          "guideAt": [
+            700,
+            560
+          ],
+          "finds": [
+            {
+              "id": "book",
+              "name": "The booking book",
+              "title": "THE BOOKING BOOK",
+              "reportLine": "My booking book is on the bench by my hut.",
+              "spot": "On the bench by the hut",
+              "areas": [
+                [
+                  40,
+                  630,
+                  410,
+                  770
+                ]
+              ],
+              "foundLine": "Monday, 9 PM: Lost Treasures TV crew. Two hours.",
+              "picture": {
+                "file": "assets/seasons/season_07_cairo/cases/case_07/find_booking_book.webp",
+                "pixels": {
+                  "width": 923,
+                  "height": 682
+                }
+              },
+              "at": [
+                220,
+                680
+              ],
+              "width": 170
+            },
+            {
+              "id": "crayons",
+              "name": "The orange crayons",
+              "title": "ORANGE CRAYONS",
+              "reportLine": "Orange crayons are in the basket, next to the rope.",
+              "spot": "In the basket, next to the rope",
+              "areas": [
+                [
+                  778,
+                  800,
+                  1010,
+                  945
+                ]
+              ],
+              "foundLine": "Orange crayons, worn short. The cat notes are orange too!",
+              "picture": {
+                "file": "assets/seasons/season_07_cairo/cases/case_07/find_crayons.webp",
+                "pixels": {
+                  "width": 849,
+                  "height": 547
+                }
+              },
+              "at": [
+                893,
+                838
+              ],
+              "width": 120
+            },
+            {
+              "id": "drawing",
+              "name": "The cat drawing",
+              "title": "A CAT DRAWING",
+              "reportLine": "A cat drawing is under the lantern on the post.",
+              "spot": "Under the lantern, on the dock post",
+              "areas": [
+                [
+                  990,
+                  408,
+                  1090,
+                  560
+                ]
+              ],
+              "foundLine": "A small sitting cat. The same cat as on our notes!",
+              "picture": {
+                "file": "assets/seasons/season_07_cairo/cases/case_07/find_cat_drawing.webp",
+                "pixels": {
+                  "width": 746,
+                  "height": 889
+                }
+              },
+              "at": [
+                1040,
+                470
+              ],
+              "width": 130
+            }
+          ],
+          "spots": [
+            {
+              "label": "The hut",
+              "areas": [
+                [
+                  0,
+                  165,
+                  340,
+                  615
+                ]
+              ],
+              "line": "The hut is shut. The book is ON the bench."
+            },
+            {
+              "label": "The rope",
+              "areas": [
+                [
+                  458,
+                  780,
+                  772,
+                  985
+                ]
+              ],
+              "line": "Just a coil of rope. The crayons are IN the basket next to it."
+            },
+            {
+              "label": "The lantern",
+              "areas": [
+                [
+                  920,
+                  120,
+                  1090,
+                  402
+                ]
+              ],
+              "line": "An old lantern. The drawing is UNDER it."
+            },
+            {
+              "label": "The felucca",
+              "areas": [
+                [
+                  1100,
+                  0,
+                  1536,
+                  870
+                ]
+              ],
+              "line": "A felucca with a white sail. The note says nothing about it."
+            }
+          ],
+          "opening": [
+            0,
+            100,
+            1536,
+            1024
+          ],
+          "inside": [
+            10,
+            10,
+            1526,
+            1014
+          ],
+          "startLabel": "SEARCH THE DOCK"
+        },
+        "talk": {
+          "speaker": "nour_hassan",
+          "portrait": "assets/seasons/season_07_cairo/characters/nour_base.webp",
+          "goal": "Read the booking book.",
+          "after": {
+            "lines": [
+              {
+                "by": "speaker",
+                "text": "Monday at 9 PM. That is after the dark."
+              },
+              {
+                "by": "speaker",
+                "text": "The dark was at 4:40 PM, at the museum."
+              },
+              {
+                "by": "detective",
+                "text": "So the TV crew sailed that night."
+              }
+            ]
+          }
+        },
+        "discovery": {
+          "type": "clueFound",
+          "title": "THE TV CREW SAILED HERE",
+          "detail": "Monday night, the Lost Treasures crew was on this boat."
+        }
+      }
+    },
+    {
+      "missionId": "s7_ep07_m2",
+      "slot": "m2",
+      "placeId": "s7_cairo.felucca_dock",
+      "puzzle": {
+        "paletteId": "evidence_talk",
+        "surface": "mission",
+        "engineTable": "talks",
+        "missionType": "examine",
+        "answerSpec": {
+          "answer": "sail_bag_cat"
+        },
+        "assetNeeds": [
+          "s7_cairo.asset.felucca_dock",
+          "s7_cairo.asset.char_mahmoud_base"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "A talk in which evidence is shown (TalkScene): Captain Mahmoud says he knows nothing of cat notes (answered with the cat note of Case 02: its cat is the cat his daughter painted on his sail bag) and that nobody special was on his boat (answered with his own booking book, M1). Then he says why he is worried: the TV crew pays well, and his boat is all the family has.",
+          "He names no daughter's name: the final decodes it. He does not know she writes the notes.",
+          "The background is the place picture felucca_dock.webp, as it is."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s7_ep07_e1",
+          "use": "talkPresent",
+          "note": "Shown twice: the small cat drawn in the corner of Monday's page, then the 9 PM line."
+        },
+        {
+          "ref": "s7_ep07_c1",
+          "use": "textMention",
+          "note": "The TV crew was on the boat on Monday at 9 PM."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s7_ep07_c2",
+        "evidence": "s7_ep07_e2"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "comprehension",
+        "objective": "선장의 부정(I know nothing about notes. Nobody special was on my boat.)을 듣고 맞는 증거를 보여 준 뒤, 그가 걱정하는 이유(We need this boat.)를 듣는다.",
+        "skill": "sentenceMeaning",
+        "expressions": [
+          "I know nothing about notes.",
+          "pay me very well",
+          "We need this boat."
+        ]
+      },
+      "play": {
+        "title": "The Captain's Worry",
+        "location": "THE FELUCCA DOCK",
+        "story": [
+          "Captain Mahmoud ties his boat to the dock.",
+          "He is tall and quiet. His hands have rope marks.",
+          "He looks at the booking book, then at you."
+        ],
+        "letterIntro": "What you hold:",
+        "letter": "The booking book: a small cat drawn in the corner.\nThe booking book: Monday, 9 PM. The TV crew.\nThe captain's sail bag has a cat painted on it.",
+        "question": "What does Captain Mahmoud tell you?",
+        "hints": [
+          "Show the card he asks for. First the cat, then the boat.",
+          "The booking book has a small cat in its corner. It also has Monday night."
+        ],
+        "successMessage": "The sail bag cat is like the notes' cat!",
+        "transition": [
+          "\"My daughter painted that cat,\" the captain says.",
+          "\"She draws cats on everything.\"",
+          "Nour looks at the deck. \"Can we come on board?\""
+        ],
+        "orderFeedback": "Show the card he asks for. Read his words again.",
+        "mapX": 0.4,
+        "mapY": 0.48,
+        "clue": {
+          "title": "The Cat on the Sail Bag",
+          "value": "PAINTED BY THE CAPTAIN'S DAUGHTER",
+          "note": "The sail bag cat is like the notes' cat. The captain is afraid to lose his TV work.",
+          "symbol": "cloth"
+        },
+        "evidence": {
+          "name": "The Painted Sail Bag",
+          "icon": "bag",
+          "description": "A canvas bag for the white sail. A small cat is painted on it. It is like the notes' cat.",
+          "inscription": "Painted by the captain's daughter."
+        },
+        "interview": {
+          "speaker": "mahmoud_ali",
+          "portrait": "assets/seasons/season_07_cairo/characters/mahmoud_base.webp",
+          "goal": "Show Captain Mahmoud what you found.",
+          "opening": [
+            {
+              "by": "speaker",
+              "text": "Welcome. Do you want a boat trip?"
+            },
+            {
+              "by": "detective",
+              "text": "We came about the cat drawing."
+            },
+            {
+              "by": "speaker",
+              "text": "A cat? Children draw cats everywhere."
+            }
+          ],
+          "questions": [
+            {
+              "id": "worry",
+              "text": "Why are you worried?",
+              "lines": [
+                {
+                  "by": "speaker",
+                  "text": "The TV people pay me very well."
+                },
+                {
+                  "by": "speaker",
+                  "text": "If there is trouble, they will not come back."
+                },
+                {
+                  "by": "speaker",
+                  "text": "We need this boat."
+                }
+              ],
+              "requires": [
+                "p_cat",
+                "p_crew"
+              ]
+            }
+          ],
+          "presents": [
+            {
+              "id": "p_cat",
+              "prompt": "The captain says, \"Cat notes? I know nothing about notes.\"",
+              "accepted": [
+                "s7_ep07_e1"
+              ],
+              "lines": [
+                {
+                  "by": "detective",
+                  "text": "Look at Monday's page. A small cat is drawn in the corner."
+                },
+                {
+                  "by": "speaker",
+                  "text": "So that cat is the one on my sail bag."
+                }
+              ],
+              "miss": "That card has no cat on it.",
+              "offered": [
+                "s7_ep06_e1",
+                "s7_ep07_e1",
+                "s7_ep06_e3"
+              ],
+              "tell": "Which card has a small cat in its corner?",
+              "litAfter": 3
+            },
+            {
+              "id": "p_crew",
+              "prompt": "The captain says, \"Nobody special was on my boat.\"",
+              "accepted": [
+                "s7_ep07_e1"
+              ],
+              "lines": [
+                {
+                  "by": "detective",
+                  "text": "Your book says Monday, 9 PM: the TV crew."
+                },
+                {
+                  "by": "speaker",
+                  "text": "Yes. The Lost Treasures people. Please, no trouble."
+                }
+              ],
+              "miss": "That card is not about this boat.",
+              "offered": [
+                "s7_ep06_e1",
+                "s7_ep07_e1",
+                "s7_ep06_e3"
+              ],
+              "tell": "Which card is the boat's book?",
+              "litAfter": 3,
+              "requires": [
+                "p_cat"
+              ]
+            }
+          ],
+          "finishWhen": [
+            "p_cat",
+            "p_crew",
+            "worry"
+          ],
+          "finishLabel": "LOOK AT THE SAIL BAG"
+        },
+        "discovery": {
+          "type": "deduction",
+          "title": "THE CAT ON THE SAIL BAG",
+          "detail": "The captain's daughter painted it. Does she draw the cat notes too?"
+        }
+      }
+    },
+    {
+      "missionId": "s7_ep07_m3",
+      "slot": "m3",
+      "placeId": "s7_cairo.felucca_deck",
+      "puzzle": {
+        "paletteId": "trace_deduction",
+        "surface": "mission",
+        "engineTable": "deductions",
+        "missionType": "multipleChoice",
+        "answerSpec": {
+          "answer": "front",
+          "options": [
+            {
+              "id": "back",
+              "label": "At the back, by the tiller",
+              "feedback": "The captain sits at the back. Where do the small footprints go?"
+            },
+            {
+              "id": "jars",
+              "label": "By the water jars",
+              "feedback": "The footprints pass the jars. Follow them to the end."
+            },
+            {
+              "id": "front",
+              "label": "At the front, by the sail bag"
+            }
+          ]
+        },
+        "assetNeeds": [
+          "s7_cairo.asset.c07_deck_traces"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "Traces read (DeductionScene) on the felucca's deck, seen from the side: orange crayon bits at the foot of the mast, a trail of small bare footprints from the mast to the front, and the small cat painted on the sail bag at the front. They point to the cushion at the front of the boat, where the cat-note writer sits to draw (and where, on Monday night, she heard the man: Case 08).",
+          "Under the front cushion lies the last cat note (e3): five signs and a small cat, and one English line, \"Where the city looks small.\" (c3). Its signature is decoded in the final.",
+          "The traces and places were read off the made deck_traces.webp on its 50-pixel grid sheet (2026-12-06): the crayon bits at the foot of the mast, the bare footprints from the mast to the front, the cat on the sail bag, the cushioned bench at the back, the two jars, the front cushion. No two areas overlap."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s7_ep07_c2",
+          "use": "textMention",
+          "note": "The cat on the sail bag, painted by the captain's daughter."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s7_ep07_c3",
+        "evidence": "s7_ep07_e3"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "application",
+        "objective": "누르의 메모(Small bare footprints go from the mast to the front.)를 읽고 갑판의 흔적을 모두 확인한 뒤, 고양이 쪽지를 쓴 사람이 앉던 곳(배 앞쪽)을 고른다.",
+        "skill": "sentenceMeaning",
+        "expressions": [
+          "by the mast",
+          "from the mast to the front",
+          "small barefoot prints"
+        ]
+      },
+      "play": {
+        "title": "Small Feet on the Deck",
+        "location": "THE FELUCCA DECK",
+        "story": [
+          "The captain lets you on board.",
+          "The deck is wooden and warm from the sun.",
+          "Nour kneels and looks closely."
+        ],
+        "letterIntro": "Nour's notes:",
+        "letter": "Orange crayon bits lie by the mast.\nSmall barefoot prints go from the mast to the front.\nA small cat is painted on the sail bag.\nThe cat-note writer sat on this deck. Where?",
+        "question": "Where did the small feet go?",
+        "hints": [
+          "Tap the crayon bits, the footprints and the sail bag.",
+          "Where do the footprints stop? What is there?"
+        ],
+        "successMessage": "The small feet went to the front!",
+        "transition": [
+          "Under the front cushion is a folded note.",
+          "Five signs, a small cat, and one line in English:",
+          "\"Where the city looks small.\""
+        ],
+        "mapX": 0.4,
+        "mapY": 0.48,
+        "clue": {
+          "title": "Where the City Looks Small",
+          "value": "\"WHERE THE CITY LOOKS SMALL.\"",
+          "note": "The last cat note was under the front cushion. Its English line says: \"Where the city looks small.\"",
+          "symbol": "map"
+        },
+        "evidence": {
+          "name": "The Last Cat Note",
+          "icon": "letter",
+          "description": "Orange crayon on drawing paper. Five old signs, a small cat and an English line.",
+          "inscription": "Where the city looks small."
+        },
+        "traces": {
+          "picture": {
+            "file": "assets/seasons/season_07_cairo/cases/case_07/deck_traces.webp",
+            "pixels": {
+              "width": 1536,
+              "height": 1024
+            },
+            "measuredOn": "sha256:b907070a7610c561609e556e00fff2155b9441a1087a7f420a49eadf57145f65"
+          },
+          "place": "The deck of Captain Mahmoud's felucca",
+          "task": "Look for the three things in Nour's notes.",
+          "chooseTask": "Where did the small feet go? Tap the place.",
+          "missLine": "Nothing here. Look at the deck.",
+          "notPlaceLine": "Where could someone sit? Tap a place.",
+          "guideAt": [
+            600,
+            250
+          ],
+          "clues": [
+            {
+              "id": "crayon",
+              "label": "Orange crayon bits",
+              "areas": [
+                [
+                  715,
+                  755,
+                  900,
+                  845
+                ]
+              ],
+              "mark": [
+                810,
+                790
+              ],
+              "line": "Orange crayon bits lie by the mast."
+            },
+            {
+              "id": "feet",
+              "label": "Small barefoot prints",
+              "areas": [
+                [
+                  920,
+                  690,
+                  1150,
+                  990
+                ]
+              ],
+              "mark": [
+                1035,
+                840
+              ],
+              "line": "Small barefoot prints go from the mast to the front."
+            },
+            {
+              "id": "bag",
+              "label": "The sail bag",
+              "areas": [
+                [
+                  1175,
+                  435,
+                  1405,
+                  725
+                ]
+              ],
+              "mark": [
+                1290,
+                600
+              ],
+              "line": "A small cat is painted on the sail bag."
+            }
+          ],
+          "places": [
+            {
+              "optionId": "back",
+              "areas": [
+                [
+                  55,
+                  540,
+                  405,
+                  800
+                ]
+              ],
+              "mark": [
+                230,
+                670
+              ]
+            },
+            {
+              "optionId": "jars",
+              "areas": [
+                [
+                  410,
+                  520,
+                  645,
+                  750
+                ]
+              ],
+              "mark": [
+                527,
+                640
+              ]
+            },
+            {
+              "optionId": "front",
+              "areas": [
+                [
+                  1210,
+                  730,
+                  1536,
+                  910
+                ]
+              ],
+              "mark": [
+                1375,
+                815
+              ]
+            }
+          ],
+          "others": [
+            {
+              "label": "The mast",
+              "areas": [
+                [
+                  765,
+                  40,
+                  850,
+                  745
+                ]
+              ],
+              "line": "The tall mast. The footprints start here. Where do they go?"
+            }
+          ],
+          "inside": [
+            10,
+            10,
+            1526,
+            1014
+          ],
+          "opening": [
+            10,
+            10,
+            1526,
+            1014
+          ],
+          "rereadLetter": true
+        },
+        "talk": {
+          "speaker": "mahmoud_ali",
+          "portrait": "assets/seasons/season_07_cairo/characters/mahmoud_base.webp",
+          "goal": "Find where the cat-note writer sat.",
+          "before": {
+            "lines": [
+              {
+                "by": "speaker",
+                "text": "My daughter rides with me after school."
+              },
+              {
+                "by": "speaker",
+                "text": "After school she ran on board, then ran off."
+              },
+              {
+                "by": "detective",
+                "text": "But someone small was on this deck."
+              }
+            ]
+          }
+        },
+        "discovery": {
+          "type": "evidenceFound",
+          "title": "THE LAST CAT NOTE",
+          "detail": "It is signed with five signs. Whose name do they spell?",
+          "showEvidence": true
+        }
+      }
+    }
+  ],
+  "final": {
+    "missionId": "s7_ep07_final",
+    "slot": "final",
+    "placeId": "s7_cairo.felucca_deck",
+    "puzzle": {
+      "paletteId": "word_entry",
+      "surface": "finalMission",
+      "engineTable": null,
+      "missionType": "wordInput",
+      "answerSpec": {
+        "answer": "SALMA",
+        "acceptedAnswers": [
+          "SALMA",
+          "salma",
+          "Salma",
+          "SALMA MAHMOUD"
+        ]
+      },
+      "assetNeeds": [],
+      "status": "ready",
+      "notes": [
+        "The last cat note's signature, read with the alphabet card's lines given in the letter (folded cloth S, vulture A, lion L, owl M, vulture A; cobra J and mouth R as decoys): SALMA. The captain then names her as his daughter (ending).",
+        "Its transition is the 07→08 handoff: Salma has run off to hide; her father says that from the Citadel terrace the whole city looks small."
+      ]
+    },
+    "clueInputs": [
+      {
+        "ref": "s7_ep07_c3",
+        "use": "textMention",
+        "note": "The last cat note, with its line \"Where the city looks small.\""
+      },
+      {
+        "ref": "s7_ep07_c2",
+        "use": "answerDerivation",
+        "note": "The captain's daughter painted the cat: the notes are a child's of this boat."
+      }
+    ],
+    "clueOutputs": {
+      "evidence": "s7_ep07_e4"
+    },
+    "learning": {
+      "dependency": "essential",
+      "level": "application",
+      "objective": "그림 문자 카드의 줄(Folded cloth = S, Vulture = A …)로 마지막 고양이 쪽지의 서명 다섯 기호를 차례로 읽어 이름 SALMA를 쓴다.",
+      "skill": "vocabulary",
+      "expressions": [
+        "signed with five signs",
+        "one by one, in order"
+      ]
+    },
+    "play": {
+      "title": "Signed with Five Signs",
+      "location": "THE FELUCCA DECK",
+      "story": [
+        "Nour takes out the picture-writing card.",
+        "Under the cat are five signs: a name.",
+        "\"A name!\" she says. \"Let's read it.\""
+      ],
+      "letterIntro": "The note and the card:",
+      "letter": "THE LAST CAT NOTE\nIt is signed with five signs, in this order:\nfolded cloth, vulture, lion, owl, vulture.\n\nTHE PICTURE-WRITING CARD\nVulture = A. Lion = L. Owl = M.\nFolded cloth = S. Cobra = J. Mouth = R.",
+      "question": "Who signed the cat notes? Read the five signs and type the name.",
+      "prompt": "SIGNED: _____",
+      "hints": [
+        "Find each of the five signs on the card.",
+        "Read the signs one by one, in order. Two signs are the same."
+      ],
+      "successMessage": "The notes are signed SALMA!",
+      "transition": [
+        "\"Salma is my daughter,\" the captain whispers.",
+        "She left this, and now she is hiding.",
+        "\"From the Citadel terrace, the whole city looks small.\"",
+        "Nour picks up her bag. \"Yalla! To the Citadel!\""
+      ],
+      "feedback": {
+        "SALAM": "Close! Check the last two signs again.",
+        "SAMLA": "Check the third sign. Is it a lion or an owl?",
+        "SLAMA": "Check the second sign. Which letter is the vulture?",
+        "CAT": "The cat is only a drawing. The five signs spell a name.",
+        "NOUR": "Nour reads the notes. She did not write them.",
+        "JALMA": "Which sign is first? A folded cloth, not a cobra."
+      },
+      "orderFeedback": "Right letters, wrong order. Read the signs from the first.",
+      "mapX": 0.4,
+      "mapY": 0.48,
+      "evidence": {
+        "name": "Salma's Signature",
+        "icon": "feather",
+        "description": "The five signs under the last cat note. Folded cloth, vulture, lion, owl, vulture.",
+        "inscription": "S - A - L - M - A. The cat notes are signed SALMA."
+      },
+      "ending": [
+        {
+          "by": "speaker",
+          "text": "My Salma wrote all these notes?",
+          "speaker": "mahmoud_ali",
+          "portrait": "assets/seasons/season_07_cairo/characters/mahmoud_base.webp"
+        },
+        {
+          "by": "detective",
+          "text": "The cat on your sail bag is her cat.",
+          "evidence": "s7_ep07_e2"
+        },
+        {
+          "by": "speaker",
+          "text": "Maybe she learned the signs from the picture-writing card.",
+          "speaker": "nour_hassan",
+          "portrait": "assets/seasons/season_07_cairo/characters/nour_base.webp"
+        },
+        {
+          "by": "speaker",
+          "text": "But why did she hide from me?",
+          "speaker": "mahmoud_ali",
+          "portrait": "assets/seasons/season_07_cairo/characters/mahmoud_base.webp"
+        },
+        {
+          "by": "narrator",
+          "text": "What did Salma see on Monday night?"
+        }
+      ]
+    }
+  },
+  "hook": "A cat drawing waits on a dock post.",
+  "learningGoal": {
+    "title": "A note of places, a worried captain and a name in signs",
+    "titleKo": "위치 표현·선장과의 대화·그림 문자 이름 읽기"
+  },
+  "play": {
+    "objectives": [
+      "Search the dock with the captain's note.",
+      "Show Captain Mahmoud what you found.",
+      "Follow the small feet on the deck.",
+      "Read the name in five signs."
+    ],
+    "intro": [
+      "Thursday, 4 PM. The Nile Corniche, Cairo.",
+      "A felucca captain phoned the museum.",
+      "\"A cat drawing is on my dock post.\"",
+      "The cat notes have a small cat too.",
+      "Who draws the cats, and why here?"
+    ],
+    "caseSummary": "A cat drawing was on Captain Mahmoud's dock post. His booking book says: Monday, 9 PM, the TV crew. The captain is worried. The TV people pay well. His family needs the boat. His daughter painted the cat on his sail bag. Small footprints on the deck went to the front. A last cat note was under the front cushion. Its five signs spell SALMA, the captain's daughter. Its English line says: \"Where the city looks small.\" Salma is hiding.",
+    "place": "THE NILE CORNICHE, CAIRO",
+    "keyWords": [
+      "felucca",
+      "booking",
+      "crayon",
+      "footprints",
+      "signature"
+    ],
+    "glossary": {
+      "felucca": "펠루카(나일강의 돛단배)",
+      "dock": "선착장",
+      "hut": "오두막",
+      "bench": "벤치",
+      "rope": "밧줄",
+      "lantern": "랜턴, 등불",
+      "post": "기둥",
+      "booking": "예약",
+      "crew": "촬영 팀",
+      "crayon": "크레용",
+      "mast": "돛대",
+      "deck": "갑판",
+      "footprints": "발자국들",
+      "tiller": "키 손잡이",
+      "jars": "항아리들",
+      "cushion": "방석",
+      "sail": "돛",
+      "signature": "서명",
+      "vulture": "독수리",
+      "owl": "부엉이",
+      "cobra": "코브라",
+      "worried": "걱정하는",
+      "whispers": "속삭이다",
+      "yalla": "가자!(아랍어)",
+      "detective": "탐정",
+      "treasures": "보물",
+      "corniche": "코르니시(나일강 변 길)",
+      "coil": "둘둘 감은 뭉치",
+      "canvas": "캔버스 천",
+      "kneels": "무릎을 꿇다",
+      "citadel": "성채(언덕 위의 옛 요새)",
+      "terrace": "테라스",
+      "pinned": "핀으로 꽂힌",
+      "barefoot": "맨발의",
+      "sailed": "돛"
+    }
+  },
+  "notes": [
+    "Case 07 of Season 7, written to planning/CASE_CONTRACT.md: gives c1 THE TV CREW ON THE BOAT (M1), c2 THE CAT ON THE SAIL BAG (M2, the captain's worry and his daughter's painted cat), c3 WHERE THE CITY LOOKS SMALL (M3) and e4 Salma's Signature (the cat notes are signed SALMA). Evidence: e1 the booking book, e2 the painted sail bag, e3 the last cat note.",
+    "Takes s7_ep02_c3 (M1: the cat-signed notes), s7_ep02_e2 (M2: the cat note shown to the captain) and s7_ep02_c1 (final: the picture-writing card), as the bible's clueThreads say. Kinds as the contract's grid: dark_room_search, evidence_talk, trace_deduction, word_entry.",
+    "Opens where Case 06 ends (a cat note on a felucca at the Nile); the day is left unnamed. Ends on the 07→08 handoff: Salma has gone to hide; from the Citadel terrace the city looks small.",
+    "Salma does not speak in this case: she is hiding. Her name is read in the final; the captain says she is his daughter.",
+    "New pictures (planning/assets_part_s7_ep07.json): the dock search scene and its three cut-outs, the deck traces scene."
+  ]
+}

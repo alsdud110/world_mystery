@@ -1,0 +1,693 @@
+{
+  "schemaVersion": 1,
+  "seasonId": "s7_cairo",
+  "tool": "tool/season_planner/plan_season.dart check",
+  "counts": {
+    "ERROR": 0,
+    "WARNING": 73,
+    "INFO": 13
+  },
+  "summary": {
+    "bible": {
+      "characters": 8,
+      "locations": 10,
+      "mysteryQuestions": 13,
+      "clueThreads": 38,
+      "longRangeThreads": 17,
+      "englishReviews": 12
+    },
+    "assets": {
+      "total": 142,
+      "byType": {
+        "cover": 1,
+        "map": 1,
+        "prologue": 1,
+        "place": 18,
+        "scene": 29,
+        "character": 17,
+        "object": 59,
+        "document": 16
+      },
+      "backgrounds": 50,
+      "characters": 17,
+      "objects": 75,
+      "reusedAcrossCases": 37,
+      "planned": 0,
+      "generated": 142,
+      "shownBySeasonPlaces": 18,
+      "model": "gpt-image-2",
+      "quality": "medium",
+      "estimatedUsd": 14.10708,
+      "estimateNote": "List prices of 2026-10-29 (image_pricing.dart), an estimate before any call, each reference picture priced as 8000 image input tokens; nothing was sent."
+    },
+    "generator": {
+      "run": true,
+      "compatible": true,
+      "files": 28,
+      "blockedByPictures": 0
+    },
+    "cases": 12,
+    "plannedCases": 12,
+    "acts": 3,
+    "missions": 36,
+    "finals": 12,
+    "puzzlesByKind": {
+      "spot_difference": 2,
+      "lens_inspect_word": 4,
+      "witness_compare": 6,
+      "number_entry": 2,
+      "dark_room_search": 5,
+      "word_entry": 2,
+      "evidence_talk": 7,
+      "picture_choice": 4,
+      "scene_explore_choose": 4,
+      "text_choice": 3,
+      "trace_deduction": 3,
+      "order_sequence": 3,
+      "letter_tile_lock": 2,
+      "record_mismatch": 1
+    },
+    "puzzlesOnPictures": 36,
+    "finalsByKind": {
+      "number_entry": 2,
+      "picture_choice": 1,
+      "text_choice": 3,
+      "order_sequence": 1,
+      "evidence_talk": 2,
+      "word_entry": 1,
+      "letter_tile_lock": 2
+    },
+    "crossCaseClueInputs": 47,
+    "recallSteps": 0,
+    "evidenceLinks": 1,
+    "characters": 8,
+    "locations": 10,
+    "places": 18,
+    "picturesPending": 0,
+    "apiCalls": 0
+  },
+  "findings": [
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s7_ep01 $.missions[1].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s7_ep01_e2 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s7_ep01 $.final.clueOutputs.evidence",
+      "source": "plan",
+      "message": "s7_ep01_e4 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s7_ep02 $.missions[0].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s7_ep02_e1 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s7_ep02 $.missions[2].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s7_ep02_e2 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s7_ep03 $.missions[0].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s7_ep03_e3 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s7_ep03 $.missions[1].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s7_ep03_e2 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s7_ep03 $.final.clueOutputs.evidence",
+      "source": "plan",
+      "message": "s7_ep03_e4 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s7_ep04 $.missions[0].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s7_ep04_e1 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s7_ep04 $.missions[1].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s7_ep04_e2 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s7_ep04 $.missions[2].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s7_ep04_e3 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s7_ep05 $.missions[0].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s7_ep05_e1 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s7_ep05 $.missions[1].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s7_ep05_e2 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s7_ep05 $.missions[2].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s7_ep05_e3 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s7_ep06 $.missions[2].clueOutputs.clue",
+      "source": "plan",
+      "message": "s7_ep06_c3 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s7_ep06 $.missions[2].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s7_ep06_e3 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s7_ep06 $.final.clueOutputs.evidence",
+      "source": "plan",
+      "message": "s7_ep06_e4 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s7_ep07 $.missions[1].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s7_ep07_e2 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s7_ep07 $.missions[2].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s7_ep07_e3 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s7_ep08 $.missions[0].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s7_ep08_e1 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s7_ep08 $.missions[1].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s7_ep08_e2 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s7_ep08 $.missions[2].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s7_ep08_e3 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s7_ep08 $.final.clueOutputs.evidence",
+      "source": "plan",
+      "message": "s7_ep08_e4 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s7_ep09 $.missions[0].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s7_ep09_e1 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s7_ep09 $.missions[1].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s7_ep09_e2 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s7_ep09 $.missions[2].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s7_ep09_e3 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "late_diversity_drop",
+      "where": "act2",
+      "source": "plan",
+      "message": "10 kinds of palette puzzle, fewer than act1's 11"
+    },
+    {
+      "level": "WARNING",
+      "code": "en_hard_word",
+      "where": "cases/s7_ep01 $.final.play.transition[2]",
+      "source": "englishHeuristic",
+      "message": "\"picture-writing\" may be hard for ages 8-12: in the glossary, or a simpler word"
+    },
+    {
+      "level": "WARNING",
+      "code": "en_hard_word",
+      "where": "cases/s7_ep02 $.play.objectives[0]",
+      "source": "englishHeuristic",
+      "message": "\"picture-writing\" may be hard for ages 8-12: in the glossary, or a simpler word"
+    },
+    {
+      "level": "WARNING",
+      "code": "en_hard_word",
+      "where": "cases/s7_ep04 $.missions[0].play.transition[0]",
+      "source": "englishHeuristic",
+      "message": "\"picture-writing\" may be hard for ages 8-12: in the glossary, or a simpler word"
+    },
+    {
+      "level": "WARNING",
+      "code": "en_hard_word",
+      "where": "cases/s7_ep07 $.final.play.story[0]",
+      "source": "englishHeuristic",
+      "message": "\"picture-writing\" may be hard for ages 8-12: in the glossary, or a simpler word"
+    },
+    {
+      "level": "WARNING",
+      "code": "en_hard_word",
+      "where": "cases/s7_ep08 $.final.play.story[1]",
+      "source": "englishHeuristic",
+      "message": "\"picture-writing\" may be hard for ages 8-12: in the glossary, or a simpler word"
+    },
+    {
+      "level": "WARNING",
+      "code": "en_hard_word",
+      "where": "cases/s7_ep12 $.final.play.letterIntro",
+      "source": "englishHeuristic",
+      "message": "\"picture-writing\" may be hard for ages 8-12: in the glossary, or a simpler word"
+    },
+    {
+      "level": "INFO",
+      "code": "english_review",
+      "where": "planning/story_bible.json s7_ep01",
+      "source": "claudeReview",
+      "message": "A1 (ages 8-10): Fits."
+    },
+    {
+      "level": "INFO",
+      "code": "english_review",
+      "where": "planning/story_bible.json s7_ep02",
+      "source": "claudeReview",
+      "message": "A1: Fits."
+    },
+    {
+      "level": "INFO",
+      "code": "english_review",
+      "where": "planning/story_bible.json s7_ep03",
+      "source": "claudeReview",
+      "message": "A1-A2: Fits."
+    },
+    {
+      "level": "INFO",
+      "code": "english_review",
+      "where": "planning/story_bible.json s7_ep04",
+      "source": "claudeReview",
+      "message": "A1-A2: Fits."
+    },
+    {
+      "level": "INFO",
+      "code": "english_review",
+      "where": "planning/story_bible.json s7_ep05",
+      "source": "claudeReview",
+      "message": "A2: Fits."
+    },
+    {
+      "level": "INFO",
+      "code": "english_review",
+      "where": "planning/story_bible.json s7_ep06",
+      "source": "claudeReview",
+      "message": "A2: Fits."
+    },
+    {
+      "level": "INFO",
+      "code": "english_review",
+      "where": "planning/story_bible.json s7_ep07",
+      "source": "claudeReview",
+      "message": "A1-A2: Fits."
+    },
+    {
+      "level": "INFO",
+      "code": "english_review",
+      "where": "planning/story_bible.json s7_ep08",
+      "source": "claudeReview",
+      "message": "A2: Fits."
+    },
+    {
+      "level": "INFO",
+      "code": "english_review",
+      "where": "planning/story_bible.json s7_ep09",
+      "source": "claudeReview",
+      "message": "A2: Fits."
+    },
+    {
+      "level": "INFO",
+      "code": "english_review",
+      "where": "planning/story_bible.json s7_ep10",
+      "source": "claudeReview",
+      "message": "A2: Fits."
+    },
+    {
+      "level": "INFO",
+      "code": "english_review",
+      "where": "planning/story_bible.json s7_ep11",
+      "source": "claudeReview",
+      "message": "A2: Fits."
+    },
+    {
+      "level": "INFO",
+      "code": "english_review",
+      "where": "planning/story_bible.json s7_ep12",
+      "source": "claudeReview",
+      "message": "A1-A2: Fits."
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_size_unusual",
+      "where": "assets.manifest.json $.assets[84].width",
+      "source": "assets",
+      "message": "1536x1024, object is made at 1024x1024"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_size_unusual",
+      "where": "assets.manifest.json $.assets[85].width",
+      "source": "assets",
+      "message": "1536x1024, object is made at 1024x1024"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s7_cairo.asset.ev_sail_bag_cat",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s7_cairo.asset.ev_filming_log",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s7_cairo.asset.ev_picture_writing_card",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s7_cairo.asset.ev_nour_reading",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s7_cairo.asset.ev_word_hat",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s7_cairo.asset.ev_lotus_shop_sign",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s7_cairo.asset.ev_farid_price_card",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s7_cairo.asset.ev_scarab_balance",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s7_cairo.asset.ev_curse_note_two",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s7_cairo.asset.ev_dawn_hat_glasses",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s7_cairo.asset.ev_cat_note_red_dot",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s7_cairo.asset.ev_fresh_paint_trick",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s7_cairo.asset.ev_rex_photo_farid",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s7_cairo.asset.ev_evening_train",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s7_cairo.asset.ev_show_poster",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s7_cairo.asset.ev_monday_clock",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s7_cairo.asset.ev_delivery_note",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s7_cairo.asset.ev_play_front_chair",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s7_cairo.asset.ev_wristband_sleeve",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s7_cairo.asset.ev_farid_cleared",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s7_cairo.asset.ev_cat_note_last",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s7_cairo.asset.ev_salma_signature",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s7_cairo.asset.ev_salma_sketchbook",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s7_cairo.asset.ev_salma_drawing_man",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s7_cairo.asset.ev_felucca_night_wrist",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s7_cairo.asset.ev_brave_cat",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s7_cairo.asset.ev_arrivals_board",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s7_cairo.asset.ev_porter_trolley",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s7_cairo.asset.ev_arrival_1_30",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s7_cairo.asset.ev_rex_script",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s7_cairo.asset.ev_night_film",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s7_cairo.asset.ev_fake_find_plan",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s7_cairo.asset.ev_backstage_trail",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s7_cairo.asset.ev_second_stone_box",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s7_cairo.asset.ev_rex_confession",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s7_cairo.asset.ev_prop_list",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s7_cairo.asset.ev_scarab_on_scale",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s7_cairo.asset.ev_moving_treasure_card",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s7_cairo.asset.ev_truth_three_pieces",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "INFO",
+      "code": "generator_ok",
+      "where": "generate_season",
+      "source": "generator",
+      "message": "28 files made in memory (nothing written)"
+    }
+  ]
+}

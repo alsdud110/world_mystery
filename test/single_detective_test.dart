@@ -452,9 +452,14 @@ void main() {
         expect(pubspec, isNot(contains(dep)), reason: dep);
       }
       // The one way out: a season's picture pack, fetched over HTTPS from its
-      // bucket (season_pack_downloads/storage, 2026-11-06). Nothing else talks
-      // to a network or touches files outside it.
-      const packFiles = {'lib/core/assets/season_pack_downloads.dart', 'lib/core/assets/season_pack_storage.dart'};
+      // bucket (season_pack_downloads/storage, 2026-11-06), and the update
+      // popup's app_version.json from that same bucket (app_update, 6c732c5).
+      // Nothing else talks to a network or touches files outside it.
+      const packFiles = {
+        'lib/core/assets/season_pack_downloads.dart',
+        'lib/core/assets/season_pack_storage.dart',
+        'lib/core/utils/app_update.dart',
+      };
       for (final f in Directory('lib').listSync(recursive: true).whereType<File>().where((f) => f.path.endsWith('.dart'))) {
         final src = f.readAsStringSync();
         // The same path on every system (Windows lists lib\core\…).
@@ -471,6 +476,7 @@ void main() {
       final downloads = File('lib/core/assets/season_pack_downloads.dart').readAsStringSync();
       expect(downloads, contains("base.scheme != 'https'"), reason: 'packs come over HTTPS only');
       expect(downloads, isNot(contains('http://')));
+      expect(File('lib/main.dart').readAsStringSync(), contains("bucket.scheme != 'https'"), reason: 'the update check over HTTPS only');
       expect(File('android/app/build.gradle.kts').readAsStringSync(), isNot(contains('google-services')));
       expect(File('android/settings.gradle.kts').readAsStringSync(), isNot(contains('google-services')));
       expect(File('ios/Runner.xcodeproj/project.pbxproj').readAsStringSync(), isNot(contains('GoogleService')));

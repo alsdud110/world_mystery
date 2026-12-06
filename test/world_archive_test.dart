@@ -160,8 +160,8 @@ void main() {
     });
 
     testWidgets('three seasons or more: the archives scroll to every file', (t) async {
-      // After New York (Season 6; Tokyo plays fourth since 2026-11-28): a seventh.
-      const third = Season(id: 's7_test', number: 7, title: 'A Seventh City', tagline: 'ONE MORE', prologue: SeasonPrologue(), outro: [], figures: []);
+      // After Cairo (Season 7; Tokyo plays fourth since 2026-11-28): an eighth.
+      const third = Season(id: 's8_test', number: 8, title: 'An Eighth City', tagline: 'ONE MORE', prologue: SeasonPrologue(), outro: [], figures: []);
       await pumpApp(t, seasonSaves(0), extra: [
         seasonsProvider.overrideWithValue([
           for (final s in SeasonCatalog.all) s.season,
@@ -169,7 +169,7 @@ void main() {
         ]),
       ]);
       await openArchive(t);
-      expect(file('s7_test').hitTestable(), findsNothing, reason: 'below the fold');
+      expect(file('s8_test').hitTestable(), findsNothing, reason: 'below the fold');
       await reveal(t, file(SeasonIds.seoul));
       expect(find.text('SEASON THREE'), findsOneWidget);
       expect(find.text("THE KING'S LETTERS OF SEOUL"), findsNothing, reason: 'sealed: Paris is not solved');
@@ -179,9 +179,11 @@ void main() {
       expect(find.text('SEASON FIVE'), findsOneWidget);
       await reveal(t, file(SeasonIds.newyork));
       expect(find.text('SEASON SIX'), findsOneWidget);
-      await reveal(t, file('s7_test'));
+      await reveal(t, file(SeasonIds.cairo));
+      expect(find.text('SEASON SEVEN'), findsOneWidget);
+      await reveal(t, file('s8_test'));
       expect(findText(third.label), findsOneWidget);
-      expect(find.text('A SEVENTH CITY'), findsNothing, reason: 'sealed: its season before is not solved');
+      expect(find.text('AN EIGHTH CITY'), findsNothing, reason: 'sealed: its season before is not solved');
       expect(t.takeException(), isNull);
       await wait(t, const Duration(seconds: 3));
     });
@@ -430,9 +432,9 @@ void main() {
     final c = ProviderContainer(overrides: await testOverridesFor(await SharedPreferences.getInstance()));
     addTearDown(c.dispose);
     final files = c.read(seasonFilesProvider);
-    expect([for (final f in files) f.season.id], [SeasonIds.london, SeasonIds.paris, SeasonIds.seoul, SeasonIds.tokyo, SeasonIds.rome, SeasonIds.newyork]);
+    expect([for (final f in files) f.season.id], [SeasonIds.london, SeasonIds.paris, SeasonIds.seoul, SeasonIds.tokyo, SeasonIds.rome, SeasonIds.newyork, SeasonIds.cairo]);
     // Seoul, two files on, never names Paris while London is under way;
-    // Tokyo, three on, never names Seoul; Rome and New York neither.
+    // Tokyo, three on, never names Seoul; Rome, New York and Cairo neither.
     expect(files[2].unsealNote, 'Solve the season before it to unseal this file.');
     expect(files[3].unsealNote, 'Solve the season before it to unseal this file.');
     expect(files.last.unsealNote, 'Solve the season before it to unseal this file.');
@@ -446,7 +448,7 @@ void main() {
     expect(files[1].before!.id, SeasonIds.london);
     expect(files[2].before!.id, SeasonIds.paris);
     expect(files[3].before!.id, SeasonIds.seoul);
-    expect(files.last.before!.id, SeasonIds.rome);
+    expect(files.last.before!.id, SeasonIds.newyork);
   });
 }
 

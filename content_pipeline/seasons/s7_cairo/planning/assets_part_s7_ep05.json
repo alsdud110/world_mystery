@@ -1,0 +1,166 @@
+[
+  {
+    "assetId": "s7_cairo.asset.c05_deck_explore",
+    "type": "scene",
+    "use": "puzzle",
+    "subject": "s7_cairo.c05_deck_explore",
+    "caseIds": [
+      "s7_ep05"
+    ],
+    "description": "M1's look round: the deck of Cairo Tower at 11 AM on Wednesday, a TV crew's things set up: a folding chair with a folder, a camera on a tripod, a big film light with its plug on the floor, the railing and the city, and a small round table with three photos.",
+    "prompt": "The round open viewing deck at the top of Cairo Tower in bright late-morning light, seen from inside the deck towards the railing. The top fifth of the picture is open blue sky with one small hawk. On the left (16 to 34 percent of the width, 55 to 88 percent of the height), a canvas folding chair with a thick closed brown photo folder lying on its seat. Left of centre (39 to 52 percent of the width, 32 to 78 percent of the height), a big film camera on a tall black tripod, pointing out at the city. In the middle right (59 to 74 percent of the width, 24 to 80 percent of the height), a big square soft-box film light on a stand, its long black cable running down to a plug lying loose on the floor below it. On the right (77 to 98 percent of the width, 24 to 62 percent of the height), the metal railing with the whole of Cairo far below, the Nile and its bridges, the pyramids faint on the horizon. Lower right (77 to 95 percent of the width, 66 to 92 percent of the height), a small round metal café table with three photographs lying face down on it, side by side. The floor along the bottom is plain grey tiles. No people, no text, letters or numbers anywhere.",
+    "stylePreset": "cairo_scene",
+    "width": 1536,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_07_cairo/cases/case_05/deck_explore.webp",
+    "references": [
+      "s7_cairo.asset.tower_deck"
+    ],
+    "status": "planned",
+    "notes": [
+      "Drawn for M1's look round; the deck's look from the place picture tower_deck.webp (referenced).",
+      "UNMEASURED: the spot areas and guideAt in s7_ep05_m1's play.explore are where this prompt puts things; measure them on the made picture."
+    ]
+  },
+  {
+    "assetId": "s7_cairo.asset.c05_photo_farid",
+    "type": "scene",
+    "use": "puzzle",
+    "subject": "s7_cairo.c05_photo_farid",
+    "caseIds": [
+      "s7_ep05"
+    ],
+    "description": "M1's right choice: Rex's photo of Farid at the museum gift shop's glass door on Monday, a box in his arms.",
+    "prompt": "A slightly blurry snapshot photo, seen from a little way off: a round, cheerful Egyptian man of about sixty with a grey beard, a soft round red KNIT CAP and a long STRIPED robe (galabeya) with paint spots, carrying a cardboard box in both arms, walking out of a glass door of a pink-red stone museum building in afternoon light. Through the glass door, shelves of small gold scarab copies and a rack of colourful cards. Clear view of his head and robe. No text, letters or numbers anywhere.",
+    "stylePreset": "cairo_scene",
+    "width": 1536,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_07_cairo/cases/case_05/photo_farid.webp",
+    "references": [
+      "s7_cairo.asset.char_farid_base",
+      "s7_cairo.asset.museum_gift_shop"
+    ],
+    "status": "planned",
+    "notes": [
+      "Drawn first; the two wrong photos are drawn from it. Farid from his portrait, the door is the gift shop's (both referenced)."
+    ]
+  },
+  {
+    "assetId": "s7_cairo.asset.c05_photo_turban",
+    "type": "scene",
+    "use": "puzzle",
+    "subject": "s7_cairo.c05_photo_turban",
+    "caseIds": [
+      "s7_ep05"
+    ],
+    "description": "M1's wrong choice: the same photo, the man in a white turban and a plain robe.",
+    "prompt": "The same picture exactly (the same glass door, museum wall, box, light, pose and blur), with only one change: the man is a thin Egyptian man with a black moustache, wearing a tall white TURBAN wound round his head and a long PLAIN robe with no stripes. Nothing else differs. No text, letters or numbers anywhere.",
+    "stylePreset": "cairo_scene",
+    "width": 1536,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_07_cairo/cases/case_05/photo_turban.webp",
+    "references": [
+      "s7_cairo.asset.c05_photo_farid"
+    ],
+    "status": "planned",
+    "notes": [
+      "Differs from photo_farid.webp only by the man (a turban, a plain robe)."
+    ]
+  },
+  {
+    "assetId": "s7_cairo.asset.c05_photo_flat_cap",
+    "type": "scene",
+    "use": "puzzle",
+    "subject": "s7_cairo.c05_photo_flat_cap",
+    "caseIds": [
+      "s7_ep05"
+    ],
+    "description": "M1's wrong choice: the same photo, the man in a flat cap with a short brim and a striped robe.",
+    "prompt": "The same picture exactly (the same glass door, museum wall, box, light, pose and blur), with only one change: the man is a grey-haired Egyptian man with no beard, wearing a FLAT cloth cap with a short stiff brim at the front and the same long STRIPED robe. Nothing else differs. No text, letters or numbers anywhere.",
+    "stylePreset": "cairo_scene",
+    "width": 1536,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_07_cairo/cases/case_05/photo_flat_cap.webp",
+    "references": [
+      "s7_cairo.asset.c05_photo_farid"
+    ],
+    "status": "planned",
+    "notes": [
+      "Differs from photo_farid.webp only by the man (a flat cap with a brim, no beard)."
+    ]
+  },
+  {
+    "assetId": "s7_cairo.asset.c05_poster_scarab",
+    "type": "object",
+    "use": "puzzle",
+    "subject": "s7_cairo.c05_poster_scarab",
+    "caseIds": [
+      "s7_ep05"
+    ],
+    "description": "M3's right choice: the poster of Rex's live show: the Sphinx at night under a moon and a big gold scarab, Rex with a torch.",
+    "prompt": "A film poster without any words, flat on a plain dark background: at night, the great Sphinx of Giza in the lower half, a round full moon and stars above; high in the night sky, a big glowing gold scarab beetle with a deep blue back; beside the Sphinx's paws, a small tall man in a khaki explorer shirt holding up a burning torch. A blank empty band at the top and bottom where a title would go. No text, letters or numbers.",
+    "stylePreset": "object",
+    "width": 1024,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_07_cairo/cases/case_05/poster_scarab.webp",
+    "references": [
+      "s7_cairo.asset.char_rex_base",
+      "s7_cairo.asset.sun_queen_scarab"
+    ],
+    "status": "planned",
+    "notes": [
+      "Drawn first; the two wrong posters are drawn from it. Rex's shirt from his portrait, the scarab from the Sun Queen's Scarab (referenced)."
+    ]
+  },
+  {
+    "assetId": "s7_cairo.asset.c05_poster_mask",
+    "type": "object",
+    "use": "puzzle",
+    "subject": "s7_cairo.c05_poster_mask",
+    "caseIds": [
+      "s7_ep05"
+    ],
+    "description": "M3's wrong choice: the same poster with a gold mask in the sky instead of the scarab.",
+    "prompt": "The same picture exactly (the same Sphinx at night, moon, stars, man with a torch, blank bands, layout and light), with only one change: the big gold scarab in the sky is replaced by a big glowing gold ancient Egyptian face MASK with a striped headdress, the same size and place. Nothing else differs. No text, letters or numbers.",
+    "stylePreset": "object",
+    "width": 1024,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_07_cairo/cases/case_05/poster_mask.webp",
+    "references": [
+      "s7_cairo.asset.c05_poster_scarab"
+    ],
+    "status": "planned",
+    "notes": [
+      "Differs from poster_scarab.webp only by the thing in the sky (a mask)."
+    ]
+  },
+  {
+    "assetId": "s7_cairo.asset.c05_poster_day",
+    "type": "object",
+    "use": "puzzle",
+    "subject": "s7_cairo.c05_poster_day",
+    "caseIds": [
+      "s7_ep05"
+    ],
+    "description": "M3's wrong choice: a poster of the three pyramids in daylight under a sun and the gold scarab, no man.",
+    "prompt": "The same poster layout exactly (the same blank bands, the same big glowing gold scarab beetle with a deep blue back high in the sky), with these changes only: it is bright DAYTIME with a round blazing SUN instead of the moon and stars, the Sphinx is replaced by the THREE great pyramids of Giza standing in golden sand, and there is NO man and no torch. No text, letters or numbers.",
+    "stylePreset": "object",
+    "width": 1024,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_07_cairo/cases/case_05/poster_day.webp",
+    "references": [
+      "s7_cairo.asset.c05_poster_scarab"
+    ],
+    "status": "planned",
+    "notes": [
+      "Differs from poster_scarab.webp by place and time (three pyramids, a sun, no man); the scarab stays the same."
+    ]
+  }
+]

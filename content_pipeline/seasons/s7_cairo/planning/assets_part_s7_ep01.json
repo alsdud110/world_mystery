@@ -1,0 +1,74 @@
+[
+  {
+    "assetId": "s7_cairo.asset.c01_tray_monday",
+    "type": "scene",
+    "use": "puzzle",
+    "subject": "s7_cairo.c01_tray_monday",
+    "caseIds": [
+      "s7_ep01"
+    ],
+    "description": "M1's 'before': Dr. Layla's photo of the scarab tray on Monday at 9 AM (the real scarab).",
+    "prompt": "A close, straight-down view into an open low glass display case in a museum, like a careful photo: a flat tray covered in dark blue velvet fills most of the picture (from 18 to 82 percent of the width, 12 to 90 percent of the height). Lying on it, large in the middle with its head towards the top, one ancient Egyptian scarab beetle carving in warm, slightly dark old gold with a deep blue stone back, drawn big (37 to 64 percent of the width, 22 to 75 percent of the height). Its head (45 to 55 percent of the width, 23 to 36 percent of the height) is warm, dark old gold. Its round wing-back (40 to 60 percent of the width, 42 to 72 percent of the height) is deep blue stone with fine gold lines. Its six legs are spread, three on each side. The chip is on the UPPER-LEFT leg only: the front leg on the viewer's left, the one closest to the head (29 to 38 percent of the width, 31 to 43 percent of the height); the tip of that one leg is clearly broken off. The middle and back legs on both sides are whole, and both front legs reach up towards the head. The front RIGHT leg (on the viewer's right, near the head) is perfectly whole, with a smooth rounded tip like the other four whole legs: only ONE leg in the whole picture is broken. The velvet below the scarab's tail (44 to 59 percent of the width, 75 to 88 percent of the height) is plain and empty. Thin glass edges of the case along the borders, soft museum light. No people, no text, letters or numbers anywhere.",
+    "stylePreset": "cairo_scene",
+    "width": 1536,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_07_cairo/cases/case_01/tray_monday.webp",
+    "references": [
+      "s7_cairo.asset.sun_queen_scarab"
+    ],
+    "status": "planned",
+    "notes": [
+      "Drawn first; tray_tuesday.webp is drawn from it. The scarab must look like objects/sun_queen_scarab.webp (referenced).",
+      "UNMEASURED: the four change areas in s7_ep01_m1's play.compare are where this prompt puts things; measure them on the made pictures."
+    ]
+  },
+  {
+    "assetId": "s7_cairo.asset.c01_tray_tuesday",
+    "type": "scene",
+    "use": "puzzle",
+    "subject": "s7_cairo.c01_tray_tuesday",
+    "caseIds": [
+      "s7_ep01"
+    ],
+    "description": "M1's 'after': the same tray on Tuesday at 8 AM, with the copy and the folded note.",
+    "prompt": "The same picture exactly, the same view, size, light, colours, velvet and positions, with only these four changes and nothing else different: (1) the whole scarab is now a shiny bright yellow gold like new paint, its head clearly brighter and more yellow; (2) its round back is now a pale sky-blue paint instead of deep blue stone; (3) the front left leg on the viewer's left is whole, with no chip; (4) the corner of a small folded sheet of new light papyrus sticks out from under the scarab's tail onto the velvet, a few gold marks just showing on it. No people, no text, letters or numbers anywhere.",
+    "stylePreset": "cairo_scene",
+    "width": 1536,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_07_cairo/cases/case_01/tray_tuesday.webp",
+    "references": [
+      "s7_cairo.asset.c01_tray_monday",
+      "s7_cairo.asset.copy_scarab"
+    ],
+    "status": "planned",
+    "notes": [
+      "An edit of tray_monday.webp: only the four changes, each at least 130 px wide on 1536 and apart. The scarab must look like objects/copy_scarab.webp (left view). Check the two pictures line up before measuring."
+    ]
+  },
+  {
+    "assetId": "s7_cairo.asset.c01_worktable_lens",
+    "type": "scene",
+    "use": "puzzle",
+    "subject": "s7_cairo.c01_worktable_lens",
+    "caseIds": [
+      "s7_ep01"
+    ],
+    "description": "M2's lens: Dr. Layla's work table with the scale, Monday's photo, gloves, the copy turned over and a magnifier showing the lotus mark.",
+    "prompt": "A wooden work table in a quiet museum restoration room in Cairo, seen from the front and a little above, so the table top fills the lower two-thirds. On the left (10 to 29 percent of the width, 41 to 70 percent of the height), a small brass and white weighing scale with a blank round display. Left of centre (34 to 49 percent of the width, 29 to 55 percent of the height), a printed photo lying flat, showing a gold scarab with a deep blue back. Below it (34 to 51 percent of the width, 63 to 82 percent of the height), a pair of white cotton gloves. Right of centre (57 to 72 percent of the width, 44 to 66 percent of the height), a small square of dark blue velvet with a shiny yellow-gold scarab beetle copy lying upside down on it, its flat underside up. On the right (74 to 90 percent of the width, 37 to 63 percent of the height), a round magnifying glass on a small stand, its lens showing big and clear a tiny blue lotus flower with round petals painted on gold. The upper part of the picture is the room's soft back wall with shelves of old stone pieces, out of focus. Every one of these five things is clearly apart from the others. No people, no text, letters or numbers anywhere.",
+    "stylePreset": "cairo_scene",
+    "width": 1536,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_07_cairo/cases/case_01/worktable_lens.webp",
+    "references": [
+      "s7_cairo.asset.restoration_room",
+      "s7_cairo.asset.copy_scarab"
+    ],
+    "status": "planned",
+    "notes": [
+      "UNMEASURED: the spot areas and lensAt in s7_ep01_m2's play.inspect are where this prompt puts things; measure them on the made picture. lensAt [760,170] must stay on the plain back wall."
+    ]
+  }
+]

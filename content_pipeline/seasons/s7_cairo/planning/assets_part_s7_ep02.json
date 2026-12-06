@@ -1,0 +1,173 @@
+[
+  {
+    "assetId": "s7_cairo.asset.c02_shop_search",
+    "type": "scene",
+    "use": "puzzle",
+    "subject": "s7_cairo.c02_shop_search",
+    "caseIds": [
+      "s7_ep02"
+    ],
+    "description": "M1's search: the museum gift shop before opening (the finds are cut-outs laid by the app).",
+    "prompt": "A small bright museum gift shop in Cairo before opening, nobody inside, seen from the front. Along the top left and middle (5 to 65 percent of the width, 12 to 41 percent of the height), long wooden shelves of little copies of old Egyptian statues and gold scarabs. In the middle (34 to 62 percent of the width, 51 to 86 percent of the height), a glass counter with a wooden base; the open shelf under the counter (39 to 56 percent of the width, 75 to 86 percent of the height) is plain and empty. On the right (80 to 98 percent of the width, 15 to 88 percent of the height), a tall glass door to a sunny garden. Right next to the door (68 to 79 percent of the width, 29 to 78 percent of the height), a tall wire card rack with colourful children's cards showing little picture signs, one slot at about 70 to 77 percent of the width, 37 to 55 percent of the height, left plain. On the lower left (6 to 27 percent of the width, 60 to 77 percent of the height), a low children's table with a plain empty top, and two small chairs in front of it (6 to 27 percent of the width, 77 to 94 percent of the height). Leave the table top, the shelf under the counter and that rack slot plain (the game lays things there). Warm morning light. No people, no text, letters or numbers anywhere.",
+    "stylePreset": "cairo_scene",
+    "width": 1536,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_07_cairo/cases/case_02/shop_search.webp",
+    "references": [
+      "s7_cairo.asset.museum_gift_shop"
+    ],
+    "status": "planned",
+    "notes": [
+      "Drawn for M2's search; the same shop as the place picture museum_gift_shop.webp (referenced for its look), with this layout.",
+      "UNMEASURED: the find areas and empty spots in s7_ep02_m1's play.search are where this prompt puts things; measure them on the made picture."
+    ]
+  },
+  {
+    "assetId": "s7_cairo.asset.c02_find_alphabet_card",
+    "type": "object",
+    "use": "puzzle",
+    "subject": "s7_cairo.c02_find_alphabet_card",
+    "caseIds": [
+      "s7_ep02"
+    ],
+    "description": "M1's find: the gift shop's picture-writing card for children (no letters drawn; the game writes them).",
+    "prompt": "A small stiff children's card, upright like a postcard, cream with a thin blue border, covered in a neat grid of twenty-six tiny ancient Egyptian picture signs drawn in black and gold (a vulture, a foot, a basket, a hand, a reed, a snake, a rope, a lion, an owl, water lines, a mouth, a loaf, a quail chick and others), no letters beside them. Alone on a plain flat pure white background with nothing else in the picture, the whole thing inside the frame with a clear white margin all round. No letters or numbers.",
+    "stylePreset": "object",
+    "width": 1024,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_07_cairo/cases/case_02/find_alphabet_card.webp",
+    "references": [],
+    "status": "planned",
+    "notes": [
+      "Trim to the object after making; the plan's pixels follow the trimmed file.",
+      "Made on a plain white background (gpt-image-2 makes no transparency); the background is cut away after making, before the search is measured: the game lays it on the scene as a cut-out."
+    ]
+  },
+  {
+    "assetId": "s7_cairo.asset.c02_find_papyrus",
+    "type": "object",
+    "use": "puzzle",
+    "subject": "s7_cairo.c02_find_papyrus",
+    "caseIds": [
+      "s7_ep02"
+    ],
+    "description": "M1's find: a small stack of new, blank papyrus sheets.",
+    "prompt": "A small neat stack of new, blank, light-coloured papyrus sheets, their criss-cross plant fibres clearly seen, one sheet a little rolled at the edge, seen from the front at a low angle. Alone on a plain flat pure white background with nothing else in the picture, the whole thing inside the frame with a clear white margin all round. No letters or numbers.",
+    "stylePreset": "object",
+    "width": 1024,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_07_cairo/cases/case_02/find_papyrus.webp",
+    "references": [],
+    "status": "planned",
+    "notes": [
+      "Trim to the object after making; the plan's pixels follow the trimmed file.",
+      "Made on a plain white background (gpt-image-2 makes no transparency); the background is cut away after making, before the search is measured: the game lays it on the scene as a cut-out."
+    ]
+  },
+  {
+    "assetId": "s7_cairo.asset.c02_find_crayons",
+    "type": "object",
+    "use": "puzzle",
+    "subject": "s7_cairo.c02_find_crayons",
+    "caseIds": [
+      "s7_ep02"
+    ],
+    "description": "M1's find: an open box of orange crayons on a child's table.",
+    "prompt": "A small open cardboard box of wax crayons, all of them orange, a few lying beside it, one worn short, seen from above at a low angle. Alone on a plain flat pure white background with nothing else in the picture, the whole thing inside the frame with a clear white margin all round. No letters or numbers.",
+    "stylePreset": "object",
+    "width": 1024,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_07_cairo/cases/case_02/find_crayons.webp",
+    "references": [],
+    "status": "planned",
+    "notes": [
+      "Trim to the object after making; the plan's pixels follow the trimmed file.",
+      "Made on a plain white background (gpt-image-2 makes no transparency); the background is cut away after making, before the search is measured: the game lays it on the scene as a cut-out."
+    ]
+  },
+  {
+    "assetId": "s7_cairo.asset.c02_word_hat",
+    "type": "object",
+    "use": "puzzle",
+    "subject": "s7_cairo.c02_word_hat",
+    "caseIds": [
+      "s7_ep02"
+    ],
+    "description": "Final's right choice: a wide safari hat (the word HAT).",
+    "prompt": "One wide-brimmed khaki safari hat with a dark band, alone in the middle, seen a little from above. Plain light background. No letters or numbers.",
+    "stylePreset": "object",
+    "width": 1024,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_07_cairo/cases/case_02/word_hat.webp",
+    "references": [],
+    "status": "planned",
+    "notes": [
+      "The four final pictures share one style and framing: one thing alone in the middle on a plain light background. Draw hat first; the others reference it for style only."
+    ]
+  },
+  {
+    "assetId": "s7_cairo.asset.c02_word_cat",
+    "type": "object",
+    "use": "puzzle",
+    "subject": "s7_cairo.c02_word_cat",
+    "caseIds": [
+      "s7_ep02"
+    ],
+    "description": "Final's wrong choice: a small sitting cat (CAT).",
+    "prompt": "One small sandy-coloured cat sitting upright, alone in the middle, seen from the front. Plain light background, the same style and framing as the reference. No letters or numbers.",
+    "stylePreset": "object",
+    "width": 1024,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_07_cairo/cases/case_02/word_cat.webp",
+    "references": [
+      "s7_cairo.asset.c02_word_hat"
+    ],
+    "status": "planned"
+  },
+  {
+    "assetId": "s7_cairo.asset.c02_word_mat",
+    "type": "object",
+    "use": "puzzle",
+    "subject": "s7_cairo.c02_word_mat",
+    "caseIds": [
+      "s7_ep02"
+    ],
+    "description": "Final's wrong choice: a small woven mat (MAT).",
+    "prompt": "One small flat woven reed floor mat with a simple striped pattern, lying alone in the middle, seen a little from above. Plain light background, the same style and framing as the reference. No letters or numbers.",
+    "stylePreset": "object",
+    "width": 1024,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_07_cairo/cases/case_02/word_mat.webp",
+    "references": [
+      "s7_cairo.asset.c02_word_hat"
+    ],
+    "status": "planned"
+  },
+  {
+    "assetId": "s7_cairo.asset.c02_word_bat",
+    "type": "object",
+    "use": "puzzle",
+    "subject": "s7_cairo.c02_word_bat",
+    "caseIds": [
+      "s7_ep02"
+    ],
+    "description": "Final's wrong choice: a small bat hanging from a branch (BAT).",
+    "prompt": "One small friendly brown fruit bat hanging upside down from a short branch, wings folded, alone in the middle. Plain light background, the same style and framing as the reference. No letters or numbers.",
+    "stylePreset": "object",
+    "width": 1024,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_07_cairo/cases/case_02/word_bat.webp",
+    "references": [
+      "s7_cairo.asset.c02_word_hat"
+    ],
+    "status": "planned"
+  }
+]

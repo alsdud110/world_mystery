@@ -1,0 +1,115 @@
+[
+  {
+    "assetId": "s7_cairo.asset.c09_station_boards",
+    "type": "scene",
+    "use": "puzzle",
+    "subject": "s7_cairo.c09_station_boards",
+    "caseIds": [
+      "s7_ep09"
+    ],
+    "description": "Case 09 M1 lens: the great hall of Ramses Station, an old train at the platform, two blank timetable boards and a dusty blank name plate under the right board.",
+    "prompt": "The great old hall of Ramses Station in Cairo in the morning, tall arched windows letting in dusty golden light, seen from the hall floor. On the left (2 to 30 percent of the width, 45 to 85 percent of the height), the front of an old green and cream passenger train at a platform. In the middle, two tall timetable boards hanging side by side, both completely blank dark boards with empty rows, no writing: the left board (34 to 52 percent of the width, 15 to 55 percent of the height) and the right board (58 to 76 percent of the width, 15 to 55 percent of the height). Under the right board, fixed to the wall, a small brass name plate covered in grey dust, blank (60 to 74 percent of the width, 58 to 66 percent of the height); nothing under the left board. A big round station clock with plain hands and no numbers high on the far right (82 to 96 percent of the width, 8 to 30 percent of the height). Open stone hall floor along the bottom with a few travellers' suitcases far off. No people close up. Nothing written anywhere: no letters or numbers.",
+    "stylePreset": "cairo_scene",
+    "width": 1536,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_07_cairo/cases/case_09/station_boards.webp",
+    "references": [
+      "s7_cairo.asset.ramses_hall"
+    ],
+    "status": "planned",
+    "notes": [
+      "The lens spots of s7_ep09 M1 follow this prompt; they are to be measured on the made picture before anything is generated.",
+      "The game writes the boards' trains and the plate's words over the blank boards."
+    ]
+  },
+  {
+    "assetId": "s7_cairo.asset.c09_adel_clerk",
+    "type": "character",
+    "use": "puzzle",
+    "subject": "s7_cairo.adel",
+    "pose": "base",
+    "caseIds": [
+      "s7_ep09"
+    ],
+    "description": "Mr. Adel, the gate clerk at Ramses Station (made up): Case 09 M2 witness.",
+    "prompt": "Mr. Adel, a neat, careful Egyptian man of about sixty who checks tickets at the platform gate of a big old railway station, short grey hair, a trimmed grey moustache, a dark blue railway jacket with brass buttons and a peaked railway cap, a ticket punch in one hand, a patient half smile. Plain soft background.",
+    "stylePreset": "character",
+    "width": 1024,
+    "height": 1536,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_07_cairo/characters/adel_clerk.webp",
+    "references": [],
+    "status": "planned",
+    "notes": [
+      "Not a season character: a witness of Case 09 M2's talk.",
+      "A person of one case: type character, subject s7_cairo.<name>, drawn in the character style."
+    ]
+  },
+  {
+    "assetId": "s7_cairo.asset.c09_hamdi_porter",
+    "type": "character",
+    "use": "puzzle",
+    "subject": "s7_cairo.hamdi",
+    "pose": "base",
+    "caseIds": [
+      "s7_ep09"
+    ],
+    "description": "Hamdi, a porter at Ramses Station (made up): Case 09 M2 witness.",
+    "prompt": "Hamdi, a strong, cheerful young Egyptian porter of about twenty-five at a big old railway station, short black hair, a wide grin, a faded red porter's vest over a white shirt with rolled sleeves, leaning on the handle of a metal luggage trolley. Plain soft background.",
+    "stylePreset": "character",
+    "width": 1024,
+    "height": 1536,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_07_cairo/characters/hamdi_porter.webp",
+    "references": [],
+    "status": "planned",
+    "notes": [
+      "Not a season character: a witness of Case 09 M2's talk.",
+      "A person of one case: type character, subject s7_cairo.<name>, drawn in the character style. No writing on the trolley (the signature is in the evidence's words)."
+    ]
+  },
+  {
+    "assetId": "s7_cairo.asset.c09_nour_note",
+    "type": "document",
+    "use": "puzzle",
+    "subject": "s7_cairo.c09_nour_note",
+    "caseIds": [
+      "s7_ep09"
+    ],
+    "description": "Case 09 M3 record: Nour's notebook page, blank (the game writes Rex's words on it).",
+    "prompt": "A single cream sketchbook-notebook page with faint ruled lines lying flat on a wooden station bench, seen from straight above in soft morning light: the page is completely blank, no writing, no letters, no numbers; it fills the middle of the picture from about 31% to 69% of the width and from 11% to 90% of the height, its four edges fully visible and straight. A small paint brush lies on the bench near the bottom left corner, outside the page. Nothing else on the page.",
+    "stylePreset": "object",
+    "width": 1536,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_07_cairo/cases/case_09/nour_note.webp",
+    "references": [],
+    "status": "planned",
+    "notes": [
+      "Measure the page's four corners, crop and layout on the made picture and correct s7_ep09 M3 play.records.first before anything is generated."
+    ]
+  },
+  {
+    "assetId": "s7_cairo.asset.c09_rex_ticket",
+    "type": "document",
+    "use": "puzzle",
+    "subject": "s7_ep09_e3",
+    "caseIds": [
+      "s7_ep09"
+    ],
+    "description": "Case 09 M3 record and e3: the train ticket Rex dropped at the gate, blank (the game writes it).",
+    "prompt": "A single plain pale yellow card train ticket, a wide rectangle about five to three in shape, with one small round punched hole near its right edge and no pattern, picture or decoration at all, lying flat on a plain wooden desk, seen from straight above in soft morning light: the ticket is completely blank, no letters, no numbers, no leaves, no border pattern; it fills the middle of the picture from about 21% to 79% of the width and from 24% to 76% of the height, its four edges fully visible and straight. Nothing lies on the ticket. The brass corner of a ticket punch at the bottom right edge of the picture, outside the ticket. Nothing written anywhere.",
+    "stylePreset": "object",
+    "width": 1536,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_07_cairo/cases/case_09/rex_ticket.webp",
+    "references": [],
+    "status": "planned",
+    "notes": [
+      "Measure the ticket's four corners, crop and layout on the made picture and correct s7_ep09 M3 play.records.second before anything is generated.",
+      "The same ticket is Rex's ticket shown again in Case 11 (s7_ep09_c3 → s7_ep11_final) if that case wants its picture."
+    ]
+  }
+]

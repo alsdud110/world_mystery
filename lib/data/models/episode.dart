@@ -78,11 +78,50 @@ class Episode {
   static final _nonWord = RegExp(r"[^a-z']");
   static final _endingS = RegExp(r"'?s$");
 
-  /// Looks up [word] ignoring case and surrounding punctuation; a plural or
-  /// possessive falls back to the glossary's base word (vowels, thief's).
+  // Irregular past forms whose spelling means nothing else (not rose, lay,
+  // left, saw, felt, lit: each is also a word of its own).
+  static const _irregular = {
+    'bought': 'buy', 'brought': 'bring', 'caught': 'catch', 'taught': 'teach', 'thought': 'think', 'sought': 'seek',
+    'told': 'tell', 'sold': 'sell', 'meant': 'mean', 'kept': 'keep', 'slept': 'sleep', 'swept': 'sweep', 'crept': 'creep', 'wept': 'weep',
+    'took': 'take', 'taken': 'take', 'shook': 'shake', 'hid': 'hide', 'hidden': 'hide', 'seen': 'see', 'heard': 'hear',
+    'wrote': 'write', 'written': 'write', 'drew': 'draw', 'drawn': 'draw', 'broke': 'break', 'broken': 'break',
+    'stole': 'steal', 'stolen': 'steal', 'spoke': 'speak', 'spoken': 'speak', 'chose': 'choose', 'chosen': 'choose',
+    'froze': 'freeze', 'frozen': 'freeze', 'tore': 'tear', 'torn': 'tear', 'wore': 'wear', 'worn': 'wear',
+    'threw': 'throw', 'thrown': 'throw', 'grew': 'grow', 'grown': 'grow', 'flew': 'fly', 'flown': 'fly', 'blew': 'blow', 'blown': 'blow',
+    'fled': 'flee', 'knelt': 'kneel', 'hung': 'hang', 'stuck': 'stick', 'dug': 'dig', 'slid': 'slide', 'struck': 'strike',
+    'sank': 'sink', 'sunk': 'sink', 'swore': 'swear', 'sworn': 'swear', 'forgot': 'forget', 'forgotten': 'forget',
+    'paid': 'pay', 'laid': 'lay', 'sent': 'send', 'spent': 'spend', 'bitten': 'bite', 'woke': 'wake', 'woken': 'wake',
+    'found': 'find', 'led': 'lead', 'fell': 'fall', 'fallen': 'fall', 'began': 'begin', 'begun': 'begin', 'ran': 'run',
+  };
+
+  /// Looks up [word] ignoring case and surrounding punctuation; a plural,
+  /// possessive or past/-ing form falls back to the glossary's base word
+  /// (vowels, thief's, copies, witnesses, signed, carried, swapped, hiding).
   String? meaningOf(String word) {
     final key = word.toLowerCase().replaceAll(_nonWord, '');
-    return glossary[key] ?? glossary[key.replaceFirst(_endingS, '')];
+    if (glossary[key] case final m?) return m;
+    final bare = key.replaceFirst(_endingS, '');
+    if (glossary[bare] case final m?) return m;
+    for (final base in _bases(key)) {
+      if (glossary[base] case final m?) return m;
+    }
+    return null;
+  }
+
+  /// The base words an inflected [w] may come from, most likely first; only
+  /// a base the glossary holds is ever used, so a wrong guess finds nothing.
+  static Iterable<String> _bases(String w) sync* {
+    if (_irregular[w] case final base?) yield base;
+    // quickly → quick, stickily → sticky: the word card shows its adjective.
+    for (final (end, add) in const [('ies', 'y'), ('ied', 'y'), ('es', ''), ('ed', ''), ('ed', 'e'), ('ing', ''), ('ing', 'e'), ('ily', 'y'), ('ly', '')]) {
+      if (w.length < end.length + 3 || !w.endsWith(end)) continue;
+      final stem = w.substring(0, w.length - end.length);
+      yield '$stem$add';
+      // swapped → swap, running → run
+      if (add.isEmpty && stem.length > 2 && stem[stem.length - 1] == stem[stem.length - 2]) {
+        yield stem.substring(0, stem.length - 1);
+      }
+    }
   }
 
   Mission? missionById(String id) {

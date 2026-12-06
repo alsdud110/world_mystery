@@ -1,0 +1,139 @@
+[
+  {
+    "assetId": "s7_cairo.asset.c11_set_explore",
+    "type": "scene",
+    "use": "puzzle",
+    "subject": "s7_cairo.c11_set_explore",
+    "caseIds": [
+      "s7_ep11"
+    ],
+    "description": "Case 11 M1's look round: the TV set by the Sphinx at night during the rehearsal break, with three fake stone boxes on the stage.",
+    "prompt": "The great Sphinx at Giza at night, lit for a TV rehearsal, a pyramid behind it against a starry sky, seen from the sand in front of a low TV stage so the set fills the picture. Upper middle (38 to 72 percent of the width, 4 to 49 percent of the height), the Sphinx in warm light. Lower left foreground (4 to 20 percent of the width, 59 to 90 percent of the height), a canvas director's chair with a plain clipboard of blank paper lying on its seat. Left of centre (20 to 37 percent of the width, 20 to 63 percent of the height), a TV camera on a long crane arm. In the middle, a low wooden stage (40 to 74 percent of the width, 53 to 77 percent of the height) with three fake stone boxes of the same size standing in a row on it, well apart; their carved lids are too small to read from here. Right of centre (76 to 84 percent of the width, 8 to 55 percent of the height), a tall TV light on a stand, shining. On the far right (85 to 100 percent of the width, 29 to 80 percent of the height), a tall black curtain wall with a dark gap in it, behind the stage. Open smooth sand with a few black cables across the bottom of the picture (from 81 percent of the height down). No people. Calm, magical, not scary. No text, letters, numbers or logos anywhere.",
+    "stylePreset": "cairo_scene",
+    "width": 1536,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_07_cairo/cases/case_11/set_explore.webp",
+    "references": [
+      "s7_cairo.asset.sphinx_set"
+    ],
+    "status": "planned",
+    "notes": [
+      "Drawn for M1's look round; the same set as the place picture sphinx_set.webp (referenced), with three boxes on the stage and this layout. sand_traces.webp (M2) is drawn from it.",
+      "UNMEASURED: the spot, choice and other areas in s7_ep11_m1's play.explore are where this prompt puts things; measure them on the made picture."
+    ]
+  },
+  {
+    "assetId": "s7_cairo.asset.c11_box_sun",
+    "type": "object",
+    "use": "puzzle",
+    "subject": "s7_ep11_e1",
+    "caseIds": [
+      "s7_ep11"
+    ],
+    "description": "Case 11 M1's right choice and e1: the fake stone 'secret chamber' box with a sun with long rays carved on its lid.",
+    "prompt": "A fake stone box made for a TV show, about as big as a small suitcase, painted to look like old sand-coloured stone, seen from a little above and in front so its lid is clearly seen. Carved large in the middle of the lid: a round sun with long straight rays all round it. Soft night stage light. Plain dark background. No letters, numbers or picture-writing.",
+    "stylePreset": "object",
+    "width": 1024,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_07_cairo/cases/case_11/box_sun.webp",
+    "references": [],
+    "status": "planned",
+    "notes": [
+      "A choice picture of M1's look round: drawn first; the two wrong boxes reference it so all three share size, view and light. Case 12's crate 14 holds a box like it."
+    ]
+  },
+  {
+    "assetId": "s7_cairo.asset.c11_box_lotus",
+    "type": "object",
+    "use": "puzzle",
+    "subject": "s7_cairo.c11_box_lotus",
+    "caseIds": [
+      "s7_ep11"
+    ],
+    "description": "Case 11 M1's wrong choice: the same box with a lotus flower carved on its lid.",
+    "prompt": "The same fake stone box as the reference, exactly the same size, view, stone colour and light, with only this change: the carving on the lid is a large open lotus flower with pointed petals on a short stem, and there is no sun. Plain dark background. No letters, numbers or picture-writing.",
+    "stylePreset": "object",
+    "width": 1024,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_07_cairo/cases/case_11/box_lotus.webp",
+    "references": [
+      "s7_cairo.asset.c11_box_sun"
+    ],
+    "status": "planned",
+    "notes": [
+      "Differs from the right box only by what the plan names: the lid's carving (a lotus, not a sun with long rays)."
+    ]
+  },
+  {
+    "assetId": "s7_cairo.asset.c11_box_scarab",
+    "type": "object",
+    "use": "puzzle",
+    "subject": "s7_cairo.c11_box_scarab",
+    "caseIds": [
+      "s7_ep11"
+    ],
+    "description": "Case 11 M1's wrong choice: the same box with a scarab beetle carved on its lid.",
+    "prompt": "The same fake stone box as the reference, exactly the same size, view, stone colour and light, with only this change: the carving on the lid is a large scarab beetle seen from above, six legs and round wing lines, and there is no sun. Plain dark background. No letters, numbers or picture-writing.",
+    "stylePreset": "object",
+    "width": 1024,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_07_cairo/cases/case_11/box_scarab.webp",
+    "references": [
+      "s7_cairo.asset.c11_box_sun"
+    ],
+    "status": "planned",
+    "notes": [
+      "Differs from the right box only by what the plan names: the lid's carving (a scarab beetle, not a sun with long rays)."
+    ]
+  },
+  {
+    "assetId": "s7_cairo.asset.c11_sand_traces",
+    "type": "scene",
+    "use": "puzzle",
+    "subject": "s7_cairo.c11_sand_traces",
+    "caseIds": [
+      "s7_ep11"
+    ],
+    "description": "Case 11 M2's traces: the same set with crate marks, big boot prints and a cable drawn in the sand, all going backstage.",
+    "prompt": "The same picture exactly (the same Sphinx, pyramid, director's chair, camera crane, stage with three stone boxes, tall light, black curtain wall, light and colours, the same positions), with only these additions in the sand: (1) in front of the stage, lower left of centre (23 to 42 percent of the width, 79 to 91 percent of the height), four neat square dents pressed in the sand where heavy crates stood; (2) from those dents, a trail of very large boot prints walking to the right along the bottom of the picture (44 to 76 percent of the width, 86 to 97 percent of the height); (3) a thick black cable lying on the sand from the right end of the stage to the gap in the black curtain (75 to 85 percent of the width, 78 to 85 percent of the height), disappearing under the curtain. Nothing else changes. No people, no text, letters or numbers anywhere.",
+    "stylePreset": "cairo_scene",
+    "width": 1536,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_07_cairo/cases/case_11/sand_traces.webp",
+    "references": [
+      "s7_cairo.asset.c11_set_explore"
+    ],
+    "status": "planned",
+    "notes": [
+      "An edit of set_explore.webp so the M2 traces are in the picture. UNMEASURED: s7_ep11_m2's trace, place and other areas are where the prompts put things; measure them on the made picture."
+    ]
+  },
+  {
+    "assetId": "s7_cairo.asset.c11_omar_base",
+    "type": "character",
+    "use": "puzzle",
+    "subject": "s7_cairo.omar",
+    "pose": "base",
+    "caseIds": [
+      "s7_ep11"
+    ],
+    "description": "Omar Fathy, the stage manager of the Lost Treasures crew (made up, not a season character): Case 11 M3's witness.",
+    "prompt": "Omar Fathy, a busy, friendly Egyptian man of about forty, short black hair, a neat short beard, a dark green crew T-shirt under a sand-coloured work jacket, a headset round his neck, a clipboard of blank paper in one hand and a small torch in the other, a slightly hurried but honest smile. Plain soft background.",
+    "stylePreset": "character",
+    "width": 1024,
+    "height": 1536,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_07_cairo/characters/omar_base.webp",
+    "references": [],
+    "status": "planned",
+    "notes": [
+      "Not a season character: a witness of Case 11 M3's talk (DialogueScene).",
+      "A person of one case: type character, subject s7_cairo.<name>, drawn in the character style."
+    ]
+  }
+]

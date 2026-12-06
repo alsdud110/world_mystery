@@ -1,0 +1,99 @@
+[
+  {
+    "assetId": "s7_cairo.asset.c12_backstage_search",
+    "type": "scene",
+    "use": "puzzle",
+    "subject": "s7_cairo.c12_backstage_search",
+    "caseIds": [
+      "s7_ep12"
+    ],
+    "description": "Case 12 M1's search: backstage at Giza at night, nineteen identical prop crates in two rows, ten below and nine above (crate 1, the twentieth, is a cut-out laid by the app by the table; crates 7 and 14 get a matching cut-out laid over them).",
+    "prompt": "Backstage behind a TV stage at Giza at night, seen straight on, a dark pyramid shape and stars at the top. On the left and middle, nineteen identical plain wooden prop crates with closed lids, all the same size and colour, in two neat rows: a bottom row of exactly ten crates side by side on the sand (from 4 to 70 percent of the width, 55 to 74 percent of the height), and a top row of exactly nine crates stacked on the left nine bottom crates (4 to 63 percent of the width, 37 to 55 percent of the height), with nothing on top of the right-most bottom crate, every crate about a fifteenth of the width wide, the gaps between them clearly visible so the crates are easy to count. On the right (76 to 96 percent of the width, 51 to 74 percent of the height), a folding table with coiled cables and a roll of tape on it. In front of the table, on the sand (77 to 91 percent of the width, 75 to 94 percent of the height), plain open sand. Work lights on stands at both edges, warm pools of light. Smooth sand across the bottom of the picture. No people. No text, letters, numbers or labels on any crate or anywhere.",
+    "stylePreset": "cairo_scene",
+    "width": 1536,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_07_cairo/cases/case_12/backstage_search.webp",
+    "references": [
+      "s7_cairo.asset.giza_backstage"
+    ],
+    "status": "planned",
+    "notes": [
+      "Drawn for M1's search from the place picture giza_backstage.webp (referenced), with exactly nineteen crates: ten in the bottom row, nine in the top row (crate 1, the twentieth, is the app's cut-out by the table). The crates must be countable: check ten below and nine above.",
+      "UNMEASURED: the find areas and empty spots in s7_ep12_m1's play.search are where this prompt puts things (one crate is about 101 px wide); measure them on the made picture."
+    ]
+  },
+  {
+    "assetId": "s7_cairo.asset.c12_find_crate",
+    "type": "object",
+    "use": "puzzle",
+    "subject": "s7_cairo.c12_find_crate",
+    "caseIds": [
+      "s7_ep12"
+    ],
+    "description": "Case 12 M1's find (crates 7 and 14): one plain closed wooden prop crate, the same as every crate in the scene.",
+    "prompt": "One plain closed wooden prop crate made of light pine boards with its lid on, seen straight from the front, in warm work-light at night. Alone on a plain flat pure white background with nothing else in the picture, the whole crate inside the frame with a clear white margin all round, to be laid exactly over a crate in a stack. No letters, numbers or labels.",
+    "stylePreset": "object",
+    "width": 1024,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_07_cairo/cases/case_12/find_crate.webp",
+    "references": [
+      "s7_cairo.asset.c12_backstage_search"
+    ],
+    "status": "planned",
+    "notes": [
+      "Used for two finds (crate 7 and crate 14): only the list's place words tell them apart, as the crates carry no numbers. It must look like the scene's crates (referenced).",
+      "Trim to the object after making; the plan's pixels follow the trimmed file.",
+      "Made on a plain white background (gpt-image-2 makes no transparency); the background is cut away after making, before the search is measured: the game lays it on the scene as a cut-out."
+    ]
+  },
+  {
+    "assetId": "s7_cairo.asset.c12_find_crate_open",
+    "type": "object",
+    "use": "puzzle",
+    "subject": "s7_cairo.c12_find_crate_open",
+    "caseIds": [
+      "s7_ep12"
+    ],
+    "description": "Case 12 M1's find (crate 1): the same crate, open and empty, its lid leaning on it, a little straw left inside.",
+    "prompt": "The same plain wooden prop crate as the reference, seen from a little above and in front, with its lid off and leaning against its side; it is open and empty except for a little loose straw at the bottom. Alone on a plain flat pure white background with nothing else in the picture, the whole thing inside the frame with a clear white margin all round, to stand on sand. No letters, numbers or labels.",
+    "stylePreset": "object",
+    "width": 1024,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_07_cairo/cases/case_12/find_crate_open.webp",
+    "references": [
+      "s7_cairo.asset.c12_find_crate"
+    ],
+    "status": "planned",
+    "notes": [
+      "Trim to the object after making; the plan's pixels follow the trimmed file.",
+      "Made on a plain white background (gpt-image-2 makes no transparency); the background is cut away after making, before the search is measured: the game lays it on the scene as a cut-out."
+    ]
+  },
+  {
+    "assetId": "s7_cairo.asset.c12_farid_copy_scarab",
+    "type": "object",
+    "use": "puzzle",
+    "subject": "s7_cairo.c12_farid_copy_scarab",
+    "caseIds": [
+      "s7_ep12"
+    ],
+    "description": "Case 12 M2's wrong choice: Farid's best new gift-shop copy, old gold with a deep blue back like the real one, but all six legs whole.",
+    "prompt": "The same picture exactly as the reference (the same small scarab beetle carving, the same old gold, the same deep blue back, the same view, size, velvet, light and background), with only one change: its front left leg is whole and complete, with no chip; all six legs are whole. No letters or numbers.",
+    "stylePreset": "object",
+    "width": 1024,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_07_cairo/cases/case_12/farid_copy_scarab.webp",
+    "references": [
+      "s7_cairo.asset.sun_queen_scarab"
+    ],
+    "status": "planned",
+    "notes": [
+      "Drawn from objects/sun_queen_scarab.webp (the right choice, reused): only the chipped leg differs, so the chip is what tells them apart, never colour.",
+      "Check on the made pair that the real scarab's chip on the front left leg is plain to see at choice size."
+    ]
+  }
+]
