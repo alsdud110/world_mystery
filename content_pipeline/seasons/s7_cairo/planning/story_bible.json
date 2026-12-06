@@ -1,0 +1,1095 @@
+{
+  "schemaVersion": 1,
+  "seasonId": "s7_cairo",
+  "city": "Cairo",
+  "title": "The Sun Queen's Scarab",
+  "tagline": "NO CURSE, ONLY CLUES",
+  "logline": "Twelve days before a new gallery opens at the Egyptian Museum, its star, a 3,000-year-old gold scarab, turns out to be a cheap copy. Notes in picture-writing say the Sun Queen took it back. Is it a curse, or a person? And who is the girl who leaves little notes signed with a cat?",
+  "coreMystery": {
+    "question": "Who swapped the Sun Queen's Scarab for a copy, who writes the curse notes, and where is the real scarab?",
+    "truth": "TV host Rex Halden, star of the adventure show Lost Treasures, was losing viewers. His channel said the next show must be a big find, or the show would end. He planned to steal the Sun Queen's Scarab, spread a fake curse with notes in picture-writing, and then 'find' the scarab on live TV in a 'secret chamber' by the Sphinx. On Sunday at 5 PM, in a wide safari hat, big sunglasses and a black wristband with a red dot, he bought the heaviest copy of the scarab at Uncle Farid's shop in Khan el-Khalili and asked for a plain box. He had come from Alexandria that day on the 11 AM train, which arrives at 1:30 PM. On Monday his crew filmed in the museum's restoration room from 3 to 5 PM. At 4:40 PM, while the glass case was open for a close-up, he pulled the light plug with his foot. In two minutes of dark he swapped the scarab for the copy and left the first curse note under it. On Monday at 9 PM, on Captain Mahmoud's felucca, he said on the phone: 'The scarab is safe. Friday night, live, by the Sphinx.' Salma, the captain's daughter, heard it. Afraid her father would lose his work, she did not tell anyone. Instead she left small helpful notes in picture-writing, signed with a cat. On Wednesday at 6 AM Rex tied a second curse note to the door of Bab Zuweila. He kept the real scarab wrapped and with him, and on Thursday of week 2 he hid it inside the 'secret chamber', a fake stone box, in one of the show's prop crates at Giza.",
+    "culprit": "Rex Halden, British host of the TV adventure show Lost Treasures.",
+    "motive": "His show was losing viewers and would end. He wanted a famous live 'find' to make the show a hit again.",
+    "method": "A copy bought in disguise at a bazaar, two minutes of dark during his own filming, fake curse notes so people would fear a curse and not look for a thief, and a fake secret chamber at Giza for a live 'discovery'.",
+    "revealCase": "s7_ep11",
+    "resolvedCase": "s7_ep12"
+  },
+  "themes": [
+    "Evidence over fear: every 'curse' is answered by something written down, weighed or seen.",
+    "Old writing can still talk: the picture-writing of ancient Egypt is a code anyone can read with its key.",
+    "Being brave can be small: a scared girl helps with little notes before she can speak.",
+    "Fame is not worth a lie: a show built on a trick is not a real discovery."
+  ],
+  "startingSituation": "Tuesday, 8 AM, in the restoration room of the Egyptian Museum in Tahrir Square. Dr. Layla Mansour weighs the Sun Queen's Scarab for its new gallery card. It should weigh 52 grams. It weighs 31. The new Sun Queen gallery opens in twelve days, and the guard Karim already whispers about a curse.",
+  "ending": "At Giza the real scarab is found in the fake stone box, with its chip on the left leg. Rex says sorry on his own show and gives the scarab back. On opening day of the Sun Queen gallery, Karim guards the scarab with a smile, Salma and her father are guests of honour, and the five letters found in the last case spell TRUTH.",
+  "characters": [
+    {
+      "charId": "nour_hassan",
+      "name": "Nour Hassan",
+      "role": "Egyptology student and museum volunteer, the detective's friend in Cairo",
+      "personality": "Bright, warm and fast; loves old writing; says 'Yalla!' (let's go) and never believes in curses.",
+      "purpose": "The player's companion: explains Cairo and its old words, carries the picture-writing alphabet card, reads signs and keeps the team moving.",
+      "appearance": "An Egyptian university student, about twenty, warm brown skin, dark curly hair tied back with a green scarf, round glasses, a cream linen shirt and a khaki satchel with a sketchbook and a small brush sticking out.",
+      "relationships": [
+        {
+          "charId": "layla_mansour",
+          "relation": "Her teacher at the museum; calls her Doctor Layla."
+        },
+        {
+          "charId": "salma_mahmoud",
+          "relation": "Becomes her friend and teaches her new picture-writing signs."
+        }
+      ],
+      "cases": [
+        "s7_ep01",
+        "s7_ep02",
+        "s7_ep03",
+        "s7_ep04",
+        "s7_ep05",
+        "s7_ep06",
+        "s7_ep07",
+        "s7_ep08",
+        "s7_ep09",
+        "s7_ep10",
+        "s7_ep11",
+        "s7_ep12"
+      ]
+    },
+    {
+      "charId": "layla_mansour",
+      "name": "Dr. Layla Mansour",
+      "role": "Curator of the Sun Queen gallery at the Egyptian Museum",
+      "personality": "Calm, exact, kind; trusts scales, photos and records; worried but never panics.",
+      "purpose": "Gives the case and the hard facts: the real scarab weighs 52 grams and has a small chip on its left leg; keeps the filming log.",
+      "appearance": "An Egyptian woman in her fifties, short grey-streaked hair, gold-rimmed reading glasses on a chain, a navy jacket over a white blouse, white cotton gloves in her pocket.",
+      "relationships": [
+        {
+          "charId": "karim_saleh",
+          "relation": "Has worked with him for twenty years; trusts him."
+        },
+        {
+          "charId": "rex_halden",
+          "relation": "Gave his TV crew a permit to film the scarab."
+        }
+      ],
+      "cases": [
+        "s7_ep01",
+        "s7_ep02",
+        "s7_ep05",
+        "s7_ep10",
+        "s7_ep12"
+      ]
+    },
+    {
+      "charId": "karim_saleh",
+      "name": "Karim Saleh",
+      "role": "The restoration room's old guard, who fears the curse",
+      "personality": "Gentle, honest, nervous; tells old stories; wants to quit because of the 'curse'.",
+      "purpose": "A witness of Monday's filming; passes on the first cat note left at the museum gate; at the end he is not afraid any more.",
+      "appearance": "An old Egyptian man of about sixty-five, a white moustache, a dark blue guard uniform with brass buttons, a peaked cap, a ring of big keys on his belt.",
+      "relationships": [
+        {
+          "charId": "layla_mansour",
+          "relation": "Works for her; wants to protect her gallery."
+        }
+      ],
+      "cases": [
+        "s7_ep01",
+        "s7_ep02",
+        "s7_ep12"
+      ]
+    },
+    {
+      "charId": "farid_aziz",
+      "name": "Uncle Farid Aziz",
+      "role": "Copy maker in Khan el-Khalili, first a suspect, then a helper",
+      "personality": "Proud, loud, funny; proud of his copies; hurt when people suspect him.",
+      "purpose": "The red herring: his blue lotus mark is on the copy and he has the scarab's mould; cleared in Case 06 by his delivery note and his grandson's school play; then remembers the buyer's red-dot wristband and British voice.",
+      "appearance": "A round, cheerful Egyptian man of about sixty, a grey beard, a red knit cap, a striped long robe (galabeya) with paint spots, small brushes in his top pocket.",
+      "relationships": [
+        {
+          "charId": "layla_mansour",
+          "relation": "Makes the museum shop's copies for her."
+        },
+        {
+          "charId": "nour_hassan",
+          "relation": "Calls her 'little professor'."
+        }
+      ],
+      "cases": [
+        "s7_ep03",
+        "s7_ep04",
+        "s7_ep05",
+        "s7_ep06",
+        "s7_ep12"
+      ]
+    },
+    {
+      "charId": "salma_mahmoud",
+      "name": "Salma Mahmoud",
+      "role": "The felucca captain's daughter, secretly the writer of the cat notes",
+      "personality": "Quiet, clever, shy; draws cats everywhere; very brave when it matters.",
+      "purpose": "The helper with a secret: heard Rex on the boat on Monday night and leaves helpful notes in picture-writing signed with a cat; revealed in Case 08.",
+      "appearance": "An Egyptian girl of about twelve, long dark hair in one thick plait, a yellow headscarf tied loosely back, a faded orange T-shirt, rolled-up trousers, a small cloth bag with crayons and a sketchbook.",
+      "relationships": [
+        {
+          "charId": "mahmoud_ali",
+          "relation": "Her father; she is afraid he will lose his boat work."
+        },
+        {
+          "charId": "nour_hassan",
+          "relation": "Learned picture-writing from the museum's gift-shop card."
+        }
+      ],
+      "cases": [
+        "s7_ep02",
+        "s7_ep04",
+        "s7_ep07",
+        "s7_ep08",
+        "s7_ep11",
+        "s7_ep12"
+      ]
+    },
+    {
+      "charId": "mahmoud_ali",
+      "name": "Captain Mahmoud Ali",
+      "role": "Felucca captain on the Nile, Salma's father",
+      "personality": "Big, soft-spoken, worried about money; keeps a careful booking book.",
+      "purpose": "His felucca was hired by the TV crew on Monday night; his booking book links the crew to the boat.",
+      "appearance": "A tall Egyptian man of about forty-five, a short black beard, a white galabeya with the sleeves rolled up, a brown wool cap, strong hands with rope marks.",
+      "relationships": [
+        {
+          "charId": "salma_mahmoud",
+          "relation": "Her father; proud of her drawings."
+        }
+      ],
+      "cases": [
+        "s7_ep07",
+        "s7_ep08",
+        "s7_ep12"
+      ]
+    },
+    {
+      "charId": "dina_fouad",
+      "name": "Dina Fouad",
+      "role": "Camera operator of the Lost Treasures crew",
+      "personality": "Honest, tired, careful with her camera; starts to doubt her boss.",
+      "purpose": "Her camera kept filming in the dark at 4:40 PM on Monday; in Act 3 she helps the detective with the footage, the van and the prop list.",
+      "appearance": "An Egyptian woman of about thirty, short black hair under a backwards grey cap, a black T-shirt and a vest full of pockets, a big camera on her shoulder, headphones round her neck.",
+      "relationships": [
+        {
+          "charId": "rex_halden",
+          "relation": "Works for him; at first defends him."
+        }
+      ],
+      "cases": [
+        "s7_ep01",
+        "s7_ep05",
+        "s7_ep10",
+        "s7_ep11",
+        "s7_ep12"
+      ]
+    },
+    {
+      "charId": "rex_halden",
+      "name": "Rex Halden",
+      "role": "Host of the TV show Lost Treasures, secretly the one who swapped the scarab",
+      "personality": "Charming, loud, always smiling for the camera; says 'Amazing!' a lot; gets cross when questions get close.",
+      "purpose": "The culprit: friendly helper on the surface, he pushes the curse story and points at Farid; caught at the Sphinx rehearsal in Case 11.",
+      "appearance": "A tall British man of about fifty, a big white smile, a sunburned neck, wavy fair hair, a khaki explorer shirt with many pockets, long sleeves buttoned at the wrist.",
+      "relationships": [
+        {
+          "charId": "dina_fouad",
+          "relation": "His camera operator."
+        },
+        {
+          "charId": "farid_aziz",
+          "relation": "Bought the copy from him in disguise; later blames him."
+        }
+      ],
+      "cases": [
+        "s7_ep01",
+        "s7_ep05",
+        "s7_ep09",
+        "s7_ep10",
+        "s7_ep11",
+        "s7_ep12"
+      ]
+    }
+  ],
+  "locations": [
+    {
+      "locId": "egyptian_museum",
+      "name": "The Egyptian Museum",
+      "cityArea": "Tahrir Square, downtown Cairo",
+      "visual": "A big pink-red museum with a dome, a garden with a lotus pool, great stone statues in a tall hall, a quiet restoration room with a glass case.",
+      "storyRole": "Where the swap happened (Case 01), where the first curse and cat notes are read (Case 02), where the scarab comes home (Case 12).",
+      "cases": [
+        "s7_ep01",
+        "s7_ep02",
+        "s7_ep06",
+        "s7_ep12"
+      ],
+      "placeIds": [
+        "s7_cairo.restoration_room",
+        "s7_cairo.museum_hall",
+        "s7_cairo.museum_gift_shop",
+        "s7_cairo.sun_queen_gallery"
+      ]
+    },
+    {
+      "locId": "khan_el_khalili",
+      "name": "Khan el-Khalili",
+      "cityArea": "The old bazaar in Islamic Cairo",
+      "visual": "Narrow covered lanes, hanging brass lamps, piles of scarves and spices, tiny shops full of copies of old things.",
+      "storyRole": "Uncle Farid's shop with the blue lotus sign, where the copy was bought (Case 03), and where Farid is cleared (Case 06).",
+      "cases": [
+        "s7_ep03",
+        "s7_ep06"
+      ],
+      "placeIds": [
+        "s7_cairo.bazaar_lane",
+        "s7_cairo.farid_workshop"
+      ]
+    },
+    {
+      "locId": "bab_zuweila",
+      "name": "Bab Zuweila",
+      "cityArea": "The old southern gate of Islamic Cairo, by the Street of the Tentmakers",
+      "visual": "A huge stone gate with two tall towers and great wooden doors, and a covered street of colourful sewn cloth.",
+      "storyRole": "The second curse note on the gate's door; a tentmaker saw who tied it (Case 04).",
+      "cases": [
+        "s7_ep04"
+      ],
+      "placeIds": [
+        "s7_cairo.bab_zuweila_gate",
+        "s7_cairo.tentmakers_street"
+      ]
+    },
+    {
+      "locId": "cairo_tower",
+      "name": "Cairo Tower",
+      "cityArea": "Gezira Island, in the middle of the Nile",
+      "visual": "A tall tower like a lotus flower made of a criss-cross concrete net, with a round viewing deck over the city.",
+      "storyRole": "Rex films his trailer and meets the detective, all smiles (Case 05).",
+      "cases": [
+        "s7_ep05"
+      ],
+      "placeIds": [
+        "s7_cairo.tower_deck"
+      ]
+    },
+    {
+      "locId": "al_azhar_park",
+      "name": "Al-Azhar Park",
+      "cityArea": "A green hill park on the east side of old Cairo",
+      "visual": "Green lawns, fountains, palm trees, an open-air stage, the old city's domes behind.",
+      "storyRole": "Farid's grandson's school play on Monday afternoon clears Farid (Case 06).",
+      "cases": [
+        "s7_ep06"
+      ],
+      "placeIds": [
+        "s7_cairo.azhar_park_stage"
+      ]
+    },
+    {
+      "locId": "nile_corniche",
+      "name": "The Nile Corniche",
+      "cityArea": "The river road and boat docks by the Nile",
+      "visual": "White felucca sailboats with tall slanted sails, a wooden dock, river lights at night.",
+      "storyRole": "Captain Mahmoud's felucca, where Rex's crew filmed on Monday night, and the third cat note (Case 07).",
+      "cases": [
+        "s7_ep07",
+        "s7_ep08"
+      ],
+      "placeIds": [
+        "s7_cairo.felucca_dock",
+        "s7_cairo.felucca_deck"
+      ]
+    },
+    {
+      "locId": "citadel",
+      "name": "The Citadel",
+      "cityArea": "A hill fortress above old Cairo",
+      "visual": "Old stone walls, a great domed building with thin towers, a high terrace looking over the whole city.",
+      "storyRole": "Salma waits on the terrace and tells what she heard (Case 08).",
+      "cases": [
+        "s7_ep08"
+      ],
+      "placeIds": [
+        "s7_cairo.citadel_terrace"
+      ]
+    },
+    {
+      "locId": "ramses_station",
+      "name": "Ramses Station",
+      "cityArea": "Cairo's main railway station, Ramses Square",
+      "visual": "A grand old hall with tall arched windows, a big timetable board, trains to Alexandria.",
+      "storyRole": "Rex's Sunday train alibi breaks on the timetable (Case 09).",
+      "cases": [
+        "s7_ep09"
+      ],
+      "placeIds": [
+        "s7_cairo.ramses_hall"
+      ]
+    },
+    {
+      "locId": "zamalek",
+      "name": "Zamalek",
+      "cityArea": "A leafy island district on the Nile",
+      "visual": "Tree-lined streets, old villas, the made-up Nile Palm Hotel with a TV van parked outside.",
+      "storyRole": "Rex's hotel and the crew's van, where the safari hat and the show script are found (Case 10).",
+      "cases": [
+        "s7_ep10"
+      ],
+      "placeIds": [
+        "s7_cairo.hotel_lobby",
+        "s7_cairo.tv_van"
+      ]
+    },
+    {
+      "locId": "giza_pyramids",
+      "name": "The Pyramids of Giza",
+      "cityArea": "The Giza plateau, west of the city",
+      "visual": "The great pyramids and the Sphinx in golden desert; at night, a TV stage with lights and prop crates.",
+      "storyRole": "The rehearsal where Rex is caught (Case 11) and the prop crate with the real scarab (Case 12).",
+      "cases": [
+        "s7_ep11",
+        "s7_ep12"
+      ],
+      "placeIds": [
+        "s7_cairo.sphinx_set",
+        "s7_cairo.giza_backstage"
+      ]
+    }
+  ],
+  "acts": [
+    {
+      "actId": "act1",
+      "title": "THE CURSE NOTES",
+      "summary": "The scarab is found to be a copy; a note in picture-writing says BEWARE. The copy's blue lotus mark leads to Uncle Farid's shop and a buyer in a safari hat, and a second curse note appears on Bab Zuweila.",
+      "caseIds": [
+        "s7_ep01",
+        "s7_ep02",
+        "s7_ep03",
+        "s7_ep04"
+      ],
+      "turningPoint": "Case 04: the curse notes are new papyrus written with a new gold pen, tied up by the man in the safari hat. The curse is a person's trick, made so nobody looks for a thief."
+    },
+    {
+      "actId": "act2",
+      "title": "THE CAT'S NOTES",
+      "summary": "TV host Rex Halden smiles, talks of the curse and points at Farid. Farid is cleared, and the little notes signed with a cat lead to a felucca on the Nile and to Salma, who heard a secret plan.",
+      "caseIds": [
+        "s7_ep05",
+        "s7_ep06",
+        "s7_ep07",
+        "s7_ep08"
+      ],
+      "turningPoint": "Case 08: Salma is the cat-note writer. On Monday night on her father's boat, a man said: 'The scarab is safe. Friday night, live, by the Sphinx.'"
+    },
+    {
+      "actId": "act3",
+      "title": "FRIDAY NIGHT, LIVE",
+      "summary": "Rex's train alibi breaks at Ramses Station, his van holds the safari hat and the show script, and Dina's dark footage shows his red-dot wristband at the case. He is caught at the Sphinx, and the real scarab is found among the props.",
+      "caseIds": [
+        "s7_ep09",
+        "s7_ep10",
+        "s7_ep11",
+        "s7_ep12"
+      ],
+      "turningPoint": "Case 11: at the rehearsal, with his own wristband, ticket and script against him, Rex admits the whole plan."
+    }
+  ],
+  "cases": [
+    {
+      "caseId": "s7_ep01",
+      "title": "The Lighter Scarab",
+      "question": "Is the scarab really gone, and when was it swapped?",
+      "solution": "The scarab weighs 31 grams, not 52, has no chip on its left leg and a blue lotus is painted under it: a copy. The glass case was open only once, for a close-up at Monday's filming, and the lights went out from 4:40 to 4:42 PM. The swap happened then.",
+      "fromPrevious": "The season opens.",
+      "toNext": "A folded note in strange picture-writing was under the copy. What does it say?"
+    },
+    {
+      "caseId": "s7_ep02",
+      "title": "The Picture-Writing",
+      "question": "What does the curse note say, and who else is writing notes?",
+      "solution": "With the gift shop's picture-writing card, the curse note reads BEWARE. A second, friendly note left at the gate for 'the detective', signed with a cat, says HAT.",
+      "fromPrevious": "The note under the copy.",
+      "toNext": "The copy's blue lotus mark: which shop in the bazaar paints it?"
+    },
+    {
+      "caseId": "s7_ep03",
+      "title": "The Blue Lotus Shop",
+      "question": "Who made the copy, and who bought it?",
+      "solution": "Uncle Farid's shop in Khan el-Khalili paints a blue lotus under every copy and keeps the scarab's mould. His sales book: Sunday, 5 PM, the heaviest copy, sold for cash to a man in a wide safari hat and big sunglasses, in a plain box. Farid himself becomes a suspect.",
+      "fromPrevious": "The lotus mark under the copy.",
+      "toNext": "A second curse note is tied to the door of Bab Zuweila."
+    },
+    {
+      "caseId": "s7_ep04",
+      "title": "The Note on the Old Gate",
+      "question": "Who tied the second curse note, and is the curse real?",
+      "solution": "A tentmaker saw a tall man in a safari hat tie it at 6 AM on Wednesday. The papyrus is new and the gold paint still smells fresh: a person made the 'curse' so that nobody would look for a thief. A cat note there says RED DOT.",
+      "fromPrevious": "The safari-hat buyer.",
+      "toNext": "TV host Rex Halden wants to film the 'curse' and asks to meet at Cairo Tower."
+    },
+    {
+      "caseId": "s7_ep05",
+      "title": "The Smiling Host",
+      "question": "What does Rex Halden know, and is his photo of Farid the truth?",
+      "solution": "Rex shows a photo of Farid at the museum on Monday and says the curse is real. The photo shows the gift-shop door at 4:05 PM, not the restoration room, and the filming log puts the dark at 4:40. Rex says he came from Alexandria on Sunday evening. His live show is next Friday at Giza.",
+      "fromPrevious": "The curse is a person's trick.",
+      "toNext": "Where was Farid at 4:40 on Monday?"
+    },
+    {
+      "caseId": "s7_ep06",
+      "title": "Uncle Farid's Afternoon",
+      "question": "Is Farid the thief?",
+      "solution": "No. His delivery note was signed at the gift shop at 4:05 PM, and from 4:30 to 5:30 he was at his grandson's school play in Al-Azhar Park. He remembers the buyer: a British voice and a black wristband with a red dot.",
+      "fromPrevious": "Rex's photo of Farid.",
+      "toNext": "A cat note is found on a felucca at the Nile."
+    },
+    {
+      "caseId": "s7_ep07",
+      "title": "The Felucca at Night",
+      "question": "Who writes the cat notes, and why are they on this boat?",
+      "solution": "Captain Mahmoud's booking book: Monday, 9 PM, the Lost Treasures TV crew. The cat notes are signed in picture-writing: SALMA, the captain's daughter.",
+      "fromPrevious": "Farid's red-dot wristband.",
+      "toNext": "Salma has run away to hide. A last cat note: 'Where the city looks small'."
+    },
+    {
+      "caseId": "s7_ep08",
+      "title": "The Girl Who Drew Cats",
+      "question": "What did Salma hear, and why did she hide?",
+      "solution": "On Monday night a man with a red-dot wristband said on the phone: 'The scarab is safe. Friday night, live, by the Sphinx.' She hid because she feared her father would lose his work. Her word: BRAVE.",
+      "fromPrevious": "The name in the cat notes.",
+      "toNext": "Only one show is live by the Sphinx on Friday: Rex Halden's. But Rex says he arrived in Cairo on Sunday evening."
+    },
+    {
+      "caseId": "s7_ep09",
+      "title": "The Alexandria Train",
+      "question": "Could Rex have bought the copy on Sunday at 5 PM?",
+      "solution": "Rex says he came on the evening train. His own ticket is for the 11 AM train from Alexandria, which arrives at Ramses Station at 1:30 PM. He was in Cairo long before 5 PM.",
+      "fromPrevious": "Salma's words point to Rex's live show.",
+      "toNext": "Dina, his camera operator, is worried. She meets the detective by the TV van."
+    },
+    {
+      "caseId": "s7_ep10",
+      "title": "The Van Outside the Hotel",
+      "question": "What does Rex's van and Dina's footage show?",
+      "solution": "In the van: a wide safari hat, big sunglasses, a gold paint pen, new papyrus and the show script: 'Rex opens the secret chamber and finds the scarab.' Dina's camera kept filming in the dark: at 4:41 PM a hand with a red-dot wristband reaches into the case.",
+      "fromPrevious": "Rex's broken alibi.",
+      "toNext": "The rehearsal at the Sphinx is tonight."
+    },
+    {
+      "caseId": "s7_ep11",
+      "title": "The Secret Chamber",
+      "question": "Can the detective prove it was Rex?",
+      "solution": "At the rehearsal, with the wristband, the train ticket, the hat and the script, Rex admits it all: the copy, the dark, the curse notes, the plan for Friday night. The scarab is inside the 'secret chamber' box, somewhere among the props.",
+      "fromPrevious": "The hat, the pen, the script and the footage.",
+      "toNext": "Sixteen crates are backstage. Which one holds the chamber?"
+    },
+    {
+      "caseId": "s7_ep12",
+      "title": "The Queen's Gallery",
+      "question": "Where is the real scarab, and is it really the real one?",
+      "solution": "Dina's prop list leads to the right crate. The scarab inside weighs 52 grams and has the chip on its left leg: the real one. It goes home to the new gallery, and the five letters spell TRUTH.",
+      "fromPrevious": "Rex's confession.",
+      "toNext": "The season ends."
+    }
+  ],
+  "mysteryQuestions": [
+    {
+      "question": "Is the scarab in the museum the real one?",
+      "raisedIn": "s7_ep01",
+      "answeredIn": "s7_ep01",
+      "answer": "No: it weighs 31 grams, not 52, and has a blue lotus under it."
+    },
+    {
+      "question": "When was it swapped?",
+      "raisedIn": "s7_ep01",
+      "answeredIn": "s7_ep01",
+      "answer": "Monday, 4:40 to 4:42 PM, in the dark during the filming."
+    },
+    {
+      "question": "What does the curse note say?",
+      "raisedIn": "s7_ep01",
+      "answeredIn": "s7_ep02",
+      "answer": "BEWARE."
+    },
+    {
+      "question": "Who leaves the notes signed with a cat?",
+      "raisedIn": "s7_ep02",
+      "answeredIn": "s7_ep07",
+      "answer": "Salma Mahmoud, the felucca captain's daughter."
+    },
+    {
+      "question": "Who made the copy?",
+      "raisedIn": "s7_ep01",
+      "answeredIn": "s7_ep03",
+      "answer": "Uncle Farid, whose mark is a blue lotus."
+    },
+    {
+      "question": "Who bought the copy?",
+      "raisedIn": "s7_ep03",
+      "answeredIn": "s7_ep11",
+      "answer": "Rex Halden, in a safari hat and sunglasses."
+    },
+    {
+      "question": "Is the curse real?",
+      "raisedIn": "s7_ep02",
+      "answeredIn": "s7_ep04",
+      "answer": "No: the notes are new papyrus and new gold paint, tied up by a person."
+    },
+    {
+      "question": "Is Uncle Farid the thief?",
+      "raisedIn": "s7_ep03",
+      "answeredIn": "s7_ep06",
+      "answer": "No: he was at the gift shop at 4:05 and at a school play from 4:30 to 5:30."
+    },
+    {
+      "question": "Why did Salma hide?",
+      "raisedIn": "s7_ep07",
+      "answeredIn": "s7_ep08",
+      "answer": "She was afraid her father would lose his boat work."
+    },
+    {
+      "question": "What is happening on Friday night?",
+      "raisedIn": "s7_ep08",
+      "answeredIn": "s7_ep10",
+      "answer": "Rex's live show, where he plans to 'find' the scarab in a secret chamber."
+    },
+    {
+      "question": "Was Rex really in Alexandria on Sunday afternoon?",
+      "raisedIn": "s7_ep05",
+      "answeredIn": "s7_ep09",
+      "answer": "No: his train arrived in Cairo at 1:30 PM."
+    },
+    {
+      "question": "Whose hand took the scarab in the dark?",
+      "raisedIn": "s7_ep01",
+      "answeredIn": "s7_ep10",
+      "answer": "A hand with a black wristband with a red dot: Rex's."
+    },
+    {
+      "question": "Where is the real scarab?",
+      "raisedIn": "s7_ep01",
+      "answeredIn": "s7_ep12",
+      "answer": "In the fake 'secret chamber' box, in a prop crate backstage at Giza."
+    }
+  ],
+  "clueThreads": [
+    {
+      "from": "s7_ep01_c1",
+      "to": [
+        "s7_ep03_m3"
+      ],
+      "meaning": "The real scarab weighs 52 grams and has a chip on its left leg; the copy weighs 31."
+    },
+    {
+      "from": "s7_ep01_c2",
+      "to": [
+        "s7_ep03_m1"
+      ],
+      "meaning": "The blue lotus painted under the copy."
+    },
+    {
+      "from": "s7_ep01_e1",
+      "to": [
+        "s7_ep02_m3"
+      ],
+      "meaning": "Shown for 'Is the scarab really gone?'."
+    },
+    {
+      "from": "s7_ep01_e3",
+      "to": [
+        "s7_ep02_m1",
+        "s7_ep02_m2"
+      ],
+      "meaning": "The folded note: six gold signs on new papyrus."
+    },
+    {
+      "from": "s7_ep02_c1",
+      "to": [
+        "s7_ep04_m3"
+      ],
+      "meaning": "The picture-writing alphabet card (the key to every note)."
+    },
+    {
+      "from": "s7_ep02_c2",
+      "to": [
+        "s7_ep04_m1",
+        "s7_ep04_final"
+      ],
+      "meaning": "The curse note says BEWARE, in gold paint on papyrus."
+    },
+    {
+      "from": "s7_ep02_c3",
+      "to": [
+        "s7_ep04_m3"
+      ],
+      "meaning": "A friendly note left at the gate for the detective, signed with a cat."
+    },
+    {
+      "from": "s7_ep02_e4",
+      "to": [
+        "s7_ep03_m2"
+      ],
+      "meaning": "The cat note says HAT: look for a man in a hat."
+    },
+    {
+      "from": "s7_ep03_c2",
+      "to": [
+        "s7_ep04_m2",
+        "s7_ep05_m2"
+      ],
+      "meaning": "Sunday, 5 PM: the buyer in a safari hat and sunglasses."
+    },
+    {
+      "from": "s7_ep03_c3",
+      "to": [
+        "s7_ep05_m1"
+      ],
+      "meaning": "Farid has the scarab's mould: a suspect."
+    },
+    {
+      "from": "s7_ep03_e1",
+      "to": [
+        "s7_ep05_m2"
+      ],
+      "meaning": "Shown for 'Who bought the copy?': Sunday, 5 PM, the heaviest copy, cash."
+    },
+    {
+      "from": "s7_ep04_c2",
+      "to": [
+        "s7_ep06_m3"
+      ],
+      "meaning": "The tall man in a safari hat (the buyer and the gate-note man)."
+    },
+    {
+      "from": "s7_ep04_c3",
+      "to": [
+        "s7_ep06_m3"
+      ],
+      "meaning": "The cat note says RED DOT."
+    },
+    {
+      "from": "s7_ep04_e4",
+      "to": [
+        "s7_ep05_m2"
+      ],
+      "meaning": "Shown for 'Is the curse not real?': a person made the notes."
+    },
+    {
+      "from": "s7_ep05_c1",
+      "to": [
+        "s7_ep06_m1",
+        "s7_ep06_final"
+      ],
+      "meaning": "Rex's photo: Farid at a museum door at 4:05 PM. Which door?"
+    },
+    {
+      "from": "s7_ep05_c3",
+      "to": [
+        "s7_ep07_m1"
+      ],
+      "meaning": "Rex's live show is next Friday night at Giza."
+    },
+    {
+      "from": "s7_ep05_e4",
+      "to": [
+        "s7_ep06_m2"
+      ],
+      "meaning": "Monday at the museum: the dark was from 4:40 to 4:42 PM."
+    },
+    {
+      "from": "s7_ep07_c1",
+      "to": [
+        "s7_ep08_m2",
+        "s7_ep08_final"
+      ],
+      "meaning": "Monday, 9 PM: the TV crew on Captain Mahmoud's felucca."
+    },
+    {
+      "from": "s7_ep07_c3",
+      "to": [
+        "s7_ep08_m1"
+      ],
+      "meaning": "The last cat note: 'Where the city looks small'."
+    },
+    {
+      "from": "s7_ep07_e1",
+      "to": [
+        "s7_ep08_m2"
+      ],
+      "meaning": "Shown for 'Nothing happened on our boat.'"
+    },
+    {
+      "from": "s7_ep07_e4",
+      "to": [
+        "s7_ep08_m2"
+      ],
+      "meaning": "Shown for 'I did not write any notes.': her name in five signs."
+    },
+    {
+      "from": "s7_ep08_c2",
+      "to": [
+        "s7_ep09_m1",
+        "s7_ep10_final"
+      ],
+      "meaning": "'The scarab is safe. Friday night, live, by the Sphinx.'"
+    },
+    {
+      "from": "s7_ep08_c3",
+      "to": [
+        "s7_ep10_m3"
+      ],
+      "meaning": "Salma saw the red-dot wristband on the man on the boat."
+    },
+    {
+      "from": "s7_ep09_c3",
+      "to": [
+        "s7_ep11_final"
+      ],
+      "meaning": "Rex's ticket is for the 11 AM train, not the 6 PM one; it arrives at 1:30 PM."
+    },
+    {
+      "from": "s7_ep09_e4",
+      "to": [
+        "s7_ep10_m2",
+        "s7_ep11_final"
+      ],
+      "meaning": "Shown for 'Rex came on Sunday evening': he was in Cairo at 1:30 PM."
+    },
+    {
+      "from": "s7_ep10_c1",
+      "to": [
+        "s7_ep11_final"
+      ],
+      "meaning": "The safari hat, sunglasses and gold pen in the van."
+    },
+    {
+      "from": "s7_ep10_c2",
+      "to": [
+        "s7_ep11_m1",
+        "s7_ep11_m2",
+        "s7_ep12_m1"
+      ],
+      "meaning": "The script: Rex opens the secret chamber and finds the scarab."
+    },
+    {
+      "from": "s7_ep10_c3",
+      "to": [
+        "s7_ep11_final"
+      ],
+      "meaning": "The dark footage: a red-dot wristband at the case at 4:41 PM."
+    },
+    {
+      "from": "s7_ep10_e1",
+      "to": [
+        "s7_ep11_final"
+      ],
+      "meaning": "Shown for 'A man in a safari hat? Not me!'"
+    },
+    {
+      "from": "s7_ep10_e2",
+      "to": [
+        "s7_ep11_final"
+      ],
+      "meaning": "Shown for 'Friday is just a show!'"
+    },
+    {
+      "from": "s7_ep10_e3",
+      "to": [
+        "s7_ep11_final"
+      ],
+      "meaning": "Shown for 'Nobody can see in the dark!'"
+    },
+    {
+      "from": "s7_ep10_e4",
+      "to": [
+        "s7_ep11_m1"
+      ],
+      "meaning": "Rex's plan for Friday: a fake find in a secret chamber."
+    },
+    {
+      "from": "s7_ep11_c2",
+      "to": [
+        "s7_ep12_m1"
+      ],
+      "meaning": "The chamber box is in one of the prop crates."
+    },
+    {
+      "from": "s7_ep11_c3",
+      "to": [
+        "s7_ep12_m1"
+      ],
+      "meaning": "Rex carried a second stone box to the crates himself: the crate he packed."
+    },
+    {
+      "from": "s7_ep11_e1",
+      "to": [
+        "s7_ep12_m1"
+      ],
+      "meaning": "The empty stage box came from crate 1."
+    },
+    {
+      "from": "s7_ep11_e2",
+      "to": [
+        "s7_ep12_m1"
+      ],
+      "meaning": "The way backstage: sixteen prop crates."
+    },
+    {
+      "from": "s7_ep11_e3",
+      "to": [
+        "s7_ep12_m1"
+      ],
+      "meaning": "What Rex carried: a second stone box, alone."
+    },
+    {
+      "from": "s7_ep11_e4",
+      "to": [
+        "s7_ep12_final"
+      ],
+      "meaning": "Rex's confession: his curse was a lie; Salma's word is the opposite."
+    }
+  ],
+  "timeline": [
+    {
+      "when": "Two months ago",
+      "what": "Rex Halden's channel tells him: the next Lost Treasures must be a big find, or the show ends."
+    },
+    {
+      "when": "Last month",
+      "what": "Dr. Layla gives Rex's crew a permit to film the Sun Queen's Scarab on Monday, 3 to 5 PM."
+    },
+    {
+      "when": "Sunday, 11 AM",
+      "what": "Rex takes the train from Alexandria. It arrives at Ramses Station at 1:30 PM."
+    },
+    {
+      "when": "Sunday, 5 PM",
+      "what": "In a safari hat, sunglasses and a red-dot wristband, Rex buys the heaviest copy at Farid's shop, for cash, in a plain box."
+    },
+    {
+      "when": "Monday, 3 PM",
+      "what": "The crew starts filming in the restoration room: Layla, Karim, Rex and Dina are there."
+    },
+    {
+      "when": "Monday, 4:05 PM",
+      "what": "Farid delivers copies to the museum gift shop and signs the delivery note."
+    },
+    {
+      "when": "Monday, 4:30 to 5:30 PM",
+      "what": "Farid watches his grandson's school play in Al-Azhar Park."
+    },
+    {
+      "when": "Monday, 4:40 PM",
+      "what": "The glass case is open for a close-up. Rex pulls the light plug with his foot."
+    },
+    {
+      "when": "Monday, 4:41 PM",
+      "what": "In the dark, Rex swaps the scarab for the copy and leaves the curse note under it. Dina's camera keeps filming in night mode."
+    },
+    {
+      "when": "Monday, 4:42 PM",
+      "what": "The lights come back on. Layla closes the case."
+    },
+    {
+      "when": "Monday, 9 PM",
+      "what": "On Captain Mahmoud's felucca, Rex says on the phone: 'The scarab is safe. Friday night, live, by the Sphinx.' Salma hears."
+    },
+    {
+      "when": "Monday night",
+      "what": "Rex keeps the real scarab with him, wrapped and safe, while his crew films in Luxor."
+    },
+    {
+      "when": "Tuesday, 8 AM",
+      "what": "Layla weighs the scarab: 31 grams. The case begins."
+    },
+    {
+      "when": "Tuesday, noon",
+      "what": "Salma leaves her first cat note for 'the detective' at the museum gate."
+    },
+    {
+      "when": "Wednesday, 6 AM",
+      "what": "Rex, in the safari hat, ties a second curse note to the door of Bab Zuweila."
+    },
+    {
+      "when": "Tuesday (week 1)",
+      "what": "Cases 01-03: the copy, the BEWARE note, the cat note HAT, Farid's lotus shop."
+    },
+    {
+      "when": "Wednesday (week 1)",
+      "what": "Cases 04-06: the gate note at 6 AM, Rex at Cairo Tower, Farid cleared."
+    },
+    {
+      "when": "Thursday (week 1)",
+      "what": "Cases 07-08: the felucca after school, Salma found on the Citadel terrace at 5 PM."
+    },
+    {
+      "when": "Friday (week 1)",
+      "what": "Case 09: Rex's train alibi breaks at Ramses Station. Rex's crew is filming in Luxor until next Thursday."
+    },
+    {
+      "when": "Thursday (week 2), 9 AM",
+      "what": "Case 10: the crew is back; Dina opens the van."
+    },
+    {
+      "when": "Thursday (week 2), 6 PM",
+      "what": "At Giza, Rex carries the second chamber box, with the scarab inside, into crate 14 himself."
+    },
+    {
+      "when": "Thursday (week 2), 9 PM",
+      "what": "At the Giza rehearsal, Rex is caught."
+    },
+    {
+      "when": "Sunday (week 2), opening day",
+      "what": "The real scarab goes back into the new Sun Queen gallery."
+    }
+  ],
+  "englishReview": [
+    {
+      "caseId": "s7_ep01",
+      "level": "A1 (ages 8-10)",
+      "verdict": "Fits.",
+      "notes": [
+        "Weights (31 vs 52 grams) and one time (4:40) carry the case; every line is one short sentence.",
+        "'Scarab', 'chip' and 'close-up' are in the glossary; the lotus/papyrus decoy is described in the letter.",
+        "The final asks for 4:40 PM as 0440, the season's HHMM rule, with kind feedback for 1640.",
+        "Review 2 (2026-12-06): Rookie rule ≤10 words a sentence and letters under 80 words met; idioms made literal; key phrases unified; glossary rebuilt per case."
+      ]
+    },
+    {
+      "caseId": "s7_ep02",
+      "level": "A1",
+      "verdict": "Fits.",
+      "notes": [
+        "Decoding is fully keyed: the needed card lines are inside each letter, so no outside knowledge.",
+        "BEWARE and HAT are short; the picture final turns a decoded word into a thing to tap.",
+        "Karim's talk is emotional but short; 'quail chick' and 'vulture' are glossary words.",
+        "Review 2 (2026-12-06): Rookie rule ≤10 words a sentence and letters under 80 words met; idioms made literal; key phrases unified; glossary rebuilt per case."
+      ]
+    },
+    {
+      "caseId": "s7_ep03",
+      "level": "A1-A2",
+      "verdict": "Fits.",
+      "notes": [
+        "The price card (18/24/31 g) is a clear compare-and-choose text.",
+        "'Mould' is explained by the search line; witness answers stay one sentence each.",
+        "Farid becomes a suspect without any line calling him guilty.",
+        "Review 2 (2026-12-06): Rookie rule ≤10 words a sentence and letters under 80 words met; idioms made literal; key phrases unified; glossary rebuilt per case."
+      ]
+    },
+    {
+      "caseId": "s7_ep04",
+      "level": "A1-A2",
+      "verdict": "Fits.",
+      "notes": [
+        "Place words (on, below, beside) drive the traces; 'sticky' and 'scrap' are glossed.",
+        "The final contrasts old/new and 3,000 years ago/today: a fact-versus-guess question.",
+        "The cat note gives only the five sign lines it needs.",
+        "Review 2 (2026-12-06): Rookie rule ≤10 words a sentence and letters under 80 words met; idioms made literal; key phrases unified; glossary rebuilt per case."
+      ]
+    },
+    {
+      "caseId": "s7_ep05",
+      "level": "A2",
+      "verdict": "Fits.",
+      "notes": [
+        "Rex's lines are friendly and slightly pushy; his false claim (6 PM train) is stated plainly for Case 09.",
+        "The poster choice is told apart by things named in words (mask vs scarab, night vs day).",
+        "The order final mixes clock times and 'two minutes later'; the Sunday decoy teaches reading the day.",
+        "Review 2 (2026-12-06): Rookie rule ≤10 words a sentence and letters under 80 words met; idioms made literal; key phrases unified; glossary rebuilt per case."
+      ]
+    },
+    {
+      "caseId": "s7_ep06",
+      "level": "A2",
+      "verdict": "Fits.",
+      "notes": [
+        "Alibi language: from 4:30 to 5:30, between, at 4:40.",
+        "The wristband choice is by count and shape (one dot, three dots, a stripe), never colour alone.",
+        "The final talk lets the player clear Farid with two cards; no wrong answers.",
+        "Review 2 (2026-12-06): Rookie rule ≤10 words a sentence and letters under 80 words met; idioms made literal; key phrases unified; glossary rebuilt per case."
+      ]
+    },
+    {
+      "caseId": "s7_ep07",
+      "level": "A1-A2",
+      "verdict": "Fits.",
+      "notes": [
+        "Search lines use by, in, next to, under; the booking book is the one with days and times.",
+        "The SALMA decode repeats a sign (vulture twice) and the hint says so without the name.",
+        "Captain Mahmoud's worry is told simply; no blame on him.",
+        "Review 2 (2026-12-06): Rookie rule ≤10 words a sentence and letters under 80 words met; idioms made literal; key phrases unified; glossary rebuilt per case."
+      ]
+    },
+    {
+      "caseId": "s7_ep08",
+      "level": "A2",
+      "verdict": "Fits.",
+      "notes": [
+        "Salma's story uses first, then, at about, when: the order puzzle reads it back, with one 'did not happen' decoy.",
+        "The key sentence 'The scarab is safe. Friday night, live, by the Sphinx.' is word for word the same across 08, 10 and 11.",
+        "BRAVE tiles are given as signs found in each mission, keyed in the letter.",
+        "Review 2 (2026-12-06): Rookie rule ≤10 words a sentence and letters under 80 words met; idioms made literal; key phrases unified; glossary rebuilt per case."
+      ]
+    },
+    {
+      "caseId": "s7_ep09",
+      "level": "A2",
+      "verdict": "Fits.",
+      "notes": [
+        "Departures/arrivals is taught in Nour's line before it is asked.",
+        "The record compare has one mismatching line (the train); the final reads a timetable to 1:30 PM as 0130.",
+        "Rex is absent; his words come from Nour's note, keeping the culprit unseen until Case 11.",
+        "Review 2 (2026-12-06): Rookie rule ≤10 words a sentence and letters under 80 words met; idioms made literal; key phrases unified; glossary rebuilt per case."
+      ]
+    },
+    {
+      "caseId": "s7_ep10",
+      "level": "A2",
+      "verdict": "Fits.",
+      "notes": [
+        "Dina's note is short location English; the footage compare is read back as four one-line changes.",
+        "The plan final contrasts four plans; the right one needs Salma's line and the script together.",
+        "'Script', 'night mode' and 'rehearsal' are glossed.",
+        "Review 2 (2026-12-06): Rookie rule ≤10 words a sentence and letters under 80 words met; idioms made literal; key phrases unified; glossary rebuilt per case."
+      ]
+    },
+    {
+      "caseId": "s7_ep11",
+      "level": "A2",
+      "verdict": "Fits.",
+      "notes": [
+        "The confession is calm and sorry; no threat, no fear.",
+        "Trace lines (from, to the right, the same way) point backstage; one agreeing witness pair only.",
+        "The player shows four cards gathered over six cases: the season's long-range payoff.",
+        "Review 2 (2026-12-06): Rookie rule ≤10 words a sentence and letters under 80 words met; idioms made literal; key phrases unified; glossary rebuilt per case."
+      ]
+    },
+    {
+      "caseId": "s7_ep12",
+      "level": "A1-A2",
+      "verdict": "Fits.",
+      "notes": [
+        "Before/after/last of all drive the order puzzle; the decoy 'turn off the lights' echoes the season's trick.",
+        "The real scarab is chosen by the chip (and 52 g), recalled from Case 01.",
+        "TRUTH tiles are given out of order (H U T R T) so the list never spells the answer; hints no longer name the first letter.",
+        "Review 2 (2026-12-06): Rookie rule ≤10 words a sentence and letters under 80 words met; idioms made literal; key phrases unified; glossary rebuilt per case."
+      ]
+    }
+  ],
+  "notes": [
+    "Planned by Claude Code with tool/season_planner (PLAYBOOK.md) from the input 'Season 7, Cairo'. Not released: not in SeasonCatalog.",
+    "The Sun Queen, her scarab, Lost Treasures, Farid's shop, the Nile Palm Hotel and every person are made up. Every location is a real place in Cairo.",
+    "Picture-writing uses a children's museum-shop alphabet card (one sign for each English letter, as such cards do); the key is always given in the game's words, never needed from outside knowledge.",
+    "No mummies, no tombs opened, nothing frightening: the 'curse' is only notes and rumours, and every one is answered by evidence.",
+    "Calendar: week 1 Tuesday-Friday holds Cases 01-09; the crew is in Luxor until Thursday of week 2 (Cases 10-11); Rex's live show is Friday of week 2; the gallery opens on Sunday of week 2, twelve days after Case 01.",
+    "Clue distance (user rule, 2026-12-06): a clue or evidence is used at most two cases after the case that gives it. A fact needed later is given again in that case's own words."
+  ]
+}

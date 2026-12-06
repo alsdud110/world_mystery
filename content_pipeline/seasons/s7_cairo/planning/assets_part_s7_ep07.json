@@ -1,0 +1,102 @@
+[
+  {
+    "assetId": "s7_cairo.asset.c07_dock_search",
+    "type": "scene",
+    "use": "puzzle",
+    "subject": "s7_cairo.c07_dock_search",
+    "caseIds": ["s7_ep07"],
+    "description": "M1's search: Captain Mahmoud's felucca dock on the Nile Corniche in the late afternoon (the three finds are cut-outs laid by the app).",
+    "prompt": "A wooden boat dock on the Nile in Cairo in warm late-afternoon light, seen from the dock planks so the dock runs across the whole picture, the wide river and the far bank with palm trees and pale buildings behind. On the left (4 to 27 percent of the width, 20 to 58 percent of the height), a small plain wooden hut with a closed door; in front of it, a long low wooden bench (6 to 28 percent of the width, 62 to 79 percent of the height), its seat plain and empty. In the lower middle, on the planks, a big coil of thick rope (38 to 50 percent of the width, 74 to 90 percent of the height) and right next to it a round open woven basket (51 to 62 percent of the width, 70 to 88 percent of the height), the inside of the basket just visible and empty. Right of centre, a tall wooden dock post (66 to 76 percent of the width, from 12 percent of the height down to the planks); near its top hangs an old brass lantern (65 to 77 percent of the width, 15 to 31 percent of the height); the post below the lantern is plain wood (66 to 76 percent, 33 to 55 percent of the height). On the far right (79 to 100 percent of the width, 6 to 88 percent of the height), a moored felucca sailboat with a tall slanted white sail. Leave the bench seat, the inside of the basket and the post under the lantern plain (the game lays things there). No people, no text, letters or numbers anywhere.",
+    "stylePreset": "cairo_scene",
+    "width": 1536,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_07_cairo/cases/case_07/dock_search.webp",
+    "references": ["s7_cairo.asset.felucca_dock"],
+    "status": "planned",
+    "notes": [
+      "Drawn for M1's search; the same dock as the place picture felucca_dock.webp (referenced for its look), with this layout.",
+      "UNMEASURED: the find areas and empty spots in s7_ep07_m1's play.search are where this prompt puts things; measure them on the made picture."
+    ]
+  },
+  {
+    "assetId": "s7_cairo.asset.c07_find_booking_book",
+    "type": "object",
+    "use": "puzzle",
+    "subject": "s7_ep07_e1",
+    "caseIds": ["s7_ep07"],
+    "description": "M1's find and e1: Captain Mahmoud's booking book, open, its pages blank (the game writes the Monday line).",
+    "prompt": "An old cloth-bound booking book lying open, seen from above at a low angle, a faded blue cover with worn corners, a pencil tucked in its spine, a few pages with neat empty ruled lines, slightly water-stained at one edge. The pages are blank: no writing, no letters, no numbers. Alone on a plain flat pure white background with nothing else in the picture, the whole thing inside the frame with a clear white margin all round, to lie on a wooden bench.",
+    "stylePreset": "object",
+    "width": 1024,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_07_cairo/cases/case_07/find_booking_book.webp",
+    "references": [],
+    "status": "planned",
+    "notes": [
+      "Trim to the object after making; the plan's pixels follow the trimmed file.",
+      "Made on a plain white background (gpt-image-2 makes no transparency); the background is cut away after making, before the search is measured: the game lays it on the scene as a cut-out."
+    ]
+  },
+  {
+    "assetId": "s7_cairo.asset.c07_find_crayons",
+    "type": "object",
+    "use": "puzzle",
+    "subject": "s7_cairo.c07_find_crayons",
+    "caseIds": ["s7_ep07"],
+    "description": "M1's find: a small handful of worn-down orange crayons.",
+    "prompt": "A small loose handful of five wax crayons, all of them orange, worn short from use, their paper wrappers torn, one broken in two, seen from above at a low angle. Alone on a plain flat pure white background with nothing else in the picture, the whole thing inside the frame with a clear white margin all round, to lie inside a woven basket. No letters or numbers.",
+    "stylePreset": "object",
+    "width": 1024,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_07_cairo/cases/case_07/find_crayons.webp",
+    "references": [],
+    "status": "planned",
+    "notes": [
+      "Trim after making; the plan's pixels follow the trimmed file.",
+      "Made on a plain white background; the background is cut away after making, before the search is measured: the game lays it on the scene as a cut-out."
+    ]
+  },
+  {
+    "assetId": "s7_cairo.asset.c07_find_cat_drawing",
+    "type": "object",
+    "use": "puzzle",
+    "subject": "s7_cairo.c07_find_cat_drawing",
+    "caseIds": ["s7_ep07"],
+    "description": "M1's find: a page torn from a sketchbook with the small sitting cat of the cat notes, in orange crayon (no signs on it).",
+    "prompt": "A single page torn from a child's sketchbook, off-white drawing paper with one ragged torn edge, pinned with one small brass pin at its top. On it, in orange crayon, one small simple sitting cat seen from the side, its tail curled round its feet, drawn in the same way as the cat on the reference note. Nothing else on the page: no signs, no letters, no numbers. Seen straight on. Alone on a plain flat pure white background with nothing else in the picture, the whole thing inside the frame with a clear white margin all round, to hang on a wooden post.",
+    "stylePreset": "object",
+    "width": 1024,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_07_cairo/cases/case_07/find_cat_drawing.webp",
+    "references": ["s7_cairo.asset.cat_note_hat"],
+    "status": "planned",
+    "notes": [
+      "The cat must be the cat of cat_note_hat.webp (referenced): the same small sitting cat in orange crayon, so the player sees one hand drew both.",
+      "Trim after making; the background is cut away before the search is measured: the game lays it on the scene as a cut-out."
+    ]
+  },
+  {
+    "assetId": "s7_cairo.asset.c07_deck_traces",
+    "type": "scene",
+    "use": "puzzle",
+    "subject": "s7_cairo.c07_deck_traces",
+    "caseIds": ["s7_ep07"],
+    "description": "M3's traces: the deck of Captain Mahmoud's felucca seen from the side, with orange crayon bits by the mast, small bare footprints to the front and the cat painted on the sail bag.",
+    "prompt": "The open wooden deck of a Nile felucca sailboat, seen from the side at deck height so the boat runs across the whole picture: the back of the boat on the left, the front of the boat on the right, the river and the far bank of Cairo behind in warm afternoon light. On the left (4 to 27 percent of the width, 39 to 84 percent of the height), the back of the boat: a wooden tiller and a low captain's seat. Left of centre (36 to 50 percent of the width, 55 to 82 percent of the height), two round clay water jars standing on the deck. Just right of centre, the tall wooden mast (53 to 57 percent of the width, from the top of the picture down to 82 percent of the height), the white sail tied up along it. At the foot of the mast on the deck, a few small broken bits of orange crayon (51 to 62 percent of the width, 84 to 94 percent of the height). From the mast towards the front, a clear trail of small bare child's footprints in fine dust on the planks (63 to 81 percent of the width, 76 to 90 percent of the height), walking to the right. On the right, near the front, a folded canvas sail bag (80 to 92 percent of the width, 47 to 74 percent of the height) with one small simple sitting cat painted on it in orange. At the very front of the boat, on the deck below and right of the bag, a flat faded cushion (82 to 99 percent of the width, 76 to 92 percent of the height). No people, no text, letters or numbers anywhere.",
+    "stylePreset": "cairo_scene",
+    "width": 1536,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_07_cairo/cases/case_07/deck_traces.webp",
+    "references": ["s7_cairo.asset.felucca_deck", "s7_cairo.asset.c07_find_cat_drawing"],
+    "status": "planned",
+    "notes": [
+      "Drawn for M3's traces; the same felucca as the place picture felucca_deck.webp (referenced), seen from the side. The cat on the sail bag is the notes' cat (c07_find_cat_drawing referenced).",
+      "UNMEASURED: s7_ep07_m3's trace, place and other areas are where this prompt puts things; measure them on the made picture."
+    ]
+  }
+]

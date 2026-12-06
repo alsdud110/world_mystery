@@ -1,0 +1,892 @@
+{
+  "schemaVersion": 1,
+  "caseId": "s7_ep08",
+  "seasonId": "s7_cairo",
+  "number": 8,
+  "actId": "act2",
+  "title": "The Girl Who Drew Cats",
+  "synopsis": [
+    "Salma hides where the city looks small.",
+    "She heard something on Monday night."
+  ],
+  "goal": "Find Salma and learn what she heard, and why she hid.",
+  "characters": [
+    "nour_hassan",
+    "salma_mahmoud",
+    "mahmoud_ali"
+  ],
+  "locations": [
+    "citadel",
+    "nile_corniche"
+  ],
+  "missions": [
+    {
+      "missionId": "s7_ep08_m1",
+      "slot": "m1",
+      "placeId": "s7_cairo.citadel_terrace",
+      "puzzle": {
+        "paletteId": "scene_explore_choose",
+        "surface": "mission",
+        "engineTable": "explores",
+        "missionType": "multipleChoice",
+        "answerSpec": {
+          "answer": "cannon",
+          "options": [
+            {
+              "id": "cannon",
+              "label": "Behind the old cannon"
+            },
+            {
+              "id": "arches",
+              "label": "Under the arches",
+              "feedback": "A newspaper and a big umbrella. Does Salma carry those?"
+            },
+            {
+              "id": "telescope",
+              "label": "By the telescope",
+              "feedback": "A football and a cap. Look for her bag and her cats."
+            }
+          ]
+        },
+        "assetNeeds": [
+          "s7_cairo.asset.c08_terrace_explore",
+          "s7_cairo.asset.c08_hide_cannon",
+          "s7_cairo.asset.c08_hide_arches",
+          "s7_cairo.asset.c08_hide_telescope"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "Played as a look round (ExploreScene) on the Citadel terrace: the guide board (the document) says the city looks small from here and names three quiet corners; the captain's words say Salma always carries her cloth bag of crayons and draws cats when she is sad. Once the board is read, the far end of the terrace opens the choice board.",
+          "The three corner pictures are told apart by things, never by colour: a small cloth bag and cats drawn on the stone (Salma's), a newspaper and a big umbrella, a football and a cap. Salma herself is only half seen behind the cannon (her plait and the bag's strap), so the picture is a hiding place, not a face.",
+          "Areas, marks and guideAt read off the made terrace_explore.webp on its 50-pixel grid sheet (2026-12-06): the guide board on its stand, the city over the low wall, the mosque, the crayon on the stones, the far end with the cannon, arches and telescope. The corner pictures are choices and need no areas."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s7_ep07_c3",
+          "use": "answerDerivation",
+          "note": "\"Where the city looks small\": the guide board says the whole city looks small from this terrace."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s7_ep08_c1",
+        "evidence": "s7_ep08_e1"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "application",
+        "objective": "안내판(From here, the whole city looks small.)과 선장의 말(She always carries her cloth bag of crayons. When she is sad, she draws cats.)을 읽고, 세 구석 그림 중 살마가 숨은 곳을 고른다.",
+        "skill": "sentenceMeaning",
+        "expressions": [
+          "the whole city looks small",
+          "always carries her cloth bag",
+          "When she is sad, she draws cats."
+        ]
+      },
+      "play": {
+        "title": "Where the City Looks Small",
+        "location": "THE CITADEL TERRACE",
+        "story": [
+          "The Citadel stands on a hill over old Cairo.",
+          "Its terrace is high and windy.",
+          "Captain Mahmoud walks fast. \"Salma! Salma!\""
+        ],
+        "letterIntro": "The guide board, and the captain's words:",
+        "letter": "THE CITADEL TERRACE\nFrom here, the whole city looks small.\nThree quiet corners: the cannon, the arches, the telescope.\nCaptain Mahmoud says:\n\"Salma always carries her cloth bag of crayons.\"\n\"When she is sad, she draws cats.\"",
+        "question": "Salma is hiding in a quiet corner. Which one?",
+        "hints": [
+          "Read the guide board. Then look at the three corners.",
+          "What does Salma always carry? What does she draw?"
+        ],
+        "successMessage": "Salma is behind the old cannon!",
+        "transition": [
+          "Salma looks up from her sketchbook.",
+          "She does not speak. She draws two signs and circles them.",
+          "A foot and a mouth."
+        ],
+        "mapX": 0.68,
+        "mapY": 0.62,
+        "clue": {
+          "title": "Salma on the Citadel Terrace",
+          "value": "BEHIND THE OLD CANNON",
+          "note": "Salma hid on the Citadel terrace, behind the old cannon. From there, the city looks small.",
+          "symbol": "map"
+        },
+        "evidence": {
+          "name": "Salma's Sketchbook",
+          "icon": "feather",
+          "description": "Salma's sketchbook. Every page has cats in orange crayon.",
+          "inscription": "Two signs, circled: a foot and a mouth."
+        },
+        "explore": {
+          "picture": {
+            "file": "assets/seasons/season_07_cairo/cases/case_08/terrace_explore.webp",
+            "pixels": {
+              "width": 1536,
+              "height": 1024
+            },
+            "measuredOn": "sha256:188593303b3b1686d578cf28995c7a930d53fd4e605358ce2ccdfd4d3d97a3dc"
+          },
+          "place": "The Citadel terrace",
+          "task": "Look around the terrace. Find the guide board.",
+          "nextTask": "Where is Salma? Check the quiet corners.",
+          "missLine": "Nothing here. Find the guide board first.",
+          "guideAt": [
+            800,
+            700
+          ],
+          "spots": [
+            {
+              "id": "board",
+              "kind": "document",
+              "title": "THE GUIDE BOARD",
+              "label": "A guide board on a stand",
+              "areas": [
+                [
+                  85,
+                  400,
+                  435,
+                  935
+                ]
+              ],
+              "mark": [
+                270,
+                540
+              ]
+            },
+            {
+              "id": "view",
+              "kind": "note",
+              "title": "THE VIEW",
+              "label": "The low wall over the city",
+              "areas": [
+                [
+                  440,
+                  330,
+                  1095,
+                  500
+                ]
+              ],
+              "mark": [
+                740,
+                440
+              ],
+              "line": "Roofs, domes and the river. The whole city looks small!"
+            },
+            {
+              "id": "mosque",
+              "kind": "note",
+              "title": "THE GREAT MOSQUE",
+              "label": "A big dome with thin towers",
+              "areas": [
+                [
+                  1100,
+                  20,
+                  1490,
+                  380
+                ]
+              ],
+              "mark": [
+                1290,
+                240
+              ],
+              "line": "The great mosque. Its domes shine in the sun."
+            },
+            {
+              "id": "crayon",
+              "kind": "note",
+              "title": "A CRAYON",
+              "label": "Something small on the stones",
+              "areas": [
+                [
+                  700,
+                  855,
+                  780,
+                  935
+                ]
+              ],
+              "mark": [
+                737,
+                898
+              ],
+              "line": "An orange crayon on the stones! Someone with crayons passed here."
+            },
+            {
+              "id": "corners",
+              "kind": "choice",
+              "title": "THE QUIET CORNERS",
+              "label": "The far end of the terrace",
+              "areas": [
+                [
+                  1110,
+                  385,
+                  1516,
+                  680
+                ]
+              ],
+              "mark": [
+                1300,
+                520
+              ],
+              "requires": "board",
+              "lockedLine": "Three quiet corners. Which one? Read the guide board first.",
+              "unreadLine": "Read the guide board first."
+            }
+          ],
+          "others": [
+            {
+              "label": "The terrace stones",
+              "areas": [
+                [
+                  440,
+                  945,
+                  1536,
+                  1024
+                ]
+              ],
+              "line": "Old stones, warm from the sun. Look at the corners."
+            }
+          ],
+          "choiceTitle": "THE THREE CORNERS",
+          "choiceHow": "Where are Salma's things? Tap one corner.",
+          "choicePixels": {
+            "width": 1536,
+            "height": 1024
+          },
+          "choices": [
+            {
+              "optionId": "cannon",
+              "picture": "assets/seasons/season_07_cairo/cases/case_08/hide_cannon.webp",
+              "description": "behind the cannon: a cloth bag and cat drawings"
+            },
+            {
+              "optionId": "arches",
+              "picture": "assets/seasons/season_07_cairo/cases/case_08/hide_arches.webp",
+              "description": "under the arches: a newspaper and a big umbrella"
+            },
+            {
+              "optionId": "telescope",
+              "picture": "assets/seasons/season_07_cairo/cases/case_08/hide_telescope.webp",
+              "description": "by the telescope: a football and a cap"
+            }
+          ],
+          "opening": [
+            20,
+            20,
+            1516,
+            1004
+          ]
+        },
+        "talk": {
+          "speaker": "mahmoud_ali",
+          "portrait": "assets/seasons/season_07_cairo/characters/mahmoud_base.webp",
+          "goal": "Find Salma.",
+          "before": {
+            "lines": [
+              {
+                "by": "speaker",
+                "text": "She loves this place. She draws the city here."
+              },
+              {
+                "by": "speaker",
+                "text": "Please, help me find her."
+              },
+              {
+                "by": "detective",
+                "text": "Let's read the guide board first."
+              }
+            ],
+            "finishLabel": "LOOK AROUND"
+          }
+        },
+        "discovery": {
+          "type": "evidenceFound",
+          "title": "SALMA BEHIND THE CANNON",
+          "detail": "She draws signs, not words. What is she trying to say?",
+          "showEvidence": true
+        }
+      }
+    },
+    {
+      "missionId": "s7_ep08_m2",
+      "slot": "m2",
+      "placeId": "s7_cairo.citadel_terrace",
+      "puzzle": {
+        "paletteId": "evidence_talk",
+        "surface": "mission",
+        "engineTable": "talks",
+        "missionType": "examine",
+        "answerSpec": {
+          "answer": "salma_heard"
+        },
+        "assetNeeds": [
+          "s7_cairo.asset.citadel_terrace",
+          "s7_cairo.asset.char_salma_base"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "A talk in which evidence is shown (TalkScene): Salma says she wrote no notes (answered with her signature, Case 07 e4, or the cat note of Case 02) and that nothing happened on the boat (answered with the booking book, Case 07 e1: Monday, 9 PM, the TV crew). Then she tells what she heard at the front of the boat, and why she hid.",
+          "What she heard is the contract's fixed line: \"The scarab is safe. Friday night, live, by the Sphinx.\" She does not know the man's name; the red-dot wristband is M3's.",
+          "The background is the place picture citadel_terrace.webp, as it is."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s7_ep07_c1",
+          "use": "answerDerivation",
+          "note": "Monday, 9 PM: the TV crew on Captain Mahmoud's felucca."
+        },
+        {
+          "ref": "s7_ep07_e1",
+          "use": "talkPresent",
+          "note": "Shown for 'Nothing happened on our boat.'"
+        },
+        {
+          "ref": "s7_ep07_e4",
+          "use": "talkPresent",
+          "note": "Shown for 'I did not write any notes.': her name in five signs."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s7_ep08_c2",
+        "evidence": "s7_ep08_e2"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "comprehension",
+        "objective": "살마의 부정(I did not write any notes. Nothing happened on our boat.)에 맞는 증거를 보여 주고, 그녀가 들은 말(The scarab is safe. Friday night, live, by the Sphinx.)과 숨은 이유를 듣는다.",
+        "skill": "sentenceMeaning",
+        "expressions": [
+          "The scarab is safe.",
+          "Friday night, live, by the Sphinx.",
+          "I was afraid."
+        ]
+      },
+      "play": {
+        "title": "What Salma Heard",
+        "location": "THE CITADEL TERRACE",
+        "story": [
+          "Salma holds her sketchbook close.",
+          "Her father sits down next to her.",
+          "Nour smiles. \"We read your notes. They helped us.\""
+        ],
+        "letterIntro": "What you hold:",
+        "letter": "The last cat note is signed in five signs: SALMA.\nThe booking book: Monday, 9 PM. The crew of Lost Treasures.\nThey sailed on her father's boat for two hours.",
+        "question": "What did Salma hear on Monday night?",
+        "hints": [
+          "Show the card she asks for. First her notes, then the boat.",
+          "Her name is on the last note. The book has Monday night."
+        ],
+        "successMessage": "Salma heard a plan for the scarab!",
+        "transition": [
+          "Salma breathes out slowly.",
+          "She takes her orange crayon again.",
+          "She draws one more sign and circles it: a vulture."
+        ],
+        "orderFeedback": "Show the card she asks for. Read her words again.",
+        "mapX": 0.68,
+        "mapY": 0.62,
+        "clue": {
+          "title": "What Salma Heard",
+          "value": "\"THE SCARAB IS SAFE. FRIDAY NIGHT, LIVE, BY THE SPHINX.\"",
+          "note": "On Monday night, a tall man phoned on the felucca. He said: \"The scarab is safe. Friday night, live, by the Sphinx.\"",
+          "symbol": "whistle"
+        },
+        "evidence": {
+          "name": "Salma's Drawing of the Man",
+          "icon": "frame",
+          "description": "An orange crayon drawing. A tall man, from behind, on the phone. He is at the front of the boat.",
+          "inscription": "Heard on the felucca, Monday night, at the front."
+        },
+        "interview": {
+          "speaker": "salma_mahmoud",
+          "portrait": "assets/seasons/season_07_cairo/characters/salma_base.webp",
+          "goal": "Show Salma what you know.",
+          "opening": [
+            {
+              "by": "speaker",
+              "text": "Please don't be angry with me."
+            },
+            {
+              "by": "detective",
+              "text": "Nobody is angry. We only want the truth."
+            }
+          ],
+          "questions": [
+            {
+              "id": "heard",
+              "text": "What did you hear on the boat?",
+              "lines": [
+                {
+                  "by": "speaker",
+                  "text": "A tall man came to the front. He was on the phone."
+                },
+                {
+                  "by": "speaker",
+                  "text": "He held a wide safari hat."
+                },
+                {
+                  "by": "speaker",
+                  "text": "It was dark, and I saw only his back."
+                },
+                {
+                  "by": "speaker",
+                  "text": "He did not see me."
+                },
+                {
+                  "by": "speaker",
+                  "text": "He said: \"The scarab is safe.\""
+                },
+                {
+                  "by": "speaker",
+                  "text": "\"Friday night, live, by the Sphinx.\""
+                }
+              ],
+              "requires": [
+                "p_boat"
+              ]
+            },
+            {
+              "id": "why",
+              "text": "Why did you hide?",
+              "lines": [
+                {
+                  "by": "speaker",
+                  "text": "Baba needs the TV work."
+                },
+                {
+                  "by": "speaker",
+                  "text": "I was afraid he would lose it."
+                },
+                {
+                  "by": "speaker",
+                  "text": "So I wrote little notes for the detective."
+                },
+                {
+                  "by": "speaker",
+                  "text": "On Tuesday, people at the museum talked about a detective."
+                },
+                {
+                  "by": "speaker",
+                  "text": "On Wednesday, very early, I saw the hat man."
+                },
+                {
+                  "by": "speaker",
+                  "text": "He tied a note to Bab Zuweila's door."
+                },
+                {
+                  "by": "speaker",
+                  "text": "So I left my next note there, for you."
+                },
+                {
+                  "by": "speaker",
+                  "text": "Today you came to our boat."
+                },
+                {
+                  "by": "speaker",
+                  "text": "I got scared and ran here."
+                }
+              ],
+              "requires": [
+                "p_notes"
+              ]
+            }
+          ],
+          "presents": [
+            {
+              "id": "p_notes",
+              "prompt": "Salma says, \"I did not write any notes.\"",
+              "accepted": [
+                "s7_ep07_e4"
+              ],
+              "lines": [
+                {
+                  "by": "detective",
+                  "text": "Your name is on the notes, in five signs."
+                },
+                {
+                  "by": "speaker",
+                  "text": "You read my name! Yes. I wrote them."
+                },
+                {
+                  "by": "speaker",
+                  "text": "I learned the signs at the museum shop's table."
+                }
+              ],
+              "miss": "That card has no cat and no name.",
+              "offered": [
+                "s7_ep06_e1",
+                "s7_ep07_e4"
+              ],
+              "tell": "Which card has her name on it?",
+              "litAfter": 3
+            },
+            {
+              "id": "p_boat",
+              "prompt": "Salma says, \"Nothing happened on our boat.\"",
+              "accepted": [
+                "s7_ep07_e1"
+              ],
+              "lines": [
+                {
+                  "by": "detective",
+                  "text": "Monday, 9 PM. The TV crew was on your boat."
+                },
+                {
+                  "by": "speaker",
+                  "text": "Yes. I was at the front, drawing."
+                }
+              ],
+              "miss": "That card is not about the boat.",
+              "offered": [
+                "s7_ep07_e3",
+                "s7_ep07_e1"
+              ],
+              "tell": "Which card is the boat's book?",
+              "litAfter": 3,
+              "requires": [
+                "p_notes"
+              ]
+            }
+          ],
+          "finishWhen": [
+            "p_notes",
+            "p_boat",
+            "heard",
+            "why"
+          ],
+          "finishLabel": "HEAR WHAT SHE HEARD"
+        },
+        "discovery": {
+          "type": "deduction",
+          "title": "THE SCARAB IS SAFE",
+          "detail": "Someone has the real scarab. Friday night, live, by the Sphinx."
+        }
+      }
+    },
+    {
+      "missionId": "s7_ep08_m3",
+      "slot": "m3",
+      "placeId": "s7_cairo.felucca_deck",
+      "puzzle": {
+        "paletteId": "order_sequence",
+        "surface": "mission",
+        "engineTable": null,
+        "missionType": "sequence",
+        "answerSpec": {
+          "answer": "board,sail,phone,dot,back",
+          "options": [
+            {
+              "id": "dot",
+              "label": "Salma sees a red dot on his wristband"
+            },
+            {
+              "id": "board",
+              "label": "9 PM · The TV crew comes on board"
+            },
+            {
+              "id": "told",
+              "label": "Salma tells her father everything"
+            },
+            {
+              "id": "back",
+              "label": "11 PM · The boat is back at the dock"
+            },
+            {
+              "id": "phone",
+              "label": "About 9:30 PM · A tall man talks on the phone"
+            },
+            {
+              "id": "sail",
+              "label": "The felucca sails out on the Nile"
+            }
+          ],
+          "codeLength": 5
+        },
+        "assetNeeds": [],
+        "status": "ready",
+        "notes": [
+          "Monday night on the felucca in order, from Salma's story (First, Then, At about 9:30 PM, When he held up the phone, At 11 PM). 'Salma tells her father everything' is a decoy: her story ends \"I told nobody. Not even Baba.\"",
+          "Gives c3: the man on the phone wore the black wristband with the red dot (the contract's fixed facts: about 9:30 PM, at the front of the boat).",
+          "Told on the felucca deck (Salma shows where she sat); the deck is the place picture felucca_deck.webp."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s7_ep08_c2",
+          "use": "textMention",
+          "note": "What the man said on the phone."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s7_ep08_c3",
+        "evidence": "s7_ep08_e3"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "application",
+        "objective": "살마의 이야기(First, Then, At about 9:30 PM, When he held up the phone…)를 읽고 월요일 밤 배 위의 일을 순서대로 놓는다. 일어나지 않은 일 하나는 뺀다.",
+        "skill": "grammarInContext",
+        "expressions": [
+          "First, at 9 PM",
+          "Then we sailed out",
+          "When he held up the phone, I saw his wrist."
+        ]
+      },
+      "play": {
+        "title": "Monday Night on the Boat",
+        "location": "THE FELUCCA DECK",
+        "story": [
+          "Back at the Nile, Salma climbs on her father's boat.",
+          "She sits at the front, by the sail bag.",
+          "\"Here is Monday night, in order,\" she says."
+        ],
+        "letterIntro": "Salma says:",
+        "letter": "\"First, at 9 PM, the TV crew came on board.\"\n\"Then we sailed out on the Nile.\"\n\"About 9:30 PM, a tall man came to the front.\"\n\"He held a wide safari hat.\"\n\"He talked on the phone. I hid behind the sail bag.\"\n\"When he held up the phone, I saw his wrist.\"\n\"He wore a black wristband with one red dot.\"\n\"At 11 PM, we were back at the dock.\"\n\"I told nobody. Not even Baba.\"",
+        "question": "Put Monday night on the boat in order. Go from first to last.",
+        "hints": [
+          "Read Salma's story line by line. Find each card in it.",
+          "One card did not happen. Read her last line."
+        ],
+        "successMessage": "Monday night is in order!",
+        "transition": [
+          "A tall man. A phone. A red dot on his wrist.",
+          "Nour whispers, \"Farid's buyer had a red-dot wristband too!\"",
+          "Salma draws two last signs: a feather and a reed."
+        ],
+        "orderFeedback": "Not yet. Read Salma's story again, line by line.",
+        "mapX": 0.4,
+        "mapY": 0.48,
+        "clue": {
+          "title": "The Red Dot on the Boat",
+          "value": "THE MAN ON THE PHONE · RED-DOT WRISTBAND",
+          "note": "A tall man talked on the phone. He wore a black wristband with one red dot.",
+          "symbol": "watch"
+        },
+        "evidence": {
+          "name": "Monday Night on the Felucca",
+          "icon": "clock",
+          "description": "Salma's Monday night in order. The crew came at 9 PM. The boat was back at 11 PM.",
+          "inscription": "About 9:30 PM: a black wristband with one red dot."
+        },
+        "discovery": {
+          "type": "deduction",
+          "title": "A RED DOT ON THE BOAT",
+          "detail": "The man on the phone wore the buyer's wristband."
+        }
+      }
+    }
+  ],
+  "final": {
+    "missionId": "s7_ep08_final",
+    "slot": "final",
+    "placeId": "s7_cairo.felucca_dock",
+    "puzzle": {
+      "paletteId": "letter_tile_lock",
+      "surface": "finalMission",
+      "engineTable": null,
+      "missionType": "letterLock",
+      "answerSpec": {
+        "answer": "BRAVE",
+        "options": [
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "v",
+            "label": "V"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "r",
+            "label": "R"
+          }
+        ]
+      },
+      "assetNeeds": [],
+      "status": "ready",
+      "notes": [
+        "The five tiles are the signs Salma drew and circled in this case: a foot and a mouth (M1, behind the cannon), a vulture (M2, after her story), a feather and a reed (M3, after Monday night). The letter gives their meanings from the alphabet card (foot B, mouth R, vulture A, feather V, reed E) and says to read them in the order she gave them: BRAVE. Listed so they never spell the answer.",
+        "Its transition is the 08→09 handoff: only one show is live by the Sphinx on Friday night, Rex Halden's (Case 05 c3); but Rex says he came to Cairo on Sunday evening, on the 6 PM train.",
+        "Played on the felucca dock, where the captain and Salma go home together."
+      ]
+    },
+    "clueInputs": [
+      {
+        "ref": "s7_ep08_c1",
+        "use": "answerDerivation",
+        "note": "Behind the cannon: a foot and a mouth, circled."
+      },
+      {
+        "ref": "s7_ep08_c2",
+        "use": "answerDerivation",
+        "note": "After her story: a vulture."
+      },
+      {
+        "ref": "s7_ep08_c3",
+        "use": "answerDerivation",
+        "note": "After Monday night: a feather and a reed."
+      },
+      {
+        "ref": "s7_ep07_c1",
+        "use": "textMention",
+        "note": "The man on the phone was with the Lost Treasures crew, Monday 9 PM."
+      }
+    ],
+    "clueOutputs": {
+      "evidence": "s7_ep08_e4"
+    },
+    "learning": {
+      "dependency": "essential",
+      "level": "recall",
+      "objective": "세 미션에서 살마가 그린 기호(발·입 / 독수리 / 깃털·갈대)를 카드의 뜻(B, R, A, V, E)으로 바꿔, 받은 순서대로 다섯 타일을 놓아 BRAVE를 만든다.",
+      "skill": "vocabulary",
+      "expressions": [
+        "in the order she gave them",
+        "in the order she"
+      ],
+      "recallFrom": "s7_ep08_m1"
+    },
+    "play": {
+      "title": "Salma's Word",
+      "location": "THE FELUCCA DOCK",
+      "story": [
+        "On the dock, Salma counts her circled signs.",
+        "Each sign is one letter on the picture-writing card.",
+        "Together they make one word."
+      ],
+      "letterIntro": "Nour reads the signs with the card:",
+      "letter": "Behind the cannon: a foot and a mouth.\nAfter her story: a vulture.\nAfter Monday night: a feather and a reed.\nThe card: Foot = B. Mouth = R. Vulture = A.\nFeather = V. Reed = E.\nRead the signs in the order she gave them.",
+      "question": "What is Salma's word? Use the five tiles.",
+      "hints": [
+        "Find each sign on the card. Every tile is used once.",
+        "Start with the first signs she drew, behind the cannon."
+      ],
+      "successMessage": "BRAVE. Salma's word!",
+      "transition": [
+        "\"Friday night, live, by the Sphinx,\" Nour says.",
+        "\"Rex's show is live there next Friday.\"",
+        "\"Rex says he took Sunday's 6 PM train from Alexandria.\"",
+        "\"Tomorrow morning, Ramses Station. Yalla!\""
+      ],
+      "orderFeedback": "All letters right. Now put them in the order she gave them.",
+      "mapX": 0.4,
+      "mapY": 0.48,
+      "evidence": {
+        "name": "Salma's Word: BRAVE",
+        "icon": "feather",
+        "description": "Five signs Salma circled. A foot, a mouth, a vulture, a feather, a reed.",
+        "inscription": "B - R - A - V - E."
+      },
+      "lockTitle": "SALMA'S WORD",
+      "ending": [
+        {
+          "by": "speaker",
+          "text": "Brave? I was so afraid.",
+          "speaker": "salma_mahmoud",
+          "portrait": "assets/seasons/season_07_cairo/characters/salma_base.webp"
+        },
+        {
+          "by": "speaker",
+          "text": "Afraid, and you still helped. That is brave.",
+          "speaker": "mahmoud_ali",
+          "portrait": "assets/seasons/season_07_cairo/characters/mahmoud_base.webp"
+        },
+        {
+          "by": "speaker",
+          "text": "No more hiding. We are a team now.",
+          "speaker": "nour_hassan",
+          "portrait": "assets/seasons/season_07_cairo/characters/nour_base.webp"
+        },
+        {
+          "by": "detective",
+          "text": "A tall man, a phone and a red dot.",
+          "evidence": "s7_ep08_e3"
+        },
+        {
+          "by": "narrator",
+          "text": "Who will be live by the Sphinx on Friday?"
+        }
+      ]
+    }
+  },
+  "hook": "A girl hides where the city looks small.",
+  "learningGoal": {
+    "title": "A guide board, a girl's story and a word in signs",
+    "titleKo": "안내판·살마의 이야기·기호로 만든 단어 읽기"
+  },
+  "play": {
+    "objectives": [
+      "Find Salma on the terrace.",
+      "Show Salma what you know.",
+      "Put Monday night in order.",
+      "Find Salma's word."
+    ],
+    "intro": [
+      "Thursday, 5 PM. The Citadel, over old Cairo.",
+      "The cat notes are signed SALMA.",
+      "She is the captain's daughter, and she is hiding.",
+      "\"Where the city looks small,\" her note says.",
+      "What did Salma see on Monday night?"
+    ],
+    "caseSummary": "Salma hid on the Citadel terrace, behind the old cannon. She wrote the cat notes. On Monday night, the TV crew sailed with her father. Around 9:30 PM, a tall man talked on the phone. He wore a black wristband with one red dot. He said: \"The scarab is safe. Friday night, live, by the Sphinx.\" Salma hid. She was afraid her father would lose his work. Her word is BRAVE. Rex Halden's show is live by the Sphinx next Friday.",
+    "place": "THE CITADEL, CAIRO",
+    "keyWords": [
+      "terrace",
+      "hiding",
+      "phone",
+      "wristband",
+      "brave"
+    ],
+    "glossary": {
+      "citadel": "성채(요새)",
+      "terrace": "테라스",
+      "cannon": "대포",
+      "arches": "아치들",
+      "telescope": "망원경",
+      "mosque": "모스크(이슬람 사원)",
+      "sketchbook": "스케치북",
+      "truth": "진실",
+      "scarab": "스카라베(풍뎅이 모양 장식)",
+      "sphinx": "스핑크스",
+      "live": "생방송의, 생방송으로",
+      "wristband": "손목 밴드",
+      "wrist": "손목",
+      "feather": "깃털",
+      "reed": "갈대",
+      "brave": "용감한",
+      "baba": "아빠(아랍어)",
+      "yalla": "가자!(아랍어)",
+      "buyer": "산 사람",
+      "crew": "촬영 팀",
+      "safari": "사파리(탐험용)",
+      "felucca": "펠루카(나일강의 돛단배)",
+      "detective": "탐정",
+      "treasures": "보물",
+      "whispers": "속삭이다",
+      "dock": "선착장",
+      "sail": "돛, 돛단배로 가다",
+      "dome": "둥근 지붕",
+      "circles": "원, 동그라미(를 치다)",
+      "booking": "예약",
+      "crayon": "크레용",
+      "vulture": "독수리",
+      "sailed": "돛, 돛단배로 가다"
+    }
+  },
+  "notes": [
+    "Case 08 of Season 7, written to planning/CASE_CONTRACT.md: gives c1 SALMA ON THE CITADEL TERRACE (M1), c2 WHAT SALMA HEARD (M2), c3 THE RED DOT ON THE BOAT (M3) and e4 BRAVE. Evidence: e1 Salma's sketchbook, e2 her drawing of the man on the phone, e3 Monday night on the felucca.",
+    "Takes s7_ep07_c3 (M1), s7_ep07_c1 with s7_ep07_e1 and s7_ep07_e4 shown (M2), s7_ep05_c3 (final), as the bible's clueThreads say. Kinds as the contract's grid: scene_explore_choose, evidence_talk, order_sequence, letter_tile_lock (BRAVE from the signs Salma circles in M1-M3, as Tokyo Case 08 collects TRUST).",
+    "Opens where Case 07 ends (Salma hiding where the city looks small). Ends on the 08→09 handoff: Rex's show is the only one live by the Sphinx on Friday, but he says he came on the 6 PM train on Sunday. M3 and the final are back at the Nile (felucca deck and dock), as the bible lists the Nile Corniche for this case.",
+    "Nobody names the man on the phone: Salma saw a tall man from behind and his red-dot wristband. Rex is only named as the host of the Friday show.",
+    "New pictures (planning/assets_part_s7_ep08.json): the terrace look-round scene and the three corner pictures."
+  ]
+}

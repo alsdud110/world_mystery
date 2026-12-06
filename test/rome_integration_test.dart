@@ -58,7 +58,7 @@ void main() {
 
   group('in the game', () {
     test('Rome is Season 5 of the catalog: 12 cases, released, after Tokyo', () {
-      expect([for (final s in container.read(seasonsProvider)) s.id], [SeasonIds.london, SeasonIds.paris, SeasonIds.seoul, SeasonIds.tokyo, SeasonIds.rome, SeasonIds.newyork]);
+      expect([for (final s in container.read(seasonsProvider)) s.id], [SeasonIds.london, SeasonIds.paris, SeasonIds.seoul, SeasonIds.tokyo, SeasonIds.rome, SeasonIds.newyork, SeasonIds.cairo]);
       final rome = SeasonCatalog.byId(SeasonIds.rome)!;
       expect(rome.released, isTrue);
       expect(rome.season.number, 5);
@@ -113,7 +113,7 @@ void main() {
       final city = WorldCities.ofSeason(SeasonIds.rome)!;
       expect(city.id, 'rome');
       expect(city.mapAt, const Offset(1038.5 / 1983, 330 / 793), reason: 'where the coming-soon pin always stood');
-      expect([for (final c in WorldCities.all) c.name], ['London', 'Paris', 'Seoul', 'Tokyo', 'Rome', 'New York']);
+      expect([for (final c in WorldCities.all) c.name], ['London', 'Paris', 'Seoul', 'Tokyo', 'Rome', 'New York', 'Cairo']);
       expect(WorldCities.all.where((c) => c.id == 'rome'), hasLength(1));
 
       final evidence = {for (final e in MockEpisodeRepository.bundled().where((e) => e.seasonId == SeasonIds.rome)) for (final v in e.allEvidence) v.id};

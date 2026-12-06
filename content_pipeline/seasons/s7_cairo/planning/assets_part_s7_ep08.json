@@ -1,0 +1,79 @@
+[
+  {
+    "assetId": "s7_cairo.asset.c08_terrace_explore",
+    "type": "scene",
+    "use": "puzzle",
+    "subject": "s7_cairo.c08_terrace_explore",
+    "caseIds": ["s7_ep08"],
+    "description": "M1's look round: the Citadel terrace over Cairo, a blank guide board, the view, the great mosque, a dropped orange crayon and three quiet corners at the far end.",
+    "prompt": "The high stone terrace of the Citadel of Cairo on a bright windy morning, seen along the terrace. On the left (3 to 18 percent of the width, 25 to 80 percent of the height), a guide board on a stand, its face completely blank and pale. Across the upper middle (20 to 64 percent of the width, 8 to 40 percent of the height), a low stone wall and beyond it the whole of old Cairo far below, very small: roofs, domes, thin towers and the Nile in the haze. In the upper right (68 to 98 percent of the width, 2 to 34 percent of the height), the great domed mosque of the Citadel with its tall thin towers. At the far right end of the terrace (65 to 98 percent of the width, 40 to 84 percent of the height), three quiet corners side by side: an old black cannon on a stone base, a row of stone arches with columns, and a coin telescope on a stand by the wall, all small with the distance. On the warm stone floor in the lower middle (39 to 47 percent of the width, 78 to 86 percent of the height), one small orange crayon lying alone. Plain stone floor along the bottom edge. No people, no text, letters or numbers anywhere; the guide board is blank.",
+    "stylePreset": "cairo_scene",
+    "width": 1536,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_07_cairo/cases/case_08/terrace_explore.webp",
+    "references": ["s7_cairo.asset.citadel_terrace"],
+    "status": "planned",
+    "notes": [
+      "Drawn for M1's look round; the same terrace as the place picture citadel_terrace.webp (referenced), with this layout. The game writes the guide board's words.",
+      "UNMEASURED: the spots, marks and guideAt in s7_ep08_m1's play.explore are where this prompt puts things; measure them on the made picture."
+    ]
+  },
+  {
+    "assetId": "s7_cairo.asset.c08_hide_cannon",
+    "type": "scene",
+    "use": "puzzle",
+    "subject": "s7_cairo.c08_hide_cannon",
+    "caseIds": ["s7_ep08"],
+    "description": "M1 choice (the answer): the corner behind the old cannon, with a small cloth bag and cats drawn in crayon on the stone; Salma half hidden.",
+    "prompt": "A close view of one quiet corner of the Citadel terrace in Cairo in bright morning light: an old black iron cannon on a low stone base in the middle of the picture, the old city far below beyond the low wall. Behind the cannon's big wooden wheel, only partly seen: the end of a girl's long dark plait and the edge of a loosely tied yellow headscarf, and a small cloth shoulder bag with a few crayons sticking out of it on the stones. On the stone base of the cannon, three small simple sitting cats drawn in orange crayon. No face shown. No text, letters or numbers anywhere.",
+    "stylePreset": "cairo_scene",
+    "width": 1536,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_07_cairo/cases/case_08/hide_cannon.webp",
+    "references": ["s7_cairo.asset.c08_terrace_explore", "s7_cairo.asset.char_salma_base", "s7_cairo.asset.c07_find_cat_drawing"],
+    "status": "planned",
+    "notes": [
+      "The answer: told apart by the cloth bag of crayons and the cats on the stone (the captain's words), never by colour alone. The cats are the notes' cat (c07_find_cat_drawing). The other two corners reference this picture for the same light and wall."
+    ]
+  },
+  {
+    "assetId": "s7_cairo.asset.c08_hide_arches",
+    "type": "scene",
+    "use": "puzzle",
+    "subject": "s7_cairo.c08_hide_arches",
+    "caseIds": ["s7_ep08"],
+    "description": "M1 choice: the corner under the stone arches, with a folded newspaper and a big umbrella.",
+    "prompt": "A close view of another quiet corner of the same Citadel terrace in the same bright morning light: a row of old stone arches with thick columns in the middle of the picture, the old city far below beyond the low wall. Behind one column, on the stones: a folded grey newspaper with blank pages and a big black umbrella leaning on the column. No bag, no drawings on the stone. No people, no text, letters or numbers anywhere.",
+    "stylePreset": "cairo_scene",
+    "width": 1536,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_07_cairo/cases/case_08/hide_arches.webp",
+    "references": ["s7_cairo.asset.c08_hide_cannon"],
+    "status": "planned",
+    "notes": [
+      "Wrong choice: a newspaper and an umbrella, not Salma's bag of crayons or her cats."
+    ]
+  },
+  {
+    "assetId": "s7_cairo.asset.c08_hide_telescope",
+    "type": "scene",
+    "use": "puzzle",
+    "subject": "s7_cairo.c08_hide_telescope",
+    "caseIds": ["s7_ep08"],
+    "description": "M1 choice: the corner by the coin telescope, with a football and a boy's cap.",
+    "prompt": "A close view of a third quiet corner of the same Citadel terrace in the same bright morning light: a coin telescope on a metal stand by the low stone wall in the middle of the picture, the old city far below. Under the telescope, on the stones: a scuffed football and a boy's baseball cap. No bag, no drawings on the stone. No people, no text, letters or numbers anywhere.",
+    "stylePreset": "cairo_scene",
+    "width": 1536,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_07_cairo/cases/case_08/hide_telescope.webp",
+    "references": ["s7_cairo.asset.c08_hide_cannon"],
+    "status": "planned",
+    "notes": [
+      "Wrong choice: a football and a cap, not Salma's bag of crayons or her cats."
+    ]
+  }
+]

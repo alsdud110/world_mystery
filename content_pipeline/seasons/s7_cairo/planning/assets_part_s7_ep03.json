@@ -1,0 +1,228 @@
+[
+  {
+    "assetId": "s7_cairo.asset.c03_lane_explore",
+    "type": "scene",
+    "use": "puzzle",
+    "subject": "s7_cairo.c03_lane_explore",
+    "caseIds": [
+      "s7_ep03"
+    ],
+    "description": "M1's look round: a lane of copy makers in Khan el-Khalili with a guide board, the tea seller, scarves, lamps and three copy shops down the lane.",
+    "prompt": "A narrow covered lane in Khan el-Khalili bazaar, Cairo, in warm late-afternoon light, seen along the lane. On the far left at the lane's corner (3 to 16 percent of the width, 21 to 74 percent of the height), a tall wooden guide board on a post with a plain blank cream panel. Left of centre on the ground (21 to 36 percent of the width, 60 to 84 percent of the height), a low stool with a round brass tray of small tea glasses and a teapot, an old tea seller's spot. In the middle (39 to 59 percent of the width, 29 to 68 percent of the height), a little shop front with tall piles of bright folded scarves. High in the upper middle (62 to 78 percent of the width, 4 to 23 percent of the height), a cluster of hanging brass lamps glowing. On the right, further down the lane (79 to 100 percent of the width, 37 to 80 percent of the height), a row of three small shop fronts side by side, each with a small hanging wooden sign. The lane's stone floor along the bottom (39 to 100 percent of the width, 84 to 100 percent of the height) is open, with a few far-off passers-by. No people, no text, letters or numbers anywhere.",
+    "stylePreset": "cairo_scene",
+    "width": 1536,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_07_cairo/cases/case_03/lane_explore.webp",
+    "references": [
+      "s7_cairo.asset.bazaar_lane"
+    ],
+    "status": "planned",
+    "notes": [
+      "Drawn for M1's look round; the same bazaar as the place picture bazaar_lane.webp (referenced for its look), with this layout. Its far shop signs may stay small and unclear: the choice board shows each shop large.",
+      "UNMEASURED: the spot areas, marks and guideAt in s7_ep03_m1's play.explore are where this prompt puts things; measure them on the made picture."
+    ]
+  },
+  {
+    "assetId": "s7_cairo.asset.c03_sign_lotus",
+    "type": "scene",
+    "use": "puzzle",
+    "subject": "s7_cairo.c03_sign_lotus",
+    "caseIds": [
+      "s7_ep03"
+    ],
+    "description": "M1's right choice: Farid's shop front with a blue lotus on its sign.",
+    "prompt": "The front of a tiny copy-maker's shop in Khan el-Khalili bazaar, warm afternoon light, seen straight on: shelves of small gold scarab copies, camel statues and masks either side of an open wooden door; above the door, a large hanging wooden sign, cream, painted in the middle with one big blue lotus flower with round petals floating on two little wavy lines of water. No people, no text, letters or numbers anywhere.",
+    "stylePreset": "cairo_scene",
+    "width": 1536,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_07_cairo/cases/case_03/sign_lotus.webp",
+    "references": [
+      "s7_cairo.asset.copy_scarab"
+    ],
+    "status": "planned",
+    "notes": [
+      "Drawn first; the two wrong shops are drawn from it. The lotus must match the lotus painted under the copy (objects/copy_scarab.webp, right view)."
+    ]
+  },
+  {
+    "assetId": "s7_cairo.asset.c03_sign_papyrus",
+    "type": "scene",
+    "use": "puzzle",
+    "subject": "s7_cairo.c03_sign_papyrus",
+    "caseIds": [
+      "s7_ep03"
+    ],
+    "description": "M1's wrong choice: the same shop front with a papyrus plant on its sign.",
+    "prompt": "The same picture exactly (the same shop, shelves, door, light, colours and positions), with only one change: the sign's picture is now one tall papyrus plant with a thin stem and a round top like a broom, in the same blue paint, the same size, in the same place. No people, no text, letters or numbers anywhere.",
+    "stylePreset": "cairo_scene",
+    "width": 1536,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_07_cairo/cases/case_03/sign_papyrus.webp",
+    "references": [
+      "s7_cairo.asset.c03_sign_lotus"
+    ],
+    "status": "planned"
+  },
+  {
+    "assetId": "s7_cairo.asset.c03_sign_eye",
+    "type": "scene",
+    "use": "puzzle",
+    "subject": "s7_cairo.c03_sign_eye",
+    "caseIds": [
+      "s7_ep03"
+    ],
+    "description": "M1's wrong choice: the same shop front with an eye on its sign.",
+    "prompt": "The same picture exactly (the same shop, shelves, door, light, colours and positions), with only one change: the sign's picture is now one big ancient Egyptian eye, in the same blue paint, the same size, in the same place. No people, no text, letters or numbers anywhere.",
+    "stylePreset": "cairo_scene",
+    "width": 1536,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_07_cairo/cases/case_03/sign_eye.webp",
+    "references": [
+      "s7_cairo.asset.c03_sign_lotus"
+    ],
+    "status": "planned"
+  },
+  {
+    "assetId": "s7_cairo.asset.c03_saber_base",
+    "type": "character",
+    "use": "puzzle",
+    "subject": "s7_cairo.saber",
+    "pose": "base",
+    "caseIds": [
+      "s7_ep03"
+    ],
+    "description": "Uncle Saber, the bazaar's tea seller (not a season character): M2's witness.",
+    "prompt": "Uncle Saber, a thin, kind old Egyptian tea seller of about seventy, a short white beard, a white cotton cap, a light brown galabeya with rolled sleeves, holding a round brass tray with small glasses of mint tea, a gentle, curious smile.",
+    "stylePreset": "character",
+    "width": 1024,
+    "height": 1536,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_07_cairo/characters/saber_base.webp",
+    "references": [],
+    "status": "planned",
+    "notes": [
+      "Made up. A witness of s7_ep03_m2 who is not a season character, so he has his own portrait."
+    ]
+  },
+  {
+    "assetId": "s7_cairo.asset.c03_hoda_base",
+    "type": "character",
+    "use": "puzzle",
+    "subject": "s7_cairo.hoda",
+    "pose": "base",
+    "caseIds": [
+      "s7_ep03"
+    ],
+    "description": "Mrs. Hoda, the bazaar's scarf seller (not a season character): M2's witness.",
+    "prompt": "Mrs. Hoda, a cheerful, busy Egyptian woman of about forty-five who sells scarves in the bazaar, a bright pink and orange headscarf, a long dark green dress, several folded colourful scarves over one arm, a big warm smile.",
+    "stylePreset": "character",
+    "width": 1024,
+    "height": 1536,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_07_cairo/characters/hoda_base.webp",
+    "references": [],
+    "status": "planned",
+    "notes": [
+      "Made up. A witness of s7_ep03_m2 who is not a season character, so she has her own portrait."
+    ]
+  },
+  {
+    "assetId": "s7_cairo.asset.c03_workshop_search",
+    "type": "scene",
+    "use": "puzzle",
+    "subject": "s7_cairo.c03_workshop_search",
+    "caseIds": [
+      "s7_ep03"
+    ],
+    "description": "M3's search: Farid's workshop (the finds are cut-outs laid by the app).",
+    "prompt": "Inside a tiny copy-maker's workshop in Khan el-Khalili, Cairo, warm lamp light, nobody inside, seen from the front. On the upper left (4 to 36 percent of the width, 8 to 47 percent of the height), crowded shelves of copies of scarabs, camel statues and masks. On the back wall, upper middle (40 to 52 percent of the width, 14 to 32 percent of the height), one empty iron hook above the bench. Just right of it on the wall (57 to 70 percent of the width, 12 to 29 percent of the height), a blue lotus flower painted on the plaster. On the lower left (15 to 27 percent of the width, 55 to 70 percent of the height), a cluster of small paint pots, gold, blue and red; just right of them (29 to 40 percent of the width, 53 to 68 percent of the height), a plain empty patch of the bench. In the middle (42 to 69 percent of the width, 61 to 88 percent of the height), the front of a long wooden workbench covered in brushes. On the right (73 to 89 percent of the width, 32 to 55 percent of the height), an empty slanted wooden book stand. Leave the hook, the bench patch next to the paint pots and the book stand plain and empty (the game lays things there). No people, no text, letters or numbers anywhere.",
+    "stylePreset": "cairo_scene",
+    "width": 1536,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_07_cairo/cases/case_03/workshop_search.webp",
+    "references": [
+      "s7_cairo.asset.farid_workshop"
+    ],
+    "status": "planned",
+    "notes": [
+      "Drawn for M3's search; the same workshop as the place picture farid_workshop.webp (referenced for its look), with this layout and the hook, bench patch and book stand left empty.",
+      "UNMEASURED: the find areas and empty spots in s7_ep03_m3's play.search are where this prompt puts things; measure them on the made picture."
+    ]
+  },
+  {
+    "assetId": "s7_cairo.asset.c03_find_mould",
+    "type": "object",
+    "use": "puzzle",
+    "subject": "s7_cairo.c03_find_mould",
+    "caseIds": [
+      "s7_ep03"
+    ],
+    "description": "M3's find: Farid's rubber scarab mould hanging by a loop.",
+    "prompt": "A small two-part rubber mould of a scarab beetle, reddish-brown, the inside showing the clear hollow shape of a scarab with fine wing lines, hanging by a short string loop at the top. Alone on a plain flat pure white background with nothing else in the picture, the whole thing inside the frame with a clear white margin all round. No letters or numbers.",
+    "stylePreset": "object",
+    "width": 1024,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_07_cairo/cases/case_03/find_mould.webp",
+    "references": [],
+    "status": "planned",
+    "notes": [
+      "Trim to the object after making; the plan's pixels follow the trimmed file.",
+      "Made on a plain white background (gpt-image-2 makes no transparency); the background is cut away after making, before the search is measured: the game lays it on the scene as a cut-out."
+    ]
+  },
+  {
+    "assetId": "s7_cairo.asset.c03_find_sales_book",
+    "type": "object",
+    "use": "puzzle",
+    "subject": "s7_cairo.c03_find_sales_book",
+    "caseIds": [
+      "s7_ep03"
+    ],
+    "description": "M3's find: Farid's open sales book, to lie on its stand.",
+    "prompt": "An old open sales book with a cracked brown leather cover, its two cream pages with faint ruled lines and a small blue lotus drawn in the top corner, no writing on the lines, seen from the front at a slant as if on a book stand. Alone on a plain flat pure white background with nothing else in the picture, the whole thing inside the frame with a clear white margin all round. No letters or numbers.",
+    "stylePreset": "object",
+    "width": 1024,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_07_cairo/cases/case_03/find_sales_book.webp",
+    "references": [
+      "s7_cairo.asset.sales_book"
+    ],
+    "status": "planned",
+    "notes": [
+      "Trim to the object after making; the plan's pixels follow the trimmed file.",
+      "Made on a plain white background (gpt-image-2 makes no transparency); the background is cut away after making, before the search is measured: the game lays it on the scene as a cut-out.",
+      "Drawn from objects/sales_book.webp (the evidence picture, referenced): the same book."
+    ]
+  },
+  {
+    "assetId": "s7_cairo.asset.c03_find_scale",
+    "type": "object",
+    "use": "puzzle",
+    "subject": "s7_cairo.c03_find_scale",
+    "caseIds": [
+      "s7_ep03"
+    ],
+    "description": "M3's find: a small brass scale with a shiny scarab copy on it.",
+    "prompt": "A small brass and white weighing scale with a blank round display, a shiny bright yellow-gold scarab copy with a pale sky-blue back lying on its little dish. Alone on a plain flat pure white background with nothing else in the picture, the whole thing inside the frame with a clear white margin all round. No letters or numbers.",
+    "stylePreset": "object",
+    "width": 1024,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_07_cairo/cases/case_03/find_scale.webp",
+    "references": [
+      "s7_cairo.asset.copy_scarab"
+    ],
+    "status": "planned",
+    "notes": [
+      "Trim to the object after making; the plan's pixels follow the trimmed file.",
+      "Made on a plain white background (gpt-image-2 makes no transparency); the background is cut away after making, before the search is measured: the game lays it on the scene as a cut-out."
+    ]
+  }
+]

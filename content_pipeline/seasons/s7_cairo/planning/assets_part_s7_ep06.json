@@ -1,0 +1,137 @@
+[
+  {
+    "assetId": "s7_cairo.asset.c06_shop_counter",
+    "type": "scene",
+    "use": "puzzle",
+    "subject": "s7_cairo.c06_shop_counter",
+    "caseIds": [
+      "s7_ep06"
+    ],
+    "description": "M1's lens: the museum gift shop's glass counter with three blank delivery notes in a row; the right one has a small blue lotus at its top and a coffee-cup ring on its bottom strip.",
+    "prompt": "Inside a small bright museum gift shop in Cairo, a close straight-on view of its long glass counter in afternoon light; behind it, in the upper part of the picture, wooden shelves of little gold scarab copies, small statues and rolled papyrus. Laid in a row on the lower half of the counter, well apart, three white paper delivery notes, each blank with faint empty lines: one on the left (13 to 29 percent of the width), one in the middle (40 to 55 percent), one on the right (66 to 81 percent), all from 51 to 84 percent of the height. The right note has a small blue lotus flower drawn at its top, and across its bottom strip (75 to 84 percent of the height) a round brown coffee-cup ring stain. A small cash box and a pen pot at the far left end of the counter. No people, no text, letters or numbers anywhere.",
+    "stylePreset": "cairo_scene",
+    "width": 1536,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_07_cairo/cases/case_06/shop_counter.webp",
+    "references": [
+      "s7_cairo.asset.museum_gift_shop"
+    ],
+    "status": "planned",
+    "notes": [
+      "Drawn for M1's lens; the shop's look from the place picture museum_gift_shop.webp (referenced). The app writes each note's line.",
+      "UNMEASURED: the spot areas and lensAt in s7_ep06_m1's play.inspect are where this prompt puts things; measure them on the made picture."
+    ]
+  },
+  {
+    "assetId": "s7_cairo.asset.c06_rania_base",
+    "type": "character",
+    "use": "puzzle",
+    "subject": "s7_cairo.rania",
+    "pose": "base",
+    "caseIds": [
+      "s7_ep06"
+    ],
+    "description": "Miss Rania, Yusuf's teacher (not a season character): M2's witness.",
+    "prompt": "Miss Rania, a young, friendly Egyptian primary-school teacher of about twenty-eight, a light blue headscarf, a cream cardigan over a long grey skirt, holding a folder of children's paintings with a big painted yellow sun on top, a warm, proud smile.",
+    "stylePreset": "character",
+    "width": 1024,
+    "height": 1536,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_07_cairo/characters/rania_base.webp",
+    "references": [],
+    "status": "planned",
+    "notes": [
+      "Made up. A witness of s7_ep06_m2 who is not a season character, so she has her own portrait."
+    ]
+  },
+  {
+    "assetId": "s7_cairo.asset.c06_sami_base",
+    "type": "character",
+    "use": "puzzle",
+    "subject": "s7_cairo.sami",
+    "pose": "base",
+    "caseIds": [
+      "s7_ep06"
+    ],
+    "description": "Mr. Sami, a park guard at Al-Azhar Park (not a season character): M2's witness.",
+    "prompt": "Mr. Sami, a tall, serious but kind Egyptian park guard of about fifty, a neat grey moustache, a dark green guard uniform with a cap and a small brass badge, a silver whistle on a cord round his neck, standing straight with his hands behind his back.",
+    "stylePreset": "character",
+    "width": 1024,
+    "height": 1536,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_07_cairo/characters/sami_base.webp",
+    "references": [],
+    "status": "planned",
+    "notes": [
+      "Made up. A witness of s7_ep06_m2 who is not a season character, so he has his own portrait."
+    ]
+  },
+  {
+    "assetId": "s7_cairo.asset.c06_band_one_dot",
+    "type": "object",
+    "use": "puzzle",
+    "subject": "s7_cairo.c06_band_one_dot",
+    "caseIds": [
+      "s7_ep06"
+    ],
+    "description": "M3's right choice: a black wristband with one small round red dot.",
+    "prompt": "A plain black woven fabric wristband, closed in a loop and seen from the front, with ONE small round red dot in the middle of its band. Alone on a plain light background, the whole band inside the frame with a clear margin all round. No letters or numbers.",
+    "stylePreset": "object",
+    "width": 1024,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_07_cairo/cases/case_06/band_one_dot.webp",
+    "references": [],
+    "status": "planned",
+    "notes": [
+      "Drawn first; the two wrong bands are drawn from it. Act 3 shows the same band on Rex's wrist: later pictures of it should reference this one."
+    ]
+  },
+  {
+    "assetId": "s7_cairo.asset.c06_band_stripe",
+    "type": "object",
+    "use": "puzzle",
+    "subject": "s7_cairo.c06_band_stripe",
+    "caseIds": [
+      "s7_ep06"
+    ],
+    "description": "M3's wrong choice: the same black wristband with one thin red stripe across it.",
+    "prompt": "The same picture exactly (the same black woven wristband, angle, light and background), with only one change: instead of the round red dot, one thin straight red STRIPE goes across the band from edge to edge. Nothing else differs. No letters or numbers.",
+    "stylePreset": "object",
+    "width": 1024,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_07_cairo/cases/case_06/band_stripe.webp",
+    "references": [
+      "s7_cairo.asset.c06_band_one_dot"
+    ],
+    "status": "planned",
+    "notes": [
+      "Differs from band_one_dot.webp only by the mark's shape (a line)."
+    ]
+  },
+  {
+    "assetId": "s7_cairo.asset.c06_band_three_dots",
+    "type": "object",
+    "use": "puzzle",
+    "subject": "s7_cairo.c06_band_three_dots",
+    "caseIds": [
+      "s7_ep06"
+    ],
+    "description": "M3's wrong choice: the same black wristband with three small red dots in a row.",
+    "prompt": "The same picture exactly (the same black woven wristband, angle, light and background), with only one change: THREE small round red dots in a short row, side by side, instead of the one dot. Nothing else differs. No letters or numbers.",
+    "stylePreset": "object",
+    "width": 1024,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_07_cairo/cases/case_06/band_three_dots.webp",
+    "references": [
+      "s7_cairo.asset.c06_band_one_dot"
+    ],
+    "status": "planned",
+    "notes": [
+      "Differs from band_one_dot.webp only by the number of dots."
+    ]
+  }
+]

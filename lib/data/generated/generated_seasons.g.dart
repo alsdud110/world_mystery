@@ -7,6 +7,7 @@ import 's5_seoul/s5_seoul_content.g.dart';
 import 's6_tokyo/s6_tokyo_content.g.dart';
 import 's3_rome/s3_rome_content.g.dart';
 import 's4_newyork/s4_newyork_content.g.dart';
+import 's7_cairo/s7_cairo_content.g.dart';
 
 /// The seasons of the game made from their plans, in season order, after
 /// London and Paris (`SeasonCatalog.all`).
@@ -15,4 +16,5 @@ final generatedSeasons = <SeasonContent>[
   s6TokyoContent,
   s3RomeContent,
   s4NewyorkContent,
+  s7CairoContent,
 ];

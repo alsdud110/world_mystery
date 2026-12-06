@@ -1,0 +1,480 @@
+{
+  "schemaVersion": 1,
+  "seasonId": "s7_cairo",
+  "number": 7,
+  "city": "Cairo",
+  "title": "The Sun Queen's Scarab",
+  "tagline": "NO CURSE, ONLY CLUES",
+  "plannedCases": 12,
+  "mainMystery": {
+    "truth": "TV host Rex Halden swapped the Sun Queen's Scarab for a bazaar copy in two minutes of dark during his own filming at the Egyptian Museum, spread a fake curse with notes in picture-writing, and hid the real scarab in a fake 'secret chamber' among his show's props at Giza, to 'find' it on live TV.",
+    "culprit": "Rex Halden, British host of the TV adventure show Lost Treasures.",
+    "motive": "His show was losing viewers and would end. He wanted a famous live 'find' to make the show a hit again.",
+    "revealCase": "s7_ep11"
+  },
+  "characters": [
+    {
+      "charId": "nour_hassan",
+      "name": "Nour Hassan",
+      "role": "Egyptology student and museum volunteer, the detective's friend in Cairo",
+      "firstCase": "s7_ep01"
+    },
+    {
+      "charId": "layla_mansour",
+      "name": "Dr. Layla Mansour",
+      "role": "Curator of the Sun Queen gallery at the Egyptian Museum",
+      "firstCase": "s7_ep01"
+    },
+    {
+      "charId": "karim_saleh",
+      "name": "Karim Saleh",
+      "role": "The restoration room's old guard, who fears the curse",
+      "firstCase": "s7_ep01"
+    },
+    {
+      "charId": "farid_aziz",
+      "name": "Uncle Farid Aziz",
+      "role": "Copy maker in Khan el-Khalili, first a suspect, then a helper",
+      "firstCase": "s7_ep03",
+      "revealCase": "s7_ep06"
+    },
+    {
+      "charId": "salma_mahmoud",
+      "name": "Salma Mahmoud",
+      "role": "The felucca captain's daughter, secretly the writer of the cat notes",
+      "firstCase": "s7_ep02",
+      "revealCase": "s7_ep08",
+      "secretUntil": "s7_ep08"
+    },
+    {
+      "charId": "mahmoud_ali",
+      "name": "Captain Mahmoud Ali",
+      "role": "Felucca captain on the Nile, Salma's father",
+      "firstCase": "s7_ep07"
+    },
+    {
+      "charId": "dina_fouad",
+      "name": "Dina Fouad",
+      "role": "Camera operator of the Lost Treasures crew",
+      "firstCase": "s7_ep01"
+    },
+    {
+      "charId": "rex_halden",
+      "name": "Rex Halden",
+      "role": "Host of the TV show Lost Treasures, secretly the one who swapped the scarab",
+      "firstCase": "s7_ep01",
+      "revealCase": "s7_ep11",
+      "secretUntil": "s7_ep11"
+    }
+  ],
+  "locations": [
+    {
+      "locId": "egyptian_museum",
+      "name": "The Egyptian Museum",
+      "landmarkKey": "egyptianMuseum"
+    },
+    {
+      "locId": "khan_el_khalili",
+      "name": "Khan el-Khalili",
+      "landmarkKey": "khanElKhalili"
+    },
+    {
+      "locId": "bab_zuweila",
+      "name": "Bab Zuweila",
+      "landmarkKey": "babZuweila"
+    },
+    {
+      "locId": "cairo_tower",
+      "name": "Cairo Tower",
+      "landmarkKey": "cairoTower"
+    },
+    {
+      "locId": "al_azhar_park",
+      "name": "Al-Azhar Park",
+      "landmarkKey": "alAzharPark"
+    },
+    {
+      "locId": "nile_corniche",
+      "name": "The Nile Corniche",
+      "landmarkKey": "nileCorniche"
+    },
+    {
+      "locId": "citadel",
+      "name": "The Citadel",
+      "landmarkKey": "citadel"
+    },
+    {
+      "locId": "ramses_station",
+      "name": "Ramses Station",
+      "landmarkKey": "ramsesStation"
+    },
+    {
+      "locId": "zamalek",
+      "name": "Zamalek",
+      "landmarkKey": "zamalek"
+    },
+    {
+      "locId": "giza_pyramids",
+      "name": "The Pyramids of Giza",
+      "landmarkKey": "gizaPyramids"
+    }
+  ],
+  "acts": [
+    {
+      "actId": "act1",
+      "theme": "THE CURSE NOTES",
+      "caseIds": [
+        "s7_ep01",
+        "s7_ep02",
+        "s7_ep03",
+        "s7_ep04"
+      ]
+    },
+    {
+      "actId": "act2",
+      "theme": "THE CAT'S NOTES",
+      "caseIds": [
+        "s7_ep05",
+        "s7_ep06",
+        "s7_ep07",
+        "s7_ep08"
+      ]
+    },
+    {
+      "actId": "act3",
+      "theme": "FRIDAY NIGHT, LIVE",
+      "caseIds": [
+        "s7_ep09",
+        "s7_ep10",
+        "s7_ep11",
+        "s7_ep12"
+      ]
+    }
+  ],
+  "prologue": {
+    "city": "Cairo is old and golden.\nBut something is wrong.",
+    "cases": [
+      "A gold scarab is too light.",
+      "Old signs warn of a curse.",
+      "A shop paints a blue lotus.",
+      "And a cat signs a secret note."
+    ],
+    "separate": [
+      "They look like different cases.",
+      "But a good detective\nputs the pieces together."
+    ],
+    "question": "Is it a curse, or a person?",
+    "bigger": "Every note may be a piece\nof one big trick.",
+    "promise": [
+      "Find the pieces.",
+      "Read the signs.",
+      "No curse, only clues."
+    ],
+    "firstCase": {
+      "picture": "assets/seasons/season_07_cairo/objects/sun_queen_scarab.webp",
+      "line": "Your first case starts\nat the museum."
+    },
+    "hero": {
+      "file": "assets/seasons/season_07_cairo/cover/season7_prologue_night.webp",
+      "pixels": {
+        "width": 1024,
+        "height": 1536
+      }
+    },
+    "pieces": [
+      "assets/seasons/season_07_cairo/objects/copy_scarab.webp",
+      "assets/seasons/season_07_cairo/objects/curse_note.webp",
+      "assets/seasons/season_07_cairo/objects/sales_book.webp",
+      "assets/seasons/season_07_cairo/objects/cat_note_hat.webp"
+    ]
+  },
+  "outro": [
+    "The Sun Queen's Scarab is home in its new gallery.",
+    "There was no curse. Only a man who wanted fame."
+  ],
+  "finale": [
+    "Cairo is very old, and it keeps its stories well.",
+    "This time, you read the old signs. You found the truth."
+  ],
+  "languageArc": [
+    "Act 1: weights and numbers (grams, heavier, lighter), times (at, from, to, before, after), describing things (colour, size, shape, what it has), reading a key or a code.",
+    "Act 2: telling a fact from a guess (must, can't, maybe), where people were and when (was, were, at), comparing two stories.",
+    "Act 3: timetables and AM/PM, reading a plan, a list and a script, putting the whole story in order and saying what happened."
+  ],
+  "places": [
+    {
+      "placeId": "s7_cairo.restoration_room",
+      "file": "assets/seasons/season_07_cairo/locations/restoration_room.webp",
+      "pixels": {
+        "width": 1536,
+        "height": 1024
+      },
+      "locId": "egyptian_museum"
+    },
+    {
+      "placeId": "s7_cairo.museum_hall",
+      "file": "assets/seasons/season_07_cairo/locations/museum_hall.webp",
+      "pixels": {
+        "width": 1536,
+        "height": 1024
+      },
+      "locId": "egyptian_museum"
+    },
+    {
+      "placeId": "s7_cairo.museum_gift_shop",
+      "file": "assets/seasons/season_07_cairo/locations/museum_gift_shop.webp",
+      "pixels": {
+        "width": 1536,
+        "height": 1024
+      },
+      "locId": "egyptian_museum"
+    },
+    {
+      "placeId": "s7_cairo.sun_queen_gallery",
+      "file": "assets/seasons/season_07_cairo/locations/sun_queen_gallery.webp",
+      "pixels": {
+        "width": 1536,
+        "height": 1024
+      },
+      "locId": "egyptian_museum"
+    },
+    {
+      "placeId": "s7_cairo.bazaar_lane",
+      "file": "assets/seasons/season_07_cairo/locations/bazaar_lane.webp",
+      "pixels": {
+        "width": 1536,
+        "height": 1024
+      },
+      "locId": "khan_el_khalili"
+    },
+    {
+      "placeId": "s7_cairo.farid_workshop",
+      "file": "assets/seasons/season_07_cairo/locations/farid_workshop.webp",
+      "pixels": {
+        "width": 1536,
+        "height": 1024
+      },
+      "locId": "khan_el_khalili"
+    },
+    {
+      "placeId": "s7_cairo.bab_zuweila_gate",
+      "file": "assets/seasons/season_07_cairo/locations/bab_zuweila_gate.webp",
+      "pixels": {
+        "width": 1536,
+        "height": 1024
+      },
+      "locId": "bab_zuweila"
+    },
+    {
+      "placeId": "s7_cairo.tentmakers_street",
+      "file": "assets/seasons/season_07_cairo/locations/tentmakers_street.webp",
+      "pixels": {
+        "width": 1536,
+        "height": 1024
+      },
+      "locId": "bab_zuweila"
+    },
+    {
+      "placeId": "s7_cairo.tower_deck",
+      "file": "assets/seasons/season_07_cairo/locations/tower_deck.webp",
+      "pixels": {
+        "width": 1536,
+        "height": 1024
+      },
+      "locId": "cairo_tower"
+    },
+    {
+      "placeId": "s7_cairo.azhar_park_stage",
+      "file": "assets/seasons/season_07_cairo/locations/azhar_park_stage.webp",
+      "pixels": {
+        "width": 1536,
+        "height": 1024
+      },
+      "locId": "al_azhar_park"
+    },
+    {
+      "placeId": "s7_cairo.felucca_dock",
+      "file": "assets/seasons/season_07_cairo/locations/felucca_dock.webp",
+      "pixels": {
+        "width": 1536,
+        "height": 1024
+      },
+      "locId": "nile_corniche"
+    },
+    {
+      "placeId": "s7_cairo.felucca_deck",
+      "file": "assets/seasons/season_07_cairo/locations/felucca_deck.webp",
+      "pixels": {
+        "width": 1536,
+        "height": 1024
+      },
+      "locId": "nile_corniche"
+    },
+    {
+      "placeId": "s7_cairo.citadel_terrace",
+      "file": "assets/seasons/season_07_cairo/locations/citadel_terrace.webp",
+      "pixels": {
+        "width": 1536,
+        "height": 1024
+      },
+      "locId": "citadel"
+    },
+    {
+      "placeId": "s7_cairo.ramses_hall",
+      "file": "assets/seasons/season_07_cairo/locations/ramses_hall.webp",
+      "pixels": {
+        "width": 1536,
+        "height": 1024
+      },
+      "locId": "ramses_station"
+    },
+    {
+      "placeId": "s7_cairo.hotel_lobby",
+      "file": "assets/seasons/season_07_cairo/locations/hotel_lobby.webp",
+      "pixels": {
+        "width": 1536,
+        "height": 1024
+      },
+      "locId": "zamalek"
+    },
+    {
+      "placeId": "s7_cairo.tv_van",
+      "file": "assets/seasons/season_07_cairo/locations/tv_van.webp",
+      "pixels": {
+        "width": 1536,
+        "height": 1024
+      },
+      "locId": "zamalek"
+    },
+    {
+      "placeId": "s7_cairo.sphinx_set",
+      "file": "assets/seasons/season_07_cairo/locations/sphinx_set.webp",
+      "pixels": {
+        "width": 1536,
+        "height": 1024
+      },
+      "locId": "giza_pyramids"
+    },
+    {
+      "placeId": "s7_cairo.giza_backstage",
+      "file": "assets/seasons/season_07_cairo/locations/giza_backstage.webp",
+      "pixels": {
+        "width": 1536,
+        "height": 1024
+      },
+      "locId": "giza_pyramids"
+    }
+  ],
+  "art": {
+    "cover": {
+      "file": "assets/seasons/season_07_cairo/cover/season7_cover_cairo.webp",
+      "pixels": {
+        "width": 1024,
+        "height": 1536
+      },
+      "archiveLook": [
+        0,
+        -0.1
+      ],
+      "crop": [
+        0,
+        0
+      ],
+      "push": [
+        0,
+        -0.1
+      ]
+    },
+    "worldCity": {
+      "cityId": "cairo",
+      "latitude": 30.04,
+      "longitude": 31.24
+    },
+    "map": {
+      "file": "assets/seasons/season_07_cairo/locations/map/cairo_map.webp",
+      "pixels": {
+        "width": 1536,
+        "height": 1024
+      },
+      "measuredOn": "sha256:4fd877c0f41005f7d9375baa72f3d6c55ddbb74ea2cefa4ca548cf650877e3f1",
+      "landmarks": [
+        {
+          "locId": "egyptian_museum",
+          "at": [
+            770,
+            400
+          ]
+        },
+        {
+          "locId": "cairo_tower",
+          "at": [
+            430,
+            520
+          ]
+        },
+        {
+          "locId": "zamalek",
+          "at": [
+            410,
+            230
+          ]
+        },
+        {
+          "locId": "nile_corniche",
+          "at": [
+            690,
+            640
+          ]
+        },
+        {
+          "locId": "ramses_station",
+          "at": [
+            1020,
+            170
+          ]
+        },
+        {
+          "locId": "khan_el_khalili",
+          "at": [
+            1100,
+            450
+          ]
+        },
+        {
+          "locId": "bab_zuweila",
+          "at": [
+            940,
+            650
+          ]
+        },
+        {
+          "locId": "al_azhar_park",
+          "at": [
+            1380,
+            350
+          ]
+        },
+        {
+          "locId": "citadel",
+          "at": [
+            1300,
+            750
+          ]
+        },
+        {
+          "locId": "giza_pyramids",
+          "at": [
+            150,
+            700
+          ]
+        }
+      ]
+    }
+  },
+  "notes": [
+    "Season 7, planned by Claude Code with tool/season_planner (PLAYBOOK.md) from the input 'Season 7, Cairo'. Not released: not in SeasonCatalog.",
+    "Every place's picture is planned in assets.manifest.json and not made yet. No other season's picture stands in for them.",
+    "Every location is a real place in Cairo; Farid's shop, the Nile Palm Hotel, the Sun Queen gallery and the show Lost Treasures are made up.",
+    "art (cover framing, map landmarks, World Map city) is written by the season factory once the pictures are made."
+  ]
+}

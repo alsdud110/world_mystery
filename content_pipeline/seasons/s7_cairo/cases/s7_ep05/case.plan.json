@@ -1,0 +1,904 @@
+{
+  "schemaVersion": 1,
+  "caseId": "s7_ep05",
+  "seasonId": "s7_cairo",
+  "number": 5,
+  "actId": "act2",
+  "title": "The Smiling Host",
+  "synopsis": [
+    "TV star Rex Halden smiles at Cairo Tower.",
+    "He says the curse is real. And he has a photo of Farid."
+  ],
+  "goal": "Find out what Rex Halden knows, and if his photo of Farid tells the truth.",
+  "characters": [
+    "nour_hassan",
+    "rex_halden",
+    "dina_fouad",
+    "farid_aziz",
+    "layla_mansour"
+  ],
+  "locations": [
+    "cairo_tower"
+  ],
+  "missions": [
+    {
+      "missionId": "s7_ep05_m1",
+      "slot": "m1",
+      "placeId": "s7_cairo.tower_deck",
+      "puzzle": {
+        "paletteId": "scene_explore_choose",
+        "surface": "mission",
+        "engineTable": "explores",
+        "missionType": "multipleChoice",
+        "answerSpec": {
+          "answer": "knit_cap",
+          "options": [
+            {
+              "id": "turban",
+              "label": "The man in a white turban",
+              "feedback": "Rex wrote: a red knit cap. A turban is a long cloth wound round the head."
+            },
+            {
+              "id": "knit_cap",
+              "label": "The man in a knit cap and a striped robe"
+            },
+            {
+              "id": "flat_cap",
+              "label": "The man in a flat cap",
+              "feedback": "A flat cap has a short brim. Rex wrote: a knit cap, soft and round."
+            }
+          ]
+        },
+        "assetNeeds": [
+          "s7_cairo.asset.c05_deck_explore",
+          "s7_cairo.asset.c05_photo_turban",
+          "s7_cairo.asset.c05_photo_farid",
+          "s7_cairo.asset.c05_photo_flat_cap"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "Played as a look round (ExploreScene) on Cairo Tower's deck, where Rex's crew sets up his trailer: Rex's photo folder on a folding chair is the document (his note). Once it is read, the three photos on the round table open the choice board.",
+          "The three photos show a man at a glass museum door with a box; only the man differs: a soft round red knit cap and a striped robe (Farid, drawn from his portrait), a white turban and a plain robe, a flat cap with a short brim and a striped robe. Told apart by the cap's shape and the robe's stripes, never by colour alone. The wrong ones are drawn from the right one (references).",
+          "A note spot shows the film light's plug on the floor (a quiet hint for Act 3: the plug pulled in the dark). The photo's time, 4:05 PM, is read on its back by Dina in the transition; the door is the gift shop's (Case 06 proves it).",
+          "Areas, marks and guideAt read off the made picture deck_explore.webp on its 50-pixel grid sheet (2026-12-06): the folder on the chair at the left, the camera, the film light (its plug on the floor below as a second area), the city past the railing and the three photos on the round table at the right."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s7_ep03_c3",
+          "use": "textMention",
+          "note": "Farid has the scarab's mould: Rex uses it to blame him."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s7_ep05_c1",
+        "evidence": "s7_ep05_e1"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "application",
+        "objective": "렉스의 쪽지(He wears a red knit cap. His long robe has stripes.)를 읽고, 사진 세 장 중 모자 모양과 줄무늬 옷이 맞는 사람을 고른다.",
+        "skill": "sentenceMeaning",
+        "expressions": [
+          "He wears a red knit cap.",
+          "His long robe has stripes."
+        ]
+      },
+      "play": {
+        "title": "Rex's Photo Folder",
+        "location": "CAIRO TOWER",
+        "story": [
+          "Wednesday, 11 AM. The lift goes up and up.",
+          "On the deck, a TV crew is setting up.",
+          "Rex Halden is talking on his phone. \"One minute!\" he calls."
+        ],
+        "letterIntro": "A note in Rex's folder says:",
+        "letter": "Hello, detective! Rex Halden here.\nMy driver took these photos on Monday, at the museum.\nOne shows the copy maker, Farid Aziz.\nHe wears a red knit cap.\nHis long robe has stripes.\nWhy was he at the museum that day?\nThe curse is real, and he knows something!",
+        "question": "Which photo shows Farid?",
+        "hints": [
+          "Read Rex's folder first. Then look at the photos.",
+          "Look at each man's cap and robe. Which cap is soft and round?"
+        ],
+        "successMessage": "That is Uncle Farid, at a museum door!",
+        "transition": [
+          "Dina, the camera operator, looks at the photo.",
+          "She turns it over: \"Monday, 4:05 PM.\"",
+          "\"And that glass door is the gift shop's!\"",
+          "Rex puts it back fast. \"Let's talk, detective!\""
+        ],
+        "mapX": 0.4,
+        "mapY": 0.48,
+        "clue": {
+          "title": "Rex's Photo of Farid",
+          "value": "MONDAY 4:05 PM · FARID AT A MUSEUM DOOR",
+          "note": "Rex's photo shows Farid at a museum door on Monday. On its back: 4:05 PM.",
+          "symbol": "frame"
+        },
+        "evidence": {
+          "name": "Rex's Photo of Farid",
+          "icon": "frame",
+          "description": "Farid in his red knit cap, with a box. He is at a glass museum door.",
+          "inscription": "On the back: Monday, 4:05 PM."
+        },
+        "explore": {
+          "picture": {
+            "file": "assets/seasons/season_07_cairo/cases/case_05/deck_explore.webp",
+            "pixels": {
+              "width": 1536,
+              "height": 1024
+            },
+            "measuredOn": "sha256:ccd8a8f6e2d78ae665a77ce04da0056e74778b4270e7626e9a3cf6437ef230c4"
+          },
+          "place": "The deck of Cairo Tower",
+          "task": "Look around the deck. Find Rex's folder.",
+          "nextTask": "Which photo shows Farid? Check the photos.",
+          "missLine": "Nothing here. Find Rex's folder first.",
+          "guideAt": [
+            620,
+            970
+          ],
+          "spots": [
+            {
+              "id": "folder",
+              "kind": "document",
+              "title": "REX'S PHOTO FOLDER",
+              "label": "A folder on a folding chair",
+              "areas": [
+                [
+                  150,
+                  640,
+                  420,
+                  830
+                ]
+              ],
+              "mark": [
+                310,
+                735
+              ]
+            },
+            {
+              "id": "camera",
+              "kind": "note",
+              "title": "THE CAMERA",
+              "label": "A camera on a tripod",
+              "areas": [
+                [
+                  455,
+                  200,
+                  750,
+                  900
+                ]
+              ],
+              "mark": [
+                595,
+                280
+              ],
+              "line": "Dina's big camera points at the city."
+            },
+            {
+              "id": "light",
+              "kind": "note",
+              "title": "THE FILM LIGHT",
+              "label": "A big film light",
+              "areas": [
+                [
+                  825,
+                  70,
+                  1085,
+                  845
+                ],
+                [
+                  790,
+                  900,
+                  900,
+                  990
+                ]
+              ],
+              "mark": [
+                960,
+                210
+              ],
+              "line": "A big film light. Its plug lies on the floor."
+            },
+            {
+              "id": "view",
+              "kind": "note",
+              "title": "THE VIEW",
+              "label": "The city below the railing",
+              "areas": [
+                [
+                  1110,
+                  230,
+                  1510,
+                  680
+                ]
+              ],
+              "mark": [
+                1300,
+                450
+              ],
+              "line": "All of Cairo! The pyramids are far away."
+            },
+            {
+              "id": "photos",
+              "kind": "choice",
+              "title": "THE PHOTOS",
+              "label": "Three photos on a small table",
+              "areas": [
+                [
+                  1090,
+                  700,
+                  1475,
+                  860
+                ]
+              ],
+              "mark": [
+                1250,
+                775
+              ],
+              "requires": "folder",
+              "lockedLine": "Three photos. Which one? Read the folder first.",
+              "unreadLine": "Read Rex's folder first."
+            }
+          ],
+          "others": [
+            {
+              "label": "The sky",
+              "areas": [
+                [
+                  0,
+                  0,
+                  820,
+                  195
+                ],
+                [
+                  1105,
+                  0,
+                  1536,
+                  225
+                ]
+              ],
+              "line": "Blue sky, and a hawk. Look at the deck."
+            }
+          ],
+          "choiceTitle": "REX'S THREE PHOTOS",
+          "choiceHow": "Which man wears a knit cap and a striped robe? Tap one photo.",
+          "choicePixels": {
+            "width": 1536,
+            "height": 1024
+          },
+          "choices": [
+            {
+              "optionId": "turban",
+              "picture": "assets/seasons/season_07_cairo/cases/case_05/photo_turban.webp",
+              "description": "a man in a white turban and a plain robe"
+            },
+            {
+              "optionId": "knit_cap",
+              "picture": "assets/seasons/season_07_cairo/cases/case_05/photo_farid.webp",
+              "description": "a man in a round knit cap, a striped robe"
+            },
+            {
+              "optionId": "flat_cap",
+              "picture": "assets/seasons/season_07_cairo/cases/case_05/photo_flat_cap.webp",
+              "description": "a man in a flat cap and a striped robe"
+            }
+          ],
+          "opening": [
+            20,
+            20,
+            1516,
+            1004
+          ]
+        },
+        "talk": {
+          "speaker": "nour_hassan",
+          "portrait": "assets/seasons/season_07_cairo/characters/nour_base.webp",
+          "goal": "Look at Rex's photos.",
+          "before": {
+            "lines": [
+              {
+                "by": "speaker",
+                "text": "Rex Halden! He is on TV every week."
+              },
+              {
+                "by": "speaker",
+                "text": "His show is called Lost Treasures."
+              },
+              {
+                "by": "detective",
+                "text": "He says he has photos for us."
+              },
+              {
+                "by": "speaker",
+                "text": "Then let us look while he talks."
+              }
+            ]
+          }
+        },
+        "discovery": {
+          "type": "evidenceFound",
+          "title": "FARID AT THE MUSEUM",
+          "detail": "Farid was at a museum door at 4:05 PM. Which door?",
+          "showEvidence": true
+        }
+      }
+    },
+    {
+      "missionId": "s7_ep05_m2",
+      "slot": "m2",
+      "placeId": "s7_cairo.tower_deck",
+      "puzzle": {
+        "paletteId": "evidence_talk",
+        "surface": "mission",
+        "engineTable": "talks",
+        "missionType": "examine",
+        "answerSpec": {
+          "answer": "rex_sunday"
+        },
+        "assetNeeds": [
+          "s7_cairo.asset.tower_deck",
+          "s7_cairo.asset.char_rex_base"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "A talk in which evidence is shown (TalkScene) with Rex, all smiles: he asks if the curse is not real (shown: Case 04's No Curse, a Trick) and who bought the copy (shown: Farid's sales book, Case 03 e1, Sunday 5 PM). Then he tells his Sunday story: he came from Alexandria on the 6 PM train (c2; broken in Case 09).",
+          "Rex is the secret culprit until Case 11: every line of his is friendly and sounds true. He wears long sleeves buttoned at the wrist (his portrait), so no wristband is seen.",
+          "The background is the place picture tower_deck.webp."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s7_ep04_e4",
+          "use": "talkPresent",
+          "note": "Shown for 'Is the curse not real?': a person made the notes."
+        },
+        {
+          "ref": "s7_ep03_e1",
+          "use": "talkPresent",
+          "note": "Shown for 'Who bought the copy?': Sunday, 5 PM, the heaviest copy, cash."
+        },
+        {
+          "ref": "s7_ep03_c2",
+          "use": "textMention",
+          "note": "The buyer in a safari hat on Sunday at 5 PM."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s7_ep05_c2",
+        "evidence": "s7_ep05_e2"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "comprehension",
+        "objective": "렉스의 질문(Who bought the copy?)에 맞는 증거를 보여 주고, 그의 말(I took Sunday's 6 PM train from Alexandria.)을 듣고 기록한다.",
+        "skill": "sentenceMeaning",
+        "expressions": [
+          "I took Sunday's 6 PM train from Alexandria.",
+          "on Sunday evening"
+        ]
+      },
+      "play": {
+        "title": "A Big Smile",
+        "location": "CAIRO TOWER",
+        "story": [
+          "Rex puts his phone away. His smile is very white.",
+          "\"Amazing! A real detective!\" he says.",
+          "He wants to talk about the curse."
+        ],
+        "letterIntro": "Your notebook says:",
+        "letter": "The curse notes are new papyrus and fresh gold paint.\nThe copy was bought on Sunday at 5 PM.\nThe buyer wore a safari hat and sunglasses.",
+        "question": "Show Rex what you found.",
+        "hints": [
+          "First the curse card. Then the card about the buyer.",
+          "The card \"No Curse, a Trick\" is about the curse. Farid's sales book has the buyer."
+        ],
+        "successMessage": "Rex told you his Sunday story.",
+        "transition": [
+          "Sunday's 6 PM train from Alexandria.",
+          "Rex laughs. \"So I could not buy anything at 5 PM!\"",
+          "Dina packs up her camera. She does not smile."
+        ],
+        "orderFeedback": "Read Rex's question. Show the card that fits it.",
+        "mapX": 0.4,
+        "mapY": 0.48,
+        "clue": {
+          "title": "Rex's Sunday Story",
+          "value": "ALEXANDRIA · 6 PM TRAIN · SUNDAY EVENING",
+          "note": "Rex says he took Sunday's 6 PM train from Alexandria.",
+          "symbol": "train"
+        },
+        "evidence": {
+          "name": "Rex's Words",
+          "icon": "train",
+          "description": "What Rex Halden said at Cairo Tower about his Sunday.",
+          "inscription": "I took Sunday's 6 PM train from Alexandria."
+        },
+        "interview": {
+          "speaker": "rex_halden",
+          "portrait": "assets/seasons/season_07_cairo/characters/rex_base.webp",
+          "goal": "Show Rex what you found.",
+          "opening": [
+            {
+              "by": "speaker",
+              "text": "The Sun Queen's curse! Amazing, is it not?"
+            },
+            {
+              "by": "detective",
+              "text": "I am not sure it is a curse."
+            },
+            {
+              "by": "speaker",
+              "text": "Oh? Then show me, detective!"
+            }
+          ],
+          "questions": [
+            {
+              "id": "sunday",
+              "text": "Where were you on Sunday?",
+              "lines": [
+                {
+                  "by": "speaker",
+                  "text": "In Alexandria, filming by the sea."
+                },
+                {
+                  "by": "speaker",
+                  "text": "I took Sunday's 6 PM train from Alexandria."
+                },
+                {
+                  "by": "speaker",
+                  "text": "On Sunday evening. Ask anyone!"
+                },
+                {
+                  "by": "detective",
+                  "text": "The 6 PM train. I will remember that."
+                }
+              ],
+              "requires": [
+                "p_buyer"
+              ]
+            },
+            {
+              "id": "farid",
+              "text": "Why do you talk about Farid?",
+              "lines": [
+                {
+                  "by": "speaker",
+                  "text": "He makes the copies. He has the mould!"
+                },
+                {
+                  "by": "detective",
+                  "text": "How do you know about his mould?"
+                },
+                {
+                  "by": "speaker",
+                  "text": "Everyone knows!"
+                },
+                {
+                  "by": "speaker",
+                  "text": "And he was at the museum on Monday."
+                }
+              ]
+            }
+          ],
+          "presents": [
+            {
+              "id": "p_curse",
+              "prompt": "Rex asks: \"So the curse is not real?\"",
+              "accepted": [
+                "s7_ep04_e4"
+              ],
+              "lines": [
+                {
+                  "by": "detective",
+                  "text": "The paint is new. A person wrote the notes."
+                },
+                {
+                  "by": "speaker",
+                  "text": "Ha! So a ghost can paint?"
+                }
+              ],
+              "miss": "That card is not about the curse notes.",
+              "offered": [
+                "s7_ep04_e1",
+                "s7_ep04_e4",
+                "s7_ep03_e1"
+              ],
+              "tell": "Which card says the curse is a trick?",
+              "litAfter": 3
+            },
+            {
+              "id": "p_buyer",
+              "prompt": "Rex asks: \"Then who bought the copy?\"",
+              "accepted": [
+                "s7_ep03_e1"
+              ],
+              "lines": [
+                {
+                  "by": "detective",
+                  "text": "Farid's sales book says Sunday, 5 PM."
+                },
+                {
+                  "by": "detective",
+                  "text": "A man in a safari hat paid cash."
+                },
+                {
+                  "by": "speaker",
+                  "text": "Sunday at 5? Not me! I was on a train."
+                }
+              ],
+              "miss": "That card does not show the buyer.",
+              "offered": [
+                "s7_ep04_e3",
+                "s7_ep03_e1",
+                "s7_ep04_e1"
+              ],
+              "tell": "Farid's sales book has the buyer.",
+              "litAfter": 3,
+              "requires": [
+                "p_curse"
+              ]
+            }
+          ],
+          "finishWhen": [
+            "p_curse",
+            "p_buyer",
+            "sunday"
+          ],
+          "finishLabel": "THANK REX"
+        },
+        "discovery": {
+          "type": "evidenceFound",
+          "title": "REX'S SUNDAY STORY",
+          "detail": "He says he came on the 6 PM train. Is that true? Keep it in your notebook.",
+          "showEvidence": true
+        }
+      }
+    },
+    {
+      "missionId": "s7_ep05_m3",
+      "slot": "m3",
+      "placeId": "s7_cairo.tower_deck",
+      "puzzle": {
+        "paletteId": "picture_choice",
+        "surface": "mission",
+        "engineTable": null,
+        "missionType": "imageChoice",
+        "answerSpec": {
+          "answer": "sphinx_scarab",
+          "options": [
+            {
+              "id": "sphinx_mask",
+              "label": "The Sphinx at night, under a gold mask",
+              "feedback": "Dina said a scarab, not a mask. Read her words again.",
+              "altText": "a poster: the Sphinx at night under a gold mask",
+              "picture": "assets/seasons/season_07_cairo/cases/case_05/poster_mask.webp"
+            },
+            {
+              "id": "pyramids_day",
+              "label": "The pyramids in the sun, under a gold scarab",
+              "feedback": "Dina said the Sphinx at night. Is there a moon here?",
+              "altText": "a poster: pyramids in sunlight, a gold scarab, no person",
+              "picture": "assets/seasons/season_07_cairo/cases/case_05/poster_day.webp"
+            },
+            {
+              "id": "sphinx_scarab",
+              "label": "The Sphinx at night, under a gold scarab",
+              "altText": "a poster: the Sphinx at night under a gold scarab",
+              "picture": "assets/seasons/season_07_cairo/cases/case_05/poster_scarab.webp"
+            }
+          ]
+        },
+        "assetNeeds": [
+          "s7_cairo.asset.c05_poster_mask",
+          "s7_cairo.asset.c05_poster_day",
+          "s7_cairo.asset.c05_poster_scarab"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "A picture choice with the names hidden: Dina describes the new poster of Rex's show (the Sphinx at night, a moon, a big gold scarab in the sky, Rex with a torch by the Sphinx). The right poster is drawn first; one wrong one has a gold mask instead of the scarab (shape), the other the three pyramids in daylight under a sun, with no man (place, time, no torch). Never told apart by colour alone.",
+          "Gives c3 LIVE NEXT FRIDAY: Rex's special 'Return of the Sun Queen', live next Friday night at Giza, by the Sphinx (Case 08 and 11 use it). The posters carry no words: the game writes the show's name in the clue.",
+          "Dina is honest and tired; she starts to doubt her boss later (Act 3). Here she only describes the poster."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s7_ep05_c2",
+          "use": "textMention",
+          "note": "Rex's Sunday story; Dina has heard it many times."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s7_ep05_c3",
+        "evidence": "s7_ep05_e3"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "application",
+        "objective": "디나의 설명(Our poster shows the Sphinx at night. A big gold scarab shines in the sky.)을 읽고, 포스터 세 장 중 렉스의 생방송 포스터를 고른다.",
+        "skill": "sentenceMeaning",
+        "expressions": [
+          "live next Friday night",
+          "by the Sphinx"
+        ]
+      },
+      "play": {
+        "title": "Which Poster?",
+        "location": "CAIRO TOWER",
+        "story": [
+          "Rex runs to the lift for more filming.",
+          "Dina rolls up three film posters.",
+          "\"Rex wants the new one in the lift,\" she says."
+        ],
+        "letterIntro": "Dina says:",
+        "letter": "Our show is called Lost Treasures.\nThe new special is live next Friday night.\nWe film it at Giza, by the Sphinx.\nOur poster shows the Sphinx at night, with a moon.\nA big gold scarab shines in the sky.\nRex stands by the Sphinx with a torch.",
+        "question": "Which poster is for Rex's live show?",
+        "hints": [
+          "Read what Dina says the poster shows.",
+          "Find the Sphinx and the moon. Then look at the sky: a scarab or a mask?"
+        ],
+        "successMessage": "That is the poster for Rex's live show!",
+        "transition": [
+          "Live, next Friday night, by the Sphinx.",
+          "Nour frowns. \"A gold scarab? Like our missing scarab?\"",
+          "Dina says nothing. She looks at the floor."
+        ],
+        "mapX": 0.4,
+        "mapY": 0.48,
+        "clue": {
+          "title": "Live Next Friday",
+          "value": "FRIDAY NIGHT · LIVE · GIZA, BY THE SPHINX",
+          "note": "Rex's special is Return of the Sun Queen. It is live next Friday night at Giza.",
+          "symbol": "crown"
+        },
+        "evidence": {
+          "name": "Rex's Show Poster",
+          "icon": "frame",
+          "description": "Rex with a torch by the Sphinx at night. A gold scarab is in the sky.",
+          "inscription": "Return of the Sun Queen. Live, next Friday night, Giza."
+        },
+        "hideOptionNames": true,
+        "talk": {
+          "speaker": "dina_fouad",
+          "portrait": "assets/seasons/season_07_cairo/characters/dina_base.webp",
+          "goal": "Find Rex's poster.",
+          "before": {
+            "lines": [
+              {
+                "by": "speaker",
+                "text": "I am Dina. I work the camera for Rex."
+              },
+              {
+                "by": "speaker",
+                "text": "Our show needs more people to watch."
+              },
+              {
+                "by": "speaker",
+                "text": "So Rex has a big new show. Live!"
+              }
+            ]
+          }
+        },
+        "discovery": {
+          "type": "clueFound",
+          "title": "LIVE NEXT FRIDAY",
+          "detail": "Rex's big show is about a gold scarab. Is that only a story?"
+        }
+      }
+    }
+  ],
+  "final": {
+    "missionId": "s7_ep05_final",
+    "slot": "final",
+    "placeId": "s7_cairo.tower_deck",
+    "puzzle": {
+      "paletteId": "order_sequence",
+      "surface": "finalMission",
+      "engineTable": null,
+      "missionType": "sequence",
+      "answerSpec": {
+        "answer": "start,photo,dark,light,end",
+        "options": [
+          {
+            "id": "photo",
+            "label": "4:05 PM · Rex's photo: Farid at a door"
+          },
+          {
+            "id": "end",
+            "label": "5 PM · Filming ends"
+          },
+          {
+            "id": "train",
+            "label": "Sunday, 6 PM · Rex's train from Alexandria"
+          },
+          {
+            "id": "dark",
+            "label": "4:40 PM · The lights go out"
+          },
+          {
+            "id": "start",
+            "label": "3:10 PM · Filming starts"
+          },
+          {
+            "id": "light",
+            "label": "4:42 PM · The lights come back on"
+          }
+        ],
+        "codeLength": 5
+      },
+      "assetNeeds": [],
+      "status": "ready",
+      "notes": [
+        "KIND CHANGED from the contract grid's timeline_board: the planner refuses timeline_board on a final (surface_unsupported: 'played on mission only'). order_sequence is the same idea (put Monday in order), a reading puzzle too, so the season's reading count stays 13.",
+        "Monday at the museum, from Dr. Layla's filming log (Case 01 e4) and Rex's photo (c1): 3 PM filming starts, 4:05 PM Rex's photo of Farid, 4:40 PM lights out, 4:42 PM lights on, 5 PM filming ends. Rex's 6 PM train was on Sunday: a decoy card, not part of Monday.",
+        "The point (e4): Farid's photo is from 4:05, before the dark at 4:40, at another door (the gift shop's, proved in Case 06). So the photo shows nothing of the swap.",
+        "Its transition is the 05→06 handoff: where was Farid at 4:40? Nour and the detective go to the museum gift shop."
+      ]
+    },
+    "clueInputs": [
+      {
+        "ref": "s7_ep05_c1",
+        "use": "answerDerivation",
+        "note": "Rex's photo of Farid says 4:05 PM."
+      }
+    ],
+    "clueOutputs": {
+      "evidence": "s7_ep05_e4"
+    },
+    "learning": {
+      "dependency": "essential",
+      "level": "comprehension",
+      "objective": "레일라 박사의 촬영 기록(4:40 PM: the lights go out. Two minutes later, the lights come back on.)과 사진 시각(4:05 PM)을 읽고 월요일 박물관 일을 순서대로 놓는다. 일요일 기차 카드는 넣지 않는다.",
+      "skill": "grammarInContext",
+      "expressions": [
+        "before the lights went out",
+        "Two minutes later"
+      ]
+    },
+    "play": {
+      "title": "Monday at the Museum",
+      "location": "CAIRO TOWER",
+      "story": [
+        "Rex is gone, but Dina stays to pack up.",
+        "Nour phones Dr. Layla. Layla sends a photo of her filming log.",
+        "\"Let us put Monday in order,\" Nour says."
+      ],
+      "letterIntro": "Dr. Layla's filming log, and your notes:",
+      "letter": "FILMING LOG, MONDAY\n3:10 PM: the crew starts filming.\n4:40 PM: the case is open. The lights go out.\nTwo minutes later, the lights come back on.\n5 PM: filming ends.\n\nNOTES\nRex's photo of Farid says 4:05 PM.\nThat is before the lights went out.\nRex's 6 PM train was on Sunday, not Monday.",
+      "question": "Put Monday at the museum in order. Go from first to last.",
+      "hints": [
+        "Read the log from the top. Then find 4:05 PM.",
+        "Only Monday goes in. Which card is about Sunday?"
+      ],
+      "successMessage": "Monday is in order!",
+      "transition": [
+        "Farid was at a door at 4:05 PM. The dark came at 4:40 PM.",
+        "So where was Farid at 4:40 PM?",
+        "Nour picks up her bag. \"Yalla! To the museum gift shop.\""
+      ],
+      "orderFeedback": "Not yet. Read the times on the cards. Start with the earliest.",
+      "mapX": 0.4,
+      "mapY": 0.48,
+      "evidence": {
+        "name": "Monday at the Museum",
+        "icon": "clock",
+        "description": "Farid's photo is from 4:05 PM. The dark was from 4:40 to 4:42 PM.",
+        "inscription": "4:05: Farid at a door. 4:40 to 4:42: the dark."
+      },
+      "ending": [
+        {
+          "by": "speaker",
+          "text": "Rex's photo is from 4:05 PM. Not from the dark!",
+          "speaker": "nour_hassan",
+          "portrait": "assets/seasons/season_07_cairo/characters/nour_base.webp"
+        },
+        {
+          "by": "detective",
+          "text": "And it shows another door, not the restoration room.",
+          "evidence": "s7_ep05_e4"
+        },
+        {
+          "by": "speaker",
+          "text": "Times never lie. The dark came at 4:40 PM.",
+          "speaker": "layla_mansour",
+          "portrait": "assets/seasons/season_07_cairo/characters/layla_base.webp"
+        },
+        {
+          "by": "speaker",
+          "text": "Rex was in that room. He knows the time.",
+          "speaker": "dina_fouad",
+          "portrait": "assets/seasons/season_07_cairo/characters/dina_base.webp"
+        },
+        {
+          "by": "speaker",
+          "text": "So why does he point at Farid?",
+          "speaker": "nour_hassan",
+          "portrait": "assets/seasons/season_07_cairo/characters/nour_base.webp"
+        },
+        {
+          "by": "narrator",
+          "text": "Where was Uncle Farid at 4:40 PM?"
+        }
+      ]
+    }
+  },
+  "hook": "A TV star says the curse is real!",
+  "learningGoal": {
+    "title": "Describing people, showing evidence and putting times in order",
+    "titleKo": "사람 묘사·증거 제시·시간 순서 배열"
+  },
+  "play": {
+    "objectives": [
+      "Find Rex's photo of Farid.",
+      "Show Rex what you found.",
+      "Find the poster of Rex's live show.",
+      "Put Monday at the museum in order."
+    ],
+    "intro": [
+      "Wednesday, 11 AM. Cairo Tower, Cairo.",
+      "The tower stands on an island in the Nile.",
+      "It looks like a tall lotus flower.",
+      "Rex Halden is a TV star. His show is Lost Treasures.",
+      "He wants to film the curse. Nour waves. \"Yalla!\""
+    ],
+    "caseSummary": "Rex Halden smiles and says the curse is real. His photo shows Farid at the museum on Monday. But the photo says 4:05 PM. The dark was at 4:40 PM. Rex says he took Sunday's 6 PM train from Alexandria. His big live show is next Friday, by the Sphinx. Now, where was Farid at 4:40 PM?",
+    "place": "CAIRO TOWER, GEZIRA ISLAND",
+    "keyWords": [
+      "photo",
+      "knit cap",
+      "train",
+      "poster",
+      "live"
+    ],
+    "glossary": {
+      "deck": "전망대",
+      "folder": "서류철",
+      "crew": "촬영 팀",
+      "tripod": "삼각대",
+      "plug": "(전기) 플러그",
+      "knit": "뜨개질한",
+      "turban": "터번",
+      "robe": "긴 옷",
+      "stripes": "줄무늬",
+      "driver": "운전기사",
+      "mould": "틀(거푸집)",
+      "special": "특집 방송",
+      "live": "생방송의, 생방송으로",
+      "poster": "포스터",
+      "torch": "횃불",
+      "lift": "엘리베이터",
+      "sunglasses": "선글라스",
+      "yalla": "가자!(아랍어)",
+      "restoration": "복원(옛 물건을 고치는 일)",
+      "scarab": "스카라베(풍뎅이 모양 장식)",
+      "copy": "복제품",
+      "curse": "저주",
+      "buyer": "산 사람",
+      "papyrus": "파피루스(옛 이집트 종이)",
+      "lotus": "연꽃",
+      "safari": "사파리(탐험용)",
+      "detective": "탐정",
+      "treasures": "보물",
+      "frowns": "얼굴을 찌푸리다",
+      "operator": "촬영 기사",
+      "railing": "난간",
+      "hawk": "매",
+      "striped": "줄무늬가 있는",
+      "folding": "접는",
+      "cash": "현금",
+      "filming": "촬영",
+      "trick": "속임수",
+      "log": "기록",
+      "sphinx": "스핑크스",
+      "pyramids": "피라미드",
+      "copies": "복제품"
+    }
+  },
+  "notes": [
+    "Season 7 Case 05 (planned, not generated). Takes s7_ep03_c3 (M1 mention), s7_ep04_e4 and s7_ep03_e1 (M2, shown), s7_ep03_c2 (M2 mention), s7_ep01_c3 and s7_ep01_e4 (final). Gives c1 REX'S PHOTO OF FARID (M1), c2 REX'S SUNDAY STORY (M2), c3 LIVE NEXT FRIDAY (M3); e1 Rex's photo of Farid, e2 Rex's words, e3 Rex's show poster, e4 Monday at the Museum (final).",
+    "Kinds as the contract grid but the final: scene_explore_choose, evidence_talk, picture_choice, order_sequence (the grid's timeline_board cannot be a final; same reading count).",
+    "04→05: opens Wednesday 11 AM on the tower deck after Rex's message. 05→06: ends with 'Where was Farid at 4:40?' and the walk to the museum gift shop.",
+    "Rex's secret holds: he is charming, blames Farid and tells a train story that sounds true. Farid is named in characters because he is in Rex's photo; he does not speak here. mapX/mapY are planned positions on the Cairo map.",
+    "M2 'farid' question: Rex knows about Farid's mould, which only the detective found in Case 03. This is a deliberate tell; the detective asks and Rex covers it ('Everyone knows!'). It is not used as a clue."
+  ]
+}

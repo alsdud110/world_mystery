@@ -1,0 +1,1291 @@
+{
+  "schemaVersion": 1,
+  "caseId": "s7_ep11",
+  "seasonId": "s7_cairo",
+  "number": 11,
+  "actId": "act3",
+  "title": "The Secret Chamber",
+  "synopsis": [
+    "Thursday night. A TV stage stands by the Sphinx.",
+    "Rex rehearses his big find.",
+    "Can the detective prove it was Rex?"
+  ],
+  "goal": "Find the secret chamber. Then show Rex the proof.",
+  "characters": [
+    "nour_hassan",
+    "dina_fouad",
+    "salma_mahmoud",
+    "rex_halden"
+  ],
+  "locations": [
+    "giza_pyramids"
+  ],
+  "missions": [
+    {
+      "missionId": "s7_ep11_m1",
+      "slot": "m1",
+      "placeId": "s7_cairo.sphinx_set",
+      "puzzle": {
+        "paletteId": "scene_explore_choose",
+        "surface": "mission",
+        "engineTable": "explores",
+        "missionType": "multipleChoice",
+        "answerSpec": {
+          "answer": "sun",
+          "options": [
+            {
+              "id": "lotus",
+              "label": "The box with a lotus on its lid",
+              "feedback": "A lotus is a flower. The plan says a sun with long rays."
+            },
+            {
+              "id": "sun",
+              "label": "The box with a sun on its lid"
+            },
+            {
+              "id": "scarab",
+              "label": "The box with a scarab on its lid",
+              "feedback": "A scarab is a beetle. Read the plan: what is on the chamber's lid?"
+            }
+          ]
+        },
+        "assetNeeds": [
+          "s7_cairo.asset.c11_set_explore",
+          "s7_cairo.asset.c11_box_lotus",
+          "s7_cairo.asset.c11_box_sun",
+          "s7_cairo.asset.c11_box_scarab"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "Played as a look round (ExploreScene) of the TV set by the Sphinx during the rehearsal break: the rehearsal plan on a clipboard on the director's chair (the document) says what the secret chamber looks like: a stone box with a sun with long rays carved on its lid. Once it is read, the three stone boxes on the stage open the choice board.",
+          "The three box pictures are the same fake stone box; only the carving on the lid differs: a sun with long rays (right), a lotus flower, a scarab beetle. Told apart by shape, never by colour. The wrong ones are drawn from the right one (references).",
+          "After the choice, Nour lifts the sun box's lid: it is light and EMPTY (c1).",
+          "Measured 2026-12-06 on the grid sheet of the made c11/set_explore.webp (picture.measuredOn): clipboard on the director's chair bottom left, camera head of the crane, the tall light right of the stage, the black curtain at the right edge, the three stone boxes on the stage."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s7_ep10_c2",
+          "use": "answerDerivation",
+          "note": "The script: Rex opens the secret chamber and finds the scarab."
+        },
+        {
+          "ref": "s7_ep10_e4",
+          "use": "textMention",
+          "note": "Rex's plan for Friday: a fake find in a secret chamber."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s7_ep11_c1",
+        "evidence": "s7_ep11_e1"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "application",
+        "objective": "리허설 계획표(The secret chamber is a stone box. A sun with long rays is carved on its lid.)를 읽고, 무대 위 상자 세 개 중 비밀 석실을 고른다.",
+        "skill": "sentenceMeaning",
+        "expressions": [
+          "A sun with long rays is carved on its lid.",
+          "Scene 5"
+        ]
+      },
+      "play": {
+        "title": "Three Stone Boxes",
+        "location": "THE SPHINX SET, GIZA",
+        "story": [
+          "Thursday, 9 PM. Big lights shine on the sand at Giza.",
+          "The great Sphinx looks down on a TV stage.",
+          "Dina gives you a crew pass. \"It is the break. Look around.\""
+        ],
+        "letterIntro": "The rehearsal plan says:",
+        "letter": "LOST TREASURES LIVE: RETURN OF THE SUN QUEEN\nFriday, 9 PM, by the Sphinx.\nTonight: rehearsal at 9 PM.\nScene 5: Rex opens the secret chamber. He finds the scarab inside.\nThe secret chamber is a stone box.\nA sun with long rays is carved on its lid.",
+        "question": "Which box on the stage is the secret chamber?",
+        "hints": [
+          "Read the plan first. Then look at the stage.",
+          "Look at each lid. Which one has a sun with long rays?"
+        ],
+        "successMessage": "That is the secret chamber!",
+        "transition": [
+          "Nour lifts the stone lid. It is not heavy.",
+          "Inside, there is only sand. The box is empty!",
+          "\"Rex finds the scarab here on Friday,\" says Dina. \"But where is it now?\""
+        ],
+        "mapX": 0.14,
+        "mapY": 0.78,
+        "clue": {
+          "title": "The Stage Box Is Empty",
+          "value": "SUN ON THE LID · NOT HEAVY · EMPTY",
+          "note": "The secret chamber on the stage is empty. The scarab is somewhere else tonight.",
+          "symbol": "frame"
+        },
+        "evidence": {
+          "name": "The Empty Stage Box",
+          "icon": "frame",
+          "description": "The fake stone box on the stage. A sun is carved on its lid. It is not heavy. It is empty inside.",
+          "inscription": "Scene 5: the secret chamber."
+        },
+        "explore": {
+          "picture": {
+            "file": "assets/seasons/season_07_cairo/cases/case_11/set_explore.webp",
+            "pixels": {
+              "width": 1536,
+              "height": 1024
+            },
+            "measuredOn": "sha256:6cf5e73eb2142c2839fe706a1698b5f5c9cffbe280b4abdc08d5f0b48d65e72f"
+          },
+          "place": "The TV set by the Sphinx",
+          "task": "Look around the set. Find the rehearsal plan.",
+          "nextTask": "Which box is the secret chamber? Check the stage.",
+          "missLine": "Nothing here. Find the rehearsal plan first.",
+          "guideAt": [
+            980,
+            760
+          ],
+          "spots": [
+            {
+              "id": "plan",
+              "kind": "document",
+              "title": "THE REHEARSAL PLAN",
+              "label": "A clipboard on the director's chair",
+              "areas": [
+                [
+                  120,
+                  780,
+                  360,
+                  930
+                ]
+              ],
+              "mark": [
+                240,
+                862
+              ]
+            },
+            {
+              "id": "crane",
+              "kind": "note",
+              "title": "THE CAMERA CRANE",
+              "label": "A camera on a long arm",
+              "areas": [
+                [
+                  300,
+                  280,
+                  540,
+                  510
+                ]
+              ],
+              "mark": [
+                460,
+                430
+              ],
+              "line": "A camera on a long arm. On Friday it films Rex live."
+            },
+            {
+              "id": "lights",
+              "kind": "note",
+              "title": "THE TALL LIGHTS",
+              "label": "Tall lights on stands",
+              "areas": [
+                [
+                  1160,
+                  280,
+                  1295,
+                  770
+                ]
+              ],
+              "mark": [
+                1232,
+                345
+              ],
+              "line": "Big TV lights. They make the night as bright as day."
+            },
+            {
+              "id": "curtain",
+              "kind": "note",
+              "title": "THE BLACK CURTAIN",
+              "label": "A black curtain behind the stage",
+              "areas": [
+                [
+                  1300,
+                  150,
+                  1516,
+                  700
+                ]
+              ],
+              "mark": [
+                1410,
+                420
+              ],
+              "line": "A black curtain. Backstage is behind it. Crew only!"
+            },
+            {
+              "id": "boxes",
+              "kind": "choice",
+              "title": "THE STONE BOXES",
+              "label": "Three stone boxes on the stage",
+              "areas": [
+                [
+                  465,
+                  555,
+                  1065,
+                  685
+                ]
+              ],
+              "mark": [
+                790,
+                600
+              ],
+              "requires": "plan",
+              "lockedLine": "Three stone boxes. Which one? Read the plan first.",
+              "unreadLine": "Read the rehearsal plan first."
+            }
+          ],
+          "others": [
+            {
+              "label": "The Sphinx",
+              "areas": [
+                [
+                  545,
+                  90,
+                  880,
+                  550
+                ]
+              ],
+              "line": "The great Sphinx. The stone boxes on the stage are new."
+            },
+            {
+              "label": "The sand",
+              "areas": [
+                [
+                  430,
+                  800,
+                  1516,
+                  1004
+                ]
+              ],
+              "line": "Cables and sand. Look at the stage."
+            }
+          ],
+          "choiceTitle": "THE THREE STONE BOXES",
+          "choiceHow": "Which lid matches the plan? Tap one box.",
+          "choicePixels": {
+            "width": 1024,
+            "height": 1024
+          },
+          "choices": [
+            {
+              "optionId": "lotus",
+              "picture": "assets/seasons/season_07_cairo/cases/case_11/box_lotus.webp",
+              "description": "a stone box with a lotus flower on its lid"
+            },
+            {
+              "optionId": "sun",
+              "picture": "assets/seasons/season_07_cairo/cases/case_11/box_sun.webp",
+              "description": "a sun with long rays on a stone lid"
+            },
+            {
+              "optionId": "scarab",
+              "picture": "assets/seasons/season_07_cairo/cases/case_11/box_scarab.webp",
+              "description": "a stone box with a scarab beetle on its lid"
+            }
+          ],
+          "opening": [
+            20,
+            20,
+            1516,
+            1004
+          ]
+        },
+        "talk": {
+          "speaker": "dina_fouad",
+          "portrait": "assets/seasons/season_07_cairo/characters/dina_base.webp",
+          "goal": "Find the secret chamber.",
+          "before": {
+            "lines": [
+              {
+                "by": "speaker",
+                "text": "Rex is in his tent. He is learning his lines."
+              },
+              {
+                "by": "speaker",
+                "text": "The plan is on the director's chair."
+              },
+              {
+                "by": "detective",
+                "text": "Then we have ten minutes. Let's look."
+              }
+            ]
+          }
+        },
+        "discovery": {
+          "type": "clueFound",
+          "title": "THE STAGE BOX IS EMPTY",
+          "detail": "The secret chamber on the stage holds only sand. Where is the scarab tonight?"
+        }
+      }
+    },
+    {
+      "missionId": "s7_ep11_m2",
+      "slot": "m2",
+      "placeId": "s7_cairo.sphinx_set",
+      "puzzle": {
+        "paletteId": "trace_deduction",
+        "surface": "mission",
+        "engineTable": "deductions",
+        "missionType": "multipleChoice",
+        "answerSpec": {
+          "answer": "backstage",
+          "options": [
+            {
+              "id": "crane",
+              "label": "To the camera crane",
+              "feedback": "The prints do not go to the crane. Follow them to the right."
+            },
+            {
+              "id": "stage",
+              "label": "Under the stage",
+              "feedback": "The prints and the cable go past the stage. Where do they end?"
+            },
+            {
+              "id": "backstage",
+              "label": "Backstage, behind the black curtain"
+            }
+          ]
+        },
+        "assetNeeds": [
+          "s7_cairo.asset.c11_sand_traces"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "Traces read (DeductionScene) on the same set, its picture c11/sand_traces.webp an edit of set_explore.webp with the traces drawn in: square crate marks in the sand in front of the stage, a trail of big boot prints going from the marks to the right, and a long cable lying the same way, under the black curtain. They all point backstage, where the prop crates are (c2).",
+          "Salma's words from the boat ('The scarab is safe.') say Rex keeps it close: the chamber must be among the crates, not far away.",
+          "Measured 2026-12-06 on the grid sheet of the made c11/sand_traces.webp (picture.measuredOn): three square crate marks left of centre, boot prints from them up to the right, the cable snaking along the right side; places are the crane camera, the stage platform and the black curtain."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s7_ep10_c2",
+          "use": "textMention",
+          "note": "The script: Rex finds the scarab here, on Friday. So he keeps it close."
+        },
+        {
+          "ref": "s7_ep11_c1",
+          "use": "textMention",
+          "note": "The stage box is empty."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s7_ep11_c2",
+        "evidence": "s7_ep11_e2"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "application",
+        "objective": "누르의 메모(Square crate marks are in the sand. Big boot prints go from the marks to the right.)를 읽고 모래 위 흔적을 모두 확인한 뒤, 상자들이 간 곳을 고른다.",
+        "skill": "sentenceMeaning",
+        "expressions": [
+          "go from the marks to the right",
+          "the same way"
+        ]
+      },
+      "play": {
+        "title": "Lines in the Sand",
+        "location": "THE SPHINX SET, GIZA",
+        "story": [
+          "Nour kneels on the sand by the stage.",
+          "You can see every step in the sand.",
+          "She writes down what she sees."
+        ],
+        "letterIntro": "Nour's notes:",
+        "letter": "The stage box is empty.\nSquare crate marks are in the sand.\nThe crates stood here at 6 PM. Now they are gone.\nBig boot prints go from the marks to the right.\nA long cable lies the same way.\nRex's script says he finds the scarab here. So the scarab is near?",
+        "question": "Where did the crates go?",
+        "hints": [
+          "Tap the crate marks, the boot prints and the cable.",
+          "Which way do the prints go? Where does the cable end?"
+        ],
+        "successMessage": "The crates went backstage!",
+        "transition": [
+          "Behind the black curtain stand rows of prop crates.",
+          "Dina counts them. \"Sixteen crates.\"",
+          "\"The real chamber must be in one of them.\""
+        ],
+        "mapX": 0.14,
+        "mapY": 0.78,
+        "clue": {
+          "title": "The Chamber Is in a Crate",
+          "value": "BACKSTAGE · SIXTEEN PROP CRATES",
+          "note": "The stage box is empty. The real chamber is in a prop crate backstage.",
+          "symbol": "footprint"
+        },
+        "evidence": {
+          "name": "The Way Backstage",
+          "icon": "footprint",
+          "description": "Crate marks, boot prints and a cable in the sand. They all go behind the black curtain.",
+          "inscription": "Sixteen prop crates stand backstage."
+        },
+        "traces": {
+          "picture": {
+            "file": "assets/seasons/season_07_cairo/cases/case_11/sand_traces.webp",
+            "pixels": {
+              "width": 1536,
+              "height": 1024
+            },
+            "measuredOn": "sha256:8a2b51730e931571d30a8eca0a638922197def48b6bde8950d5d84179624817c"
+          },
+          "place": "The sand by the TV stage",
+          "task": "Look for three things in Nour's notes.",
+          "chooseTask": "Where did the crates go? Tap the place.",
+          "missLine": "Nothing here. Look at the sand.",
+          "notPlaceLine": "Where could sixteen crates go? Tap a place.",
+          "guideAt": [
+            180,
+            990
+          ],
+          "clues": [
+            {
+              "id": "marks",
+              "label": "Square crate marks",
+              "areas": [
+                [
+                  445,
+                  805,
+                  775,
+                  905
+                ]
+              ],
+              "mark": [
+                610,
+                855
+              ],
+              "line": "Square crate marks are in the sand."
+            },
+            {
+              "id": "prints",
+              "label": "Big boot prints",
+              "areas": [
+                [
+                  760,
+                  780,
+                  1305,
+                  1010
+                ]
+              ],
+              "mark": [
+                1010,
+                900
+              ],
+              "line": "Big boot prints go from the marks to the right."
+            },
+            {
+              "id": "cable",
+              "label": "A long cable",
+              "areas": [
+                [
+                  1320,
+                  780,
+                  1526,
+                  1000
+                ]
+              ],
+              "mark": [
+                1440,
+                880
+              ],
+              "line": "A long cable lies the same way."
+            }
+          ],
+          "places": [
+            {
+              "optionId": "crane",
+              "areas": [
+                [
+                  300,
+                  280,
+                  540,
+                  510
+                ]
+              ],
+              "mark": [
+                460,
+                430
+              ]
+            },
+            {
+              "optionId": "stage",
+              "areas": [
+                [
+                  340,
+                  690,
+                  1240,
+                  775
+                ]
+              ],
+              "mark": [
+                790,
+                735
+              ]
+            },
+            {
+              "optionId": "backstage",
+              "areas": [
+                [
+                  1300,
+                  150,
+                  1526,
+                  700
+                ]
+              ],
+              "mark": [
+                1415,
+                420
+              ]
+            }
+          ],
+          "others": [
+            {
+              "label": "The stone boxes",
+              "areas": [
+                [
+                  465,
+                  555,
+                  1065,
+                  685
+                ]
+              ],
+              "line": "The sun box is empty. Look at the sand."
+            }
+          ],
+          "inside": [
+            10,
+            10,
+            1526,
+            1014
+          ],
+          "opening": [
+            10,
+            10,
+            1526,
+            1014
+          ],
+          "rereadLetter": true
+        },
+        "talk": {
+          "speaker": "salma_mahmoud",
+          "portrait": "assets/seasons/season_07_cairo/characters/salma_base.webp",
+          "goal": "Find where the crates went.",
+          "before": {
+            "lines": [
+              {
+                "by": "speaker",
+                "text": "His script says he finds it here, on Friday."
+              },
+              {
+                "by": "speaker",
+                "text": "So he keeps it close. Not far away."
+              },
+              {
+                "by": "detective",
+                "text": "Then it is here, at Giza. Let's read the sand."
+              }
+            ]
+          }
+        },
+        "discovery": {
+          "type": "deduction",
+          "title": "SIXTEEN CRATES BACKSTAGE",
+          "detail": "The chamber is in a crate. But which crate, and who put it there?"
+        }
+      }
+    },
+    {
+      "missionId": "s7_ep11_m3",
+      "slot": "m3",
+      "placeId": "s7_cairo.giza_backstage",
+      "puzzle": {
+        "paletteId": "witness_compare",
+        "surface": "mission",
+        "engineTable": "dialogues",
+        "missionType": "multipleChoice",
+        "answerSpec": {
+          "answer": "stone_box",
+          "options": [
+            {
+              "id": "camera",
+              "label": "A camera case",
+              "feedback": "Dina carries the cameras. What did two people see Rex carry?"
+            },
+            {
+              "id": "stone_box",
+              "label": "A second stone box"
+            },
+            {
+              "id": "straw",
+              "label": "A bag of straw",
+              "feedback": "Straw is in every crate. Two people say the same thing. What is it?"
+            }
+          ]
+        },
+        "assetNeeds": [
+          "s7_cairo.asset.giza_backstage",
+          "s7_cairo.asset.char_dina_base",
+          "s7_cairo.asset.c11_omar_base",
+          "s7_cairo.asset.char_salma_base"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "Played as a talk (DialogueScene) backstage: Dina (camera) and Omar Fathy (the stage manager, made up, his own portrait) both saw Rex carry a stone box like the stage box to the crates at 6 PM, alone. Salma did not see it; she heard his voice and knows it from the boat. Only Dina's and Omar's answers about what Rex carried agree (c3).",
+          "Heard after the deduction (then): Dina wrote where every crate went on her prop list, which Case 12 M1 reads.",
+          "The background is the place picture giza_backstage.webp as it is."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s7_ep11_c2",
+          "use": "textMention",
+          "note": "The chamber is in one of sixteen crates backstage."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s7_ep11_c3",
+        "evidence": "s7_ep11_e3"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "comprehension",
+        "objective": "세 사람에게 같은 질문(What did you see Rex carry?)을 하고, 두 사람이 같은 것(a stone box, to the crates)을 말한 진술을 찾는다. 이어서 디나의 소품 목록 이야기를 듣는다.",
+        "skill": "sentenceMeaning",
+        "expressions": [
+          "He carried a stone box.",
+          "Nobody touch it!"
+        ]
+      },
+      "play": {
+        "title": "What Rex Carried",
+        "location": "BACKSTAGE, GIZA",
+        "story": [
+          "Backstage, work lights hum.",
+          "Omar, the stage manager, counts crates on his fingers.",
+          "Ask everyone the same questions."
+        ],
+        "letterIntro": "Your notes say:",
+        "letter": "Ask all three people the same questions.\nFind two answers that agree about Rex.",
+        "question": "What did Rex carry to the crates?",
+        "hints": [
+          "Ask all three what they saw Rex carry.",
+          "Two people were backstage at 6 PM. What do they both say?"
+        ],
+        "successMessage": "Two people saw Rex carry a stone box!",
+        "transition": [
+          "At 6 PM, Rex carried a second stone box.",
+          "He carried it alone. He let nobody touch it.",
+          "Dina opens a pocket of her vest. \"My prop list!\""
+        ],
+        "mapX": 0.14,
+        "mapY": 0.78,
+        "clue": {
+          "title": "A Second Stone Box",
+          "value": "6 PM · REX · A STONE BOX · ALONE",
+          "note": "At 6 PM, Rex carried a second stone box. He put it in a crate himself.",
+          "symbol": "bag"
+        },
+        "evidence": {
+          "name": "What Rex Carried",
+          "icon": "bag",
+          "description": "Dina and Omar both saw it. At 6 PM, Rex took it to the crates alone.",
+          "inscription": "\"Nobody touch it!\""
+        },
+        "dialogue": {
+          "place": "BACKSTAGE, GIZA",
+          "background": "assets/seasons/season_07_cairo/locations/giza_backstage.webp",
+          "goal": "What did Rex carry? Find out.",
+          "how": "Ask each person. Your notes keep their answers.",
+          "guide": "Talk to a person.",
+          "questions": [
+            {
+              "id": "carried",
+              "text": "What did you see Rex carry?"
+            },
+            {
+              "id": "crates",
+              "text": "Who knows where each crate is?"
+            },
+            {
+              "id": "heard",
+              "text": "What did you hear tonight?"
+            }
+          ],
+          "witnesses": [
+            {
+              "id": "dina",
+              "name": "Dina Fouad",
+              "title": "THE CAMERA OPERATOR",
+              "portrait": "assets/seasons/season_07_cairo/characters/dina_base.webp",
+              "description": "a tired woman with a big camera",
+              "greeting": "Ask me. I want to help now.",
+              "answers": {
+                "carried": {
+                  "line": "At 6 PM he carried a stone box. Alone.",
+                  "thing": "a stone box, to the crates"
+                },
+                "crates": {
+                  "line": "I do. I write every crate on my prop list.",
+                  "thing": "Dina's prop list"
+                },
+                "heard": {
+                  "line": "Rex on the phone. He laughed a lot.",
+                  "thing": "a phone call"
+                }
+              }
+            },
+            {
+              "id": "omar",
+              "name": "Omar Fathy",
+              "title": "THE STAGE MANAGER",
+              "portrait": "assets/seasons/season_07_cairo/characters/omar_base.webp",
+              "description": "a busy man with a clipboard",
+              "greeting": "Quick, please. The break ends soon.",
+              "answers": {
+                "carried": {
+                  "line": "A stone box like the stage one: \"Nobody touch it!\"",
+                  "thing": "a stone box, to the crates"
+                },
+                "crates": {
+                  "line": "I only count them. Sixteen, every night.",
+                  "thing": "sixteen crates"
+                },
+                "heard": {
+                  "line": "Only the wind and the generator.",
+                  "thing": "the wind"
+                }
+              }
+            },
+            {
+              "id": "salma",
+              "name": "Salma Mahmoud",
+              "title": "THE CAPTAIN'S DAUGHTER",
+              "portrait": "assets/seasons/season_07_cairo/characters/salma_base.webp",
+              "description": "a quiet girl with a sketchbook",
+              "greeting": "I am a little scared. But ask me.",
+              "answers": {
+                "carried": {
+                  "line": "I did not see him carry anything. I came at 8 PM.",
+                  "thing": "nothing"
+                },
+                "crates": {
+                  "line": "I don't know. They all look the same.",
+                  "thing": "she does not know"
+                },
+                "heard": {
+                  "line": "Rex's voice. It is the voice from the boat!",
+                  "thing": "the voice from the boat"
+                }
+              }
+            }
+          ],
+          "deduction": {
+            "topic": "carried",
+            "pair": [
+              "dina.carried",
+              "omar.carried"
+            ],
+            "then": [
+              "dina.crates"
+            ],
+            "askLine": "Ask a question.",
+            "anotherLine": "Ask another person.",
+            "readyLine": "Compare two answers.",
+            "compareGoal": "Find two people who agree about Rex.",
+            "compareHow": "Tap two answers. Do they say the same?",
+            "matchLine": "Both saw Rex carry a stone box to the crates.",
+            "offTopicLine": "These answers are not about what Rex carried.",
+            "checkLine": "What did Rex carry? Look for it.",
+            "differentLine": "These two answers do not agree.",
+            "retryLine": "Try another pair.",
+            "thenGoal": "Who knows where each crate is? Find out.",
+            "thenHow": "Ask Dina about the crates.",
+            "doneLine": "Dina's prop list says where every crate is.",
+            "notesLine": "Your notes from backstage are ready."
+          }
+        },
+        "talk": {
+          "speaker": "salma_mahmoud",
+          "portrait": "assets/seasons/season_07_cairo/characters/salma_base.webp",
+          "goal": "Listen to Salma.",
+          "after": {
+            "lines": [
+              {
+                "by": "speaker",
+                "text": "That laugh. That voice. I heard it on the boat."
+              },
+              {
+                "by": "speaker",
+                "text": "I was afraid then. I am not afraid now."
+              },
+              {
+                "by": "detective",
+                "text": "You were brave, Salma. Stay with Nour."
+              }
+            ]
+          }
+        },
+        "discovery": {
+          "type": "deduction",
+          "title": "A SECOND STONE BOX",
+          "detail": "Rex packed a box like the stage box himself. Dina's prop list says which crate."
+        }
+      }
+    }
+  ],
+  "final": {
+    "missionId": "s7_ep11_final",
+    "slot": "final",
+    "placeId": "s7_cairo.sphinx_set",
+    "puzzle": {
+      "paletteId": "evidence_talk",
+      "surface": "finalMission",
+      "engineTable": "talks",
+      "missionType": "examine",
+      "answerSpec": {
+        "answer": "rex_confesses"
+      },
+      "assetNeeds": [
+        "s7_cairo.asset.sphinx_set",
+        "s7_cairo.asset.char_rex_base"
+      ],
+      "status": "awaitingAssets",
+      "notes": [
+        "Played as a talk in which evidence is shown (TalkScene): Rex, all smiles, has an answer for everything, and each answer is met with a card: his Sunday train (In Cairo at 1:30 PM, Case 09 e4), the safari-hat buyer and the curse notes (the gold paint pen with the hat and glasses from the van, Case 10 e1), the dark (Dina's night-mode film, red-dot wristband at 4:41 PM, Case 10 e3), and Friday (the script, Case 10 e2). He pushes up his sleeve: the black wristband with the red dot. Then he tells it all.",
+        "Rex is caught by evidence and his own words, never by force; he says sorry and nobody is hurt (kid-safe). He does not know the crate's number by heart: Dina's prop list does (the 11 -> 12 handoff).",
+        "The ending gives the motive and the method from the story bible: the channel's 'big find, or the show ends'; the copy bought in a safari hat, sunglasses and the wristband; the plug pulled with his foot at 4:40 PM; the curse notes so people would fear a curse and not look for a thief; the 'find' planned for Friday."
+      ]
+    },
+    "clueInputs": [
+      {
+        "ref": "s7_ep09_c3",
+        "use": "answerDerivation",
+        "note": "Rex's ticket says 11 AM, not 6 PM."
+      },
+      {
+        "ref": "s7_ep10_c1",
+        "use": "answerDerivation",
+        "note": "The hat, the glasses and the gold pen in his van."
+      },
+      {
+        "ref": "s7_ep10_c3",
+        "use": "answerDerivation",
+        "note": "The red-dot wristband at the tray at 4:41 PM."
+      },
+      {
+        "ref": "s7_ep09_e4",
+        "use": "talkPresent",
+        "note": "Shown for 'I came on the 6 PM train!'"
+      },
+      {
+        "ref": "s7_ep10_e1",
+        "use": "talkPresent",
+        "note": "Shown for 'A man in a safari hat? Not me!'"
+      },
+      {
+        "ref": "s7_ep10_e3",
+        "use": "talkPresent",
+        "note": "Shown for 'Nobody can see in the dark!'"
+      },
+      {
+        "ref": "s7_ep10_e2",
+        "use": "talkPresent",
+        "note": "Shown for 'Friday is just a show!'"
+      }
+    ],
+    "clueOutputs": {
+      "evidence": "s7_ep11_e4"
+    },
+    "learning": {
+      "dependency": "essential",
+      "level": "application",
+      "objective": "렉스의 변명(I came on the 6 PM train. Nobody can see in the dark.)마다 맞는 증거(기차 시각, 밴의 금색 펜, 야간 영상, 대본)를 보여 주고, 그의 자백을 듣는다.",
+      "skill": "sentenceMeaning",
+      "expressions": [
+        "Nobody can see in the dark!",
+        "sorry"
+      ]
+    },
+    "play": {
+      "title": "Rex Tells the Truth",
+      "location": "THE SPHINX SET, GIZA",
+      "story": [
+        "The break is over. Rex walks onto the stage.",
+        "He sees the open sun box. He stops smiling.",
+        "\"Amazing! The detective! Come to see my show?\""
+      ],
+      "letterIntro": "Your notebook says:",
+      "letter": "His train came into Cairo at 1:30 PM on Sunday.\nHis hat, glasses and gold pen were in his van.\nAt 4:41 PM, a hand took the scarab.\nIts wristband had one round dot.\nHis script: Rex finds the scarab.",
+      "question": "Show Rex the proof.",
+      "hints": [
+        "Listen to each thing Rex says. Then open your notebook.",
+        "Train: 1:30 PM. Hat: the van. Dark: Dina's film. Friday: the script."
+      ],
+      "successMessage": "Rex tells the truth at last.",
+      "transition": [
+        "Rex sits down on the edge of the stage.",
+        "\"The scarab is in the second box. In a crate, backstage.\"",
+        "\"The crew moved them, and they all look the same.\"",
+        "\"Only Dina's list says where each one went.\"",
+        "Sixteen crates. In one of them is the real scarab."
+      ],
+      "orderFeedback": "Read what Rex says again. Which card answers it?",
+      "mapX": 0.14,
+      "mapY": 0.78,
+      "evidence": {
+        "name": "Rex's Confession",
+        "icon": "seal",
+        "description": "Rex swapped the scarab in the dark. He wrote the curse notes. He wanted a big find on live TV. He is sorry.",
+        "inscription": "COPY · DARK · CURSE NOTES · FRIDAY"
+      },
+      "interview": {
+        "speaker": "rex_halden",
+        "portrait": "assets/seasons/season_07_cairo/characters/rex_base.webp",
+        "goal": "Show Rex the proof.",
+        "opening": [
+          {
+            "by": "speaker",
+            "text": "Amazing! You found my secret chamber!"
+          },
+          {
+            "by": "detective",
+            "text": "It is empty. Where is the real scarab?"
+          },
+          {
+            "by": "speaker",
+            "text": "Ha! Ask the Sun Queen. It is her curse."
+          }
+        ],
+        "questions": [
+          {
+            "id": "why",
+            "text": "Why did you do it?",
+            "lines": [
+              {
+                "by": "speaker",
+                "text": "My show was losing viewers."
+              },
+              {
+                "by": "speaker",
+                "text": "The channel said: \"Find something big, or the show ends.\""
+              },
+              {
+                "by": "speaker",
+                "text": "So I planned a fake find. I am sorry."
+              }
+            ],
+            "requires": [
+              "p_train",
+              "p_hat",
+              "p_dark",
+              "p_script"
+            ]
+          }
+        ],
+        "presents": [
+          {
+            "id": "p_train",
+            "prompt": "Rex says: \"Sunday? I took the 6 PM train from Alexandria!\"",
+            "accepted": [
+              "s7_ep09_e4"
+            ],
+            "lines": [
+              {
+                "by": "detective",
+                "text": "Your ticket says 11 AM. You were in Cairo at 1:30 PM."
+              },
+              {
+                "by": "speaker",
+                "text": "Ah. Did I say 6 PM? A small mistake."
+              }
+            ],
+            "miss": "That card is not about Sunday's train. When was he in Cairo?",
+            "offered": [
+              "s7_ep10_e2",
+              "s7_ep09_e4",
+              "s7_ep11_e1"
+            ],
+            "tell": "Which card says 1:30 PM?",
+            "litAfter": 3
+          },
+          {
+            "id": "p_hat",
+            "prompt": "Rex says: \"The buyer wore a safari hat? Not me! Curse notes? Never!\"",
+            "accepted": [
+              "s7_ep10_e1"
+            ],
+            "lines": [
+              {
+                "by": "detective",
+                "text": "Your van had a safari hat, sunglasses, a gold pen."
+              },
+              {
+                "by": "speaker",
+                "text": "Lots of people have hats."
+              },
+              {
+                "by": "detective",
+                "text": "And gold pens? The curse notes have fresh gold paint."
+              }
+            ],
+            "miss": "That card does not show a hat or a pen. What was in his van?",
+            "offered": [
+              "s7_ep11_e3",
+              "s7_ep11_e1",
+              "s7_ep10_e1"
+            ],
+            "tell": "Which card is from his van?",
+            "litAfter": 3,
+            "requires": [
+              "p_train"
+            ]
+          },
+          {
+            "id": "p_dark",
+            "prompt": "Rex says: \"The lights were out on Monday. Nobody can see in the dark!\"",
+            "accepted": [
+              "s7_ep10_e3"
+            ],
+            "lines": [
+              {
+                "by": "detective",
+                "text": "Dina's camera can. It films in night mode."
+              },
+              {
+                "by": "detective",
+                "text": "At 4:41 PM, a hand was at the tray. It wore a wristband with one round dot."
+              },
+              {
+                "by": "narrator",
+                "text": "Rex looks at his sleeve. Slowly, he pushes it up."
+              },
+              {
+                "by": "narrator",
+                "text": "A black wristband. A red dot."
+              }
+            ],
+            "miss": "That card is not about Monday's dark. What saw it?",
+            "offered": [
+              "s7_ep10_e3",
+              "s7_ep11_e1",
+              "s7_ep10_e2"
+            ],
+            "tell": "Which card is Dina's film?",
+            "litAfter": 3,
+            "requires": [
+              "p_hat"
+            ]
+          },
+          {
+            "id": "p_script",
+            "prompt": "Rex says: \"Friday is just a show. A bit of fun!\"",
+            "accepted": [
+              "s7_ep10_e2"
+            ],
+            "lines": [
+              {
+                "by": "detective",
+                "text": "Your script says: Rex finds the scarab."
+              },
+              {
+                "by": "detective",
+                "text": "You can only find it if you hid it."
+              },
+              {
+                "by": "speaker",
+                "text": "Yes. It was me."
+              }
+            ],
+            "miss": "That card is not about Friday. What does he read on Friday?",
+            "offered": [
+              "s7_ep11_e3",
+              "s7_ep10_e2",
+              "s7_ep09_e4"
+            ],
+            "tell": "Which card is his script?",
+            "litAfter": 3,
+            "requires": [
+              "p_dark"
+            ]
+          }
+        ],
+        "finishWhen": [
+          "p_train",
+          "p_hat",
+          "p_dark",
+          "p_script",
+          "why"
+        ],
+        "finishLabel": "LISTEN TO REX"
+      },
+      "ending": [
+        {
+          "by": "speaker",
+          "text": "On Sunday, I bought the copy in a safari hat.",
+          "speaker": "rex_halden",
+          "portrait": "assets/seasons/season_07_cairo/characters/rex_base.webp"
+        },
+        {
+          "by": "speaker",
+          "text": "On Monday, I pulled the light's plug with my foot.",
+          "speaker": "rex_halden",
+          "portrait": "assets/seasons/season_07_cairo/characters/rex_base.webp"
+        },
+        {
+          "by": "speaker",
+          "text": "In two minutes of dark, I swapped the scarabs.",
+          "speaker": "rex_halden",
+          "portrait": "assets/seasons/season_07_cairo/characters/rex_base.webp"
+        },
+        {
+          "by": "speaker",
+          "text": "I wrote the curse notes. People thought of a curse, not a thief.",
+          "speaker": "rex_halden",
+          "portrait": "assets/seasons/season_07_cairo/characters/rex_base.webp"
+        },
+        {
+          "by": "detective",
+          "text": "The red dot in the dark was yours.",
+          "evidence": "s7_ep10_e3"
+        },
+        {
+          "by": "speaker",
+          "text": "That is the voice from the boat. I knew it!",
+          "speaker": "salma_mahmoud",
+          "portrait": "assets/seasons/season_07_cairo/characters/salma_base.webp"
+        },
+        {
+          "by": "speaker",
+          "text": "My driver took Farid's photo, to blame him.",
+          "speaker": "rex_halden",
+          "portrait": "assets/seasons/season_07_cairo/characters/rex_base.webp"
+        },
+        {
+          "by": "speaker",
+          "text": "I scared people. I blamed Farid. I am so sorry.",
+          "speaker": "rex_halden",
+          "portrait": "assets/seasons/season_07_cairo/characters/rex_base.webp"
+        },
+        {
+          "by": "speaker",
+          "text": "The scarab is not hurt.",
+          "speaker": "rex_halden",
+          "portrait": "assets/seasons/season_07_cairo/characters/rex_base.webp"
+        },
+        {
+          "by": "speaker",
+          "text": "I kept it wrapped, with me, all week.",
+          "speaker": "rex_halden",
+          "portrait": "assets/seasons/season_07_cairo/characters/rex_base.webp"
+        },
+        {
+          "by": "speaker",
+          "text": "Then help us bring it home. Yalla!",
+          "speaker": "nour_hassan",
+          "portrait": "assets/seasons/season_07_cairo/characters/nour_base.webp"
+        },
+        {
+          "by": "speaker",
+          "text": "My list is in my vest. Let's find that crate.",
+          "speaker": "dina_fouad",
+          "portrait": "assets/seasons/season_07_cairo/characters/dina_base.webp"
+        }
+      ]
+    }
+  },
+  "hook": "An empty box, and a man with a red dot.",
+  "learningGoal": {
+    "title": "Reading a plan, traces and what people saw; saying what happened",
+    "titleKo": "계획표·흔적·목격 읽기와 일어난 일 말하기"
+  },
+  "play": {
+    "objectives": [
+      "Find the secret chamber on the stage.",
+      "Read the sand. Where did the crates go?",
+      "Find out what Rex carried.",
+      "Show Rex the proof."
+    ],
+    "intro": [
+      "Thursday, 9 PM. The Pyramids of Giza.",
+      "The desert is dark and cool.",
+      "By the Sphinx, big lights shine on a TV stage.",
+      "Tonight is the rehearsal for Friday's live show.",
+      "Salma comes with Nour. She knows the voice from the boat."
+    ],
+    "caseSummary": "The secret chamber has a sun on its lid. But the sun box on the stage was empty. Crate marks, boot prints and a cable went backstage. There were sixteen prop crates. Dina and Omar saw Rex carry a second stone box. Rex said many things. You had proof for each one. His train came at 1:30 PM, not in the evening. His hat, glasses and gold pen were in his van. Dina's film showed his wristband in the dark. His script says he finds the scarab. Rex told the truth. His show was losing viewers. He bought the copy and swapped it in the dark. He wrote the curse notes. He is sorry. The scarab is in a crate. Dina's list says which crate.",
+    "place": "THE PYRAMIDS OF GIZA",
+    "keyWords": [
+      "chamber",
+      "empty",
+      "crate",
+      "proof",
+      "sorry"
+    ],
+    "glossary": {
+      "sphinx": "스핑크스",
+      "pyramids": "피라미드들",
+      "desert": "사막",
+      "rehearsal": "예행연습(리허설)",
+      "chamber": "방, 석실",
+      "secret": "비밀의",
+      "carved": "새겨진",
+      "rays": "(햇)살",
+      "lid": "뚜껑",
+      "lotus": "연꽃",
+      "scarab": "스카라베(풍뎅이 모양 장식)",
+      "beetle": "딱정벌레",
+      "crane": "크레인(긴 팔 장치)",
+      "curtain": "커튼, 막",
+      "backstage": "무대 뒤",
+      "crate": "나무 상자",
+      "prop": "소품",
+      "marks": "자국들",
+      "boot": "장화, 부츠",
+      "cable": "전선",
+      "kneels": "무릎을 꿇다",
+      "manager": "관리자, 책임자",
+      "generator": "발전기",
+      "pass": "출입증",
+      "proof": "증거",
+      "viewers": "시청자들",
+      "swapped": "바꿔치기했다",
+      "blamed": "탓했다",
+      "wrapped": "싸인, 포장된",
+      "wristband": "손목 밴드",
+      "confession": "자백",
+      "yalla": "가자!(아랍어)",
+      "copy": "복제품",
+      "curse": "저주",
+      "buyer": "산 사람",
+      "crew": "촬영 팀",
+      "safari": "사파리(탐험용)",
+      "detective": "탐정",
+      "treasures": "보물",
+      "sketchbook": "스케치북",
+      "operator": "촬영 기사",
+      "tray": "쟁반",
+      "thief": "도둑",
+      "fake": "가짜의",
+      "clipboard": "클립보드(서류판)",
+      "director": "감독",
+      "vest": "조끼",
+      "straw": "짚",
+      "hum": "웅웅거리다",
+      "script": "대본",
+      "channel": "방송국",
+      "van": "승합차",
+      "sleeve": "소매",
+      "brave": "용감한",
+      "live": "생방송의, 생방송으로"
+    }
+  },
+  "notes": [
+    "Season 7 Case 11, the culprit's reveal (mainMystery.revealCase). Opens where Case 10 ends: the rehearsal at the Sphinx is tonight; Dina brings the team in as crew. Ends with the 11 -> 12 handoff: the scarab is in the second chamber box in one of sixteen crates; Dina's prop list says which.",
+    "Takes s7_ep10_c2 and s7_ep05_c3 (M1), s7_ep08_c2 (M2), and in the final s7_ep03_c2, s7_ep04_c1, s7_ep06_c3, s7_ep09_c3, s7_ep10_c1, s7_ep10_c3 with the cards s7_ep09_e4, s7_ep10_e1, s7_ep10_e2, s7_ep10_e3 shown in the talk. Gives c1 THE STAGE BOX IS EMPTY, c2 THE CHAMBER IS IN A CRATE, c3 A SECOND STONE BOX (Dina and Omar saw Rex carry it at 6 PM, alone); e1 the empty stage box, e2 the way backstage, e3 what Rex carried, e4 Rex's confession.",
+    "Details this case adds (true to the bible): two chamber boxes, the empty one on stage for the rehearsal and a second one with the scarab, which Rex carried to the crates himself at 6 PM; the chamber's lid carving (a sun with long rays); Omar Fathy, the stage manager (made up, one case); Salma knows Rex's voice from the boat.",
+    "Rex is caught by evidence and his own words, never by force; he says sorry and nobody is hurt.",
+    "Reading count: none of this case's four puzzles is a reading puzzle, as the contract's grid."
+  ]
+}

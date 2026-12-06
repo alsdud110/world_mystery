@@ -1,0 +1,932 @@
+{
+  "schemaVersion": 1,
+  "caseId": "s7_ep01",
+  "seasonId": "s7_cairo",
+  "number": 1,
+  "actId": "act1",
+  "title": "The Lighter Scarab",
+  "synopsis": [
+    "The Sun Queen's Scarab should weigh 52 grams.",
+    "This morning, it weighs 31."
+  ],
+  "goal": "Find out if the scarab is real, and when it was swapped.",
+  "characters": [
+    "nour_hassan",
+    "layla_mansour",
+    "karim_saleh",
+    "dina_fouad",
+    "rex_halden"
+  ],
+  "locations": [
+    "egyptian_museum"
+  ],
+  "missions": [
+    {
+      "missionId": "s7_ep01_m1",
+      "slot": "m1",
+      "placeId": "s7_cairo.restoration_room",
+      "puzzle": {
+        "paletteId": "spot_difference",
+        "surface": "mission",
+        "engineTable": "compares",
+        "missionType": "spotDifferences",
+        "answerSpec": {
+          "answer": "gold,back,leg,note",
+          "options": [
+            {
+              "id": "gold",
+              "label": "The gold is brighter"
+            },
+            {
+              "id": "back",
+              "label": "The blue back is paler"
+            },
+            {
+              "id": "leg",
+              "label": "The chip on the left leg is gone"
+            },
+            {
+              "id": "note",
+              "label": "A folded note is under it"
+            }
+          ]
+        },
+        "assetNeeds": [
+          "s7_cairo.asset.c01_tray_monday",
+          "s7_cairo.asset.c01_tray_tuesday"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "Spot the difference (SpotDifferences, CompareScene) as CASE_CONTRACT.md says. 'Before' is Dr. Layla's photo of the tray on Monday at 9 AM, for the gallery card: the real scarab (old gold, deep blue stone back, a small chip on its front left leg). 'After' is the tray on Tuesday at 8 AM: the copy (brighter yellow gold, pale sky-blue back, all legs whole) with the folded curse note's corner under its tail.",
+          "The scarab is drawn large, head up, seen from above, so its front left leg is on the viewer's left. The four changes are far apart and each at least 130 px wide.",
+          "The four areas were read off the two made pictures (the same view, 1536x1024) on their 50-pixel grid sheets on 2026-12-06: the gold head, the wing cases, the tip of the front left leg (Monday's chip at about 605,270), the folded note under the tail; no two overlap."
+        ]
+      },
+      "clueInputs": [],
+      "clueOutputs": {
+        "clue": "s7_ep01_c1",
+        "evidence": "s7_ep01_e1"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "comprehension",
+        "objective": "월요일 아침 사진과 오늘 아침 쟁반을 비교해 달라진 네 곳(더 밝은 금색, 더 옅은 파란 등, 사라진 다리의 흠, 밑에 놓인 쪽지)을 찾고, 31 grams와 52 grams를 비교해 읽는다.",
+        "skill": "vocabulary",
+        "expressions": [
+          "brighter",
+          "paler",
+          "The front left leg is whole"
+        ]
+      },
+      "play": {
+        "title": "What Changed?",
+        "location": "THE RESTORATION ROOM",
+        "story": [
+          "Dr. Layla holds a photo. Her hands shake a little.",
+          "\"The scale says 31 grams,\" she whispers.",
+          "Karim the guard stands at the door. \"A curse!\""
+        ],
+        "letterIntro": "Dr. Layla's note:",
+        "letter": "I took this photo on Monday at 9 AM.\nIt was for the gallery card.\nThis morning, the scale says 31 grams.\nThe card says 52 grams.\nCompare my photo and the tray now.\nFind every change.",
+        "question": "What changed since Monday morning?",
+        "hints": [
+          "Look at the scarab's head, back and legs. Then look under it.",
+          "Check one part at a time. Is it the same in the photo?"
+        ],
+        "successMessage": "You found all four changes!",
+        "transition": [
+          "Brighter gold. A paler back. No chip.",
+          "\"This is not my scarab,\" says Dr. Layla.",
+          "Nour puts on a glove. \"Let's turn it over.\""
+        ],
+        "mapX": 0.55,
+        "mapY": 0.45,
+        "clue": {
+          "title": "Not the Real Scarab",
+          "value": "31 G, NOT 52 G · NO CHIP",
+          "note": "Brighter gold. A paler blue back. No chip on the left leg. It weighs 31 g, not 52 g.",
+          "symbol": "gem"
+        },
+        "evidence": {
+          "name": "The Copy Scarab",
+          "icon": "gem",
+          "description": "The scarab on the tray this morning. It is shiny yellow gold with a pale blue back. All its legs are whole.",
+          "inscription": "31 grams."
+        },
+        "compare": {
+          "before": {
+            "file": "assets/seasons/season_07_cairo/cases/case_01/tray_monday.webp",
+            "measuredOn": "sha256:610444b579307d204e7936580667daaf2607e0e0dbf0ab36b4ca25c116050e75"
+          },
+          "after": {
+            "file": "assets/seasons/season_07_cairo/cases/case_01/tray_tuesday.webp",
+            "measuredOn": "sha256:bcf4d191de0e5062999f7986553e2dc1fe7bb80bf45c2ce4a6c0f424e6259b6e"
+          },
+          "pixels": {
+            "width": 1536,
+            "height": 1024
+          },
+          "beforeLabel": "MONDAY, 9 AM",
+          "afterLabel": "TUESDAY, 8 AM",
+          "task": "Tap every change in this morning's picture.",
+          "missLine": "This is the same as the photo. Look again.",
+          "changes": [
+            {
+              "optionId": "gold",
+              "area": [
+                660,
+                190,
+                870,
+                285
+              ],
+              "found": "The gold is too bright. Old gold is darker!",
+              "checklist": "The gold is brighter."
+            },
+            {
+              "optionId": "back",
+              "area": [
+                600,
+                410,
+                940,
+                690
+              ],
+              "found": "The back is pale sky blue, not deep blue!",
+              "checklist": "The blue back is paler."
+            },
+            {
+              "optionId": "leg",
+              "area": [
+                530,
+                235,
+                640,
+                345
+              ],
+              "found": "The front left leg is whole. The chip is gone!",
+              "checklist": "The chip is gone."
+            },
+            {
+              "optionId": "note",
+              "area": [
+                780,
+                700,
+                1010,
+                890
+              ],
+              "found": "A folded note is under the scarab!",
+              "checklist": "A folded note is under it."
+            }
+          ]
+        },
+        "talk": {
+          "speaker": "layla_mansour",
+          "portrait": "assets/seasons/season_07_cairo/characters/layla_base.webp",
+          "goal": "Find out what is wrong with the scarab.",
+          "before": {
+            "lines": [
+              {
+                "by": "speaker",
+                "text": "The Sun Queen's Scarab is 3,000 years old."
+              },
+              {
+                "by": "speaker",
+                "text": "Its card says 52 grams."
+              },
+              {
+                "by": "speaker",
+                "text": "Today my scale says 31. How?"
+              },
+              {
+                "by": "detective",
+                "text": "Let me compare your photo with the tray."
+              }
+            ]
+          },
+          "after": {
+            "lines": [
+              {
+                "by": "speaker",
+                "text": "Twenty-one grams lighter. And no chip."
+              },
+              {
+                "by": "speaker",
+                "text": "And who put this note here?"
+              },
+              {
+                "by": "speaker",
+                "text": "On Monday I shut the case fast."
+              },
+              {
+                "by": "speaker",
+                "text": "I did not look at it again."
+              },
+              {
+                "by": "detective",
+                "text": "Let's look at the scarab more closely."
+              }
+            ]
+          }
+        },
+        "discovery": {
+          "type": "clueFound",
+          "title": "A LIGHTER SCARAB",
+          "detail": "The scarab on the tray is not the Sun Queen's. Is it a copy?"
+        }
+      }
+    },
+    {
+      "missionId": "s7_ep01_m2",
+      "slot": "m2",
+      "placeId": "s7_cairo.restoration_room",
+      "puzzle": {
+        "paletteId": "lens_inspect_word",
+        "surface": "mission",
+        "engineTable": "inspections",
+        "missionType": "wordInput",
+        "answerSpec": {
+          "answer": "LOTUS",
+          "acceptedAnswers": [
+            "LOTUS",
+            "lotus",
+            "Lotus",
+            "A LOTUS",
+            "BLUE LOTUS",
+            "blue lotus"
+          ]
+        },
+        "assetNeeds": [
+          "s7_cairo.asset.c01_worktable_lens"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "Played under the glass (InspectScene) on Dr. Layla's work table: the scale (31 g), Monday's photo, her gloves, the scarab from the tray turned over on velvet (the match: the card's line 'Underneath: plain old gold' is broken by it) and her magnifier on a stand, which shows the painted mark big (the label, locked until the scarab is found). The word typed answers letter line 7 from Nour's sketchbook (line 5: round petals, blue; papyrus is the trap).",
+          "Layla does not know whose mark it is: the lotus leads to the bazaar in Case 03 (thread s7_ep01_c2 → s7_ep03_m1).",
+          "Areas and lensAt read off the made worktable_lens.webp on its 50-pixel grid sheet (2026-12-06): the balance scale left (beam and base), Monday's photo, the gloves in front, the scarab on its velvet pad, the magnifier on its stand right; no two areas overlap."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s7_ep01_c1",
+          "use": "textMention",
+          "note": "Not the real scarab: no chip, 31 g, not 52 g."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s7_ep01_c2",
+        "evidence": "s7_ep01_e2"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "application",
+        "objective": "레일라 박사의 카드(Underneath: plain old gold.)와 누르의 스케치북(Lotus: a blue flower with round petals.)을 읽고, 돋보기로 복제품 밑면의 그림을 확인해 꽃 이름(LOTUS)을 쓴다.",
+        "skill": "vocabulary",
+        "expressions": [
+          "underneath",
+          "round petals"
+        ]
+      },
+      "play": {
+        "title": "Under the Scarab",
+        "location": "THE WORK TABLE",
+        "story": [
+          "Nour turns the scarab over on the velvet.",
+          "Something small is painted under it.",
+          "Dr. Layla puts her gallery card on the table."
+        ],
+        "letterIntro": "Layla's card, and Nour's sketchbook:",
+        "letter": "THE SUN QUEEN'S SCARAB\nWeight: 52 grams.\nA small chip on its front left leg.\nUnderneath: plain old gold. Nothing is painted there.\nNOUR'S SKETCHBOOK: FLOWERS OF THE NILE\nLotus: a blue flower with round petals. It floats on water.\nPapyrus: a tall green plant. Its top looks like a broom.\nWhich flower is painted under the scarab on the tray?",
+        "question": "What is painted under the scarab on the tray?",
+        "prompt": "UNDER THE COPY: A BLUE _____",
+        "hints": [
+          "Find the scarab from the tray. Then look through the magnifier.",
+          "Look at the petals. Then read Nour's sketchbook."
+        ],
+        "successMessage": "A blue lotus, painted under the copy!",
+        "transition": [
+          "The real scarab has no paint underneath.",
+          "\"Someone made this copy,\" says Nour. \"And marked it with a lotus.\"",
+          "Karim looks in. \"But when was it swapped?\""
+        ],
+        "feedback": {
+          "PAPYRUS": "Papyrus is tall and green. Is this flower tall and green?",
+          "FLOWER": "Yes, a flower. Which one? Read Nour's sketchbook.",
+          "ROSE": "Read Nour's sketchbook. Which blue flower has round petals?",
+          "BLUE": "Blue is its colour. What is the flower called?"
+        },
+        "orderFeedback": "Check the spelling. Read Nour's sketchbook again.",
+        "mapX": 0.55,
+        "mapY": 0.45,
+        "clue": {
+          "title": "A Blue Lotus Underneath",
+          "value": "BLUE LOTUS · A PAINTED MARK",
+          "note": "A small blue lotus is painted under the copy. The real scarab has no paint there.",
+          "symbol": "seal"
+        },
+        "evidence": {
+          "name": "Dr. Layla's Scarab Card",
+          "icon": "letter",
+          "description": "The gallery card for the real Sun Queen's Scarab. Old gold, with a deep blue stone back.",
+          "inscription": "52 grams. A small chip on its front left leg."
+        },
+        "inspect": {
+          "picture": {
+            "file": "assets/seasons/season_07_cairo/cases/case_01/worktable_lens.webp",
+            "pixels": {
+              "width": 1536,
+              "height": 1024
+            },
+            "measuredOn": "sha256:ca200729335dccf668fdc5c464a07382fd876d0c8a085d1808cb3c4377b60a27"
+          },
+          "place": "Dr. Layla's work table",
+          "task": "Find the scarab from the tray.",
+          "nextTask": "Now tap the magnifier and read the mark.",
+          "dragGuide": "Move the glass over the table.",
+          "tapGuide": "Or tap a thing.",
+          "missLine": "Nothing here. Look at the things on the table.",
+          "spots": [
+            {
+              "id": "scale",
+              "kind": "exhibit",
+              "title": "THE SCALE",
+              "label": "A scale on the left",
+              "areas": [
+                [
+                  20,
+                  180,
+                  480,
+                  495
+                ],
+                [
+                  130,
+                  500,
+                  360,
+                  670
+                ]
+              ],
+              "line": "The scale shows 31 grams. The card says 52.",
+              "checks": [
+                1
+              ]
+            },
+            {
+              "id": "photo",
+              "kind": "exhibit",
+              "title": "MONDAY'S PHOTO",
+              "label": "A photo on the table",
+              "areas": [
+                [
+                  380,
+                  500,
+                  770,
+                  730
+                ]
+              ],
+              "line": "The real scarab on Monday. Its left leg has a chip.",
+              "checks": [
+                2
+              ]
+            },
+            {
+              "id": "gloves",
+              "kind": "exhibit",
+              "title": "WHITE GLOVES",
+              "label": "A pair of white gloves",
+              "areas": [
+                [
+                  280,
+                  740,
+                  770,
+                  975
+                ]
+              ],
+              "line": "Layla's cotton gloves. She wore them to weigh it.",
+              "checks": [
+                0
+              ]
+            },
+            {
+              "id": "copy",
+              "kind": "match",
+              "title": "THE SCARAB FROM THE TRAY",
+              "label": "A scarab upside down on velvet",
+              "areas": [
+                [
+                  780,
+                  555,
+                  1145,
+                  855
+                ]
+              ],
+              "line": "The scarab from the tray, upside down. Paint is under it!",
+              "checks": [
+                3
+              ]
+            },
+            {
+              "id": "mark",
+              "kind": "label",
+              "title": "THE PAINTED MARK",
+              "label": "A magnifier on a stand",
+              "areas": [
+                [
+                  1160,
+                  345,
+                  1500,
+                  860
+                ]
+              ],
+              "line": "Through the magnifier: a tiny blue flower with round petals.",
+              "checks": [
+                4,
+                5,
+                6
+              ],
+              "requires": "copy",
+              "lockedLine": "A magnifier. What should it look at? Find the scarab first."
+            }
+          ],
+          "labelTitle": "THE PAINTED MARK",
+          "labelRoom": "THE RESTORATION ROOM",
+          "labelWorn": "A tiny blue flower with round petals. Which flower is it?",
+          "taskLine": 7,
+          "lensAt": [
+            760,
+            170
+          ],
+          "inside": [
+            20,
+            20,
+            1516,
+            1004
+          ]
+        },
+        "talk": {
+          "speaker": "nour_hassan",
+          "portrait": "assets/seasons/season_07_cairo/characters/nour_base.webp",
+          "goal": "Think about the mark.",
+          "after": {
+            "lines": [
+              {
+                "by": "speaker",
+                "text": "Real old things have no new paint."
+              },
+              {
+                "by": "speaker",
+                "text": "Copy makers paint a mark. Like a name."
+              },
+              {
+                "by": "speaker",
+                "text": "Find the lotus, find the maker!"
+              },
+              {
+                "by": "detective",
+                "text": "First, when was it swapped?"
+              }
+            ]
+          }
+        },
+        "discovery": {
+          "type": "clueFound",
+          "title": "A LOTUS UNDER THE COPY",
+          "detail": "Someone made this copy and marked it. But when was it swapped?"
+        }
+      }
+    },
+    {
+      "missionId": "s7_ep01_m3",
+      "slot": "m3",
+      "placeId": "s7_cairo.restoration_room",
+      "puzzle": {
+        "paletteId": "witness_compare",
+        "surface": "mission",
+        "engineTable": "dialogues",
+        "missionType": "multipleChoice",
+        "answerSpec": {
+          "answer": "closeup",
+          "options": [
+            {
+              "id": "never",
+              "label": "Never, all week",
+              "feedback": "Karim watched the door. Two people watched the case."
+            },
+            {
+              "id": "closeup",
+              "label": "Once, for the close-up on Monday"
+            },
+            {
+              "id": "morning",
+              "label": "This morning, at 8 AM",
+              "feedback": "At 8 AM the copy was already there. Ask about the filming."
+            }
+          ]
+        },
+        "assetNeeds": [
+          "s7_cairo.asset.restoration_room",
+          "s7_cairo.asset.char_layla_base",
+          "s7_cairo.asset.char_karim_base",
+          "s7_cairo.asset.char_dina_base"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "Played as a talk (DialogueScene) in the restoration room (its place picture as background): Dr. Layla and Dina agree the case was open only once, for the close-up; Karim watched the door. Only that pair says 'once, for the close-up'.",
+          "Heard after the deduction (then): Dina's camera clock said 4:40 when it went dark; Layla's 'two minutes later' gives 4:42 (clue c3, read in the final's log).",
+          "Rex is named only as the TV host in the room. Nothing hints he pulled the plug (proved in Case 10). Dina's camera filming in night mode is not said yet (Case 10)."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s7_ep01_c2",
+          "use": "textMention",
+          "note": "Someone made the copy. When was it swapped?"
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s7_ep01_c3",
+        "evidence": "s7_ep01_e3"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "comprehension",
+        "objective": "세 사람에게 같은 질문(When was the glass case open?)을 하고 같은 때(once, for the close-up)를 말한 두 진술을 찾는다. 이어서 디나에게 불이 꺼진 시각을 듣는다.",
+        "skill": "sentenceMeaning",
+        "expressions": [
+          "only once",
+          "for the close-up"
+        ]
+      },
+      "play": {
+        "title": "When Was the Case Open?",
+        "location": "THE RESTORATION ROOM",
+        "story": [
+          "The glass case is locked all week.",
+          "Only Dr. Layla has the key.",
+          "Yesterday a TV crew filmed here. They filmed from 3 PM to 5 PM."
+        ],
+        "letterIntro": "Your notes say:",
+        "letter": "Ask each person the same questions.\nFind two answers that agree about the glass case.",
+        "question": "Before this morning, when was the glass case open?",
+        "hints": [
+          "Ask all three about the glass case.",
+          "Two people watched the case closely. What do they say?"
+        ],
+        "successMessage": "Two people agree: it was open once, for the close-up!",
+        "transition": [
+          "The case was open only once.",
+          "Then the lights went out.",
+          "Karim stares at the folded note. His hand shakes."
+        ],
+        "mapX": 0.55,
+        "mapY": 0.45,
+        "clue": {
+          "title": "Two Minutes in the Dark",
+          "value": "MONDAY · 4:40–4:42 PM",
+          "note": "The case was open only once, for the close-up. The lights went out from 4:40 to 4:42 PM.",
+          "symbol": "clock"
+        },
+        "evidence": {
+          "name": "The Folded Note",
+          "icon": "letter",
+          "description": "A folded note was under the copy. It is new papyrus. Six signs are in shiny gold paint.",
+          "inscription": "Six gold signs. What do they say?"
+        },
+        "dialogue": {
+          "place": "THE RESTORATION ROOM",
+          "background": "assets/seasons/season_07_cairo/locations/restoration_room.webp",
+          "goal": "Find out when the case was open.",
+          "how": "Ask each person. Their answers go in your notes.",
+          "guide": "Talk to a person.",
+          "questions": [
+            {
+              "id": "open",
+              "text": "When was the case open at the filming?"
+            },
+            {
+              "id": "dark",
+              "text": "What happened at the filming?"
+            },
+            {
+              "id": "who",
+              "text": "Who was in the room?"
+            }
+          ],
+          "witnesses": [
+            {
+              "id": "layla",
+              "name": "Dr. Layla",
+              "title": "THE CURATOR",
+              "portrait": "assets/seasons/season_07_cairo/characters/layla_base.webp",
+              "description": "a calm woman with glasses on a chain",
+              "greeting": "Ask me. I keep careful notes.",
+              "answers": {
+                "open": {
+                  "line": "Only once, for the close-up. I opened it myself.",
+                  "thing": "once, for the close-up"
+                },
+                "dark": {
+                  "line": "The lights went out. Two minutes later, they came back.",
+                  "thing": "two minutes of dark"
+                },
+                "who": {
+                  "line": "Karim, Dina, Mr. Halden the TV host, and me.",
+                  "thing": "four people"
+                }
+              }
+            },
+            {
+              "id": "karim",
+              "name": "Karim",
+              "title": "THE GUARD",
+              "portrait": "assets/seasons/season_07_cairo/characters/karim_base.webp",
+              "description": "an old guard with a ring of keys",
+              "greeting": "Ask, ask. But the curse is real!",
+              "answers": {
+                "open": {
+                  "line": "I don't know. I watched the door, not the case.",
+                  "thing": "he watched the door"
+                },
+                "dark": {
+                  "line": "The room went black! The Sun Queen was angry!",
+                  "thing": "a black room"
+                },
+                "who": {
+                  "line": "Four people. And maybe the Sun Queen!",
+                  "thing": "four people and a queen"
+                }
+              }
+            },
+            {
+              "id": "dina",
+              "name": "Dina Fouad",
+              "title": "THE CAMERA OPERATOR",
+              "portrait": "assets/seasons/season_07_cairo/characters/dina_base.webp",
+              "description": "a woman with a big camera on her shoulder",
+              "greeting": "Hi. I filmed the whole time.",
+              "answers": {
+                "open": {
+                  "line": "Once, for our close-up. Dr. Layla opened it.",
+                  "thing": "once, for the close-up"
+                },
+                "dark": {
+                  "line": "Our film light went dark. My camera clock said 4:40 PM.",
+                  "thing": "dark at 4:40 PM"
+                },
+                "who": {
+                  "line": "Rex, our host. Dr. Layla, the guard and me.",
+                  "thing": "four people, with Rex"
+                }
+              }
+            }
+          ],
+          "deduction": {
+            "topic": "open",
+            "pair": [
+              "layla.open",
+              "dina.open"
+            ],
+            "then": [
+              "dina.dark"
+            ],
+            "askLine": "Ask a question.",
+            "anotherLine": "Ask another person.",
+            "readyLine": "Compare two answers.",
+            "compareGoal": "Find two people who agree about the glass case.",
+            "compareHow": "Tap two answers to compare them.",
+            "matchLine": "Both say: open only once, for the close-up.",
+            "offTopicLine": "These answers are not about that.",
+            "checkLine": "When was the case open? Look for it.",
+            "differentLine": "These two say different things.",
+            "retryLine": "Try another pair.",
+            "thenGoal": "When did the lights go out? Find out.",
+            "thenHow": "Ask Dina about the filming.",
+            "doneLine": "The case was open. Then the dark came, at 4:40 PM.",
+            "notesLine": "Your witness notes are ready."
+          }
+        },
+        "talk": {
+          "speaker": "karim_saleh",
+          "portrait": "assets/seasons/season_07_cairo/characters/karim_base.webp",
+          "goal": "See what Karim found.",
+          "after": {
+            "lines": [
+              {
+                "by": "speaker",
+                "text": "This was under the scarab. Gold signs!"
+              },
+              {
+                "by": "speaker",
+                "text": "Old signs of the Sun Queen. It is a curse!"
+              },
+              {
+                "by": "detective",
+                "text": "Or someone wants you to think so."
+              },
+              {
+                "by": "speaker",
+                "text": "I don't like this at all."
+              }
+            ]
+          }
+        },
+        "discovery": {
+          "type": "deduction",
+          "title": "OPEN ONLY ONCE",
+          "detail": "The case was open at the close-up. Then came the dark."
+        }
+      }
+    }
+  ],
+  "final": {
+    "missionId": "s7_ep01_final",
+    "slot": "final",
+    "placeId": "s7_cairo.restoration_room",
+    "puzzle": {
+      "paletteId": "number_entry",
+      "surface": "finalMission",
+      "engineTable": null,
+      "missionType": "numberCode",
+      "answerSpec": {
+        "answer": "0440",
+        "codeLength": 4,
+        "codeFormat": "time"
+      },
+      "assetNeeds": [],
+      "status": "ready",
+      "notes": [
+        "A time read in words: Dr. Layla's filming log (e4) puts the close-up (the only time the case was open) just before the dark; 4:40 PM the lights go out, 4:42 PM back on, then she shuts the case. The swap was in the dark, so it began at 4:40 (HHMM 0440). 4:42 (lights back), 3:10 (filming starts) and 5 PM (crew leaves) are the traps.",
+        "The close-up's start is not given a time (the contract does not fix it). The log is the e4 'Filming Log' that Case 05's final takes (thread s7_ep01_e4).",
+        "Its transition is the 01→02 handoff: Nour sees picture-writing on the folded note and the gift shop's children's card reads it."
+      ]
+    },
+    "clueInputs": [
+      {
+        "ref": "s7_ep01_c3",
+        "use": "answerDerivation",
+        "note": "Open only once, then two minutes of dark."
+      },
+      {
+        "ref": "s7_ep01_c1",
+        "use": "textMention",
+        "note": "Not the real scarab."
+      }
+    ],
+    "clueOutputs": {
+      "evidence": "s7_ep01_e4"
+    },
+    "learning": {
+      "dependency": "essential",
+      "level": "application",
+      "objective": "레일라 박사의 촬영 기록(4:40 PM: The lights go out.)을 읽고 어둠이 시작된 시각(4:40)을 네 자리 숫자로 넣는다.",
+      "skill": "sentenceMeaning",
+      "expressions": [
+        "The lights go out.",
+        "3 PM to 5 PM"
+      ]
+    },
+    "play": {
+      "title": "Two Minutes in the Dark",
+      "location": "THE RESTORATION ROOM",
+      "story": [
+        "Open once. Then two minutes of dark.",
+        "Dr. Layla opens her filming log.",
+        "\"I write down everything,\" she says."
+      ],
+      "letterIntro": "Dr. Layla's filming log:",
+      "letter": "FILMING LOG, MONDAY\nPermit: 3 PM to 5 PM.\nIn the room: Dr. Layla, Karim, Rex Halden, Dina Fouad.\n3:10 PM: Filming starts. The case is shut.\nThen the close-up. I open the glass case.\n4:40 PM: The lights go out.\n4:42 PM: The lights come back. I shut the case.\n5 PM: The crew leaves.",
+      "question": "The swap happened in the dark. When did the dark begin? Type four numbers. 8:00 is 0800.",
+      "hints": [
+        "Read the log. Find the lines about the lights.",
+        "The dark began when the lights went out."
+      ],
+      "successMessage": "The dark began at 4:40 PM!",
+      "transition": [
+        "Monday, 4:40 PM. Two minutes of dark.",
+        "Someone swapped the scarab then.",
+        "Nour looks at the folded note. \"These signs are picture-writing.\"",
+        "\"The gift shop has a card that reads them!\""
+      ],
+      "feedback": {
+        "0442": "At 4:42 PM, the lights came back. When did they go out?",
+        "0310": "At 3:10 PM, filming started. The lights were on.",
+        "0300": "The permit starts at 3 PM. Read on.",
+        "0500": "At 5 PM, the crew left. The dark was earlier.",
+        "1640": "Yes, 4:40 PM! But the log says 4:40 PM. Type 0440."
+      },
+      "orderFeedback": "Right numbers, wrong order. Hours first.",
+      "mapX": 0.55,
+      "mapY": 0.45,
+      "evidence": {
+        "name": "The Filming Log",
+        "icon": "letter",
+        "description": "Dr. Layla's log of Monday's filming. From 3 PM to 5 PM, four people were there.",
+        "inscription": "4:40 PM lights out. 4:42 PM lights on."
+      },
+      "ending": [
+        {
+          "by": "speaker",
+          "text": "So it happened in my own room.",
+          "speaker": "layla_mansour",
+          "portrait": "assets/seasons/season_07_cairo/characters/layla_base.webp"
+        },
+        {
+          "by": "detective",
+          "text": "In two minutes of dark, with the case open.",
+          "evidence": "s7_ep01_e4"
+        },
+        {
+          "by": "speaker",
+          "text": "The Sun Queen took it back!",
+          "speaker": "karim_saleh",
+          "portrait": "assets/seasons/season_07_cairo/characters/karim_base.webp"
+        },
+        {
+          "by": "speaker",
+          "text": "Karim, curses don't paint lotus flowers.",
+          "speaker": "nour_hassan",
+          "portrait": "assets/seasons/season_07_cairo/characters/nour_base.webp"
+        },
+        {
+          "by": "narrator",
+          "text": "And what do the six gold signs say?"
+        }
+      ]
+    }
+  },
+  "hook": "A 3,000-year-old scarab is too light!",
+  "learningGoal": {
+    "title": "Seeing changes, reading a mark and a log",
+    "titleKo": "달라진 것 찾기·표시 읽기·기록의 시각 읽기"
+  },
+  "play": {
+    "objectives": [
+      "Find what changed on the tray.",
+      "Find what is painted under the scarab.",
+      "Find out when the case was open.",
+      "Find when the dark began."
+    ],
+    "intro": [
+      "Tuesday, 8 AM. The Egyptian Museum, Cairo.",
+      "A new gallery opens in twelve days.",
+      "Its big treasure is the Sun Queen's Scarab.",
+      "A scarab is a beetle, carved in gold and stone.",
+      "Dr. Layla puts it on her scale. She frowns.",
+      "Your friend Nour runs in. \"Yalla! Let's go!\""
+    ],
+    "caseSummary": "On Monday, a TV crew filmed the scarab. The permit was from 3 PM to 5 PM. The glass case was open only once, for a close-up. At 4:40 PM the lights went out. At 4:42 PM they came back. In those two minutes, someone swapped the scarab. The copy weighs 31 grams, not 52. It has no chip on its left leg. A blue lotus is painted under it. A folded note with six gold signs lay under it.",
+    "place": "THE EGYPTIAN MUSEUM, TAHRIR",
+    "keyWords": [
+      "scarab",
+      "grams",
+      "chip",
+      "lotus",
+      "close-up"
+    ],
+    "glossary": {
+      "scarab": "스카라베(풍뎅이 모양 장식)",
+      "curator": "전시 책임자",
+      "restoration": "복원(옛 물건을 고치는 일)",
+      "gallery": "전시실",
+      "grams": "그램",
+      "chip": "떨어져 나간 작은 흠",
+      "brighter": "더 밝은",
+      "paler": "더 옅은",
+      "velvet": "벨벳 천",
+      "underneath": "밑면에",
+      "lotus": "연꽃",
+      "papyrus": "파피루스(옛 이집트 종이)",
+      "petals": "꽃잎",
+      "magnifier": "돋보기",
+      "permit": "허가",
+      "crew": "촬영 팀",
+      "curse": "저주",
+      "guard": "경비원",
+      "yalla": "가자!(아랍어)",
+      "filming": "촬영",
+      "log": "기록",
+      "swapped": "바꿔치기했다",
+      "copy": "복제품",
+      "scale": "저울",
+      "gloves": "장갑",
+      "beetle": "딱정벌레",
+      "sketchbook": "스케치북",
+      "treasure": "보물",
+      "swap": "바꿔치기하다",
+      "carved": "새겨진",
+      "frowns": "얼굴을 찌푸리다",
+      "whispers": "속삭이다",
+      "stares": "빤히 쳐다보다",
+      "operator": "촬영 기사",
+      "witness": "목격자",
+      "upside": "거꾸로(upside down)",
+      "floats": "(물에) 뜨다",
+      "shiny": "반짝이는",
+      "pale": "옅은",
+      "tray": "쟁반",
+      "host": "(TV 프로그램) 진행자"
+    }
+  },
+  "notes": [
+    "Season 7 Case 01 (planned, not generated). Facts from CASE_CONTRACT.md: 52 g with a chip on the front left leg; the copy 31 g, brighter, pale sky-blue back, legs whole, a blue lotus underneath; Monday filming 3–5 PM with Layla, Karim, Rex, Dina; the case open only once, for the close-up; 4:40 lights out, 4:42 back, Layla shuts the case; the folded note under the copy.",
+    "Gives: c1 NOT THE REAL SCARAB (M1), c2 A BLUE LOTUS UNDERNEATH (M2), c3 TWO MINUTES IN THE DARK (M3); e1 Copy Scarab (objects/copy_scarab.webp), e2 Dr. Layla's Scarab Card (objects/sun_queen_scarab.webp), e3 The Folded Note (objects/curse_note.webp), e4 The Filming Log. The three evidence pictures are the base manifest's (subject = evidence id).",
+    "Rex Halden is a name in the room only (secret until Case 11); the plug and Dina's night-mode footage are not told here.",
+    "01→02 handoff: the final's transition sends the detective to the gift shop's picture-writing card."
+  ]
+}

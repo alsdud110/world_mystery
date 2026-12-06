@@ -1,0 +1,3222 @@
+{
+  "schemaVersion": 1,
+  "seasonId": "s7_cairo",
+  "assetRoot": "assets/seasons/season_07_cairo",
+  "model": "gpt-image-2",
+  "quality": "medium",
+  "seasonStyles": [
+    {
+      "id": "cairo_scene",
+      "kind": "scene",
+      "size": "1536x1024",
+      "background": "opaque",
+      "text": "Storybook illustration for a children's detective mystery game (ages 8-12): warm, inviting and gently mysterious, never scary. No text, letters, numbers, signatures, watermarks or logos anywhere in the image. Style: soft watercolour and ink like a fine travel sketchbook, clean line work, flat areas of colour with light washes, soft paper grain; Cairo colours of warm sand gold, terracotta, Nile blue, palm green and dusk violet, with lamp-gold accents at night; soft natural light with gentle shadows; clear perspective; full-bleed composition with no border."
+    }
+  ],
+  "assets": [
+    {
+      "assetId": "s7_cairo.asset.cover",
+      "type": "cover",
+      "use": "notWired",
+      "subject": "s7_cairo.cover",
+      "caseIds": [],
+      "description": "Season cover (portrait): the Giza pyramids at golden dusk, the Nile with a felucca, and a gold scarab with a blue back in front.",
+      "prompt": "A tall portrait view of Cairo at golden dusk: far away in the middle, the three great pyramids of Giza and the Sphinx against a peach and violet sky; nearer, the wide Nile with one white felucca sailboat with a tall slanted sail; on the near river bank, palm trees and the soft lights of the old city's domes and thin towers. In front, lying on a dark blue velvet cushion, a small gold scarab beetle carving with a deep blue stone back, catching the last light, a little right of centre. Calm, mysterious, inviting. Composition for a phone screen: the upper third is open evening sky with no important detail; the pyramids, river and city fill the middle; the scarab on its cushion sits in the lower middle, above a plain strip of dark blue along the bottom edge; keep everything important within the central two-thirds of the width.",
+      "stylePreset": "cairo_scene",
+      "width": 1024,
+      "height": 1536,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/cover/season7_cover_cairo.webp",
+      "references": [],
+      "status": "generated"
+    },
+    {
+      "assetId": "s7_cairo.asset.city_map",
+      "type": "map",
+      "use": "notWired",
+      "subject": "s7_cairo.map",
+      "caseIds": [],
+      "description": "The season map of Cairo for the mission pins: the season's ten places as small drawn landmarks, roughly where they really are.",
+      "prompt": "An illustrated bird's-eye picture map of Cairo on warm sand-coloured paper, like an old travel map seen from high above, north at the top, the wide blue Nile running from the bottom to the top through the left-middle of the map, with two long green islands in it. Ten landmarks are drawn larger and clearly apart from each other, roughly where they really are: on the east bank in the middle, a big pink-red museum with a dome beside a round square; on the upper island, a tall slim tower shaped like a lotus flower; just north of that on the same island, a leafy street of old villas with a small white van; on the river bank below the museum, a wooden dock with three white felucca sailboats; at the top right of the middle, a long grand railway station with arched windows; to the right of the museum, a maze of covered bazaar lanes with hanging lamps; below the bazaar, a huge stone gate with two tall towers; to the right of the bazaar, a green hill park with fountains and a small open-air stage; at the lower right, a fortress on a hill with a big dome and two thin towers; far to the lower left, across the river at the desert's edge, three pyramids and the Sphinx. Soft, clear, friendly, no labels.",
+      "stylePreset": "cairo_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/locations/map/cairo_map.webp",
+      "references": [],
+      "status": "generated",
+      "notes": [
+        "art.map landmarks are measured on the made picture by the season factory."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.prologue",
+      "type": "prologue",
+      "use": "notWired",
+      "subject": "s7_cairo.prologue",
+      "caseIds": [],
+      "description": "Season opening, first scene (portrait, full screen): the Egyptian Museum at night, one window glowing, the Cairo Tower beyond.",
+      "prompt": "A tall portrait view of Tahrir Square in Cairo at night: in the upper middle, the great pink-red Egyptian Museum with its dome and tall arched entrance, quiet and dark except for one high window glowing warm gold, as if someone is still working inside; palm trees stand beside it; far beyond, the slim lotus-shaped Cairo Tower with a few soft lights against a deep evening-blue sky with a thin crescent moon. Quiet, mysterious, inviting, never scary. Composition for a full-screen phone opening scene (portrait, shown edge to edge by cover-fit): the top 12% is quiet night sky; the main subject sits in the upper middle (between 15% and 55% of the height) and within the central two-thirds of the width; the lower 40% is calm, darker foreground (the museum garden's dark lotus pool softly reflecting the lit window) with no important detail, because words are laid over it.",
+      "stylePreset": "cairo_scene",
+      "width": 1024,
+      "height": 1536,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/cover/season7_prologue_night.webp",
+      "references": [],
+      "status": "generated"
+    },
+    {
+      "assetId": "s7_cairo.asset.restoration_room",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s7_cairo.restoration_room",
+      "caseIds": [
+        "s7_ep01",
+        "s7_ep02",
+        "s7_ep12"
+      ],
+      "description": "Inside a quiet museum restoration room in Cairo",
+      "prompt": "Inside a quiet museum restoration room in Cairo: a long wooden work table with soft lamps, small brushes and white cotton gloves; in the middle, a low glass display case on a stand holding a small tray covered in dark blue velvet; a big film light on a tripod beside it with a black cable running along the floor to a wall plug; old stone pieces on shelves at the back; a tall window with blinds. Soft morning light, nobody inside.",
+      "stylePreset": "cairo_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/locations/restoration_room.webp",
+      "references": [],
+      "status": "generated"
+    },
+    {
+      "assetId": "s7_cairo.asset.museum_hall",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s7_cairo.museum_hall",
+      "caseIds": [
+        "s7_ep02"
+      ],
+      "description": "The great central hall of the Egyptian Museum in Cairo",
+      "prompt": "The great central hall of the Egyptian Museum in Cairo: tall pink-red stone walls, a high glass ceiling letting in soft light, giant seated stone statues of a king and queen at the far end, glass cases of old jars and small statues along the sides, a few wooden benches. Calm and grand, nobody in the middle.",
+      "stylePreset": "cairo_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/locations/museum_hall.webp",
+      "references": [],
+      "status": "generated"
+    },
+    {
+      "assetId": "s7_cairo.asset.museum_gift_shop",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s7_cairo.museum_gift_shop",
+      "caseIds": [
+        "s7_ep02",
+        "s7_ep06"
+      ],
+      "description": "A small bright museum gift shop in Cairo",
+      "prompt": "A small bright museum gift shop in Cairo: wooden shelves of little copies of old Egyptian statues and gold scarabs, rolled papyrus pictures, postcards (blank), a glass counter with a cash box, a rack of colourful alphabet cards with picture signs (no letters), a glass door to the garden.",
+      "stylePreset": "cairo_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/locations/museum_gift_shop.webp",
+      "references": [],
+      "status": "generated"
+    },
+    {
+      "assetId": "s7_cairo.asset.sun_queen_gallery",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s7_cairo.sun_queen_gallery",
+      "caseIds": [
+        "s7_ep12"
+      ],
+      "description": "A new small museum gallery in Cairo, ready for opening day",
+      "prompt": "A new small museum gallery in Cairo, ready for opening day: deep blue walls, soft spotlights, a tall glass case in the centre on a stone base, empty and waiting, a big painted wall picture of a sun rising over the Nile, a red rope on brass posts at the entrance. Elegant, calm, nobody inside.",
+      "stylePreset": "cairo_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/locations/sun_queen_gallery.webp",
+      "references": [],
+      "status": "generated"
+    },
+    {
+      "assetId": "s7_cairo.asset.bazaar_lane",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s7_cairo.bazaar_lane",
+      "caseIds": [
+        "s7_ep03"
+      ],
+      "description": "A narrow covered lane in Khan el-Khalili bazaar, Cairo",
+      "prompt": "A narrow covered lane in Khan el-Khalili bazaar, Cairo: hanging brass lamps glowing, stone arches, little shops on both sides with piles of scarves, spices in sacks, brass plates and lanterns; on the left, a small shop of copies of old Egyptian things with a hanging wooden sign painted with a blue lotus flower; a tea seller's tray on a stool. Warm afternoon light through the gaps, a few passers-by in the far distance.",
+      "stylePreset": "cairo_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/locations/bazaar_lane.webp",
+      "references": [],
+      "status": "generated"
+    },
+    {
+      "assetId": "s7_cairo.asset.farid_workshop",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s7_cairo.farid_workshop",
+      "caseIds": [
+        "s7_ep03",
+        "s7_ep06"
+      ],
+      "description": "Inside a tiny copy-maker's workshop in Khan el-Khalili, Cairo",
+      "prompt": "Inside a tiny copy-maker's workshop in Khan el-Khalili, Cairo: a crowded workbench with paint pots, small brushes and gold paint; shelves full of copies of scarabs, camel statues and masks; rubber moulds hanging on hooks; a big open sales book on a wooden stand; a blue lotus painted on the back wall. Warm lamp light, nobody inside.",
+      "stylePreset": "cairo_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/locations/farid_workshop.webp",
+      "references": [],
+      "status": "generated"
+    },
+    {
+      "assetId": "s7_cairo.asset.bab_zuweila_gate",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s7_cairo.bab_zuweila_gate",
+      "caseIds": [
+        "s7_ep04"
+      ],
+      "description": "Bab Zuweila, the huge old stone gate of Cairo, seen from the street in early morning",
+      "prompt": "Bab Zuweila, the huge old stone gate of Cairo, seen from the street in early morning: two tall round-topped towers above a high arch, great dark wooden doors with iron studs standing open, worn stone steps, a few pigeons. Soft early light, the street quiet.",
+      "stylePreset": "cairo_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/locations/bab_zuweila_gate.webp",
+      "references": [],
+      "status": "generated"
+    },
+    {
+      "assetId": "s7_cairo.asset.tentmakers_street",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s7_cairo.tentmakers_street",
+      "caseIds": [
+        "s7_ep04"
+      ],
+      "description": "The covered Street of the Tentmakers in old Cairo",
+      "prompt": "The covered Street of the Tentmakers in old Cairo: a long narrow passage roofed with wood, tiny shops on both sides hung from floor to ceiling with bright sewn cloth in patterns of lotus flowers, birds and stars (no letters); a tentmaker's stool and sewing basket in a doorway. Warm, colourful, calm.",
+      "stylePreset": "cairo_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/locations/tentmakers_street.webp",
+      "references": [],
+      "status": "generated"
+    },
+    {
+      "assetId": "s7_cairo.asset.tower_deck",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s7_cairo.tower_deck",
+      "caseIds": [
+        "s7_ep05"
+      ],
+      "description": "The round open viewing deck at the top of Cairo Tower",
+      "prompt": "The round open viewing deck at the top of Cairo Tower: a metal railing all round, the whole city spread far below with the Nile and its bridges, the pyramids faint on the horizon; on the deck, a film camera on a tripod, a folding chair and a big soft-box light, no people. Bright late-morning light.",
+      "stylePreset": "cairo_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/locations/tower_deck.webp",
+      "references": [],
+      "status": "generated"
+    },
+    {
+      "assetId": "s7_cairo.asset.azhar_park_stage",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s7_cairo.azhar_park_stage",
+      "caseIds": [
+        "s7_ep06"
+      ],
+      "description": "Al-Azhar Park in Cairo on a sunny afternoon",
+      "prompt": "Al-Azhar Park in Cairo on a sunny afternoon: green lawns, palm trees, a long fountain pool, and a small open-air stage with a paper sun hung on its back wall for a school play, rows of white plastic chairs in front; the old city's domes and thin towers behind; a tall park clock on a post near the stage. No people.",
+      "stylePreset": "cairo_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/locations/azhar_park_stage.webp",
+      "references": [],
+      "status": "generated"
+    },
+    {
+      "assetId": "s7_cairo.asset.felucca_dock",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s7_cairo.felucca_dock",
+      "caseIds": [
+        "s7_ep07",
+        "s7_ep08"
+      ],
+      "description": "A wooden boat dock on the Nile in Cairo at golden evening",
+      "prompt": "A wooden boat dock on the Nile in Cairo at golden evening: three white felucca sailboats tied up, their tall slanted sails furled, coils of rope, a wooden booking desk with a small lamp, the river and a bridge with lights behind. Calm, warm, nobody on the dock.",
+      "stylePreset": "cairo_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/locations/felucca_dock.webp",
+      "references": [],
+      "status": "generated"
+    },
+    {
+      "assetId": "s7_cairo.asset.felucca_deck",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s7_cairo.felucca_deck",
+      "caseIds": [
+        "s7_ep07",
+        "s7_ep08"
+      ],
+      "description": "On the deck of a white felucca sailboat on the Nile at dusk",
+      "prompt": "On the deck of a white felucca sailboat on the Nile at dusk: a wooden deck with long cushions along the sides, a low table, a hanging lantern, the tall mast and furled sail, a wooden box at the front, the city lights on the far bank. Calm, nobody aboard.",
+      "stylePreset": "cairo_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/locations/felucca_deck.webp",
+      "references": [],
+      "status": "generated"
+    },
+    {
+      "assetId": "s7_cairo.asset.citadel_terrace",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s7_cairo.citadel_terrace",
+      "caseIds": [
+        "s7_ep08"
+      ],
+      "description": "The high stone terrace of the Citadel of Cairo in the afternoon",
+      "prompt": "The high stone terrace of the Citadel of Cairo in the afternoon: an old stone wall along the edge, the whole city spread far below, many domes and thin towers, the Nile and the pyramids far away in the haze; a stone bench and a shady corner by the wall. Calm, golden light, no people.",
+      "stylePreset": "cairo_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/locations/citadel_terrace.webp",
+      "references": [],
+      "status": "generated"
+    },
+    {
+      "assetId": "s7_cairo.asset.ramses_hall",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s7_cairo.ramses_hall",
+      "caseIds": [
+        "s7_ep09"
+      ],
+      "description": "The grand hall of Ramses Station in Cairo",
+      "prompt": "The grand hall of Ramses Station in Cairo: tall arched windows, a high ceiling, a big black timetable board on the wall with blank rows (no letters or numbers), benches, a ticket window with a small brass grille, a platform gate to the trains. Morning light, a few travellers far away.",
+      "stylePreset": "cairo_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/locations/ramses_hall.webp",
+      "references": [],
+      "status": "generated"
+    },
+    {
+      "assetId": "s7_cairo.asset.hotel_lobby",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s7_cairo.hotel_lobby",
+      "caseIds": [
+        "s7_ep10"
+      ],
+      "description": "The lobby of an old elegant hotel in Zamalek, Cairo",
+      "prompt": "The lobby of an old elegant hotel in Zamalek, Cairo: a marble floor, palm plants in big pots, a wooden reception desk with a brass bell, ceiling fans, tall windows looking onto a leafy street with a white TV van parked outside. Calm, nobody at the desk.",
+      "stylePreset": "cairo_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/locations/hotel_lobby.webp",
+      "references": [],
+      "status": "generated"
+    },
+    {
+      "assetId": "s7_cairo.asset.tv_van",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s7_cairo.tv_van",
+      "caseIds": [
+        "s7_ep10"
+      ],
+      "description": "Inside the back of a white TV crew van",
+      "prompt": "Inside the back of a white TV crew van: shelves of camera cases and cables, a small desk with a laptop (screen dark), hooks with jackets and hats, a box of papers, a metal case with foam inside. Light from the open back doors, nobody inside.",
+      "stylePreset": "cairo_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/locations/tv_van.webp",
+      "references": [],
+      "status": "generated"
+    },
+    {
+      "assetId": "s7_cairo.asset.sphinx_set",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s7_cairo.sphinx_set",
+      "caseIds": [
+        "s7_ep11"
+      ],
+      "description": "The Sphinx at Giza at night, lit for a TV rehearsal",
+      "prompt": "The Sphinx at Giza at night, lit for a TV rehearsal: the great stone Sphinx and a pyramid behind it against a starry sky; on the sand in front, a TV stage with tall lights on stands, cables on the sand, a camera on a crane and, in the middle, a big fake stone box with a carved lid. No people.",
+      "stylePreset": "cairo_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/locations/sphinx_set.webp",
+      "references": [],
+      "status": "generated"
+    },
+    {
+      "assetId": "s7_cairo.asset.giza_backstage",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s7_cairo.giza_backstage",
+      "caseIds": [
+        "s7_ep11",
+        "s7_ep12"
+      ],
+      "description": "Backstage behind a TV stage at Giza at night",
+      "prompt": "Backstage behind a TV stage at Giza at night: rows of identical wooden prop crates stacked two high on the sand, work lights on stands, cables, a folding table with a clipboard; the dark shape of a pyramid behind. No people, no letters or numbers on the crates.",
+      "stylePreset": "cairo_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/locations/giza_backstage.webp",
+      "references": [],
+      "status": "generated"
+    },
+    {
+      "assetId": "s7_cairo.asset.char_nour_base",
+      "type": "character",
+      "use": "puzzle",
+      "subject": "nour_hassan",
+      "pose": "base",
+      "caseIds": [
+        "s7_ep01",
+        "s7_ep02",
+        "s7_ep03",
+        "s7_ep04",
+        "s7_ep05",
+        "s7_ep06",
+        "s7_ep07",
+        "s7_ep08",
+        "s7_ep09",
+        "s7_ep10",
+        "s7_ep11",
+        "s7_ep12"
+      ],
+      "description": "Nour Hassan, egyptology student and museum volunteer, the detective's partner in Cairo.",
+      "prompt": "An Egyptian university student, about twenty, warm brown skin, dark curly hair tied back with a green scarf, round glasses, a cream linen shirt and a khaki satchel with a sketchbook and a small brush sticking out. Smiling and ready to go.",
+      "stylePreset": "character",
+      "width": 1024,
+      "height": 1536,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/characters/nour_base.webp",
+      "references": [],
+      "status": "generated",
+      "notes": [
+        "Shown by the generated content: a witness of a talk or the face of a talk or an ending."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.char_layla_base",
+      "type": "character",
+      "use": "puzzle",
+      "subject": "layla_mansour",
+      "pose": "base",
+      "caseIds": [
+        "s7_ep01",
+        "s7_ep02",
+        "s7_ep05",
+        "s7_ep10",
+        "s7_ep12"
+      ],
+      "description": "Dr. Layla Mansour, curator of the Sun Queen gallery at the Egyptian Museum.",
+      "prompt": "An Egyptian woman in her fifties, short grey-streaked hair, gold-rimmed reading glasses on a chain, a navy jacket over a white blouse, white cotton gloves in her pocket. Calm and thoughtful.",
+      "stylePreset": "character",
+      "width": 1024,
+      "height": 1536,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/characters/layla_base.webp",
+      "references": [],
+      "status": "generated",
+      "notes": [
+        "Shown by the generated content: a witness of a talk or the face of a talk or an ending."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.char_karim_base",
+      "type": "character",
+      "use": "puzzle",
+      "subject": "karim_saleh",
+      "pose": "base",
+      "caseIds": [
+        "s7_ep01",
+        "s7_ep02",
+        "s7_ep12"
+      ],
+      "description": "Karim Saleh, the restoration room's old guard, who fears the curse.",
+      "prompt": "An old Egyptian man of about sixty-five, a white moustache, a dark blue guard uniform with brass buttons, a peaked cap, a ring of big keys on his belt. A little nervous but kind.",
+      "stylePreset": "character",
+      "width": 1024,
+      "height": 1536,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/characters/karim_base.webp",
+      "references": [],
+      "status": "generated",
+      "notes": [
+        "Shown by the generated content: a witness of a talk or the face of a talk or an ending."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.char_farid_base",
+      "type": "character",
+      "use": "puzzle",
+      "subject": "farid_aziz",
+      "pose": "base",
+      "caseIds": [
+        "s7_ep03",
+        "s7_ep04",
+        "s7_ep05",
+        "s7_ep06",
+        "s7_ep12"
+      ],
+      "description": "Uncle Farid Aziz, copy maker in Khan el-Khalili, first a suspect, then a helper.",
+      "prompt": "A round, cheerful Egyptian man of about sixty, a grey beard, a red knit cap, a striped long robe (galabeya) with paint spots, small brushes in his top pocket. Laughing proudly.",
+      "stylePreset": "character",
+      "width": 1024,
+      "height": 1536,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/characters/farid_base.webp",
+      "references": [],
+      "status": "generated",
+      "notes": [
+        "Shown by the generated content: a witness of a talk or the face of a talk or an ending."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.char_salma_base",
+      "type": "character",
+      "use": "puzzle",
+      "subject": "salma_mahmoud",
+      "pose": "base",
+      "caseIds": [
+        "s7_ep02",
+        "s7_ep04",
+        "s7_ep07",
+        "s7_ep08",
+        "s7_ep11",
+        "s7_ep12"
+      ],
+      "description": "Salma Mahmoud, the felucca captain's daughter, secretly the writer of the cat notes.",
+      "prompt": "An Egyptian girl of about twelve, long dark hair in one thick plait, a yellow headscarf tied loosely back, a faded orange T-shirt, rolled-up trousers, a small cloth bag with crayons and a sketchbook. Shy, holding her sketchbook.",
+      "stylePreset": "character",
+      "width": 1024,
+      "height": 1536,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/characters/salma_base.webp",
+      "references": [],
+      "status": "generated",
+      "notes": [
+        "Shown by the generated content: a witness of a talk or the face of a talk or an ending."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.char_mahmoud_base",
+      "type": "character",
+      "use": "puzzle",
+      "subject": "mahmoud_ali",
+      "pose": "base",
+      "caseIds": [
+        "s7_ep07",
+        "s7_ep08",
+        "s7_ep12"
+      ],
+      "description": "Captain Mahmoud Ali, felucca captain on the Nile, Salma's father.",
+      "prompt": "A tall Egyptian man of about forty-five, a short black beard, a white galabeya with the sleeves rolled up, a brown wool cap, strong hands with rope marks. Calm and a little worried.",
+      "stylePreset": "character",
+      "width": 1024,
+      "height": 1536,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/characters/mahmoud_base.webp",
+      "references": [],
+      "status": "generated",
+      "notes": [
+        "Shown by the generated content: a witness of a talk or the face of a talk or an ending."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.char_dina_base",
+      "type": "character",
+      "use": "puzzle",
+      "subject": "dina_fouad",
+      "pose": "base",
+      "caseIds": [
+        "s7_ep01",
+        "s7_ep05",
+        "s7_ep10",
+        "s7_ep11",
+        "s7_ep12"
+      ],
+      "description": "Dina Fouad, camera operator of the Lost Treasures crew.",
+      "prompt": "An Egyptian woman of about thirty, short black hair under a backwards grey cap, a black T-shirt and a vest full of pockets, a big camera on her shoulder, headphones round her neck. Serious and honest.",
+      "stylePreset": "character",
+      "width": 1024,
+      "height": 1536,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/characters/dina_base.webp",
+      "references": [],
+      "status": "generated",
+      "notes": [
+        "Shown by the generated content: a witness of a talk or the face of a talk or an ending."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.char_rex_base",
+      "type": "character",
+      "use": "puzzle",
+      "subject": "rex_halden",
+      "pose": "base",
+      "caseIds": [
+        "s7_ep01",
+        "s7_ep05",
+        "s7_ep09",
+        "s7_ep10",
+        "s7_ep11",
+        "s7_ep12"
+      ],
+      "description": "Rex Halden, host of the TV show Lost Treasures, secretly the one who swapped the scarab.",
+      "prompt": "A tall British man of about fifty, a big white smile, a sunburned neck, wavy fair hair, a khaki explorer shirt with many pockets, long sleeves buttoned at the wrist. Smiling his big TV smile.",
+      "stylePreset": "character",
+      "width": 1024,
+      "height": 1536,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/characters/rex_base.webp",
+      "references": [],
+      "status": "generated",
+      "notes": [
+        "Shown by the generated content: a witness of a talk or the face of a talk or an ending."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.sun_queen_scarab",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s7_ep01_e2",
+      "caseIds": [
+        "s7_ep01",
+        "s7_ep12"
+      ],
+      "description": "The real Sun Queen's Scarab as on Dr. Layla's card (the opening's first case).",
+      "prompt": "A small ancient Egyptian scarab beetle carving about six centimetres long, in warm old gold with a deep blue stone back, fine wing lines, and one small chip missing from its front left leg, lying on dark blue velvet. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/objects/sun_queen_scarab.webp",
+      "references": [],
+      "status": "generated"
+    },
+    {
+      "assetId": "s7_cairo.asset.copy_scarab",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s7_ep01_e1",
+      "caseIds": [
+        "s7_ep01",
+        "s7_ep03"
+      ],
+      "description": "The copy found in the case: lighter, brighter, no chip, a blue lotus painted underneath (turned to show it).",
+      "prompt": "Two views side by side of the same cheap copy of an Egyptian scarab beetle carving: on the left, from above, shiny bright yellow gold paint and a pale sky-blue painted back, smooth wing lines, all six legs whole; on the right, turned over, its flat underside with one small blue lotus flower painted on it. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/objects/copy_scarab.webp",
+      "references": [],
+      "status": "generated"
+    },
+    {
+      "assetId": "s7_cairo.asset.curse_note",
+      "type": "document",
+      "use": "notWired",
+      "subject": "s7_ep01_e3",
+      "caseIds": [
+        "s7_ep01",
+        "s7_ep02",
+        "s7_ep04"
+      ],
+      "description": "The curse note: a folded piece of new papyrus with six signs in gold paint (the game writes what they say).",
+      "prompt": "A small folded sheet of new light papyrus, opened flat, with a row of six small ancient Egyptian picture signs painted in shiny gold: a foot, a reed, a little quail chick, a vulture, a mouth, a reed. Plain dark background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/objects/curse_note.webp",
+      "references": [],
+      "status": "generated"
+    },
+    {
+      "assetId": "s7_cairo.asset.cat_note_hat",
+      "type": "document",
+      "use": "notWired",
+      "subject": "s7_ep02_e2",
+      "caseIds": [
+        "s7_ep02",
+        "s7_ep07"
+      ],
+      "description": "The first cat note: a page from a child's sketchbook, three picture signs in crayon and a little cat drawn at the bottom.",
+      "prompt": "A small page torn from a child's sketchbook, with three ancient Egyptian picture signs drawn in orange crayon in a row: a twisted rope, a vulture, a round loaf of bread; under them, a small sweet drawing of a sitting cat in black crayon. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/objects/cat_note_hat.webp",
+      "references": [],
+      "status": "generated"
+    },
+    {
+      "assetId": "s7_cairo.asset.sales_book",
+      "type": "document",
+      "use": "notWired",
+      "subject": "s7_ep03_e1",
+      "caseIds": [
+        "s7_ep03",
+        "s7_ep09"
+      ],
+      "description": "Farid's sales book, open (the game writes Sunday's line).",
+      "prompt": "An old open sales book with a cracked brown leather cover, its two cream pages with faint ruled lines and a small blue lotus drawn in the top corner, no writing on the lines, a pencil lying across it. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/objects/sales_book.webp",
+      "references": [],
+      "status": "generated"
+    },
+    {
+      "assetId": "s7_cairo.asset.c01_tray_monday",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s7_cairo.c01_tray_monday",
+      "caseIds": [
+        "s7_ep01"
+      ],
+      "description": "M1's 'before': Dr. Layla's photo of the scarab tray on Monday at 9 AM (the real scarab).",
+      "prompt": "A close, straight-down view into an open low glass display case in a museum, like a careful photo: a flat tray covered in dark blue velvet fills most of the picture (from 18 to 82 percent of the width, 12 to 90 percent of the height). Lying on it, large in the middle with its head towards the top, one ancient Egyptian scarab beetle carving in warm, slightly dark old gold with a deep blue stone back, drawn big (37 to 64 percent of the width, 22 to 75 percent of the height). Its head (45 to 55 percent of the width, 23 to 36 percent of the height) is warm, dark old gold. Its round wing-back (40 to 60 percent of the width, 42 to 72 percent of the height) is deep blue stone with fine gold lines. Its six legs are spread, three on each side. The chip is on the UPPER-LEFT leg only: the front leg on the viewer's left, the one closest to the head (29 to 38 percent of the width, 31 to 43 percent of the height); the tip of that one leg is clearly broken off. The middle and back legs on both sides are whole, and both front legs reach up towards the head. The front RIGHT leg (on the viewer's right, near the head) is perfectly whole, with a smooth rounded tip like the other four whole legs: only ONE leg in the whole picture is broken. The velvet below the scarab's tail (44 to 59 percent of the width, 75 to 88 percent of the height) is plain and empty. Thin glass edges of the case along the borders, soft museum light. No people, no text, letters or numbers anywhere.",
+      "stylePreset": "cairo_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/cases/case_01/tray_monday.webp",
+      "references": [
+        "s7_cairo.asset.sun_queen_scarab"
+      ],
+      "status": "generated",
+      "notes": [
+        "Drawn first; tray_tuesday.webp is drawn from it. The scarab must look like objects/sun_queen_scarab.webp (referenced).",
+        "UNMEASURED: the four change areas in s7_ep01_m1's play.compare are where this prompt puts things; measure them on the made pictures."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.c01_tray_tuesday",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s7_cairo.c01_tray_tuesday",
+      "caseIds": [
+        "s7_ep01"
+      ],
+      "description": "M1's 'after': the same tray on Tuesday at 8 AM, with the copy and the folded note.",
+      "prompt": "The same picture exactly, the same view, size, light, colours, velvet and positions, with only these four changes and nothing else different: (1) the whole scarab is now a shiny bright yellow gold like new paint, its head clearly brighter and more yellow; (2) its round back is now a pale sky-blue paint instead of deep blue stone; (3) the front left leg on the viewer's left is whole, with no chip; (4) the corner of a small folded sheet of new light papyrus sticks out from under the scarab's tail onto the velvet, a few gold marks just showing on it. No people, no text, letters or numbers anywhere.",
+      "stylePreset": "cairo_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/cases/case_01/tray_tuesday.webp",
+      "references": [
+        "s7_cairo.asset.c01_tray_monday",
+        "s7_cairo.asset.copy_scarab"
+      ],
+      "status": "generated",
+      "notes": [
+        "An edit of tray_monday.webp: only the four changes, each at least 130 px wide on 1536 and apart. The scarab must look like objects/copy_scarab.webp (left view). Check the two pictures line up before measuring."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.c01_worktable_lens",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s7_cairo.c01_worktable_lens",
+      "caseIds": [
+        "s7_ep01"
+      ],
+      "description": "M2's lens: Dr. Layla's work table with the scale, Monday's photo, gloves, the copy turned over and a magnifier showing the lotus mark.",
+      "prompt": "A wooden work table in a quiet museum restoration room in Cairo, seen from the front and a little above, so the table top fills the lower two-thirds. On the left (10 to 29 percent of the width, 41 to 70 percent of the height), a small brass and white weighing scale with a blank round display. Left of centre (34 to 49 percent of the width, 29 to 55 percent of the height), a printed photo lying flat, showing a gold scarab with a deep blue back. Below it (34 to 51 percent of the width, 63 to 82 percent of the height), a pair of white cotton gloves. Right of centre (57 to 72 percent of the width, 44 to 66 percent of the height), a small square of dark blue velvet with a shiny yellow-gold scarab beetle copy lying upside down on it, its flat underside up. On the right (74 to 90 percent of the width, 37 to 63 percent of the height), a round magnifying glass on a small stand, its lens showing big and clear a tiny blue lotus flower with round petals painted on gold. The upper part of the picture is the room's soft back wall with shelves of old stone pieces, out of focus. Every one of these five things is clearly apart from the others. No people, no text, letters or numbers anywhere.",
+      "stylePreset": "cairo_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/cases/case_01/worktable_lens.webp",
+      "references": [
+        "s7_cairo.asset.restoration_room",
+        "s7_cairo.asset.copy_scarab"
+      ],
+      "status": "generated",
+      "notes": [
+        "UNMEASURED: the spot areas and lensAt in s7_ep01_m2's play.inspect are where this prompt puts things; measure them on the made picture. lensAt [760,170] must stay on the plain back wall."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.c02_shop_search",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s7_cairo.c02_shop_search",
+      "caseIds": [
+        "s7_ep02"
+      ],
+      "description": "M1's search: the museum gift shop before opening (the finds are cut-outs laid by the app).",
+      "prompt": "A small bright museum gift shop in Cairo before opening, nobody inside, seen from the front. Along the top left and middle (5 to 65 percent of the width, 12 to 41 percent of the height), long wooden shelves of little copies of old Egyptian statues and gold scarabs. In the middle (34 to 62 percent of the width, 51 to 86 percent of the height), a glass counter with a wooden base; the open shelf under the counter (39 to 56 percent of the width, 75 to 86 percent of the height) is plain and empty. On the right (80 to 98 percent of the width, 15 to 88 percent of the height), a tall glass door to a sunny garden. Right next to the door (68 to 79 percent of the width, 29 to 78 percent of the height), a tall wire card rack with colourful children's cards showing little picture signs, one slot at about 70 to 77 percent of the width, 37 to 55 percent of the height, left plain. On the lower left (6 to 27 percent of the width, 60 to 77 percent of the height), a low children's table with a plain empty top, and two small chairs in front of it (6 to 27 percent of the width, 77 to 94 percent of the height). Leave the table top, the shelf under the counter and that rack slot plain (the game lays things there). Warm morning light. No people, no text, letters or numbers anywhere.",
+      "stylePreset": "cairo_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/cases/case_02/shop_search.webp",
+      "references": [
+        "s7_cairo.asset.museum_gift_shop"
+      ],
+      "status": "generated",
+      "notes": [
+        "Drawn for M2's search; the same shop as the place picture museum_gift_shop.webp (referenced for its look), with this layout.",
+        "UNMEASURED: the find areas and empty spots in s7_ep02_m1's play.search are where this prompt puts things; measure them on the made picture."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.c02_find_alphabet_card",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s7_cairo.c02_find_alphabet_card",
+      "caseIds": [
+        "s7_ep02"
+      ],
+      "description": "M1's find: the gift shop's picture-writing card for children (no letters drawn; the game writes them).",
+      "prompt": "A small stiff children's card, upright like a postcard, cream with a thin blue border, covered in a neat grid of twenty-six tiny ancient Egyptian picture signs drawn in black and gold (a vulture, a foot, a basket, a hand, a reed, a snake, a rope, a lion, an owl, water lines, a mouth, a loaf, a quail chick and others), no letters beside them. Alone on a plain flat pure white background with nothing else in the picture, the whole thing inside the frame with a clear white margin all round. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/cases/case_02/find_alphabet_card.webp",
+      "references": [],
+      "status": "generated",
+      "notes": [
+        "Trim to the object after making; the plan's pixels follow the trimmed file.",
+        "Made on a plain white background (gpt-image-2 makes no transparency); the background is cut away after making, before the search is measured: the game lays it on the scene as a cut-out."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.c02_find_papyrus",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s7_cairo.c02_find_papyrus",
+      "caseIds": [
+        "s7_ep02"
+      ],
+      "description": "M1's find: a small stack of new, blank papyrus sheets.",
+      "prompt": "A small neat stack of new, blank, light-coloured papyrus sheets, their criss-cross plant fibres clearly seen, one sheet a little rolled at the edge, seen from the front at a low angle. Alone on a plain flat pure white background with nothing else in the picture, the whole thing inside the frame with a clear white margin all round. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/cases/case_02/find_papyrus.webp",
+      "references": [],
+      "status": "generated",
+      "notes": [
+        "Trim to the object after making; the plan's pixels follow the trimmed file.",
+        "Made on a plain white background (gpt-image-2 makes no transparency); the background is cut away after making, before the search is measured: the game lays it on the scene as a cut-out."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.c02_find_crayons",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s7_cairo.c02_find_crayons",
+      "caseIds": [
+        "s7_ep02"
+      ],
+      "description": "M1's find: an open box of orange crayons on a child's table.",
+      "prompt": "A small open cardboard box of wax crayons, all of them orange, a few lying beside it, one worn short, seen from above at a low angle. Alone on a plain flat pure white background with nothing else in the picture, the whole thing inside the frame with a clear white margin all round. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/cases/case_02/find_crayons.webp",
+      "references": [],
+      "status": "generated",
+      "notes": [
+        "Trim to the object after making; the plan's pixels follow the trimmed file.",
+        "Made on a plain white background (gpt-image-2 makes no transparency); the background is cut away after making, before the search is measured: the game lays it on the scene as a cut-out."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.c02_word_hat",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s7_cairo.c02_word_hat",
+      "caseIds": [
+        "s7_ep02"
+      ],
+      "description": "Final's right choice: a wide safari hat (the word HAT).",
+      "prompt": "One wide-brimmed khaki safari hat with a dark band, alone in the middle, seen a little from above. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/cases/case_02/word_hat.webp",
+      "references": [],
+      "status": "generated",
+      "notes": [
+        "The four final pictures share one style and framing: one thing alone in the middle on a plain light background. Draw hat first; the others reference it for style only."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.c02_word_cat",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s7_cairo.c02_word_cat",
+      "caseIds": [
+        "s7_ep02"
+      ],
+      "description": "Final's wrong choice: a small sitting cat (CAT).",
+      "prompt": "One small sandy-coloured cat sitting upright, alone in the middle, seen from the front. Plain light background, the same style and framing as the reference. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/cases/case_02/word_cat.webp",
+      "references": [
+        "s7_cairo.asset.c02_word_hat"
+      ],
+      "status": "generated"
+    },
+    {
+      "assetId": "s7_cairo.asset.c02_word_mat",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s7_cairo.c02_word_mat",
+      "caseIds": [
+        "s7_ep02"
+      ],
+      "description": "Final's wrong choice: a small woven mat (MAT).",
+      "prompt": "One small flat woven reed floor mat with a simple striped pattern, lying alone in the middle, seen a little from above. Plain light background, the same style and framing as the reference. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/cases/case_02/word_mat.webp",
+      "references": [
+        "s7_cairo.asset.c02_word_hat"
+      ],
+      "status": "generated"
+    },
+    {
+      "assetId": "s7_cairo.asset.c02_word_bat",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s7_cairo.c02_word_bat",
+      "caseIds": [
+        "s7_ep02"
+      ],
+      "description": "Final's wrong choice: a small bat hanging from a branch (BAT).",
+      "prompt": "One small friendly brown fruit bat hanging upside down from a short branch, wings folded, alone in the middle. Plain light background, the same style and framing as the reference. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/cases/case_02/word_bat.webp",
+      "references": [
+        "s7_cairo.asset.c02_word_hat"
+      ],
+      "status": "generated"
+    },
+    {
+      "assetId": "s7_cairo.asset.c03_lane_explore",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s7_cairo.c03_lane_explore",
+      "caseIds": [
+        "s7_ep03"
+      ],
+      "description": "M1's look round: a lane of copy makers in Khan el-Khalili with a guide board, the tea seller, scarves, lamps and three copy shops down the lane.",
+      "prompt": "A narrow covered lane in Khan el-Khalili bazaar, Cairo, in warm late-afternoon light, seen along the lane. On the far left at the lane's corner (3 to 16 percent of the width, 21 to 74 percent of the height), a tall wooden guide board on a post with a plain blank cream panel. Left of centre on the ground (21 to 36 percent of the width, 60 to 84 percent of the height), a low stool with a round brass tray of small tea glasses and a teapot, an old tea seller's spot. In the middle (39 to 59 percent of the width, 29 to 68 percent of the height), a little shop front with tall piles of bright folded scarves. High in the upper middle (62 to 78 percent of the width, 4 to 23 percent of the height), a cluster of hanging brass lamps glowing. On the right, further down the lane (79 to 100 percent of the width, 37 to 80 percent of the height), a row of three small shop fronts side by side, each with a small hanging wooden sign. The lane's stone floor along the bottom (39 to 100 percent of the width, 84 to 100 percent of the height) is open, with a few far-off passers-by. No people, no text, letters or numbers anywhere.",
+      "stylePreset": "cairo_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/cases/case_03/lane_explore.webp",
+      "references": [
+        "s7_cairo.asset.bazaar_lane"
+      ],
+      "status": "generated",
+      "notes": [
+        "Drawn for M1's look round; the same bazaar as the place picture bazaar_lane.webp (referenced for its look), with this layout. Its far shop signs may stay small and unclear: the choice board shows each shop large.",
+        "UNMEASURED: the spot areas, marks and guideAt in s7_ep03_m1's play.explore are where this prompt puts things; measure them on the made picture."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.c03_sign_lotus",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s7_cairo.c03_sign_lotus",
+      "caseIds": [
+        "s7_ep03"
+      ],
+      "description": "M1's right choice: Farid's shop front with a blue lotus on its sign.",
+      "prompt": "The front of a tiny copy-maker's shop in Khan el-Khalili bazaar, warm afternoon light, seen straight on: shelves of small gold scarab copies, camel statues and masks either side of an open wooden door; above the door, a large hanging wooden sign, cream, painted in the middle with one big blue lotus flower with round petals floating on two little wavy lines of water. No people, no text, letters or numbers anywhere.",
+      "stylePreset": "cairo_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/cases/case_03/sign_lotus.webp",
+      "references": [
+        "s7_cairo.asset.copy_scarab"
+      ],
+      "status": "generated",
+      "notes": [
+        "Drawn first; the two wrong shops are drawn from it. The lotus must match the lotus painted under the copy (objects/copy_scarab.webp, right view)."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.c03_sign_papyrus",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s7_cairo.c03_sign_papyrus",
+      "caseIds": [
+        "s7_ep03"
+      ],
+      "description": "M1's wrong choice: the same shop front with a papyrus plant on its sign.",
+      "prompt": "The same picture exactly (the same shop, shelves, door, light, colours and positions), with only one change: the sign's picture is now one tall papyrus plant with a thin stem and a round top like a broom, in the same blue paint, the same size, in the same place. No people, no text, letters or numbers anywhere.",
+      "stylePreset": "cairo_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/cases/case_03/sign_papyrus.webp",
+      "references": [
+        "s7_cairo.asset.c03_sign_lotus"
+      ],
+      "status": "generated"
+    },
+    {
+      "assetId": "s7_cairo.asset.c03_sign_eye",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s7_cairo.c03_sign_eye",
+      "caseIds": [
+        "s7_ep03"
+      ],
+      "description": "M1's wrong choice: the same shop front with an eye on its sign.",
+      "prompt": "The same picture exactly (the same shop, shelves, door, light, colours and positions), with only one change: the sign's picture is now one big ancient Egyptian eye, in the same blue paint, the same size, in the same place. No people, no text, letters or numbers anywhere.",
+      "stylePreset": "cairo_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/cases/case_03/sign_eye.webp",
+      "references": [
+        "s7_cairo.asset.c03_sign_lotus"
+      ],
+      "status": "generated"
+    },
+    {
+      "assetId": "s7_cairo.asset.c03_saber_base",
+      "type": "character",
+      "use": "puzzle",
+      "subject": "s7_cairo.saber",
+      "pose": "base",
+      "caseIds": [
+        "s7_ep03"
+      ],
+      "description": "Uncle Saber, the bazaar's tea seller (not a season character): M2's witness.",
+      "prompt": "Uncle Saber, a thin, kind old Egyptian tea seller of about seventy, a short white beard, a white cotton cap, a light brown galabeya with rolled sleeves, holding a round brass tray with small glasses of mint tea, a gentle, curious smile.",
+      "stylePreset": "character",
+      "width": 1024,
+      "height": 1536,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/characters/saber_base.webp",
+      "references": [],
+      "status": "generated",
+      "notes": [
+        "Made up. A witness of s7_ep03_m2 who is not a season character, so he has his own portrait."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.c03_hoda_base",
+      "type": "character",
+      "use": "puzzle",
+      "subject": "s7_cairo.hoda",
+      "pose": "base",
+      "caseIds": [
+        "s7_ep03"
+      ],
+      "description": "Mrs. Hoda, the bazaar's scarf seller (not a season character): M2's witness.",
+      "prompt": "Mrs. Hoda, a cheerful, busy Egyptian woman of about forty-five who sells scarves in the bazaar, a bright pink and orange headscarf, a long dark green dress, several folded colourful scarves over one arm, a big warm smile.",
+      "stylePreset": "character",
+      "width": 1024,
+      "height": 1536,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/characters/hoda_base.webp",
+      "references": [],
+      "status": "generated",
+      "notes": [
+        "Made up. A witness of s7_ep03_m2 who is not a season character, so she has her own portrait."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.c03_workshop_search",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s7_cairo.c03_workshop_search",
+      "caseIds": [
+        "s7_ep03"
+      ],
+      "description": "M3's search: Farid's workshop (the finds are cut-outs laid by the app).",
+      "prompt": "Inside a tiny copy-maker's workshop in Khan el-Khalili, Cairo, warm lamp light, nobody inside, seen from the front. On the upper left (4 to 36 percent of the width, 8 to 47 percent of the height), crowded shelves of copies of scarabs, camel statues and masks. On the back wall, upper middle (40 to 52 percent of the width, 14 to 32 percent of the height), one empty iron hook above the bench. Just right of it on the wall (57 to 70 percent of the width, 12 to 29 percent of the height), a blue lotus flower painted on the plaster. On the lower left (15 to 27 percent of the width, 55 to 70 percent of the height), a cluster of small paint pots, gold, blue and red; just right of them (29 to 40 percent of the width, 53 to 68 percent of the height), a plain empty patch of the bench. In the middle (42 to 69 percent of the width, 61 to 88 percent of the height), the front of a long wooden workbench covered in brushes. On the right (73 to 89 percent of the width, 32 to 55 percent of the height), an empty slanted wooden book stand. Leave the hook, the bench patch next to the paint pots and the book stand plain and empty (the game lays things there). No people, no text, letters or numbers anywhere.",
+      "stylePreset": "cairo_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/cases/case_03/workshop_search.webp",
+      "references": [
+        "s7_cairo.asset.farid_workshop"
+      ],
+      "status": "generated",
+      "notes": [
+        "Drawn for M3's search; the same workshop as the place picture farid_workshop.webp (referenced for its look), with this layout and the hook, bench patch and book stand left empty.",
+        "UNMEASURED: the find areas and empty spots in s7_ep03_m3's play.search are where this prompt puts things; measure them on the made picture."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.c03_find_mould",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s7_cairo.c03_find_mould",
+      "caseIds": [
+        "s7_ep03"
+      ],
+      "description": "M3's find: Farid's rubber scarab mould hanging by a loop.",
+      "prompt": "A small two-part rubber mould of a scarab beetle, reddish-brown, the inside showing the clear hollow shape of a scarab with fine wing lines, hanging by a short string loop at the top. Alone on a plain flat pure white background with nothing else in the picture, the whole thing inside the frame with a clear white margin all round. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/cases/case_03/find_mould.webp",
+      "references": [],
+      "status": "generated",
+      "notes": [
+        "Trim to the object after making; the plan's pixels follow the trimmed file.",
+        "Made on a plain white background (gpt-image-2 makes no transparency); the background is cut away after making, before the search is measured: the game lays it on the scene as a cut-out."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.c03_find_sales_book",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s7_cairo.c03_find_sales_book",
+      "caseIds": [
+        "s7_ep03"
+      ],
+      "description": "M3's find: Farid's open sales book, to lie on its stand.",
+      "prompt": "An old open sales book with a cracked brown leather cover, its two cream pages with faint ruled lines and a small blue lotus drawn in the top corner, no writing on the lines, seen from the front at a slant as if on a book stand. Alone on a plain flat pure white background with nothing else in the picture, the whole thing inside the frame with a clear white margin all round. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/cases/case_03/find_sales_book.webp",
+      "references": [
+        "s7_cairo.asset.sales_book"
+      ],
+      "status": "generated",
+      "notes": [
+        "Trim to the object after making; the plan's pixels follow the trimmed file.",
+        "Made on a plain white background (gpt-image-2 makes no transparency); the background is cut away after making, before the search is measured: the game lays it on the scene as a cut-out.",
+        "Drawn from objects/sales_book.webp (the evidence picture, referenced): the same book."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.c03_find_scale",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s7_cairo.c03_find_scale",
+      "caseIds": [
+        "s7_ep03"
+      ],
+      "description": "M3's find: a small brass scale with a shiny scarab copy on it.",
+      "prompt": "A small brass and white weighing scale with a blank round display, a shiny bright yellow-gold scarab copy with a pale sky-blue back lying on its little dish. Alone on a plain flat pure white background with nothing else in the picture, the whole thing inside the frame with a clear white margin all round. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/cases/case_03/find_scale.webp",
+      "references": [
+        "s7_cairo.asset.copy_scarab"
+      ],
+      "status": "generated",
+      "notes": [
+        "Trim to the object after making; the plan's pixels follow the trimmed file.",
+        "Made on a plain white background (gpt-image-2 makes no transparency); the background is cut away after making, before the search is measured: the game lays it on the scene as a cut-out."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.c04_gate_traces",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s7_cairo.c04_gate_traces",
+      "caseIds": [
+        "s7_ep04"
+      ],
+      "description": "M1's traces: Bab Zuweila at 7 AM on Wednesday, its two great wooden doors open, with footprints, gold drips and a cut string with a papyrus scrap by the left door.",
+      "prompt": "Bab Zuweila, the huge old stone gate of Cairo, seen straight on from the street in soft early-morning light, the two tall round-topped towers above a high arch. The two great dark wooden doors with iron studs stand open, folded back: the LEFT door on the left of the arch (about 18 to 37 percent of the width, 18 to 67 percent of the height), the RIGHT door on the right of the arch (about 63 to 82 percent of the width, 18 to 67 percent of the height). Between them, the open arch shows the quiet street beyond (38 to 60 percent of the width). On the far right (87 to 94 percent of the width, from 15 to 80 percent of the height), an old black iron lamp post on the pavement, its foot clean. In front of each door, a low worn stone step: the step in front of the LEFT door (20 to 36 percent of the width, 68 to 77 percent of the height) has a few clear shiny gold paint drips on it; the step in front of the right door is clean. On the dusty ground just left of the left step (9 to 19 percent of the width, 77 to 88 percent of the height), a short cut piece of string and a small torn scrap of pale papyrus. Along the bottom of the picture (37 to 58 percent of the width, 78 to 98 percent of the height), a clear trail of large man's shoe prints in the dust, coming from the bottom edge and walking up and left to the left door's step. The ground in the lower right is plain dust with no prints. A few pigeons on the towers. No people, no text, letters or numbers anywhere.",
+      "stylePreset": "cairo_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/cases/case_04/gate_traces.webp",
+      "references": [
+        "s7_cairo.asset.bab_zuweila_gate"
+      ],
+      "status": "generated",
+      "notes": [
+        "Drawn for M1's traces; the gate's look from the place picture bab_zuweila_gate.webp (referenced), with the traces added.",
+        "UNMEASURED: the trace, place and other areas in s7_ep04_m1's play.traces are where this prompt puts things; measure them on the made picture."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.c04_hosni_base",
+      "type": "character",
+      "use": "puzzle",
+      "subject": "s7_cairo.hosni",
+      "pose": "base",
+      "caseIds": [
+        "s7_ep04"
+      ],
+      "description": "Hosni, a tentmaker by Bab Zuweila (not a season character): M2's witness.",
+      "prompt": "Hosni, a kind, thin old Egyptian tentmaker of about seventy, a short white beard, a white cotton skullcap, a loose brown galabeya with rolled sleeves, a long sewing needle with red thread in one hand and a folded piece of bright sewn cloth with lotus flowers over his arm, a calm, watchful smile.",
+      "stylePreset": "character",
+      "width": 1024,
+      "height": 1536,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/characters/hosni_base.webp",
+      "references": [],
+      "status": "generated",
+      "notes": [
+        "Made up. A witness of s7_ep04_m2 who is not a season character, so he has his own portrait."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.c04_samia_base",
+      "type": "character",
+      "use": "puzzle",
+      "subject": "s7_cairo.samia",
+      "pose": "base",
+      "caseIds": [
+        "s7_ep04"
+      ],
+      "description": "Samia, a juice seller at Bab Zuweila (not a season character): M2's witness.",
+      "prompt": "Samia, a cheerful round-faced Egyptian woman of about forty, a dark green headscarf, a bright orange apron over a long blue dress, holding a glass of golden mango juice in one hand and a small knife and half a mango in the other, a big friendly smile.",
+      "stylePreset": "character",
+      "width": 1024,
+      "height": 1536,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/characters/samia_base.webp",
+      "references": [],
+      "status": "generated",
+      "notes": [
+        "Made up. A witness of s7_ep04_m2 who is not a season character, so she has her own portrait."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.c04_cloth_wall",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s7_cairo.c04_cloth_wall",
+      "caseIds": [
+        "s7_ep04"
+      ],
+      "description": "M3's lens: Hosni's shop wall in the Street of the Tentmakers, three big sewn cloths side by side and a small sketchbook paper pinned beside the lotus cloth.",
+      "prompt": "Inside the covered Street of the Tentmakers in old Cairo, a close straight-on view of one tentmaker's shop wall in warm morning light. Three large hand-sewn appliqué cloths hang side by side from near the top to near the floor, well apart: on the left (8 to 33 percent of the width, 15 to 86 percent of the height), a cloth with blue birds flying in a circle on cream; in the middle (36 to 61 percent of the width), a cloth with gold stars on deep red; on the right (65 to 87 percent of the width), a cloth with large pink and white lotus flowers on green. Pinned with one pin on the plain wooden wall just right of the lotus cloth (87 to 96 percent of the width, 41 to 60 percent of the height), a small page of cream sketchbook paper with a short row of small ancient Egyptian picture signs in orange crayon (a mouth, a reed, a hand, then a hand, a lasso loop, a round bread loaf) and a tiny sitting cat drawn under them, all in orange crayon. A plain wooden floor and a sewing basket along the bottom; nothing pinned on the other cloths. No people, no text, letters or numbers anywhere.",
+      "stylePreset": "cairo_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/cases/case_04/cloth_wall.webp",
+      "references": [
+        "s7_cairo.asset.tentmakers_street",
+        "s7_cairo.asset.cat_note_hat"
+      ],
+      "status": "generated",
+      "notes": [
+        "Drawn for M3's lens; the street's look from tentmakers_street.webp, the note's paper, crayon and cat from Case 02's cat_note_hat.webp (both referenced). The signs are pictures; the game writes what they mean.",
+        "UNMEASURED: the spot areas and lensAt in s7_ep04_m3's play.inspect are where this prompt puts things; measure them on the made picture."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.c05_deck_explore",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s7_cairo.c05_deck_explore",
+      "caseIds": [
+        "s7_ep05"
+      ],
+      "description": "M1's look round: the deck of Cairo Tower at 11 AM on Wednesday, a TV crew's things set up: a folding chair with a folder, a camera on a tripod, a big film light with its plug on the floor, the railing and the city, and a small round table with three photos.",
+      "prompt": "The round open viewing deck at the top of Cairo Tower in bright late-morning light, seen from inside the deck towards the railing. The top fifth of the picture is open blue sky with one small hawk. On the left (16 to 34 percent of the width, 55 to 88 percent of the height), a canvas folding chair with a thick closed brown photo folder lying on its seat. Left of centre (39 to 52 percent of the width, 32 to 78 percent of the height), a big film camera on a tall black tripod, pointing out at the city. In the middle right (59 to 74 percent of the width, 24 to 80 percent of the height), a big square soft-box film light on a stand, its long black cable running down to a plug lying loose on the floor below it. On the right (77 to 98 percent of the width, 24 to 62 percent of the height), the metal railing with the whole of Cairo far below, the Nile and its bridges, the pyramids faint on the horizon. Lower right (77 to 95 percent of the width, 66 to 92 percent of the height), a small round metal café table with three photographs lying face down on it, side by side. The floor along the bottom is plain grey tiles. No people, no text, letters or numbers anywhere.",
+      "stylePreset": "cairo_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/cases/case_05/deck_explore.webp",
+      "references": [
+        "s7_cairo.asset.tower_deck"
+      ],
+      "status": "generated",
+      "notes": [
+        "Drawn for M1's look round; the deck's look from the place picture tower_deck.webp (referenced).",
+        "UNMEASURED: the spot areas and guideAt in s7_ep05_m1's play.explore are where this prompt puts things; measure them on the made picture."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.c05_photo_farid",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s7_cairo.c05_photo_farid",
+      "caseIds": [
+        "s7_ep05"
+      ],
+      "description": "M1's right choice: Rex's photo of Farid at the museum gift shop's glass door on Monday, a box in his arms.",
+      "prompt": "A slightly blurry snapshot photo, seen from a little way off: a round, cheerful Egyptian man of about sixty with a grey beard, a soft round red KNIT CAP and a long STRIPED robe (galabeya) with paint spots, carrying a cardboard box in both arms, walking out of a glass door of a pink-red stone museum building in afternoon light. Through the glass door, shelves of small gold scarab copies and a rack of colourful cards. Clear view of his head and robe. No text, letters or numbers anywhere.",
+      "stylePreset": "cairo_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/cases/case_05/photo_farid.webp",
+      "references": [
+        "s7_cairo.asset.char_farid_base",
+        "s7_cairo.asset.museum_gift_shop"
+      ],
+      "status": "generated",
+      "notes": [
+        "Drawn first; the two wrong photos are drawn from it. Farid from his portrait, the door is the gift shop's (both referenced)."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.c05_photo_turban",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s7_cairo.c05_photo_turban",
+      "caseIds": [
+        "s7_ep05"
+      ],
+      "description": "M1's wrong choice: the same photo, the man in a white turban and a plain robe.",
+      "prompt": "The same picture exactly (the same glass door, museum wall, box, light, pose and blur), with only one change: the man is a thin Egyptian man with a black moustache, wearing a tall white TURBAN wound round his head and a long PLAIN robe with no stripes. Nothing else differs. No text, letters or numbers anywhere.",
+      "stylePreset": "cairo_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/cases/case_05/photo_turban.webp",
+      "references": [
+        "s7_cairo.asset.c05_photo_farid"
+      ],
+      "status": "generated",
+      "notes": [
+        "Differs from photo_farid.webp only by the man (a turban, a plain robe)."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.c05_photo_flat_cap",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s7_cairo.c05_photo_flat_cap",
+      "caseIds": [
+        "s7_ep05"
+      ],
+      "description": "M1's wrong choice: the same photo, the man in a flat cap with a short brim and a striped robe.",
+      "prompt": "The same picture exactly (the same glass door, museum wall, box, light, pose and blur), with only one change: the man is a grey-haired Egyptian man with no beard, wearing a FLAT cloth cap with a short stiff brim at the front and the same long STRIPED robe. Nothing else differs. No text, letters or numbers anywhere.",
+      "stylePreset": "cairo_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/cases/case_05/photo_flat_cap.webp",
+      "references": [
+        "s7_cairo.asset.c05_photo_farid"
+      ],
+      "status": "generated",
+      "notes": [
+        "Differs from photo_farid.webp only by the man (a flat cap with a brim, no beard)."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.c05_poster_scarab",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s7_cairo.c05_poster_scarab",
+      "caseIds": [
+        "s7_ep05"
+      ],
+      "description": "M3's right choice: the poster of Rex's live show: the Sphinx at night under a moon and a big gold scarab, Rex with a torch.",
+      "prompt": "A film poster without any words, flat on a plain dark background: at night, the great Sphinx of Giza in the lower half, a round full moon and stars above; high in the night sky, a big glowing gold scarab beetle with a deep blue back; beside the Sphinx's paws, a small tall man in a khaki explorer shirt holding up a burning torch. A blank empty band at the top and bottom where a title would go. No text, letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/cases/case_05/poster_scarab.webp",
+      "references": [
+        "s7_cairo.asset.char_rex_base",
+        "s7_cairo.asset.sun_queen_scarab"
+      ],
+      "status": "generated",
+      "notes": [
+        "Drawn first; the two wrong posters are drawn from it. Rex's shirt from his portrait, the scarab from the Sun Queen's Scarab (referenced)."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.c05_poster_mask",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s7_cairo.c05_poster_mask",
+      "caseIds": [
+        "s7_ep05"
+      ],
+      "description": "M3's wrong choice: the same poster with a gold mask in the sky instead of the scarab.",
+      "prompt": "The same picture exactly (the same Sphinx at night, moon, stars, man with a torch, blank bands, layout and light), with only one change: the big gold scarab in the sky is replaced by a big glowing gold ancient Egyptian face MASK with a striped headdress, the same size and place. Nothing else differs. No text, letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/cases/case_05/poster_mask.webp",
+      "references": [
+        "s7_cairo.asset.c05_poster_scarab"
+      ],
+      "status": "generated",
+      "notes": [
+        "Differs from poster_scarab.webp only by the thing in the sky (a mask)."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.c05_poster_day",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s7_cairo.c05_poster_day",
+      "caseIds": [
+        "s7_ep05"
+      ],
+      "description": "M3's wrong choice: a poster of the three pyramids in daylight under a sun and the gold scarab, no man.",
+      "prompt": "The same poster layout exactly (the same blank bands, the same big glowing gold scarab beetle with a deep blue back high in the sky), with these changes only: it is bright DAYTIME with a round blazing SUN instead of the moon and stars, the Sphinx is replaced by the THREE great pyramids of Giza standing in golden sand, and there is NO man and no torch. No text, letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/cases/case_05/poster_day.webp",
+      "references": [
+        "s7_cairo.asset.c05_poster_scarab"
+      ],
+      "status": "generated",
+      "notes": [
+        "Differs from poster_scarab.webp by place and time (three pyramids, a sun, no man); the scarab stays the same."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.c06_shop_counter",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s7_cairo.c06_shop_counter",
+      "caseIds": [
+        "s7_ep06"
+      ],
+      "description": "M1's lens: the museum gift shop's glass counter with three blank delivery notes in a row; the right one has a small blue lotus at its top and a coffee-cup ring on its bottom strip.",
+      "prompt": "Inside a small bright museum gift shop in Cairo, a close straight-on view of its long glass counter in afternoon light; behind it, in the upper part of the picture, wooden shelves of little gold scarab copies, small statues and rolled papyrus. Laid in a row on the lower half of the counter, well apart, three white paper delivery notes, each blank with faint empty lines: one on the left (13 to 29 percent of the width), one in the middle (40 to 55 percent), one on the right (66 to 81 percent), all from 51 to 84 percent of the height. The right note has a small blue lotus flower drawn at its top, and across its bottom strip (75 to 84 percent of the height) a round brown coffee-cup ring stain. A small cash box and a pen pot at the far left end of the counter. No people, no text, letters or numbers anywhere.",
+      "stylePreset": "cairo_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/cases/case_06/shop_counter.webp",
+      "references": [
+        "s7_cairo.asset.museum_gift_shop"
+      ],
+      "status": "generated",
+      "notes": [
+        "Drawn for M1's lens; the shop's look from the place picture museum_gift_shop.webp (referenced). The app writes each note's line.",
+        "UNMEASURED: the spot areas and lensAt in s7_ep06_m1's play.inspect are where this prompt puts things; measure them on the made picture."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.c06_rania_base",
+      "type": "character",
+      "use": "puzzle",
+      "subject": "s7_cairo.rania",
+      "pose": "base",
+      "caseIds": [
+        "s7_ep06"
+      ],
+      "description": "Miss Rania, Yusuf's teacher (not a season character): M2's witness.",
+      "prompt": "Miss Rania, a young, friendly Egyptian primary-school teacher of about twenty-eight, a light blue headscarf, a cream cardigan over a long grey skirt, holding a folder of children's paintings with a big painted yellow sun on top, a warm, proud smile.",
+      "stylePreset": "character",
+      "width": 1024,
+      "height": 1536,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/characters/rania_base.webp",
+      "references": [],
+      "status": "generated",
+      "notes": [
+        "Made up. A witness of s7_ep06_m2 who is not a season character, so she has her own portrait."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.c06_sami_base",
+      "type": "character",
+      "use": "puzzle",
+      "subject": "s7_cairo.sami",
+      "pose": "base",
+      "caseIds": [
+        "s7_ep06"
+      ],
+      "description": "Mr. Sami, a park guard at Al-Azhar Park (not a season character): M2's witness.",
+      "prompt": "Mr. Sami, a tall, serious but kind Egyptian park guard of about fifty, a neat grey moustache, a dark green guard uniform with a cap and a small brass badge, a silver whistle on a cord round his neck, standing straight with his hands behind his back.",
+      "stylePreset": "character",
+      "width": 1024,
+      "height": 1536,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/characters/sami_base.webp",
+      "references": [],
+      "status": "generated",
+      "notes": [
+        "Made up. A witness of s7_ep06_m2 who is not a season character, so he has his own portrait."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.c06_band_one_dot",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s7_cairo.c06_band_one_dot",
+      "caseIds": [
+        "s7_ep06"
+      ],
+      "description": "M3's right choice: a black wristband with one small round red dot.",
+      "prompt": "A plain black woven fabric wristband, closed in a loop and seen from the front, with ONE small round red dot in the middle of its band. Alone on a plain light background, the whole band inside the frame with a clear margin all round. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/cases/case_06/band_one_dot.webp",
+      "references": [],
+      "status": "generated",
+      "notes": [
+        "Drawn first; the two wrong bands are drawn from it. Act 3 shows the same band on Rex's wrist: later pictures of it should reference this one."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.c06_band_stripe",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s7_cairo.c06_band_stripe",
+      "caseIds": [
+        "s7_ep06"
+      ],
+      "description": "M3's wrong choice: the same black wristband with one thin red stripe across it.",
+      "prompt": "The same picture exactly (the same black woven wristband, angle, light and background), with only one change: instead of the round red dot, one thin straight red STRIPE goes across the band from edge to edge. Nothing else differs. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/cases/case_06/band_stripe.webp",
+      "references": [
+        "s7_cairo.asset.c06_band_one_dot"
+      ],
+      "status": "generated",
+      "notes": [
+        "Differs from band_one_dot.webp only by the mark's shape (a line)."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.c06_band_three_dots",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s7_cairo.c06_band_three_dots",
+      "caseIds": [
+        "s7_ep06"
+      ],
+      "description": "M3's wrong choice: the same black wristband with three small red dots in a row.",
+      "prompt": "The same picture exactly (the same black woven wristband, angle, light and background), with only one change: THREE small round red dots in a short row, side by side, instead of the one dot. Nothing else differs. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/cases/case_06/band_three_dots.webp",
+      "references": [
+        "s7_cairo.asset.c06_band_one_dot"
+      ],
+      "status": "generated",
+      "notes": [
+        "Differs from band_one_dot.webp only by the number of dots."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.c07_dock_search",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s7_cairo.c07_dock_search",
+      "caseIds": [
+        "s7_ep07"
+      ],
+      "description": "M1's search: Captain Mahmoud's felucca dock on the Nile Corniche in the late afternoon (the three finds are cut-outs laid by the app).",
+      "prompt": "A wooden boat dock on the Nile in Cairo in warm late-afternoon light, seen from the dock planks so the dock runs across the whole picture, the wide river and the far bank with palm trees and pale buildings behind. On the left (4 to 27 percent of the width, 20 to 58 percent of the height), a small plain wooden hut with a closed door; in front of it, a long low wooden bench (6 to 28 percent of the width, 62 to 79 percent of the height), its seat plain and empty. In the lower middle, on the planks, a big coil of thick rope (38 to 50 percent of the width, 74 to 90 percent of the height) and right next to it a round open woven basket (51 to 62 percent of the width, 70 to 88 percent of the height), the inside of the basket just visible and empty. Right of centre, a tall wooden dock post (66 to 76 percent of the width, from 12 percent of the height down to the planks); near its top hangs an old brass lantern (65 to 77 percent of the width, 15 to 31 percent of the height); the post below the lantern is plain wood (66 to 76 percent, 33 to 55 percent of the height). On the far right (79 to 100 percent of the width, 6 to 88 percent of the height), a moored felucca sailboat with a tall slanted white sail. Leave the bench seat, the inside of the basket and the post under the lantern plain (the game lays things there). No people, no text, letters or numbers anywhere.",
+      "stylePreset": "cairo_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/cases/case_07/dock_search.webp",
+      "references": [
+        "s7_cairo.asset.felucca_dock"
+      ],
+      "status": "generated",
+      "notes": [
+        "Drawn for M1's search; the same dock as the place picture felucca_dock.webp (referenced for its look), with this layout.",
+        "UNMEASURED: the find areas and empty spots in s7_ep07_m1's play.search are where this prompt puts things; measure them on the made picture."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.c07_find_booking_book",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s7_ep07_e1",
+      "caseIds": [
+        "s7_ep07"
+      ],
+      "description": "M1's find and e1: Captain Mahmoud's booking book, open, its pages blank (the game writes the Monday line).",
+      "prompt": "An old cloth-bound booking book lying open, seen from above at a low angle, a faded blue cover with worn corners, a pencil tucked in its spine, a few pages with neat empty ruled lines, slightly water-stained at one edge. The pages are blank: no writing, no letters, no numbers. Alone on a plain flat pure white background with nothing else in the picture, the whole thing inside the frame with a clear white margin all round, to lie on a wooden bench.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/cases/case_07/find_booking_book.webp",
+      "references": [],
+      "status": "generated",
+      "notes": [
+        "Trim to the object after making; the plan's pixels follow the trimmed file.",
+        "Made on a plain white background (gpt-image-2 makes no transparency); the background is cut away after making, before the search is measured: the game lays it on the scene as a cut-out."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.c07_find_crayons",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s7_cairo.c07_find_crayons",
+      "caseIds": [
+        "s7_ep07"
+      ],
+      "description": "M1's find: a small handful of worn-down orange crayons.",
+      "prompt": "A small loose handful of five wax crayons, all of them orange, worn short from use, their paper wrappers torn, one broken in two, seen from above at a low angle. Alone on a plain flat pure white background with nothing else in the picture, the whole thing inside the frame with a clear white margin all round, to lie inside a woven basket. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/cases/case_07/find_crayons.webp",
+      "references": [],
+      "status": "generated",
+      "notes": [
+        "Trim after making; the plan's pixels follow the trimmed file.",
+        "Made on a plain white background; the background is cut away after making, before the search is measured: the game lays it on the scene as a cut-out."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.c07_find_cat_drawing",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s7_cairo.c07_find_cat_drawing",
+      "caseIds": [
+        "s7_ep07"
+      ],
+      "description": "M1's find: a page torn from a sketchbook with the small sitting cat of the cat notes, in orange crayon (no signs on it).",
+      "prompt": "A single page torn from a child's sketchbook, off-white drawing paper with one ragged torn edge, pinned with one small brass pin at its top. On it, in orange crayon, one small simple sitting cat seen from the side, its tail curled round its feet, drawn in the same way as the cat on the reference note. Nothing else on the page: no signs, no letters, no numbers. Seen straight on. Alone on a plain flat pure white background with nothing else in the picture, the whole thing inside the frame with a clear white margin all round, to hang on a wooden post.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/cases/case_07/find_cat_drawing.webp",
+      "references": [
+        "s7_cairo.asset.cat_note_hat"
+      ],
+      "status": "generated",
+      "notes": [
+        "The cat must be the cat of cat_note_hat.webp (referenced): the same small sitting cat in orange crayon, so the player sees one hand drew both.",
+        "Trim after making; the background is cut away before the search is measured: the game lays it on the scene as a cut-out."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.c07_deck_traces",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s7_cairo.c07_deck_traces",
+      "caseIds": [
+        "s7_ep07"
+      ],
+      "description": "M3's traces: the deck of Captain Mahmoud's felucca seen from the side, with orange crayon bits by the mast, small bare footprints to the front and the cat painted on the sail bag.",
+      "prompt": "The open wooden deck of a Nile felucca sailboat, seen from the side at deck height so the boat runs across the whole picture: the back of the boat on the left, the front of the boat on the right, the river and the far bank of Cairo behind in warm afternoon light. On the left (4 to 27 percent of the width, 39 to 84 percent of the height), the back of the boat: a wooden tiller and a low captain's seat. Left of centre (36 to 50 percent of the width, 55 to 82 percent of the height), two round clay water jars standing on the deck. Just right of centre, the tall wooden mast (53 to 57 percent of the width, from the top of the picture down to 82 percent of the height), the white sail tied up along it. At the foot of the mast on the deck, a few small broken bits of orange crayon (51 to 62 percent of the width, 84 to 94 percent of the height). From the mast towards the front, a clear trail of small bare child's footprints in fine dust on the planks (63 to 81 percent of the width, 76 to 90 percent of the height), walking to the right. On the right, near the front, a folded canvas sail bag (80 to 92 percent of the width, 47 to 74 percent of the height) with one small simple sitting cat painted on it in orange. At the very front of the boat, on the deck below and right of the bag, a flat faded cushion (82 to 99 percent of the width, 76 to 92 percent of the height). No people, no text, letters or numbers anywhere.",
+      "stylePreset": "cairo_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/cases/case_07/deck_traces.webp",
+      "references": [
+        "s7_cairo.asset.felucca_deck",
+        "s7_cairo.asset.c07_find_cat_drawing"
+      ],
+      "status": "generated",
+      "notes": [
+        "Drawn for M3's traces; the same felucca as the place picture felucca_deck.webp (referenced), seen from the side. The cat on the sail bag is the notes' cat (c07_find_cat_drawing referenced).",
+        "UNMEASURED: s7_ep07_m3's trace, place and other areas are where this prompt puts things; measure them on the made picture."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.c08_terrace_explore",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s7_cairo.c08_terrace_explore",
+      "caseIds": [
+        "s7_ep08"
+      ],
+      "description": "M1's look round: the Citadel terrace over Cairo, a blank guide board, the view, the great mosque, a dropped orange crayon and three quiet corners at the far end.",
+      "prompt": "The high stone terrace of the Citadel of Cairo on a bright windy morning, seen along the terrace. On the left (3 to 18 percent of the width, 25 to 80 percent of the height), a guide board on a stand, its face completely blank and pale. Across the upper middle (20 to 64 percent of the width, 8 to 40 percent of the height), a low stone wall and beyond it the whole of old Cairo far below, very small: roofs, domes, thin towers and the Nile in the haze. In the upper right (68 to 98 percent of the width, 2 to 34 percent of the height), the great domed mosque of the Citadel with its tall thin towers. At the far right end of the terrace (65 to 98 percent of the width, 40 to 84 percent of the height), three quiet corners side by side: an old black cannon on a stone base, a row of stone arches with columns, and a coin telescope on a stand by the wall, all small with the distance. On the warm stone floor in the lower middle (39 to 47 percent of the width, 78 to 86 percent of the height), one small orange crayon lying alone. Plain stone floor along the bottom edge. No people, no text, letters or numbers anywhere; the guide board is blank.",
+      "stylePreset": "cairo_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/cases/case_08/terrace_explore.webp",
+      "references": [
+        "s7_cairo.asset.citadel_terrace"
+      ],
+      "status": "generated",
+      "notes": [
+        "Drawn for M1's look round; the same terrace as the place picture citadel_terrace.webp (referenced), with this layout. The game writes the guide board's words.",
+        "UNMEASURED: the spots, marks and guideAt in s7_ep08_m1's play.explore are where this prompt puts things; measure them on the made picture."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.c08_hide_cannon",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s7_cairo.c08_hide_cannon",
+      "caseIds": [
+        "s7_ep08"
+      ],
+      "description": "M1 choice (the answer): the corner behind the old cannon, with a small cloth bag and cats drawn in crayon on the stone; Salma half hidden.",
+      "prompt": "A close view of one quiet corner of the Citadel terrace in Cairo in bright morning light: an old black iron cannon on a low stone base in the middle of the picture, the old city far below beyond the low wall. Behind the cannon's big wooden wheel, only partly seen: the end of a girl's long dark plait and the edge of a loosely tied yellow headscarf, and a small cloth shoulder bag with a few crayons sticking out of it on the stones. On the stone base of the cannon, three small simple sitting cats drawn in orange crayon. No face shown. No text, letters or numbers anywhere.",
+      "stylePreset": "cairo_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/cases/case_08/hide_cannon.webp",
+      "references": [
+        "s7_cairo.asset.c08_terrace_explore",
+        "s7_cairo.asset.char_salma_base",
+        "s7_cairo.asset.c07_find_cat_drawing"
+      ],
+      "status": "generated",
+      "notes": [
+        "The answer: told apart by the cloth bag of crayons and the cats on the stone (the captain's words), never by colour alone. The cats are the notes' cat (c07_find_cat_drawing). The other two corners reference this picture for the same light and wall."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.c08_hide_arches",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s7_cairo.c08_hide_arches",
+      "caseIds": [
+        "s7_ep08"
+      ],
+      "description": "M1 choice: the corner under the stone arches, with a folded newspaper and a big umbrella.",
+      "prompt": "A close view of another quiet corner of the same Citadel terrace in the same bright morning light: a row of old stone arches with thick columns in the middle of the picture, the old city far below beyond the low wall. Behind one column, on the stones: a folded grey newspaper with blank pages and a big black umbrella leaning on the column. No bag, no drawings on the stone. No people, no text, letters or numbers anywhere.",
+      "stylePreset": "cairo_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/cases/case_08/hide_arches.webp",
+      "references": [
+        "s7_cairo.asset.c08_hide_cannon"
+      ],
+      "status": "generated",
+      "notes": [
+        "Wrong choice: a newspaper and an umbrella, not Salma's bag of crayons or her cats."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.c08_hide_telescope",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s7_cairo.c08_hide_telescope",
+      "caseIds": [
+        "s7_ep08"
+      ],
+      "description": "M1 choice: the corner by the coin telescope, with a football and a boy's cap.",
+      "prompt": "A close view of a third quiet corner of the same Citadel terrace in the same bright morning light: a coin telescope on a metal stand by the low stone wall in the middle of the picture, the old city far below. Under the telescope, on the stones: a scuffed football and a boy's baseball cap. No bag, no drawings on the stone. No people, no text, letters or numbers anywhere.",
+      "stylePreset": "cairo_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/cases/case_08/hide_telescope.webp",
+      "references": [
+        "s7_cairo.asset.c08_hide_cannon"
+      ],
+      "status": "generated",
+      "notes": [
+        "Wrong choice: a football and a cap, not Salma's bag of crayons or her cats."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.c09_station_boards",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s7_cairo.c09_station_boards",
+      "caseIds": [
+        "s7_ep09"
+      ],
+      "description": "Case 09 M1 lens: the great hall of Ramses Station, an old train at the platform, two blank timetable boards and a dusty blank name plate under the right board.",
+      "prompt": "The great old hall of Ramses Station in Cairo in the morning, tall arched windows letting in dusty golden light, seen from the hall floor. On the left (2 to 30 percent of the width, 45 to 85 percent of the height), the front of an old green and cream passenger train at a platform. In the middle, two tall timetable boards hanging side by side, both completely blank dark boards with empty rows, no writing: the left board (34 to 52 percent of the width, 15 to 55 percent of the height) and the right board (58 to 76 percent of the width, 15 to 55 percent of the height). Under the right board, fixed to the wall, a small brass name plate covered in grey dust, blank (60 to 74 percent of the width, 58 to 66 percent of the height); nothing under the left board. A big round station clock with plain hands and no numbers high on the far right (82 to 96 percent of the width, 8 to 30 percent of the height). Open stone hall floor along the bottom with a few travellers' suitcases far off. No people close up. Nothing written anywhere: no letters or numbers.",
+      "stylePreset": "cairo_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/cases/case_09/station_boards.webp",
+      "references": [
+        "s7_cairo.asset.ramses_hall"
+      ],
+      "status": "generated",
+      "notes": [
+        "The lens spots of s7_ep09 M1 follow this prompt; they are to be measured on the made picture before anything is generated.",
+        "The game writes the boards' trains and the plate's words over the blank boards."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.c09_adel_clerk",
+      "type": "character",
+      "use": "puzzle",
+      "subject": "s7_cairo.adel",
+      "pose": "base",
+      "caseIds": [
+        "s7_ep09"
+      ],
+      "description": "Mr. Adel, the gate clerk at Ramses Station (made up): Case 09 M2 witness.",
+      "prompt": "Mr. Adel, a neat, careful Egyptian man of about sixty who checks tickets at the platform gate of a big old railway station, short grey hair, a trimmed grey moustache, a dark blue railway jacket with brass buttons and a peaked railway cap, a ticket punch in one hand, a patient half smile. Plain soft background.",
+      "stylePreset": "character",
+      "width": 1024,
+      "height": 1536,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/characters/adel_clerk.webp",
+      "references": [],
+      "status": "generated",
+      "notes": [
+        "Not a season character: a witness of Case 09 M2's talk.",
+        "A person of one case: type character, subject s7_cairo.<name>, drawn in the character style."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.c09_hamdi_porter",
+      "type": "character",
+      "use": "puzzle",
+      "subject": "s7_cairo.hamdi",
+      "pose": "base",
+      "caseIds": [
+        "s7_ep09"
+      ],
+      "description": "Hamdi, a porter at Ramses Station (made up): Case 09 M2 witness.",
+      "prompt": "Hamdi, a strong, cheerful young Egyptian porter of about twenty-five at a big old railway station, short black hair, a wide grin, a faded red porter's vest over a white shirt with rolled sleeves, leaning on the handle of a metal luggage trolley. Plain soft background.",
+      "stylePreset": "character",
+      "width": 1024,
+      "height": 1536,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/characters/hamdi_porter.webp",
+      "references": [],
+      "status": "generated",
+      "notes": [
+        "Not a season character: a witness of Case 09 M2's talk.",
+        "A person of one case: type character, subject s7_cairo.<name>, drawn in the character style. No writing on the trolley (the signature is in the evidence's words)."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.c09_nour_note",
+      "type": "document",
+      "use": "puzzle",
+      "subject": "s7_cairo.c09_nour_note",
+      "caseIds": [
+        "s7_ep09"
+      ],
+      "description": "Case 09 M3 record: Nour's notebook page, blank (the game writes Rex's words on it).",
+      "prompt": "A single cream sketchbook-notebook page with faint ruled lines lying flat on a wooden station bench, seen from straight above in soft morning light: the page is completely blank, no writing, no letters, no numbers; it fills the middle of the picture from about 31% to 69% of the width and from 11% to 90% of the height, its four edges fully visible and straight. A small paint brush lies on the bench near the bottom left corner, outside the page. Nothing else on the page.",
+      "stylePreset": "object",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/cases/case_09/nour_note.webp",
+      "references": [],
+      "status": "generated",
+      "notes": [
+        "Measure the page's four corners, crop and layout on the made picture and correct s7_ep09 M3 play.records.first before anything is generated."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.c09_rex_ticket",
+      "type": "document",
+      "use": "puzzle",
+      "subject": "s7_ep09_e3",
+      "caseIds": [
+        "s7_ep09"
+      ],
+      "description": "Case 09 M3 record and e3: the train ticket Rex dropped at the gate, blank (the game writes it).",
+      "prompt": "A single plain pale yellow card train ticket, a wide rectangle about five to three in shape, with one small round punched hole near its right edge and no pattern, picture or decoration at all, lying flat on a plain wooden desk, seen from straight above in soft morning light: the ticket is completely blank, no letters, no numbers, no leaves, no border pattern; it fills the middle of the picture from about 21% to 79% of the width and from 24% to 76% of the height, its four edges fully visible and straight. Nothing lies on the ticket. The brass corner of a ticket punch at the bottom right edge of the picture, outside the ticket. Nothing written anywhere.",
+      "stylePreset": "object",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/cases/case_09/rex_ticket.webp",
+      "references": [],
+      "status": "generated",
+      "notes": [
+        "Measure the ticket's four corners, crop and layout on the made picture and correct s7_ep09 M3 play.records.second before anything is generated.",
+        "The same ticket is Rex's ticket shown again in Case 11 (s7_ep09_c3 → s7_ep11_final) if that case wants its picture."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.c10_van_search",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s7_cairo.c10_van_search",
+      "caseIds": [
+        "s7_ep10"
+      ],
+      "description": "Case 10 M1's search: the back of the white TV van outside the Nile Palm Hotel on Thursday morning (the four finds are cut-outs laid by the app).",
+      "prompt": "Inside the back of a white TV crew van in Zamalek, Cairo, on a bright morning, seen from the open back doors so the whole inside fills the picture. On the far left (4 to 17 percent of the width, 17 to 35 percent of the height), a row of three empty metal coat hooks on the wall right by the back door, with nothing hanging on them. Left of centre (21 to 45 percent of the width, 10 to 55 percent of the height), tall metal shelves full of black camera cases. Lower left (18 to 38 percent of the width, 72 to 93 percent of the height), a big silver metal case with a flat closed lid, the lid top clear and empty. In the middle, a small built-in desk (45 to 72 percent of the width, its top at about 55 percent of the height) with a closed grey laptop on its left part (47 to 58 percent of the width, 41 to 55 percent of the height); the rest of the desk top, right of the laptop, is clear and empty. Lower right (72 to 87 percent of the width, 63 to 79 percent of the height), an open cardboard box full of loose blank papers. On the floor, lower middle (48 to 62 percent of the width, 80 to 96 percent of the height), a plain empty cardboard box with no lid. Coils of black cable along the floor edges. Warm morning light comes in through the open doors. Leave the hooks, the metal case's lid, the desk top right of the laptop and the top of the box of papers plain (the game lays things there). No people. No text, letters, numbers or logos anywhere.",
+      "stylePreset": "cairo_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/cases/case_10/van_search.webp",
+      "references": [
+        "s7_cairo.asset.tv_van"
+      ],
+      "status": "generated",
+      "notes": [
+        "Drawn for M1's search; the same van as the place picture tv_van.webp (referenced for its look), with this layout.",
+        "UNMEASURED: the find areas and empty spots in s7_ep10_m1's play.search are where this prompt puts things; measure them on the made picture."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.c10_find_hat",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s7_cairo.c10_find_hat",
+      "caseIds": [
+        "s7_ep10"
+      ],
+      "description": "Case 10 M1's find: Rex's wide safari hat, as the buyer at Farid's shop wore.",
+      "prompt": "One wide-brimmed khaki safari hat with a dark brown band, no strap and no cord, alone in the middle, seen a little from above. Plain flat pure white background with nothing else in the picture, the whole thing inside the frame with a clear white margin all round, to hang on a hook. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/cases/case_10/find_hat.webp",
+      "references": [],
+      "status": "generated",
+      "notes": [
+        "Trim to the object after making; the plan's pixels follow the trimmed file.",
+        "Made on a plain white background (gpt-image-2 makes no transparency); the background is cut away after making, before the search is measured: the game lays it on the scene as a cut-out."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.c10_find_sunglasses",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s7_cairo.c10_find_sunglasses",
+      "caseIds": [
+        "s7_ep10"
+      ],
+      "description": "Case 10 M1's find: a pair of big dark sunglasses, folded.",
+      "prompt": "One pair of big dark sunglasses, folded, alone in the middle, seen a little from above. Plain flat pure white background with nothing else in the picture, the whole thing inside the frame with a clear white margin all round, to lie on a desk. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/cases/case_10/find_sunglasses.webp",
+      "references": [],
+      "status": "generated",
+      "notes": [
+        "Trim to the object after making; the plan's pixels follow the trimmed file.",
+        "Made on a plain white background (gpt-image-2 makes no transparency); the background is cut away after making, before the search is measured: the game lays it on the scene as a cut-out."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.c10_find_gold_pen",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s7_ep10_e1",
+      "caseIds": [
+        "s7_ep10"
+      ],
+      "description": "Case 10 M1's find and e1: a gold paint pen, its cap off, a little shiny gold paint on its tip, sticking out of loose papers.",
+      "prompt": "A fat gold paint marker pen with its cap lying beside it, the felt tip wet with shiny metallic gold paint, one small fresh drop of gold paint on a corner of blank paper under it, seen from a little above. Alone on a plain flat pure white background with nothing else in the picture, the whole thing inside the frame with a clear white margin all round, to sit on top of a box of papers. No letters, numbers or logos on the pen.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/cases/case_10/find_gold_pen.webp",
+      "references": [],
+      "status": "generated",
+      "notes": [
+        "Its gold should match the shiny gold signs of objects/curse_note.webp (the same paint).",
+        "Trim to the object after making; the plan's pixels follow the trimmed file.",
+        "Made on a plain white background (gpt-image-2 makes no transparency); the background is cut away after making, before the search is measured: the game lays it on the scene as a cut-out."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.c10_find_papyrus",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s7_cairo.c10_find_papyrus",
+      "caseIds": [
+        "s7_ep10"
+      ],
+      "description": "Case 10 M1's find: a roll of new, clean, blank papyrus.",
+      "prompt": "A loose roll of new, pale cream papyrus paper with its criss-cross plant texture, one end unrolled a little, completely blank and clean, lying on its side, seen from a little above. Alone on a plain flat pure white background with nothing else in the picture, the whole thing inside the frame with a clear white margin all round, to lie on top of a metal case. No writing, signs, letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/cases/case_10/find_papyrus.webp",
+      "references": [
+        "s7_cairo.asset.curse_note"
+      ],
+      "status": "generated",
+      "notes": [
+        "The same new papyrus as the curse notes (objects/curse_note.webp, referenced for the paper only), but blank.",
+        "Trim to the object after making; the plan's pixels follow the trimmed file.",
+        "Made on a plain white background (gpt-image-2 makes no transparency); the background is cut away after making, before the search is measured: the game lays it on the scene as a cut-out."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.c10_footage_439",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s7_cairo.c10_footage_439",
+      "caseIds": [
+        "s7_ep10"
+      ],
+      "description": "Case 10 M3's 'before': a frame of Dina's Monday film in the restoration room at 4:39 PM, lights on, the glass case open for the close-up.",
+      "prompt": "A still frame from a TV camera inside a quiet museum restoration room in Cairo on a Monday afternoon, bright film lights on, seen straight on. In the centre (38 to 62 percent of the width, 28 to 72 percent of the height), a glass display case on a wooden stand with its glass lid lifted open; inside it, on a small dark blue velvet tray (41 to 55 percent of the width, 43 to 56 percent of the height), a small ancient scarab beetle carving in old gold with a deep blue back. Just right of the case (57 to 66 percent of the width, 35 to 51 percent of the height), plain empty air against the wall. On the far left (5 to 18 percent of the width), a tall film light on a stand, shining; its thick black cable runs along the floor to a floor socket in the lower right (66 to 76 percent of the width, 82 to 94 percent of the height), the black plug pushed into the socket. On the right (77 to 93 percent of the width, 37 to 81 percent of the height), a canvas folding director's chair, a tall fair-haired British man of about fifty sitting in it seen from the side, a khaki explorer shirt with long sleeves buttoned at the wrists, smiling at the case; his feet are near the socket. Shelves of tools and old pots on the back wall. Every one of these four places is clearly visible and well apart. No other people. No text, letters, numbers or time stamps anywhere.",
+      "stylePreset": "cairo_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/cases/case_10/footage_439.webp",
+      "references": [
+        "s7_cairo.asset.restoration_room",
+        "s7_cairo.asset.char_rex_base",
+        "s7_cairo.asset.sun_queen_scarab"
+      ],
+      "status": "generated",
+      "notes": [
+        "Drawn first; footage_441.webp is drawn from it. The same room as restoration_room.webp, Rex as his base portrait, the scarab as sun_queen_scarab.webp (all referenced). The game writes the times (beforeLabel/afterLabel).",
+        "UNMEASURED: the four change areas in s7_ep10_m3's play.compare are where this prompt puts things; measure them on the made pictures."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.c10_footage_441",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s7_cairo.c10_footage_441",
+      "caseIds": [
+        "s7_ep10"
+      ],
+      "description": "Case 10 M3's 'after': the same camera frame at 4:41 PM, in night mode, with the four changes.",
+      "prompt": "The same picture exactly, the same view, size, room, case, light stand, chair and positions, but as a camera's night-mode frame in the dark: everything in soft green and grey tones, the film light off, still clear enough to see every thing. Only these four changes and nothing else different: (1) the dark blue velvet tray in the open case is now empty, no scarab on it; (2) just right of the case, a man's hand and forearm reach in from the dark towards the tray, the shirt sleeve pushed up, a black wristband with one small round red dot on the wrist, the red dot the only colour in the picture; no face or body shown; (3) on the floor, the black plug now lies pulled out beside its floor socket; (4) the canvas director's chair on the right is now empty. No other people. No text, letters, numbers or time stamps anywhere.",
+      "stylePreset": "cairo_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/cases/case_10/footage_441.webp",
+      "references": [
+        "s7_cairo.asset.c10_footage_439"
+      ],
+      "status": "generated",
+      "notes": [
+        "An edit of footage_439.webp: only the four changes, each at least 80 px wide on 1536. Check the two pictures line up before measuring.",
+        "The wristband is told by its words (black, with a red dot), and the red dot is kept visible in the night-mode tint on purpose."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.c11_set_explore",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s7_cairo.c11_set_explore",
+      "caseIds": [
+        "s7_ep11"
+      ],
+      "description": "Case 11 M1's look round: the TV set by the Sphinx at night during the rehearsal break, with three fake stone boxes on the stage.",
+      "prompt": "The great Sphinx at Giza at night, lit for a TV rehearsal, a pyramid behind it against a starry sky, seen from the sand in front of a low TV stage so the set fills the picture. Upper middle (38 to 72 percent of the width, 4 to 49 percent of the height), the Sphinx in warm light. Lower left foreground (4 to 20 percent of the width, 59 to 90 percent of the height), a canvas director's chair with a plain clipboard of blank paper lying on its seat. Left of centre (20 to 37 percent of the width, 20 to 63 percent of the height), a TV camera on a long crane arm. In the middle, a low wooden stage (40 to 74 percent of the width, 53 to 77 percent of the height) with three fake stone boxes of the same size standing in a row on it, well apart; their carved lids are too small to read from here. Right of centre (76 to 84 percent of the width, 8 to 55 percent of the height), a tall TV light on a stand, shining. On the far right (85 to 100 percent of the width, 29 to 80 percent of the height), a tall black curtain wall with a dark gap in it, behind the stage. Open smooth sand with a few black cables across the bottom of the picture (from 81 percent of the height down). No people. Calm, magical, not scary. No text, letters, numbers or logos anywhere.",
+      "stylePreset": "cairo_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/cases/case_11/set_explore.webp",
+      "references": [
+        "s7_cairo.asset.sphinx_set"
+      ],
+      "status": "generated",
+      "notes": [
+        "Drawn for M1's look round; the same set as the place picture sphinx_set.webp (referenced), with three boxes on the stage and this layout. sand_traces.webp (M2) is drawn from it.",
+        "UNMEASURED: the spot, choice and other areas in s7_ep11_m1's play.explore are where this prompt puts things; measure them on the made picture."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.c11_box_sun",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s7_ep11_e1",
+      "caseIds": [
+        "s7_ep11"
+      ],
+      "description": "Case 11 M1's right choice and e1: the fake stone 'secret chamber' box with a sun with long rays carved on its lid.",
+      "prompt": "A fake stone box made for a TV show, about as big as a small suitcase, painted to look like old sand-coloured stone, seen from a little above and in front so its lid is clearly seen. Carved large in the middle of the lid: a round sun with long straight rays all round it. Soft night stage light. Plain dark background. No letters, numbers or picture-writing.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/cases/case_11/box_sun.webp",
+      "references": [],
+      "status": "generated",
+      "notes": [
+        "A choice picture of M1's look round: drawn first; the two wrong boxes reference it so all three share size, view and light. Case 12's crate 14 holds a box like it."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.c11_box_lotus",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s7_cairo.c11_box_lotus",
+      "caseIds": [
+        "s7_ep11"
+      ],
+      "description": "Case 11 M1's wrong choice: the same box with a lotus flower carved on its lid.",
+      "prompt": "The same fake stone box as the reference, exactly the same size, view, stone colour and light, with only this change: the carving on the lid is a large open lotus flower with pointed petals on a short stem, and there is no sun. Plain dark background. No letters, numbers or picture-writing.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/cases/case_11/box_lotus.webp",
+      "references": [
+        "s7_cairo.asset.c11_box_sun"
+      ],
+      "status": "generated",
+      "notes": [
+        "Differs from the right box only by what the plan names: the lid's carving (a lotus, not a sun with long rays)."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.c11_box_scarab",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s7_cairo.c11_box_scarab",
+      "caseIds": [
+        "s7_ep11"
+      ],
+      "description": "Case 11 M1's wrong choice: the same box with a scarab beetle carved on its lid.",
+      "prompt": "The same fake stone box as the reference, exactly the same size, view, stone colour and light, with only this change: the carving on the lid is a large scarab beetle seen from above, six legs and round wing lines, and there is no sun. Plain dark background. No letters, numbers or picture-writing.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/cases/case_11/box_scarab.webp",
+      "references": [
+        "s7_cairo.asset.c11_box_sun"
+      ],
+      "status": "generated",
+      "notes": [
+        "Differs from the right box only by what the plan names: the lid's carving (a scarab beetle, not a sun with long rays)."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.c11_sand_traces",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s7_cairo.c11_sand_traces",
+      "caseIds": [
+        "s7_ep11"
+      ],
+      "description": "Case 11 M2's traces: the same set with crate marks, big boot prints and a cable drawn in the sand, all going backstage.",
+      "prompt": "The same picture exactly (the same Sphinx, pyramid, director's chair, camera crane, stage with three stone boxes, tall light, black curtain wall, light and colours, the same positions), with only these additions in the sand: (1) in front of the stage, lower left of centre (23 to 42 percent of the width, 79 to 91 percent of the height), four neat square dents pressed in the sand where heavy crates stood; (2) from those dents, a trail of very large boot prints walking to the right along the bottom of the picture (44 to 76 percent of the width, 86 to 97 percent of the height); (3) a thick black cable lying on the sand from the right end of the stage to the gap in the black curtain (75 to 85 percent of the width, 78 to 85 percent of the height), disappearing under the curtain. Nothing else changes. No people, no text, letters or numbers anywhere.",
+      "stylePreset": "cairo_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/cases/case_11/sand_traces.webp",
+      "references": [
+        "s7_cairo.asset.c11_set_explore"
+      ],
+      "status": "generated",
+      "notes": [
+        "An edit of set_explore.webp so the M2 traces are in the picture. UNMEASURED: s7_ep11_m2's trace, place and other areas are where the prompts put things; measure them on the made picture."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.c11_omar_base",
+      "type": "character",
+      "use": "puzzle",
+      "subject": "s7_cairo.omar",
+      "pose": "base",
+      "caseIds": [
+        "s7_ep11"
+      ],
+      "description": "Omar Fathy, the stage manager of the Lost Treasures crew (made up, not a season character): Case 11 M3's witness.",
+      "prompt": "Omar Fathy, a busy, friendly Egyptian man of about forty, short black hair, a neat short beard, a dark green crew T-shirt under a sand-coloured work jacket, a headset round his neck, a clipboard of blank paper in one hand and a small torch in the other, a slightly hurried but honest smile. Plain soft background.",
+      "stylePreset": "character",
+      "width": 1024,
+      "height": 1536,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/characters/omar_base.webp",
+      "references": [],
+      "status": "generated",
+      "notes": [
+        "Not a season character: a witness of Case 11 M3's talk (DialogueScene).",
+        "A person of one case: type character, subject s7_cairo.<name>, drawn in the character style."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.c12_backstage_search",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s7_cairo.c12_backstage_search",
+      "caseIds": [
+        "s7_ep12"
+      ],
+      "description": "Case 12 M1's search: backstage at Giza at night, nineteen identical prop crates in two rows, ten below and nine above (crate 1, the twentieth, is a cut-out laid by the app by the table; crates 7 and 14 get a matching cut-out laid over them).",
+      "prompt": "Backstage behind a TV stage at Giza at night, seen straight on, a dark pyramid shape and stars at the top. On the left and middle, nineteen identical plain wooden prop crates with closed lids, all the same size and colour, in two neat rows: a bottom row of exactly ten crates side by side on the sand (from 4 to 70 percent of the width, 55 to 74 percent of the height), and a top row of exactly nine crates stacked on the left nine bottom crates (4 to 63 percent of the width, 37 to 55 percent of the height), with nothing on top of the right-most bottom crate, every crate about a fifteenth of the width wide, the gaps between them clearly visible so the crates are easy to count. On the right (76 to 96 percent of the width, 51 to 74 percent of the height), a folding table with coiled cables and a roll of tape on it. In front of the table, on the sand (77 to 91 percent of the width, 75 to 94 percent of the height), plain open sand. Work lights on stands at both edges, warm pools of light. Smooth sand across the bottom of the picture. No people. No text, letters, numbers or labels on any crate or anywhere.",
+      "stylePreset": "cairo_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/cases/case_12/backstage_search.webp",
+      "references": [
+        "s7_cairo.asset.giza_backstage"
+      ],
+      "status": "generated",
+      "notes": [
+        "Drawn for M1's search from the place picture giza_backstage.webp (referenced), with exactly nineteen crates: ten in the bottom row, nine in the top row (crate 1, the twentieth, is the app's cut-out by the table). The crates must be countable: check ten below and nine above.",
+        "UNMEASURED: the find areas and empty spots in s7_ep12_m1's play.search are where this prompt puts things (one crate is about 101 px wide); measure them on the made picture."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.c12_find_crate",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s7_cairo.c12_find_crate",
+      "caseIds": [
+        "s7_ep12"
+      ],
+      "description": "Case 12 M1's find (crates 7 and 14): one plain closed wooden prop crate, the same as every crate in the scene.",
+      "prompt": "One plain closed wooden prop crate made of light pine boards with its lid on, seen straight from the front, in warm work-light at night. Alone on a plain flat pure white background with nothing else in the picture, the whole crate inside the frame with a clear white margin all round, to be laid exactly over a crate in a stack. No letters, numbers or labels.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/cases/case_12/find_crate.webp",
+      "references": [
+        "s7_cairo.asset.c12_backstage_search"
+      ],
+      "status": "generated",
+      "notes": [
+        "Used for two finds (crate 7 and crate 14): only the list's place words tell them apart, as the crates carry no numbers. It must look like the scene's crates (referenced).",
+        "Trim to the object after making; the plan's pixels follow the trimmed file.",
+        "Made on a plain white background (gpt-image-2 makes no transparency); the background is cut away after making, before the search is measured: the game lays it on the scene as a cut-out."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.c12_find_crate_open",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s7_cairo.c12_find_crate_open",
+      "caseIds": [
+        "s7_ep12"
+      ],
+      "description": "Case 12 M1's find (crate 1): the same crate, open and empty, its lid leaning on it, a little straw left inside.",
+      "prompt": "The same plain wooden prop crate as the reference, seen from a little above and in front, with its lid off and leaning against its side; it is open and empty except for a little loose straw at the bottom. Alone on a plain flat pure white background with nothing else in the picture, the whole thing inside the frame with a clear white margin all round, to stand on sand. No letters, numbers or labels.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/cases/case_12/find_crate_open.webp",
+      "references": [
+        "s7_cairo.asset.c12_find_crate"
+      ],
+      "status": "generated",
+      "notes": [
+        "Trim to the object after making; the plan's pixels follow the trimmed file.",
+        "Made on a plain white background (gpt-image-2 makes no transparency); the background is cut away after making, before the search is measured: the game lays it on the scene as a cut-out."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.c12_farid_copy_scarab",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s7_cairo.c12_farid_copy_scarab",
+      "caseIds": [
+        "s7_ep12"
+      ],
+      "description": "Case 12 M2's wrong choice: Farid's best new gift-shop copy, old gold with a deep blue back like the real one, but all six legs whole.",
+      "prompt": "The same picture exactly as the reference (the same small scarab beetle carving, the same old gold, the same deep blue back, the same view, size, velvet, light and background), with only one change: its front left leg is whole and complete, with no chip; all six legs are whole. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/cases/case_12/farid_copy_scarab.webp",
+      "references": [
+        "s7_cairo.asset.sun_queen_scarab"
+      ],
+      "status": "generated",
+      "notes": [
+        "Drawn from objects/sun_queen_scarab.webp (the right choice, reused): only the chipped leg differs, so the chip is what tells them apart, never colour.",
+        "Check on the made pair that the real scarab's chip on the front left leg is plain to see at choice size."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.ev_sail_bag_cat",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s7_ep07_e2",
+      "caseIds": [
+        "s7_ep07"
+      ],
+      "description": "The captain's canvas sail bag, a small cat painted on it by his daughter.",
+      "prompt": "A folded white canvas sail bag lying on a wooden boat deck, with one small simple sitting cat painted on it in orange, the same cat as the reference. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/objects/sail_bag_cat.webp",
+      "references": [
+        "s7_cairo.asset.c07_deck_traces",
+        "s7_cairo.asset.c07_find_cat_drawing"
+      ],
+      "status": "generated",
+      "notes": [
+        "The bag from c07_deck_traces; the cat from the cat notes (both referenced)."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.ev_filming_log",
+      "type": "document",
+      "use": "puzzle",
+      "subject": "s7_ep01_e4",
+      "caseIds": [
+        "s7_ep01",
+        "s7_ep02"
+      ],
+      "description": "Dr. Layla's filming log of Monday, open (the game writes the times).",
+      "prompt": "An open hard-cover notebook with a navy cloth cover lying on a wooden work table, its cream pages with faint ruled lines and no writing on them, a pen lying across it and a pair of white cotton gloves folded beside it. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/objects/filming_log.webp",
+      "references": [],
+      "status": "generated",
+      "notes": [
+        "The pages stay blank: the game writes 4:40 lights out, 4:42 lights on."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.ev_picture_writing_card",
+      "type": "document",
+      "use": "puzzle",
+      "subject": "s7_ep02_e1",
+      "caseIds": [
+        "s7_ep02"
+      ],
+      "description": "The gift shop's picture-writing card: one small sign for each letter, A to Z.",
+      "prompt": "The same small stiff children's card as the reference, cream with a thin blue border and its neat grid of twenty-six tiny ancient Egyptian picture signs in black and gold (a vulture, a foot, a reed, a mouth, a quail chick and others), lying flat on a glass shop counter, seen a little from above. No letters beside the signs. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/objects/picture_writing_card.webp",
+      "references": [
+        "s7_cairo.asset.c02_find_alphabet_card"
+      ],
+      "status": "generated",
+      "notes": [
+        "The same card M1 finds (c02_find_alphabet_card referenced). The signs are pictures; the game writes the letters."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.ev_nour_reading",
+      "type": "document",
+      "use": "puzzle",
+      "subject": "s7_ep02_e3",
+      "caseIds": [
+        "s7_ep02"
+      ],
+      "description": "Nour's sketchbook page: the six gold signs copied in pencil, a space under each for its letter.",
+      "prompt": "A cream sketchbook page lying flat, with a row of six small ancient Egyptian picture signs copied in pencil (a foot, a reed, a little quail chick, a vulture, a mouth, a reed), an empty space under each sign, a pencil beside it; the folded papyrus curse note with its six shiny gold signs lies next to the page. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/objects/nour_reading.webp",
+      "references": [
+        "s7_cairo.asset.curse_note"
+      ],
+      "status": "generated",
+      "notes": [
+        "The signs follow curse_note.webp (referenced) in the same order. The spaces stay empty: the game writes B E W A R E."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.ev_word_hat",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s7_ep02_e4",
+      "caseIds": [
+        "s7_ep02",
+        "s7_ep03"
+      ],
+      "description": "The cat's word: HAT. Look for someone in a hat.",
+      "prompt": "One wide-brimmed khaki safari hat with a dark band, the same hat as the reference, lying a little from above; tucked under its band, a small page of sketchbook paper with three orange crayon picture signs and a little sitting cat drawn under them. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/objects/word_hat.webp",
+      "references": [
+        "s7_cairo.asset.c02_word_hat",
+        "s7_cairo.asset.cat_note_hat"
+      ],
+      "status": "generated",
+      "notes": [
+        "A word card drawn as its meaning: the hat (c02_word_hat) with the cat note that named it (cat_note_hat). No letters."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.ev_lotus_shop_sign",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s7_ep03_e3",
+      "caseIds": [
+        "s7_ep03"
+      ],
+      "description": "The wooden sign over Uncle Farid's shop, a blue lotus painted on it: his mark.",
+      "prompt": "An old wooden shop sign board hanging from a curly iron bracket, weathered brown wood with a painted border, one large blue lotus flower painted in the middle and nothing else on it, warm bazaar afternoon light. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/objects/lotus_shop_sign.webp",
+      "references": [
+        "s7_cairo.asset.c03_sign_lotus"
+      ],
+      "status": "generated",
+      "notes": [
+        "The same sign as in c03_sign_lotus (referenced); the lotus matches the copy scarab's underside mark. No words on the sign."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.ev_farid_price_card",
+      "type": "document",
+      "use": "puzzle",
+      "subject": "s7_ep03_e2",
+      "caseIds": [
+        "s7_ep03"
+      ],
+      "description": "Farid's price card: his three scarab copies by weight (the game writes 18 g, 24 g, 31 g).",
+      "prompt": "A small cream card standing on a wooden shop counter, a tiny blue lotus drawn in its top corner, three small scarab drawings in a row from small to big with an empty space under each; in front of it, three shiny bright yellow-gold scarab copies with pale sky-blue backs in a row, small, middle and large. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/objects/farid_price_card.webp",
+      "references": [
+        "s7_cairo.asset.copy_scarab"
+      ],
+      "status": "generated",
+      "notes": [
+        "The copies look like copy_scarab (referenced): bright yellow gold, pale sky-blue back. The weights are the game's words."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.ev_scarab_balance",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s7_ep03_e4",
+      "caseIds": [
+        "s7_ep03"
+      ],
+      "description": "Why the heaviest copy: it feels real in the hand; only a scale shows it is light (31 g, not 52 g).",
+      "prompt": "An old brass two-pan balance scale on a wooden table: on the higher pan, a shiny bright yellow-gold scarab copy with a pale sky-blue back; on the lower, heavier pan, a scarab carving in warm old gold with a deep blue stone back and a small chip on its front left leg. Plain light background. No letters or numbers. IMPORTANT: the heavier side goes DOWN: the pan holding the dark deep-blue real scarab hangs clearly LOWER, and the pan holding the pale sky-blue copy is clearly HIGHER, lifted up.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/objects/scarab_balance.webp",
+      "references": [
+        "s7_cairo.asset.copy_scarab",
+        "s7_cairo.asset.sun_queen_scarab"
+      ],
+      "status": "generated",
+      "notes": [
+        "The light copy rises, the real one sinks: 31 g against 52 g without numbers. Both scarabs from their pictures (referenced)."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.ev_curse_note_two",
+      "type": "document",
+      "use": "puzzle",
+      "subject": "s7_ep04_e1",
+      "caseIds": [
+        "s7_ep04",
+        "s7_ep05"
+      ],
+      "description": "The second curse note from Bab Zuweila: new papyrus, gold signs still sticky.",
+      "prompt": "The same small sheet of new light papyrus as the reference with the same row of six small ancient Egyptian picture signs painted in shiny gold (a foot, a reed, a little quail chick, a vulture, a mouth, a reed), the gold paint still wet with one small drip running down, a short piece of cut string tied through a hole at its top corner, lying on an old stone step. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/objects/curse_note_two.webp",
+      "references": [
+        "s7_cairo.asset.curse_note"
+      ],
+      "status": "generated",
+      "notes": [
+        "Same signs as the first note (BEWARE again), told apart by the wet drip and the cut string."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.ev_dawn_hat_glasses",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s7_ep04_e2",
+      "caseIds": [
+        "s7_ep04"
+      ],
+      "description": "What Hosni saw at 6 AM: a tall man in a wide safari hat and big sunglasses.",
+      "prompt": "A wide-brimmed khaki safari hat with a dark brown band and a pair of big dark folded sunglasses lying together on an old stone step, in cool grey-blue early-morning light. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/objects/dawn_hat_glasses.webp",
+      "references": [
+        "s7_cairo.asset.c10_find_hat",
+        "s7_cairo.asset.c10_find_sunglasses"
+      ],
+      "status": "generated",
+      "notes": [
+        "The same hat and sunglasses found in Rex's van in Case 10 (referenced), so the player can match them later. No person drawn."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.ev_cat_note_red_dot",
+      "type": "document",
+      "use": "puzzle",
+      "subject": "s7_ep04_e3",
+      "caseIds": [
+        "s7_ep04",
+        "s7_ep05"
+      ],
+      "description": "The second cat note: orange crayon signs and a small cat (RED DOT).",
+      "prompt": "A small page of cream sketchbook paper pinned with one pin, with two short rows of small ancient Egyptian picture signs in orange crayon (a mouth, a reed, a hand; then a hand, a lasso loop, a round bread loaf) and a tiny sitting cat drawn under them in orange crayon. Plain light background. No letters or numbers. IMPORTANT: the six signs, in two rows: top row = an open mouth, then ONE TALL SINGLE REED LEAF (a plain upright leaf, NOT a twisted rope), then an open hand; bottom row = an open hand, a lasso loop, a round bread loaf. No twisted rope anywhere.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/objects/cat_note_red_dot.webp",
+      "references": [
+        "s7_cairo.asset.cat_note_hat",
+        "s7_cairo.asset.c04_cloth_wall"
+      ],
+      "status": "generated",
+      "notes": [
+        "Paper, crayon and cat from cat_note_hat; the same note pinned in c04_cloth_wall (both referenced). The game writes RED DOT."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.ev_fresh_paint_trick",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s7_ep04_e4",
+      "caseIds": [
+        "s7_ep04",
+        "s7_ep05"
+      ],
+      "description": "No curse, a trick: a person wrote the notes on new papyrus with fresh gold paint.",
+      "prompt": "A sheet of new light papyrus on a table with three small ancient Egyptian picture signs half painted in shiny gold, a thin brush resting on a small open pot of wet shiny gold paint beside it, one fresh gold drop on the table. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/objects/fresh_paint_trick.webp",
+      "references": [
+        "s7_cairo.asset.curse_note"
+      ],
+      "status": "generated",
+      "notes": [
+        "Drawn as its meaning: the notes are freshly made by a hand, not 3,000 years old. A brush, not the gold pen, so Case 10's find is not given away."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.ev_rex_photo_farid",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s7_ep05_e1",
+      "caseIds": [
+        "s7_ep05"
+      ],
+      "description": "Rex's photo of Farid in his red knit cap, with a box, at a glass museum door.",
+      "prompt": "A printed snapshot photo lying on a metal railing, a little curled at one corner, showing a round cheerful man with a grey beard, a red knit cap and a long striped robe, holding a box beside a glass museum door. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/objects/rex_photo_farid.webp",
+      "references": [
+        "s7_cairo.asset.c05_photo_farid"
+      ],
+      "status": "generated",
+      "notes": [
+        "The photo itself is c05_photo_farid (referenced), shown as a print; the back with 4:05 PM is the game's words."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.ev_evening_train",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s7_ep05_e2",
+      "caseIds": [
+        "s7_ep05"
+      ],
+      "description": "Rex's words: he took Sunday's 6 PM train from Alexandria.",
+      "prompt": "An old Egyptian passenger train with a long line of carriages running along the track at sunset, its windows lit warm yellow, an orange and violet evening sky behind. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/objects/evening_train.webp",
+      "references": [],
+      "status": "generated",
+      "notes": [
+        "Drawn as what Rex claims (an evening train); Case 09 proves he came on the morning one. Nothing written on the train."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.ev_show_poster",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s7_ep05_e3",
+      "caseIds": [
+        "s7_ep05"
+      ],
+      "description": "Rex's show poster: Rex with a torch by the Sphinx at night, a gold scarab in the sky.",
+      "prompt": "The same film poster as the reference, without any words: the Sphinx at night under a full moon and stars, a big glowing gold scarab beetle with a deep blue back in the sky, a small man with a torch by the Sphinx's paws, blank bands at top and bottom, the poster half unrolled on a table. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/objects/show_poster.webp",
+      "references": [
+        "s7_cairo.asset.c05_poster_scarab"
+      ],
+      "status": "generated",
+      "notes": [
+        "The right poster of M3 (c05_poster_scarab referenced). The title is the game's words."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.ev_monday_clock",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s7_ep05_e4",
+      "caseIds": [
+        "s7_ep05",
+        "s7_ep06"
+      ],
+      "description": "Monday at the museum: Farid's photo is from 4:05 PM; the dark came at 4:40.",
+      "prompt": "An old round museum wall clock with only plain tick marks and no numerals, its hands at twenty to five, the right half of the picture in deep darkness as if the lights just went out; in the lit left half below the clock, a small snapshot of a man in a red knit cap at a glass door is pinned to the wall. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/objects/monday_clock.webp",
+      "references": [
+        "s7_cairo.asset.c05_photo_farid"
+      ],
+      "status": "generated",
+      "notes": [
+        "The clock has no numerals; the times are the game's words. The photo sits in the light: it was taken before the dark."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.ev_delivery_note",
+      "type": "document",
+      "use": "puzzle",
+      "subject": "s7_ep06_e1",
+      "caseIds": [
+        "s7_ep06",
+        "s7_ep07",
+        "s7_ep08"
+      ],
+      "description": "Farid's delivery note: twelve scarab copies, a blue lotus at the top, signed at the gift shop.",
+      "prompt": "A cream delivery note sheet lying on a glass shop counter, a small blue lotus drawn at its top, empty ruled lines and a short unreadable ink scribble for a signature at the bottom; beside it, a small open cardboard box of bright gold scarab copies. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/objects/delivery_note.webp",
+      "references": [
+        "s7_cairo.asset.sales_book"
+      ],
+      "status": "generated",
+      "notes": [
+        "The lotus as on sales_book.webp (referenced). The lines stay blank: the game writes 4:05 PM and F. Aziz."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.ev_play_front_chair",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s7_ep06_e2",
+      "caseIds": [
+        "s7_ep06"
+      ],
+      "description": "Miss Rania saw Farid at Yusuf's school play from 4:30 to 5:30 PM.",
+      "prompt": "A small open-air school stage in a green park with a paper sun hung on its back wall; in front of it, a row of folding chairs, a red knit cap left on the front-row chair, sunny afternoon light. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/objects/play_front_chair.webp",
+      "references": [
+        "s7_cairo.asset.azhar_park_stage",
+        "s7_cairo.asset.char_farid_base"
+      ],
+      "status": "generated",
+      "notes": [
+        "Farid's seat by the stage, shown by his red knit cap (char_farid_base) instead of his face; the stage from azhar_park_stage."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.ev_wristband_sleeve",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s7_ep06_e3",
+      "caseIds": [
+        "s7_ep06",
+        "s7_ep07"
+      ],
+      "description": "The black wristband with one red dot that Farid saw under the buyer's long sleeve.",
+      "prompt": "A man's wrist seen close, a long khaki explorer-shirt sleeve pushed up a little, showing the same plain black woven wristband as the reference with ONE small round red dot in the middle. No face. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/objects/wristband_sleeve.webp",
+      "references": [
+        "s7_cairo.asset.c06_band_one_dot",
+        "s7_cairo.asset.char_rex_base"
+      ],
+      "status": "generated",
+      "notes": [
+        "The band is c06_band_one_dot (its notes say later pictures reference it); the sleeve is Rex's khaki shirt, but no face."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.ev_farid_cleared",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s7_ep06_e4",
+      "caseIds": [
+        "s7_ep06"
+      ],
+      "description": "Farid is cleared: at the gift shop at 4:05, at the play from 4:30 to 5:30.",
+      "prompt": "A red knit cap hanging on a hook over a paint-spotted workbench, beside it a child's paper sun crown from a school play hanging on the next hook, small brushes and paint pots below, warm workshop lamp light. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/objects/farid_cleared.webp",
+      "references": [
+        "s7_cairo.asset.farid_workshop",
+        "s7_cairo.asset.char_farid_base"
+      ],
+      "status": "generated",
+      "notes": [
+        "Drawn as its meaning: Farid's cap beside the school play's paper sun (his alibi). The paper sun is the play's (azhar_park_stage)."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.ev_cat_note_last",
+      "type": "document",
+      "use": "puzzle",
+      "subject": "s7_ep07_e3",
+      "caseIds": [
+        "s7_ep07",
+        "s7_ep08"
+      ],
+      "description": "The last cat note: five orange signs, a small cat and an English line (the game writes it).",
+      "prompt": "A folded sheet of drawing paper opened flat, half pulled out from under a faded deck cushion, with a row of five small ancient Egyptian picture signs in orange crayon (a folded cloth, a vulture, a lion, an owl, a vulture), a small sitting cat drawn beside them, and an empty space below where a line would go. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/objects/cat_note_last.webp",
+      "references": [
+        "s7_cairo.asset.cat_note_hat",
+        "s7_cairo.asset.c07_deck_traces"
+      ],
+      "status": "generated",
+      "notes": [
+        "The English line 'Where the city looks small.' is the game's words, never drawn."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.ev_salma_signature",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s7_ep07_e4",
+      "caseIds": [
+        "s7_ep07",
+        "s7_ep08"
+      ],
+      "description": "Salma's signature: folded cloth, vulture, lion, owl, vulture (S-A-L-M-A).",
+      "prompt": "A close view of five small ancient Egyptian picture signs in orange crayon on cream paper (a folded cloth, a vulture, a lion, an owl, a vulture) with a tiny sitting cat after them, a small cloth bag of orange crayons lying beside the paper. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/objects/salma_signature.webp",
+      "references": [
+        "s7_cairo.asset.cat_note_hat",
+        "s7_cairo.asset.char_salma_base"
+      ],
+      "status": "generated",
+      "notes": [
+        "A card about signs, so the signs are drawn; the bag is Salma's (char_salma_base). The game writes SALMA."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.ev_salma_sketchbook",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s7_ep08_e1",
+      "caseIds": [
+        "s7_ep08"
+      ],
+      "description": "Salma's sketchbook: cats in orange crayon on every page, a foot and a mouth circled.",
+      "prompt": "An open child's sketchbook full of small sitting cats drawn in orange crayon, and in one corner two small ancient Egyptian picture signs, a foot and a mouth, each circled in orange crayon, an orange crayon lying on it. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/objects/salma_sketchbook.webp",
+      "references": [
+        "s7_cairo.asset.cat_note_hat"
+      ],
+      "status": "generated",
+      "notes": [
+        "The cats and crayon match the cat notes (referenced)."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.ev_salma_drawing_man",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s7_ep08_e2",
+      "caseIds": [
+        "s7_ep08"
+      ],
+      "description": "Salma's crayon drawing: a tall man from behind, on the phone, at the front of the boat.",
+      "prompt": "A child's orange crayon drawing on a sketchbook page: a felucca sailboat at night with a moon, and at its front a tall man seen from behind holding a phone to his ear, simple lines, no face. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/objects/salma_drawing_man.webp",
+      "references": [],
+      "status": "generated",
+      "notes": [
+        "Drawn by a child, from behind, so no face."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.ev_felucca_night_wrist",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s7_ep08_e3",
+      "caseIds": [
+        "s7_ep08"
+      ],
+      "description": "Monday night on the felucca: at about 9:30 PM a man on the phone, a black wristband with one red dot.",
+      "prompt": "The front of a felucca sailboat on the Nile at night, a hanging lantern glowing, seen from low behind a canvas sail bag with an orange cat painted on it; above the bag, a man's hand holding up a phone, a long khaki sleeve slipping down to show a black woven wristband with one small round red dot. No face. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/objects/felucca_night_wrist.webp",
+      "references": [
+        "s7_cairo.asset.felucca_deck",
+        "s7_cairo.asset.ev_sail_bag_cat",
+        "s7_cairo.asset.c06_band_one_dot"
+      ],
+      "status": "generated",
+      "notes": [
+        "Salma's view from behind the sail bag; the bag is this file's ev_sail_bag_cat, so draw that one first."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.ev_brave_cat",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s7_ep08_e4",
+      "caseIds": [
+        "s7_ep08",
+        "s7_ep10"
+      ],
+      "description": "Salma's word: BRAVE.",
+      "prompt": "A child's orange crayon drawing on a sketchbook page of a small cat standing tall and proud on a rock, its shadow behind it shaped like a lion, an orange crayon lying beside the page. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/objects/brave_cat.webp",
+      "references": [
+        "s7_cairo.asset.cat_note_hat"
+      ],
+      "status": "generated",
+      "notes": [
+        "A word card drawn as its meaning (a small cat with a lion's shadow), never letters, like Tokyo's word evidence."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.ev_arrivals_board",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s7_ep09_e1",
+      "caseIds": [
+        "s7_ep09"
+      ],
+      "description": "Ramses Station's arrivals board: two trains from Alexandria (the game writes the times).",
+      "prompt": "A big black station timetable board on an old stone wall, rows of empty slots with no writing, a small simple train-arriving pictogram at the top, a blank metal name plate under it. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/objects/arrivals_board.webp",
+      "references": [
+        "s7_cairo.asset.c09_station_boards"
+      ],
+      "status": "generated",
+      "notes": [
+        "The arrivals board of c09_station_boards (referenced). Rows stay empty: the game writes the times."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.ev_porter_trolley",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s7_ep09_e2",
+      "caseIds": [
+        "s7_ep09"
+      ],
+      "description": "Hamdi's luggage trolley, where Rex wrote his name on Sunday.",
+      "prompt": "A metal station luggage trolley with a brown leather suitcase on it, a faded red porter's vest hung over its handle and a black marker pen lying on the suitcase, on a station floor. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/objects/porter_trolley.webp",
+      "references": [
+        "s7_cairo.asset.c09_hamdi_porter"
+      ],
+      "status": "generated",
+      "notes": [
+        "No writing on the trolley (as c09_hamdi_porter's notes say); 'Signed: Rex' is the game's words."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.ev_arrival_1_30",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s7_ep09_e4",
+      "caseIds": [
+        "s7_ep09",
+        "s7_ep10",
+        "s7_ep11"
+      ],
+      "description": "Rex's train came in at 1:30 PM on Sunday, long before the 5 PM sale.",
+      "prompt": "A passenger train standing at a platform of a grand old station in bright early-afternoon sunlight, a big round station clock above with only plain tick marks and no numerals, its hands at half past one. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/objects/arrival_1_30.webp",
+      "references": [
+        "s7_cairo.asset.ramses_hall"
+      ],
+      "status": "generated",
+      "notes": [
+        "The clock has no numerals; the times are the game's words."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.ev_rex_script",
+      "type": "document",
+      "use": "puzzle",
+      "subject": "s7_ep10_e2",
+      "caseIds": [
+        "s7_ep10",
+        "s7_ep11"
+      ],
+      "description": "Rex's script for Friday's live show (Scene 5: Rex finds the scarab).",
+      "prompt": "A thick stapled TV script lying open on a small van desk, its pages with empty ruled lines and no writing, one line marked with a yellow highlighter, a small gold scarab doodled in the page corner. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/objects/rex_script.webp",
+      "references": [
+        "s7_cairo.asset.tv_van"
+      ],
+      "status": "generated",
+      "notes": [
+        "Pages stay blank: the game writes Scene 5."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.ev_night_film",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s7_ep10_e3",
+      "caseIds": [
+        "s7_ep10",
+        "s7_ep11"
+      ],
+      "description": "Dina's night-mode film at 4:41 PM: an empty tray and a hand with a wristband with one dot.",
+      "prompt": "An open laptop on a hotel table, its screen showing a green-and-grey night-mode camera picture: an empty dark velvet tray in an open glass case and a man's hand reaching in from the side, a black wristband with one small red dot on the wrist, the red dot the only colour on the screen. No time stamps. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/objects/night_film.webp",
+      "references": [
+        "s7_cairo.asset.c10_footage_441"
+      ],
+      "status": "generated",
+      "notes": [
+        "The screen shows c10_footage_441 (referenced). The 4:41 PM is the game's words."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.ev_fake_find_plan",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s7_ep10_e4",
+      "caseIds": [
+        "s7_ep10",
+        "s7_ep11"
+      ],
+      "description": "Rex's plan: hide the scarab in a secret chamber, then pretend to find it live by the Sphinx.",
+      "prompt": "A fake stone box painted like old sand-coloured stone, its lid with a carved sun with long rays lifted a little, a small gold scarab with a deep blue back glinting on soft cloth inside, a bright TV spotlight on it and the dark shape of the Sphinx behind at night. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/objects/fake_find_plan.webp",
+      "references": [
+        "s7_cairo.asset.c11_box_sun",
+        "s7_cairo.asset.sun_queen_scarab"
+      ],
+      "status": "generated",
+      "notes": [
+        "Drawn as its meaning (the staged find). The box is c11_box_sun; the scarab is the real one (both referenced)."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.ev_backstage_trail",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s7_ep11_e2",
+      "caseIds": [
+        "s7_ep11",
+        "s7_ep12"
+      ],
+      "description": "The way backstage: crate marks, boot prints and a cable in the sand, going behind the black curtain.",
+      "prompt": "Seen from a little above, a patch of smooth golden desert sand at night in soft lamp light: three clear square marks pressed in the sand where wooden crates stood, a line of big boot prints walking away from them to the right, and a black cable lying on the sand the same way, all leading to the edge of a heavy black stage curtain at the right side of the picture. No people, no lamp stands. Plain light border. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/objects/backstage_trail.webp",
+      "references": [],
+      "status": "generated",
+      "notes": [
+        "The same marks as c11_sand_traces (referenced). The sixteen crates are the game's words."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.ev_second_stone_box",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s7_ep11_e3",
+      "caseIds": [
+        "s7_ep11",
+        "s7_ep12"
+      ],
+      "description": "What Rex carried at 6 PM, alone: a second stone box.",
+      "prompt": "A second fake stone box exactly like the reference, sand-coloured, a sun with long rays carved on its lid, standing on the sand beside a plain wooden prop crate at night in work light. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/objects/second_stone_box.webp",
+      "references": [
+        "s7_cairo.asset.c11_box_sun",
+        "s7_cairo.asset.c12_find_crate"
+      ],
+      "status": "generated",
+      "notes": [
+        "The same box as c11_box_sun; the crate as c12_find_crate (both referenced)."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.ev_rex_confession",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s7_ep11_e4",
+      "caseIds": [
+        "s7_ep11",
+        "s7_ep12"
+      ],
+      "description": "Rex's confession: the copy, the dark, the curse notes, Friday.",
+      "prompt": "A still-life on the edge of a wooden TV stage at night: a wide khaki safari hat, a pair of big dark sunglasses, a gold paint marker pen and a black woven wristband with one small round red dot, laid side by side. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/objects/rex_confession.webp",
+      "references": [
+        "s7_cairo.asset.c10_find_hat",
+        "s7_cairo.asset.c10_find_sunglasses",
+        "s7_cairo.asset.c10_find_gold_pen",
+        "s7_cairo.asset.c06_band_one_dot"
+      ],
+      "status": "generated",
+      "notes": [
+        "Drawn as his proof laid down, not his face; every thing is from its own picture (referenced)."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.ev_prop_list",
+      "type": "document",
+      "use": "puzzle",
+      "subject": "s7_ep12_e1",
+      "caseIds": [
+        "s7_ep12"
+      ],
+      "description": "Dina's prop list: where each of the sixteen crates stands (crate 14: top row, third from the left).",
+      "prompt": "A clipboard with a sheet of paper on a folding table at night, on it a simple hand-drawn plan of small empty squares in two rows with one more square apart, one square in the top row third from the left circled in red, empty lines below, a pen beside it. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/objects/prop_list.webp",
+      "references": [],
+      "status": "generated",
+      "notes": [
+        "The squares carry no numbers; the game writes crate 14. Check the circled square is top row, third from the left."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.ev_scarab_on_scale",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s7_ep12_e2",
+      "caseIds": [
+        "s7_ep12"
+      ],
+      "description": "The Sun Queen's Scarab, home: old gold, deep blue back, chip on the front left leg, 52 g.",
+      "prompt": "A small brass and white weighing scale with a blank round display, on its little dish a scarab beetle carving in warm old gold with a deep blue stone back and one small chip missing from its front left leg, the chip clearly seen. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/objects/scarab_on_scale.webp",
+      "references": [
+        "s7_cairo.asset.sun_queen_scarab",
+        "s7_cairo.asset.c03_find_scale"
+      ],
+      "status": "generated",
+      "notes": [
+        "The scarab is sun_queen_scarab, the scale as c03_find_scale (both referenced). The display stays blank: 52 g is the game's words."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.ev_moving_treasure_card",
+      "type": "document",
+      "use": "puzzle",
+      "subject": "s7_ep12_e3",
+      "caseIds": [
+        "s7_ep12"
+      ],
+      "description": "Dr. Layla's card for moving a treasure: gloves, weigh, stand, lock, spotlight.",
+      "prompt": "A small cream card on a dark blue table with five small simple drawings in a column (a pair of white gloves, a small scale, a blue stand, a padlock, a little spotlight), an empty line beside each, a pair of white cotton gloves lying next to the card. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/objects/moving_treasure_card.webp",
+      "references": [],
+      "status": "generated",
+      "notes": [
+        "Pictograms only; the steps are the game's words."
+      ]
+    },
+    {
+      "assetId": "s7_cairo.asset.ev_truth_three_pieces",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s7_ep12_e4",
+      "caseIds": [
+        "s7_ep12"
+      ],
+      "description": "Salma's last word for the detective: TRUTH.",
+      "prompt": "Three torn pieces of cream sketchbook paper fitted back together on a dark blue table, together showing a row of five small ancient Egyptian picture signs in orange crayon (a twisted rope, a rope loop, a round bread loaf, a mouth, a round bread loaf) and a small smiling cat drawn at the end. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_07_cairo/objects/truth_three_pieces.webp",
+      "references": [
+        "s7_cairo.asset.cat_note_hat"
+      ],
+      "status": "generated",
+      "notes": [
+        "A card about signs, so Salma's signs are drawn; the game writes TRUTH."
+      ]
+    }
+  ],
+  "notes": [
+    "Season 7 Cairo, planned: no picture made. Case writers add puzzle pictures in planning/assets_part_<caseId>.json, merged here afterwards.",
+    "Evidence pictures beyond the five base objects are optional and planned per case."
+  ]
+}

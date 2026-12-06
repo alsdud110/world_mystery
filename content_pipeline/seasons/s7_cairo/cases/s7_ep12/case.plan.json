@@ -1,0 +1,936 @@
+{
+  "schemaVersion": 1,
+  "caseId": "s7_ep12",
+  "seasonId": "s7_cairo",
+  "number": 12,
+  "actId": "act3",
+  "title": "The Queen's Gallery",
+  "synopsis": [
+    "Sixteen crates stand backstage at Giza.",
+    "One crate holds a scarab. Is it the real one?",
+    "The new gallery opens soon."
+  ],
+  "goal": "Find the real scarab. Then bring it home to its gallery.",
+  "characters": [
+    "nour_hassan",
+    "dina_fouad",
+    "salma_mahmoud",
+    "layla_mansour",
+    "farid_aziz",
+    "karim_saleh",
+    "mahmoud_ali",
+    "rex_halden"
+  ],
+  "locations": [
+    "giza_pyramids",
+    "egyptian_museum"
+  ],
+  "missions": [
+    {
+      "missionId": "s7_ep12_m1",
+      "slot": "m1",
+      "placeId": "s7_cairo.giza_backstage",
+      "puzzle": {
+        "paletteId": "dark_room_search",
+        "surface": "mission",
+        "engineTable": "investigations",
+        "missionType": "multipleChoice",
+        "answerSpec": {
+          "answer": "crate14",
+          "options": [
+            {
+              "id": "crate1",
+              "label": "Crate 1, next to the table",
+              "feedback": "Crate 1 is open and empty. Its box is on the stage."
+            },
+            {
+              "id": "crate7",
+              "label": "Crate 7, at the right end",
+              "feedback": "Crate 7 holds the spare lights. Read the list again."
+            },
+            {
+              "id": "crate14",
+              "label": "Crate 14, top row"
+            }
+          ]
+        },
+        "assetNeeds": [
+          "s7_cairo.asset.c12_backstage_search",
+          "s7_cairo.asset.c12_find_crate_open",
+          "s7_cairo.asset.c12_find_crate"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "Played as a search (InvestigationScene) backstage at Giza by Dina's prop list (lines with next to, at the right end, top row, third from the left). Sixteen identical crates: six on the top row, nine on the bottom row, crate 1 by the table; the crates carry no numbers (no text in pictures), so only the list's place words find them. The three finds are cut-outs laid by the app: crate 1, open and empty, on the sand next to the folding table; crate 7 at the right end of the bottom row; crate 14 on the top row, third from the left. Crates 7 and 14 share one cut-out (the same plain closed crate as the scene's) laid exactly over the scene's own crate.",
+          "Empty spots teach the words: the first crate on the top row, the third crate on the bottom row, the folding table.",
+          "Inside crate 14: the second chamber box with the sun lid, the scarab wrapped in cloth inside it. Salma gives the first piece of her last cat note (H and U).",
+          "Measured 2026-12-06 on the grid sheet of the made c12/backstage_search.webp (picture.measuredOn): the picture has 6 crates on the top row (x 302-942) and 9 on the bottom row (x 138-1060), not two rows of ten; crate 14 = top row third from the left (523-625), crate 7 = bottom row right end (945-1060), cut-outs laid at those crates' centres and widths; crate 1 on the sand left-front of the folding table."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s7_ep11_c2",
+          "use": "answerDerivation",
+          "note": "The chamber is in one of the prop crates backstage."
+        },
+        {
+          "ref": "s7_ep10_c2",
+          "use": "textMention",
+          "note": "The script: Rex opens the secret chamber and finds the scarab."
+        },
+        {
+          "ref": "s7_ep11_c3",
+          "use": "answerDerivation",
+          "note": "Rex carried a second stone box to the crates himself: the crate he packed."
+        },
+        {
+          "ref": "s7_ep11_e3",
+          "use": "textMention",
+          "note": "What Rex carried: a second stone box, alone."
+        },
+        {
+          "ref": "s7_ep11_e1",
+          "use": "textMention",
+          "note": "The empty stage box came from crate 1."
+        },
+        {
+          "ref": "s7_ep11_e2",
+          "use": "textMention",
+          "note": "The way backstage: sixteen prop crates."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s7_ep12_c1",
+        "evidence": "s7_ep12_e1"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "application",
+        "objective": "디나의 소품 목록에서 next to, at the right end, top row, third from the left를 읽고 상자 스무 개 중 세 상자를 찾은 뒤, 렉스가 넣은 석실 상자가 든 상자(14번)를 고른다.",
+        "skill": "grammarInContext",
+        "expressions": [
+          "top row, third from the left",
+          "at the right end",
+          "next to the folding table"
+        ]
+      },
+      "play": {
+        "title": "Crate 14",
+        "location": "BACKSTAGE, GIZA",
+        "story": [
+          "Backstage, sixteen crates stand behind the curtain.",
+          "They all look the same. Not one has a number on it.",
+          "Dina unfolds her prop list."
+        ],
+        "letterIntro": "Dina's prop list says:",
+        "letter": "Sixteen crates in all.\nCrate 1: open and empty, next to the folding table.\nThe other crates are in two rows.\nCrate 7: spare lights, bottom row, right end.\nCrate 14: chamber box, top row, third from the left.",
+        "question": "Which crate holds the box Rex packed?",
+        "hints": [
+          "Each line says where a crate is. Find all three.",
+          "Count from the left on the top row. Rex packed one crate himself."
+        ],
+        "successMessage": "Crate 14 holds the chamber box!",
+        "transition": [
+          "Inside crate 14 is a stone box. A sun is on its lid.",
+          "Inside, in soft cloth, lies a small gold scarab.",
+          "Salma whispers, \"Is it the real scarab?\""
+        ],
+        "mapX": 0.14,
+        "mapY": 0.78,
+        "clue": {
+          "title": "Crate 14",
+          "value": "CRATE 14 · TOP ROW · THIRD FROM THE LEFT",
+          "note": "Rex packed crate 14 himself. Inside was the second chamber box, with a scarab.",
+          "symbol": "key"
+        },
+        "evidence": {
+          "name": "Dina's Prop List",
+          "icon": "letter",
+          "description": "Dina's list of the sixteen prop crates. It says where each one stands.",
+          "inscription": "Crate 14: chamber box, top row, third from the left."
+        },
+        "search": {
+          "picture": {
+            "file": "assets/seasons/season_07_cairo/cases/case_12/backstage_search.webp",
+            "pixels": {
+              "width": 1536,
+              "height": 1024
+            },
+            "measuredOn": "sha256:552ba2dc8b1b90c06ff877c4e335fbcb6cd72e04a12274eeb04ac750b9ff25c2"
+          },
+          "task": "Find the three crates on Dina's list.",
+          "documentTitle": "DINA'S PROP LIST",
+          "missLine": "Not this one. Where does the list put each crate?",
+          "doneLine": "All three crates are found!",
+          "arrival": [
+            "Work lights hum. The night is cool.",
+            "Dina holds up her list."
+          ],
+          "guideAt": [
+            700,
+            960
+          ],
+          "finds": [
+            {
+              "id": "crate1",
+              "name": "Crate 1",
+              "title": "CRATE 1",
+              "reportLine": "Crate 1: open and empty, next to the folding table.",
+              "spot": "Next to the folding table",
+              "areas": [
+                [
+                  1070,
+                  755,
+                  1230,
+                  905
+                ]
+              ],
+              "foundLine": "Crate 1 is empty. Its box is the one on the stage.",
+              "picture": {
+                "file": "assets/seasons/season_07_cairo/cases/case_12/find_crate_open.webp",
+                "pixels": {
+                  "width": 794,
+                  "height": 737
+                }
+              },
+              "at": [
+                1150,
+                830
+              ],
+              "width": 150
+            },
+            {
+              "id": "crate7",
+              "name": "Crate 7",
+              "title": "CRATE 7",
+              "reportLine": "Crate 7: spare lights, bottom row, right end.",
+              "spot": "At the right end of the bottom row",
+              "areas": [
+                [
+                  945,
+                  572,
+                  1060,
+                  728
+                ]
+              ],
+              "foundLine": "Crate 7. Spare lights, wrapped in straw.",
+              "picture": {
+                "file": "assets/seasons/season_07_cairo/cases/case_12/find_crate.webp",
+                "pixels": {
+                  "width": 664,
+                  "height": 708
+                }
+              },
+              "at": [
+                1002,
+                650
+              ],
+              "width": 129
+            },
+            {
+              "id": "crate14",
+              "name": "Crate 14",
+              "title": "CRATE 14",
+              "reportLine": "Crate 14: chamber box, top row, third from the left.",
+              "spot": "Top row, third from the left",
+              "areas": [
+                [
+                  523,
+                  450,
+                  625,
+                  585
+                ]
+              ],
+              "foundLine": "Crate 14! It is heavy. Something is inside.",
+              "picture": {
+                "file": "assets/seasons/season_07_cairo/cases/case_12/find_crate.webp",
+                "pixels": {
+                  "width": 664,
+                  "height": 708
+                }
+              },
+              "at": [
+                574,
+                518
+              ],
+              "width": 114
+            }
+          ],
+          "spots": [
+            {
+              "label": "The first crate on the top row",
+              "areas": [
+                [
+                  302,
+                  450,
+                  408,
+                  585
+                ]
+              ],
+              "line": "This is the first from the left. Count on to the third."
+            },
+            {
+              "label": "The third crate on the bottom row",
+              "areas": [
+                [
+                  302,
+                  588,
+                  408,
+                  728
+                ]
+              ],
+              "line": "This is the BOTTOM row. Crate 14 is on the TOP row."
+            },
+            {
+              "label": "The folding table",
+              "areas": [
+                [
+                  1235,
+                  585,
+                  1520,
+                  810
+                ]
+              ],
+              "line": "Only cables and tape. Crate 1 is NEXT TO the table."
+            }
+          ],
+          "opening": [
+            0,
+            250,
+            1536,
+            1024
+          ],
+          "inside": [
+            10,
+            10,
+            1526,
+            1014
+          ],
+          "startLabel": "FIND THE CRATES"
+        },
+        "talk": {
+          "speaker": "salma_mahmoud",
+          "portrait": "assets/seasons/season_07_cairo/characters/salma_base.webp",
+          "goal": "Get Salma's last note.",
+          "after": {
+            "lines": [
+              {
+                "by": "speaker",
+                "text": "I made one last cat note for you."
+              },
+              {
+                "by": "speaker",
+                "text": "It comes in three pieces. Here is the first."
+              },
+              {
+                "by": "speaker",
+                "text": "Two signs: a twisted rope and a rope loop."
+              },
+              {
+                "by": "detective",
+                "text": "Twisted rope is H. Rope loop is U."
+              }
+            ]
+          }
+        },
+        "discovery": {
+          "type": "evidenceFound",
+          "title": "THE SECOND CHAMBER",
+          "detail": "Crate 14 held the sun box and a scarab. Is it the real one?",
+          "showEvidence": true
+        }
+      }
+    },
+    {
+      "missionId": "s7_ep12_m2",
+      "slot": "m2",
+      "placeId": "s7_cairo.restoration_room",
+      "puzzle": {
+        "paletteId": "picture_choice",
+        "surface": "mission",
+        "engineTable": null,
+        "missionType": "imageChoice",
+        "answerSpec": {
+          "answer": "real",
+          "options": [
+            {
+              "id": "tray_copy",
+              "label": "The scarab with a pale blue back",
+              "feedback": "This one is bright, with a pale blue back. Read the card: what colour is the back?",
+              "altText": "bright yellow scarab, pale blue back, legs whole",
+              "picture": "assets/seasons/season_07_cairo/objects/copy_scarab.webp"
+            },
+            {
+              "id": "farid_copy",
+              "label": "The scarab with all six legs whole",
+              "feedback": "Its back is deep blue. Read the card. What is on the front left leg?",
+              "altText": "old-gold scarab, deep blue back, all legs whole",
+              "picture": "assets/seasons/season_07_cairo/cases/case_12/farid_copy_scarab.webp"
+            },
+            {
+              "id": "real",
+              "label": "The scarab with a chip on one leg",
+              "altText": "old-gold scarab, deep blue back, chip on front left leg",
+              "picture": "assets/seasons/season_07_cairo/objects/sun_queen_scarab.webp"
+            }
+          ]
+        },
+        "assetNeeds": [
+          "s7_cairo.asset.copy_scarab",
+          "s7_cairo.asset.c12_farid_copy_scarab",
+          "s7_cairo.asset.sun_queen_scarab"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "A picture choice with the names hidden: Dr. Layla's card (Case 01 e2, recalled) names old gold, a deep blue stone back and a small chip on the front left leg. Three scarabs lie on her tray: the copy found on Monday's tray (objects/copy_scarab.webp, reused: bright, pale blue back, legs whole, lotus underneath), Farid's best new gift-shop copy (a new picture drawn from sun_queen_scarab.webp: old gold, deep blue back, but all six legs whole), and the one from crate 14 (objects/sun_queen_scarab.webp, reused). Farid mixed them up as a test, proud of his copies.",
+          "The right one is told by the chip, never by colour alone: Farid's copy has the same deep blue back. The tray copy differs by its paler back and its whole legs.",
+          "After the choice, Dr. Layla weighs it: 52 g (c2). Salma gives the second piece of her note (T)."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s7_ep12_c1",
+          "use": "textMention",
+          "note": "The scarab from crate 14."
+        },
+        {
+          "ref": "s7_ep12_e1",
+          "use": "textMention",
+          "note": "Dina's prop list led to crate 14, where this scarab was."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s7_ep12_c2",
+        "evidence": "s7_ep12_e2"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "application",
+        "objective": "레일라 박사의 카드(Old gold, with a deep blue stone back. A small chip on its front left leg.)를 읽고, 세 스카라베 그림 중 진짜를 고른다.",
+        "skill": "sentenceMeaning",
+        "expressions": [
+          "front left leg",
+          "a deep blue stone back"
+        ]
+      },
+      "play": {
+        "title": "Which One Is Real?",
+        "location": "THE RESTORATION ROOM",
+        "story": [
+          "Friday, 10 AM. Everyone meets in the restoration room.",
+          "Dr. Layla lays three scarabs on her tray.",
+          "Two are copies, both made by Farid."
+        ],
+        "letterIntro": "Dr. Layla's scarab card says:",
+        "letter": "THE SUN QUEEN'S SCARAB\n3,000 years old. About 6 cm long.\nOld gold, with a deep blue stone back.\nIts front left leg has a small chip.\nIt weighs 52 grams.",
+        "question": "Which scarab is the Sun Queen's?",
+        "hints": [
+          "Read the card. Then look at the back and the legs.",
+          "Two backs are deep blue. Which one has a chip on a leg?"
+        ],
+        "successMessage": "That is the Sun Queen's Scarab!",
+        "transition": [
+          "Dr. Layla puts it on her scale. It weighs 52 grams.",
+          "\"The real one,\" she says softly. \"Welcome home.\"",
+          "Karim takes off his cap and smiles."
+        ],
+        "mapX": 0.46,
+        "mapY": 0.44,
+        "clue": {
+          "title": "The Real Scarab",
+          "value": "CHIP ON THE LEFT LEG · DEEP BLUE · 52 G",
+          "note": "This scarab has the chip on its front left leg. It weighs 52 grams. It is real.",
+          "symbol": "gem"
+        },
+        "evidence": {
+          "name": "The Sun Queen's Scarab, Home",
+          "icon": "gem",
+          "description": "The real scarab, back at the museum. Old gold and a deep blue back. A chip on the front left leg.",
+          "inscription": "52 grams on Dr. Layla's scale."
+        },
+        "hideOptionNames": true,
+        "talk": {
+          "speaker": "farid_aziz",
+          "portrait": "assets/seasons/season_07_cairo/characters/farid_base.webp",
+          "goal": "Find the real scarab.",
+          "before": {
+            "lines": [
+              {
+                "by": "speaker",
+                "text": "I made two new copies, my very best!"
+              },
+              {
+                "by": "speaker",
+                "text": "I always mend the little leg on my copies."
+              },
+              {
+                "by": "speaker",
+                "text": "Now, detective. Which one is real?"
+              }
+            ]
+          },
+          "after": {
+            "lines": [
+              {
+                "by": "speaker",
+                "text": "The chip! You have sharp eyes."
+              },
+              {
+                "by": "detective",
+                "text": "Your copies are very good. But they are not the real one."
+              },
+              {
+                "by": "narrator",
+                "text": "Salma gives you the second piece of her note."
+              },
+              {
+                "by": "detective",
+                "text": "One sign: a bread loaf. That is T."
+              }
+            ]
+          }
+        },
+        "discovery": {
+          "type": "clueConfirmed",
+          "title": "THE REAL SCARAB",
+          "detail": "The chip on the front left leg, and 52 grams. The Sun Queen's Scarab is back."
+        }
+      }
+    },
+    {
+      "missionId": "s7_ep12_m3",
+      "slot": "m3",
+      "placeId": "s7_cairo.sun_queen_gallery",
+      "puzzle": {
+        "paletteId": "order_sequence",
+        "surface": "mission",
+        "engineTable": null,
+        "missionType": "sequence",
+        "answerSpec": {
+          "answer": "gloves,weigh,stand,lock,light",
+          "options": [
+            {
+              "id": "stand",
+              "label": "Set it on the blue stand"
+            },
+            {
+              "id": "light",
+              "label": "Turn on the spotlight"
+            },
+            {
+              "id": "dark",
+              "label": "Turn off all the lights"
+            },
+            {
+              "id": "gloves",
+              "label": "Put on white gloves"
+            },
+            {
+              "id": "lock",
+              "label": "Close the glass and lock it"
+            },
+            {
+              "id": "weigh",
+              "label": "Weigh it: 52 grams"
+            }
+          ],
+          "codeLength": 5
+        },
+        "assetNeeds": [],
+        "status": "ready",
+        "notes": [
+          "Dr. Layla's card for moving a treasure, written with before, after and last of all, and not in order: gloves before touching it, weigh it before it goes on the stand, close and lock the glass after it is on the stand, the spotlight last of all. The decoy 'Turn off all the lights' is Rex's trick: the card says never to do it near an open case.",
+          "The options are listed stand, light, dark, gloves, lock, weigh: never in the answer's order. Salma gives the third piece of her note (R and T)."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s7_ep12_c2",
+          "use": "answerDerivation",
+          "note": "It must weigh 52 grams."
+        },
+        {
+          "ref": "s7_ep12_e2",
+          "use": "textMention",
+          "note": "The real scarab, 52 grams, goes into its case."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s7_ep12_c3",
+        "evidence": "s7_ep12_e3"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "application",
+        "objective": "레일라 박사의 카드(before you touch it, before it goes on the stand, after it is on the stand, last of all)를 읽고 스카라베를 전시관 유리장에 넣는 다섯 단계를 순서대로 놓으며, 불을 끄는 카드는 뺀다.",
+        "skill": "grammarInContext",
+        "expressions": [
+          "Weigh it before it goes on the stand.",
+          "Last of all, turn on the spotlight."
+        ]
+      },
+      "play": {
+        "title": "Home in the Gallery",
+        "location": "THE SUN QUEEN GALLERY",
+        "story": [
+          "Opening day, 9 AM. The new gallery is blue and quiet.",
+          "The glass case in the middle is empty and waiting.",
+          "Dr. Layla hands you her card. \"Do it the right way.\""
+        ],
+        "letterIntro": "Dr. Layla's card says:",
+        "letter": "MOVING A TREASURE\nPut on white gloves before you touch it.\nSet it on the blue stand inside the glass case.\nWeigh it before it goes on the stand. It must be 52 grams.\nLock the glass after it is on the stand.\nLast of all, turn on the spotlight.\nNever turn off the lights near an open case!",
+        "question": "Put the scarab in its case, step by step.",
+        "hints": [
+          "Find the words before, after and last of all.",
+          "Gloves come before you touch it. Weighing comes before the stand. Leave one card out."
+        ],
+        "successMessage": "The Sun Queen's Scarab is home!",
+        "transition": [
+          "The little spotlight comes on.",
+          "The old gold glows. The deep blue back shines.",
+          "Karim turns the key. Click. \"Safe,\" he says, and smiles."
+        ],
+        "orderFeedback": "Not yet. Read the card again: before, after, last of all.",
+        "mapX": 0.46,
+        "mapY": 0.44,
+        "clue": {
+          "title": "Home, Safe and Locked",
+          "value": "GLOVES · 52 G · BLUE STAND · LOCKED · SPOTLIGHT",
+          "note": "The scarab is on its blue stand in the gallery. Karim locked the case.",
+          "symbol": "key"
+        },
+        "evidence": {
+          "name": "The Moving-a-Treasure Card",
+          "icon": "letter",
+          "description": "Dr. Layla's card for moving a treasure. Gloves, weigh, stand, lock, spotlight.",
+          "inscription": "Never turn off the lights near an open case!"
+        },
+        "talk": {
+          "speaker": "karim_saleh",
+          "portrait": "assets/seasons/season_07_cairo/characters/karim_base.webp",
+          "goal": "Put the scarab in its case.",
+          "before": {
+            "lines": [
+              {
+                "by": "speaker",
+                "text": "Last week I wanted to stop working here."
+              },
+              {
+                "by": "speaker",
+                "text": "I was afraid of the curse."
+              },
+              {
+                "by": "speaker",
+                "text": "Now I know. There was no curse. Only a man."
+              },
+              {
+                "by": "detective",
+                "text": "Then let's do this together, Karim."
+              }
+            ]
+          },
+          "after": {
+            "lines": [
+              {
+                "by": "speaker",
+                "text": "Click. Safe and locked, my Queen."
+              },
+              {
+                "by": "narrator",
+                "text": "Salma gives you the last piece of her note."
+              },
+              {
+                "by": "detective",
+                "text": "Two signs: a mouth and a bread loaf."
+              },
+              {
+                "by": "detective",
+                "text": "Mouth is R. Bread loaf is T."
+              }
+            ]
+          }
+        },
+        "discovery": {
+          "type": "storyDiscovery",
+          "title": "HOME, SAFE AND LOCKED",
+          "detail": "The scarab is back in the Sun Queen's gallery. Now, Salma's three pieces."
+        }
+      }
+    }
+  ],
+  "final": {
+    "missionId": "s7_ep12_final",
+    "slot": "final",
+    "placeId": "s7_cairo.sun_queen_gallery",
+    "puzzle": {
+      "paletteId": "letter_tile_lock",
+      "surface": "finalMission",
+      "engineTable": null,
+      "missionType": "letterLock",
+      "answerSpec": {
+        "answer": "TRUTH",
+        "options": [
+          {
+            "id": "h",
+            "label": "H"
+          },
+          {
+            "id": "u",
+            "label": "U"
+          },
+          {
+            "id": "t1",
+            "label": "T"
+          },
+          {
+            "id": "r",
+            "label": "R"
+          },
+          {
+            "id": "t2",
+            "label": "T"
+          }
+        ]
+      },
+      "assetNeeds": [],
+      "status": "ready",
+      "notes": [
+        "The season's last letter-collecting final (CLAUDE.md §20, the contract's Case 12 word): the five letters of Salma's last cat note, given in three pieces in this case's missions (M1: twisted rope, rope loop = H, U; M2: bread loaf = T; M3: mouth, bread loaf = R, T), read with the picture-writing card (Case 02 c1), spell TRUTH. Every sign's letter is written in the game's words.",
+        "The tiles are listed H, U, T, R, T (the order found), so the letter never spells the answer. No other English word can be made from them.",
+        "The ending closes the whole season (story bible ending): Rex said sorry on his own live show on Friday and gave the scarab back; on opening day Karim guards the scarab with a smile; Salma and her father are guests of honour; Farid is cleared and proud; Dina films the truth."
+      ]
+    },
+    "clueInputs": [
+      {
+        "ref": "s7_ep12_c1",
+        "use": "answerDerivation",
+        "note": "Piece 1: H and U."
+      },
+      {
+        "ref": "s7_ep12_c2",
+        "use": "answerDerivation",
+        "note": "Piece 2: T."
+      },
+      {
+        "ref": "s7_ep12_c3",
+        "use": "answerDerivation",
+        "note": "Piece 3: R and T."
+      },
+      {
+        "ref": "s7_ep12_e3",
+        "use": "textMention",
+        "note": "Dr. Layla's card: the scarab is home and locked before the doors open."
+      },
+      {
+        "ref": "s7_ep11_e4",
+        "use": "evidenceLink",
+        "note": "Rex's confession: his curse was a lie; Salma's word is the opposite."
+      }
+    ],
+    "clueOutputs": {
+      "evidence": "s7_ep12_e4"
+    },
+    "learning": {
+      "dependency": "essential",
+      "level": "application",
+      "objective": "살마의 마지막 고양이 쪽지 세 조각(H, U / T / R, T)과 'the opposite of a lie'를 읽고 다섯 타일로 TRUTH를 만든다.",
+      "skill": "vocabulary",
+      "expressions": [
+        "It is the opposite of a lie.",
+        "what really happened"
+      ]
+    },
+    "play": {
+      "title": "Salma's Last Note",
+      "location": "THE SUN QUEEN GALLERY",
+      "story": [
+        "10 AM. The doors of the new gallery open.",
+        "Salma and her father stand by the glass case. They are special guests.",
+        "Salma smiles. \"Put my three pieces together.\""
+      ],
+      "letterIntro": "Salma's last cat note, read with the picture-writing card:",
+      "letter": "Piece 1: twisted rope, rope loop. H, U.\nPiece 2: bread loaf. T.\nPiece 3: mouth, bread loaf. R, T.\nThe curse was a lie.\nA lie hides what really happened.\nMy word tells what really happened.\nIt is the opposite of a lie.",
+      "question": "What is Salma's word? Use the five tiles.",
+      "hints": [
+        "Use every tile once: H, U, T, R, T.",
+        "Read the last three lines again. Which word is the opposite of a lie?"
+      ],
+      "successMessage": "TRUTH! Salma's word for the detective.",
+      "transition": [
+        "The Sun Queen's Scarab shines in its new gallery.",
+        "Visitors line up to see the Sun Queen's Scarab.",
+        "Salma draws a small cat in the guest book.",
+        "Nour smiles and closes her notebook."
+      ],
+      "orderFeedback": "All five letters are right. Now put them in order.",
+      "mapX": 0.46,
+      "mapY": 0.44,
+      "evidence": {
+        "name": "TRUTH",
+        "icon": "seal",
+        "description": "Salma's last cat note, in five signs. Her word for the detective.",
+        "inscription": "TRUTH"
+      },
+      "evidenceLinkLine": "Rex's curse was a lie. Salma's notes told the truth.",
+      "lockTitle": "SALMA'S LAST NOTE",
+      "ending": [
+        {
+          "by": "narrator",
+          "text": "On Friday night, by the Sphinx, Rex spoke on TV."
+        },
+        {
+          "by": "speaker",
+          "text": "There was no curse. There was only me. I am sorry.",
+          "speaker": "rex_halden",
+          "portrait": "assets/seasons/season_07_cairo/characters/rex_base.webp",
+          "evidence": "s7_ep11_e4"
+        },
+        {
+          "by": "speaker",
+          "text": "And I filmed every word. The true story.",
+          "speaker": "dina_fouad",
+          "portrait": "assets/seasons/season_07_cairo/characters/dina_base.webp"
+        },
+        {
+          "by": "speaker",
+          "text": "Welcome to the Sun Queen's gallery, everyone.",
+          "speaker": "layla_mansour",
+          "portrait": "assets/seasons/season_07_cairo/characters/layla_base.webp"
+        },
+        {
+          "by": "speaker",
+          "text": "Lost Treasures is over.",
+          "speaker": "layla_mansour",
+          "portrait": "assets/seasons/season_07_cairo/characters/layla_base.webp"
+        },
+        {
+          "by": "speaker",
+          "text": "The museum will decide about Rex.",
+          "speaker": "layla_mansour",
+          "portrait": "assets/seasons/season_07_cairo/characters/layla_base.webp"
+        },
+        {
+          "by": "speaker",
+          "text": "I guard her now with a smile. No more fear!",
+          "speaker": "karim_saleh",
+          "portrait": "assets/seasons/season_07_cairo/characters/karim_base.webp"
+        },
+        {
+          "by": "speaker",
+          "text": "My copies are in the gift shop. Honest copies!",
+          "speaker": "farid_aziz",
+          "portrait": "assets/seasons/season_07_cairo/characters/farid_base.webp"
+        },
+        {
+          "by": "speaker",
+          "text": "My daughter was brave. I am so proud of her.",
+          "speaker": "mahmoud_ali",
+          "portrait": "assets/seasons/season_07_cairo/characters/mahmoud_base.webp"
+        },
+        {
+          "by": "speaker",
+          "text": "Next time, I will just say it. No secret notes!",
+          "speaker": "salma_mahmoud",
+          "portrait": "assets/seasons/season_07_cairo/characters/salma_base.webp"
+        },
+        {
+          "by": "detective",
+          "text": "Every note was a clue. Not one was a curse.",
+          "evidence": "s7_ep12_e4"
+        },
+        {
+          "by": "speaker",
+          "text": "No curse, only clues. Now, who wants tea? Yalla!",
+          "speaker": "nour_hassan",
+          "portrait": "assets/seasons/season_07_cairo/characters/nour_base.webp"
+        }
+      ]
+    }
+  },
+  "hook": "Sixteen crates, three scarabs, one truth.",
+  "learningGoal": {
+    "title": "Reading a list, a card and a plan: where, which one, in what order",
+    "titleKo": "목록·카드·순서 읽기: 어디, 어느 것, 어떤 순서"
+  },
+  "play": {
+    "objectives": [
+      "Find crate 14 with Dina's prop list.",
+      "Choose the real scarab.",
+      "Put the scarab in its case, in order.",
+      "Read Salma's last note."
+    ],
+    "intro": [
+      "Thursday, late at night. Backstage at Giza.",
+      "Rex sits quietly on the edge of the stage.",
+      "Sixteen crates stand behind the black curtain.",
+      "In one crate is a scarab, wrapped and safe.",
+      "The new gallery opens in three days."
+    ],
+    "caseSummary": "Dina's prop list led to crate 14. Rex had packed it himself. Inside was the second chamber box, with a scarab. At the museum, Dr. Layla tested you with three scarabs. Farid made the two copies. Only one had a chip on its front left leg. It weighed 52 grams: the real Sun Queen's Scarab. On Friday night, live on TV, Rex said sorry. He told the truth. On opening day, the scarab went home to its gallery. Karim locked the case with a smile. Salma's last cat note had five signs. They spelled TRUTH. There was never a curse. Every note was a clue.",
+    "place": "THE EGYPTIAN MUSEUM, CAIRO",
+    "keyWords": [
+      "crate",
+      "real",
+      "chip",
+      "before",
+      "truth"
+    ],
+    "glossary": {
+      "crate": "나무 상자",
+      "prop": "소품",
+      "row": "줄",
+      "folding": "접는",
+      "spare": "여분의",
+      "chamber": "방, 석실",
+      "unfolds": "펼치다",
+      "wrapped": "싸인, 포장된",
+      "whispers": "속삭이다",
+      "scarab": "스카라베(풍뎅이 모양 장식)",
+      "chip": "떨어져 나간 작은 흠",
+      "grams": "그램",
+      "copy": "복제품",
+      "mend": "고치다",
+      "scale": "저울",
+      "restoration": "복원(옛 물건을 고치는 일)",
+      "gallery": "전시실",
+      "treasure": "보물",
+      "gloves": "장갑",
+      "stand": "받침대",
+      "spotlight": "작은 조명",
+      "glow": "빛나다",
+      "guests": "손님들",
+      "opposite": "반대",
+      "lie": "거짓말",
+      "truth": "진실",
+      "curse": "저주",
+      "honest": "정직한",
+      "proud": "자랑스러운",
+      "yalla": "가자!(아랍어)",
+      "detective": "탐정",
+      "pale": "옅은",
+      "tray": "쟁반",
+      "straw": "짚",
+      "hum": "웅웅거리다",
+      "cables": "전선",
+      "curtain": "커튼, 막",
+      "backstage": "무대 뒤",
+      "lid": "뚜껑",
+      "secret": "비밀의",
+      "brave": "용감한",
+      "sphinx": "스핑크스",
+      "loaf": "빵 한 덩이",
+      "twisted": "꼬인",
+      "live": "생방송의, 생방송으로",
+      "copies": "복제품"
+    }
+  },
+  "notes": [
+    "Season 7 Case 12, the season's last case (coreMystery.resolvedCase). Opens where Case 11 ends: Thursday late at night backstage at Giza, sixteen crates, Dina's prop list. M2 is Friday 10 AM at the museum; M3 and the final are on opening day.",
+    "Takes s7_ep11_c2, s7_ep10_c2 and s7_ep08_c2 (M1), s7_ep01_c1 and the recall s7_ep01_e2 (M2, a long-range recall of Case 01), s7_ep01_c3 (M3), s7_ep02_c1 and the evidence link s7_ep11_e4 (final). Gives c1 CRATE 14, c2 THE REAL SCARAB, c3 HOME, SAFE AND LOCKED; e1 Dina's prop list, e2 the Sun Queen's Scarab, home, e3 Dr. Layla's card, e4 TRUTH.",
+    "Every season question is closed (story bible mysteryQuestions): the real scarab is found in the fake chamber box in a prop crate (M1), proved real by its chip and 52 g (M2), and goes home (M3); the case summary and ending recall the rest (Rex bought the copy and wrote the curse notes; Farid was cleared; Salma wrote the cat notes and was brave).",
+    "Details this case adds (true to the bible): Salma's last cat note in three pieces; Farid's new gift-shop copy (he mends the chipped leg on every copy, which is why the copy's legs are whole); Dr. Layla's card for moving a treasure; Rex's sorry is said live on Friday night, told in the ending.",
+    "Opening day: the gallery opened 'in twelve days' from Tuesday, so it is the Sunday after the Friday show ('in three days' from Thursday); the case says only 'opening day'.",
+    "Rex is never punished on screen: he says sorry on his own show and gives the scarab back (kid-safe).",
+    "Reading count: M3 (order_sequence) and the final (letter_tile_lock), as the contract's grid."
+  ]
+}
