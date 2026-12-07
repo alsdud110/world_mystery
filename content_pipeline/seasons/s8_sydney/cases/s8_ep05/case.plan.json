@@ -1,0 +1,933 @@
+{
+  "schemaVersion": 1,
+  "caseId": "s8_ep05",
+  "seasonId": "s8_sydney",
+  "number": 5,
+  "actId": "act2",
+  "title": "Between the Flags",
+  "synopsis": [
+    "Nan saw the kangaroo pin on Brodie's surf school hats.",
+    "Is her own grandson the man in the green hat?"
+  ],
+  "goal": "Find out if Brodie is the man in the hat.",
+  "characters": [
+    "ruby_clarke",
+    "brodie_walker"
+  ],
+  "locations": [
+    "bondi_beach"
+  ],
+  "missions": [
+    {
+      "missionId": "s8_ep05_m1",
+      "slot": "m1",
+      "placeId": "s8_sydney.bondi_sand",
+      "puzzle": {
+        "paletteId": "scene_explore_choose",
+        "surface": "mission",
+        "engineTable": "explores",
+        "missionType": "multipleChoice",
+        "answerSpec": {
+          "answer": "kangaroo",
+          "options": [
+            {
+              "id": "dolphin",
+              "label": "The hut with a dolphin sign",
+              "feedback": "A dolphin jumps on that wave. Our pin is not a dolphin."
+            },
+            {
+              "id": "kangaroo",
+              "label": "The hut with a kangaroo sign"
+            },
+            {
+              "id": "turtle",
+              "label": "The hut with a turtle sign",
+              "feedback": "A turtle swims on that wave. Look at the pin card again."
+            }
+          ]
+        },
+        "assetNeeds": [
+          "s8_sydney.asset.c05_bondi_explore",
+          "s8_sydney.asset.c05_hut_dolphin",
+          "s8_sydney.asset.c05_hut_kangaroo",
+          "s8_sydney.asset.c05_hut_turtle"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "Played as a look round (ExploreScene) on Bondi Beach on Monday morning: the beach notice board (the document) says each surf school has its own animal on its sign and on its hats' pins. Once it is read, the row of three surf school huts opens the choice board.",
+          "The three hut pictures are the same hut front with the same hats on hooks; only the sign's animal differs, each standing on the same little wave: a dolphin, a kangaroo (Brodie's Board School), a turtle. Told apart by the animal, never by colour. The pin from Case 04 (s8_ep04_c3) is a kangaroo on a little wave. The wrong huts are drawn from the right one (references).",
+          "Note spots teach the beach: the red and yellow flags (swim between them), the lifesaver tower, the free sunscreen station (slip, slop, slap).",
+          "Areas, marks and guideAt read off the made bondi_explore.webp on its 50-pixel grid sheet (2026-12-07): the blank notice board left above the steps, the two red and yellow flags at the water, the lifesaver tower, the sunscreen pump on its post, the three surf school huts right; the open sand is the 'others' area and holds guideAt; no two areas overlap."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s8_ep04_c3",
+          "use": "answerDerivation",
+          "note": "The pin under the bench: a gold kangaroo on a little wave."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s8_ep05_c1",
+        "evidence": "s8_ep05_e1"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "application",
+        "objective": "해변 게시판(Each surf school has its own animal. Its animal is on its sign and its hat pins.)과 핀 카드(a kangaroo on a little wave)를 읽고, 같은 동물 간판을 단 서핑 학교 오두막을 고른다.",
+        "skill": "sentenceMeaning",
+        "expressions": [
+          "its own animal",
+          "between the red and yellow flags"
+        ]
+      },
+      "play": {
+        "title": "Which Hut Sells the Hats?",
+        "location": "BONDI BEACH",
+        "story": [
+          "Monday, 9 AM. Bondi Beach shines in the sun.",
+          "Nippers in red and yellow caps run on the sand.",
+          "Ruby holds up the kangaroo pin. \"Let us find its hut.\""
+        ],
+        "letterIntro": "The beach notice board says:",
+        "letter": "BONDI SURF SCHOOLS\nAlways swim between the red and yellow flags!\nEach surf school has its own animal.\nIts animal is on its sign and its hat pins.\nThree surf school huts are on this beach.",
+        "question": "The bench pin is a kangaroo on a wave. Which hut is it from?",
+        "hints": [
+          "Read the notice board first. Then look at the huts.",
+          "Look at the animal on each sign. Which one is on your pin?"
+        ],
+        "successMessage": "The hut with the kangaroo sign!",
+        "transition": [
+          "Green bucket hats hang by the door.",
+          "Each one has a gold kangaroo pin.",
+          "A tall man with zinc on his nose comes out.",
+          "\"Ruby! G'day! Welcome to my Board School!\""
+        ],
+        "mapX": 0.86,
+        "mapY": 0.62,
+        "clue": {
+          "title": "Brodie's Board School",
+          "value": "BONDI · THE KANGAROO SIGN · GREEN HATS",
+          "note": "Brodie's Board School sells green bucket hats. Each has a gold kangaroo pin.",
+          "symbol": "map"
+        },
+        "evidence": {
+          "name": "The Kangaroo Sign",
+          "icon": "frame",
+          "description": "Brodie's Board School sign: a kangaroo on a wave.",
+          "inscription": "Green bucket hats hang by its door."
+        },
+        "explore": {
+          "picture": {
+            "file": "assets/seasons/season_08_sydney/cases/case_05/bondi_explore.webp",
+            "pixels": {
+              "width": 1536,
+              "height": 1024
+            },
+            "measuredOn": "sha256:a7fd94ea92b11cf5111da562151875d161dc902b5308fdb4fea4db43e4e8b320"
+          },
+          "place": "Bondi Beach",
+          "task": "Look around the beach. Find the notice board.",
+          "nextTask": "Which hut is it from? Check the surf school huts.",
+          "missLine": "Nothing here. Find the notice board first.",
+          "guideAt": [
+            750,
+            800
+          ],
+          "spots": [
+            {
+              "id": "notice",
+              "kind": "document",
+              "title": "THE NOTICE BOARD",
+              "label": "A notice board by the steps",
+              "areas": [
+                [
+                  45,
+                  150,
+                  300,
+                  730
+                ]
+              ],
+              "mark": [
+                185,
+                360
+              ]
+            },
+            {
+              "id": "flags",
+              "kind": "note",
+              "title": "THE FLAGS",
+              "label": "Two red and yellow flags",
+              "areas": [
+                [
+                  495,
+                  355,
+                  760,
+                  560
+                ]
+              ],
+              "mark": [
+                620,
+                450
+              ],
+              "line": "Red and yellow flags. Lifesavers watch between them."
+            },
+            {
+              "id": "tower",
+              "kind": "note",
+              "title": "THE TOWER",
+              "label": "A lifesaver tower",
+              "areas": [
+                [
+                  860,
+                  295,
+                  1052,
+                  555
+                ]
+              ],
+              "mark": [
+                960,
+                420
+              ],
+              "line": "The lifesaver tower. Lifesavers look out at the sea."
+            },
+            {
+              "id": "sunscreen",
+              "kind": "note",
+              "title": "FREE SUNSCREEN",
+              "label": "A sunscreen station",
+              "areas": [
+                [
+                  370,
+                  605,
+                  505,
+                  975
+                ]
+              ],
+              "mark": [
+                440,
+                680
+              ],
+              "line": "Free sunscreen! Ruby says: slip, slop, slap!"
+            },
+            {
+              "id": "huts",
+              "kind": "choice",
+              "title": "THE SURF SCHOOL HUTS",
+              "label": "Three huts along the beach",
+              "areas": [
+                [
+                  1055,
+                  425,
+                  1536,
+                  830
+                ]
+              ],
+              "mark": [
+                1300,
+                600
+              ],
+              "requires": "notice",
+              "lockedLine": "Three huts. Which one? Read the notice board first.",
+              "unreadLine": "Read the notice board first."
+            }
+          ],
+          "others": [
+            {
+              "label": "The sand",
+              "areas": [
+                [
+                  540,
+                  600,
+                  950,
+                  980
+                ]
+              ],
+              "line": "Soft golden sand. The huts are further along."
+            }
+          ],
+          "choiceTitle": "THREE SURF SCHOOL HUTS",
+          "choiceHow": "Which sign has our animal? Tap one hut.",
+          "choicePixels": {
+            "width": 1536,
+            "height": 1024
+          },
+          "choices": [
+            {
+              "optionId": "dolphin",
+              "picture": "assets/seasons/season_08_sydney/cases/case_05/hut_dolphin.webp",
+              "description": "a hut sign: a dolphin on a wave"
+            },
+            {
+              "optionId": "kangaroo",
+              "picture": "assets/seasons/season_08_sydney/cases/case_05/hut_kangaroo.webp",
+              "description": "a hut sign: a kangaroo on a wave"
+            },
+            {
+              "optionId": "turtle",
+              "picture": "assets/seasons/season_08_sydney/cases/case_05/hut_turtle.webp",
+              "description": "a hut sign: a turtle on a wave"
+            }
+          ],
+          "opening": [
+            20,
+            20,
+            1516,
+            1004
+          ]
+        },
+        "talk": {
+          "speaker": "ruby_clarke",
+          "portrait": "assets/seasons/season_08_sydney/characters/ruby_base.webp",
+          "goal": "Find the pin's hut.",
+          "before": {
+            "lines": [
+              {
+                "by": "speaker",
+                "text": "This is my beach. I swim here every day."
+              },
+              {
+                "by": "speaker",
+                "text": "Three surf schools have huts here."
+              },
+              {
+                "by": "detective",
+                "text": "Which one sells hats with our pin?"
+              },
+              {
+                "by": "speaker",
+                "text": "The notice board will tell us. Too easy!"
+              }
+            ]
+          }
+        },
+        "discovery": {
+          "type": "newLead",
+          "title": "THE KANGAROO HUT",
+          "detail": "Brodie's Board School sells the green hats. Did Brodie lose his pin?"
+        }
+      }
+    },
+    {
+      "missionId": "s8_ep05_m2",
+      "slot": "m2",
+      "placeId": "s8_sydney.bondi_sand",
+      "puzzle": {
+        "paletteId": "evidence_talk",
+        "surface": "mission",
+        "engineTable": "talks",
+        "missionType": "examine",
+        "answerSpec": {
+          "answer": "sell_opal"
+        },
+        "assetNeeds": [
+          "s8_sydney.asset.bondi_sand",
+          "s8_sydney.asset.char_brodie_base"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "A talk in which evidence is shown (TalkScene) by Brodie's hut (the place picture bondi_sand.webp as background): Brodie asks why the detective came (show the Kangaroo Pin, s8_ep04_e3) and why he would be a suspect (show Who Knew 4:00?, s8_ep04_e4). Then he says he wanted Nan to sell the opal: his school needs money (c2).",
+          "Brodie is loud and honest: he does not hide the argument. Seeing the pin, he says every shop sells kangaroo pins, which M3 answers."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s8_ep04_e3",
+          "use": "talkPresent",
+          "note": "Shown for 'Why are you here so early?'."
+        },
+        {
+          "ref": "s8_ep04_e4",
+          "use": "talkPresent",
+          "note": "Shown for 'Why me?': only four people knew the trick time."
+        },
+        {
+          "ref": "s8_ep05_c1",
+          "use": "textMention",
+          "note": "His school sells the green hats with the kangaroo pin."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s8_ep05_c2",
+        "evidence": "s8_ep05_e2"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "comprehension",
+        "objective": "브로디의 질문(Why are you here so early? Why me?)에 맞는 증거(캥거루 핀, 4시를 아는 사람)를 보여 주고, 그가 오팔을 팔기를 원했다는 말(I wanted Nan to sell it.)을 듣는다.",
+        "skill": "sentenceMeaning",
+        "expressions": [
+          "My school needs money.",
+          "I wanted Nan to sell it."
+        ]
+      },
+      "play": {
+        "title": "Brodie's Hut",
+        "location": "BONDI BEACH",
+        "story": [
+          "Brodie waxes an old surfboard.",
+          "The hut's roof has a big hole in it.",
+          "\"Ruby, mate! Why the long face?\""
+        ],
+        "letterIntro": "Brodie says:",
+        "letter": "I teach surfing here. I coach the nippers too.\nWhy are you here so early?\nAnd why do you look at me like that?\nShow me what you found.",
+        "question": "What did Brodie want Nan to do?",
+        "hints": [
+          "Show Brodie the cards he asks for. First the pin.",
+          "Then show the card about the trick time."
+        ],
+        "successMessage": "Brodie wanted Nan to sell the opal!",
+        "transition": [
+          "Brodie wanted the opal sold. His school needs money.",
+          "\"But kangaroo pins are everywhere!\" he says.",
+          "Ruby runs to the beach shops."
+        ],
+        "orderFeedback": "Brodie wants proof. Read his question again.",
+        "mapX": 0.86,
+        "mapY": 0.62,
+        "clue": {
+          "title": "Brodie Wanted the Opal Sold",
+          "value": "HIS SCHOOL NEEDS MONEY",
+          "note": "Brodie wanted Nan to sell the opal. His surf school needs money.",
+          "symbol": "key"
+        },
+        "evidence": {
+          "name": "Brodie's Money Worry",
+          "icon": "bag",
+          "description": "Brodie's school needs money. He wanted Nan to sell the opal.",
+          "inscription": "The roof leaks. The boards are old."
+        },
+        "interview": {
+          "speaker": "brodie_walker",
+          "portrait": "assets/seasons/season_08_sydney/characters/brodie_base.webp",
+          "goal": "Show Brodie what you found.",
+          "opening": [
+            {
+              "by": "speaker",
+              "text": "I teach surfing here. And I coach the nippers."
+            },
+            {
+              "by": "speaker",
+              "text": "Why are you here so early?"
+            },
+            {
+              "by": "detective",
+              "text": "We found something. Look at this."
+            }
+          ],
+          "questions": [
+            {
+              "id": "sell",
+              "text": "Did you want Nan to sell the opal?",
+              "lines": [
+                {
+                  "by": "speaker",
+                  "text": "Yes. I wanted Nan to sell it. My school needs money."
+                },
+                {
+                  "by": "speaker",
+                  "text": "The roof leaks. The boards are old."
+                },
+                {
+                  "by": "speaker",
+                  "text": "Nan said no. We argued on Friday."
+                },
+                {
+                  "by": "speaker",
+                  "text": "But I am no thief, mate!"
+                }
+              ],
+              "requires": [
+                "p_pin",
+                "p_time"
+              ]
+            }
+          ],
+          "presents": [
+            {
+              "id": "p_pin",
+              "prompt": "Brodie asks: \"What did you find?\"",
+              "accepted": [
+                "s8_ep04_e3"
+              ],
+              "lines": [
+                {
+                  "by": "detective",
+                  "text": "This pin was under a bench at the Opera House."
+                },
+                {
+                  "by": "speaker",
+                  "text": "A kangaroo pin? Every shop sells those!"
+                }
+              ],
+              "miss": "That card was not under a bench.",
+              "offered": [
+                "s8_ep04_e2",
+                "s8_ep04_e3"
+              ],
+              "tell": "Which card was under the bench?"
+            },
+            {
+              "id": "p_time",
+              "prompt": "Brodie asks: \"Why me? Lots of people have hats.\"",
+              "accepted": [
+                "s8_ep04_e4"
+              ],
+              "lines": [
+                {
+                  "by": "detective",
+                  "text": "The feeder knew the trick time. Only four had the run sheet."
+                },
+                {
+                  "by": "speaker",
+                  "text": "Max, Nan, Priya and me. Yeah, I had it."
+                }
+              ],
+              "miss": "That card does not say who knew the time.",
+              "offered": [
+                "s8_ep04_e4",
+                "s8_ep04_e1"
+              ],
+              "tell": "Which card says who knew 4:00?",
+              "requires": [
+                "p_pin"
+              ]
+            }
+          ],
+          "finishWhen": [
+            "p_pin",
+            "p_time",
+            "sell"
+          ],
+          "finishLabel": "THANK BRODIE"
+        },
+        "discovery": {
+          "type": "storyDiscovery",
+          "title": "A SCHOOL THAT NEEDS MONEY",
+          "detail": "Brodie wanted the opal sold. But is the bench pin from his hats?"
+        }
+      }
+    },
+    {
+      "missionId": "s8_ep05_m3",
+      "slot": "m3",
+      "placeId": "s8_sydney.bondi_sand",
+      "puzzle": {
+        "paletteId": "picture_choice",
+        "surface": "mission",
+        "engineTable": null,
+        "missionType": "imageChoice",
+        "answerSpec": {
+          "answer": "board",
+          "options": [
+            {
+              "id": "cork",
+              "label": "A cork hat",
+              "feedback": "This kangaroo sits down. Does it stand on a wave?",
+              "altText": "a cork hat, its gold kangaroo pin sitting down",
+              "picture": "assets/seasons/season_08_sydney/cases/case_05/hat_cork.webp"
+            },
+            {
+              "id": "board",
+              "label": "A green bucket hat",
+              "altText": "a green bucket hat, its gold kangaroo on a wave",
+              "picture": "assets/seasons/season_08_sydney/cases/case_05/hat_board.webp"
+            },
+            {
+              "id": "dolphin",
+              "label": "A blue cap",
+              "feedback": "A wave, yes. But is it a kangaroo?",
+              "altText": "a blue cap, its gold dolphin on a wave",
+              "picture": "assets/seasons/season_08_sydney/cases/case_05/hat_dolphin.webp"
+            },
+            {
+              "id": "koala",
+              "label": "A straw hat",
+              "feedback": "A koala, not a kangaroo. Read the pin card again.",
+              "altText": "a straw sun hat with a gold koala pin",
+              "picture": "assets/seasons/season_08_sydney/cases/case_05/hat_koala.webp"
+            }
+          ]
+        },
+        "assetNeeds": [
+          "s8_sydney.asset.c05_hat_cork",
+          "s8_sydney.asset.c05_hat_board",
+          "s8_sydney.asset.c05_hat_dolphin",
+          "s8_sydney.asset.c05_hat_koala"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "A picture choice with the names hidden: Brodie says every shop sells kangaroo pins, so Ruby brings hats with gold pins from the beach shops and one from Brodie's hut. Only one pin is a kangaroo standing on a little wave, as the bench pin (s8_ep04_c3): the Board School's green bucket hat (c3 THE SAME PIN). The others are told apart by the pin's shape: a kangaroo sitting with no wave (a cork hat, an Aussie souvenir), a dolphin on a wave (a cap), a koala (a straw hat). Never by colour: every pin is gold.",
+          "Each picture is a close view of one hat with its pin big and clear. The board hat is drawn from the base green_hat.webp (referenced); the right one is also the e3 evidence picture."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s8_ep04_c3",
+          "use": "answerDerivation",
+          "note": "The bench pin: a gold kangaroo standing on a little wave."
+        },
+        {
+          "ref": "s8_ep05_c1",
+          "use": "textMention",
+          "note": "Board School's sign: a kangaroo on a wave."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s8_ep05_c3",
+        "evidence": "s8_ep05_e3"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "application",
+        "objective": "벤치 핀의 묘사(a little gold kangaroo. It stands on a little wave.)를 읽고, 같은 핀이 달린 모자 그림을 고른다.",
+        "skill": "vocabulary",
+        "expressions": [
+          "It stands on a little wave.",
+          "like a surfer"
+        ]
+      },
+      "play": {
+        "title": "The Same Pin?",
+        "location": "BONDI BEACH",
+        "story": [
+          "Ruby comes back with an armful of hats.",
+          "Each hat has a gold pin.",
+          "Brodie puts one of his green hats next to them."
+        ],
+        "letterIntro": "The pin card, and Brodie's words:",
+        "letter": "THE BENCH PIN\nA little gold kangaroo.\nIt stands on a little wave, like a surfer.\n\nBRODIE: Every shop sells kangaroo pins!\nRuby: Let us look at the pins up close.",
+        "question": "Which hat has the same pin as the bench pin?",
+        "hints": [
+          "Read the pin card. What animal? What is under it?",
+          "Two pins have waves. Only one wave has a kangaroo."
+        ],
+        "successMessage": "The same pin as the green bucket hat!",
+        "transition": [
+          "A kangaroo on a wave. Only Board School hats have it.",
+          "Brodie goes quiet. \"That one is mine. From my school.\"",
+          "\"But I sell lots of hats!\""
+        ],
+        "mapX": 0.86,
+        "mapY": 0.62,
+        "clue": {
+          "title": "The Same Pin",
+          "value": "THE BENCH PIN = A BOARD SCHOOL PIN",
+          "note": "The bench pin is a kangaroo on a wave. Only Board School hats have it.",
+          "symbol": "button"
+        },
+        "evidence": {
+          "name": "A Board School Hat",
+          "icon": "button",
+          "description": "A green bucket hat from Brodie's school. Its pin matches the bench pin.",
+          "inscription": "A gold kangaroo on a little wave."
+        },
+        "hideOptionNames": true,
+        "talk": {
+          "speaker": "brodie_walker",
+          "portrait": "assets/seasons/season_08_sydney/characters/brodie_base.webp",
+          "goal": "Hear Brodie about the pin.",
+          "after": {
+            "lines": [
+              {
+                "by": "speaker",
+                "text": "The kangaroo surfs. My own idea!"
+              },
+              {
+                "by": "speaker",
+                "text": "No shop has that pin. Only my school."
+              },
+              {
+                "by": "detective",
+                "text": "So the feeder wore a Board School hat."
+              },
+              {
+                "by": "speaker",
+                "text": "Strewth. That looks bad for me."
+              }
+            ]
+          }
+        },
+        "discovery": {
+          "type": "deduction",
+          "title": "A BOARD SCHOOL PIN",
+          "detail": "The bench pin came from one of Brodie's hats. Who wore it?"
+        }
+      }
+    }
+  ],
+  "final": {
+    "missionId": "s8_ep05_final",
+    "slot": "final",
+    "placeId": "s8_sydney.bondi_sand",
+    "puzzle": {
+      "paletteId": "text_choice",
+      "surface": "finalMission",
+      "engineTable": null,
+      "missionType": "multipleChoice",
+      "answerSpec": {
+        "answer": "three",
+        "options": [
+          {
+            "id": "family",
+            "label": "He is Nan's grandson, so he took it.",
+            "feedback": "Family is not a clue. Read the notes about the pin."
+          },
+          {
+            "id": "three",
+            "label": "His school's pin, the trick time, and money."
+          },
+          {
+            "id": "face",
+            "label": "Tess saw his face at the stage.",
+            "feedback": "Tess saw a hat and sunglasses. Did she see a face?"
+          },
+          {
+            "id": "birds",
+            "label": "He feeds birds at Bondi every day.",
+            "feedback": "Nobody said that. Read your notebook again."
+          }
+        ]
+      },
+      "assetNeeds": [],
+      "status": "ready",
+      "notes": [
+        "Read the notebook: the feeder's pin is a Board School pin (c3), Board School is Brodie's (c1), Brodie was one of the four who had Priya's run sheet, two weeks before (so he knew the trick time (Case 04 e4, said again in the letter)), and he wanted the opal sold (c2). So he is a suspect now: three reasons together.",
+        "The traps: being family is no clue; Tess saw a hat and sunglasses, not a face (Case 04, said in the letter); nobody said he feeds birds.",
+        "e4 Brodie's Story is told in the ending: on Saturday he was on volunteer patrol at North Bondi from 3 to 5 PM. Its transition is the 05→06 handoff: the surf club keeps a patrol log."
+      ]
+    },
+    "clueInputs": [
+      {
+        "ref": "s8_ep05_c1",
+        "use": "answerDerivation",
+        "note": "Board School is Brodie's."
+      },
+      {
+        "ref": "s8_ep05_c2",
+        "use": "answerDerivation",
+        "note": "He wanted the opal sold."
+      },
+      {
+        "ref": "s8_ep05_c3",
+        "use": "answerDerivation",
+        "note": "The bench pin is a Board School pin."
+      },
+      {
+        "ref": "s8_ep04_e4",
+        "use": "answerDerivation",
+        "note": "Only four people knew the trick time; Brodie was one."
+      }
+    ],
+    "clueOutputs": {
+      "evidence": "s8_ep05_e4"
+    },
+    "learning": {
+      "dependency": "essential",
+      "level": "application",
+      "objective": "수첩(the pin is from a Board School hat, he knew the trick time, he wanted Nan to sell)을 읽고 브로디가 왜 용의자가 되었는지 고른다.",
+      "skill": "sentenceMeaning",
+      "expressions": [
+        "a suspect",
+        "was one of them"
+      ]
+    },
+    "play": {
+      "title": "Why Brodie?",
+      "location": "BONDI BEACH",
+      "story": [
+        "The nippers run into the waves.",
+        "Brodie watches them. His face is sad.",
+        "Ruby opens the notebook on the sand."
+      ],
+      "letterIntro": "Your notebook says:",
+      "letter": "THE FEEDER: a man in a green bucket hat.\nTess saw his hat and sunglasses. Not his face.\nHIS PIN: from a Board School hat.\nBoard School is Brodie's school.\nTHE TRICK TIME: only four people had the run sheet.\nBrodie was one of them.\nBRODIE: I wanted Nan to sell the opal.\nMy school needs money.",
+      "question": "Why is Brodie a suspect now?",
+      "hints": [
+        "Read about the pin, the time and the opal.",
+        "Pick the answer with all three clues in it."
+      ],
+      "successMessage": "Three clues point at Brodie!",
+      "transition": [
+        "Brodie throws up his hands. \"I was on patrol!\"",
+        "\"North Bondi, Saturday, 3 to 5 PM.\"",
+        "Ruby nods. \"The surf club keeps a patrol log.\"",
+        "\"Tomorrow at 8. Let us read it.\""
+      ],
+      "mapX": 0.86,
+      "mapY": 0.62,
+      "evidence": {
+        "name": "Brodie's Story",
+        "icon": "whistle",
+        "description": "Brodie says he was on patrol on Saturday.",
+        "inscription": "North Bondi, 3 to 5 PM."
+      },
+      "ending": [
+        {
+          "by": "speaker",
+          "text": "My hats, my pin, my money worries. I know.",
+          "speaker": "brodie_walker",
+          "portrait": "assets/seasons/season_08_sydney/characters/brodie_base.webp"
+        },
+        {
+          "by": "speaker",
+          "text": "But on Saturday I was on patrol!",
+          "speaker": "brodie_walker",
+          "portrait": "assets/seasons/season_08_sydney/characters/brodie_base.webp"
+        },
+        {
+          "by": "detective",
+          "text": "North Bondi, from 3 to 5 PM. We will check.",
+          "evidence": "s8_ep05_e4"
+        },
+        {
+          "by": "speaker",
+          "text": "No worries. The patrol log never lies.",
+          "speaker": "ruby_clarke",
+          "portrait": "assets/seasons/season_08_sydney/characters/ruby_base.webp"
+        },
+        {
+          "by": "narrator",
+          "text": "Was Brodie really on the tower at four?"
+        }
+      ]
+    }
+  },
+  "hook": "Is Nan's own grandson the man in the green hat?",
+  "learningGoal": {
+    "title": "Reading a notice, showing evidence and matching a description",
+    "titleKo": "안내판 읽기·증거 제시·묘사와 그림 맞추기"
+  },
+  "play": {
+    "objectives": [
+      "Find the hut that sells the green hats.",
+      "Talk to Brodie.",
+      "Match the bench pin to a hat.",
+      "Why is Brodie a suspect?"
+    ],
+    "intro": [
+      "Monday, 9 AM. Bondi Beach, Sydney.",
+      "Nan saw the kangaroo pin on Brodie's hats.",
+      "Brodie is her grandson. He runs a surf school.",
+      "Lifesavers put up the red and yellow flags.",
+      "Ruby blows her whistle. \"Swim between the flags!\""
+    ],
+    "caseSummary": "Brodie's Board School is a hut on Bondi Beach. Its sign is a kangaroo on a wave. Its green bucket hats have the same pin. The bench pin came from one of these hats. Brodie knew the trick time. He wanted Nan to sell the opal. His school needs money. So Brodie is a suspect. But he says he was on patrol on Saturday. North Bondi, from 3 to 5 PM.",
+    "place": "BONDI BEACH, SYDNEY",
+    "keyWords": [
+      "flags",
+      "surf school",
+      "kangaroo pin",
+      "suspect",
+      "patrol"
+    ],
+    "glossary": {
+      "argued": "말다툼했다",
+      "armful": "한 아름",
+      "bench": "벤치, 긴 의자",
+      "bucket": "양동이(bucket hat = 벙거지 모자)",
+      "clue": "단서",
+      "coach": "가르치다, 코치하다",
+      "cork": "코르크",
+      "dolphin": "돌고래",
+      "everywhere": "어디에나",
+      "feed": "먹이를 주다",
+      "feeder": "먹이를 주는 사람",
+      "flag": "깃발",
+      "flags": "깃발",
+      "g'day": "안녕(호주식 인사)",
+      "golden": "금빛의",
+      "grandson": "손자",
+      "hole": "구멍",
+      "hut": "오두막",
+      "kangaroo": "캥거루",
+      "knew": "알았다(know의 과거)",
+      "koala": "코알라",
+      "leaks": "새다",
+      "lifesaver": "인명 구조원",
+      "lifesavers": "인명 구조원들",
+      "mate": "친구(호주 말)",
+      "nippers": "어린이 인명 구조 교실 아이들",
+      "nods": "고개를 끄덕이다",
+      "notice": "안내문, 게시판",
+      "opal": "오팔(보석)",
+      "patrol": "순찰",
+      "pin": "핀(배지)",
+      "proof": "증거",
+      "roof": "지붕",
+      "saw": "보았다(see의 과거)",
+      "sell": "팔다",
+      "slap": "쓰다(slap on a hat)",
+      "slip": "입다(slip on a shirt)",
+      "slop": "바르다(slop on sunscreen)",
+      "sold": "팔았다(sell의 과거)",
+      "stage": "무대",
+      "station": "(작은) 장소, 코너",
+      "straw": "밀짚",
+      "strewth": "이런!(호주 말)",
+      "sunglasses": "선글라스",
+      "sunscreen": "자외선 차단제",
+      "surf": "파도타기, 서핑",
+      "surfboard": "서핑보드",
+      "surfer": "서핑하는 사람",
+      "surfs": "서핑하다",
+      "suspect": "용의자",
+      "thief": "도둑",
+      "throws": "던지다",
+      "took": "가져갔다(take의 과거)",
+      "tower": "감시탑",
+      "trick": "마술, 속임수",
+      "turtle": "거북",
+      "wave": "파도",
+      "waxes": "왁스를 칠하다",
+      "wore": "썼다, 입었다(wear의 과거)",
+      "worries": "걱정(no worries = 괜찮아)",
+      "worry": "걱정",
+      "zinc": "징크(코에 바르는 흰 자외선 차단제)",
+      "between": "~사이에",
+      "nan": "할머니",
+      "school": "학교(Board School = 서핑 학교)",
+      "bondi": "본다이(시드니의 해변)",
+      "sign": "안내판",
+      "swim": "수영하다",
+      "caps": "병뚜껑",
+      "run": "운영하다; 달리다(run sheet 진행표)",
+      "holds": "들고 있다",
+      "board": "게시판",
+      "hang": "걸려 있다",
+      "map": "지도",
+      "frame": "(영상의) 한 장면",
+      "step": "계단",
+      "free": "비어 있는",
+      "detective": "탐정",
+      "easy": "쉬운(Too easy! = 식은 죽 먹기!)",
+      "ear": "귀",
+      "found": "찾았다(find의 과거)",
+      "key": "열쇠",
+      "opera": "오페라",
+      "cap": "모자",
+      "quiet": "조용한",
+      "mine": "나의 것; 광산",
+      "came": "왔다(come의 과거)",
+      "secret": "비밀",
+      "bird": "새",
+      "nobody": "아무도 ~않다",
+      "notebook": "수첩",
+      "log": "기록, 일지",
+      "never": "한 번도 ~않다",
+      "lies": "놓여 있다",
+      "match": "맞다, 일치하다",
+      "whistle": "호루라기",
+      "shine": "빛나다",
+      "gold": "금빛",
+      "sheet": "종이 한 장(run sheet = 공연 진행표)",
+      "real": "진짜의"
+    }
+  },
+  "notes": [
+    "Season 8 Case 05 (planned, not generated). Takes s8_ep04_c3 (M1, M3: the pin, a kangaroo on a wave), s8_ep04_e3 and s8_ep04_e4 (M2: shown to Brodie), s8_ep04_e4 (final: who knew 4:00). Gives c1 BRODIE'S BOARD SCHOOL (M1), c2 BRODIE WANTED THE OPAL SOLD (M2), c3 THE SAME PIN (M3); e1 The Kangaroo Sign, e2 Brodie's Money Worry, e3 A Board School Hat, e4 Brodie's Story (final).",
+    "Kinds as the contract grid: scene_explore_choose, evidence_talk, picture_choice, text_choice (one reading puzzle).",
+    "04→05: opens Monday 9 AM at Bondi, after Nan remembers the pin on Brodie's hats. 05→06: Brodie says he was on patrol; the surf club keeps a patrol log.",
+    "Australian culture in the play: the red and yellow flags (notice board, a note, the intro), the lifesaver tower, nippers, free sunscreen (slip, slop, slap), zinc, a cork hat, G'day, mate, Strewth, No worries, Too easy. mapX/mapY are planned positions on the Sydney map."
+  ]
+}

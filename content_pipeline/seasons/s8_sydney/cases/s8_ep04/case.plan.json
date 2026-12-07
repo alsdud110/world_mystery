@@ -1,0 +1,1154 @@
+{
+  "schemaVersion": 1,
+  "caseId": "s8_ep04",
+  "seasonId": "s8_sydney",
+  "number": 4,
+  "actId": "act1",
+  "title": "The Four O'Clock Visitor",
+  "synopsis": [
+    "Cookie took the glass stone at exactly the right moment.",
+    "Was the bird taught to come at four?"
+  ],
+  "goal": "Find out why the cockatoo came at the right moment.",
+  "characters": [
+    "ruby_clarke",
+    "pearl_walker",
+    "priya_shah",
+    "jarrah_williams"
+  ],
+  "locations": [
+    "opera_house"
+  ],
+  "missions": [
+    {
+      "missionId": "s8_ep04_m1",
+      "slot": "m1",
+      "placeId": "s8_sydney.sails_cafe",
+      "puzzle": {
+        "paletteId": "witness_compare",
+        "surface": "mission",
+        "engineTable": "dialogues",
+        "missionType": "multipleChoice",
+        "answerSpec": {
+          "answer": "green_hat",
+          "options": [
+            {
+              "id": "green_hat",
+              "label": "A man in a green bucket hat"
+            },
+            {
+              "id": "red_cap",
+              "label": "A boy in a red cap",
+              "feedback": "Both saw a man. What was on his head?"
+            },
+            {
+              "id": "nobody",
+              "label": "Nobody. Cookie found seeds on her own.",
+              "feedback": "Tess and Mick both saw someone feed her."
+            }
+          ]
+        },
+        "assetNeeds": [
+          "s8_sydney.asset.sails_cafe",
+          "s8_sydney.asset.c04_tess_base",
+          "s8_sydney.asset.c04_mick_base"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "KIND CHANGED from the contract grid's evidence_talk: a talk in which evidence is shown must have a season character as its speaker (PlayCheck play_story_person), and Tess is a one-case witness. witness_compare keeps her as the witness of the fact: Tess (Sails Café owner) and Mick (a ferry deckhand who has his coffee there every arvo) both saw a man in a green bucket hat feed a white cockatoo by the stage. Not a reading kind, so the season's reading count stays 13.",
+          "Heard after the deduction (then): Tess's answer about the time, 4 PM from Monday to Friday, which completes c1 HE FED COOKIE AT 4 PM. Tess also tells of the sign 'Please do not feed the birds'.",
+          "Played on the place picture sails_cafe.webp as background; Tess and Mick each have a portrait in assets_part_s8_ep04.json."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s8_ep03_c3",
+          "use": "textMention",
+          "note": "The buyer of the glass stone wore a green bucket hat and bought sunflower seeds 'for a bird friend'."
+        },
+        {
+          "ref": "s8_ep03_e3",
+          "use": "textMention",
+          "note": "The green hat: the witnesses describe the same hat."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s8_ep04_c1",
+        "evidence": "s8_ep04_e1"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "comprehension",
+        "objective": "테스와 믹에게 같은 질문(What did you see by the stage?)을 하고, 같은 사람(a man in a green bucket hat)을 말한 두 진술을 찾는다. 이어서 시각(4 PM, Monday to Friday)을 듣는다.",
+        "skill": "sentenceMeaning",
+        "expressions": [
+          "a man in a green bucket hat",
+          "Monday to Friday"
+        ]
+      },
+      "play": {
+        "title": "Who Fed the Bird?",
+        "location": "THE SAILS CAFÉ",
+        "story": [
+          "Sunday, 3:45 PM. The Sails Café is busy.",
+          "Tess runs the café. She sees the stage all day.",
+          "Mick from the ferry drinks his coffee here."
+        ],
+        "letterIntro": "Your notes say:",
+        "letter": "Ask Tess and Mick the same questions.\nFind two answers that agree about the man.",
+        "question": "Who fed the cockatoo by the stage?",
+        "hints": [
+          "Ask both people what they saw by the stage.",
+          "Two answers say the same thing. What did he wear?"
+        ],
+        "successMessage": "A man in a green bucket hat fed her!",
+        "transition": [
+          "A green bucket hat and sunglasses.",
+          "Ruby gasps. \"Like the man who bought the glass!\"",
+          "\"Seeds for a bird friend. Now we know the friend.\""
+        ],
+        "mapX": 0.57,
+        "mapY": 0.34,
+        "clue": {
+          "title": "He Fed Cookie at 4 PM",
+          "value": "MONDAY TO FRIDAY · 4 PM · BY THE STAGE",
+          "note": "A man in a green bucket hat fed Cookie seeds. It was 4 PM, Monday to Friday.",
+          "symbol": "feather"
+        },
+        "evidence": {
+          "name": "What Tess and Mick Saw",
+          "icon": "feather",
+          "description": "A man in a green bucket hat fed a cockatoo.",
+          "inscription": "4 PM, Monday to Friday. Sunglasses too."
+        },
+        "dialogue": {
+          "place": "THE SAILS CAFÉ",
+          "background": "assets/seasons/season_08_sydney/locations/sails_cafe.webp",
+          "goal": "Who fed the bird? Find out.",
+          "how": "Ask each person. Their answers go in your notebook.",
+          "guide": "Talk to a person.",
+          "questions": [
+            {
+              "id": "who",
+              "text": "What did you see by the stage?"
+            },
+            {
+              "id": "when",
+              "text": "When did you see it?"
+            },
+            {
+              "id": "sign",
+              "text": "Did anyone stop him?"
+            }
+          ],
+          "witnesses": [
+            {
+              "id": "tess",
+              "name": "Tess",
+              "title": "THE CAFÉ OWNER",
+              "portrait": "assets/seasons/season_08_sydney/characters/tess_base.webp",
+              "description": "a busy café owner with a coffee cup",
+              "greeting": "G'day! I see the whole stage from here.",
+              "answers": {
+                "who": {
+                  "line": "A man in a green bucket hat fed a cockatoo.",
+                  "thing": "a man in a green bucket hat"
+                },
+                "when": {
+                  "line": "At 4 PM, Monday to Friday. Every day!",
+                  "thing": "4 pm, monday to friday"
+                },
+                "sign": {
+                  "line": "I pointed at our sign. Please do not feed the birds!",
+                  "thing": "the sign"
+                }
+              }
+            },
+            {
+              "id": "mick",
+              "name": "Mick",
+              "title": "THE FERRY DECKHAND",
+              "portrait": "assets/seasons/season_08_sydney/characters/mick_base.webp",
+              "description": "a ferry deckhand with a cap and a coffee",
+              "greeting": "No worries, mate. Ask away.",
+              "answers": {
+                "who": {
+                  "line": "A bloke in a green bucket hat. He fed that cockatoo.",
+                  "thing": "a man in a green bucket hat"
+                },
+                "when": {
+                  "line": "Every arvo. I never look at the clock.",
+                  "thing": "every arvo"
+                },
+                "sign": {
+                  "line": "No. He sat on a bench and fed her seeds.",
+                  "thing": "a bench"
+                }
+              }
+            }
+          ],
+          "deduction": {
+            "topic": "who",
+            "pair": [
+              "tess.who",
+              "mick.who"
+            ],
+            "then": [
+              "tess.when"
+            ],
+            "askLine": "Ask a question.",
+            "anotherLine": "Ask another person.",
+            "readyLine": "Compare two answers.",
+            "compareGoal": "Find two people who agree about the man.",
+            "compareHow": "Tap two answers, side by side.",
+            "matchLine": "Both saw a man in a green bucket hat.",
+            "offTopicLine": "These answers are not about the man.",
+            "checkLine": "Who fed the bird? Look for it.",
+            "differentLine": "These two do not agree.",
+            "retryLine": "Try another pair.",
+            "thenGoal": "When did he feed her? Find out.",
+            "thenHow": "Ask Tess about the time.",
+            "doneLine": "He fed her at 4 PM, Monday to Friday.",
+            "notesLine": "Your notes are ready."
+          }
+        },
+        "talk": {
+          "speaker": "ruby_clarke",
+          "portrait": "assets/seasons/season_08_sydney/characters/ruby_base.webp",
+          "goal": "Find the bird friend.",
+          "before": {
+            "lines": [
+              {
+                "by": "speaker",
+                "text": "Seeds for a bird friend. Which bird?"
+              },
+              {
+                "by": "speaker",
+                "text": "Tess sees every bird at this stage."
+              },
+              {
+                "by": "detective",
+                "text": "Then let us ask her. And Mick too."
+              },
+              {
+                "by": "speaker",
+                "text": "Too easy! Grab a coffee, mate."
+              }
+            ]
+          }
+        },
+        "discovery": {
+          "type": "deduction",
+          "title": "A BIRD FRIEND AT FOUR",
+          "detail": "The man in the green hat fed Cookie at 4. Why 4?"
+        }
+      }
+    },
+    {
+      "missionId": "s8_ep04_m2",
+      "slot": "m2",
+      "placeId": "s8_sydney.forecourt_stage",
+      "puzzle": {
+        "paletteId": "record_mismatch",
+        "surface": "mission",
+        "engineTable": "records",
+        "missionType": "matchPairs",
+        "answerSpec": {
+          "answer": "before:before",
+          "options": [
+            {
+              "id": "bird",
+              "label": "The bird"
+            },
+            {
+              "id": "weekdays",
+              "label": "Monday to Friday"
+            },
+            {
+              "id": "saturday",
+              "label": "Saturday"
+            },
+            {
+              "id": "before",
+              "label": "Before Monday"
+            }
+          ]
+        },
+        "assetNeeds": [
+          "s8_sydney.asset.c04_stage_report",
+          "s8_sydney.asset.c04_bird_watch_log"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "Played as two records compared (RecordsScene): Priya's stage report ('Cookie always comes here') and the Royal Botanic Garden's Bird Watch log for tag 18, brought over from the garden by Jarrah. They agree on the bird (TAG 18), Monday to Friday (4 PM HERE) and Saturday (4:02 PM HERE), and disagree only before Monday: HERE TOO in Priya's report, GARDEN ONLY in the log (c2 ONLY SINCE MONDAY).",
+          "Both papers are blank in their pictures (a sheet on Priya's clipboard; a ranger's log page on a green clipboard); the game writes every word. The sheet corners, crops and layouts were measured on the made picture's 50-px grid sheet (2026-12-07); each title starts below the clip.",
+          "At 4 PM on Sunday Cookie lands on the stage again, and nobody feeds her (season timeline)."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s8_ep04_c1",
+          "use": "textMention",
+          "note": "The man fed Cookie at 4 PM from Monday to Friday."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s8_ep04_c2",
+        "evidence": "s8_ep04_e2"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "application",
+        "objective": "프리야의 무대 보고서와 식물원의 새 관찰 기록을 줄마다 비교해 맞지 않는 한 줄(BEFORE MONDAY: HERE TOO / GARDEN ONLY)을 찾는다.",
+        "skill": "sentenceMeaning",
+        "expressions": [
+          "before Monday",
+          "Monday to Friday"
+        ]
+      },
+      "play": {
+        "title": "Always, or Only Since Monday?",
+        "location": "THE FORECOURT STAGE",
+        "story": [
+          "4:00 PM. A white cockatoo lands on the stage!",
+          "A yellow tag on her wing: 18. It is Cookie.",
+          "She looks for seeds. Nobody feeds her today."
+        ],
+        "letterIntro": "Jarrah says:",
+        "letter": "Priya wrote a stage report about the bird.\nWe rangers keep a Bird Watch log.\nHere is Cookie's page.\nRead both papers, line by line.\nOne line does not match.",
+        "question": "Which line does not match?",
+        "hints": [
+          "Tap each paper and read it.",
+          "Look at the last line on both papers."
+        ],
+        "successMessage": "Priya says here too. The log says garden only!",
+        "transition": [
+          "Before Monday, Cookie never came to the stage.",
+          "Someone taught her to come at 4.",
+          "Cookie flies off to the garden. Ruby looks at the benches."
+        ],
+        "feedback": {
+          "bird:bird": "Both say TAG 18.",
+          "weekdays:weekdays": "Both say 4 PM HERE.",
+          "saturday:saturday": "Both say 4:02 PM HERE."
+        },
+        "mapX": 0.56,
+        "mapY": 0.35,
+        "clue": {
+          "title": "Only Since Monday",
+          "value": "BEFORE MONDAY: GARDEN ONLY",
+          "note": "Before Monday, Cookie never came to the stage. Someone taught her to come at 4.",
+          "symbol": "clock"
+        },
+        "evidence": {
+          "name": "The Bird Watch Log",
+          "icon": "letter",
+          "description": "The garden's log for Cookie, tag 18.",
+          "inscription": "Before Monday: garden only. Monday to Friday: 4 PM at the stage."
+        },
+        "records": {
+          "first": {
+            "id": "report",
+            "name": "PRIYA'S REPORT",
+            "picture": {
+              "file": "assets/seasons/season_08_sydney/cases/case_04/stage_report.webp",
+              "pixels": {
+                "width": 1536,
+                "height": 1024
+              },
+              "measuredOn": "sha256:1fa0ba61190827c7030e198cde7e2bdeb960f73c3df64196f626532286513703"
+            },
+            "crop": [
+              430,
+              30,
+              1110,
+              975
+            ],
+            "sheet": {
+              "corners": [
+                [
+                  498,
+                  150
+                ],
+                [
+                  1050,
+                  150
+                ],
+                [
+                  1050,
+                  912
+                ],
+                [
+                  498,
+                  912
+                ]
+              ],
+              "flat": [
+                340,
+                469
+              ],
+              "title": [
+                24,
+                40,
+                316,
+                88
+              ],
+              "rows": [
+                112,
+                184,
+                256,
+                328
+              ],
+              "rowHeight": 56,
+              "labelLeft": 20,
+              "labelRight": 150,
+              "valueLeft": 158,
+              "valueRight": 322,
+              "noteRow": 404,
+              "noteLeft": 20,
+              "reach": 3,
+              "ink": 0.62
+            },
+            "title": "STAGE REPORT",
+            "lines": [
+              {
+                "id": "bird",
+                "label": "BIRD",
+                "value": "TAG 18"
+              },
+              {
+                "id": "weekdays",
+                "label": "MON TO FRI",
+                "value": "4 PM HERE"
+              },
+              {
+                "id": "saturday",
+                "label": "SATURDAY",
+                "value": "4:02 PM HERE"
+              },
+              {
+                "id": "before",
+                "label": "BEFORE MONDAY",
+                "value": "HERE TOO"
+              }
+            ],
+            "label": "Priya's report, on her clipboard",
+            "note": "Priya: This bird always comes here."
+          },
+          "second": {
+            "id": "log",
+            "name": "THE BIRD WATCH LOG",
+            "picture": {
+              "file": "assets/seasons/season_08_sydney/cases/case_04/bird_watch_log.webp",
+              "pixels": {
+                "width": 1536,
+                "height": 1024
+              },
+              "measuredOn": "sha256:16f445539e099530e18a1411c3d8a129122a45e2a3543d0b34d7022bad63bfc9"
+            },
+            "crop": [
+              425,
+              35,
+              1100,
+              975
+            ],
+            "sheet": {
+              "corners": [
+                [
+                  485,
+                  162
+                ],
+                [
+                  1050,
+                  162
+                ],
+                [
+                  1050,
+                  920
+                ],
+                [
+                  485,
+                  920
+                ]
+              ],
+              "flat": [
+                340,
+                456
+              ],
+              "title": [
+                24,
+                40,
+                316,
+                88
+              ],
+              "rows": [
+                112,
+                184,
+                256,
+                328
+              ],
+              "rowHeight": 56,
+              "labelLeft": 20,
+              "labelRight": 150,
+              "valueLeft": 158,
+              "valueRight": 322,
+              "noteRow": 404,
+              "noteLeft": 20,
+              "reach": 3,
+              "ink": 0.62
+            },
+            "title": "BIRD WATCH: COOKIE",
+            "lines": [
+              {
+                "id": "bird",
+                "label": "BIRD",
+                "value": "TAG 18"
+              },
+              {
+                "id": "weekdays",
+                "label": "MON TO FRI",
+                "value": "4 PM HERE"
+              },
+              {
+                "id": "saturday",
+                "label": "SATURDAY",
+                "value": "4:02 PM HERE"
+              },
+              {
+                "id": "before",
+                "label": "BEFORE MONDAY",
+                "value": "GARDEN ONLY"
+              }
+            ],
+            "label": "The rangers' log, from Jarrah",
+            "note": "Royal Botanic Garden. Here = the Opera House stage."
+          },
+          "readTask": "Tap each paper to read it.",
+          "compareTask": "Tap the line that does not match.",
+          "checkLabel": "THESE DO NOT MATCH"
+        },
+        "talk": {
+          "speaker": "jarrah_williams",
+          "portrait": "assets/seasons/season_08_sydney/characters/jarrah_base.webp",
+          "goal": "Hear Jarrah about Cookie.",
+          "before": {
+            "lines": [
+              {
+                "by": "speaker",
+                "text": "I came from the garden. Cookie flew here again."
+              },
+              {
+                "by": "speaker",
+                "text": "Priya says Cookie always comes to this stage."
+              },
+              {
+                "by": "speaker",
+                "text": "But our Bird Watch log says something else."
+              },
+              {
+                "by": "detective",
+                "text": "Then let us read both, line by line."
+              }
+            ]
+          }
+        },
+        "discovery": {
+          "type": "deduction",
+          "title": "TAUGHT TO COME AT FOUR",
+          "detail": "Cookie only came after Monday. Someone fed her here on purpose."
+        }
+      }
+    },
+    {
+      "missionId": "s8_ep04_m3",
+      "slot": "m3",
+      "placeId": "s8_sydney.forecourt_stage",
+      "puzzle": {
+        "paletteId": "trace_deduction",
+        "surface": "mission",
+        "engineTable": "deductions",
+        "missionType": "multipleChoice",
+        "answerSpec": {
+          "answer": "gate_bench",
+          "options": [
+            {
+              "id": "gate_bench",
+              "label": "The bench by the side gate"
+            },
+            {
+              "id": "cafe_bench",
+              "label": "The bench by the café",
+              "feedback": "The seed shells do not go there. Follow them."
+            },
+            {
+              "id": "chairs",
+              "label": "The front row of chairs",
+              "feedback": "No feather and no shells there. Read the notes again."
+            }
+          ]
+        },
+        "assetNeeds": [
+          "s8_sydney.asset.c04_stage_traces"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "Traces read (DeductionScene) on the forecourt by the stage: a trail of sunflower seed shells, a white cockatoo feather and a little heap of spilled seeds, all on the ground by the bench next to the stage's side gate (the performers' gate). The bench by the cafe and the front row of chairs are clean. The 'Please do not feed the birds' sign is an empty place that teaches its words.",
+          "Gives c3 THE KANGAROO PIN: once the bench is chosen, Ruby finds a little gold kangaroo pin under it. The pin's kangaroo stands on a little wave (a detail Case 05 uses to match it to a Board School hat).",
+          "measured on the made picture's 50-px grid sheet (2026-12-07)",
+          "The round 'do not feed the birds' sign the prompt asked for is not drawn on the made picture (only a round lamp globe stands there); its 'other' spot was left out."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s8_ep04_c1",
+          "use": "answerDerivation",
+          "note": "Mick: he sat on a bench and fed her seeds."
+        },
+        {
+          "ref": "s8_ep03_c3",
+          "use": "textMention",
+          "note": "Sunflower seeds, bought at the coffee cart with the glass stone."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s8_ep04_c3",
+        "evidence": "s8_ep04_e3"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "application",
+        "objective": "루비의 메모(A trail of seed shells goes to a bench. A white feather lies under that bench.)를 읽고 흔적 세 가지를 확인한 뒤, 그 남자가 앉았던 벤치를 고른다.",
+        "skill": "sentenceMeaning",
+        "expressions": [
+          "under that bench",
+          "by the side gate"
+        ]
+      },
+      "play": {
+        "title": "Where Did He Sit?",
+        "location": "THE FORECOURT STAGE",
+        "story": [
+          "Mick said he sat on a bench.",
+          "But there are many benches here.",
+          "Ruby kneels down. \"Look at the ground!\""
+        ],
+        "letterIntro": "Ruby's notes:",
+        "letter": "He fed Cookie sunflower seeds, Monday to Friday.\nBirds drop the shells.\nA trail of seed shells goes to one bench.\nA white feather lies under that bench.\nSpilled seeds lie next to a small gate.\nWhere did he sit?",
+        "question": "Where did the man in the green hat sit?",
+        "hints": [
+          "Tap the shells, the feather and the seeds.",
+          "Where does the trail stop? Which bench has the feather?"
+        ],
+        "successMessage": "He sat on the bench by the side gate!",
+        "transition": [
+          "Ruby looks under the bench.",
+          "Something small and gold shines in the shells.",
+          "\"A kangaroo pin! Like on the green hat!\"",
+          "Priya points. \"That side gate is for performers.\""
+        ],
+        "mapX": 0.56,
+        "mapY": 0.36,
+        "clue": {
+          "title": "The Kangaroo Pin",
+          "value": "UNDER THE BENCH · BY THE PERFORMERS' GATE",
+          "note": "A little gold kangaroo pin was under the bench. The kangaroo stands on a little wave.",
+          "symbol": "button"
+        },
+        "evidence": {
+          "name": "The Kangaroo Pin",
+          "icon": "button",
+          "description": "A little gold kangaroo pin. The kangaroo stands on a little wave.",
+          "inscription": "Under the bench by the gate for performers."
+        },
+        "traces": {
+          "picture": {
+            "file": "assets/seasons/season_08_sydney/cases/case_04/stage_traces.webp",
+            "pixels": {
+              "width": 1536,
+              "height": 1024
+            },
+            "measuredOn": "sha256:30428f7747a12b0e52071da572b86c3a4d0dd79093456f4ad041e7ad1e57181a"
+          },
+          "place": "The forecourt, by the stage",
+          "task": "Look for three things in Ruby's notes.",
+          "chooseTask": "Where did he sit? Tap the place.",
+          "missLine": "Nothing here. Look at the ground.",
+          "notPlaceLine": "Where could a man sit? Tap a place.",
+          "guideAt": [
+            400,
+            950
+          ],
+          "clues": [
+            {
+              "id": "shells",
+              "label": "Seed shells",
+              "areas": [
+                [
+                  620,
+                  915,
+                  1000,
+                  1004
+                ],
+                [
+                  860,
+                  780,
+                  1190,
+                  915
+                ]
+              ],
+              "mark": [
+                1000,
+                900
+              ],
+              "line": "A trail of seed shells goes to one bench."
+            },
+            {
+              "id": "feather",
+              "label": "A white feather",
+              "areas": [
+                [
+                  1200,
+                  700,
+                  1335,
+                  805
+                ]
+              ],
+              "mark": [
+                1265,
+                725
+              ],
+              "line": "A white feather lies under that bench."
+            },
+            {
+              "id": "seeds",
+              "label": "Spilled seeds",
+              "areas": [
+                [
+                  1340,
+                  750,
+                  1490,
+                  850
+                ]
+              ],
+              "mark": [
+                1415,
+                800
+              ],
+              "line": "Spilled seeds lie next to a small gate."
+            }
+          ],
+          "places": [
+            {
+              "optionId": "gate_bench",
+              "areas": [
+                [
+                  1165,
+                  570,
+                  1400,
+                  698
+                ]
+              ],
+              "mark": [
+                1280,
+                625
+              ]
+            },
+            {
+              "optionId": "cafe_bench",
+              "areas": [
+                [
+                  0,
+                  575,
+                  215,
+                  700
+                ]
+              ],
+              "mark": [
+                105,
+                640
+              ]
+            },
+            {
+              "optionId": "chairs",
+              "areas": [
+                [
+                  320,
+                  600,
+                  890,
+                  850
+                ]
+              ],
+              "mark": [
+                600,
+                720
+              ]
+            }
+          ],
+          "others": [
+            {
+              "label": "The stage",
+              "areas": [
+                [
+                  790,
+                  310,
+                  1250,
+                  565
+                ]
+              ],
+              "line": "The empty stage. Look at the ground."
+            }
+          ],
+          "inside": [
+            10,
+            10,
+            1526,
+            1014
+          ],
+          "opening": [
+            10,
+            120,
+            1526,
+            1014
+          ],
+          "rereadLetter": true
+        },
+        "talk": {
+          "speaker": "pearl_walker",
+          "portrait": "assets/seasons/season_08_sydney/characters/pearl_base.webp",
+          "goal": "Show Nan Pearl the pin.",
+          "after": {
+            "lines": [
+              {
+                "by": "speaker",
+                "text": "A gold kangaroo on a little wave."
+              },
+              {
+                "by": "speaker",
+                "text": "Fair dinkum, I have seen this pin before."
+              },
+              {
+                "by": "detective",
+                "text": "Where, Nan Pearl?"
+              },
+              {
+                "by": "speaker",
+                "text": "I cannot remember. My old head!"
+              }
+            ]
+          }
+        },
+        "discovery": {
+          "type": "evidenceFound",
+          "title": "A PIN UNDER THE BENCH",
+          "detail": "The feeder lost his kangaroo pin by the side gate.",
+          "showEvidence": true
+        }
+      }
+    }
+  ],
+  "final": {
+    "missionId": "s8_ep04_final",
+    "slot": "final",
+    "placeId": "s8_sydney.forecourt_stage",
+    "puzzle": {
+      "paletteId": "order_sequence",
+      "surface": "finalMission",
+      "engineTable": null,
+      "missionType": "sequence",
+      "answerSpec": {
+        "answer": "buy,feed,trick,take",
+        "options": [
+          {
+            "id": "trick",
+            "label": "Show day (Saturday), 4:00 PM · The Vanishing Rainbow trick"
+          },
+          {
+            "id": "always",
+            "label": "Before Monday, 4 PM · Cookie visits the stage every day"
+          },
+          {
+            "id": "buy",
+            "label": "Sunday, 6 days before the show · Glass and seeds are bought"
+          },
+          {
+            "id": "take",
+            "label": "Show day (Saturday), 4:02 PM · Cookie takes the glass stone"
+          },
+          {
+            "id": "feed",
+            "label": "Monday to Friday, 4 PM · He feeds Cookie"
+          }
+        ],
+        "codeLength": 4
+      },
+      "assetNeeds": [],
+      "status": "ready",
+      "notes": [
+        "The plan in order, from the case's cards and Case 03's buyer (s8_ep03_c3): last Sunday 11 AM the glass stone and seeds bought; Monday to Friday 4 PM Cookie fed at the stage (c1); Saturday 4:00 PM the trick; 4:02 PM Cookie takes the glass stone. 'Before Monday: Cookie comes to the stage' is a decoy: the Bird Watch log (c2) says she never did.",
+        "e4 Who Knew 4:00?: the plan needed the trick time. Priya gave her run sheet out two weeks before the concert, to four people only (Max, Nan, Brodie, Priya); it was also their backstage pass. All four came to Friday's 2 PM rehearsal too. So the four knew 4:00 well before the feeding began on Monday. The backstage pass keeps Case 03's thread: the opal's box waited backstage from 3 PM, so any of the four could have swapped it; Max says he was fooled too.",
+        "Its transition is the 04→05 handoff: Nan remembers where she saw the pin, on the green hats at Brodie's surf school at Bondi."
+      ]
+    },
+    "clueInputs": [
+      {
+        "ref": "s8_ep03_c3",
+        "use": "answerDerivation",
+        "note": "Last Sunday, 11 AM: the glass stone and the seeds were bought."
+      },
+      {
+        "ref": "s8_ep04_c1",
+        "use": "answerDerivation",
+        "note": "Monday to Friday, 4 PM: he fed Cookie."
+      },
+      {
+        "ref": "s8_ep04_c2",
+        "use": "answerDerivation",
+        "note": "Before Monday, Cookie never came: the decoy card."
+      },
+      {
+        "ref": "s8_ep03_e4",
+        "use": "textMention",
+        "note": "Someone planned it: the bird took glass bought six days before."
+      }
+    ],
+    "clueOutputs": {
+      "evidence": "s8_ep04_e4"
+    },
+    "learning": {
+      "dependency": "essential",
+      "level": "comprehension",
+      "objective": "수첩과 프리야의 말을 읽고 계획을 순서대로 놓는다(유리와 씨앗 구입 → 월~금 먹이 주기 → 마술 → 4시 2분). 월요일 전 카드는 넣지 않는다.",
+      "skill": "grammarInContext",
+      "expressions": [
+        "six days before",
+        "Monday to Friday"
+      ]
+    },
+    "play": {
+      "title": "The Plan in Order",
+      "location": "THE FORECOURT STAGE",
+      "story": [
+        "The afternoon sun is hot on the harbour.",
+        "Priya sits on the edge of the stage.",
+        "\"Someone planned all of this,\" says Ruby."
+      ],
+      "letterIntro": "Your notebook, and Priya's words:",
+      "letter": "Show day (Saturday), 4:02 PM: Cookie took the glass stone.\nSunday, 6 days before the show, 11 AM: the glass and seeds were bought.\nShow day (Saturday), 4:00 PM: the Vanishing Rainbow trick.\nMonday to Friday, 4 PM: he fed Cookie here.\nBefore Monday, Cookie never came here.\n\nPRIYA: The trick time was a secret.\nOnly four people had my run sheet.\nIt was their backstage pass too.",
+      "question": "Put the plan in order. One card never happened. Leave it out.",
+      "hints": [
+        "Start with the Sunday, six days before the show.",
+        "Cookie never came before Monday. Leave that card out."
+      ],
+      "successMessage": "The plan is in order!",
+      "transition": [
+        "He knew the trick was at 4:00.",
+        "Nan Pearl looks at the pin again.",
+        "\"Now I remember! Green hats with this pin.\"",
+        "\"They hang at Brodie's surf school. At Bondi!\""
+      ],
+      "orderFeedback": "Not yet. One card never happened: check the Bird Watch log. Then start with last Sunday.",
+      "mapX": 0.56,
+      "mapY": 0.35,
+      "evidence": {
+        "name": "Who Knew 4:00?",
+        "icon": "clock",
+        "description": "The plan needed the trick time. Only four people knew it.",
+        "inscription": "Only four had the run sheet. Max, Nan, Brodie and Priya."
+      },
+      "ending": [
+        {
+          "by": "speaker",
+          "text": "I gave my run sheet out two weeks ago.",
+          "speaker": "priya_shah",
+          "portrait": "assets/seasons/season_08_sydney/characters/priya_base.webp"
+        },
+        {
+          "by": "speaker",
+          "text": "Only four people got it: Max, Nan, Brodie and me.",
+          "speaker": "priya_shah",
+          "portrait": "assets/seasons/season_08_sydney/characters/priya_base.webp"
+        },
+        {
+          "by": "speaker",
+          "text": "We all came to Friday's rehearsal too.",
+          "speaker": "priya_shah",
+          "portrait": "assets/seasons/season_08_sydney/characters/priya_base.webp"
+        },
+        {
+          "by": "detective",
+          "text": "The bird had to come at four. So he knew.",
+          "evidence": "s8_ep04_e4"
+        },
+        {
+          "by": "speaker",
+          "text": "Brodie and I argued there. About selling my opal.",
+          "speaker": "pearl_walker",
+          "portrait": "assets/seasons/season_08_sydney/characters/pearl_base.webp"
+        },
+        {
+          "by": "speaker",
+          "text": "Only we four could go backstage. Max says he was fooled too.",
+          "speaker": "priya_shah",
+          "portrait": "assets/seasons/season_08_sydney/characters/priya_base.webp"
+        },
+        {
+          "by": "narrator",
+          "text": "Whose hat lost the kangaroo pin?"
+        }
+      ]
+    }
+  },
+  "hook": "Why did the bird come at exactly four?",
+  "learningGoal": {
+    "title": "Agreeing answers, two records and reading traces",
+    "titleKo": "같은 진술 찾기·두 기록 비교·흔적 읽기"
+  },
+  "play": {
+    "objectives": [
+      "Find who fed the bird.",
+      "Check the Bird Watch log.",
+      "Find where the feeder sat.",
+      "Put the plan in order."
+    ],
+    "intro": [
+      "Sunday, 3:45 PM. The Opera House, Sydney.",
+      "The glass stone was bought for a bird friend.",
+      "Which bird? And why at four o'clock?",
+      "The Sails Café is next to the stage.",
+      "Ruby waves from a table. \"G'day, mate!\""
+    ],
+    "caseSummary": "A man in a green bucket hat fed Cookie. He came at 4 PM, Monday to Friday. Tess and Mick saw him. The Bird Watch log says Cookie never came before Monday. So he taught her to come at 4. He sat on the bench by the side gate. His kangaroo pin fell under it. Two weeks before, Priya gave out her run sheet. Only four people got it: Max, Nan, Brodie and Priya. Only they knew the trick time. Only they could go backstage. Nan saw the pin on Brodie's hats.",
+    "place": "THE OPERA HOUSE FORECOURT, SYDNEY",
+    "keyWords": [
+      "cockatoo",
+      "feed",
+      "Bird Watch log",
+      "kangaroo pin",
+      "run sheet"
+    ],
+    "glossary": {
+      "agree": "(의견이) 같다",
+      "argued": "말다툼했다",
+      "arvo": "오후(호주 말)",
+      "bench": "벤치, 긴 의자",
+      "bloke": "남자, 사람(호주 말)",
+      "botanic": "식물의(Botanic Garden = 식물원)",
+      "bought": "샀다(buy의 과거)",
+      "bucket": "양동이(bucket hat = 벙거지 모자)",
+      "clipboard": "클립보드(종이 끼우는 판)",
+      "cockatoo": "코카투(흰 앵무새)",
+      "deckhand": "갑판원(배에서 일하는 사람)",
+      "dinkum": "진짜(fair dinkum = 정말이야)",
+      "earliest": "가장 이른",
+      "edge": "가장자리",
+      "exactly": "정확히",
+      "feather": "깃털",
+      "fed": "먹이를 주었다(feed의 과거)",
+      "feed": "먹이를 주다",
+      "feeder": "먹이를 주는 사람",
+      "fell": "떨어졌다(fall의 과거)",
+      "ferry": "여객선, 페리",
+      "flew": "날아갔다(fly의 과거)",
+      "flies": "날아가다",
+      "forecourt": "앞마당",
+      "g'day": "안녕(호주식 인사)",
+      "gasps": "숨을 헉 들이쉬다",
+      "gate": "작은 문",
+      "glass": "유리",
+      "grab": "잡다, 집다",
+      "harbour": "항구",
+      "kangaroo": "캥거루",
+      "kneels": "무릎을 꿇다",
+      "knew": "알았다(know의 과거)",
+      "lands": "내려앉다",
+      "lie": "놓여 있다",
+      "lies": "놓여 있다",
+      "log": "기록, 일지",
+      "lost": "잃어버렸다(lose의 과거)",
+      "match": "일치하다",
+      "mate": "친구(호주 말)",
+      "nobody": "아무도 ~않다",
+      "o'clock": "~시 정각",
+      "opal": "오팔(보석)",
+      "performer": "공연자",
+      "pin": "핀(배지)",
+      "planned": "계획했다",
+      "purpose": "목적(on purpose = 일부러)",
+      "rainbow": "무지개",
+      "ranger": "공원 관리인",
+      "rangers": "공원 관리인",
+      "rehearsal": "리허설(미리 해 보는 연습)",
+      "report": "보고서",
+      "sails": "돛",
+      "sat": "앉았다(sit의 과거)",
+      "saw": "보았다(see의 과거)",
+      "secret": "비밀",
+      "seed": "씨앗",
+      "sheet": "종이 한 장(run sheet = 공연 진행표)",
+      "shell": "껍질",
+      "since": "~부터, ~이후로",
+      "spilled": "쏟아진",
+      "stage": "무대",
+      "stone": "돌",
+      "sunflower": "해바라기",
+      "sunglasses": "선글라스",
+      "tag": "꼬리표, 표식",
+      "taught": "가르쳤다(teach의 과거)",
+      "took": "가져갔다(take의 과거)",
+      "trail": "줄지어 난 자국",
+      "trick": "마술, 속임수",
+      "vanishing": "사라지는",
+      "visitor": "방문자",
+      "weekday": "평일",
+      "wing": "날개",
+      "worries": "걱정(no worries = 괜찮아)",
+      "performers": "공연자들",
+      "cookie": "쿠키(앵무새 이름)",
+      "bird": "새",
+      "came": "왔다(come의 과거)",
+      "opera": "오페라",
+      "cap": "모자",
+      "found": "찾았다(find의 과거)",
+      "busy": "바쁜",
+      "run": "운영하다; 달리다(run sheet 진행표)",
+      "notebook": "수첩",
+      "sign": "안내판",
+      "never": "한 번도 ~않다",
+      "clock": "시계",
+      "compare": "비교하다",
+      "detective": "탐정",
+      "easy": "쉬운(Too easy! = 식은 죽 먹기!)",
+      "wrote": "썼다(write의 과거)",
+      "garden": "정원",
+      "letter": "편지; 글자",
+      "else": "그 밖의",
+      "row": "줄",
+      "round": "둥근",
+      "empty": "빈",
+      "nan": "할머니",
+      "wave": "손을 흔들다",
+      "fair": "공정한(fair go = 공평하게 봐 줘)",
+      "remember": "기억하다",
+      "order": "순서",
+      "hang": "걸려 있다",
+      "surf": "파도타기",
+      "school": "학교(Board School = 서핑 학교)",
+      "bondi": "본다이(시드니의 해변)",
+      "sell": "팔다",
+      "backstage": "무대 뒤",
+      "gave": "주었다(give의 과거)",
+      "got": "받았다(get의 과거)",
+      "fool": "속이다",
+      "visit": "방문하다, 찾아오다",
+      "gold": "금빛",
+      "shine": "빛나다",
+      "went": "갔다(go의 과거)"
+    }
+  },
+  "notes": [
+    "Season 8 Case 04 (planned, not generated). Takes s8_ep03_c3 (M1 mention, M3 mention, final: the green-hat buyer and the seeds), s8_ep03_e3 (M1 mention: the green hat) and s8_ep03_e4 (final mention: someone planned it). Gives c1 HE FED COOKIE AT 4 PM (M1), c2 ONLY SINCE MONDAY (M2), c3 THE KANGAROO PIN (M3); e1 What Tess and Mick Saw, e2 The Bird Watch Log, e3 The Kangaroo Pin, e4 Who Knew 4:00? (final).",
+    "Kinds: witness_compare (contract: evidence_talk, changed: see M1 notes), record_mismatch, trace_deduction, order_sequence. Reading puzzles: record_mismatch and order_sequence, as the grid.",
+    "03→04: opens Sunday 3:45 PM at the Sails Café (Case 03 ended: the cafe by the stage sees the birds every day). 04→05: Nan remembers the pin on the green hats at Brodie's surf school at Bondi.",
+    "Australian culture in the play: the sign 'Please do not feed the birds' (Tess's answer, a place in the traces), G'day, mate, arvo, bloke, No worries, Too easy, Fair dinkum. Tess and Mick are made up, each with a portrait. mapX/mapY are planned positions on the Sydney map."
+  ]
+}

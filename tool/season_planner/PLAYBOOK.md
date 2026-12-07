@@ -15,6 +15,60 @@ at this stage (pictures are a later step).
 
 ---
 
+## Standing rules for every season (the user, 2026-12-07)
+
+These hold for every season from now on and override anything below.
+
+1. **Story logic first.** A child must never be stuck by a logic error, only
+   (at most) by English. Every case follows from the one before, every
+   mission from the one before it; each answer is fully deducible from what
+   the player has been shown. Before reporting, walk every mission as a
+   child: what do I know, what am I asked, can I reach the answer from the
+   screen alone?
+2. **Clue distance.** A clue or evidence card is used in the same case
+   (a later mission) or in the very next case — never two or more cases
+   later. A fact needed further on is given again by that case itself
+   (its own card, person or document). Scan every plan's clue ids for a gap
+   of 2 or more cases before reporting.
+3. **Level English.** Rookie ≤10 words a sentence (letters under 80 words),
+   Junior ≤15 words (A2–B1), Master ≤22 words (B1–B2); words chosen for the
+   level, not just shorter sentences. Count every line at every level.
+4. **Glossary covers what is on screen.** Every glossary word can be tapped
+   in every form the text uses (plural, past, -ing, -ly: `Episode.meaningOf`
+   finds the base word); no hyphenated keys (a tap never sees them); an
+   irregular or ambiguous form the lookup skips (rose, lay, left, saw ...)
+   gets its own entry.
+5. **The city's own culture.** Landmarks children love and the country's
+   real everyday culture carry the story and the puzzles, not just the
+   backdrops.
+6. **Every clue and evidence card is drawn.** Each evidence card gets its
+   own made picture (an asset whose `subject` is its id, a real illustration
+   in the season's style); never the ink-icon fallback or a generic,
+   clip-art or cheap-looking icon in the app. Two cards never share one
+   asset: give each its own picture. `plan_season.dart check` reports
+   `evidence_picture_missing` from Season 8. Clue cards stay word cards
+   (the user's decision, 2026-12-07: no clue pictures for now).
+7. **A different place, a different picture.** When missions happen in
+   different places (a stall vs the whole market, a show corner vs the
+   aquarium tunnel, a picnic vs the beach), each place has its own place
+   picture (`placeId`), and a talk's background is its own place. One
+   `placeId` always carries one place name (`play.location`);
+   `plan_season.dart check` reports `place_picture_shared` from Season 8.
+8. **Mostly hands-on play.** Across the season's 36 missions, about
+   60–70% are observation/manipulation (look round, search, dark room,
+   traces, spot the difference, picture choice, order, number entry) and
+   30–40% reading/deduction (witness compare, evidence talk, lens word,
+   record mismatch, text choice). From Season 9; Seasons 1–8 keep their mix.
+   The English still decides every answer.
+9. **A blank as long as its answer; a lens answer the child can see.**
+   A typed answer's blank (`play.prompt`) has one `_` per letter
+   (EIGHTEEN: `________`); `plan_season.dart check` reports
+   `blank_length` from Season 8. A lens mission (`play.inspect`) whose
+   label card asks about something too small in the room gives the card
+   its close-up picture (`labelPicture`, an existing evidence picture
+   when one shows it), so the child reads the answer off a picture, not
+   only off the card's small line.
+
 ## 0. Before writing anything
 
 1. `git status`; read `CLAUDE.md` (§20 gameplay, §22 for Paris).
@@ -125,7 +179,7 @@ example is the sandbox's `s9_sandbox/cases/s9_ep03/case.plan.json`.
 | `evidence_talk` (STEP 1) | `talks` · `examine` (mission, final) | talks with one person of the case, asks questions, and shows the notebook evidence each prompt asks for (a miss is never wrong) | `play.interview`: `speaker` (a character), `portrait` (optional), `goal`, `opening`, `questions` (`lines`, `requires`), `presents` (`prompt`, `accepted` evidence ids held by then, `lines`, `miss`; `offered` = two cards to pick from, `tell` after a second miss), `finishWhen` (every present); the answer is the talk's |
 
 The worked example of the STEP 1 engines is the sandbox's
-`test/sandbox/plans/s8_timeline/cases/s8_ep02/case.plan.json`.
+`test/sandbox/plans/s88_timeline/cases/s88_ep02/case.plan.json`.
 
 **In a historical season** every mission is a puzzle of the dossier (on its
 approved facts, or `fiction: true`), and `plan_season check` writes
@@ -229,9 +283,10 @@ it is planned in the manifest; without one, no face is shown.
 4. Wrong-answer lines point back to the text without giving the answer.
    Hints: the first says where to look, the second how to think. Neither
    says the answer.
-5. Long-range clues matter: a later case `recall`s or `answerDerivation`s
-   evidence from two or more cases before. Every case after Case 01 uses a
-   clue of an earlier case.
+5. Clues stay close (standing rule 2): a case `recall`s or
+   `answerDerivation`s evidence of its own earlier missions or of the case
+   just before, never further back. Every case after Case 01 uses a clue of
+   the case before.
 6. At least one final collects letters found in the case's missions and
    arranges them into a meaningful word.
 7. A final closes the case's question; its transition opens the next case.

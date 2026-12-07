@@ -1,0 +1,2681 @@
+{
+  "schemaVersion": 1,
+  "seasonId": "s8_sydney",
+  "tool": "tool/asset_pipeline/asset_pipeline.dart --wiring --write",
+  "checkedAgainst": "lib/ as of 2026-10-30 (SeasonContent.places, explores, investigations, dialogues, talkMissions, endings, ChoiceOption.picture, ArtAssets.seasonCovers, SeasonMap.bySeason, ArtAssets.evidencePictures, SeasonContent.storyScenes); wired: in assets/ now",
+  "counts": {
+    "wired": 111,
+    "wired_when_made": 0,
+    "ready_to_wire": 38,
+    "blocked": 0,
+    "not_supported": 0
+  },
+  "assets": [
+    {
+      "assetId": "s8_sydney.asset.cover",
+      "type": "cover",
+      "subject": "s8_sydney.cover",
+      "caseIds": [],
+      "outputPath": "assets/seasons/season_08_sydney/cover/season8_cover_sydney.webp",
+      "status": "ready_to_wire",
+      "screen": "World Map season board and the Detective Archives file strip",
+      "field": "ArtAssets.seasonCovers['s8_sydney'] (SeasonCover: file, pixels, crop, push, archiveLook) in lib/widgets/art_assets.dart",
+      "via": "libEdit",
+      "note": "Not shown yet: one SeasonCover line in lib/ (file, pixels 1024×1536, crop, push, archiveLook chosen on the drawn picture). Shown by BoxFit.cover: full screen on the season board, a 2:1 band in the archive, a 56×72 thumbnail."
+    },
+    {
+      "assetId": "s8_sydney.asset.city_map",
+      "type": "map",
+      "subject": "s8_sydney.map",
+      "caseIds": [],
+      "outputPath": "assets/seasons/season_08_sydney/locations/map/sydney_map.webp",
+      "status": "ready_to_wire",
+      "screen": "Mission Map",
+      "field": "SeasonMap.bySeason['s8_sydney'] (artwork, pixels, aspect, landmarks, caseLandmarks) in lib/features/mission_map/map_world.dart",
+      "via": "libEdit",
+      "note": "Its landmarks are measured on the drawn map and written in lib/. Without a SeasonMap the season's Mission Map shows \"not ready\", so a released season needs this one."
+    },
+    {
+      "assetId": "s8_sydney.asset.prologue",
+      "type": "prologue",
+      "subject": "s8_sydney.prologue",
+      "caseIds": [],
+      "outputPath": "assets/seasons/season_08_sydney/cover/season8_prologue_night.webp",
+      "status": "wired",
+      "screen": "The season's opening, its first scene (SeasonPrologueScreen, CityNightHero)",
+      "field": "season.plan.json prologue.hero (file, pixels) → SeasonPrologue.hero",
+      "via": "generator",
+      "note": "Shown by the generated content: the opening plays once it has this picture (Season.playsPrologue)."
+    },
+    {
+      "assetId": "s8_sydney.asset.forecourt_stage",
+      "type": "place",
+      "subject": "s8_sydney.forecourt_stage",
+      "caseIds": [
+        "s8_ep01",
+        "s8_ep04"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/locations/forecourt_stage.webp",
+      "status": "wired",
+      "screen": "Mission scene: the place picture of its missions (PlaceArt, LandmarkArt.ofScene, PlaceScenery.scene)",
+      "field": "season.plan.json places[s8_sydney.forecourt_stage].file → SeasonContent.places['s8_sydney.forecourt_stage'] (ScenePlace); missions name it by sceneKey",
+      "via": "generator",
+      "missions": [
+        "s8_ep01_m1",
+        "s8_ep01_m3",
+        "s8_ep01_final",
+        "s8_ep04_m2",
+        "s8_ep04_m3",
+        "s8_ep04_final"
+      ],
+      "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
+    },
+    {
+      "assetId": "s8_sydney.asset.sails_cafe",
+      "type": "place",
+      "subject": "s8_sydney.sails_cafe",
+      "caseIds": [
+        "s8_ep01",
+        "s8_ep04"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/locations/sails_cafe.webp",
+      "status": "wired",
+      "screen": "Mission scene: the place picture of its missions (PlaceArt, LandmarkArt.ofScene, PlaceScenery.scene)",
+      "field": "season.plan.json places[s8_sydney.sails_cafe].file → SeasonContent.places['s8_sydney.sails_cafe'] (ScenePlace); missions name it by sceneKey",
+      "via": "generator",
+      "missions": [
+        "s8_ep01_m2",
+        "s8_ep04_m1"
+      ],
+      "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
+    },
+    {
+      "assetId": "s8_sydney.asset.opera_steps_nye",
+      "type": "place",
+      "subject": "s8_sydney.opera_steps_nye",
+      "caseIds": [
+        "s8_ep12"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/locations/opera_steps_nye.webp",
+      "status": "wired",
+      "screen": "Mission scene: the place picture of its missions (PlaceArt, LandmarkArt.ofScene, PlaceScenery.scene)",
+      "field": "season.plan.json places[s8_sydney.opera_steps_nye].file → SeasonContent.places['s8_sydney.opera_steps_nye'] (ScenePlace); missions name it by sceneKey",
+      "via": "generator",
+      "missions": [
+        "s8_ep12_m1",
+        "s8_ep12_m2",
+        "s8_ep12_m3",
+        "s8_ep12_final"
+      ],
+      "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
+    },
+    {
+      "assetId": "s8_sydney.asset.garden_lawn",
+      "type": "place",
+      "subject": "s8_sydney.garden_lawn",
+      "caseIds": [
+        "s8_ep02"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/locations/garden_lawn.webp",
+      "status": "wired",
+      "screen": "Mission scene: the place picture of its missions (PlaceArt, LandmarkArt.ofScene, PlaceScenery.scene)",
+      "field": "season.plan.json places[s8_sydney.garden_lawn].file → SeasonContent.places['s8_sydney.garden_lawn'] (ScenePlace); missions name it by sceneKey",
+      "via": "generator",
+      "missions": [
+        "s8_ep02_m1",
+        "s8_ep02_m2"
+      ],
+      "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
+    },
+    {
+      "assetId": "s8_sydney.asset.big_fig",
+      "type": "place",
+      "subject": "s8_sydney.big_fig",
+      "caseIds": [
+        "s8_ep02"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/locations/big_fig.webp",
+      "status": "wired",
+      "screen": "Mission scene: the place picture of its missions (PlaceArt, LandmarkArt.ofScene, PlaceScenery.scene)",
+      "field": "season.plan.json places[s8_sydney.big_fig].file → SeasonContent.places['s8_sydney.big_fig'] (ScenePlace); missions name it by sceneKey",
+      "via": "generator",
+      "missions": [
+        "s8_ep02_m3",
+        "s8_ep02_final"
+      ],
+      "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
+    },
+    {
+      "assetId": "s8_sydney.asset.opal_shop",
+      "type": "place",
+      "subject": "s8_sydney.opal_shop",
+      "caseIds": [
+        "s8_ep03"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/locations/opal_shop.webp",
+      "status": "wired",
+      "screen": "Mission scene: the place picture of its missions (PlaceArt, LandmarkArt.ofScene, PlaceScenery.scene)",
+      "field": "season.plan.json places[s8_sydney.opal_shop].file → SeasonContent.places['s8_sydney.opal_shop'] (ScenePlace); missions name it by sceneKey",
+      "via": "generator",
+      "missions": [
+        "s8_ep03_m1"
+      ],
+      "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
+    },
+    {
+      "assetId": "s8_sydney.asset.rocks_market",
+      "type": "place",
+      "subject": "s8_sydney.rocks_market",
+      "caseIds": [
+        "s8_ep03"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/locations/rocks_market.webp",
+      "status": "wired",
+      "screen": "Mission scene: the place picture of its missions (PlaceArt, LandmarkArt.ofScene, PlaceScenery.scene)",
+      "field": "season.plan.json places[s8_sydney.rocks_market].file → SeasonContent.places['s8_sydney.rocks_market'] (ScenePlace); missions name it by sceneKey",
+      "via": "generator",
+      "missions": [
+        "s8_ep03_m2",
+        "s8_ep03_final"
+      ],
+      "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
+    },
+    {
+      "assetId": "s8_sydney.asset.bondi_sand",
+      "type": "place",
+      "subject": "s8_sydney.bondi_sand",
+      "caseIds": [
+        "s8_ep05"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/locations/bondi_sand.webp",
+      "status": "wired",
+      "screen": "Mission scene: the place picture of its missions (PlaceArt, LandmarkArt.ofScene, PlaceScenery.scene)",
+      "field": "season.plan.json places[s8_sydney.bondi_sand].file → SeasonContent.places['s8_sydney.bondi_sand'] (ScenePlace); missions name it by sceneKey",
+      "via": "generator",
+      "missions": [
+        "s8_ep05_m1",
+        "s8_ep05_m2",
+        "s8_ep05_m3",
+        "s8_ep05_final"
+      ],
+      "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
+    },
+    {
+      "assetId": "s8_sydney.asset.bondi_christmas",
+      "type": "place",
+      "subject": "s8_sydney.bondi_christmas",
+      "caseIds": [
+        "s8_ep08"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/locations/bondi_christmas.webp",
+      "status": "wired",
+      "screen": "Mission scene: the place picture of its missions (PlaceArt, LandmarkArt.ofScene, PlaceScenery.scene)",
+      "field": "season.plan.json places[s8_sydney.bondi_christmas].file → SeasonContent.places['s8_sydney.bondi_christmas'] (ScenePlace); missions name it by sceneKey",
+      "via": "generator",
+      "missions": [
+        "s8_ep08_m1"
+      ],
+      "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
+    },
+    {
+      "assetId": "s8_sydney.asset.surf_club",
+      "type": "place",
+      "subject": "s8_sydney.surf_club",
+      "caseIds": [
+        "s8_ep06"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/locations/surf_club.webp",
+      "status": "wired",
+      "screen": "Mission scene: the place picture of its missions (PlaceArt, LandmarkArt.ofScene, PlaceScenery.scene)",
+      "field": "season.plan.json places[s8_sydney.surf_club].file → SeasonContent.places['s8_sydney.surf_club'] (ScenePlace); missions name it by sceneKey",
+      "via": "generator",
+      "missions": [
+        "s8_ep06_m1",
+        "s8_ep06_m2",
+        "s8_ep06_m3",
+        "s8_ep06_final"
+      ],
+      "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
+    },
+    {
+      "assetId": "s8_sydney.asset.zoo_path",
+      "type": "place",
+      "subject": "s8_sydney.zoo_path",
+      "caseIds": [
+        "s8_ep07"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/locations/zoo_path.webp",
+      "status": "wired",
+      "screen": "Mission scene: the place picture of its missions (PlaceArt, LandmarkArt.ofScene, PlaceScenery.scene)",
+      "field": "season.plan.json places[s8_sydney.zoo_path].file → SeasonContent.places['s8_sydney.zoo_path'] (ScenePlace); missions name it by sceneKey",
+      "via": "generator",
+      "missions": [
+        "s8_ep07_m1"
+      ],
+      "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
+    },
+    {
+      "assetId": "s8_sydney.asset.prop_tent",
+      "type": "place",
+      "subject": "s8_sydney.prop_tent",
+      "caseIds": [
+        "s8_ep07"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/locations/prop_tent.webp",
+      "status": "wired",
+      "screen": "Mission scene: the place picture of its missions (PlaceArt, LandmarkArt.ofScene, PlaceScenery.scene)",
+      "field": "season.plan.json places[s8_sydney.prop_tent].file → SeasonContent.places['s8_sydney.prop_tent'] (ScenePlace); missions name it by sceneKey",
+      "via": "generator",
+      "missions": [
+        "s8_ep07_m3",
+        "s8_ep07_final"
+      ],
+      "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
+    },
+    {
+      "assetId": "s8_sydney.asset.aquarium_tunnel",
+      "type": "place",
+      "subject": "s8_sydney.aquarium_tunnel",
+      "caseIds": [
+        "s8_ep09"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/locations/aquarium_tunnel.webp",
+      "status": "wired",
+      "screen": "Mission scene: the place picture of its missions (PlaceArt, LandmarkArt.ofScene, PlaceScenery.scene)",
+      "field": "season.plan.json places[s8_sydney.aquarium_tunnel].file → SeasonContent.places['s8_sydney.aquarium_tunnel'] (ScenePlace); missions name it by sceneKey",
+      "via": "generator",
+      "missions": [
+        "s8_ep09_m1"
+      ],
+      "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
+    },
+    {
+      "assetId": "s8_sydney.asset.luna_park_night",
+      "type": "place",
+      "subject": "s8_sydney.luna_park_night",
+      "caseIds": [
+        "s8_ep10"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/locations/luna_park_night.webp",
+      "status": "wired",
+      "screen": "Mission scene: the place picture of its missions (PlaceArt, LandmarkArt.ofScene, PlaceScenery.scene)",
+      "field": "season.plan.json places[s8_sydney.luna_park_night].file → SeasonContent.places['s8_sydney.luna_park_night'] (ScenePlace); missions name it by sceneKey",
+      "via": "generator",
+      "missions": [
+        "s8_ep10_m1",
+        "s8_ep10_m2",
+        "s8_ep10_m3",
+        "s8_ep10_final"
+      ],
+      "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
+    },
+    {
+      "assetId": "s8_sydney.asset.climb_base",
+      "type": "place",
+      "subject": "s8_sydney.climb_base",
+      "caseIds": [
+        "s8_ep11"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/locations/climb_base.webp",
+      "status": "wired",
+      "screen": "Mission scene: the place picture of its missions (PlaceArt, LandmarkArt.ofScene, PlaceScenery.scene)",
+      "field": "season.plan.json places[s8_sydney.climb_base].file → SeasonContent.places['s8_sydney.climb_base'] (ScenePlace); missions name it by sceneKey",
+      "via": "generator",
+      "missions": [
+        "s8_ep11_m1",
+        "s8_ep11_m2",
+        "s8_ep11_final"
+      ],
+      "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
+    },
+    {
+      "assetId": "s8_sydney.asset.climb_lockers",
+      "type": "place",
+      "subject": "s8_sydney.climb_lockers",
+      "caseIds": [
+        "s8_ep11"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/locations/climb_lockers.webp",
+      "status": "wired",
+      "screen": "Mission scene: the place picture of its missions (PlaceArt, LandmarkArt.ofScene, PlaceScenery.scene)",
+      "field": "season.plan.json places[s8_sydney.climb_lockers].file → SeasonContent.places['s8_sydney.climb_lockers'] (ScenePlace); missions name it by sceneKey",
+      "via": "generator",
+      "missions": [
+        "s8_ep11_m3"
+      ],
+      "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
+    },
+    {
+      "assetId": "s8_sydney.asset.char_ruby_base",
+      "type": "character",
+      "subject": "ruby_clarke",
+      "caseIds": [
+        "s8_ep01",
+        "s8_ep02",
+        "s8_ep03",
+        "s8_ep04",
+        "s8_ep05",
+        "s8_ep06",
+        "s8_ep07",
+        "s8_ep08",
+        "s8_ep09",
+        "s8_ep10",
+        "s8_ep11",
+        "s8_ep12"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/characters/ruby_base.webp",
+      "status": "wired",
+      "screen": "Talk before or after a mission (CaseTalk, case_talk.dart); Final ending (CaseTalk, case_talk.dart)",
+      "field": "SeasonContent.talkMissions → TalkSpeaker.portraits; SeasonContent.endings → EndingLine.portrait",
+      "via": "generator",
+      "missions": [
+        "s8_ep01_m2",
+        "s8_ep02_m2",
+        "s8_ep03_m3",
+        "s8_ep04_m1",
+        "s8_ep05_m1",
+        "s8_ep06_m2",
+        "s8_ep06_m3",
+        "s8_ep07_m3",
+        "s8_ep08_m1",
+        "s8_ep10_m1",
+        "s8_ep11_m1",
+        "s8_ep01_final",
+        "s8_ep02_final",
+        "s8_ep03_final",
+        "s8_ep05_final",
+        "s8_ep06_final",
+        "s8_ep07_final",
+        "s8_ep08_final",
+        "s8_ep09_final",
+        "s8_ep10_final",
+        "s8_ep11_final",
+        "s8_ep12_final"
+      ],
+      "note": "A face of the story (talk, ending): the mission plays without it, the line shows no face until it is made."
+    },
+    {
+      "assetId": "s8_sydney.asset.char_pearl_base",
+      "type": "character",
+      "subject": "pearl_walker",
+      "caseIds": [
+        "s8_ep01",
+        "s8_ep03",
+        "s8_ep04",
+        "s8_ep12"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/characters/pearl_base.webp",
+      "status": "wired",
+      "screen": "Talk with witnesses (DialogueInvestigation, dialogue_investigation.dart); Talk before or after a mission (CaseTalk, case_talk.dart); Final ending (CaseTalk, case_talk.dart)",
+      "field": "SeasonContent.dialogues → DialogueSpeaker.portrait; SeasonContent.talkMissions → TalkSpeaker.portraits; SeasonContent.endings → EndingLine.portrait",
+      "via": "generator",
+      "missions": [
+        "s8_ep01_m1",
+        "s8_ep01_m3",
+        "s8_ep03_m1",
+        "s8_ep04_m3",
+        "s8_ep12_m2",
+        "s8_ep01_final",
+        "s8_ep03_final",
+        "s8_ep04_final",
+        "s8_ep12_final"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s8_sydney.asset.char_max_base",
+      "type": "character",
+      "subject": "max_marvel",
+      "caseIds": [
+        "s8_ep01",
+        "s8_ep07",
+        "s8_ep09",
+        "s8_ep10",
+        "s8_ep11",
+        "s8_ep12"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/characters/max_base.webp",
+      "status": "wired",
+      "screen": "Talk with witnesses (DialogueInvestigation, dialogue_investigation.dart); Final ending (CaseTalk, case_talk.dart)",
+      "field": "SeasonContent.dialogues → DialogueSpeaker.portrait; SeasonContent.endings → EndingLine.portrait",
+      "via": "generator",
+      "missions": [
+        "s8_ep01_m1",
+        "s8_ep01_final",
+        "s8_ep09_final",
+        "s8_ep11_final",
+        "s8_ep12_final",
+        "s8_ep07_m2"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s8_sydney.asset.char_priya_base",
+      "type": "character",
+      "subject": "priya_shah",
+      "caseIds": [
+        "s8_ep01",
+        "s8_ep04",
+        "s8_ep10"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/characters/priya_base.webp",
+      "status": "wired",
+      "screen": "Talk before or after a mission (CaseTalk, case_talk.dart); Final ending (CaseTalk, case_talk.dart)",
+      "field": "SeasonContent.talkMissions → TalkSpeaker.portraits; SeasonContent.endings → EndingLine.portrait",
+      "via": "generator",
+      "missions": [
+        "s8_ep01_m1",
+        "s8_ep04_final",
+        "s8_ep10_final",
+        "s8_ep10_m2"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s8_sydney.asset.char_jarrah_base",
+      "type": "character",
+      "subject": "jarrah_williams",
+      "caseIds": [
+        "s8_ep02",
+        "s8_ep04"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/characters/jarrah_base.webp",
+      "status": "wired",
+      "screen": "Talk before or after a mission (CaseTalk, case_talk.dart); Final ending (CaseTalk, case_talk.dart)",
+      "field": "SeasonContent.talkMissions → TalkSpeaker.portraits; SeasonContent.endings → EndingLine.portrait",
+      "via": "generator",
+      "missions": [
+        "s8_ep02_m1",
+        "s8_ep02_m3",
+        "s8_ep04_m2",
+        "s8_ep02_final"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s8_sydney.asset.char_brodie_base",
+      "type": "character",
+      "subject": "brodie_walker",
+      "caseIds": [
+        "s8_ep05",
+        "s8_ep06",
+        "s8_ep07",
+        "s8_ep12"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/characters/brodie_base.webp",
+      "status": "wired",
+      "screen": "Talk before or after a mission (CaseTalk, case_talk.dart); Final ending (CaseTalk, case_talk.dart)",
+      "field": "SeasonContent.talkMissions → TalkSpeaker.portraits; SeasonContent.endings → EndingLine.portrait",
+      "via": "generator",
+      "missions": [
+        "s8_ep05_m2",
+        "s8_ep06_final",
+        "s8_ep05_m3",
+        "s8_ep06_m1",
+        "s8_ep07_m1",
+        "s8_ep12_m1",
+        "s8_ep12_m3",
+        "s8_ep05_final",
+        "s8_ep07_final",
+        "s8_ep12_final"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s8_sydney.asset.char_archie_base",
+      "type": "character",
+      "subject": "archie_nguyen",
+      "caseIds": [
+        "s8_ep08",
+        "s8_ep09"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/characters/archie_base.webp",
+      "status": "wired",
+      "screen": "Talk before or after a mission (CaseTalk, case_talk.dart); Final ending (CaseTalk, case_talk.dart); Talk with witnesses (DialogueInvestigation, dialogue_investigation.dart)",
+      "field": "SeasonContent.talkMissions → TalkSpeaker.portraits; SeasonContent.endings → EndingLine.portrait; SeasonContent.dialogues → DialogueSpeaker.portrait",
+      "via": "generator",
+      "missions": [
+        "s8_ep08_m2",
+        "s8_ep08_m3",
+        "s8_ep09_m1",
+        "s8_ep08_final",
+        "s8_ep09_final",
+        "s8_ep09_m3"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s8_sydney.asset.rainbow_heart",
+      "type": "object",
+      "subject": "s8_ep01_e3",
+      "caseIds": [
+        "s8_ep01",
+        "s8_ep12"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/objects/rainbow_heart.webp",
+      "status": "ready_to_wire",
+      "screen": "Notebook evidence card and its close look (EvidenceCard)",
+      "field": "ArtAssets.evidencePictures['s8_ep01_e3'] in lib/widgets/art_assets.dart (square: the round frame; no evidencePrints entry)",
+      "via": "libEdit",
+      "missions": [
+        "s8_ep01_m3"
+      ],
+      "note": "No SeasonContent table holds evidence pictures: a generated season needs one lib/ line per evidence id, or an engine table the generator could write. Planned for cases s8_ep01, s8_ep12: only s8_ep01_e3 is named; other evidence ids it stands for are not mapped."
+    },
+    {
+      "assetId": "s8_sydney.asset.opal_back",
+      "type": "object",
+      "subject": "s8_ep01_e3",
+      "caseIds": [
+        "s8_ep01",
+        "s8_ep03",
+        "s8_ep12"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/objects/opal_back.webp",
+      "status": "wired",
+      "screen": "Picture choice (question_widgets.dart)",
+      "field": "case JSON → ChoiceOption.picture",
+      "via": "generator",
+      "missions": [
+        "s8_ep01_m3",
+        "s8_ep12_m2"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing). As evidence s8_ep01_e3, its notebook card still needs one lib/ line (ArtAssets.evidencePictures)."
+    },
+    {
+      "assetId": "s8_sydney.asset.glass_stone",
+      "type": "object",
+      "subject": "s8_ep02_e4",
+      "caseIds": [
+        "s8_ep02",
+        "s8_ep03",
+        "s8_ep12"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/objects/glass_stone.webp",
+      "status": "wired",
+      "screen": "Picture choice (question_widgets.dart); Lens, its label card close-up (InspectScene, lens_inspect.dart)",
+      "field": "case JSON → ChoiceOption.picture; SeasonContent.inspections → InspectScene.labelPicture",
+      "via": "generator",
+      "missions": [
+        "s8_ep02_final",
+        "s8_ep03_m1"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing). As evidence s8_ep02_e4, its notebook card still needs one lib/ line (ArtAssets.evidencePictures)."
+    },
+    {
+      "assetId": "s8_sydney.asset.kevin",
+      "type": "object",
+      "subject": "s8_ep08_e4",
+      "caseIds": [
+        "s8_ep07",
+        "s8_ep08",
+        "s8_ep09",
+        "s8_ep10",
+        "s8_ep11",
+        "s8_ep12"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/objects/kevin.webp",
+      "status": "ready_to_wire",
+      "screen": "Notebook evidence card and its close look (EvidenceCard)",
+      "field": "ArtAssets.evidencePictures['s8_ep08_e4'] in lib/widgets/art_assets.dart (square: the round frame; no evidencePrints entry)",
+      "via": "libEdit",
+      "missions": [
+        "s8_ep08_final"
+      ],
+      "note": "No SeasonContent table holds evidence pictures: a generated season needs one lib/ line per evidence id, or an engine table the generator could write. Planned for cases s8_ep07, s8_ep08, s8_ep09, s8_ep10, s8_ep11, s8_ep12: only s8_ep08_e4 is named; other evidence ids it stands for are not mapped."
+    },
+    {
+      "assetId": "s8_sydney.asset.green_hat",
+      "type": "object",
+      "subject": "s8_ep03_e3",
+      "caseIds": [
+        "s8_ep03",
+        "s8_ep04",
+        "s8_ep05",
+        "s8_ep07"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/objects/green_hat.webp",
+      "status": "ready_to_wire",
+      "screen": "Notebook evidence card and its close look (EvidenceCard)",
+      "field": "ArtAssets.evidencePictures['s8_ep03_e3'] in lib/widgets/art_assets.dart (square: the round frame; no evidencePrints entry)",
+      "via": "libEdit",
+      "missions": [
+        "s8_ep03_m3"
+      ],
+      "note": "No SeasonContent table holds evidence pictures: a generated season needs one lib/ line per evidence id, or an engine table the generator could write. Planned for cases s8_ep03, s8_ep04, s8_ep05, s8_ep07: only s8_ep03_e3 is named; other evidence ids it stands for are not mapped."
+    },
+    {
+      "assetId": "s8_sydney.asset.c01_photo_table",
+      "type": "scene",
+      "subject": "s8_sydney.c01_photo_table",
+      "caseIds": [
+        "s8_ep01"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_01/photo_table.webp",
+      "status": "wired",
+      "screen": "",
+      "field": "",
+      "via": "generator",
+      "missions": [
+        "s8_ep01_m2"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s8_sydney.asset.c01_back_two",
+      "type": "object",
+      "subject": "s8_sydney.c01_back_two",
+      "caseIds": [
+        "s8_ep01"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_01/back_two.webp",
+      "status": "wired",
+      "screen": "Picture choice (question_widgets.dart)",
+      "field": "case JSON → ChoiceOption.picture",
+      "via": "generator",
+      "missions": [
+        "s8_ep01_m3"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s8_sydney.asset.c01_back_line",
+      "type": "object",
+      "subject": "s8_sydney.c01_back_line",
+      "caseIds": [
+        "s8_ep01"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_01/back_line.webp",
+      "status": "wired",
+      "screen": "Picture choice (question_widgets.dart)",
+      "field": "case JSON → ChoiceOption.picture",
+      "via": "generator",
+      "missions": [
+        "s8_ep01_m3"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s8_sydney.asset.c01_back_plain",
+      "type": "object",
+      "subject": "s8_sydney.c01_back_plain",
+      "caseIds": [
+        "s8_ep01"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_01/back_plain.webp",
+      "status": "wired",
+      "screen": "Picture choice (question_widgets.dart)",
+      "field": "case JSON → ChoiceOption.picture",
+      "via": "generator",
+      "missions": [
+        "s8_ep01_m3"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s8_sydney.asset.c01_sam_base",
+      "type": "character",
+      "subject": "s8_sydney.sam",
+      "caseIds": [
+        "s8_ep01"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/characters/sam_base.webp",
+      "status": "wired",
+      "screen": "Talk with witnesses (DialogueInvestigation, dialogue_investigation.dart)",
+      "field": "SeasonContent.dialogues → DialogueSpeaker.portrait",
+      "via": "generator",
+      "missions": [
+        "s8_ep01_m1"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s8_sydney.asset.ev_run_sheet",
+      "type": "document",
+      "subject": "s8_ep01_e1",
+      "caseIds": [
+        "s8_ep01",
+        "s8_ep02"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/objects/run_sheet.webp",
+      "status": "ready_to_wire",
+      "screen": "Notebook evidence card and its close look (EvidenceCard)",
+      "field": "ArtAssets.evidencePictures['s8_ep01_e1'] in lib/widgets/art_assets.dart (square: the round frame; no evidencePrints entry)",
+      "via": "libEdit",
+      "missions": [
+        "s8_ep01_m1"
+      ],
+      "note": "No SeasonContent table holds evidence pictures: a generated season needs one lib/ line per evidence id, or an engine table the generator could write. Planned for cases s8_ep01, s8_ep02: only s8_ep01_e1 is named; other evidence ids it stands for are not mapped."
+    },
+    {
+      "assetId": "s8_sydney.asset.ev_bird_photo",
+      "type": "object",
+      "subject": "s8_ep01_e2",
+      "caseIds": [
+        "s8_ep01",
+        "s8_ep02"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/objects/bird_photo.webp",
+      "status": "ready_to_wire",
+      "screen": "Notebook evidence card and its close look (EvidenceCard)",
+      "field": "ArtAssets.evidencePictures['s8_ep01_e2'] in lib/widgets/art_assets.dart (square: the round frame; no evidencePrints entry)",
+      "via": "libEdit",
+      "missions": [
+        "s8_ep01_m2"
+      ],
+      "note": "No SeasonContent table holds evidence pictures: a generated season needs one lib/ line per evidence id, or an engine table the generator could write. Planned for cases s8_ep01, s8_ep02: only s8_ep01_e2 is named; other evidence ids it stands for are not mapped."
+    },
+    {
+      "assetId": "s8_sydney.asset.ev_bird_flash",
+      "type": "object",
+      "subject": "s8_ep01_e4",
+      "caseIds": [
+        "s8_ep01",
+        "s8_ep02"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/objects/bird_flash.webp",
+      "status": "ready_to_wire",
+      "screen": "Notebook evidence card and its close look (EvidenceCard)",
+      "field": "ArtAssets.evidencePictures['s8_ep01_e4'] in lib/widgets/art_assets.dart (square: the round frame; no evidencePrints entry)",
+      "via": "libEdit",
+      "missions": [
+        "s8_ep01_final"
+      ],
+      "note": "No SeasonContent table holds evidence pictures: a generated season needs one lib/ line per evidence id, or an engine table the generator could write. Planned for cases s8_ep01, s8_ep02: only s8_ep01_e4 is named; other evidence ids it stands for are not mapped."
+    },
+    {
+      "assetId": "s8_sydney.asset.c02_lawn_traces",
+      "type": "scene",
+      "subject": "s8_sydney.c02_lawn_traces",
+      "caseIds": [
+        "s8_ep02"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_02/lawn_traces.webp",
+      "status": "wired",
+      "screen": "",
+      "field": "",
+      "via": "generator",
+      "missions": [
+        "s8_ep02_m2"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s8_sydney.asset.c02_fig_explore",
+      "type": "scene",
+      "subject": "s8_sydney.c02_fig_explore",
+      "caseIds": [
+        "s8_ep02"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_02/fig_explore.webp",
+      "status": "wired",
+      "screen": "Look round (SceneExplore, scene_explore.dart)",
+      "field": "SeasonContent.explores → ExploreScene.picture",
+      "via": "generator",
+      "missions": [
+        "s8_ep02_m3"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s8_sydney.asset.c02_hollow_high",
+      "type": "scene",
+      "subject": "s8_sydney.c02_hollow_high",
+      "caseIds": [
+        "s8_ep02"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_02/hollow_high.webp",
+      "status": "wired",
+      "screen": "Look round, its choice page (SceneExplore)",
+      "field": "SeasonContent.explores → ExplorePicture.picture",
+      "via": "generator",
+      "missions": [
+        "s8_ep02_m3"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s8_sydney.asset.c02_hollow_low",
+      "type": "scene",
+      "subject": "s8_sydney.c02_hollow_low",
+      "caseIds": [
+        "s8_ep02"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_02/hollow_low.webp",
+      "status": "wired",
+      "screen": "Look round, its choice page (SceneExplore)",
+      "field": "SeasonContent.explores → ExplorePicture.picture",
+      "via": "generator",
+      "missions": [
+        "s8_ep02_m3"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s8_sydney.asset.c02_hollow_side",
+      "type": "scene",
+      "subject": "s8_sydney.c02_hollow_side",
+      "caseIds": [
+        "s8_ep02"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_02/hollow_side.webp",
+      "status": "wired",
+      "screen": "Look round, its choice page (SceneExplore)",
+      "field": "SeasonContent.explores → ExplorePicture.picture",
+      "via": "generator",
+      "missions": [
+        "s8_ep02_m3"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s8_sydney.asset.c02_thing_cap",
+      "type": "object",
+      "subject": "s8_sydney.c02_thing_cap",
+      "caseIds": [
+        "s8_ep02"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_02/thing_cap.webp",
+      "status": "wired",
+      "screen": "Picture choice (question_widgets.dart)",
+      "field": "case JSON → ChoiceOption.picture",
+      "via": "generator",
+      "missions": [
+        "s8_ep02_final"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s8_sydney.asset.c02_thing_foil",
+      "type": "object",
+      "subject": "s8_sydney.c02_thing_foil",
+      "caseIds": [
+        "s8_ep02"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_02/thing_foil.webp",
+      "status": "wired",
+      "screen": "Picture choice (question_widgets.dart)",
+      "field": "case JSON → ChoiceOption.picture",
+      "via": "generator",
+      "missions": [
+        "s8_ep02_final"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s8_sydney.asset.c02_thing_spoon",
+      "type": "object",
+      "subject": "s8_sydney.c02_thing_spoon",
+      "caseIds": [
+        "s8_ep02"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_02/thing_spoon.webp",
+      "status": "wired",
+      "screen": "Picture choice (question_widgets.dart)",
+      "field": "case JSON → ChoiceOption.picture",
+      "via": "generator",
+      "missions": [
+        "s8_ep02_final"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s8_sydney.asset.ev_cookie_card",
+      "type": "document",
+      "subject": "s8_ep02_e1",
+      "caseIds": [
+        "s8_ep02",
+        "s8_ep03"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/objects/cookie_card.webp",
+      "status": "ready_to_wire",
+      "screen": "Notebook evidence card and its close look (EvidenceCard)",
+      "field": "ArtAssets.evidencePictures['s8_ep02_e1'] in lib/widgets/art_assets.dart (square: the round frame; no evidencePrints entry)",
+      "via": "libEdit",
+      "missions": [
+        "s8_ep02_m1"
+      ],
+      "note": "No SeasonContent table holds evidence pictures: a generated season needs one lib/ line per evidence id, or an engine table the generator could write. Planned for cases s8_ep02, s8_ep03: only s8_ep02_e1 is named; other evidence ids it stands for are not mapped."
+    },
+    {
+      "assetId": "s8_sydney.asset.ev_white_feather",
+      "type": "object",
+      "subject": "s8_ep02_e2",
+      "caseIds": [
+        "s8_ep02",
+        "s8_ep03"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/objects/white_feather.webp",
+      "status": "ready_to_wire",
+      "screen": "Notebook evidence card and its close look (EvidenceCard)",
+      "field": "ArtAssets.evidencePictures['s8_ep02_e2'] in lib/widgets/art_assets.dart (square: the round frame; no evidencePrints entry)",
+      "via": "libEdit",
+      "missions": [
+        "s8_ep02_m2"
+      ],
+      "note": "No SeasonContent table holds evidence pictures: a generated season needs one lib/ line per evidence id, or an engine table the generator could write. Planned for cases s8_ep02, s8_ep03: only s8_ep02_e2 is named; other evidence ids it stands for are not mapped."
+    },
+    {
+      "assetId": "s8_sydney.asset.ev_shiny_things",
+      "type": "object",
+      "subject": "s8_ep02_e3",
+      "caseIds": [
+        "s8_ep02",
+        "s8_ep03"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/objects/shiny_things.webp",
+      "status": "ready_to_wire",
+      "screen": "Notebook evidence card and its close look (EvidenceCard)",
+      "field": "ArtAssets.evidencePictures['s8_ep02_e3'] in lib/widgets/art_assets.dart (square: the round frame; no evidencePrints entry)",
+      "via": "libEdit",
+      "missions": [
+        "s8_ep02_m3"
+      ],
+      "note": "No SeasonContent table holds evidence pictures: a generated season needs one lib/ line per evidence id, or an engine table the generator could write. Planned for cases s8_ep02, s8_ep03: only s8_ep02_e3 is named; other evidence ids it stands for are not mapped."
+    },
+    {
+      "assetId": "s8_sydney.asset.c03_shop_lens",
+      "type": "scene",
+      "subject": "s8_sydney.c03_shop_lens",
+      "caseIds": [
+        "s8_ep03"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_03/shop_lens.webp",
+      "status": "wired",
+      "screen": "",
+      "field": "",
+      "via": "generator",
+      "missions": [
+        "s8_ep03_m1"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s8_sydney.asset.c03_market_explore",
+      "type": "scene",
+      "subject": "s8_sydney.c03_market_explore",
+      "caseIds": [
+        "s8_ep03"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_03/market_explore.webp",
+      "status": "wired",
+      "screen": "Look round (SceneExplore, scene_explore.dart)",
+      "field": "SeasonContent.explores → ExploreScene.picture",
+      "via": "generator",
+      "missions": [
+        "s8_ep03_m2"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s8_sydney.asset.c03_stall_stones",
+      "type": "scene",
+      "subject": "s8_sydney.c03_stall_stones",
+      "caseIds": [
+        "s8_ep03"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_03/stall_stones.webp",
+      "status": "wired",
+      "screen": "Look round, its choice page (SceneExplore)",
+      "field": "SeasonContent.explores → ExplorePicture.picture",
+      "via": "generator",
+      "missions": [
+        "s8_ep03_m2"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s8_sydney.asset.c03_stall_sunglasses",
+      "type": "scene",
+      "subject": "s8_sydney.c03_stall_sunglasses",
+      "caseIds": [
+        "s8_ep03"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_03/stall_sunglasses.webp",
+      "status": "wired",
+      "screen": "Look round, its choice page (SceneExplore)",
+      "field": "SeasonContent.explores → ExplorePicture.picture",
+      "via": "generator",
+      "missions": [
+        "s8_ep03_m2"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s8_sydney.asset.c03_stall_bottles",
+      "type": "scene",
+      "subject": "s8_sydney.c03_stall_bottles",
+      "caseIds": [
+        "s8_ep03"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_03/stall_bottles.webp",
+      "status": "wired",
+      "screen": "Look round, its choice page (SceneExplore)",
+      "field": "SeasonContent.explores → ExplorePicture.picture",
+      "via": "generator",
+      "missions": [
+        "s8_ep03_m2"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s8_sydney.asset.c03_ollie_base",
+      "type": "character",
+      "subject": "s8_sydney.ollie",
+      "caseIds": [
+        "s8_ep03"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/characters/ollie_base.webp",
+      "status": "wired",
+      "screen": "Talk with witnesses (DialogueInvestigation, dialogue_investigation.dart)",
+      "field": "SeasonContent.dialogues → DialogueSpeaker.portrait",
+      "via": "generator",
+      "missions": [
+        "s8_ep03_m3"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s8_sydney.asset.c03_bec_base",
+      "type": "character",
+      "subject": "s8_sydney.bec",
+      "caseIds": [
+        "s8_ep03"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/characters/bec_base.webp",
+      "status": "wired",
+      "screen": "Talk with witnesses (DialogueInvestigation, dialogue_investigation.dart)",
+      "field": "SeasonContent.dialogues → DialogueSpeaker.portrait",
+      "via": "generator",
+      "missions": [
+        "s8_ep03_m3"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s8_sydney.asset.c03_jack_base",
+      "type": "character",
+      "subject": "s8_sydney.jack",
+      "caseIds": [
+        "s8_ep03"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/characters/jack_base.webp",
+      "status": "wired",
+      "screen": "Talk with witnesses (DialogueInvestigation, dialogue_investigation.dart)",
+      "field": "SeasonContent.dialogues → DialogueSpeaker.portrait",
+      "via": "generator",
+      "missions": [
+        "s8_ep03_m3"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s8_sydney.asset.ev_helen_card",
+      "type": "document",
+      "subject": "s8_ep03_e1",
+      "caseIds": [
+        "s8_ep03",
+        "s8_ep04"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/objects/helen_card.webp",
+      "status": "ready_to_wire",
+      "screen": "Notebook evidence card and its close look (EvidenceCard)",
+      "field": "ArtAssets.evidencePictures['s8_ep03_e1'] in lib/widgets/art_assets.dart (square: the round frame; no evidencePrints entry)",
+      "via": "libEdit",
+      "missions": [
+        "s8_ep03_m1"
+      ],
+      "note": "No SeasonContent table holds evidence pictures: a generated season needs one lib/ line per evidence id, or an engine table the generator could write. Planned for cases s8_ep03, s8_ep04: only s8_ep03_e1 is named; other evidence ids it stands for are not mapped."
+    },
+    {
+      "assetId": "s8_sydney.asset.ev_stone_tray",
+      "type": "object",
+      "subject": "s8_ep03_e2",
+      "caseIds": [
+        "s8_ep03",
+        "s8_ep04"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/objects/stone_tray.webp",
+      "status": "ready_to_wire",
+      "screen": "Notebook evidence card and its close look (EvidenceCard)",
+      "field": "ArtAssets.evidencePictures['s8_ep03_e2'] in lib/widgets/art_assets.dart (square: the round frame; no evidencePrints entry)",
+      "via": "libEdit",
+      "missions": [
+        "s8_ep03_m2"
+      ],
+      "note": "No SeasonContent table holds evidence pictures: a generated season needs one lib/ line per evidence id, or an engine table the generator could write. Planned for cases s8_ep03, s8_ep04: only s8_ep03_e2 is named; other evidence ids it stands for are not mapped."
+    },
+    {
+      "assetId": "s8_sydney.asset.ev_planned_it",
+      "type": "object",
+      "subject": "s8_ep03_e4",
+      "caseIds": [
+        "s8_ep03",
+        "s8_ep04"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/objects/planned_it.webp",
+      "status": "ready_to_wire",
+      "screen": "Notebook evidence card and its close look (EvidenceCard)",
+      "field": "ArtAssets.evidencePictures['s8_ep03_e4'] in lib/widgets/art_assets.dart (square: the round frame; no evidencePrints entry)",
+      "via": "libEdit",
+      "missions": [
+        "s8_ep03_final"
+      ],
+      "note": "No SeasonContent table holds evidence pictures: a generated season needs one lib/ line per evidence id, or an engine table the generator could write. Planned for cases s8_ep03, s8_ep04: only s8_ep03_e4 is named; other evidence ids it stands for are not mapped."
+    },
+    {
+      "assetId": "s8_sydney.asset.c04_tess_base",
+      "type": "character",
+      "subject": "s8_sydney.tess",
+      "caseIds": [
+        "s8_ep04"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/characters/tess_base.webp",
+      "status": "wired",
+      "screen": "Talk with witnesses (DialogueInvestigation, dialogue_investigation.dart)",
+      "field": "SeasonContent.dialogues → DialogueSpeaker.portrait",
+      "via": "generator",
+      "missions": [
+        "s8_ep04_m1"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s8_sydney.asset.c04_mick_base",
+      "type": "character",
+      "subject": "s8_sydney.mick",
+      "caseIds": [
+        "s8_ep04"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/characters/mick_base.webp",
+      "status": "wired",
+      "screen": "Talk with witnesses (DialogueInvestigation, dialogue_investigation.dart)",
+      "field": "SeasonContent.dialogues → DialogueSpeaker.portrait",
+      "via": "generator",
+      "missions": [
+        "s8_ep04_m1"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s8_sydney.asset.c04_stage_report",
+      "type": "document",
+      "subject": "s8_sydney.c04_stage_report",
+      "caseIds": [
+        "s8_ep04"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_04/stage_report.webp",
+      "status": "wired",
+      "screen": "",
+      "field": "",
+      "via": "generator",
+      "missions": [
+        "s8_ep04_m2"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s8_sydney.asset.c04_bird_watch_log",
+      "type": "document",
+      "subject": "s8_ep04_e2",
+      "caseIds": [
+        "s8_ep04"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_04/bird_watch_log.webp",
+      "status": "wired",
+      "screen": "",
+      "field": "",
+      "via": "generator",
+      "missions": [
+        "s8_ep04_m2"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing). As evidence s8_ep04_e2, its notebook card still needs one lib/ line (ArtAssets.evidencePictures)."
+    },
+    {
+      "assetId": "s8_sydney.asset.c04_stage_traces",
+      "type": "scene",
+      "subject": "s8_sydney.c04_stage_traces",
+      "caseIds": [
+        "s8_ep04"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_04/stage_traces.webp",
+      "status": "wired",
+      "screen": "",
+      "field": "",
+      "via": "generator",
+      "missions": [
+        "s8_ep04_m3"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s8_sydney.asset.ev_feeder_cockatoo",
+      "type": "object",
+      "subject": "s8_ep04_e1",
+      "caseIds": [
+        "s8_ep04",
+        "s8_ep05"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/objects/feeder_cockatoo.webp",
+      "status": "ready_to_wire",
+      "screen": "Notebook evidence card and its close look (EvidenceCard)",
+      "field": "ArtAssets.evidencePictures['s8_ep04_e1'] in lib/widgets/art_assets.dart (square: the round frame; no evidencePrints entry)",
+      "via": "libEdit",
+      "missions": [
+        "s8_ep04_m1"
+      ],
+      "note": "No SeasonContent table holds evidence pictures: a generated season needs one lib/ line per evidence id, or an engine table the generator could write. Planned for cases s8_ep04, s8_ep05: only s8_ep04_e1 is named; other evidence ids it stands for are not mapped."
+    },
+    {
+      "assetId": "s8_sydney.asset.ev_kangaroo_pin",
+      "type": "object",
+      "subject": "s8_ep04_e3",
+      "caseIds": [
+        "s8_ep04",
+        "s8_ep05"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/objects/kangaroo_pin.webp",
+      "status": "ready_to_wire",
+      "screen": "Notebook evidence card and its close look (EvidenceCard)",
+      "field": "ArtAssets.evidencePictures['s8_ep04_e3'] in lib/widgets/art_assets.dart (square: the round frame; no evidencePrints entry)",
+      "via": "libEdit",
+      "missions": [
+        "s8_ep04_m3"
+      ],
+      "note": "No SeasonContent table holds evidence pictures: a generated season needs one lib/ line per evidence id, or an engine table the generator could write. Planned for cases s8_ep04, s8_ep05: only s8_ep04_e3 is named; other evidence ids it stands for are not mapped."
+    },
+    {
+      "assetId": "s8_sydney.asset.ev_rehearsal_four",
+      "type": "object",
+      "subject": "s8_ep04_e4",
+      "caseIds": [
+        "s8_ep04",
+        "s8_ep05"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/objects/rehearsal_four.webp",
+      "status": "ready_to_wire",
+      "screen": "Notebook evidence card and its close look (EvidenceCard)",
+      "field": "ArtAssets.evidencePictures['s8_ep04_e4'] in lib/widgets/art_assets.dart (square: the round frame; no evidencePrints entry)",
+      "via": "libEdit",
+      "missions": [
+        "s8_ep04_final"
+      ],
+      "note": "No SeasonContent table holds evidence pictures: a generated season needs one lib/ line per evidence id, or an engine table the generator could write. Planned for cases s8_ep04, s8_ep05: only s8_ep04_e4 is named; other evidence ids it stands for are not mapped."
+    },
+    {
+      "assetId": "s8_sydney.asset.c05_bondi_explore",
+      "type": "scene",
+      "subject": "s8_sydney.c05_bondi_explore",
+      "caseIds": [
+        "s8_ep05"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_05/bondi_explore.webp",
+      "status": "wired",
+      "screen": "Look round (SceneExplore, scene_explore.dart)",
+      "field": "SeasonContent.explores → ExploreScene.picture",
+      "via": "generator",
+      "missions": [
+        "s8_ep05_m1"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s8_sydney.asset.c05_hut_kangaroo",
+      "type": "scene",
+      "subject": "s8_ep05_e1",
+      "caseIds": [
+        "s8_ep05"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_05/hut_kangaroo.webp",
+      "status": "wired",
+      "screen": "Look round, its choice page (SceneExplore)",
+      "field": "SeasonContent.explores → ExplorePicture.picture",
+      "via": "generator",
+      "missions": [
+        "s8_ep05_m1"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing). As evidence s8_ep05_e1, its notebook card still needs one lib/ line (ArtAssets.evidencePictures)."
+    },
+    {
+      "assetId": "s8_sydney.asset.c05_hut_dolphin",
+      "type": "scene",
+      "subject": "s8_sydney.c05_hut_dolphin",
+      "caseIds": [
+        "s8_ep05"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_05/hut_dolphin.webp",
+      "status": "wired",
+      "screen": "Look round, its choice page (SceneExplore)",
+      "field": "SeasonContent.explores → ExplorePicture.picture",
+      "via": "generator",
+      "missions": [
+        "s8_ep05_m1"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s8_sydney.asset.c05_hut_turtle",
+      "type": "scene",
+      "subject": "s8_sydney.c05_hut_turtle",
+      "caseIds": [
+        "s8_ep05"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_05/hut_turtle.webp",
+      "status": "wired",
+      "screen": "Look round, its choice page (SceneExplore)",
+      "field": "SeasonContent.explores → ExplorePicture.picture",
+      "via": "generator",
+      "missions": [
+        "s8_ep05_m1"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s8_sydney.asset.c05_hat_board",
+      "type": "object",
+      "subject": "s8_ep05_e3",
+      "caseIds": [
+        "s8_ep05"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_05/hat_board.webp",
+      "status": "wired",
+      "screen": "Picture choice (question_widgets.dart)",
+      "field": "case JSON → ChoiceOption.picture",
+      "via": "generator",
+      "missions": [
+        "s8_ep05_m3"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing). As evidence s8_ep05_e3, its notebook card still needs one lib/ line (ArtAssets.evidencePictures)."
+    },
+    {
+      "assetId": "s8_sydney.asset.c05_hat_cork",
+      "type": "object",
+      "subject": "s8_sydney.c05_hat_cork",
+      "caseIds": [
+        "s8_ep05"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_05/hat_cork.webp",
+      "status": "wired",
+      "screen": "Picture choice (question_widgets.dart)",
+      "field": "case JSON → ChoiceOption.picture",
+      "via": "generator",
+      "missions": [
+        "s8_ep05_m3"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s8_sydney.asset.c05_hat_dolphin",
+      "type": "object",
+      "subject": "s8_sydney.c05_hat_dolphin",
+      "caseIds": [
+        "s8_ep05"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_05/hat_dolphin.webp",
+      "status": "wired",
+      "screen": "Picture choice (question_widgets.dart)",
+      "field": "case JSON → ChoiceOption.picture",
+      "via": "generator",
+      "missions": [
+        "s8_ep05_m3"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s8_sydney.asset.c05_hat_koala",
+      "type": "object",
+      "subject": "s8_sydney.c05_hat_koala",
+      "caseIds": [
+        "s8_ep05"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_05/hat_koala.webp",
+      "status": "wired",
+      "screen": "Picture choice (question_widgets.dart)",
+      "field": "case JSON → ChoiceOption.picture",
+      "via": "generator",
+      "missions": [
+        "s8_ep05_m3"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s8_sydney.asset.ev_school_money",
+      "type": "object",
+      "subject": "s8_ep05_e2",
+      "caseIds": [
+        "s8_ep05",
+        "s8_ep06"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/objects/school_money.webp",
+      "status": "ready_to_wire",
+      "screen": "Notebook evidence card and its close look (EvidenceCard)",
+      "field": "ArtAssets.evidencePictures['s8_ep05_e2'] in lib/widgets/art_assets.dart (square: the round frame; no evidencePrints entry)",
+      "via": "libEdit",
+      "missions": [
+        "s8_ep05_m2"
+      ],
+      "note": "No SeasonContent table holds evidence pictures: a generated season needs one lib/ line per evidence id, or an engine table the generator could write. Planned for cases s8_ep05, s8_ep06: only s8_ep05_e2 is named; other evidence ids it stands for are not mapped."
+    },
+    {
+      "assetId": "s8_sydney.asset.ev_patrol_tower",
+      "type": "object",
+      "subject": "s8_ep05_e4",
+      "caseIds": [
+        "s8_ep05",
+        "s8_ep06"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/objects/patrol_tower.webp",
+      "status": "ready_to_wire",
+      "screen": "Notebook evidence card and its close look (EvidenceCard)",
+      "field": "ArtAssets.evidencePictures['s8_ep05_e4'] in lib/widgets/art_assets.dart (square: the round frame; no evidencePrints entry)",
+      "via": "libEdit",
+      "missions": [
+        "s8_ep05_final"
+      ],
+      "note": "No SeasonContent table holds evidence pictures: a generated season needs one lib/ line per evidence id, or an engine table the generator could write. Planned for cases s8_ep05, s8_ep06: only s8_ep05_e4 is named; other evidence ids it stands for are not mapped."
+    },
+    {
+      "assetId": "s8_sydney.asset.c06_club_lens",
+      "type": "scene",
+      "subject": "s8_sydney.c06_club_lens",
+      "caseIds": [
+        "s8_ep06"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_06/club_lens.webp",
+      "status": "wired",
+      "screen": "",
+      "field": "",
+      "via": "generator",
+      "missions": [
+        "s8_ep06_m1"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s8_sydney.asset.c06_kylie_base",
+      "type": "character",
+      "subject": "s8_sydney.kylie",
+      "caseIds": [
+        "s8_ep06"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/characters/kylie_base.webp",
+      "status": "wired",
+      "screen": "Talk with witnesses (DialogueInvestigation, dialogue_investigation.dart)",
+      "field": "SeasonContent.dialogues → DialogueSpeaker.portrait",
+      "via": "generator",
+      "missions": [
+        "s8_ep06_m2"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s8_sydney.asset.c06_gus_base",
+      "type": "character",
+      "subject": "s8_sydney.gus",
+      "caseIds": [
+        "s8_ep06"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/characters/gus_base.webp",
+      "status": "wired",
+      "screen": "Talk with witnesses (DialogueInvestigation, dialogue_investigation.dart)",
+      "field": "SeasonContent.dialogues → DialogueSpeaker.portrait",
+      "via": "generator",
+      "missions": [
+        "s8_ep06_m2"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s8_sydney.asset.ev_patrol_log",
+      "type": "document",
+      "subject": "s8_ep06_e1",
+      "caseIds": [
+        "s8_ep06",
+        "s8_ep07"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/objects/patrol_log.webp",
+      "status": "wired",
+      "screen": "Lens, its label card close-up (InspectScene, lens_inspect.dart)",
+      "field": "SeasonContent.inspections → InspectScene.labelPicture",
+      "via": "generator",
+      "missions": [
+        "s8_ep06_m1"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing). As evidence s8_ep06_e1, its notebook card still needs one lib/ line (ArtAssets.evidencePictures)."
+    },
+    {
+      "assetId": "s8_sydney.asset.ev_ice_block",
+      "type": "object",
+      "subject": "s8_ep06_e2",
+      "caseIds": [
+        "s8_ep06",
+        "s8_ep07"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/objects/ice_block.webp",
+      "status": "ready_to_wire",
+      "screen": "Notebook evidence card and its close look (EvidenceCard)",
+      "field": "ArtAssets.evidencePictures['s8_ep06_e2'] in lib/widgets/art_assets.dart (square: the round frame; no evidencePrints entry)",
+      "via": "libEdit",
+      "missions": [
+        "s8_ep06_m2"
+      ],
+      "note": "No SeasonContent table holds evidence pictures: a generated season needs one lib/ line per evidence id, or an engine table the generator could write. Planned for cases s8_ep06, s8_ep07: only s8_ep06_e2 is named; other evidence ids it stands for are not mapped."
+    },
+    {
+      "assetId": "s8_sydney.asset.ev_bondi_bus",
+      "type": "object",
+      "subject": "s8_ep06_e3",
+      "caseIds": [
+        "s8_ep06",
+        "s8_ep07"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/objects/bondi_bus.webp",
+      "status": "ready_to_wire",
+      "screen": "Notebook evidence card and its close look (EvidenceCard)",
+      "field": "ArtAssets.evidencePictures['s8_ep06_e3'] in lib/widgets/art_assets.dart (square: the round frame; no evidencePrints entry)",
+      "via": "libEdit",
+      "missions": [
+        "s8_ep06_m3"
+      ],
+      "note": "No SeasonContent table holds evidence pictures: a generated season needs one lib/ line per evidence id, or an engine table the generator could write. Planned for cases s8_ep06, s8_ep07: only s8_ep06_e3 is named; other evidence ids it stands for are not mapped."
+    },
+    {
+      "assetId": "s8_sydney.asset.ev_hat_book",
+      "type": "document",
+      "subject": "s8_ep06_e4",
+      "caseIds": [
+        "s8_ep06",
+        "s8_ep07"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/objects/hat_book.webp",
+      "status": "ready_to_wire",
+      "screen": "Notebook evidence card and its close look (EvidenceCard)",
+      "field": "ArtAssets.evidencePictures['s8_ep06_e4'] in lib/widgets/art_assets.dart (square: the round frame; no evidencePrints entry)",
+      "via": "libEdit",
+      "missions": [
+        "s8_ep06_final"
+      ],
+      "note": "No SeasonContent table holds evidence pictures: a generated season needs one lib/ line per evidence id, or an engine table the generator could write. Planned for cases s8_ep06, s8_ep07: only s8_ep06_e4 is named; other evidence ids it stands for are not mapped."
+    },
+    {
+      "assetId": "s8_sydney.asset.c07_zoo_explore",
+      "type": "scene",
+      "subject": "s8_sydney.c07_zoo_explore",
+      "caseIds": [
+        "s8_ep07"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_07/zoo_explore.webp",
+      "status": "wired",
+      "screen": "Look round (SceneExplore, scene_explore.dart)",
+      "field": "SeasonContent.explores → ExploreScene.picture",
+      "via": "generator",
+      "missions": [
+        "s8_ep07_m1"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s8_sydney.asset.c07_tent_koalas",
+      "type": "scene",
+      "subject": "s8_ep07_e1",
+      "caseIds": [
+        "s8_ep07"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_07/tent_koalas.webp",
+      "status": "wired",
+      "screen": "Look round, its choice page (SceneExplore)",
+      "field": "SeasonContent.explores → ExplorePicture.picture",
+      "via": "generator",
+      "missions": [
+        "s8_ep07_m1"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing). As evidence s8_ep07_e1, its notebook card still needs one lib/ line (ArtAssets.evidencePictures)."
+    },
+    {
+      "assetId": "s8_sydney.asset.c07_tent_kangaroos",
+      "type": "scene",
+      "subject": "s8_sydney.c07_tent_kangaroos",
+      "caseIds": [
+        "s8_ep07"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_07/tent_kangaroos.webp",
+      "status": "wired",
+      "screen": "Look round, its choice page (SceneExplore)",
+      "field": "SeasonContent.explores → ExplorePicture.picture",
+      "via": "generator",
+      "missions": [
+        "s8_ep07_m1"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s8_sydney.asset.c07_tent_seals",
+      "type": "scene",
+      "subject": "s8_sydney.c07_tent_seals",
+      "caseIds": [
+        "s8_ep07"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_07/tent_seals.webp",
+      "status": "wired",
+      "screen": "Look round, its choice page (SceneExplore)",
+      "field": "SeasonContent.explores → ExplorePicture.picture",
+      "via": "generator",
+      "missions": [
+        "s8_ep07_m1"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s8_sydney.asset.c07_tent_search",
+      "type": "scene",
+      "subject": "s8_sydney.c07_tent_search",
+      "caseIds": [
+        "s8_ep07"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_07/tent_search.webp",
+      "status": "wired",
+      "screen": "Search (InvestigationSearch, investigation_search.dart)",
+      "field": "SeasonContent.investigations → InvestigationScene.picture",
+      "via": "generator",
+      "missions": [
+        "s8_ep07_m3"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s8_sydney.asset.c07_find_hat",
+      "type": "object",
+      "subject": "s8_sydney.c07_find_hat",
+      "caseIds": [
+        "s8_ep07"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_07/find_hat.webp",
+      "status": "wired",
+      "screen": "Search, a find laid over the scene (InvestigationSearch)",
+      "field": "SeasonContent.investigations → InvestigationFind",
+      "via": "generator",
+      "missions": [
+        "s8_ep07_m3"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s8_sydney.asset.c07_find_glass_bag",
+      "type": "object",
+      "subject": "s8_sydney.c07_find_glass_bag",
+      "caseIds": [
+        "s8_ep07"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_07/find_glass_bag.webp",
+      "status": "wired",
+      "screen": "Search, a find laid over the scene (InvestigationSearch)",
+      "field": "SeasonContent.investigations → InvestigationFind",
+      "via": "generator",
+      "missions": [
+        "s8_ep07_m3"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s8_sydney.asset.c07_find_seeds",
+      "type": "object",
+      "subject": "s8_sydney.c07_find_seeds",
+      "caseIds": [
+        "s8_ep07"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_07/find_seeds.webp",
+      "status": "wired",
+      "screen": "Search, a find laid over the scene (InvestigationSearch)",
+      "field": "SeasonContent.investigations → InvestigationFind",
+      "via": "generator",
+      "missions": [
+        "s8_ep07_m3"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s8_sydney.asset.c07_find_contract",
+      "type": "object",
+      "subject": "s8_sydney.c07_find_contract",
+      "caseIds": [
+        "s8_ep07"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_07/find_contract.webp",
+      "status": "wired",
+      "screen": "Search, a find laid over the scene (InvestigationSearch)",
+      "field": "SeasonContent.investigations → InvestigationFind",
+      "via": "generator",
+      "missions": [
+        "s8_ep07_m3"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s8_sydney.asset.ev_ruby_notepad",
+      "type": "document",
+      "subject": "s8_ep07_e2",
+      "caseIds": [
+        "s8_ep07"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/objects/ruby_notepad.webp",
+      "status": "ready_to_wire",
+      "screen": "Notebook evidence card and its close look (EvidenceCard)",
+      "field": "ArtAssets.evidencePictures['s8_ep07_e2'] in lib/widgets/art_assets.dart (square: the round frame; no evidencePrints entry)",
+      "via": "libEdit",
+      "missions": [
+        "s8_ep07_m2"
+      ],
+      "note": "No SeasonContent table holds evidence pictures: a generated season needs one lib/ line per evidence id, or an engine table the generator could write."
+    },
+    {
+      "assetId": "s8_sydney.asset.ev_tent_things",
+      "type": "object",
+      "subject": "s8_ep07_e3",
+      "caseIds": [
+        "s8_ep07",
+        "s8_ep08"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/objects/tent_things.webp",
+      "status": "ready_to_wire",
+      "screen": "Notebook evidence card and its close look (EvidenceCard)",
+      "field": "ArtAssets.evidencePictures['s8_ep07_e3'] in lib/widgets/art_assets.dart (square: the round frame; no evidencePrints entry)",
+      "via": "libEdit",
+      "missions": [
+        "s8_ep07_m3"
+      ],
+      "note": "No SeasonContent table holds evidence pictures: a generated season needs one lib/ line per evidence id, or an engine table the generator could write. Planned for cases s8_ep07, s8_ep08: only s8_ep07_e3 is named; other evidence ids it stands for are not mapped."
+    },
+    {
+      "assetId": "s8_sydney.asset.ev_max_lied",
+      "type": "object",
+      "subject": "s8_ep07_e4",
+      "caseIds": [
+        "s8_ep07",
+        "s8_ep08"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/objects/max_lied.webp",
+      "status": "ready_to_wire",
+      "screen": "Notebook evidence card and its close look (EvidenceCard)",
+      "field": "ArtAssets.evidencePictures['s8_ep07_e4'] in lib/widgets/art_assets.dart (square: the round frame; no evidencePrints entry)",
+      "via": "libEdit",
+      "missions": [
+        "s8_ep07_final"
+      ],
+      "note": "No SeasonContent table holds evidence pictures: a generated season needs one lib/ line per evidence id, or an engine table the generator could write. Planned for cases s8_ep07, s8_ep08: only s8_ep07_e4 is named; other evidence ids it stands for are not mapped."
+    },
+    {
+      "assetId": "s8_sydney.asset.c08_beach_explore",
+      "type": "scene",
+      "subject": "s8_sydney.c08_beach_explore",
+      "caseIds": [
+        "s8_ep08"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_08/beach_explore.webp",
+      "status": "wired",
+      "screen": "Look round (SceneExplore, scene_explore.dart)",
+      "field": "SeasonContent.explores → ExploreScene.picture",
+      "via": "generator",
+      "missions": [
+        "s8_ep08_m1"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s8_sydney.asset.c08_picnic_archie",
+      "type": "scene",
+      "subject": "s8_sydney.c08_picnic_archie",
+      "caseIds": [
+        "s8_ep08"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_08/picnic_archie.webp",
+      "status": "wired",
+      "screen": "Look round, its choice page (SceneExplore)",
+      "field": "SeasonContent.explores → ExplorePicture.picture",
+      "via": "generator",
+      "missions": [
+        "s8_ep08_m1"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s8_sydney.asset.c08_picnic_surf",
+      "type": "scene",
+      "subject": "s8_sydney.c08_picnic_surf",
+      "caseIds": [
+        "s8_ep08"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_08/picnic_surf.webp",
+      "status": "wired",
+      "screen": "Look round, its choice page (SceneExplore)",
+      "field": "SeasonContent.explores → ExplorePicture.picture",
+      "via": "generator",
+      "missions": [
+        "s8_ep08_m1"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s8_sydney.asset.c08_picnic_prawns",
+      "type": "scene",
+      "subject": "s8_sydney.c08_picnic_prawns",
+      "caseIds": [
+        "s8_ep08"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_08/picnic_prawns.webp",
+      "status": "wired",
+      "screen": "Look round, its choice page (SceneExplore)",
+      "field": "SeasonContent.explores → ExplorePicture.picture",
+      "via": "generator",
+      "missions": [
+        "s8_ep08_m1"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s8_sydney.asset.c08_frame_0005",
+      "type": "scene",
+      "subject": "s8_ep08_e2",
+      "caseIds": [
+        "s8_ep08"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_08/frame_0005.webp",
+      "status": "wired",
+      "screen": "",
+      "field": "",
+      "via": "generator",
+      "missions": [
+        "s8_ep08_m3"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing). As evidence s8_ep08_e2, its notebook card still needs one lib/ line (ArtAssets.evidencePictures)."
+    },
+    {
+      "assetId": "s8_sydney.asset.c08_frame_0015",
+      "type": "scene",
+      "subject": "s8_ep08_e3",
+      "caseIds": [
+        "s8_ep08"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_08/frame_0015.webp",
+      "status": "wired",
+      "screen": "",
+      "field": "",
+      "via": "generator",
+      "missions": [
+        "s8_ep08_m3"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing). As evidence s8_ep08_e3, its notebook card still needs one lib/ line (ArtAssets.evidencePictures)."
+    },
+    {
+      "assetId": "s8_sydney.asset.ev_christmas_crackers",
+      "type": "object",
+      "subject": "s8_ep08_e1",
+      "caseIds": [
+        "s8_ep08"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/objects/christmas_crackers.webp",
+      "status": "ready_to_wire",
+      "screen": "Notebook evidence card and its close look (EvidenceCard)",
+      "field": "ArtAssets.evidencePictures['s8_ep08_e1'] in lib/widgets/art_assets.dart (square: the round frame; no evidencePrints entry)",
+      "via": "libEdit",
+      "missions": [
+        "s8_ep08_m1"
+      ],
+      "note": "No SeasonContent table holds evidence pictures: a generated season needs one lib/ line per evidence id, or an engine table the generator could write."
+    },
+    {
+      "assetId": "s8_sydney.asset.c09_tunnel_explore",
+      "type": "scene",
+      "subject": "s8_sydney.c09_tunnel_explore",
+      "caseIds": [
+        "s8_ep09"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_09/tunnel_explore.webp",
+      "status": "wired",
+      "screen": "Look round (SceneExplore, scene_explore.dart)",
+      "field": "SeasonContent.explores → ExploreScene.picture",
+      "via": "generator",
+      "missions": [
+        "s8_ep09_m1"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s8_sydney.asset.c09_corner_dugong",
+      "type": "scene",
+      "subject": "s8_ep09_e1",
+      "caseIds": [
+        "s8_ep09"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_09/corner_dugong.webp",
+      "status": "wired",
+      "screen": "Look round, its choice page (SceneExplore)",
+      "field": "SeasonContent.explores → ExplorePicture.picture",
+      "via": "generator",
+      "missions": [
+        "s8_ep09_m1"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing). As evidence s8_ep09_e1, its notebook card still needs one lib/ line (ArtAssets.evidencePictures)."
+    },
+    {
+      "assetId": "s8_sydney.asset.c09_corner_sharks",
+      "type": "scene",
+      "subject": "s8_sydney.c09_corner_sharks",
+      "caseIds": [
+        "s8_ep09"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_09/corner_sharks.webp",
+      "status": "wired",
+      "screen": "Look round, its choice page (SceneExplore)",
+      "field": "SeasonContent.explores → ExplorePicture.picture",
+      "via": "generator",
+      "missions": [
+        "s8_ep09_m1"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s8_sydney.asset.c09_corner_penguins",
+      "type": "scene",
+      "subject": "s8_sydney.c09_corner_penguins",
+      "caseIds": [
+        "s8_ep09"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_09/corner_penguins.webp",
+      "status": "wired",
+      "screen": "Look round, its choice page (SceneExplore)",
+      "field": "SeasonContent.explores → ExplorePicture.picture",
+      "via": "generator",
+      "missions": [
+        "s8_ep09_m1"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s8_sydney.asset.c09_puppet_lens",
+      "type": "scene",
+      "subject": "s8_sydney.c09_puppet_lens",
+      "caseIds": [
+        "s8_ep09"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_09/puppet_lens.webp",
+      "status": "wired",
+      "screen": "",
+      "field": "",
+      "via": "generator",
+      "missions": [
+        "s8_ep09_m2"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s8_sydney.asset.c09_mai_base",
+      "type": "character",
+      "subject": "s8_sydney.mai",
+      "caseIds": [
+        "s8_ep09"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/characters/mai_base.webp",
+      "status": "wired",
+      "screen": "Talk with witnesses (DialogueInvestigation, dialogue_investigation.dart)",
+      "field": "SeasonContent.dialogues → DialogueSpeaker.portrait",
+      "via": "generator",
+      "missions": [
+        "s8_ep09_m3"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s8_sydney.asset.c09_zoe_base",
+      "type": "character",
+      "subject": "s8_sydney.zoe",
+      "caseIds": [
+        "s8_ep09"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/characters/zoe_base.webp",
+      "status": "wired",
+      "screen": "Talk with witnesses (DialogueInvestigation, dialogue_investigation.dart)",
+      "field": "SeasonContent.dialogues → DialogueSpeaker.portrait",
+      "via": "generator",
+      "missions": [
+        "s8_ep09_m3"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s8_sydney.asset.ev_new_puppet",
+      "type": "object",
+      "subject": "s8_ep09_e2",
+      "caseIds": [
+        "s8_ep09"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/objects/new_puppet.webp",
+      "status": "wired",
+      "screen": "Lens, its label card close-up (InspectScene, lens_inspect.dart)",
+      "field": "SeasonContent.inspections → InspectScene.labelPicture",
+      "via": "generator",
+      "missions": [
+        "s8_ep09_m2"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing). As evidence s8_ep09_e2, its notebook card still needs one lib/ line (ArtAssets.evidencePictures)."
+    },
+    {
+      "assetId": "s8_sydney.asset.ev_star_ear",
+      "type": "object",
+      "subject": "s8_ep09_e3",
+      "caseIds": [
+        "s8_ep09"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/objects/star_ear.webp",
+      "status": "ready_to_wire",
+      "screen": "Notebook evidence card and its close look (EvidenceCard)",
+      "field": "ArtAssets.evidencePictures['s8_ep09_e3'] in lib/widgets/art_assets.dart (square: the round frame; no evidencePrints entry)",
+      "via": "libEdit",
+      "missions": [
+        "s8_ep09_m3"
+      ],
+      "note": "No SeasonContent table holds evidence pictures: a generated season needs one lib/ line per evidence id, or an engine table the generator could write."
+    },
+    {
+      "assetId": "s8_sydney.asset.ev_black_backpack",
+      "type": "object",
+      "subject": "s8_ep09_e4",
+      "caseIds": [
+        "s8_ep09"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/objects/black_backpack.webp",
+      "status": "wired",
+      "screen": "Search, a find laid over the scene (InvestigationSearch)",
+      "field": "SeasonContent.investigations → InvestigationFind",
+      "via": "generator",
+      "missions": [
+        "s8_ep10_m1"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing). As evidence s8_ep09_e4, its notebook card still needs one lib/ line (ArtAssets.evidencePictures)."
+    },
+    {
+      "assetId": "s8_sydney.asset.c10_party_search",
+      "type": "scene",
+      "subject": "s8_sydney.c10_party_search",
+      "caseIds": [
+        "s8_ep10"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_10/party_search.webp",
+      "status": "wired",
+      "screen": "Search (InvestigationSearch, investigation_search.dart)",
+      "field": "SeasonContent.investigations → InvestigationScene.picture",
+      "via": "generator",
+      "missions": [
+        "s8_ep10_m1"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s8_sydney.asset.c10_find_new_puppet",
+      "type": "object",
+      "subject": "s8_sydney.c10_find_new_puppet",
+      "caseIds": [
+        "s8_ep10"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_10/find_new_puppet.webp",
+      "status": "wired",
+      "screen": "Search, a find laid over the scene (InvestigationSearch)",
+      "field": "SeasonContent.investigations → InvestigationFind",
+      "via": "generator",
+      "missions": [
+        "s8_ep10_m1"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s8_sydney.asset.c10_find_jacket",
+      "type": "object",
+      "subject": "s8_sydney.c10_find_jacket",
+      "caseIds": [
+        "s8_ep10"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_10/find_jacket.webp",
+      "status": "wired",
+      "screen": "Search, a find laid over the scene (InvestigationSearch)",
+      "field": "SeasonContent.investigations → InvestigationFind",
+      "via": "generator",
+      "missions": [
+        "s8_ep10_m1"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s8_sydney.asset.ev_goodbye_gift",
+      "type": "object",
+      "subject": "s8_ep10_e2",
+      "caseIds": [
+        "s8_ep10"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/objects/goodbye_gift.webp",
+      "status": "ready_to_wire",
+      "screen": "Notebook evidence card and its close look (EvidenceCard)",
+      "field": "ArtAssets.evidencePictures['s8_ep10_e2'] in lib/widgets/art_assets.dart (square: the round frame; no evidencePrints entry)",
+      "via": "libEdit",
+      "missions": [
+        "s8_ep10_m2"
+      ],
+      "note": "No SeasonContent table holds evidence pictures: a generated season needs one lib/ line per evidence id, or an engine table the generator could write."
+    },
+    {
+      "assetId": "s8_sydney.asset.ev_priya_clipboard",
+      "type": "document",
+      "subject": "s8_ep10_e3",
+      "caseIds": [
+        "s8_ep10"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/objects/priya_clipboard.webp",
+      "status": "ready_to_wire",
+      "screen": "Notebook evidence card and its close look (EvidenceCard)",
+      "field": "ArtAssets.evidencePictures['s8_ep10_e3'] in lib/widgets/art_assets.dart (square: the round frame; no evidencePrints entry)",
+      "via": "libEdit",
+      "missions": [
+        "s8_ep10_m3"
+      ],
+      "note": "No SeasonContent table holds evidence pictures: a generated season needs one lib/ line per evidence id, or an engine table the generator could write."
+    },
+    {
+      "assetId": "s8_sydney.asset.ev_climb_suit",
+      "type": "object",
+      "subject": "s8_ep10_e4",
+      "caseIds": [
+        "s8_ep10",
+        "s8_ep11"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/objects/climb_suit.webp",
+      "status": "ready_to_wire",
+      "screen": "Notebook evidence card and its close look (EvidenceCard)",
+      "field": "ArtAssets.evidencePictures['s8_ep10_e4'] in lib/widgets/art_assets.dart (square: the round frame; no evidencePrints entry)",
+      "via": "libEdit",
+      "missions": [
+        "s8_ep10_final"
+      ],
+      "note": "No SeasonContent table holds evidence pictures: a generated season needs one lib/ line per evidence id, or an engine table the generator could write. Planned for cases s8_ep10, s8_ep11: only s8_ep10_e4 is named; other evidence ids it stands for are not mapped."
+    },
+    {
+      "assetId": "s8_sydney.asset.c11_base_lens",
+      "type": "scene",
+      "subject": "s8_sydney.c11_base_lens",
+      "caseIds": [
+        "s8_ep11"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_11/base_lens.webp",
+      "status": "wired",
+      "screen": "",
+      "field": "",
+      "via": "generator",
+      "missions": [
+        "s8_ep11_m1"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s8_sydney.asset.c11_nate_base",
+      "type": "character",
+      "subject": "s8_sydney.nate",
+      "caseIds": [
+        "s8_ep11"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/characters/nate_base.webp",
+      "status": "wired",
+      "screen": "Talk with witnesses (DialogueInvestigation, dialogue_investigation.dart)",
+      "field": "SeasonContent.dialogues → DialogueSpeaker.portrait",
+      "via": "generator",
+      "missions": [
+        "s8_ep11_m2"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s8_sydney.asset.c11_wendy_base",
+      "type": "character",
+      "subject": "s8_sydney.wendy",
+      "caseIds": [
+        "s8_ep11"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/characters/wendy_base.webp",
+      "status": "wired",
+      "screen": "Talk with witnesses (DialogueInvestigation, dialogue_investigation.dart)",
+      "field": "SeasonContent.dialogues → DialogueSpeaker.portrait",
+      "via": "generator",
+      "missions": [
+        "s8_ep11_m2"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s8_sydney.asset.c11_grace_base",
+      "type": "character",
+      "subject": "s8_sydney.grace",
+      "caseIds": [
+        "s8_ep11"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/characters/grace_base.webp",
+      "status": "wired",
+      "screen": "Talk with witnesses (DialogueInvestigation, dialogue_investigation.dart)",
+      "field": "SeasonContent.dialogues → DialogueSpeaker.portrait",
+      "via": "generator",
+      "missions": [
+        "s8_ep11_m2"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s8_sydney.asset.c11_lockers_search",
+      "type": "scene",
+      "subject": "s8_sydney.c11_lockers_search",
+      "caseIds": [
+        "s8_ep11"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_11/lockers_search.webp",
+      "status": "wired",
+      "screen": "Search (InvestigationSearch, investigation_search.dart)",
+      "field": "SeasonContent.investigations → InvestigationScene.picture",
+      "via": "generator",
+      "missions": [
+        "s8_ep11_m3"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s8_sydney.asset.c11_find_locker",
+      "type": "object",
+      "subject": "s8_sydney.c11_find_locker",
+      "caseIds": [
+        "s8_ep11"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_11/find_locker.webp",
+      "status": "wired",
+      "screen": "Lens, its label card close-up (InspectScene, lens_inspect.dart); Search, a find laid over the scene (InvestigationSearch)",
+      "field": "SeasonContent.inspections → InspectScene.labelPicture; SeasonContent.investigations → InvestigationFind",
+      "via": "generator",
+      "missions": [
+        "s8_ep11_m1",
+        "s8_ep11_m3"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s8_sydney.asset.c11_find_locker_open",
+      "type": "object",
+      "subject": "s8_sydney.c11_find_locker_open",
+      "caseIds": [
+        "s8_ep11"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_11/find_locker_open.webp",
+      "status": "wired",
+      "screen": "Search, a find laid over the scene (InvestigationSearch)",
+      "field": "SeasonContent.investigations → InvestigationFind",
+      "via": "generator",
+      "missions": [
+        "s8_ep11_m3"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s8_sydney.asset.locker_18",
+      "type": "object",
+      "subject": "s8_ep11_e3",
+      "caseIds": [
+        "s8_ep11"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/objects/locker_18.webp",
+      "status": "wired",
+      "screen": "Search, a find laid over the scene (InvestigationSearch)",
+      "field": "SeasonContent.investigations → InvestigationFind",
+      "via": "generator",
+      "missions": [
+        "s8_ep11_m3"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing). As evidence s8_ep11_e3, its notebook card still needs one lib/ line (ArtAssets.evidencePictures)."
+    },
+    {
+      "assetId": "s8_sydney.asset.ev_climb_rules",
+      "type": "document",
+      "subject": "s8_ep11_e1",
+      "caseIds": [
+        "s8_ep11"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/objects/climb_rules_board.webp",
+      "status": "ready_to_wire",
+      "screen": "Notebook evidence card and its close look (EvidenceCard)",
+      "field": "ArtAssets.evidencePictures['s8_ep11_e1'] in lib/widgets/art_assets.dart (square: the round frame; no evidencePrints entry)",
+      "via": "libEdit",
+      "missions": [
+        "s8_ep11_m1"
+      ],
+      "note": "No SeasonContent table holds evidence pictures: a generated season needs one lib/ line per evidence id, or an engine table the generator could write."
+    },
+    {
+      "assetId": "s8_sydney.asset.ev_climb_sheet",
+      "type": "document",
+      "subject": "s8_ep11_e2",
+      "caseIds": [
+        "s8_ep11"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/objects/climb_sheet.webp",
+      "status": "ready_to_wire",
+      "screen": "Notebook evidence card and its close look (EvidenceCard)",
+      "field": "ArtAssets.evidencePictures['s8_ep11_e2'] in lib/widgets/art_assets.dart (square: the round frame; no evidencePrints entry)",
+      "via": "libEdit",
+      "missions": [
+        "s8_ep11_m2"
+      ],
+      "note": "No SeasonContent table holds evidence pictures: a generated season needs one lib/ line per evidence id, or an engine table the generator could write."
+    },
+    {
+      "assetId": "s8_sydney.asset.ev_locker_key",
+      "type": "object",
+      "subject": "s8_ep11_e4",
+      "caseIds": [
+        "s8_ep11",
+        "s8_ep12"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/objects/locker_key.webp",
+      "status": "ready_to_wire",
+      "screen": "Notebook evidence card and its close look (EvidenceCard)",
+      "field": "ArtAssets.evidencePictures['s8_ep11_e4'] in lib/widgets/art_assets.dart (square: the round frame; no evidencePrints entry)",
+      "via": "libEdit",
+      "missions": [
+        "s8_ep11_final"
+      ],
+      "note": "No SeasonContent table holds evidence pictures: a generated season needs one lib/ line per evidence id, or an engine table the generator could write. Planned for cases s8_ep11, s8_ep12: only s8_ep11_e4 is named; other evidence ids it stands for are not mapped."
+    },
+    {
+      "assetId": "s8_sydney.asset.c12_steps_explore",
+      "type": "scene",
+      "subject": "s8_sydney.c12_steps_explore",
+      "caseIds": [
+        "s8_ep12"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_12/steps_explore.webp",
+      "status": "wired",
+      "screen": "Look round (SceneExplore, scene_explore.dart)",
+      "field": "SeasonContent.explores → ExploreScene.picture",
+      "via": "generator",
+      "missions": [
+        "s8_ep12_m1"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s8_sydney.asset.c12_group_nan",
+      "type": "scene",
+      "subject": "s8_sydney.c12_group_nan",
+      "caseIds": [
+        "s8_ep12"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_12/group_nan.webp",
+      "status": "wired",
+      "screen": "Look round, its choice page (SceneExplore)",
+      "field": "SeasonContent.explores → ExplorePicture.picture",
+      "via": "generator",
+      "missions": [
+        "s8_ep12_m1"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s8_sydney.asset.c12_group_straw",
+      "type": "scene",
+      "subject": "s8_sydney.c12_group_straw",
+      "caseIds": [
+        "s8_ep12"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_12/group_straw.webp",
+      "status": "wired",
+      "screen": "Look round, its choice page (SceneExplore)",
+      "field": "SeasonContent.explores → ExplorePicture.picture",
+      "via": "generator",
+      "missions": [
+        "s8_ep12_m1"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s8_sydney.asset.c12_group_stars",
+      "type": "scene",
+      "subject": "s8_sydney.c12_group_stars",
+      "caseIds": [
+        "s8_ep12"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_12/group_stars.webp",
+      "status": "wired",
+      "screen": "Look round, its choice page (SceneExplore)",
+      "field": "SeasonContent.explores → ExplorePicture.picture",
+      "via": "generator",
+      "missions": [
+        "s8_ep12_m1"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s8_sydney.asset.c12_back_line",
+      "type": "object",
+      "subject": "s8_sydney.c12_back_line",
+      "caseIds": [
+        "s8_ep12"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_12/back_line.webp",
+      "status": "wired",
+      "screen": "Picture choice (question_widgets.dart)",
+      "field": "case JSON → ChoiceOption.picture",
+      "via": "generator",
+      "missions": [
+        "s8_ep12_m2"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s8_sydney.asset.c12_back_four",
+      "type": "object",
+      "subject": "s8_sydney.c12_back_four",
+      "caseIds": [
+        "s8_ep12"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_12/back_four.webp",
+      "status": "wired",
+      "screen": "Picture choice (question_widgets.dart)",
+      "field": "case JSON → ChoiceOption.picture",
+      "via": "generator",
+      "missions": [
+        "s8_ep12_m2"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s8_sydney.asset.c12_back_glass",
+      "type": "object",
+      "subject": "s8_sydney.c12_back_glass",
+      "caseIds": [
+        "s8_ep12"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_12/back_glass.webp",
+      "status": "wired",
+      "screen": "Picture choice (question_widgets.dart)",
+      "field": "case JSON → ChoiceOption.picture",
+      "via": "generator",
+      "missions": [
+        "s8_ep12_m2"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    },
+    {
+      "assetId": "s8_sydney.asset.ev_lifesaver_flag",
+      "type": "object",
+      "subject": "s8_ep12_e1",
+      "caseIds": [
+        "s8_ep12"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/objects/lifesaver_flag.webp",
+      "status": "ready_to_wire",
+      "screen": "Notebook evidence card and its close look (EvidenceCard)",
+      "field": "ArtAssets.evidencePictures['s8_ep12_e1'] in lib/widgets/art_assets.dart (square: the round frame; no evidencePrints entry)",
+      "via": "libEdit",
+      "missions": [
+        "s8_ep12_m1"
+      ],
+      "note": "No SeasonContent table holds evidence pictures: a generated season needs one lib/ line per evidence id, or an engine table the generator could write."
+    },
+    {
+      "assetId": "s8_sydney.asset.ev_max_letter",
+      "type": "document",
+      "subject": "s8_ep12_e3",
+      "caseIds": [
+        "s8_ep12"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/objects/max_letter.webp",
+      "status": "ready_to_wire",
+      "screen": "Notebook evidence card and its close look (EvidenceCard)",
+      "field": "ArtAssets.evidencePictures['s8_ep12_e3'] in lib/widgets/art_assets.dart (square: the round frame; no evidencePrints entry)",
+      "via": "libEdit",
+      "missions": [
+        "s8_ep12_m3"
+      ],
+      "note": "No SeasonContent table holds evidence pictures: a generated season needs one lib/ line per evidence id, or an engine table the generator could write."
+    },
+    {
+      "assetId": "s8_sydney.asset.ev_backpack_party",
+      "type": "object",
+      "subject": "s8_ep10_e1",
+      "caseIds": [
+        "s8_ep10"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/objects/ev_backpack_party.webp",
+      "status": "ready_to_wire",
+      "screen": "Notebook evidence card and its close look (EvidenceCard)",
+      "field": "ArtAssets.evidencePictures['s8_ep10_e1'] in lib/widgets/art_assets.dart (square: the round frame; no evidencePrints entry)",
+      "via": "libEdit",
+      "missions": [
+        "s8_ep10_m1"
+      ],
+      "note": "No SeasonContent table holds evidence pictures: a generated season needs one lib/ line per evidence id, or an engine table the generator could write."
+    },
+    {
+      "assetId": "s8_sydney.asset.ev_opal_in_palm",
+      "type": "object",
+      "subject": "s8_ep12_e2",
+      "caseIds": [
+        "s8_ep12"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/objects/ev_opal_in_palm.webp",
+      "status": "ready_to_wire",
+      "screen": "Notebook evidence card and its close look (EvidenceCard)",
+      "field": "ArtAssets.evidencePictures['s8_ep12_e2'] in lib/widgets/art_assets.dart (square: the round frame; no evidencePrints entry)",
+      "via": "libEdit",
+      "missions": [
+        "s8_ep12_m2"
+      ],
+      "note": "No SeasonContent table holds evidence pictures: a generated season needs one lib/ line per evidence id, or an engine table the generator could write."
+    },
+    {
+      "assetId": "s8_sydney.asset.ev_heart_home",
+      "type": "object",
+      "subject": "s8_ep12_e4",
+      "caseIds": [
+        "s8_ep12"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/objects/ev_heart_home.webp",
+      "status": "ready_to_wire",
+      "screen": "Notebook evidence card and its close look (EvidenceCard)",
+      "field": "ArtAssets.evidencePictures['s8_ep12_e4'] in lib/widgets/art_assets.dart (square: the round frame; no evidencePrints entry)",
+      "via": "libEdit",
+      "missions": [
+        "s8_ep12_final"
+      ],
+      "note": "No SeasonContent table holds evidence pictures: a generated season needs one lib/ line per evidence id, or an engine table the generator could write."
+    },
+    {
+      "assetId": "s8_sydney.asset.bright_glass_stall",
+      "type": "place",
+      "subject": "s8_sydney.bright_glass_stall",
+      "caseIds": [
+        "s8_ep03"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/locations/bright_glass_stall.webp",
+      "status": "wired",
+      "screen": "Mission scene: the place picture of its missions (PlaceArt, LandmarkArt.ofScene, PlaceScenery.scene)",
+      "field": "season.plan.json places[s8_sydney.bright_glass_stall].file → SeasonContent.places['s8_sydney.bright_glass_stall'] (ScenePlace); missions name it by sceneKey",
+      "via": "generator",
+      "missions": [
+        "s8_ep03_m3"
+      ],
+      "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
+    },
+    {
+      "assetId": "s8_sydney.asset.zoo_show_tent",
+      "type": "place",
+      "subject": "s8_sydney.zoo_show_tent",
+      "caseIds": [
+        "s8_ep07"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/locations/zoo_show_tent.webp",
+      "status": "wired",
+      "screen": "Mission scene: the place picture of its missions (PlaceArt, LandmarkArt.ofScene, PlaceScenery.scene)",
+      "field": "season.plan.json places[s8_sydney.zoo_show_tent].file → SeasonContent.places['s8_sydney.zoo_show_tent'] (ScenePlace); missions name it by sceneKey",
+      "via": "generator",
+      "missions": [
+        "s8_ep07_m2"
+      ],
+      "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
+    },
+    {
+      "assetId": "s8_sydney.asset.archie_picnic",
+      "type": "place",
+      "subject": "s8_sydney.archie_picnic",
+      "caseIds": [
+        "s8_ep08"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/locations/archie_picnic.webp",
+      "status": "wired",
+      "screen": "Mission scene: the place picture of its missions (PlaceArt, LandmarkArt.ofScene, PlaceScenery.scene)",
+      "field": "season.plan.json places[s8_sydney.archie_picnic].file → SeasonContent.places['s8_sydney.archie_picnic'] (ScenePlace); missions name it by sceneKey",
+      "via": "generator",
+      "missions": [
+        "s8_ep08_m2",
+        "s8_ep08_m3",
+        "s8_ep08_final"
+      ],
+      "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
+    },
+    {
+      "assetId": "s8_sydney.asset.aquarium_show_corner",
+      "type": "place",
+      "subject": "s8_sydney.aquarium_show_corner",
+      "caseIds": [
+        "s8_ep09"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/locations/aquarium_show_corner.webp",
+      "status": "wired",
+      "screen": "Mission scene: the place picture of its missions (PlaceArt, LandmarkArt.ofScene, PlaceScenery.scene)",
+      "field": "season.plan.json places[s8_sydney.aquarium_show_corner].file → SeasonContent.places['s8_sydney.aquarium_show_corner'] (ScenePlace); missions name it by sceneKey",
+      "via": "generator",
+      "missions": [
+        "s8_ep09_m2",
+        "s8_ep09_m3",
+        "s8_ep09_final"
+      ],
+      "note": "Shown by the generated content (generate_season.dart); the season itself is not in SeasonCatalog."
+    },
+    {
+      "assetId": "s8_sydney.asset.c01_tag_zoom",
+      "type": "object",
+      "subject": "s8_sydney.c01_tag_zoom",
+      "caseIds": [
+        "s8_ep01"
+      ],
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_01/tag_zoom.webp",
+      "status": "wired",
+      "screen": "Lens, its label card close-up (InspectScene, lens_inspect.dart)",
+      "field": "SeasonContent.inspections → InspectScene.labelPicture",
+      "via": "generator",
+      "missions": [
+        "s8_ep01_m2"
+      ],
+      "note": "Needed to play: the generator stops without it (asset_file_missing)."
+    }
+  ]
+}

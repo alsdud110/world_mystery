@@ -1,0 +1,3238 @@
+{
+  "schemaVersion": 1,
+  "seasonId": "s8_sydney",
+  "assetRoot": "assets/seasons/season_08_sydney",
+  "model": "gpt-image-2",
+  "quality": "medium",
+  "seasonStyles": [
+    {
+      "id": "sydney_scene",
+      "kind": "scene",
+      "size": "1536x1024",
+      "background": "opaque",
+      "text": "Storybook illustration for a children's detective mystery game (ages 8-12): bright, warm, inviting and gently mysterious, never scary. No text, letters, numbers, signatures, watermarks or logos anywhere in the image. Style: soft watercolour and ink like a fine travel sketchbook, clean line work, flat areas of colour with light washes, soft paper grain; Sydney summer colours of harbour blue, sand gold, gum-leaf green, coral red and sunset peach, with warm lamp light at night; bright natural light with soft shadows; clear perspective; full-bleed composition with no border."
+    }
+  ],
+  "assets": [
+    {
+      "assetId": "s8_sydney.asset.cover",
+      "type": "cover",
+      "use": "notWired",
+      "subject": "s8_sydney.cover",
+      "caseIds": [],
+      "description": "Season cover (portrait): Sydney Harbour at golden dusk, the Opera House and the Harbour Bridge, a black opal flashing red, green and blue in front.",
+      "prompt": "A tall portrait view of Sydney Harbour at golden summer dusk: in the middle, the white shell-shaped roofs of the Sydney Opera House glowing peach, and behind it to the left the great grey steel arch of the Sydney Harbour Bridge; a green and yellow harbour ferry crossing the blue water; a white cockatoo flying high in the peach and violet sky. In front, lying on a dark green velvet cushion, a black opal the size of a walnut, flashing bright red, green and blue like tiny fireworks, a little right of centre. Calm, bright, a little mysterious, inviting. Composition for a phone screen: the upper third is open evening sky with only the small cockatoo; the Opera House, bridge and harbour fill the middle; the opal on its cushion sits in the lower middle, above a plain strip of dark blue water along the bottom edge; keep everything important within the central two-thirds of the width.",
+      "stylePreset": "sydney_scene",
+      "width": 1024,
+      "height": 1536,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/cover/season8_cover_sydney.webp",
+      "references": [],
+      "status": "generated"
+    },
+    {
+      "assetId": "s8_sydney.asset.city_map",
+      "type": "map",
+      "use": "notWired",
+      "subject": "s8_sydney.map",
+      "caseIds": [],
+      "description": "The season map of Sydney for the mission pins: the season's nine places as small drawn landmarks, roughly where they really are.",
+      "prompt": "An illustrated bird's-eye picture map of Sydney on light sandy paper, like a friendly travel map seen from high above, north at the top. The deep blue harbour runs across the middle from left to right with green headlands and little coves; the open Pacific Ocean along the right edge. Nine landmarks are drawn larger and clearly apart from each other, roughly where they really are: in the middle on the south shore, the white shell-roofed Opera House on a point of land; just right of it, a green garden with huge round fig trees on a cove; just left of the Opera House, old golden sandstone streets with white market tents; above them, the great grey steel arch bridge crossing the harbour to the north shore; at the north end of the bridge, a small fun park with a giant smiling face gate and a Ferris wheel; on the north shore to the right, a hilly zoo with gum trees and a giraffe; to the lower left, a modern waterfront bay with a blue glass aquarium building; far to the lower right on the ocean, a long golden curved beach with red and yellow flags; at the north end of that beach, a small surf club house with surfboards. Small ferries on the water. Soft, clear, friendly, no labels, no names, no pins, no writing.",
+      "stylePreset": "sydney_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/locations/map/sydney_map.webp",
+      "references": [],
+      "status": "generated",
+      "notes": [
+        "art.map landmarks are measured on the made picture by the season factory."
+      ]
+    },
+    {
+      "assetId": "s8_sydney.asset.prologue",
+      "type": "prologue",
+      "use": "notWired",
+      "subject": "s8_sydney.prologue",
+      "caseIds": [],
+      "description": "Season opening, first scene (portrait, full screen): the Opera House at night, one small stage light still on.",
+      "prompt": "A tall portrait view of the Sydney Opera House at night from the harbour side: in the upper middle, the white shell-shaped roofs softly lit, quiet; on the forecourt below them, a small outdoor stage with a single warm spotlight still on, shining on an empty small round table; one white cockatoo sitting on the stage rail; far to the left, the dark arch of the Harbour Bridge with a few soft lights against a deep blue summer night sky with stars and the Southern Cross. Quiet, mysterious, inviting, never scary. Composition for a full-screen phone opening scene (portrait, shown edge to edge by cover-fit): the top 12% is quiet night sky; the main subject sits in the upper middle (between 15% and 55% of the height) and within the central two-thirds of the width; the lower 40% is calm, darker foreground (dark harbour water softly reflecting the lights) with no important detail, because words are laid over it.",
+      "stylePreset": "sydney_scene",
+      "width": 1024,
+      "height": 1536,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/cover/season8_prologue_night.webp",
+      "references": [],
+      "status": "generated"
+    },
+    {
+      "assetId": "s8_sydney.asset.forecourt_stage",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s8_sydney.forecourt_stage",
+      "caseIds": [
+        "s8_ep01",
+        "s8_ep04"
+      ],
+      "description": "The Sydney Opera House forecourt on a sunny summer afternoon",
+      "prompt": "The Sydney Opera House forecourt on a sunny summer afternoon: the white shell roofs rising behind; a small outdoor stage with a purple curtain, a little round table with a small glass box on it, and a tall chair; rows of empty folding chairs for children; the blue harbour and the Harbour Bridge to the left. Bright, cheerful, nobody on stage.",
+      "stylePreset": "sydney_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/locations/forecourt_stage.webp",
+      "references": [],
+      "status": "generated"
+    },
+    {
+      "assetId": "s8_sydney.asset.sails_cafe",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s8_sydney.sails_cafe",
+      "caseIds": [
+        "s8_ep01",
+        "s8_ep04"
+      ],
+      "description": "A harbourside café beside the Opera House stage",
+      "prompt": "A harbourside café beside the Opera House forecourt: small round tables with white umbrellas, a coffee counter, wooden benches along the water, a blank round sign on a post, the corner of the small outdoor stage with its side gate on the right. Afternoon sun, a few seagulls.",
+      "stylePreset": "sydney_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/locations/sails_cafe.webp",
+      "references": [],
+      "status": "generated"
+    },
+    {
+      "assetId": "s8_sydney.asset.opera_steps_nye",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s8_sydney.opera_steps_nye",
+      "caseIds": [
+        "s8_ep12"
+      ],
+      "description": "The Opera House steps on New Year's Eve, before the fireworks",
+      "prompt": "The wide steps of the Sydney Opera House on New Year's Eve at dusk: families sitting on picnic rugs, glow sticks, the harbour full of small boats, the Harbour Bridge lit up in the distance, the sky deep blue with the first stars. Happy, festive, safe.",
+      "stylePreset": "sydney_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/locations/opera_steps_nye.webp",
+      "references": [],
+      "status": "generated"
+    },
+    {
+      "assetId": "s8_sydney.asset.garden_lawn",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s8_sydney.garden_lawn",
+      "caseIds": [
+        "s8_ep02"
+      ],
+      "description": "A lawn in the Royal Botanic Garden by the harbour",
+      "prompt": "A wide green lawn in Sydney's Royal Botanic Garden in the late afternoon: tall palm trees, flower beds, a winding path, a green wheelie bin with its lid closed, a few white cockatoos on the grass, the harbour and the Opera House roofs far behind the trees.",
+      "stylePreset": "sydney_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/locations/garden_lawn.webp",
+      "references": [],
+      "status": "generated"
+    },
+    {
+      "assetId": "s8_sydney.asset.big_fig",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s8_sydney.big_fig",
+      "caseIds": [
+        "s8_ep02"
+      ],
+      "description": "A huge Moreton Bay fig tree by Farm Cove",
+      "prompt": "A huge old Moreton Bay fig tree by the water of Farm Cove in golden evening light: thick twisting roots on the grass, a wide trunk, long spreading branches, a dark round hollow high in the trunk; the harbour behind. Peaceful, nobody there.",
+      "stylePreset": "sydney_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/locations/big_fig.webp",
+      "references": [],
+      "status": "generated"
+    },
+    {
+      "assetId": "s8_sydney.asset.opal_shop",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s8_sydney.opal_shop",
+      "caseIds": [
+        "s8_ep03"
+      ],
+      "description": "A small opal shop in an old sandstone building at The Rocks",
+      "prompt": "Inside a small opal shop in an old sandstone building at The Rocks: glass counters with opals glowing in many colours on dark velvet, a jeweller's desk with a bright lamp and a small magnifying loupe, old golden sandstone walls, a window onto a cobbled lane. Warm, sparkling, nobody inside.",
+      "stylePreset": "sydney_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/locations/opal_shop.webp",
+      "references": [],
+      "status": "generated"
+    },
+    {
+      "assetId": "s8_sydney.asset.rocks_market",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s8_sydney.rocks_market",
+      "caseIds": [
+        "s8_ep03"
+      ],
+      "description": "The Rocks weekend market",
+      "prompt": "The Rocks weekend market in Sydney on a sunny morning: white tents along a cobbled lane between old golden sandstone buildings, stalls with jewellery, soaps, hats and coloured glass, a coffee cart, the top of the Harbour Bridge arch above the roofs.",
+      "stylePreset": "sydney_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/locations/rocks_market.webp",
+      "references": [],
+      "status": "generated"
+    },
+    {
+      "assetId": "s8_sydney.asset.bondi_sand",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s8_sydney.bondi_sand",
+      "caseIds": [
+        "s8_ep05"
+      ],
+      "description": "Bondi Beach on a summer morning",
+      "prompt": "Bondi Beach in Sydney on a sunny summer morning: a long curve of golden sand, two red and yellow flags on poles by the water, a lifesaver tower, surfers in the waves, a small wooden surf-school hut with surfboards and green hats hanging on hooks, the Icebergs pool far at the end. Bright and cheerful.",
+      "stylePreset": "sydney_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/locations/bondi_sand.webp",
+      "references": [],
+      "status": "generated"
+    },
+    {
+      "assetId": "s8_sydney.asset.bondi_christmas",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s8_sydney.bondi_christmas",
+      "caseIds": [
+        "s8_ep08"
+      ],
+      "description": "Bondi Beach on Christmas Day",
+      "prompt": "Bondi Beach on Christmas Day, sunny and hot: families on towels with picnic boxes, a man in a Santa hat and red board shorts, little Christmas trees in the sand, beach umbrellas, red and yellow flags by the water. Very happy and summery.",
+      "stylePreset": "sydney_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/locations/bondi_christmas.webp",
+      "references": [],
+      "status": "generated"
+    },
+    {
+      "assetId": "s8_sydney.asset.surf_club",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s8_sydney.surf_club",
+      "caseIds": [
+        "s8_ep06"
+      ],
+      "description": "Inside a surf life saving club house at North Bondi",
+      "prompt": "Inside the North Bondi surf life saving club house in the morning: surfboards and rescue boards on racks, red and yellow caps on pegs, a long wooden table with a big open patrol log book, a radio, a window over the beach and the lifesaver tower.",
+      "stylePreset": "sydney_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/locations/surf_club.webp",
+      "references": [],
+      "status": "generated"
+    },
+    {
+      "assetId": "s8_sydney.asset.zoo_path",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s8_sydney.zoo_path",
+      "caseIds": [
+        "s8_ep07"
+      ],
+      "description": "A path at Taronga Zoo above the harbour",
+      "prompt": "A path at Taronga Zoo in Sydney on a sunny morning: koalas asleep in gum trees, a kangaroo lying in the shade, a view down the hill to the harbour with the Opera House and the Harbour Bridge far away, a small striped show tent with bunting at the end of the path.",
+      "stylePreset": "sydney_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/locations/zoo_path.webp",
+      "references": [],
+      "status": "generated"
+    },
+    {
+      "assetId": "s8_sydney.asset.prop_tent",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s8_sydney.prop_tent",
+      "caseIds": [
+        "s8_ep07"
+      ],
+      "description": "Inside a small magician's prop tent, dim",
+      "prompt": "Inside a small striped magician's prop tent, dim, with light through the canvas: a wooden prop trunk, a mirror with bulbs, a coat rack, a folding table with boxes, scarves and cards. Nobody inside.",
+      "stylePreset": "sydney_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/locations/prop_tent.webp",
+      "references": [],
+      "status": "generated"
+    },
+    {
+      "assetId": "s8_sydney.asset.aquarium_tunnel",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s8_sydney.aquarium_tunnel",
+      "caseIds": [
+        "s8_ep09"
+      ],
+      "description": "SEA LIFE Sydney Aquarium's glass tunnel",
+      "prompt": "Inside SEA LIFE Sydney Aquarium: a curved blue glass tunnel with sharks and big rays swimming overhead, soft blue light, and at the end a small kids' show corner with a low stage and cushions. Calm and magical.",
+      "stylePreset": "sydney_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/locations/aquarium_tunnel.webp",
+      "references": [],
+      "status": "generated"
+    },
+    {
+      "assetId": "s8_sydney.asset.luna_park_night",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s8_sydney.luna_park_night",
+      "caseIds": [
+        "s8_ep10"
+      ],
+      "description": "Luna Park at night",
+      "prompt": "Luna Park in Sydney at night: the giant smiling face gate lit with coloured lights, a Ferris wheel and rides glowing, strings of bulbs, the dark arch of the Harbour Bridge above. Happy and bright.",
+      "stylePreset": "sydney_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/locations/luna_park_night.webp",
+      "references": [],
+      "status": "generated"
+    },
+    {
+      "assetId": "s8_sydney.asset.climb_base",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s8_sydney.climb_base",
+      "caseIds": [
+        "s8_ep11"
+      ],
+      "description": "The Harbour Bridge climb base",
+      "prompt": "The base of the Sydney Harbour Bridge climb in the afternoon: a bright room with benches, grey climb suits on hooks, a safety briefing area, a window showing the huge steel arch above. Clean and busy.",
+      "stylePreset": "sydney_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/locations/climb_base.webp",
+      "references": [],
+      "status": "generated"
+    },
+    {
+      "assetId": "s8_sydney.asset.climb_lockers",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s8_sydney.climb_lockers",
+      "caseIds": [
+        "s8_ep11"
+      ],
+      "description": "The locker room at the Bridge climb base",
+      "prompt": "The locker room at the Sydney Harbour Bridge climb base: long rows of small grey metal lockers with blank doors (no numbers), a bench, a counter with keys on hooks, soft light. Nobody inside.",
+      "stylePreset": "sydney_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/locations/climb_lockers.webp",
+      "references": [],
+      "status": "generated"
+    },
+    {
+      "assetId": "s8_sydney.asset.char_ruby_base",
+      "type": "character",
+      "use": "puzzle",
+      "subject": "ruby_clarke",
+      "caseIds": [
+        "s8_ep01",
+        "s8_ep02",
+        "s8_ep03",
+        "s8_ep04",
+        "s8_ep05",
+        "s8_ep06",
+        "s8_ep07",
+        "s8_ep08",
+        "s8_ep09",
+        "s8_ep10",
+        "s8_ep11",
+        "s8_ep12"
+      ],
+      "description": "Ruby Clarke, Surf lifesaver and marine-biology student, the detective's friend in Sydney.",
+      "prompt": "An Australian woman of nineteen, sun-browned skin, freckles, long sandy-blonde hair in a ponytail, a red and yellow lifesaver cap pushed back, a red lifesaver shirt, blue shorts, a silver whistle on a cord, a small green backpack.",
+      "stylePreset": "character",
+      "width": 1024,
+      "height": 1536,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/characters/ruby_base.webp",
+      "references": [],
+      "status": "generated",
+      "pose": "base",
+      "notes": [
+        "Shown by the generated content: a witness of a talk or the face of a talk or an ending."
+      ]
+    },
+    {
+      "assetId": "s8_sydney.asset.char_pearl_base",
+      "type": "character",
+      "use": "puzzle",
+      "subject": "pearl_walker",
+      "caseIds": [
+        "s8_ep01",
+        "s8_ep03",
+        "s8_ep04",
+        "s8_ep12"
+      ],
+      "description": "Nan Pearl Walker, Opal miner from Lightning Ridge, owner of the Rainbow Heart.",
+      "prompt": "An Australian woman of seventy-six, sun-lined face, short white hair, bright blue eyes, a brown Akubra bush hat, a faded denim shirt with rolled sleeves, a small opal ring.",
+      "stylePreset": "character",
+      "width": 1024,
+      "height": 1536,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/characters/pearl_base.webp",
+      "references": [],
+      "status": "generated",
+      "pose": "base",
+      "notes": [
+        "Shown by the generated content: a witness of a talk or the face of a talk or an ending."
+      ]
+    },
+    {
+      "assetId": "s8_sydney.asset.char_max_base",
+      "type": "character",
+      "use": "puzzle",
+      "subject": "max_marvel",
+      "caseIds": [
+        "s8_ep01",
+        "s8_ep07",
+        "s8_ep09",
+        "s8_ep10",
+        "s8_ep11",
+        "s8_ep12"
+      ],
+      "description": "Max Marvel, Stage magician of the Summer Lights concert, secretly the one who took the opal.",
+      "prompt": "An Australian man of about forty-five, tall and thin, neat black moustache, shiny black hair, a purple velvet jacket with silver stars, a white shirt, always carrying Kevin, a grey koala hand puppet with a blue bow tie.",
+      "stylePreset": "character",
+      "width": 1024,
+      "height": 1536,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/characters/max_base.webp",
+      "references": [],
+      "status": "generated",
+      "pose": "base",
+      "notes": [
+        "Shown by the generated content: a witness of a talk or the face of a talk or an ending."
+      ]
+    },
+    {
+      "assetId": "s8_sydney.asset.char_priya_base",
+      "type": "character",
+      "use": "puzzle",
+      "subject": "priya_shah",
+      "caseIds": [
+        "s8_ep01",
+        "s8_ep04",
+        "s8_ep10"
+      ],
+      "description": "Priya Shah, Stage manager of the Summer Lights concert at the Opera House.",
+      "prompt": "An Indian-Australian woman in her thirties, black hair in a bun with a pencil in it, a headset round her neck, a black crew T-shirt, a clipboard.",
+      "stylePreset": "character",
+      "width": 1024,
+      "height": 1536,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/characters/priya_base.webp",
+      "references": [],
+      "status": "generated",
+      "pose": "base",
+      "notes": [
+        "Shown by the generated content: a witness of a talk or the face of a talk or an ending."
+      ]
+    },
+    {
+      "assetId": "s8_sydney.asset.char_jarrah_base",
+      "type": "character",
+      "use": "puzzle",
+      "subject": "jarrah_williams",
+      "caseIds": [
+        "s8_ep02",
+        "s8_ep04"
+      ],
+      "description": "Jarrah Williams, Gadigal ranger and bird expert at the Royal Botanic Garden.",
+      "prompt": "An Aboriginal Australian man in his forties, short dark curly hair with a little grey, a short beard, a green ranger shirt and wide-brimmed ranger hat, binoculars round his neck.",
+      "stylePreset": "character",
+      "width": 1024,
+      "height": 1536,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/characters/jarrah_base.webp",
+      "references": [],
+      "status": "generated",
+      "pose": "base",
+      "notes": [
+        "Shown by the generated content: a witness of a talk or the face of a talk or an ending."
+      ]
+    },
+    {
+      "assetId": "s8_sydney.asset.char_brodie_base",
+      "type": "character",
+      "use": "puzzle",
+      "subject": "brodie_walker",
+      "caseIds": [
+        "s8_ep05",
+        "s8_ep06",
+        "s8_ep07",
+        "s8_ep12"
+      ],
+      "description": "Brodie Walker, Nan Pearl's grandson, owner of a small Bondi surf school, first a suspect, then a helper.",
+      "prompt": "An Australian man of twenty-four, tanned, messy blond hair, a green surf-school T-shirt and board shorts, zinc sunscreen on his nose.",
+      "stylePreset": "character",
+      "width": 1024,
+      "height": 1536,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/characters/brodie_base.webp",
+      "references": [],
+      "status": "generated",
+      "pose": "base",
+      "notes": [
+        "Shown by the generated content: a witness of a talk or the face of a talk or an ending."
+      ]
+    },
+    {
+      "assetId": "s8_sydney.asset.char_archie_base",
+      "type": "character",
+      "use": "puzzle",
+      "subject": "archie_nguyen",
+      "caseIds": [
+        "s8_ep08",
+        "s8_ep09"
+      ],
+      "description": "Archie Nguyen, A ten-year-old nipper (junior lifesaver) who filmed the trick in slow motion.",
+      "prompt": "A Vietnamese-Australian boy of ten, short black hair, a big smile, a red and yellow nippers cap, a blue rash shirt.",
+      "stylePreset": "character",
+      "width": 1024,
+      "height": 1536,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/characters/archie_base.webp",
+      "references": [],
+      "status": "generated",
+      "pose": "base",
+      "notes": [
+        "Shown by the generated content: a witness of a talk or the face of a talk or an ending."
+      ]
+    },
+    {
+      "assetId": "s8_sydney.asset.rainbow_heart",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s8_ep01_e3",
+      "caseIds": [
+        "s8_ep01",
+        "s8_ep12"
+      ],
+      "description": "The real Rainbow Heart (the opening's first case and Nan's card).",
+      "prompt": "A black opal the size of a walnut, smooth and rounded, dark as night with bright flashes of red, green and blue like tiny fireworks, lying on dark green velvet. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/objects/rainbow_heart.webp",
+      "references": [],
+      "status": "generated"
+    },
+    {
+      "assetId": "s8_sydney.asset.opal_back",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s8_ep01_e3",
+      "caseIds": [
+        "s8_ep01",
+        "s8_ep03",
+        "s8_ep12"
+      ],
+      "description": "The back of the real Rainbow Heart: five tiny white specks shaped like the Southern Cross.",
+      "prompt": "The back of a black opal the size of a walnut, turned over on dark green velvet: dark and smooth, with five tiny white specks in the shape of the Southern Cross star group (four in a kite shape and one small one off to the side). Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/objects/opal_back.webp",
+      "references": [],
+      "status": "generated"
+    },
+    {
+      "assetId": "s8_sydney.asset.glass_stone",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s8_ep02_e4",
+      "caseIds": [
+        "s8_ep02",
+        "s8_ep03",
+        "s8_ep12"
+      ],
+      "description": "The rainbow glass stone from Cookie's hollow.",
+      "prompt": "A round dark glass stone the size of a walnut with swirls of red, green and blue inside, shiny but a little flat-looking, with tiny round air bubbles inside, lying on a plain cream cloth. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/objects/glass_stone.webp",
+      "references": [],
+      "status": "generated"
+    },
+    {
+      "assetId": "s8_sydney.asset.kevin",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s8_ep08_e4",
+      "caseIds": [
+        "s8_ep07",
+        "s8_ep08",
+        "s8_ep09",
+        "s8_ep10",
+        "s8_ep11",
+        "s8_ep12"
+      ],
+      "description": "Kevin, Max's koala hand puppet: blue bow tie, a tiny star stitched on its left ear, a zip pocket on its tummy.",
+      "prompt": "A soft grey koala hand puppet with big round fluffy ears, a black nose and a friendly face, a blue bow tie, a tiny white star stitched on its left ear (the viewer's right), and a small zip pocket on its round tummy, sitting up. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/objects/kevin.webp",
+      "references": [],
+      "status": "generated"
+    },
+    {
+      "assetId": "s8_sydney.asset.green_hat",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s8_ep03_e3",
+      "caseIds": [
+        "s8_ep03",
+        "s8_ep04",
+        "s8_ep05",
+        "s8_ep07"
+      ],
+      "description": "A green bucket hat from Brodie's Board School with a little gold kangaroo pin.",
+      "prompt": "A green cotton bucket hat with a little shiny gold kangaroo pin on the front of the band. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/objects/green_hat.webp",
+      "references": [],
+      "status": "generated"
+    },
+    {
+      "assetId": "s8_sydney.asset.c01_photo_table",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s8_sydney.c01_photo_table",
+      "caseIds": [
+        "s8_ep01"
+      ],
+      "description": "M2's lens: Sam's café table with a flat white, three printed photos and his camera showing the bird's wing tag close up.",
+      "prompt": "A small round café table by Sydney Harbour on a sunny summer afternoon, seen from the front and a little above, so the table top fills the lower three-quarters. On the far left (4 to 18 percent of the width, 45 to 70 percent of the height), a white cup of milky coffee on a saucer. Left of centre, two printed photos lying flat, one above the other: the upper one (20 to 38 percent of the width, 30 to 55 percent of the height) shows a crowd of children and parents sitting on wide steps; the lower one (20 to 38 percent of the width, 60 to 88 percent of the height) shows a tall magician in a purple jacket with silver stars holding up a silk scarf, a grey koala hand puppet on his other arm. In the middle (42 to 64 percent of the width, 40 to 75 percent of the height), a bigger printed photo lying flat: a white sulphur-crested cockatoo flying away with wings wide open, a small dark shiny stone in its beak, a small plain yellow tag on one wing. On the right (70 to 94 percent of the width, 25 to 80 percent of the height), a camera standing on a small table stand, its big back screen showing, close and clear, white feathers of a wing with one plain yellow tag on it. The upper part of the picture is the soft blurred café behind: white umbrellas and blue harbour water. Every one of these five things is clearly apart from the others. No people, no text, letters or numbers anywhere: the tag is plain yellow.",
+      "stylePreset": "sydney_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_01/photo_table.webp",
+      "references": [
+        "s8_sydney.asset.sails_cafe",
+        "s8_sydney.asset.char_max_base"
+      ],
+      "status": "generated",
+      "notes": [
+        "UNMEASURED: the spot areas and lensAt in s8_ep01_m2's play.inspect are where this prompt puts things; measure them on the made picture. lensAt [760,150] must stay on the blurred café behind."
+      ]
+    },
+    {
+      "assetId": "s8_sydney.asset.c01_back_two",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s8_sydney.c01_back_two",
+      "caseIds": [
+        "s8_ep01"
+      ],
+      "description": "M3's wrong choice: the back of a black opal with two white specks.",
+      "prompt": "The same picture as the reference exactly (the back of a black opal the size of a walnut, turned over on the same dark green velvet, the same light and size), with one change: only TWO tiny white specks on its back, far apart, and no other specks. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_01/back_two.webp",
+      "references": [
+        "s8_sydney.asset.opal_back"
+      ],
+      "status": "generated",
+      "notes": [
+        "Drawn from objects/opal_back.webp so only the specks differ (told apart by count, never by colour)."
+      ]
+    },
+    {
+      "assetId": "s8_sydney.asset.c01_back_line",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s8_sydney.c01_back_line",
+      "caseIds": [
+        "s8_ep01"
+      ],
+      "description": "M3's wrong choice: the back of a black opal with five white specks in a straight line.",
+      "prompt": "The same picture as the reference exactly (the back of a black opal the size of a walnut, turned over on the same dark green velvet, the same light and size), with one change: FIVE tiny white specks in one straight line across its back, evenly spaced, and no other specks. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_01/back_line.webp",
+      "references": [
+        "s8_sydney.asset.opal_back"
+      ],
+      "status": "generated",
+      "notes": [
+        "Drawn from objects/opal_back.webp: five specks like the right one, but in a line, not a kite (told apart by shape)."
+      ]
+    },
+    {
+      "assetId": "s8_sydney.asset.c01_back_plain",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s8_sydney.c01_back_plain",
+      "caseIds": [
+        "s8_ep01"
+      ],
+      "description": "M3's wrong choice: the back of a black opal with no specks.",
+      "prompt": "The same picture as the reference exactly (the back of a black opal the size of a walnut, turned over on the same dark green velvet, the same light and size), with one change: its back is dark and smooth with NO white specks at all. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_01/back_plain.webp",
+      "references": [
+        "s8_sydney.asset.opal_back"
+      ],
+      "status": "generated",
+      "notes": [
+        "Drawn from objects/opal_back.webp with the specks taken away."
+      ]
+    },
+    {
+      "assetId": "s8_sydney.asset.c01_sam_base",
+      "type": "character",
+      "use": "puzzle",
+      "subject": "s8_sydney.sam",
+      "pose": "base",
+      "caseIds": [
+        "s8_ep01"
+      ],
+      "description": "Sam, a dad at the Summer Lights concert (not a season character): M1's witness.",
+      "prompt": "Sam, a friendly Australian dad of about thirty-five, short brown hair, a sunburnt nose with white sunscreen on it, a blue polo shirt, cargo shorts, a camera on a strap round his neck, a child's small paper Christmas hat sticking out of his shirt pocket, a warm, excited smile.",
+      "stylePreset": "character",
+      "width": 1024,
+      "height": 1536,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/characters/sam_base.webp",
+      "references": [],
+      "status": "generated",
+      "notes": [
+        "Made up. A witness of Case 01 only."
+      ]
+    },
+    {
+      "assetId": "s8_sydney.asset.ev_run_sheet",
+      "type": "document",
+      "use": "puzzle",
+      "subject": "s8_ep01_e1",
+      "caseIds": [
+        "s8_ep01",
+        "s8_ep02"
+      ],
+      "description": "Priya's run sheet for Summer Lights on her clipboard (the game writes the times).",
+      "prompt": "A black clipboard holding one white sheet with a neat printed table of empty rows and no writing in them, a pencil clipped at the top, a stage headset lying beside it on a wooden stage floor, sunny afternoon light. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/objects/run_sheet.webp",
+      "references": [],
+      "status": "generated",
+      "notes": [
+        "e1's card picture. Offered as a wrong card in Case 02's talk."
+      ]
+    },
+    {
+      "assetId": "s8_sydney.asset.ev_bird_photo",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s8_ep01_e2",
+      "caseIds": [
+        "s8_ep01",
+        "s8_ep02"
+      ],
+      "description": "Sam's Bird Photo: a white cockatoo flying off with a shiny stone, a yellow tag on its wing.",
+      "prompt": "A printed photo lying a little curled on a café table: in it, a white sulphur-crested cockatoo flying away with wings wide open against a blue summer sky, a small dark shiny stone in its beak, one small plain yellow tag on its wing. Plain light background. No letters or numbers: the tag is plain yellow.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/objects/bird_photo.webp",
+      "references": [
+        "s8_sydney.asset.c01_photo_table"
+      ],
+      "status": "generated",
+      "notes": [
+        "e2's card picture; shown to Jarrah in Case 02 M1."
+      ]
+    },
+    {
+      "assetId": "s8_sydney.asset.ev_bird_flash",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s8_ep01_e4",
+      "caseIds": [
+        "s8_ep01",
+        "s8_ep02"
+      ],
+      "description": "4:02 PM: the bird and the flash. A cockatoo takes the stone from a raised hand; a red, green and blue flash.",
+      "prompt": "A white sulphur-crested cockatoo with a small plain yellow wing tag swooping down to a man's raised hand on an outdoor stage, taking a small dark round stone that gives off a bright little flash of red, green and blue light; only the hand and a purple sleeve with silver stars are seen, no face; the white shell roofs of the Sydney Opera House soft behind. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/objects/bird_flash.webp",
+      "references": [
+        "s8_sydney.asset.forecourt_stage"
+      ],
+      "status": "generated",
+      "notes": [
+        "e4's card picture; shown in Case 02's talk and used in its final (the red, green and blue flash)."
+      ]
+    },
+    {
+      "assetId": "s8_sydney.asset.c02_lawn_traces",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s8_sydney.c02_lawn_traces",
+      "caseIds": [
+        "s8_ep02"
+      ],
+      "description": "M2's traces: the garden lawn in the evening with three big fig trees; a bin lid, a feather and seed shells lead to the fig by the water.",
+      "prompt": "A wide green lawn in Sydney's Royal Botanic Garden in warm golden evening light, the sun still well above the horizon, seen from the front. Three huge Moreton Bay fig trees with wide spreading branches stand clearly apart: on the left (3 to 28 percent of the width, 15 to 70 percent of the height) a fig beside two tall palm trees; in the middle back (36 to 60 percent of the width, 12 to 55 percent of the height) a fig beside a small white glasshouse; on the right (68 to 97 percent of the width, 8 to 68 percent of the height) a fig right at the edge of calm blue harbour water, the white shell roofs of the Opera House small and far behind it. A path curves from the lower middle toward the right fig. On that path (48 to 58 percent of the width, 66 to 88 percent of the height), a green wheelie bin with its lid flung wide open. In the grass near the water on the right (70 to 80 percent of the width, 78 to 90 percent of the height), one long white feather, clearly seen. Between the big roots of the right fig (82 to 94 percent of the width, 70 to 80 percent of the height), a small clear scatter of pale seed shells. The ground under the left and middle figs is clean grass. The lower left is plain soft lawn. No people, no text, letters or numbers anywhere.",
+      "stylePreset": "sydney_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_02/lawn_traces.webp",
+      "references": [
+        "s8_sydney.asset.garden_lawn",
+        "s8_sydney.asset.big_fig"
+      ],
+      "status": "generated",
+      "notes": [
+        "UNMEASURED: the trace areas, tree areas, marks and guideAt in s8_ep02_m2's play.traces are where this prompt puts things; measure them on the made picture. Each trace must be at least 60 px wide."
+      ]
+    },
+    {
+      "assetId": "s8_sydney.asset.c02_fig_explore",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s8_sydney.c02_fig_explore",
+      "caseIds": [
+        "s8_ep02"
+      ],
+      "description": "M3's look round: the big fig by Farm Cove with a ranger's board, roots, the cove and an ibis.",
+      "prompt": "The huge old Moreton Bay fig tree by Farm Cove in Sydney's Royal Botanic Garden in warm evening light, seen from the grass in front. On the far left by the path (4 to 16 percent of the width, 35 to 75 percent of the height), a small wooden ranger's board on a post with a plain blank cream panel. In the middle (35 to 70 percent of the width, 5 to 80 percent of the height), the fig's wide trunk and long spreading branches, with dark hollows in the bark too small to see into. Along the bottom (25 to 80 percent of the width, 82 to 97 percent of the height), thick twisting roots over the grass. On the right (78 to 98 percent of the width, 30 to 60 percent of the height), the calm blue water of the cove with the white shell roofs of the Opera House across it. Lower right on the grass (82 to 95 percent of the width, 65 to 85 percent of the height), one white ibis with a long curved black beak. The upper left is green leaves and evening sky. No people, no text, letters or numbers anywhere.",
+      "stylePreset": "sydney_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_02/fig_explore.webp",
+      "references": [
+        "s8_sydney.asset.big_fig"
+      ],
+      "status": "generated",
+      "notes": [
+        "UNMEASURED: the spot areas, marks and guideAt in s8_ep02_m3's play.explore are where this prompt puts things; measure them on the made picture."
+      ]
+    },
+    {
+      "assetId": "s8_sydney.asset.c02_hollow_high",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s8_sydney.c02_hollow_high",
+      "caseIds": [
+        "s8_ep02"
+      ],
+      "description": "M3's right choice: a round hollow high in the fig's trunk, above the biggest branch.",
+      "prompt": "A close view of the trunk of a huge old Moreton Bay fig tree in warm evening light, looking up: the thick grey trunk fills the middle, the biggest branch reaching out low across the picture, and high in the trunk just above that branch one round dark hollow, a few shiny things glinting inside it (bottle caps, a bit of foil, the end of a spoon) and one small white feather caught on its edge. No other hollow is seen. No people, no text, letters or numbers anywhere.",
+      "stylePreset": "sydney_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_02/hollow_high.webp",
+      "references": [
+        "s8_sydney.asset.big_fig"
+      ],
+      "status": "generated",
+      "notes": [
+        "The two wrong hollows are drawn from this picture (references) so only the hollow's place and what is in it differ."
+      ]
+    },
+    {
+      "assetId": "s8_sydney.asset.c02_hollow_low",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s8_sydney.c02_hollow_low",
+      "caseIds": [
+        "s8_ep02"
+      ],
+      "description": "M3's wrong choice: a hollow low by the roots, full of rain water.",
+      "prompt": "The same picture exactly (the same fig trunk, the same biggest branch, the same light and view), with one change: no hollow high in the trunk; instead one hollow low at the foot of the trunk between the roots, full to the brim with still rain water reflecting the sky. No people, no text, letters or numbers anywhere.",
+      "stylePreset": "sydney_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_02/hollow_low.webp",
+      "references": [
+        "s8_sydney.asset.c02_hollow_high"
+      ],
+      "status": "generated",
+      "notes": [
+        "Drawn from hollow_high.webp."
+      ]
+    },
+    {
+      "assetId": "s8_sydney.asset.c02_hollow_side",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s8_sydney.c02_hollow_side",
+      "caseIds": [
+        "s8_ep02"
+      ],
+      "description": "M3's wrong choice: a hollow on a side branch with a sleepy possum in it.",
+      "prompt": "The same picture exactly (the same fig trunk, the same biggest branch, the same light and view), with one change: no hollow high in the trunk; instead one hollow in a thinner side branch on the right, with a sleepy grey brushtail possum's face and big round ears peeking out of it. No people, no text, letters or numbers anywhere.",
+      "stylePreset": "sydney_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_02/hollow_side.webp",
+      "references": [
+        "s8_sydney.asset.c02_hollow_high"
+      ],
+      "status": "generated",
+      "notes": [
+        "Drawn from hollow_high.webp."
+      ]
+    },
+    {
+      "assetId": "s8_sydney.asset.c02_thing_cap",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s8_sydney.c02_thing_cap",
+      "caseIds": [
+        "s8_ep02"
+      ],
+      "description": "The final's wrong choice: a flat red bottle cap from the hollow.",
+      "prompt": "One flat round red metal bottle cap with crinkled edges, a little scratched, lying on green grass, seen from a little above, the same size and light as the reference. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_02/thing_cap.webp",
+      "references": [
+        "s8_sydney.asset.glass_stone"
+      ],
+      "status": "generated",
+      "notes": [
+        "One of four things in the final; the right one is objects/glass_stone.webp."
+      ]
+    },
+    {
+      "assetId": "s8_sydney.asset.c02_thing_foil",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s8_sydney.c02_thing_foil",
+      "caseIds": [
+        "s8_ep02"
+      ],
+      "description": "The final's wrong choice: a crumpled ball of silver foil.",
+      "prompt": "One crumpled ball of shiny silver kitchen foil lying on green grass, seen from a little above, the same size and light as the reference. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_02/thing_foil.webp",
+      "references": [
+        "s8_sydney.asset.glass_stone"
+      ],
+      "status": "generated",
+      "notes": []
+    },
+    {
+      "assetId": "s8_sydney.asset.c02_thing_spoon",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s8_sydney.c02_thing_spoon",
+      "caseIds": [
+        "s8_ep02"
+      ],
+      "description": "The final's wrong choice: an old silver teaspoon.",
+      "prompt": "One old long silver teaspoon, a little bent, lying on green grass, seen from a little above, the same light as the reference. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_02/thing_spoon.webp",
+      "references": [
+        "s8_sydney.asset.glass_stone"
+      ],
+      "status": "generated",
+      "notes": []
+    },
+    {
+      "assetId": "s8_sydney.asset.ev_cookie_card",
+      "type": "document",
+      "use": "puzzle",
+      "subject": "s8_ep02_e1",
+      "caseIds": [
+        "s8_ep02",
+        "s8_ep03"
+      ],
+      "description": "Cookie's Bird Card: Jarrah's ranger card for bird 18 (the game writes the words).",
+      "prompt": "A small laminated ranger's bird card lying on a wooden garden bench, with a picture of a white sulphur-crested cockatoo with a yellow crest and a small plain yellow wing tag, and empty lines below it with no writing, a pair of binoculars beside it. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/objects/cookie_card.webp",
+      "references": [],
+      "status": "generated",
+      "notes": [
+        "e1's card picture."
+      ]
+    },
+    {
+      "assetId": "s8_sydney.asset.ev_white_feather",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s8_ep02_e2",
+      "caseIds": [
+        "s8_ep02",
+        "s8_ep03"
+      ],
+      "description": "A White Feather: a long cockatoo feather from the lawn by Farm Cove.",
+      "prompt": "One long white cockatoo wing feather with a faint pale yellow tint underneath, lying on short green grass near the edge of blue harbour water, evening light. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/objects/white_feather.webp",
+      "references": [],
+      "status": "generated",
+      "notes": [
+        "e2's card picture."
+      ]
+    },
+    {
+      "assetId": "s8_sydney.asset.ev_shiny_things",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s8_ep02_e3",
+      "caseIds": [
+        "s8_ep02",
+        "s8_ep03"
+      ],
+      "description": "Cookie's Shiny Things: bottle caps, foil, old spoons and a dark stone from her hollow.",
+      "prompt": "A small heap of shiny things laid out on green grass: several coloured metal bottle caps, a crumpled ball of silver foil, two old bent teaspoons, and one round dark stone the size of a walnut with red, green and blue swirls, a white feather beside them. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/objects/shiny_things.webp",
+      "references": [
+        "s8_sydney.asset.glass_stone"
+      ],
+      "status": "generated",
+      "notes": [
+        "e3's card picture."
+      ]
+    },
+    {
+      "assetId": "s8_sydney.asset.c03_shop_lens",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s8_sydney.c03_shop_lens",
+      "caseIds": [
+        "s8_ep03"
+      ],
+      "description": "M1's lens: Helen's work counter in the opal shop with a lamp, a real opal, Nan's photo, the stone from the hollow and a loupe showing bubbles inside it.",
+      "prompt": "A jeweller's work counter inside a small opal shop in an old sandstone building at The Rocks, Sydney, seen from the front and a little above, so the counter top fills the lower two-thirds. On the far left (4 to 18 percent of the width, 15 to 55 percent of the height), a bright bendy desk lamp shining down. Left of centre on the counter (20 to 40 percent of the width, 50 to 80 percent of the height), a small glass case with one real black opal glowing with red, green and blue on dark velvet. In the middle (42 to 56 percent of the width, 58 to 85 percent of the height), a printed photo lying flat, showing the dark back of a black opal with five tiny white specks, four in a kite shape and one small one beside them. Right of centre (58 to 72 percent of the width, 50 to 72 percent of the height), a small square of black cloth with a round dark stone the size of a walnut on it, red, green and blue swirls inside. On the right (76 to 95 percent of the width, 25 to 75 percent of the height), a jeweller's loupe held in a small brass stand, its round lens showing big and clear the inside of a dark stone full of tiny round air bubbles among red, green and blue swirls. The upper part of the picture is the shop's soft back wall with glass cases of glowing opals, out of focus. Every one of these five things is clearly apart from the others. No people, no text, letters or numbers anywhere.",
+      "stylePreset": "sydney_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_03/shop_lens.webp",
+      "references": [
+        "s8_sydney.asset.opal_shop",
+        "s8_sydney.asset.glass_stone",
+        "s8_sydney.asset.opal_back"
+      ],
+      "status": "generated",
+      "notes": [
+        "UNMEASURED: the spot areas and lensAt in s8_ep03_m1's play.inspect are where this prompt puts things; measure them on the made picture. lensAt [760,180] must stay on the blurred back wall."
+      ]
+    },
+    {
+      "assetId": "s8_sydney.asset.c03_market_explore",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s8_sydney.c03_market_explore",
+      "caseIds": [
+        "s8_ep03"
+      ],
+      "description": "M2's look round: The Rocks Markets lane with a market board, a lamington stall, a busker, the Harbour Bridge and three glass stalls.",
+      "prompt": "The Rocks weekend market in Sydney on a sunny summer morning, seen along a cobbled lane between old golden sandstone buildings. On the far left at the lane's corner (3 to 15 percent of the width, 25 to 70 percent of the height), a wooden market board on two legs with a plain blank cream panel. Left of centre (18 to 36 percent of the width, 40 to 75 percent of the height), a small white tent stall with plates of little square sponge cakes covered in chocolate and coconut. In the middle by some old sandstone steps (40 to 54 percent of the width, 45 to 85 percent of the height), an old busker with a grey beard playing a guitar, its open case at his feet. At the top right over the roofs (55 to 90 percent of the width, 3 to 22 percent of the height), the great grey steel arch of the Sydney Harbour Bridge. On the right side down the lane (60 to 98 percent of the width, 30 to 80 percent of the height), a row of three white tent stalls selling glass things, glinting in the sun, a small coffee cart at the far end. The bottom of the picture is plain cobblestones. A few shoppers far off, small. No text, letters or numbers anywhere.",
+      "stylePreset": "sydney_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_03/market_explore.webp",
+      "references": [
+        "s8_sydney.asset.rocks_market",
+        "s8_sydney.asset.c03_jack_base"
+      ],
+      "status": "generated",
+      "notes": [
+        "UNMEASURED: the spot areas, marks and guideAt in s8_ep03_m2's play.explore are where this prompt puts things; measure them on the made picture."
+      ]
+    },
+    {
+      "assetId": "s8_sydney.asset.c03_stall_stones",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s8_sydney.c03_stall_stones",
+      "caseIds": [
+        "s8_ep03"
+      ],
+      "description": "M2's right choice: the Bright Glass stall with trays of round glass stones, a coffee cart beside it.",
+      "prompt": "The front of one white tent market stall at The Rocks, Sydney, sunny morning, seen straight on, a sandstone wall behind: on its wooden table, shallow trays full of round glass stones the size of walnuts, dark with red, green and blue swirls, glinting; a plain blank cream banner along the top of the tent. Just to the right of the stall, a small coffee cart with a shiny coffee machine and paper cups. No people, no text, letters or numbers anywhere.",
+      "stylePreset": "sydney_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_03/stall_stones.webp",
+      "references": [
+        "s8_sydney.asset.rocks_market",
+        "s8_sydney.asset.glass_stone"
+      ],
+      "status": "generated",
+      "notes": [
+        "The two wrong stalls are drawn from this picture (references) with different goods and no coffee cart."
+      ]
+    },
+    {
+      "assetId": "s8_sydney.asset.c03_stall_sunglasses",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s8_sydney.c03_stall_sunglasses",
+      "caseIds": [
+        "s8_ep03"
+      ],
+      "description": "M2's wrong choice: the same stall selling sunglasses.",
+      "prompt": "The same picture exactly (the same white tent stall, table, sandstone wall, banner and light), with only these changes: on the table, rows of sunglasses on little stands instead of stones; to the right of the stall, a bucket of flowers instead of the coffee cart. No people, no text, letters or numbers anywhere.",
+      "stylePreset": "sydney_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_03/stall_sunglasses.webp",
+      "references": [
+        "s8_sydney.asset.c03_stall_stones"
+      ],
+      "status": "generated",
+      "notes": [
+        "Drawn from stall_stones.webp."
+      ]
+    },
+    {
+      "assetId": "s8_sydney.asset.c03_stall_bottles",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s8_sydney.c03_stall_bottles",
+      "caseIds": [
+        "s8_ep03"
+      ],
+      "description": "M2's wrong choice: the same stall selling glass bottles and vases.",
+      "prompt": "The same picture exactly (the same white tent stall, table, sandstone wall, banner and light), with only these changes: on the table, coloured glass bottles and tall glass vases instead of stones; to the right of the stall, a stack of wooden crates instead of the coffee cart. No people, no text, letters or numbers anywhere.",
+      "stylePreset": "sydney_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_03/stall_bottles.webp",
+      "references": [
+        "s8_sydney.asset.c03_stall_stones"
+      ],
+      "status": "generated",
+      "notes": [
+        "Drawn from stall_stones.webp."
+      ]
+    },
+    {
+      "assetId": "s8_sydney.asset.c03_ollie_base",
+      "type": "character",
+      "use": "puzzle",
+      "subject": "s8_sydney.ollie",
+      "pose": "base",
+      "caseIds": [
+        "s8_ep03"
+      ],
+      "description": "Ollie, the glass artist of Bright Glass (not a season character): M3's witness.",
+      "prompt": "Ollie, a young Australian glass artist of about twenty-eight, sandy brown hair in a short ponytail, a light beard, a faded orange T-shirt under a leather work apron, small burn marks on his fingers, holding up a round dark glass stone with red, green and blue swirls, a proud, open smile.",
+      "stylePreset": "character",
+      "width": 1024,
+      "height": 1536,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/characters/ollie_base.webp",
+      "references": [],
+      "status": "generated",
+      "notes": [
+        "Made up. A witness of Case 03 only."
+      ]
+    },
+    {
+      "assetId": "s8_sydney.asset.c03_bec_base",
+      "type": "character",
+      "use": "puzzle",
+      "subject": "s8_sydney.bec",
+      "pose": "base",
+      "caseIds": [
+        "s8_ep03"
+      ],
+      "description": "Bec, who runs the coffee cart beside Bright Glass (not a season character): M3's witness.",
+      "prompt": "Bec, a quick, cheerful Australian woman of about forty, curly red hair tied up in a scarf, freckles, a green apron over a white T-shirt, holding a takeaway coffee cup, a busy, friendly grin.",
+      "stylePreset": "character",
+      "width": 1024,
+      "height": 1536,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/characters/bec_base.webp",
+      "references": [],
+      "status": "generated",
+      "notes": [
+        "Made up. A witness of Case 03 only."
+      ]
+    },
+    {
+      "assetId": "s8_sydney.asset.c03_jack_base",
+      "type": "character",
+      "use": "puzzle",
+      "subject": "s8_sydney.jack",
+      "pose": "base",
+      "caseIds": [
+        "s8_ep03"
+      ],
+      "description": "Jack, a busker at The Rocks Markets (not a season character): M3's witness.",
+      "prompt": "Jack, a cheerful old Australian busker of about seventy, a big bushy grey beard, a battered straw hat, a checked shirt with rolled sleeves, an acoustic guitar on a strap, a dreamy, happy smile.",
+      "stylePreset": "character",
+      "width": 1024,
+      "height": 1536,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/characters/jack_base.webp",
+      "references": [],
+      "status": "generated",
+      "notes": [
+        "Made up. A witness of Case 03 only. His own straw hat may explain his muddled 'lady in a straw hat'."
+      ]
+    },
+    {
+      "assetId": "s8_sydney.asset.ev_helen_card",
+      "type": "document",
+      "use": "puzzle",
+      "subject": "s8_ep03_e1",
+      "caseIds": [
+        "s8_ep03",
+        "s8_ep04"
+      ],
+      "description": "Helen's Opal Card: how to tell opal from glass (the game writes the words).",
+      "prompt": "A small cream card standing on a jeweller's counter, with three small drawings in a row and empty lines under each (a dark opal with colour flashes, a stone with thin dark crack lines, a stone with tiny round bubbles), a jeweller's loupe lying in front of it. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/objects/helen_card.webp",
+      "references": [],
+      "status": "generated",
+      "notes": [
+        "e1's card picture."
+      ]
+    },
+    {
+      "assetId": "s8_sydney.asset.ev_stone_tray",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s8_ep03_e2",
+      "caseIds": [
+        "s8_ep03",
+        "s8_ep04"
+      ],
+      "description": "Ollie's Rainbow Stones: a tray of handmade glass stones at Bright Glass.",
+      "prompt": "A shallow wooden tray full of round handmade glass stones the size of walnuts, each dark with swirls of red, green and blue and tiny round bubbles inside, one empty dip in the middle where the darkest stone was, sunny market light. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/objects/stone_tray.webp",
+      "references": [
+        "s8_sydney.asset.glass_stone"
+      ],
+      "status": "generated",
+      "notes": [
+        "e2's card picture."
+      ]
+    },
+    {
+      "assetId": "s8_sydney.asset.ev_planned_it",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s8_ep03_e4",
+      "caseIds": [
+        "s8_ep03",
+        "s8_ep04"
+      ],
+      "description": "Someone Planned It: the glass stone, a bag of sunflower seeds and a green bucket hat, bought a week before the show.",
+      "prompt": "A round dark glass stone with red, green and blue swirls lying on a sandstone step next to a small paper bag of sunflower seeds spilling a few seeds, and a green bucket hat with a little gold kangaroo pin behind them; no person. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/objects/planned_it.webp",
+      "references": [
+        "s8_sydney.asset.glass_stone",
+        "s8_sydney.asset.green_hat"
+      ],
+      "status": "generated",
+      "notes": [
+        "e4's card picture; Case 04 may show it."
+      ]
+    },
+    {
+      "assetId": "s8_sydney.asset.c04_tess_base",
+      "type": "character",
+      "use": "puzzle",
+      "subject": "s8_sydney.tess",
+      "pose": "base",
+      "caseIds": [
+        "s8_ep04"
+      ],
+      "description": "Tess, owner of the Sails Cafe by the Opera House stage (not a season character): M1's witness.",
+      "prompt": "Tess, a cheerful, busy Australian woman of about fifty who runs a harbourside cafe, short curly red hair, freckles, a navy apron over a white T-shirt, a pencil behind her ear, holding a white coffee cup on a saucer, a warm, sharp-eyed smile. Plain soft background.",
+      "stylePreset": "character",
+      "width": 1024,
+      "height": 1536,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/characters/tess_base.webp",
+      "references": [],
+      "status": "generated",
+      "notes": [
+        "Made up. A witness of s8_ep04 who is not a season character, so has a portrait of their own."
+      ]
+    },
+    {
+      "assetId": "s8_sydney.asset.c04_mick_base",
+      "type": "character",
+      "use": "puzzle",
+      "subject": "s8_sydney.mick",
+      "pose": "base",
+      "caseIds": [
+        "s8_ep04"
+      ],
+      "description": "Mick, a Sydney ferry deckhand who has his coffee at the Sails Cafe (not a season character): M1's witness.",
+      "prompt": "Mick, a relaxed, weathered Australian ferry deckhand of about thirty-five, a short brown beard, a dark green and yellow ferry crew polo shirt with no writing, a navy cap, a coil of rope over one shoulder, a takeaway coffee cup in his hand, an easy grin. Plain soft background.",
+      "stylePreset": "character",
+      "width": 1024,
+      "height": 1536,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/characters/mick_base.webp",
+      "references": [],
+      "status": "generated",
+      "notes": [
+        "Made up. A witness of s8_ep04 who is not a season character, so has a portrait of their own."
+      ]
+    },
+    {
+      "assetId": "s8_sydney.asset.c04_stage_report",
+      "type": "document",
+      "use": "puzzle",
+      "subject": "s8_sydney.c04_stage_report",
+      "caseIds": [
+        "s8_ep04"
+      ],
+      "description": "M2's first record: Priya's stage report, a blank sheet on her clipboard (the game writes the lines).",
+      "prompt": "A single sheet of plain white paper clipped to a black stage manager's clipboard, lying flat on the wooden floor of an outdoor stage, seen from straight above in bright afternoon light: the sheet is completely blank, no writing, no letters, no numbers; the clipboard fills the middle of the picture from about 31% to 69% of the width and from 11% to 90% of the height, the sheet's four edges fully visible and straight under the black clip at the top. A pencil lies on the stage floor near the bottom left, outside the clipboard. Nothing else on the sheet.",
+      "stylePreset": "object",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_04/stage_report.webp",
+      "references": [],
+      "status": "generated",
+      "notes": [
+        "Measure the sheet's four corners, crop and layout on the made picture and correct s8_ep04 M2 play.records.first before anything is generated."
+      ]
+    },
+    {
+      "assetId": "s8_sydney.asset.c04_bird_watch_log",
+      "type": "document",
+      "use": "puzzle",
+      "subject": "s8_ep04_e2",
+      "caseIds": [
+        "s8_ep04"
+      ],
+      "description": "M2's second record and e2: the Royal Botanic Garden's Bird Watch log page for Cookie, blank (the game writes the lines).",
+      "prompt": "A single page of a ranger's bird log, cream paper with faint ruled lines, clipped to a dark green clipboard with a small drawing of a white cockatoo's head printed in the top corner, lying flat on a park bench of grey wood, seen from straight above in bright afternoon light: the page is completely blank on its lines, no writing, no letters, no numbers; the clipboard fills the middle of the picture from about 31% to 69% of the width and from 11% to 90% of the height, the page's four edges fully visible and straight. A pair of binoculars lies on the bench near the bottom right, outside the clipboard. Nothing else on the page.",
+      "stylePreset": "object",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_04/bird_watch_log.webp",
+      "references": [],
+      "status": "generated",
+      "notes": [
+        "Measure the page's four corners, crop and layout on the made picture and correct s8_ep04 M2 play.records.second before anything is generated. Also the picture of evidence s8_ep04_e2."
+      ]
+    },
+    {
+      "assetId": "s8_sydney.asset.c04_stage_traces",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s8_sydney.c04_stage_traces",
+      "caseIds": [
+        "s8_ep04"
+      ],
+      "description": "M3's traces: the Opera House forecourt by the small outdoor stage, with a trail of seed shells, a white feather and spilled seeds by the bench next to the stage's side gate.",
+      "prompt": "The forecourt of the Sydney Opera House on a sunny summer afternoon, seen from the open paving in front of a small outdoor stage, the white shell roofs high behind. In the middle (34 to 70 percent of the width, 25 to 55 percent of the height), the small stage with a purple curtain, empty. On its right side (75 to 92 percent of the width, 40 to 70 percent of the height), a small low metal side gate into the stage, and just left of the gate a long wooden park bench (75 to 90 percent of the width, 55 to 67 percent of the height). Under that bench, on the paving (78 to 87 percent of the width, 68 to 77 percent of the height), one long white cockatoo feather. Just right of it, by the foot of the side gate (87 to 96 percent of the width, 78 to 88 percent of the height), a small heap of spilled grey-striped sunflower seeds. A clear trail of empty sunflower seed shells on the paving (56 to 77 percent of the width, 82 to 94 percent of the height) leads from the lower middle up and right to that bench. On the far left (4 to 20 percent of the width, 59 to 71 percent of the height), a second wooden bench by a cafe's white umbrellas, the paving under it clean. Lower middle-left (27 to 55 percent of the width, 62 to 78 percent of the height), the front row of empty blue folding chairs, the paving clean. On the left (21 to 28 percent of the width, 35 to 55 percent of the height), a small round blank sign on a post. The lower left and bottom edge are plain paving. No people, no birds, no text, letters or numbers anywhere.",
+      "stylePreset": "sydney_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_04/stage_traces.webp",
+      "references": [
+        "s8_sydney.asset.forecourt_stage"
+      ],
+      "status": "generated",
+      "notes": [
+        "Drawn for M3's traces; the stage's look from the place picture forecourt_stage.webp (referenced), with this layout and the traces added. The round sign stays blank: the game writes 'Please do not feed the birds'.",
+        "UNMEASURED: the areas in s8_ep04_m3's play.traces are where this prompt puts things; measure them on the made picture."
+      ]
+    },
+    {
+      "assetId": "s8_sydney.asset.ev_feeder_cockatoo",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s8_ep04_e1",
+      "caseIds": [
+        "s8_ep04",
+        "s8_ep05"
+      ],
+      "description": "What Tess and Mick saw: a man in a green bucket hat feeding a white cockatoo seeds by the stage.",
+      "prompt": "Seen from behind and a little to the side, so no face shows: a man's hand and arm in a plain grey shirt sleeve holding out a palm of sunflower seeds to a white sulphur-crested cockatoo with a small yellow tag on its wing, perched on the back of a wooden park bench; the edge of a green cotton bucket hat at the top of the picture. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/objects/feeder_cockatoo.webp",
+      "references": [],
+      "status": "generated"
+    },
+    {
+      "assetId": "s8_sydney.asset.ev_kangaroo_pin",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s8_ep04_e3",
+      "caseIds": [
+        "s8_ep04",
+        "s8_ep05"
+      ],
+      "description": "The kangaroo pin from under the bench: a little gold kangaroo standing on a little wave, among seed shells.",
+      "prompt": "A small shiny gold lapel pin shaped like a kangaroo standing upright on a little curling ocean wave, like a surfer, its pin clasp on the back, lying on grey stone paving among a few empty sunflower seed shells. Close up, the pin large and clear in the middle. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/objects/kangaroo_pin.webp",
+      "references": [],
+      "status": "generated",
+      "notes": [
+        "The same pin as on the Board School hats (Case 05's hat_board.webp and hut sign): a kangaroo standing on a little wave."
+      ]
+    },
+    {
+      "assetId": "s8_sydney.asset.ev_rehearsal_four",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s8_ep04_e4",
+      "caseIds": [
+        "s8_ep04",
+        "s8_ep05"
+      ],
+      "description": "Who knew 4:00? Friday's rehearsal: four folding chairs in front of the small stage, the glass box on its round table.",
+      "prompt": "A small outdoor stage with a purple curtain in soft afternoon light: on stage a little round table with a small empty glass box on it; in front of the stage exactly four empty folding chairs in a row, a black clipboard with a blank sheet lying on one of them, a brown bush hat on another. No people. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/objects/rehearsal_four.webp",
+      "references": [],
+      "status": "generated"
+    },
+    {
+      "assetId": "s8_sydney.asset.c05_bondi_explore",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s8_sydney.c05_bondi_explore",
+      "caseIds": [
+        "s8_ep05"
+      ],
+      "description": "M1's look round: Bondi Beach on a Monday morning, the notice board, the flags, the tower, the sunscreen station and three surf school huts.",
+      "prompt": "Bondi Beach in Sydney on a sunny summer morning, seen from the sand looking along the beach. On the far left by sandstone steps (4 to 20 percent of the width, 25 to 62 percent of the height), a tall wooden notice board on two posts with a plain blank white panel. Left of centre by the water's edge (31 to 47 percent of the width, 29 to 55 percent of the height), two red and yellow lifesaving flags on poles stuck in the sand, a stretch of calm water between them. In the middle (51 to 65 percent of the width, 18 to 55 percent of the height), a lifesaver tower on stilts with a small roof. Lower left on the sand (21 to 34 percent of the width, 62 to 88 percent of the height), a small free sunscreen station: a post with a big pump bottle of sunscreen. On the right, further along the sand (70 to 99 percent of the width, 29 to 70 percent of the height), a row of three small wooden surf school huts side by side, surfboards leaning on them, each with a small hanging sign. The open golden sand in the lower middle (36 to 69 percent of the width, 61 to 88 percent of the height) is empty with footprints. Far away, children in red and yellow caps run by the waves, small. No close people, no text, letters or numbers anywhere.",
+      "stylePreset": "sydney_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_05/bondi_explore.webp",
+      "references": [
+        "s8_sydney.asset.bondi_sand"
+      ],
+      "status": "generated",
+      "notes": [
+        "Drawn for M1's look round; the beach's look from the place picture bondi_sand.webp (referenced), with this layout. The huts' signs may stay small here: the choice board shows each hut large. The notice board stays blank: the game writes it.",
+        "UNMEASURED: the areas in s8_ep05_m1's play.explore are where this prompt puts things; measure them on the made picture."
+      ]
+    },
+    {
+      "assetId": "s8_sydney.asset.c05_hut_kangaroo",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s8_ep05_e1",
+      "caseIds": [
+        "s8_ep05"
+      ],
+      "description": "M1's right choice and e1: Brodie's Board School hut, a kangaroo standing on a wave on its sign, green bucket hats on hooks.",
+      "prompt": "The front of a small wooden surf school hut on Bondi Beach in bright morning light, seen straight on: weathered blue-grey boards, an open door, three surfboards leaning on the left, a row of hooks on the right with green cotton bucket hats hanging on them. Above the door, a large hanging wooden sign, cream, painted in the middle with one big gold kangaroo standing upright on a curling blue wave, like a surfer. Golden sand in front. No people, no text, letters or numbers anywhere.",
+      "stylePreset": "sydney_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_05/hut_kangaroo.webp",
+      "references": [],
+      "status": "generated",
+      "notes": [
+        "Drawn first; the two wrong huts are drawn from it. Its kangaroo on a wave matches the kangaroo pin (objects/kangaroo_pin.webp). Also the picture of evidence s8_ep05_e1."
+      ]
+    },
+    {
+      "assetId": "s8_sydney.asset.c05_hut_dolphin",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s8_sydney.c05_hut_dolphin",
+      "caseIds": [
+        "s8_ep05"
+      ],
+      "description": "M1's wrong choice: the same hut with a dolphin on a wave on its sign.",
+      "prompt": "The same picture exactly (the same hut, boards, door, surfboards, hooks and hats, light, colours and positions), with only one change: the sign's animal is now one big gold dolphin leaping over the same curling blue wave, the same size, in the same place. No people, no text, letters or numbers anywhere.",
+      "stylePreset": "sydney_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_05/hut_dolphin.webp",
+      "references": [
+        "s8_sydney.asset.c05_hut_kangaroo"
+      ],
+      "status": "generated"
+    },
+    {
+      "assetId": "s8_sydney.asset.c05_hut_turtle",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s8_sydney.c05_hut_turtle",
+      "caseIds": [
+        "s8_ep05"
+      ],
+      "description": "M1's wrong choice: the same hut with a turtle on a wave on its sign.",
+      "prompt": "The same picture exactly (the same hut, boards, door, surfboards, hooks and hats, light, colours and positions), with only one change: the sign's animal is now one big gold sea turtle swimming on the same curling blue wave, the same size, in the same place. No people, no text, letters or numbers anywhere.",
+      "stylePreset": "sydney_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_05/hut_turtle.webp",
+      "references": [
+        "s8_sydney.asset.c05_hut_kangaroo"
+      ],
+      "status": "generated"
+    },
+    {
+      "assetId": "s8_sydney.asset.c05_hat_board",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s8_ep05_e3",
+      "caseIds": [
+        "s8_ep05"
+      ],
+      "description": "M3's right choice and e3: a Board School green bucket hat, its gold pin a kangaroo standing on a little wave.",
+      "prompt": "A green cotton bucket hat seen from the front, with a small shiny gold pin on the band: a kangaroo standing upright on a little curling wave, like a surfer. Close view, the pin large and clear on the front, on a plain sandy-cream background. No people, no text, letters or numbers anywhere.",
+      "stylePreset": "object",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_05/hat_board.webp",
+      "references": [
+        "s8_sydney.asset.green_hat"
+      ],
+      "status": "generated",
+      "notes": [
+        "Drawn from the base green_hat.webp (referenced): the same hat. Its pin is the kangaroo pin of objects/kangaroo_pin.webp. Also the picture of evidence s8_ep05_e3."
+      ]
+    },
+    {
+      "assetId": "s8_sydney.asset.c05_hat_cork",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s8_sydney.c05_hat_cork",
+      "caseIds": [
+        "s8_ep05"
+      ],
+      "description": "M3's wrong choice: a souvenir cork hat, its gold pin a kangaroo sitting down, no wave.",
+      "prompt": "A brown bush hat with wine corks hanging on strings all round its brim, a traditional Australian souvenir, seen from the front, with a small shiny gold pin on the band: a kangaroo sitting down on its tail, with no wave under it. Close view, the pin large and clear on the front, on a plain sandy-cream background. No people, no text, letters or numbers anywhere.",
+      "stylePreset": "object",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_05/hat_cork.webp",
+      "references": [],
+      "status": "generated"
+    },
+    {
+      "assetId": "s8_sydney.asset.c05_hat_dolphin",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s8_sydney.c05_hat_dolphin",
+      "caseIds": [
+        "s8_ep05"
+      ],
+      "description": "M3's wrong choice: a blue cap, its gold pin a dolphin on a little wave.",
+      "prompt": "A plain blue baseball cap seen from the front, with a small shiny gold pin on the front: a dolphin leaping over a little curling wave. Close view, the pin large and clear on the front, on a plain sandy-cream background. No people, no text, letters or numbers anywhere.",
+      "stylePreset": "object",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_05/hat_dolphin.webp",
+      "references": [],
+      "status": "generated"
+    },
+    {
+      "assetId": "s8_sydney.asset.c05_hat_koala",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s8_sydney.c05_hat_koala",
+      "caseIds": [
+        "s8_ep05"
+      ],
+      "description": "M3's wrong choice: a straw sun hat, its gold pin a koala.",
+      "prompt": "A wide straw sun hat seen from the front, with a small shiny gold pin on its band: a round koala sitting and hugging a little branch. Close view, the pin large and clear on the front, on a plain sandy-cream background. No people, no text, letters or numbers anywhere.",
+      "stylePreset": "object",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_05/hat_koala.webp",
+      "references": [],
+      "status": "generated"
+    },
+    {
+      "assetId": "s8_sydney.asset.ev_school_money",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s8_ep05_e2",
+      "caseIds": [
+        "s8_ep05",
+        "s8_ep06"
+      ],
+      "description": "Brodie's money worry: an old cracked surfboard, a bucket under a leaking roof and an empty money tin.",
+      "prompt": "Inside a small wooden surf hut: an old surfboard with a long crack and tape on it leaning on the wall, a red bucket on the floor catching drips from a hole in the roof, and a small open tin money box on a shelf, empty. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/objects/school_money.webp",
+      "references": [],
+      "status": "generated"
+    },
+    {
+      "assetId": "s8_sydney.asset.ev_patrol_tower",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s8_ep05_e4",
+      "caseIds": [
+        "s8_ep05",
+        "s8_ep06"
+      ],
+      "description": "Brodie's story: the patrol at North Bondi, the lifesaver tower and the red and yellow flags on a sunny afternoon.",
+      "prompt": "A lifesaver tower on stilts on a golden beach on a sunny afternoon, two red and yellow flags on poles in the sand in front of it, a yellow rescue board lying on the sand, the sea bright blue behind. No people. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/objects/patrol_tower.webp",
+      "references": [],
+      "status": "generated"
+    },
+    {
+      "assetId": "s8_sydney.asset.c06_club_lens",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s8_sydney.c06_club_lens",
+      "caseIds": [
+        "s8_ep06"
+      ],
+      "description": "M1's lens: the surf club's long table with the patrol radio, old logs, patrol caps on pegs and this summer's patrol log lying open.",
+      "prompt": "Inside the North Bondi surf life saving club house in the morning, a close straight-on view of one long wooden table against a wall, warm light from a window. On the wall above the table (45 to 77 percent of the width, 8 to 29 percent of the height), a row of wooden pegs with red and yellow patrol caps hanging on them. On the table, left to right, well apart: a black two-way patrol radio with a short antenna (4 to 21 percent of the width, 41 to 68 percent of the height); a pile of four old closed log books with worn covers (25 to 41 percent of the width, 39 to 68 percent of the height); and on the right a big log book lying wide open (59 to 95 percent of the width, 51 to 84 percent of the height), its left page and its right page cream with faint ruled lines and no writing, a pen lying across the bottom of the right page. The front edge of the table and the floor along the bottom are plain. No people, no text, letters or numbers anywhere.",
+      "stylePreset": "sydney_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_06/club_lens.webp",
+      "references": [
+        "s8_sydney.asset.surf_club"
+      ],
+      "status": "generated",
+      "notes": [
+        "Drawn for M1's lens; the club's look from the place picture surf_club.webp (referenced). The open log's pages stay blank: the game writes Brodie's line.",
+        "UNMEASURED: the areas in s8_ep06_m1's play.inspect are where this prompt puts things; measure them on the made picture."
+      ]
+    },
+    {
+      "assetId": "s8_sydney.asset.c06_kylie_base",
+      "type": "character",
+      "use": "puzzle",
+      "subject": "s8_sydney.kylie",
+      "pose": "base",
+      "caseIds": [
+        "s8_ep06"
+      ],
+      "description": "Kylie, the North Bondi patrol captain (not a season character): M2's witness.",
+      "prompt": "Kylie, a strong, calm Australian woman of about thirty-five, a volunteer surf lifesaving patrol captain, sun-browned skin, short dark hair, a red and yellow lifesaver cap, a red long-sleeved patrol shirt and yellow shorts, a silver whistle on a cord, a small black radio in one hand, a steady, friendly look. Plain soft background.",
+      "stylePreset": "character",
+      "width": 1024,
+      "height": 1536,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/characters/kylie_base.webp",
+      "references": [],
+      "status": "generated",
+      "notes": [
+        "Made up. A witness of s8_ep06 who is not a season character, so has a portrait of their own."
+      ]
+    },
+    {
+      "assetId": "s8_sydney.asset.c06_gus_base",
+      "type": "character",
+      "use": "puzzle",
+      "subject": "s8_sydney.gus",
+      "pose": "base",
+      "caseIds": [
+        "s8_ep06"
+      ],
+      "description": "Gus, the ice-cream van man at North Bondi (not a season character): M2's witness.",
+      "prompt": "Gus, a big, jolly Greek-Australian man of about sixty, a grey moustache, a white paper cap, a white short-sleeved shirt with a light blue striped apron, holding out a bright yellow lemon ice block on a stick, a wide, happy grin. Plain soft background.",
+      "stylePreset": "character",
+      "width": 1024,
+      "height": 1536,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/characters/gus_base.webp",
+      "references": [],
+      "status": "generated",
+      "notes": [
+        "Made up. A witness of s8_ep06 who is not a season character, so has a portrait of their own."
+      ]
+    },
+    {
+      "assetId": "s8_sydney.asset.ev_patrol_log",
+      "type": "document",
+      "use": "puzzle",
+      "subject": "s8_ep06_e1",
+      "caseIds": [
+        "s8_ep06",
+        "s8_ep07"
+      ],
+      "description": "Saturday's patrol log: the big log book open, its pages blank (the game writes Brodie's line).",
+      "prompt": "A big hard-cover log book with a red cover lying open on a wooden table, its cream pages with faint ruled lines and no writing on them, a pen across it and a red and yellow lifesaver cap beside it. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/objects/patrol_log.webp",
+      "references": [],
+      "status": "generated",
+      "notes": [
+        "The pages stay blank: the game writes IN 2:55 PM, OUT 5:05 PM."
+      ]
+    },
+    {
+      "assetId": "s8_sydney.asset.ev_ice_block",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s8_ep06_e2",
+      "caseIds": [
+        "s8_ep06",
+        "s8_ep07"
+      ],
+      "description": "Kylie and Gus: a silver whistle and a lemon ice block, the two who saw Brodie at Bondi.",
+      "prompt": "A silver lifesaver's whistle on a red cord lying next to a bright yellow lemon ice block on a wooden stick, on warm golden sand. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/objects/ice_block.webp",
+      "references": [],
+      "status": "generated"
+    },
+    {
+      "assetId": "s8_sydney.asset.ev_bondi_bus",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s8_ep06_e3",
+      "caseIds": [
+        "s8_ep06",
+        "s8_ep07"
+      ],
+      "description": "The Bondi bus: a blue and white city bus at a beach bus stop, 40 minutes to the Opera House.",
+      "prompt": "A blue and white Sydney city bus at a bus stop by Bondi Beach, palm trees and the sea behind, a blank timetable card on the stop's post, seen from the side in sunshine. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/objects/bondi_bus.webp",
+      "references": [],
+      "status": "generated"
+    },
+    {
+      "assetId": "s8_sydney.asset.ev_hat_book",
+      "type": "document",
+      "use": "puzzle",
+      "subject": "s8_ep06_e4",
+      "caseIds": [
+        "s8_ep06",
+        "s8_ep07"
+      ],
+      "description": "Brodie Is Cleared, and his hat book: an open notebook with a green bucket hat beside it (the game writes 'one hat: Max Marvel').",
+      "prompt": "A small open notebook with a sandy, worn blue cover lying on a wooden counter, its pages with faint lines and no writing, a pencil on it, and a green cotton bucket hat with a little gold kangaroo pin lying beside it. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/objects/hat_book.webp",
+      "references": [
+        "s8_sydney.asset.green_hat"
+      ],
+      "status": "generated",
+      "notes": [
+        "The pages stay blank: the game writes 'Saturday, a week before the concert: one hat, Max Marvel'."
+      ]
+    },
+    {
+      "assetId": "s8_sydney.asset.c07_zoo_explore",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s8_sydney.c07_zoo_explore",
+      "caseIds": [
+        "s8_ep07"
+      ],
+      "description": "M1's look round: a Taronga Zoo path on Christmas Eve with the show board, the harbour view, koalas, kangaroos and three show tents.",
+      "prompt": "A sunny path on a hill at Taronga Zoo, Sydney, on a hot summer morning, seen along the path. On the far left (4 to 18 percent of the width, 25 to 74 percent of the height), a tall wooden show board on two posts with a plain blank cream panel. In the upper middle (30 to 60 percent of the width, 5 to 28 percent of the height), a view down the hill to the blue harbour with a small green and yellow ferry and, far away and tiny, the Opera House and the Harbour Bridge. Left of centre (22 to 40 percent of the width, 30 to 62 percent of the height), two gum trees with three grey koalas asleep in their branches. In the lower middle (40 to 60 percent of the width, 62 to 85 percent of the height), a grassy yard with low fence where three kangaroos lie in the shade. On the right, at the end of the path (66 to 98 percent of the width, 25 to 70 percent of the height), three small striped show tents with bunting, side by side. The path itself runs along the bottom (86 to 100 percent of the height), plain and sunny. A little Christmas tinsel on the fence. No people close up. No text, letters or numbers anywhere.",
+      "stylePreset": "sydney_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_07/zoo_explore.webp",
+      "references": [
+        "s8_sydney.asset.zoo_path"
+      ],
+      "status": "generated",
+      "notes": [
+        "Drawn for M1's look round; the same zoo as the place picture zoo_path.webp (referenced for its look), with this layout. The far tents may stay small: the choice board shows each tent large.",
+        "UNMEASURED: the areas in s8_ep07_m1's play.explore are where this prompt puts things; measure them on the made picture."
+      ]
+    },
+    {
+      "assetId": "s8_sydney.asset.c07_tent_koalas",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s8_ep07_e1",
+      "caseIds": [
+        "s8_ep07"
+      ],
+      "description": "M1's right choice and e1 (Max's Show Tent): the striped show tent under the koalas' gum trees.",
+      "prompt": "A small striped red and white show tent with bunting and an open front, on green grass at Taronga Zoo on a sunny summer morning, seen straight on. Two tall gum trees stand right behind and over the tent, and three grey koalas sleep in their branches above it, clearly seen. Rows of small cushions on the grass in front. No animals other than the koalas. No people. No text, letters or numbers anywhere.",
+      "stylePreset": "sydney_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_07/tent_koalas.webp",
+      "references": [
+        "s8_sydney.asset.zoo_path"
+      ],
+      "status": "generated",
+      "notes": [
+        "Drawn first; the two wrong tents are drawn from it. Also e1's evidence picture."
+      ]
+    },
+    {
+      "assetId": "s8_sydney.asset.c07_tent_kangaroos",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s8_sydney.c07_tent_kangaroos",
+      "caseIds": [
+        "s8_ep07"
+      ],
+      "description": "M1's wrong choice: the same tent by a grassy yard with kangaroos in the shade.",
+      "prompt": "The same picture exactly (the same striped tent, bunting, cushions, light and framing), with only one change: there are no gum trees and no koalas; beside the tent is a grassy yard with a low wooden fence where three brown kangaroos lie in the shade of a small shelter. No people. No text, letters or numbers anywhere.",
+      "stylePreset": "sydney_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_07/tent_kangaroos.webp",
+      "references": [
+        "s8_sydney.asset.c07_tent_koalas"
+      ],
+      "status": "generated"
+    },
+    {
+      "assetId": "s8_sydney.asset.c07_tent_seals",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s8_sydney.c07_tent_seals",
+      "caseIds": [
+        "s8_ep07"
+      ],
+      "description": "M1's wrong choice: the same tent next to a blue seal pool.",
+      "prompt": "The same picture exactly (the same striped tent, bunting, cushions, light and framing), with only one change: there are no gum trees and no koalas; beside the tent is a round blue pool with rocks where two shiny seals swim and splash. No people. No text, letters or numbers anywhere.",
+      "stylePreset": "sydney_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_07/tent_seals.webp",
+      "references": [
+        "s8_sydney.asset.c07_tent_koalas"
+      ],
+      "status": "generated"
+    },
+    {
+      "assetId": "s8_sydney.asset.c07_tent_search",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s8_sydney.c07_tent_search",
+      "caseIds": [
+        "s8_ep07"
+      ],
+      "description": "M3's search: Max's dim prop tent (the finds are cut-outs laid by the app).",
+      "prompt": "Inside a small striped magician's prop tent at a zoo, dim, warm light coming through the canvas and an open flap, nobody inside, seen from the front. On the left (8 to 21 percent of the width, 14 to 69 percent of the height), a tall wooden coat rack with shiny velvet magician's jackets on the lower hooks and its top hook (9 to 21 percent of the width, 16 to 32 percent of the height) left empty. Left of centre (30 to 48 percent of the width, 12 to 50 percent of the height), a dressing mirror ringed with round light bulbs. Just right of the mirror (49 to 57 percent of the width, 32 to 55 percent of the height), a small wooden stool with a plain empty top. On the right (59 to 85 percent of the width, 51 to 68 percent of the height), a folding table with playing cards and colourful scarves on top; the floor under the table (59 to 80 percent of the width, 71 to 91 percent of the height) plain and empty. Lower left (22 to 45 percent of the width, 55 to 88 percent of the height), an old open wooden trunk, its lid standing up behind (55 to 70 percent of the height) and its inside (25 to 43 percent of the width, 71 to 88 percent of the height) plain and empty. Leave the top hook, the stool top, the floor under the table and the inside of the trunk plain (the game lays things there). No text, letters or numbers anywhere.",
+      "stylePreset": "sydney_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_07/tent_search.webp",
+      "references": [
+        "s8_sydney.asset.prop_tent"
+      ],
+      "status": "generated",
+      "notes": [
+        "Drawn for M3's search; the same tent as the place picture prop_tent.webp (referenced for its look), with this layout.",
+        "UNMEASURED: the areas in s8_ep07_m3's play.search (finds, spots, guideAt) are where this prompt puts things; measure them on the made picture."
+      ]
+    },
+    {
+      "assetId": "s8_sydney.asset.c07_find_hat",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s8_sydney.c07_find_hat",
+      "caseIds": [
+        "s8_ep07"
+      ],
+      "description": "M3's find: a green bucket hat whose gold kangaroo pin is gone, only a tiny empty pin hole left.",
+      "prompt": "A green cotton bucket hat, hanging as if from a hook, seen from the front: on the front of its band, a tiny round empty pin hole with a small faded mark around it where a little badge used to be; no badge on it. Alone on a plain flat pure white background (#FFFFFF, no paper, no parchment, no texture, no shadow) with nothing else in the picture, the whole thing inside the frame with a clear white margin all round. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_07/find_hat.webp",
+      "references": [
+        "s8_sydney.asset.green_hat"
+      ],
+      "status": "generated",
+      "notes": [
+        "Trim to the object after making; the plan's pixels follow the trimmed file.",
+        "Made on a plain white background (gpt-image-2 makes no transparency); the background is cut away after making, before the search is measured: the game lays it on the scene as a cut-out.",
+        "The same hat as objects/green_hat.webp (referenced), but the gold kangaroo pin is gone."
+      ]
+    },
+    {
+      "assetId": "s8_sydney.asset.c07_find_glass_bag",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s8_sydney.c07_find_glass_bag",
+      "caseIds": [
+        "s8_ep07"
+      ],
+      "description": "M3's find: a small Bright Glass paper bag (the game says its name).",
+      "prompt": "A small folded brown paper shop bag standing upright, with a little stamped picture of a round rainbow-coloured glass drop on its front and no words, its top folded over once. Alone on a plain flat pure white background with nothing else in the picture, the whole thing inside the frame with a clear white margin all round. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_07/find_glass_bag.webp",
+      "references": [],
+      "status": "generated",
+      "notes": [
+        "Trim to the object after making; the plan's pixels follow the trimmed file.",
+        "Made on a plain white background (gpt-image-2 makes no transparency); the background is cut away after making, before the search is measured: the game lays it on the scene as a cut-out."
+      ]
+    },
+    {
+      "assetId": "s8_sydney.asset.c07_find_seeds",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s8_sydney.c07_find_seeds",
+      "caseIds": [
+        "s8_ep07"
+      ],
+      "description": "M3's find: a half-empty bag of sunflower seeds with a white cockatoo feather in it.",
+      "prompt": "A small open brown paper bag of striped sunflower seeds, half empty, a few seeds spilled beside it, and one long white cockatoo feather with a pale yellow tip sticking out of the bag; the feather is drawn with a clear, unbroken dark brown ink outline all the way round its edge, and its white vane is shaded with soft pale grey lines. Plain flat pure white background (#FFFFFF, no paper, no parchment, no texture, no border), nothing else in the picture, the whole thing inside the frame with a clear white margin all round. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_07/find_seeds.webp",
+      "references": [],
+      "status": "generated",
+      "notes": [
+        "Trim to the object after making; the plan's pixels follow the trimmed file.",
+        "Made on a plain white background (gpt-image-2 makes no transparency); the background is cut away after making, before the search is measured: the game lays it on the scene as a cut-out."
+      ]
+    },
+    {
+      "assetId": "s8_sydney.asset.c07_find_contract",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s8_sydney.c07_find_contract",
+      "caseIds": [
+        "s8_ep07"
+      ],
+      "description": "M3's find: Max's ship paper from the Southern Star, blank (the game writes it).",
+      "prompt": "A long cream sheet of paper, a little curled, lying at a slant, with a small blue drawing of a big white cruise ship at the top, empty ruled lines and a blank line for a name at the bottom; no writing at all. Alone on a plain flat pure white background with nothing else in the picture, the whole thing inside the frame with a clear white margin all round. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_07/find_contract.webp",
+      "references": [],
+      "status": "generated",
+      "notes": [
+        "Trim to the object after making; the plan's pixels follow the trimmed file.",
+        "Made on a plain white background (gpt-image-2 makes no transparency); the background is cut away after making, before the search is measured: the game lays it on the scene as a cut-out."
+      ]
+    },
+    {
+      "assetId": "s8_sydney.asset.ev_ruby_notepad",
+      "type": "document",
+      "use": "puzzle",
+      "subject": "s8_ep07_e2",
+      "caseIds": [
+        "s8_ep07"
+      ],
+      "description": "e2 Max's Words: Ruby's waterproof yellow notepad, open, blank (the game writes the words).",
+      "prompt": "A small yellow waterproof lifesaver's notepad, open, with a short pencil tied to it by a string, its pages with faint lines and no writing on them, lying on warm sand-coloured cloth. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/objects/ruby_notepad.webp",
+      "references": [],
+      "status": "generated"
+    },
+    {
+      "assetId": "s8_sydney.asset.ev_tent_things",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s8_ep07_e3",
+      "caseIds": [
+        "s8_ep07",
+        "s8_ep08"
+      ],
+      "description": "e3 The Things in Max's Tent: the green hat with an empty pin hole, the seeds with a white feather and the Bright Glass bag together.",
+      "prompt": "On a small folding table: a green cotton bucket hat with a tiny empty pin hole on its band and no badge; next to it a clear bag of striped sunflower seeds, half empty, with a white feather with a pale yellow tip in it; and a small brown paper bag with a little rainbow glass drop stamped on it and no words. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/objects/tent_things.webp",
+      "references": [
+        "s8_sydney.asset.c07_find_hat",
+        "s8_sydney.asset.c07_find_seeds",
+        "s8_sydney.asset.c07_find_glass_bag"
+      ],
+      "status": "generated"
+    },
+    {
+      "assetId": "s8_sydney.asset.ev_max_lied",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s8_ep07_e4",
+      "caseIds": [
+        "s8_ep07",
+        "s8_ep08"
+      ],
+      "description": "e4 Max Lied: Ruby's open notepad lying on the green hat with the empty pin hole, a white cockatoo feather on top.",
+      "prompt": "An open small yellow notepad with blank lined pages lying half on a green cotton bucket hat that has a tiny empty pin hole on its band; a single white feather with a pale yellow tip lies across the notepad. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/objects/max_lied.webp",
+      "references": [
+        "s8_sydney.asset.ev_ruby_notepad",
+        "s8_sydney.asset.c07_find_hat"
+      ],
+      "status": "generated"
+    },
+    {
+      "assetId": "s8_sydney.asset.c08_beach_explore",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s8_sydney.c08_beach_explore",
+      "caseIds": [
+        "s8_ep08"
+      ],
+      "description": "M1's look round: Bondi Beach on Christmas Day with the lifesaver tower's chalkboard, the flags, Santa, beach cricket and families picnicking.",
+      "prompt": "Bondi Beach in Sydney on Christmas Day, hot and sunny, seen along the sand. The blue sea with small waves and swimmers fills the top strip (0 to 22 percent of the height). On the left (4 to 20 percent of the width, 29 to 74 percent of the height), a lifesaver tower on legs with a plain blank chalkboard on a stand in front of it. In the middle by the water (36 to 49 percent of the width, 24 to 46 percent of the height), two red and yellow lifesaver flags on poles. Right of centre (52 to 65 percent of the width, 41 to 74 percent of the height), a jolly man dressed as Santa in a Santa hat, a white beard and red board shorts. Lower left (21 to 40 percent of the width, 68 to 94 percent of the height), children playing beach cricket with a flat bat and a small stump. On the right (70 to 98 percent of the width, 32 to 78 percent of the height), many families on towels under striped beach umbrellas with picnic food and little Christmas trees in the sand. Plain golden sand in the lower middle (45 to 68 percent of the width, 80 to 100 percent of the height). No faces close up. No text, letters or numbers anywhere.",
+      "stylePreset": "sydney_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_08/beach_explore.webp",
+      "references": [
+        "s8_sydney.asset.bondi_christmas"
+      ],
+      "status": "generated",
+      "notes": [
+        "Drawn for M1's look round; the same beach as the place picture bondi_christmas.webp (referenced for its look), with this layout.",
+        "UNMEASURED: the areas in s8_ep08_m1's play.explore are where this prompt puts things; measure them on the made picture."
+      ]
+    },
+    {
+      "assetId": "s8_sydney.asset.c08_picnic_archie",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s8_sydney.c08_picnic_archie",
+      "caseIds": [
+        "s8_ep08"
+      ],
+      "description": "M1's right choice: Archie's family picnic: a striped umbrella with a red and yellow nippers cap hanging on it, a pavlova and a cricket bat.",
+      "prompt": "A family's Christmas picnic on Bondi Beach, seen close and straight on, sunny: a big blue and white striped beach umbrella with a red and yellow lifesaver cap hanging from its edge; under it two towels, a picnic basket, a large round pavlova (a white meringue cake with strawberries and kiwi fruit on top) on a plate, and a flat wooden cricket bat lying on the sand beside the towels. Paper Christmas crowns on the towel. No people. No text, letters or numbers anywhere.",
+      "stylePreset": "sydney_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_08/picnic_archie.webp",
+      "references": [
+        "s8_sydney.asset.bondi_christmas"
+      ],
+      "status": "generated",
+      "notes": [
+        "Drawn first; the two wrong picnics are drawn from it."
+      ]
+    },
+    {
+      "assetId": "s8_sydney.asset.c08_picnic_surf",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s8_sydney.c08_picnic_surf",
+      "caseIds": [
+        "s8_ep08"
+      ],
+      "description": "M1's wrong choice: the same picnic with a Santa hat on the umbrella, a pavlova and a surfboard, no cricket bat.",
+      "prompt": "The same picture exactly (the same umbrella, towels, basket, light and framing), with only these changes: a red Santa hat hangs on the umbrella's edge instead of the cap; the cricket bat is gone and a surfboard lies on the sand in its place. The pavlova stays. No people. No text, letters or numbers anywhere.",
+      "stylePreset": "sydney_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_08/picnic_surf.webp",
+      "references": [
+        "s8_sydney.asset.c08_picnic_archie"
+      ],
+      "status": "generated"
+    },
+    {
+      "assetId": "s8_sydney.asset.c08_picnic_prawns",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s8_sydney.c08_picnic_prawns",
+      "caseIds": [
+        "s8_ep08"
+      ],
+      "description": "M1's wrong choice: the same picnic with a cricket bat and a plate of prawns, no pavlova and no cap.",
+      "prompt": "The same picture exactly (the same umbrella, towels, basket, light and framing), with only these changes: nothing hangs on the umbrella; the pavlova is gone and a big plate of pink prawns is in its place. The cricket bat stays. No people. No text, letters or numbers anywhere.",
+      "stylePreset": "sydney_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_08/picnic_prawns.webp",
+      "references": [
+        "s8_sydney.asset.c08_picnic_archie"
+      ],
+      "status": "generated"
+    },
+    {
+      "assetId": "s8_sydney.asset.c08_frame_0005",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s8_ep08_e2",
+      "caseIds": [
+        "s8_ep08"
+      ],
+      "description": "M3's 'before' and e2 (Archie's video): the trick at 4:00:05: the opal in the glass box, Max's right hand open and empty, Kevin's tummy zip open and flat.",
+      "prompt": "A still frame from a child's phone video of an outdoor children's concert stage by Sydney Harbour on a sunny afternoon, seen from the audience, a little blurred at the edges. In the middle, the magician Max (tall, thin, neat black moustache, purple velvet jacket with silver stars) stands behind a small round table. On the table in the lower middle (43 to 59 percent of the width, 63 to 85 percent of the height), a small glass box with a black opal inside, flashing red, green and blue. His right hand (on the viewer's left) is raised high and open, palm out, empty (20 to 35 percent of the width, 10 to 31 percent of the height). On his left hand (on the viewer's right), raised to shoulder height, Kevin the grey koala hand puppet with a blue bow tie and a tiny white star on one ear (65 to 81 percent of the width, 20 to 55 percent of the height); the small zip pocket on Kevin's tummy is open and his tummy is flat (68 to 79 percent of the width, 32 to 51 percent of the height). Max's purple sleeve runs down from Kevin to his elbow (69 to 81 percent of the width, 59 to 74 percent of the height), plain. The harbour and white Opera House sails softly behind. No other people close up. No text, letters or numbers anywhere.",
+      "stylePreset": "sydney_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_08/frame_0005.webp",
+      "references": [
+        "s8_sydney.asset.char_max_base",
+        "s8_sydney.asset.kevin",
+        "s8_sydney.asset.rainbow_heart",
+        "s8_sydney.asset.forecourt_stage"
+      ],
+      "status": "generated",
+      "notes": [
+        "Drawn first; frame_0015.webp is drawn from it. Max and Kevin must look like characters/max_base.webp and objects/kevin.webp.",
+        "UNMEASURED: the areas in s8_ep08_m3's play.compare are where this prompt puts things; measure them on the made picture."
+      ]
+    },
+    {
+      "assetId": "s8_sydney.asset.c08_frame_0015",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s8_ep08_e3",
+      "caseIds": [
+        "s8_ep08"
+      ],
+      "description": "M3's 'after' and e3 (The Two Frames): the trick at 4:00:15: the box empty, a stone held up, a sparkle at the sleeve, Kevin's zip closed and tummy round.",
+      "prompt": "The same picture exactly, the same view, size, light, colours and positions, with only these four changes and nothing else different: (1) the small glass box on the table is empty; (2) Max's raised right hand now holds up a dark round stone with red, green and blue swirls between finger and thumb; (3) a small bright rainbow sparkle shines on his purple sleeve below Kevin, near the elbow; (4) the zip pocket on Kevin's tummy is closed and Kevin's tummy is round and full. No text, letters or numbers anywhere.",
+      "stylePreset": "sydney_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_08/frame_0015.webp",
+      "references": [
+        "s8_sydney.asset.c08_frame_0005",
+        "s8_sydney.asset.glass_stone"
+      ],
+      "status": "generated",
+      "notes": [
+        "An edit of frame_0005.webp: only the four changes, each at least 130 px wide and apart. Check the two pictures line up before measuring."
+      ]
+    },
+    {
+      "assetId": "s8_sydney.asset.ev_christmas_crackers",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s8_ep08_e1",
+      "caseIds": [
+        "s8_ep08"
+      ],
+      "description": "e1 Archie's Christmas Crackers: pulled Christmas crackers with paper crowns and little blank cards (the game writes the letters).",
+      "prompt": "Two pulled-apart shiny Christmas crackers in red and green with gold ends, two paper crowns in yellow and blue, and two small blank white cards lying on a striped beach towel with a little sand. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/objects/christmas_crackers.webp",
+      "references": [],
+      "status": "generated"
+    },
+    {
+      "assetId": "s8_sydney.asset.c09_tunnel_explore",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s8_sydney.c09_tunnel_explore",
+      "caseIds": [
+        "s8_ep09"
+      ],
+      "description": "M1's look round: SEA LIFE's glass tunnel with the show board, sharks overhead, a ray, a Boxing Day family and three small stages.",
+      "prompt": "Inside the curved blue glass tunnel of SEA LIFE Sydney Aquarium, soft blue light, seen along the tunnel. On the left wall (4 to 19 percent of the width, 27 to 70 percent of the height), a glowing show board with a plain blank pale panel. Overhead in the glass (26 to 65 percent of the width, 3 to 29 percent of the height), two grey sharks swimming. In the side glass (46 to 62 percent of the width, 34 to 55 percent of the height), a big flat ray gliding like a kite. Lower left of centre (26 to 43 percent of the width, 61 to 92 percent of the height), a family seen from behind carrying shopping bags. At the far end on the right (69 to 98 percent of the width, 29 to 76 percent of the height), three small low show stages with cushions, each by a different tank. The blue floor along the bottom (93 to 100 percent of the height) plain. No faces close up. No text, letters or numbers anywhere.",
+      "stylePreset": "sydney_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_09/tunnel_explore.webp",
+      "references": [
+        "s8_sydney.asset.aquarium_tunnel"
+      ],
+      "status": "generated",
+      "notes": [
+        "Drawn for M1's look round; the same aquarium as the place picture aquarium_tunnel.webp (referenced for its look), with this layout.",
+        "UNMEASURED: the areas in s8_ep09_m1's play.explore are where this prompt puts things; measure them on the made picture."
+      ]
+    },
+    {
+      "assetId": "s8_sydney.asset.c09_corner_dugong",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s8_ep09_e1",
+      "caseIds": [
+        "s8_ep09"
+      ],
+      "description": "M1's right choice and e1 (Max's Show Corner): the small stage next to the dugong tank.",
+      "prompt": "A small low children's show stage with round cushions in front, inside an aquarium in soft blue light, seen straight on. Right behind the stage, a big glass tank where a large grey dugong (a gentle sea cow with a round nose) eats green sea grass on the sandy bottom. No other animals. No people. No text, letters or numbers anywhere.",
+      "stylePreset": "sydney_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_09/corner_dugong.webp",
+      "references": [
+        "s8_sydney.asset.aquarium_tunnel"
+      ],
+      "status": "generated",
+      "notes": [
+        "Drawn first; the two wrong stages are drawn from it. Also e1's evidence picture."
+      ]
+    },
+    {
+      "assetId": "s8_sydney.asset.c09_corner_sharks",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s8_sydney.c09_corner_sharks",
+      "caseIds": [
+        "s8_ep09"
+      ],
+      "description": "M1's wrong choice: the same stage under a glass tunnel with sharks overhead.",
+      "prompt": "The same picture exactly (the same stage, cushions, light and framing), with only one change: there is no dugong tank; the stage sits under a curved glass tunnel roof with two grey sharks swimming overhead. No people. No text, letters or numbers anywhere.",
+      "stylePreset": "sydney_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_09/corner_sharks.webp",
+      "references": [
+        "s8_sydney.asset.c09_corner_dugong"
+      ],
+      "status": "generated"
+    },
+    {
+      "assetId": "s8_sydney.asset.c09_corner_penguins",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s8_sydney.c09_corner_penguins",
+      "caseIds": [
+        "s8_ep09"
+      ],
+      "description": "M1's wrong choice: the same stage by icy rocks with penguins.",
+      "prompt": "The same picture exactly (the same stage, cushions, light and framing), with only one change: there is no dugong tank; behind the stage are white icy rocks behind glass where four small penguins stand. No people. No text, letters or numbers anywhere.",
+      "stylePreset": "sydney_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_09/corner_penguins.webp",
+      "references": [
+        "s8_sydney.asset.c09_corner_dugong"
+      ],
+      "status": "generated"
+    },
+    {
+      "assetId": "s8_sydney.asset.c09_puppet_lens",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s8_sydney.c09_puppet_lens",
+      "caseIds": [
+        "s8_ep09"
+      ],
+      "description": "M2's lens: Max's prop table behind a rope after the show: a poster of Max and Kevin, the empty glass box, a wand, today's puppet on a stool with a shop tag on its foot, the silk scarf.",
+      "prompt": "Max's prop corner after a children's magic show inside an aquarium, soft blue light, seen from the front over a low red rope along the bottom (88 to 96 percent of the height). On the back wall upper left (5 to 27 percent of the width, 8 to 49 percent of the height), a poster picture of a magician in a purple starry jacket holding a grey koala puppet with a BLUE bow tie, a tiny white star stitched on one ear and a zip pocket on its tummy, no words. On a long low table: left of centre (31 to 46 percent of the width, 53 to 70 percent of the height), a small empty glass box; below it at the table's front edge (31 to 52 percent of the width, 75 to 84 percent of the height), a black magic wand with a white tip lying flat. Right of centre (51 to 69 percent of the width, 29 to 67 percent of the height), a grey koala hand puppet sitting on a small stool: a RED bow tie, plain grey ears with no star, very clean and fluffy; from one of its feet hangs a small white paper shop tag on a string, blank (53 to 64 percent of the width, 68 to 81 percent of the height). On the right (72 to 91 percent of the width, 55 to 70 percent of the height), a shiny silk scarf in rainbow colours. The upper right (70 to 98 percent of the width, 5 to 45 percent of the height) is the plain blue glass of a big tank, empty water. No people. No text, letters or numbers anywhere.",
+      "stylePreset": "sydney_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_09/puppet_lens.webp",
+      "references": [
+        "s8_sydney.asset.aquarium_tunnel",
+        "s8_sydney.asset.ev_new_puppet",
+        "s8_sydney.asset.kevin"
+      ],
+      "status": "generated",
+      "notes": [
+        "UNMEASURED: the areas in s8_ep09_m2's play.inspect (spots, lensAt) are where this prompt puts things; measure them on the made picture. lensAt [1250,200] must stay on the plain tank glass.",
+        "The puppet must look like objects/new_puppet.webp; the poster's koala like objects/kevin.webp (blue bow tie)."
+      ]
+    },
+    {
+      "assetId": "s8_sydney.asset.c09_mai_base",
+      "type": "character",
+      "use": "puzzle",
+      "subject": "s8_sydney.mai",
+      "caseIds": [
+        "s8_ep09"
+      ],
+      "description": "Mai, an aquarium guide at SEA LIFE (made up): M3's witness.",
+      "prompt": "Mai, a friendly Vietnamese-Australian woman of about twenty-two who works as a guide at an aquarium, long black hair in a low ponytail, a blue staff polo shirt and a lanyard with a blank card, a small torch clipped to her belt, a bright, helpful smile. Plain soft background.",
+      "stylePreset": "character",
+      "width": 1024,
+      "height": 1536,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/characters/mai_base.webp",
+      "references": [],
+      "status": "generated",
+      "pose": "base",
+      "notes": [
+        "Not a season character: a witness of s8_ep09_m3's talk. No writing on the shirt or the card."
+      ]
+    },
+    {
+      "assetId": "s8_sydney.asset.c09_zoe_base",
+      "type": "character",
+      "use": "puzzle",
+      "subject": "s8_sydney.zoe",
+      "caseIds": [
+        "s8_ep09"
+      ],
+      "description": "Zoe, a girl from the front row (made up): M3's witness.",
+      "prompt": "Zoe, a cheerful Australian girl of about seven with curly red hair in two bunches and freckles, a yellow sun dress, holding a grey shark-shaped balloon on a string, looking excited. Plain soft background.",
+      "stylePreset": "character",
+      "width": 1024,
+      "height": 1536,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/characters/zoe_base.webp",
+      "references": [],
+      "status": "generated",
+      "pose": "base",
+      "notes": [
+        "Not a season character: a witness of s8_ep09_m3's talk."
+      ]
+    },
+    {
+      "assetId": "s8_sydney.asset.ev_new_puppet",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s8_ep09_e2",
+      "caseIds": [
+        "s8_ep09"
+      ],
+      "description": "e2 Today's Puppet: a new koala hand puppet: red bow tie, no star on its ears, a shop tag on its foot.",
+      "prompt": "A brand-new soft grey koala hand puppet sitting up, very clean and fluffy, with a RED bow tie, plain grey round ears with no star or stitching on them, and a small white paper shop tag on a string hanging from one foot, blank. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/objects/new_puppet.webp",
+      "references": [
+        "s8_sydney.asset.kevin"
+      ],
+      "status": "generated",
+      "notes": [
+        "Drawn from objects/kevin.webp (referenced) so the two puppets look alike except the bow tie colour, the missing star and the tag."
+      ]
+    },
+    {
+      "assetId": "s8_sydney.asset.ev_star_ear",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s8_ep09_e3",
+      "caseIds": [
+        "s8_ep09"
+      ],
+      "description": "e3 The Star in the Backpack: a grey koala ear with a tiny white star stitch peeking out of a black backpack's open zip.",
+      "prompt": "Close up: the top of a black backpack with its zip open a little, and one round fluffy grey koala puppet ear peeking out, a tiny white star stitched on the ear, clearly seen. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/objects/star_ear.webp",
+      "references": [
+        "s8_sydney.asset.kevin"
+      ],
+      "status": "generated"
+    },
+    {
+      "assetId": "s8_sydney.asset.ev_black_backpack",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s8_ep09_e4",
+      "caseIds": [
+        "s8_ep09"
+      ],
+      "description": "e4 Kevin in the Backpack: Max's black backpack, zipped shut.",
+      "prompt": "A plain black canvas backpack, zipped shut, standing upright, a little round and full, with two black shoulder straps and no badges or logos. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/objects/black_backpack.webp",
+      "references": [],
+      "status": "generated"
+    },
+    {
+      "assetId": "s8_sydney.asset.c10_party_search",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s8_sydney.c10_party_search",
+      "caseIds": [
+        "s8_ep10"
+      ],
+      "description": "Case 10 M1's search: the crew party corner at Luna Park at night, with an empty chair, a food table and Max seen from behind at the crew table (the puppet, the jacket and the backpack are cut-outs laid by the app).",
+      "prompt": "A small party corner inside Luna Park in Sydney at night, seen straight on. In the background, upper middle (36 to 64 percent of the width, 6 to 41 percent of the height), the giant smiling face gate of Luna Park glowing with coloured lights; on the right in the background (81 to 99 percent of the width, 4 to 50 percent of the height) a Ferris wheel lit up; strings of warm bulbs overhead; the dark steel arch of the Harbour Bridge faint in the night sky. On the left (5 to 34 percent of the width, 55 to 75 percent of the height), a long party table with a white cloth, cups and a round plate of fairy bread (white bread triangles covered in coloured sprinkles) at 14 to 25 percent of the width, 57 to 64 percent of the height, and a clear empty space on the table just right of the plate (26 to 35 percent of the width). In the middle (44 to 56 percent of the width, 53 to 85 percent of the height), one empty folding chair facing left, nothing on it. On the right (64 to 85 percent of the width), a round crew table with cups and plates on top (59 to 68 percent of the height) and a tall thin man with shiny black hair in a white shirt sitting at it, seen from behind, his shoes on the ground under the table about 15 cm apart with clear empty ground between them (67 to 77 percent of the width, 80 to 97 percent of the height). Smooth paved ground across the bottom. Warm, happy, festive night light. No text, letters, numbers or signs anywhere.",
+      "stylePreset": "sydney_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_10/party_search.webp",
+      "references": [
+        "s8_sydney.asset.luna_park_night",
+        "s8_sydney.asset.char_max_base"
+      ],
+      "status": "generated",
+      "notes": [
+        "Drawn from the place picture luna_park_night.webp. Max sits seen from behind with no jacket (it is a cut-out on the chair) and no backpack (a cut-out between his feet); the new puppet is a cut-out next to the fairy bread.",
+        "UNMEASURED: the find areas and empty spots in s8_ep10_m1's play.search are where this prompt puts things; measure them on the made picture."
+      ]
+    },
+    {
+      "assetId": "s8_sydney.asset.c10_find_new_puppet",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s8_sydney.c10_find_new_puppet",
+      "caseIds": [
+        "s8_ep10"
+      ],
+      "description": "Case 10 M1's find: Max's new stage puppet, a grey koala like Kevin but with a red bow tie, no star on its ear and a blank shop tag on its foot, lying on its side.",
+      "prompt": "The same soft grey koala hand puppet as the reference, but with a RED bow tie instead of blue, NO star stitched on either ear, and a small blank white paper shop tag tied to one foot with string; lying a little on its side as if put down on a table. Alone on a plain flat pure white background with nothing else in the picture, the whole puppet inside the frame with a clear white margin all round. No letters or numbers on the tag or anywhere.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_10/find_new_puppet.webp",
+      "references": [
+        "s8_sydney.asset.kevin"
+      ],
+      "status": "generated",
+      "notes": [
+        "If Case 09's writer plans a picture of the same new puppet, use that one instead and drop this entry (same subject: red bow tie, no star, shop tag).",
+        "Trim to the object after making; the background is cut away before the search is measured: the game lays it on the scene as a cut-out."
+      ]
+    },
+    {
+      "assetId": "s8_sydney.asset.c10_find_jacket",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s8_sydney.c10_find_jacket",
+      "caseIds": [
+        "s8_ep10"
+      ],
+      "description": "Case 10 M1's find: Max's purple velvet jacket with silver stars, hanging as if over a chair back.",
+      "prompt": "A purple velvet stage jacket with small silver stars sewn all over it, folded once over an invisible chair back so it hangs down in two halves, seen from the front. Alone on a plain flat pure white background with nothing else in the picture, the whole jacket inside the frame with a clear white margin all round. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_10/find_jacket.webp",
+      "references": [
+        "s8_sydney.asset.char_max_base"
+      ],
+      "status": "generated",
+      "notes": [
+        "The jacket of Max's portrait (referenced). Trim and cut the background away after making; laid over the scene's empty folding chair."
+      ]
+    },
+    {
+      "assetId": "s8_sydney.asset.ev_goodbye_gift",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s8_ep10_e2",
+      "caseIds": [
+        "s8_ep10"
+      ],
+      "description": "Evidence s8_ep10_e2, The Crew's Goodbye Gift: an open greeting card with two tickets tucked inside.",
+      "prompt": "An open folded greeting card lying flat, its inside blank and cream, with two small blank paper tickets tucked into it: one ticket with a tiny printed picture of a steel bridge arch, the other with a tiny picture of a small boat and a firework burst. A thin gold ribbon beside it. Plain light background. No letters, words or numbers anywhere.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/objects/goodbye_gift.webp",
+      "references": [],
+      "status": "generated",
+      "notes": [
+        "The tickets stay blank: the game writes 'Bridge climb, 2 PM. Fireworks boat, 9 PM.'"
+      ]
+    },
+    {
+      "assetId": "s8_sydney.asset.ev_priya_clipboard",
+      "type": "document",
+      "use": "puzzle",
+      "subject": "s8_ep10_e3",
+      "caseIds": [
+        "s8_ep10"
+      ],
+      "description": "Evidence s8_ep10_e3, Priya's Clipboard Page: a black clipboard with a blank page and a pencil.",
+      "prompt": "A black stage manager's clipboard lying flat, holding one blank white page with faint ruled lines and no writing, a yellow pencil across it and a black crew lanyard coiled beside it. Plain light background. No letters, words or numbers anywhere.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/objects/priya_clipboard.webp",
+      "references": [],
+      "status": "generated",
+      "notes": [
+        "The page stays blank: the game writes noon lunch, 2 PM climb, 9 PM boat, 7 AM ship."
+      ]
+    },
+    {
+      "assetId": "s8_sydney.asset.ev_climb_suit",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s8_ep10_e4",
+      "caseIds": [
+        "s8_ep10",
+        "s8_ep11"
+      ],
+      "description": "Evidence s8_ep10_e4, 2 PM: The Climb: a grey Harbour Bridge climb suit on a hook with its safety belt, empty-handed.",
+      "prompt": "A blue-grey one-piece climbing suit hanging on a metal wall hook, with a grey safety belt and a steel clip attached at the waist, its pockets flat and empty. Plain light background. No letters, logos or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/objects/climb_suit.webp",
+      "references": [],
+      "status": "generated",
+      "notes": [
+        "Hands must be free on the climb: nothing is carried. The card is offered again in Case 11's talk."
+      ]
+    },
+    {
+      "assetId": "s8_sydney.asset.c11_base_lens",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s8_sydney.c11_base_lens",
+      "caseIds": [
+        "s8_ep11"
+      ],
+      "description": "Case 11 M1's lens scene: the Bridge climb base room with grey suits on hooks, an open basket of grey caps, an open doorway to a room of small metal lockers, and a board of keys beside the door.",
+      "prompt": "Inside the bright, clean base room of the Sydney Harbour Bridge climb in the afternoon, seen straight on. On the left (5 to 30 percent of the width, 15 to 70 percent of the height), a row of blue-grey one-piece climb suits hanging on metal hooks. In the front middle (35 to 55 percent of the width, 70 to 95 percent of the height), an open wicker basket with no lid, full of small grey caps, on a low bench. In the upper middle (35 to 58 percent of the width, 5 to 40 percent of the height), a wide window showing the huge grey steel arch of the Harbour Bridge in blue sky. On the right-middle (60 to 78 percent of the width, 20 to 80 percent of the height), an open doorway into a small side room where rows of small grey metal locker doors with little keyholes can be seen. On the right (82 to 97 percent of the width, 30 to 65 percent of the height), beside the doorway, a wooden board on the wall with rows of small silver keys hanging on hooks. Clean pale floor across the bottom. No people. No text, letters, numbers or signs anywhere.",
+      "stylePreset": "sydney_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_11/base_lens.webp",
+      "references": [
+        "s8_sydney.asset.climb_base"
+      ],
+      "status": "generated",
+      "notes": [
+        "Drawn from the place picture climb_base.webp. The rules board's words are the letter; the board itself is not a spot.",
+        "UNMEASURED: the spot areas and lensAt in s8_ep11_m1's play.inspect are where this prompt puts things; measure them on the made picture."
+      ]
+    },
+    {
+      "assetId": "s8_sydney.asset.c11_nate_base",
+      "type": "character",
+      "use": "puzzle",
+      "subject": "s8_sydney.nate",
+      "pose": "base",
+      "caseIds": [
+        "s8_ep11"
+      ],
+      "description": "Nate, the Bridge climb leader (not a season character): M2's witness.",
+      "prompt": "Nate, a tall, friendly Australian man of about thirty, short brown hair, a sun-tanned face and an easy smile, wearing a blue-grey one-piece climb suit with a grey safety belt, a small radio clipped to his chest, standing relaxed.",
+      "stylePreset": "character",
+      "width": 1024,
+      "height": 1536,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/characters/nate_base.webp",
+      "references": [],
+      "status": "generated",
+      "notes": [
+        "Made up. A witness of s8_ep11_m2 who is not a season character, so he has his own portrait."
+      ]
+    },
+    {
+      "assetId": "s8_sydney.asset.c11_wendy_base",
+      "type": "character",
+      "use": "puzzle",
+      "subject": "s8_sydney.wendy",
+      "pose": "base",
+      "caseIds": [
+        "s8_ep11"
+      ],
+      "description": "Wendy, who keeps the locker keys at the climb base (not a season character): M2's witness.",
+      "prompt": "Wendy, a cheerful Australian woman of about sixty, curly grey hair, round glasses on a cord, a navy staff polo shirt, a ring of small silver keys in one hand, a warm smile.",
+      "stylePreset": "character",
+      "width": 1024,
+      "height": 1536,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/characters/wendy_base.webp",
+      "references": [],
+      "status": "generated",
+      "notes": [
+        "Made up. A witness of s8_ep11_m2 who is not a season character, so she has her own portrait."
+      ]
+    },
+    {
+      "assetId": "s8_sydney.asset.c11_grace_base",
+      "type": "character",
+      "use": "puzzle",
+      "subject": "s8_sydney.grace",
+      "pose": "base",
+      "caseIds": [
+        "s8_ep11"
+      ],
+      "description": "Grace, a climber just down from the Bridge (not a season character): M2's witness.",
+      "prompt": "Grace, a happy Chinese-Australian woman of about forty, black hair in a short bob, wearing a blue-grey one-piece climb suit, holding a small grey climb cap in one hand, cheeks pink from the wind, a big delighted smile.",
+      "stylePreset": "character",
+      "width": 1024,
+      "height": 1536,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/characters/grace_base.webp",
+      "references": [],
+      "status": "generated",
+      "notes": [
+        "Made up. A witness of s8_ep11_m2 who is not a season character, so she has her own portrait."
+      ]
+    },
+    {
+      "assetId": "s8_sydney.asset.c11_lockers_search",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s8_sydney.c11_lockers_search",
+      "caseIds": [
+        "s8_ep11"
+      ],
+      "description": "Case 11 M3's search: the locker room with exactly twenty identical grey lockers in two rows of ten, a door on the left, a bench in front and a key counter on the right (lockers 1, 10 and 18 get cut-outs laid over them).",
+      "prompt": "The locker room of the Sydney Harbour Bridge climb base, seen straight on, soft even light. On the far left (1 to 11 percent of the width, 15 to 88 percent of the height), a plain open door. Against the back wall, exactly twenty identical small grey metal lockers, all closed, all the same size and colour, each with a few small round vent holes and a keyhole, in two neat rows of exactly ten: the top row from 22 to 50 percent of the height and the bottom row from 50 to 78 percent of the height, both rows running from 12 to 82 percent of the width, each locker about a fourteenth of the width wide with thin clear seams so the lockers are easy to count. In front (25 to 75 percent of the width, 82 to 95 percent of the height), a long wooden bench. On the right (85 to 99 percent of the width, 35 to 75 percent of the height), a small counter with a board of silver keys on hooks. Clean pale floor. No people. No text, letters, numbers or labels on any locker or anywhere. STRICT FRONT VIEW: the back wall of lockers faces the viewer flat and square, like a straight-on photo, no perspective, no angle; all lockers the same size, side by side in one straight block of two rows.",
+      "stylePreset": "sydney_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_11/lockers_search.webp",
+      "references": [
+        "s8_sydney.asset.climb_lockers"
+      ],
+      "status": "generated",
+      "notes": [
+        "Drawn from the place picture climb_lockers.webp, but with NO numbers on the lockers (the place picture's prompt mentions numbers; here the story says they have worn off). Check: ten lockers per row, two rows, countable.",
+        "UNMEASURED: lockers are about 107 px wide; the find areas and empty spots in s8_ep11_m3's play.search are where this prompt puts things; measure them on the made picture."
+      ]
+    },
+    {
+      "assetId": "s8_sydney.asset.c11_find_locker",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s8_sydney.c11_find_locker",
+      "caseIds": [
+        "s8_ep11"
+      ],
+      "description": "Case 11 M3's find (locker 10): one closed small grey metal locker, the same as the scene's.",
+      "prompt": "One small closed grey metal locker door with a few small round vent holes near the top and a keyhole, seen straight from the front, tall and narrow. Alone on a plain flat pure white background with nothing else in the picture, the whole locker inside the frame with a clear white margin all round, to be laid exactly over a locker in a row. No letters, numbers or labels.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_11/find_locker.webp",
+      "references": [
+        "s8_sydney.asset.c11_lockers_search"
+      ],
+      "status": "generated",
+      "notes": [
+        "Must look like the scene's lockers (referenced). Trim to the object and cut the white away after making."
+      ]
+    },
+    {
+      "assetId": "s8_sydney.asset.c11_find_locker_open",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s8_sydney.c11_find_locker_open",
+      "caseIds": [
+        "s8_ep11"
+      ],
+      "description": "Case 11 M3's find (locker 1): the same locker, open and empty, its door hanging crooked from one broken hinge.",
+      "prompt": "The same small grey metal locker as the reference, seen straight from the front, with its door hanging open and crooked from one broken hinge, empty inside. Alone on a plain flat pure white background with nothing else in the picture, the whole thing inside the frame with a clear white margin all round. No letters, numbers or labels.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_11/find_locker_open.webp",
+      "references": [
+        "s8_sydney.asset.c11_find_locker"
+      ],
+      "status": "generated",
+      "notes": [
+        "Trim to the object and cut the white away after making."
+      ]
+    },
+    {
+      "assetId": "s8_sydney.asset.locker_18",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s8_ep11_e3",
+      "caseIds": [
+        "s8_ep11"
+      ],
+      "description": "Locker 18: the same closed locker, with a black strap and a little grey fur with a tiny white star stitch showing through its vent holes. Case 11 M3's find cut-out and the picture of evidence s8_ep11_e3.",
+      "prompt": "The same small closed grey metal locker as the reference, seen straight from the front, but through its small round vent holes near the top you can see a bit of black backpack strap and a tuft of soft grey koala fur with a tiny white star stitch on it. Alone on a plain flat pure white background with nothing else in the picture, the whole locker inside the frame with a clear white margin all round. No letters, numbers or labels.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/objects/locker_18.webp",
+      "references": [
+        "s8_sydney.asset.c11_find_locker",
+        "s8_sydney.asset.kevin"
+      ],
+      "status": "generated",
+      "notes": [
+        "One picture, two uses: the cut-out laid over the top row's third locker from the right in s8_ep11_m3, and the evidence picture of s8_ep11_e3.",
+        "Check that the grey fur and the white star are visible through the holes at card size."
+      ]
+    },
+    {
+      "assetId": "s8_sydney.asset.ev_climb_rules",
+      "type": "document",
+      "use": "puzzle",
+      "subject": "s8_ep11_e1",
+      "caseIds": [
+        "s8_ep11"
+      ],
+      "description": "Evidence s8_ep11_e1, The Climb Rules Board: a blank rules board on a stand.",
+      "prompt": "A clean white rules board with a thin blue-grey frame on a metal stand, its face completely blank, a small simple steel-arch bridge shape at the top as the only picture. Plain light background. No letters, words or numbers anywhere.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/objects/climb_rules_board.webp",
+      "references": [],
+      "status": "generated",
+      "notes": [
+        "The board stays blank: the game writes 'Climbers carry nothing. No bags. No phones. No hats.'"
+      ]
+    },
+    {
+      "assetId": "s8_sydney.asset.ev_climb_sheet",
+      "type": "document",
+      "use": "puzzle",
+      "subject": "s8_ep11_e2",
+      "caseIds": [
+        "s8_ep11"
+      ],
+      "description": "Evidence s8_ep11_e2, Nate's Climb Sheet: a grey clipboard with a blank list and a steel climbing clip.",
+      "prompt": "A grey plastic clipboard lying flat with one blank white sheet with faint ruled lines and no writing, a steel climbing clip (carabiner) hooked on its top clip and a pen beside it. Plain light background. No letters, words or numbers anywhere.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/objects/climb_sheet.webp",
+      "references": [],
+      "status": "generated",
+      "notes": [
+        "Different from Priya's black clipboard (Case 10 e3): grey, with the steel clip. The sheet stays blank."
+      ]
+    },
+    {
+      "assetId": "s8_sydney.asset.ev_locker_key",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s8_ep11_e4",
+      "caseIds": [
+        "s8_ep11",
+        "s8_ep12"
+      ],
+      "description": "Evidence s8_ep11_e4, Max's Confession: the small silver key to locker 18 on a grey spiral wrist band, held out on an open palm.",
+      "prompt": "A small silver locker key on a grey plastic spiral wrist band with a blank round grey tag, lying on an open hand held out palm up, a man's purple velvet sleeve with tiny silver stars at the wrist. Plain light background. No letters or numbers on the tag or anywhere.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/objects/locker_key.webp",
+      "references": [
+        "s8_sydney.asset.char_max_base"
+      ],
+      "status": "generated",
+      "notes": [
+        "Max hands over the key as he confesses (kid-safe: nobody is forced). The card is named again in Case 12's text."
+      ]
+    },
+    {
+      "assetId": "s8_sydney.asset.c12_steps_explore",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s8_sydney.c12_steps_explore",
+      "caseIds": [
+        "s8_ep12"
+      ],
+      "description": "Case 12 M1's look round: the Opera House steps on New Year's Eve at dusk, with an info tent at the top left, the lit Harbour Bridge, boats on the harbour, a glow stick seller and families on the lower steps.",
+      "prompt": "The wide steps of the Sydney Opera House on New Year's Eve at dusk, seen from the side of the steps looking across the harbour. Top left (4 to 26 percent of the width, 8 to 41 percent of the height), a small white info tent with a blank board on its front at the top of the steps. Upper middle (46 to 72 percent of the width, 6 to 32 percent of the height), the Harbour Bridge lit up in the distance against a deep blue sky with the first stars. Right (75 to 100 percent of the width, 20 to 51 percent of the height), the harbour with many small boats waiting, their lights on. Middle band (29 to 72 percent of the width, 37 to 58 percent of the height), the upper steps with a few adults sitting. Lower left (5 to 25 percent of the width, 60 to 94 percent of the height), a smiling man holding up a bunch of glowing glow sticks. Lower right and middle (29 to 98 percent of the width, 60 to 97 percent of the height), the lower steps crowded with families on picnic rugs, children waving glow sticks, seen from behind, small. Happy, festive, safe. No text, letters, numbers or signs anywhere.",
+      "stylePreset": "sydney_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_12/steps_explore.webp",
+      "references": [
+        "s8_sydney.asset.opera_steps_nye"
+      ],
+      "status": "generated",
+      "notes": [
+        "Drawn from the place picture opera_steps_nye.webp. Nan and Brodie are not picked out here: they are found on the choice board.",
+        "UNMEASURED: the spot areas, marks and guideAt in s8_ep12_m1's play.explore are where this prompt puts things; measure them on the made picture."
+      ]
+    },
+    {
+      "assetId": "s8_sydney.asset.c12_group_nan",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s8_sydney.c12_group_nan",
+      "caseIds": [
+        "s8_ep12"
+      ],
+      "description": "Case 12 M1's right choice: Nan Pearl in her brown bush hat and Brodie with his red and yellow lifesaver flag, sitting on a picnic rug on the lower steps.",
+      "prompt": "On the lower steps of the Sydney Opera House at dusk, seen from the side and a little behind, an old woman with short white hair in a brown Akubra bush hat and a faded denim shirt sits on a picnic rug next to a young man with messy blond hair in a green T-shirt; he holds up a small flag on a stick that is half red (top) and half yellow (bottom), a lifesaver flag. Two glowing glow sticks lie on the rug between them. The harbour and the lit Harbour Bridge behind. Warm, gentle, festive. No text, letters or numbers.",
+      "stylePreset": "sydney_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_12/group_nan.webp",
+      "references": [
+        "s8_sydney.asset.char_pearl_base",
+        "s8_sydney.asset.char_brodie_base"
+      ],
+      "status": "generated",
+      "notes": [
+        "The two wrong choices are drawn from this one (references): only the hat or only the flag changes."
+      ]
+    },
+    {
+      "assetId": "s8_sydney.asset.c12_group_straw",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s8_sydney.c12_group_straw",
+      "caseIds": [
+        "s8_ep12"
+      ],
+      "description": "Case 12 M1's wrong choice: the same view, but the old woman wears a wide straw sun hat (same red and yellow flag).",
+      "prompt": "The same picture as the reference (the same steps, view, light, rug, harbour and the same young man with the half red, half yellow flag), with only one change: the old woman wears a wide, pale straw sun hat with a floppy brim instead of a brown bush hat, and she is a different old woman with grey hair in a bun and a pink blouse. No text, letters or numbers.",
+      "stylePreset": "sydney_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_12/group_straw.webp",
+      "references": [
+        "s8_sydney.asset.c12_group_nan"
+      ],
+      "status": "generated",
+      "notes": [
+        "Told apart from the right one by the hat's shape (straw sun hat vs bush hat), never by colour alone."
+      ]
+    },
+    {
+      "assetId": "s8_sydney.asset.c12_group_stars",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s8_sydney.c12_group_stars",
+      "caseIds": [
+        "s8_ep12"
+      ],
+      "description": "Case 12 M1's wrong choice: the same view, an old woman in a brown bush hat, but the young man holds a dark blue flag with white stars.",
+      "prompt": "The same picture as the reference (the same steps, view, light, rug and harbour, an old woman in a brown bush hat), with only these changes: the young man has short dark hair and a white T-shirt, and the flag on his stick is dark blue with several white stars on it instead of half red and half yellow. No text, letters or numbers.",
+      "stylePreset": "sydney_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_12/group_stars.webp",
+      "references": [
+        "s8_sydney.asset.c12_group_nan"
+      ],
+      "status": "generated",
+      "notes": [
+        "Told apart by the flag's pattern (white stars vs plain red and yellow halves), never by colour alone."
+      ]
+    },
+    {
+      "assetId": "s8_sydney.asset.c12_back_line",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s8_sydney.c12_back_line",
+      "caseIds": [
+        "s8_ep12"
+      ],
+      "description": "Case 12 M2's wrong choice: the back of one of Nan's other opals, five white specks in a straight line.",
+      "prompt": "The same picture exactly as the reference (the back of a dark black opal the size of a walnut on dark green velvet, the same view, size, light and background), with only one change: its five tiny white specks lie in one straight line across the middle instead of a kite shape. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_12/back_line.webp",
+      "references": [
+        "s8_sydney.asset.opal_back"
+      ],
+      "status": "generated",
+      "notes": [
+        "Drawn from objects/opal_back.webp (the right choice, reused): the same count, a different shape."
+      ]
+    },
+    {
+      "assetId": "s8_sydney.asset.c12_back_four",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s8_sydney.c12_back_four",
+      "caseIds": [
+        "s8_ep12"
+      ],
+      "description": "Case 12 M2's wrong choice: the back of Nan's other opal, four white specks in a kite shape and no small fifth one.",
+      "prompt": "The same picture exactly as the reference (the back of a dark black opal the size of a walnut on dark green velvet, the same view, size, light and background), with only one change: there are only four tiny white specks in a kite shape, and the small fifth speck is gone. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_12/back_four.webp",
+      "references": [
+        "s8_sydney.asset.opal_back"
+      ],
+      "status": "generated",
+      "notes": [
+        "The same shape, one speck fewer: count them. Check the small speck of opal_back.webp is plain to see at choice size."
+      ]
+    },
+    {
+      "assetId": "s8_sydney.asset.c12_back_glass",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s8_sydney.c12_back_glass",
+      "caseIds": [
+        "s8_ep12"
+      ],
+      "description": "Case 12 M2's wrong choice: the back of Max's spare glass stone, no specks, tiny round bubbles inside.",
+      "prompt": "The back of a round dark glass stone the size of a walnut, turned over on dark green velvet, the same view, size, light and background as the first reference: smooth and a little flat-looking, with NO white specks at all, and many tiny round air bubbles clearly visible inside the glass, with the same red, green and blue swirls as the second reference. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_12/back_glass.webp",
+      "references": [
+        "s8_sydney.asset.opal_back",
+        "s8_sydney.asset.glass_stone"
+      ],
+      "status": "generated",
+      "notes": [
+        "Max's spare glass stone from Kevin's pocket; its bubbles must be plain to see at choice size."
+      ]
+    },
+    {
+      "assetId": "s8_sydney.asset.ev_lifesaver_flag",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s8_ep12_e1",
+      "caseIds": [
+        "s8_ep12"
+      ],
+      "description": "Evidence s8_ep12_e1, Brodie's Lifesaver Flag: a small flag on a stick, half red and half yellow.",
+      "prompt": "A small cloth flag on a short wooden stick, split across the middle: the top half bright red and the bottom half bright yellow, the colours of Australian surf lifesavers, fluttering a little. Plain light background. No letters, logos or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/objects/lifesaver_flag.webp",
+      "references": [],
+      "status": "generated",
+      "notes": [
+        "The same flag as in group_nan.webp."
+      ]
+    },
+    {
+      "assetId": "s8_sydney.asset.ev_max_letter",
+      "type": "document",
+      "use": "puzzle",
+      "subject": "s8_ep12_e3",
+      "caseIds": [
+        "s8_ep12"
+      ],
+      "description": "Evidence s8_ep12_e3, Max's Letter to Nan: a folded sheet of cream writing paper, half open.",
+      "prompt": "A sheet of cream writing paper folded in three and lying half open, its lines of handwriting shown only as faint grey wavy strokes that cannot be read, a small purple star drawn in the corner, a silver fountain pen beside it. Plain light background. No readable letters, words or numbers anywhere.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/objects/max_letter.webp",
+      "references": [],
+      "status": "generated",
+      "notes": [
+        "The game writes the letter's words; the paper shows no readable text."
+      ]
+    },
+    {
+      "assetId": "s8_sydney.asset.ev_backpack_party",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s8_ep10_e1",
+      "caseIds": [
+        "s8_ep10"
+      ],
+      "description": "Case 10 evidence: Max's black backpack under the party table, a grey koala ear peeking out.",
+      "prompt": "A plain black zipped backpack standing under a party table on wooden boards at night, lit by warm coloured fairy lights; the top zip a little open and one soft round grey koala-puppet ear with a tiny white stitched star peeking out. Plain dark background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/objects/ev_backpack_party.webp",
+      "references": [],
+      "status": "generated"
+    },
+    {
+      "assetId": "s8_sydney.asset.ev_opal_in_palm",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s8_ep12_e2",
+      "caseIds": [
+        "s8_ep12"
+      ],
+      "description": "Case 12 evidence: the real opal's back in Nan's palm, the five Southern Cross specks.",
+      "prompt": "An old woman's sun-browned open palm holding a walnut-sized black opal turned over, showing on its dark back five tiny white specks in the shape of the Southern Cross star group (four in a kite shape and one small one off to the side), in soft evening light. Plain dark blue background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/objects/ev_opal_in_palm.webp",
+      "references": [],
+      "status": "generated"
+    },
+    {
+      "assetId": "s8_sydney.asset.ev_heart_home",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s8_ep12_e4",
+      "caseIds": [
+        "s8_ep12"
+      ],
+      "description": "Case 12 evidence: the Rainbow Heart held up under the fireworks, home with Nan.",
+      "prompt": "A walnut-sized black opal held up between an old woman's fingers, flashing bright red, green and blue, with soft fireworks blooming in the dark night sky behind it and the faint white roof shells of the Sydney Opera House far below. Joyful and calm. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/objects/ev_heart_home.webp",
+      "references": [],
+      "status": "generated"
+    },
+    {
+      "assetId": "s8_sydney.asset.bright_glass_stall",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s8_sydney.bright_glass_stall",
+      "caseIds": [
+        "s8_ep03"
+      ],
+      "description": "The Bright Glass stall at The Rocks Markets",
+      "prompt": "Close view of a small market stall under a white tent at The Rocks Markets: a wooden table covered with rows of shiny coloured glass stones and glass birds glowing red, green and blue in the sun, a small glass-cutting lamp, a cash tin, a coffee cart beside it, old golden sandstone wall behind. Bright, sparkling, nobody at the stall.",
+      "stylePreset": "sydney_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/locations/bright_glass_stall.webp",
+      "references": [],
+      "status": "generated"
+    },
+    {
+      "assetId": "s8_sydney.asset.zoo_show_tent",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s8_sydney.zoo_show_tent",
+      "caseIds": [
+        "s8_ep07"
+      ],
+      "description": "Max's striped show tent at Taronga Zoo, from inside",
+      "prompt": "Inside a small striped show tent at Taronga Zoo on a sunny morning: a low wooden stage with a purple curtain and a little round magic table, rows of small benches for children, bunting, the tent door open to gum trees and a glimpse of the harbour. Cheerful, nobody on stage.",
+      "stylePreset": "sydney_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/locations/zoo_show_tent.webp",
+      "references": [],
+      "status": "generated"
+    },
+    {
+      "assetId": "s8_sydney.asset.archie_picnic",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s8_sydney.archie_picnic",
+      "caseIds": [
+        "s8_ep08"
+      ],
+      "description": "A family Christmas picnic on Bondi Beach",
+      "prompt": "Close view of a family Christmas picnic on the sand at Bondi Beach: a big striped towel, a beach umbrella, an esky cool box, a pavlova with strawberries, a plate of prawns, Christmas crackers, a cricket bat and a red and yellow nippers cap; the sea and red and yellow flags behind. Sunny and happy, nobody sitting there.",
+      "stylePreset": "sydney_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/locations/archie_picnic.webp",
+      "references": [],
+      "status": "generated"
+    },
+    {
+      "assetId": "s8_sydney.asset.aquarium_show_corner",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s8_sydney.aquarium_show_corner",
+      "caseIds": [
+        "s8_ep09"
+      ],
+      "description": "The kids' show corner at SEA LIFE Sydney",
+      "prompt": "A small kids' show corner inside SEA LIFE Sydney Aquarium: a low stage with a little round table and a stool, blue cushions on the floor, and a huge glass tank behind with a gentle dugong grazing on sea grass and small fish. Soft blue light, calm and magical, nobody on stage.",
+      "stylePreset": "sydney_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/locations/aquarium_show_corner.webp",
+      "references": [],
+      "status": "generated"
+    },
+    {
+      "assetId": "s8_sydney.asset.c01_tag_zoom",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s8_sydney.c01_tag_zoom",
+      "caseIds": [
+        "s8_ep01"
+      ],
+      "description": "M2's label card close-up: Sam's camera zoom on the cockatoo's wing, the yellow tag reading 18.",
+      "prompt": "A close-up of the white feathers of a sulphur-crested cockatoo's wing filling the picture, soft summer daylight. Fixed to the feathers in the centre, a small plain bright yellow plastic bird tag, flat and facing the viewer, with the number 18 printed on it in big bold black digits, sharp and easy to read. Nothing else is written anywhere.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_08_sydney/cases/case_01/tag_zoom.webp",
+      "references": [
+        "s8_sydney.asset.ev_bird_photo"
+      ],
+      "status": "generated",
+      "notes": [
+        "Label card picture (play.inspect.labelPicture) of s8_ep01_m2: the tag up close so a child can read 18 (the user, 2026-12-07). The digits must read exactly 18."
+      ]
+    }
+  ],
+  "notes": [
+    "Season 8 Sydney, planned: no picture made. Case writers add puzzle and evidence pictures in planning/assets_part_<caseId>.json, merged here afterwards."
+  ]
+}

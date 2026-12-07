@@ -75,8 +75,10 @@ its pack goes through `tool/season_packs/stage_packs.dart`.
 OpenAI's): `--budget`, else its line in `content_pipeline/image_budgets.json`
 (image policy, 2026-11-04: pictures are made by default within it, no
 question per picture; a season with no line stops once, exit 45, for the
-user to approve one). Before any call the pictures still to make are priced
-at their conservative cost (the dry run's): more than is left, exit 40. What the factory spent before is kept in
+user to approve one). Before each batch its pictures are priced at their
+conservative cost (the dry run's, the batch's dearest): more than is left,
+exit 40. The budget is a hard ceiling checked batch by batch (the user,
+2026-12-07), so a season may stop part way and ask for a little more. What the factory spent before is kept in
 `planning/factory.json` (in Git, so every machine sees it) and taken off.
 Each call is checked at its conservative cost before it is sent; the
 pipeline's rules hold (no call without a budget, an API error stops the run,

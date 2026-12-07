@@ -1067,7 +1067,10 @@ abstract final class PlayCheck {
         for (final (i, x) in s.witnesses.indexed) ('.play.dialogue.witnesses[$i].portrait', x.portrait),
       ],
       if (w?.traces case final s? when m.puzzle.engineTable == 'deductions') ('.play.traces.picture.file', s.picture.file),
-      if (w?.inspect case final s? when m.puzzle.engineTable == 'inspections') ('.play.inspect.picture.file', s.picture.file),
+      if (w?.inspect case final s? when m.puzzle.engineTable == 'inspections') ...[
+        ('.play.inspect.picture.file', s.picture.file),
+        if (s.labelPicture case final f?) ('.play.inspect.labelPicture', f),
+      ],
       if (w?.records case final s? when m.puzzle.engineTable == 'records') ...[
         ('.play.records.first.picture.file', s.first.picture.file),
         ('.play.records.second.picture.file', s.second.picture.file),

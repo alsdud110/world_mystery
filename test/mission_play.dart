@@ -311,6 +311,13 @@ class MissionPlay {
 
   /// Taps a place read for its traces at [point] (fractions of the picture).
   Future<void> tapDeduction(WidgetTester t, Offset point, {Duration after = const Duration(milliseconds: 400)}) async {
+    // Out of the view (a small phone, the notes grown): dragged in first, as a
+    // child would, then tapped.
+    final view = t.getRect(find.byType(InteractiveViewer).first).deflate(12);
+    if (!view.contains(deductionAt(t, point))) {
+      await t.dragFrom(view.center, view.center - deductionAt(t, point));
+      await wait(t, const Duration(milliseconds: 300));
+    }
     await t.tapAt(deductionAt(t, point));
     await wait(t, after);
   }

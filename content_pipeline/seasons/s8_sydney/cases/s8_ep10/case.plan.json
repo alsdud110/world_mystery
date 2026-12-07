@@ -1,0 +1,920 @@
+{
+  "schemaVersion": 1,
+  "caseId": "s8_ep10",
+  "seasonId": "s8_sydney",
+  "number": 10,
+  "actId": "act3",
+  "title": "Lights at Luna Park",
+  "synopsis": [
+    "A goodbye party under a giant smiling face.",
+    "Max keeps one thing close all night.",
+    "What will he do before his ship sails?"
+  ],
+  "goal": "Watch Max's backpack. Find out his last day's plan.",
+  "characters": [
+    "ruby_clarke",
+    "priya_shah",
+    "max_marvel"
+  ],
+  "locations": [
+    "luna_park"
+  ],
+  "missions": [
+    {
+      "missionId": "s8_ep10_m1",
+      "slot": "m1",
+      "placeId": "s8_sydney.luna_park_night",
+      "puzzle": {
+        "paletteId": "dark_room_search",
+        "surface": "mission",
+        "engineTable": "investigations",
+        "missionType": "multipleChoice",
+        "answerSpec": {
+          "answer": "backpack",
+          "options": [
+            {
+              "id": "puppet",
+              "label": "The new puppet",
+              "feedback": "This puppet has a red bow tie. It is not Kevin."
+            },
+            {
+              "id": "jacket",
+              "label": "Max's purple jacket",
+              "feedback": "Just his jacket. What does Max keep close?"
+            },
+            {
+              "id": "backpack",
+              "label": "Max's black backpack"
+            }
+          ]
+        },
+        "assetNeeds": [
+          "s8_sydney.asset.c10_party_search",
+          "s8_sydney.asset.c10_find_new_puppet",
+          "s8_sydney.asset.c10_find_jacket",
+          "s8_sydney.asset.ev_black_backpack"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "Played as a search (InvestigationScene) of the crew party corner at Luna Park by Ruby's notes (next to, on the back of, between, under). The three finds are cut-outs laid by the app: the new red-bow-tie puppet next to the plate of fairy bread on the food table (left), the purple star jacket on the back of an empty folding chair (middle), the black backpack between Max's feet under the crew table (right; Max sits seen from behind).",
+          "The deduction: Case 09's card says the real Kevin rides in the black backpack, and the new stage puppet (red bow tie, no star) is left lying on a table. Only the backpack keeps Kevin close to Max. The notes' last line gives c1: the backpack moved with him every time.",
+          "Australian culture in the play: Luna Park's giant smiling face is the gate; fairy bread (bread, butter and sprinkles) and fairy floss at the party.",
+          "measured on the made picture's 50-px grid sheet (2026-12-07)"
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s8_ep09_e4",
+          "use": "answerDerivation",
+          "note": "The real Kevin rides in the black backpack."
+        },
+        {
+          "ref": "s8_ep09_c2",
+          "use": "textMention",
+          "note": "Not Kevin: the stage puppet has a red bow tie, no star, a shop tag."
+        },
+        {
+          "ref": "s8_ep09_c3",
+          "use": "textMention",
+          "note": "Mai and Archie saw the star ear in the backpack."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s8_ep10_c1",
+        "evidence": "s8_ep10_e1"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "application",
+        "objective": "루비의 메모에서 next to, on the back of, between, under를 읽고 파티 그림에서 세 물건을 찾은 뒤, 진짜 케빈을 맥스 곁에 두는 물건(검은 배낭)을 고른다.",
+        "skill": "grammarInContext",
+        "expressions": [
+          "next to the fairy bread",
+          "on the back of a chair",
+          "between his feet, under the table"
+        ]
+      },
+      "play": {
+        "title": "The Party Corner",
+        "location": "LUNA PARK",
+        "story": [
+          "The day after Boxing Day, 7 PM. Luna Park.",
+          "A giant smiling face glows over the gate.",
+          "Max's goodbye party is in the corner. He tells jokes."
+        ],
+        "letterIntro": "Ruby's notes:",
+        "letter": "We watched Max for one hour.\nThe new puppet sits next to the fairy bread.\nMax's purple jacket hangs on the back of a chair.\nHis black backpack is between his feet, under the table.\nHe moved seats two times. The backpack moved with him.",
+        "question": "Which find keeps the real Kevin close to Max?",
+        "hints": [
+          "Find all three things in Ruby's notes.",
+          "The real Kevin is not on stage. Where does he ride?"
+        ],
+        "successMessage": "The black backpack, between Max's feet!",
+        "transition": [
+          "Max leaves the new puppet anywhere.",
+          "But the black backpack never leaves him.",
+          "Ruby whispers, \"So when can we ever look inside?\""
+        ],
+        "mapX": 0.42,
+        "mapY": 0.3,
+        "clue": {
+          "title": "The Backpack Never Leaves Max",
+          "value": "BETWEEN HIS FEET · ALL NIGHT",
+          "note": "Max leaves the new puppet on a table. His black backpack goes everywhere with him.",
+          "symbol": "bag"
+        },
+        "evidence": {
+          "name": "Max's Black Backpack",
+          "icon": "bag",
+          "description": "Max's black backpack. The real Kevin rides inside. It never leaves Max.",
+          "inscription": "The stage puppet is new. It has a red bow tie."
+        },
+        "search": {
+          "picture": {
+            "file": "assets/seasons/season_08_sydney/cases/case_10/party_search.webp",
+            "pixels": {
+              "width": 1536,
+              "height": 1024
+            },
+            "measuredOn": "sha256:978c16f2f051f7df69c40e584ffdfad3718efca8816aec05ddd18d13773231f5"
+          },
+          "task": "Find the three things in Ruby's notes.",
+          "documentTitle": "RUBY'S NOTES",
+          "missLine": "Nothing here. Read Ruby's notes again.",
+          "doneLine": "All three things are found!",
+          "arrival": [
+            "Coloured lights. Music. The smell of fairy floss.",
+            "Ruby opens her notes."
+          ],
+          "guideAt": [
+            700,
+            990
+          ],
+          "finds": [
+            {
+              "id": "puppet",
+              "name": "The new puppet",
+              "title": "THE NEW PUPPET",
+              "reportLine": "The new puppet sits next to the fairy bread.",
+              "spot": "Next to the fairy bread",
+              "areas": [
+                [
+                  315,
+                  608,
+                  465,
+                  772
+                ]
+              ],
+              "foundLine": "A red bow tie. No star. Not Kevin!",
+              "picture": {
+                "file": "assets/seasons/season_08_sydney/cases/case_10/find_new_puppet.webp",
+                "pixels": {
+                  "width": 724,
+                  "height": 794
+                }
+              },
+              "at": [
+                390,
+                690
+              ],
+              "width": 140
+            },
+            {
+              "id": "jacket",
+              "name": "Max's purple jacket",
+              "title": "THE PURPLE JACKET",
+              "reportLine": "Max's purple jacket hangs on the back of a chair.",
+              "spot": "On the back of a chair",
+              "areas": [
+                [
+                  550,
+                  600,
+                  720,
+                  800
+                ]
+              ],
+              "foundLine": "Silver stars on purple. Only a jacket.",
+              "picture": {
+                "file": "assets/seasons/season_08_sydney/cases/case_10/find_jacket.webp",
+                "pixels": {
+                  "width": 756,
+                  "height": 913
+                }
+              },
+              "at": [
+                635,
+                700
+              ],
+              "width": 160
+            },
+            {
+              "id": "backpack",
+              "name": "Max's black backpack",
+              "title": "THE BLACK BACKPACK",
+              "reportLine": "His black backpack is between his feet, under the table.",
+              "spot": "Between his feet, under the table",
+              "areas": [
+                [
+                  1010,
+                  830,
+                  1150,
+                  970
+                ]
+              ],
+              "foundLine": "The black backpack. Max's feet hold it tight.",
+              "picture": {
+                "file": "assets/seasons/season_08_sydney/objects/black_backpack.webp",
+                "pixels": {
+                  "width": 1024,
+                  "height": 1024
+                }
+              },
+              "at": [
+                1080,
+                900
+              ],
+              "width": 130
+            }
+          ],
+          "spots": [
+            {
+              "label": "The fairy bread",
+              "areas": [
+                [
+                  40,
+                  645,
+                  300,
+                  770
+                ]
+              ],
+              "line": "Fairy bread: bread, butter and sprinkles. The puppet is NEXT TO it."
+            },
+            {
+              "label": "The giant smiling face",
+              "areas": [
+                [
+                  530,
+                  270,
+                  750,
+                  530
+                ]
+              ],
+              "line": "The giant smiling face is the gate. Ruby's notes say nothing about it."
+            },
+            {
+              "label": "Max",
+              "areas": [
+                [
+                  945,
+                  295,
+                  1280,
+                  825
+                ]
+              ],
+              "line": "Max tells a joke. Look UNDER the table, by his feet."
+            },
+            {
+              "label": "The table top",
+              "areas": [
+                [
+                  825,
+                  585,
+                  940,
+                  700
+                ],
+                [
+                  1285,
+                  585,
+                  1415,
+                  700
+                ]
+              ],
+              "line": "Cups and plates on top. The backpack is UNDER the table."
+            },
+            {
+              "label": "The Ferris wheel",
+              "areas": [
+                [
+                  1000,
+                  70,
+                  1460,
+                  290
+                ],
+                [
+                  1285,
+                  290,
+                  1460,
+                  480
+                ]
+              ],
+              "line": "The Ferris wheel turns and glows. Nothing in the notes."
+            }
+          ],
+          "opening": [
+            0,
+            100,
+            1536,
+            1024
+          ],
+          "inside": [
+            10,
+            10,
+            1526,
+            1014
+          ],
+          "startLabel": "SEARCH THE PARTY"
+        },
+        "talk": {
+          "speaker": "ruby_clarke",
+          "portrait": "assets/seasons/season_08_sydney/characters/ruby_base.webp",
+          "goal": "Think about the backpack.",
+          "after": {
+            "lines": [
+              {
+                "by": "speaker",
+                "text": "He even dances with that backpack on!"
+              },
+              {
+                "by": "speaker",
+                "text": "No worries. Every plan has a gap."
+              },
+              {
+                "by": "detective",
+                "text": "Priya runs his shows. She knows his plans."
+              }
+            ]
+          }
+        },
+        "discovery": {
+          "type": "clueFound",
+          "title": "IT NEVER LEAVES HIM",
+          "detail": "The real Kevin stays close to Max. When will that change?"
+        }
+      }
+    },
+    {
+      "missionId": "s8_ep10_m2",
+      "slot": "m2",
+      "placeId": "s8_sydney.luna_park_night",
+      "puzzle": {
+        "paletteId": "evidence_talk",
+        "surface": "mission",
+        "engineTable": "talks",
+        "missionType": "examine",
+        "answerSpec": {
+          "answer": "last_day"
+        },
+        "assetNeeds": [
+          "s8_sydney.asset.luna_park_night",
+          "s8_sydney.asset.char_priya_base"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "A talk in which evidence is shown (TalkScene) at the party (the place picture as background): Priya, who runs the stage and is Max's friend, asks why the team is watching Max (show the backpack card, s8_ep10_e1, or Case 09's e4) and whether Max ever puts the backpack down (show e1). Then she tells Max's last day: the crew's goodbye gift is a Harbour Bridge climb at 2 PM on New Year's Eve, then the 9 PM family fireworks from a harbour boat, then the Southern Star at 7 AM on New Year's Day.",
+          "Priya is honest and fair: she does not know Max took the opal. She only knows his plans because the crew booked the climb.",
+          "Australian culture: Sydney's two New Year's Eve fireworks (9 PM for families, midnight for grown-ups); the Bridge climb as a Sydney goodbye."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s8_ep10_e1",
+          "use": "talkPresent",
+          "note": "Shown for 'Why are you watching Max?' and 'Does he ever put it down?'."
+        },
+        {
+          "ref": "s8_ep09_e4",
+          "use": "talkPresent",
+          "note": "Also accepted for 'Why are you watching Max?'."
+        },
+        {
+          "ref": "s8_ep10_c1",
+          "use": "textMention",
+          "note": "The backpack never leaves Max."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s8_ep10_c2",
+        "evidence": "s8_ep10_e2"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "comprehension",
+        "objective": "프리야의 질문(Why are you watching Max? Does he ever put it down?)에 맞는 증거를 보여 주고, 맥스의 마지막 날 계획(a Bridge climb at 2 PM, fireworks at 9 PM, the ship at 7 AM)을 듣는다.",
+        "skill": "sentenceMeaning",
+        "expressions": [
+          "a goodbye gift",
+          "on New Year's Eve"
+        ]
+      },
+      "play": {
+        "title": "Priya Knows the Plan",
+        "location": "LUNA PARK",
+        "story": [
+          "Priya hands out fairy floss to the crew.",
+          "Her clipboard is under her arm, as always.",
+          "\"You two look busy,\" she says. \"Why?\""
+        ],
+        "letterIntro": "Priya says:",
+        "letter": "Max is my friend. He makes kids laugh.\nTell me why you are watching him.\nThen I will tell you his plans.\nThe crew gave him a goodbye gift.",
+        "question": "What is Max's plan for his last day?",
+        "hints": [
+          "Show Priya the card about Max's backpack.",
+          "The backpack card says the real Kevin rides inside."
+        ],
+        "successMessage": "Priya tells you Max's last day!",
+        "transition": [
+          "A climb, fireworks, then a ship.",
+          "Priya writes it all on her clipboard.",
+          "\"Here. I wrote it fast,\" she says. \"Please be fair to him.\""
+        ],
+        "orderFeedback": "Priya wants a reason. Read her question again.",
+        "mapX": 0.42,
+        "mapY": 0.3,
+        "clue": {
+          "title": "Max's Last Day",
+          "value": "2 PM CLIMB · 9 PM BOAT · 7 AM SHIP",
+          "note": "New Year's Eve: a Bridge climb, then a fireworks boat. New Year's Day: his ship sails.",
+          "symbol": "ticket"
+        },
+        "evidence": {
+          "name": "The Crew's Goodbye Gift",
+          "icon": "ticket",
+          "description": "The crew's goodbye gift: a Bridge climb, New Year's Eve.",
+          "inscription": "Bridge climb, 2 PM. Fireworks boat, 9 PM."
+        },
+        "interview": {
+          "speaker": "priya_shah",
+          "portrait": "assets/seasons/season_08_sydney/characters/priya_base.webp",
+          "goal": "Find out Max's plan for his last day.",
+          "opening": [
+            {
+              "by": "speaker",
+              "text": "G'day! Grab some fairy floss."
+            },
+            {
+              "by": "speaker",
+              "text": "This party is Max's goodbye. He sails soon."
+            },
+            {
+              "by": "detective",
+              "text": "Can we ask you about Max?"
+            }
+          ],
+          "questions": [
+            {
+              "id": "plan",
+              "text": "What will Max do on his last day?",
+              "lines": [
+                {
+                  "by": "speaker",
+                  "text": "The crew gave him a goodbye gift."
+                },
+                {
+                  "by": "speaker",
+                  "text": "A Harbour Bridge climb, on New Year's Eve."
+                },
+                {
+                  "by": "speaker",
+                  "text": "Then he watches the 9 PM fireworks from a boat."
+                },
+                {
+                  "by": "speaker",
+                  "text": "Not midnight. His ship sails at 7 AM!"
+                }
+              ],
+              "requires": [
+                "p_why",
+                "p_down"
+              ]
+            }
+          ],
+          "presents": [
+            {
+              "id": "p_why",
+              "prompt": "Priya asks: \"Why are you watching Max?\"",
+              "accepted": [
+                "s8_ep10_e1",
+                "s8_ep09_e4"
+              ],
+              "lines": [
+                {
+                  "by": "detective",
+                  "text": "The real Kevin rides in his black backpack."
+                },
+                {
+                  "by": "detective",
+                  "text": "On stage, he uses a new puppet."
+                },
+                {
+                  "by": "speaker",
+                  "text": "A new puppet? I did see a red bow tie."
+                }
+              ],
+              "miss": "That card is not about Max's backpack.",
+              "offered": [
+                "s8_ep09_e1",
+                "s8_ep10_e1",
+                "s8_ep09_e2"
+              ]
+            },
+            {
+              "id": "p_down",
+              "prompt": "Priya asks: \"Does he ever put that backpack down?\"",
+              "accepted": [
+                "s8_ep10_e1"
+              ],
+              "lines": [
+                {
+                  "by": "detective",
+                  "text": "Never. Tonight it stayed between his feet."
+                },
+                {
+                  "by": "speaker",
+                  "text": "Hmm. He never lets anyone touch Kevin, either."
+                },
+                {
+                  "by": "speaker",
+                  "text": "Okay. I will tell you his plans."
+                }
+              ],
+              "miss": "That card does not say where the backpack was tonight.",
+              "requires": [
+                "p_why"
+              ],
+              "offered": [
+                "s8_ep10_e1",
+                "s8_ep09_e1",
+                "s8_ep09_e2"
+              ]
+            }
+          ],
+          "finishWhen": [
+            "p_why",
+            "p_down",
+            "plan"
+          ],
+          "finishLabel": "HEAR MAX'S PLAN"
+        },
+        "discovery": {
+          "type": "newLead",
+          "title": "MAX'S LAST DAY",
+          "detail": "A climb, a boat and a ship. Where does the backpack go?"
+        }
+      }
+    },
+    {
+      "missionId": "s8_ep10_m3",
+      "slot": "m3",
+      "placeId": "s8_sydney.luna_park_night",
+      "puzzle": {
+        "paletteId": "order_sequence",
+        "surface": "mission",
+        "engineTable": null,
+        "missionType": "sequence",
+        "answerSpec": {
+          "answer": "lunch,climb,boat,ship",
+          "options": [
+            {
+              "id": "climb",
+              "label": "Climb the Harbour Bridge"
+            },
+            {
+              "id": "ship",
+              "label": "Sail on the Southern Star"
+            },
+            {
+              "id": "midnight",
+              "label": "Watch the midnight fireworks"
+            },
+            {
+              "id": "lunch",
+              "label": "Have lunch with the crew"
+            },
+            {
+              "id": "boat",
+              "label": "Watch fireworks from a boat"
+            }
+          ],
+          "codeLength": 4
+        },
+        "assetNeeds": [],
+        "status": "ready",
+        "notes": [
+          "Priya's clipboard page lists Max's last day out of order, each line with its day and time: noon lunch, 2 PM climb, 9 PM fireworks boat (New Year's Eve), 7 AM ship (New Year's Day). The decoy 'Watch the midnight fireworks' is ruled out by the page: he will not stay up for midnight.",
+          "Options listed climb, ship, midnight, lunch, boat: never in the answer's order."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s8_ep10_c2",
+          "use": "answerDerivation",
+          "note": "Priya told Max's last day."
+        },
+        {
+          "ref": "s8_ep10_e2",
+          "use": "textMention",
+          "note": "The crew's gift: the climb and the fireworks boat."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s8_ep10_c3",
+        "evidence": "s8_ep10_e3"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "application",
+        "objective": "프리야의 클립보드(noon, 2 PM, 9 PM, New Year's Day 7 AM)를 읽고 맥스의 마지막 날 네 가지 일을 순서대로 놓으며, 자정 불꽃놀이 카드는 뺀다.",
+        "skill": "grammarInContext",
+        "expressions": [
+          "New Year's Eve noon",
+          "He will not stay up for midnight."
+        ]
+      },
+      "play": {
+        "title": "Max's Last Day in Order",
+        "location": "LUNA PARK",
+        "story": [
+          "Priya tears a page off her clipboard.",
+          "\"I wrote it fast. It's not in order.\"",
+          "Ruby holds it under the coloured lights."
+        ],
+        "letterIntro": "Priya's clipboard page:",
+        "letter": "MAX'S LAST DAY\nNew Year's Day, 7 AM: the Southern Star sails.\nNew Year's Eve, 9 PM: fireworks from a harbour boat.\nHe will not stay up for midnight.\nNew Year's Eve, 2 PM: the Bridge climb.\nNew Year's Eve, noon: lunch with the crew.",
+        "question": "Put it in order. One card did not happen. Leave it out.",
+        "hints": [
+          "Find the day and the time on each line.",
+          "New Year's Eve comes before New Year's Day. Noon comes before 2 PM."
+        ],
+        "successMessage": "Max's last day, in order!",
+        "transition": [
+          "Lunch, the climb, the boat, the ship.",
+          "Ruby taps the page. \"The backpack goes to all of them.\"",
+          "\"Or does it?\""
+        ],
+        "orderFeedback": "Not yet. Read the days and times again.",
+        "mapX": 0.42,
+        "mapY": 0.3,
+        "clue": {
+          "title": "The Plan in Order",
+          "value": "LUNCH · CLIMB · BOAT · SHIP",
+          "note": "New Year's Eve: lunch, the climb, the fireworks boat. Then the ship sails at 7 AM.",
+          "symbol": "clock"
+        },
+        "evidence": {
+          "name": "Priya's Clipboard Page",
+          "icon": "letter",
+          "description": "Priya's page of Max's last day in Sydney.",
+          "inscription": "Noon lunch. 2 PM climb. 9 PM boat. 7 AM ship."
+        },
+        "discovery": {
+          "type": "deduction",
+          "title": "THE PLAN IN ORDER",
+          "detail": "Four stops before he sails. Is there one with no backpack?"
+        }
+      }
+    }
+  ],
+  "final": {
+    "missionId": "s8_ep10_final",
+    "slot": "final",
+    "placeId": "s8_sydney.luna_park_night",
+    "puzzle": {
+      "paletteId": "number_entry",
+      "surface": "finalMission",
+      "engineTable": null,
+      "missionType": "numberCode",
+      "answerSpec": {
+        "answer": "1400",
+        "codeLength": 4,
+        "codeFormat": "time"
+      },
+      "assetNeeds": [],
+      "status": "ready",
+      "notes": [
+        "A time read in words: the climb ticket in the crew's gift says hands must be free on the Bridge and bags stay at the base; the climb starts at 2:00 PM (HHMM 1400). 1:30 PM (arrive, get a suit), 5:30 PM (back down), noon, 9 PM and 7 AM are the traps.",
+        "The ticket says bags stay at the base, but not where: Case 11's rules board teaches LOCKER.",
+        "Its transition is the 10→11 handoff: be at the Bridge on New Year's Eve."
+      ]
+    },
+    "clueInputs": [
+      {
+        "ref": "s8_ep10_c3",
+        "use": "answerDerivation",
+        "note": "The plan in order: the climb is at 2 PM."
+      },
+      {
+        "ref": "s8_ep10_c1",
+        "use": "textMention",
+        "note": "The backpack never leaves Max, except on the climb."
+      }
+    ],
+    "clueOutputs": {
+      "evidence": "s8_ep10_e4"
+    },
+    "learning": {
+      "dependency": "essential",
+      "level": "application",
+      "objective": "다리 등반 표(Arrive at 1:30 PM. The climb starts at 2:00 PM. Bags stay at the base.)를 읽고 배낭이 맥스 손을 떠나는 등반 시작 시각(2:00)을 네 자리 숫자로 넣는다.",
+      "skill": "sentenceMeaning",
+      "expressions": [
+        "Your hands must be free.",
+        "The climb starts at 2:00 PM."
+      ]
+    },
+    "play": {
+      "title": "The One Time",
+      "location": "LUNA PARK",
+      "story": [
+        "Priya shows you the crew's gift card.",
+        "Inside is a copy of Max's ticket.",
+        "\"Mate, read the rules on the back!\""
+      ],
+      "letterIntro": "The Bridge climb ticket says:",
+      "letter": "HARBOUR BRIDGE CLIMB, NEW YEAR'S EVE\nArrive at 1:30 PM. Get your grey climb suit.\nThe climb starts at 2:00 PM.\nOn the Bridge, your hands must be free.\nBags stay at the climb base.\nBack down at 5:30 PM.",
+      "question": "The backpack stays at the base on the climb. When does the climb start? Type four numbers. 8:00 PM is 2000.",
+      "hints": [
+        "Read the ticket. Find the line about the start.",
+        "Arriving is not climbing. When does the climb start?"
+      ],
+      "successMessage": "2 PM! The backpack leaves him then.",
+      "transition": [
+        "New Year's Eve, 2 PM. Max climbs.",
+        "His backpack must stay behind.",
+        "Ruby grins. \"Too easy! We'll be at the Bridge.\""
+      ],
+      "feedback": {
+        "1330": "At 1:30 PM he gets his suit. The climb starts later.",
+        "1730": "At 5:30 PM he is back down. When does it start?",
+        "1200": "Noon is lunch with the crew. Read the ticket.",
+        "2100": "9 PM is the fireworks boat. Read the ticket.",
+        "0700": "7 AM is the ship. Read the ticket.",
+        "0200": "0200 is 2 AM, in the night. The climb is in the afternoon."
+      },
+      "orderFeedback": "Right numbers, wrong order. Hours first.",
+      "mapX": 0.42,
+      "mapY": 0.3,
+      "evidence": {
+        "name": "2 PM: The Climb",
+        "icon": "ticket",
+        "description": "The one time the backpack leaves Max. On the climb, bags stay at the base.",
+        "inscription": "Climb starts 2:00 PM. Back down 5:30 PM."
+      },
+      "ending": [
+        {
+          "by": "speaker",
+          "text": "The climb is at 2 PM. I booked it myself.",
+          "speaker": "priya_shah",
+          "portrait": "assets/seasons/season_08_sydney/characters/priya_base.webp"
+        },
+        {
+          "by": "detective",
+          "text": "On the Bridge, his hands must be free.",
+          "evidence": "s8_ep10_e4"
+        },
+        {
+          "by": "speaker",
+          "text": "So the backpack waits at the base. No worries!",
+          "speaker": "ruby_clarke",
+          "portrait": "assets/seasons/season_08_sydney/characters/ruby_base.webp"
+        },
+        {
+          "by": "speaker",
+          "text": "Be careful. New Year's Eve gets very busy.",
+          "speaker": "priya_shah",
+          "portrait": "assets/seasons/season_08_sydney/characters/priya_base.webp"
+        },
+        {
+          "by": "narrator",
+          "text": "Where will the backpack wait while Max climbs?"
+        }
+      ]
+    }
+  },
+  "hook": "A backpack that never leaves its owner. Almost never.",
+  "learningGoal": {
+    "title": "Where things are, plans and times",
+    "titleKo": "위치 표현·계획과 시각 읽기"
+  },
+  "play": {
+    "objectives": [
+      "Search the party corner with Ruby's notes.",
+      "Show Priya why you watch Max.",
+      "Put Max's last day in order.",
+      "Find the one time the backpack leaves him."
+    ],
+    "intro": [
+      "The day after Boxing Day, 7 PM.",
+      "Luna Park glows under the Harbour Bridge.",
+      "Max has a goodbye party here with his crew.",
+      "The real Kevin rides in his black backpack.",
+      "Ruby smiles. \"Let's go to a party, mate.\""
+    ],
+    "caseSummary": "At Luna Park, Max left his new puppet out. But his black backpack stayed between his feet. It never leaves him. Priya told his last day. The crew gave him a Bridge climb. New Year's Eve: lunch, then a 2 PM climb. Then fireworks from a boat at 9 PM. On New Year's Day at 7 AM, his ship sails. On the climb, hands must be free. Bags stay at the base. At 2 PM, the backpack leaves Max.",
+    "place": "LUNA PARK, MILSONS POINT",
+    "keyWords": [
+      "backpack",
+      "party",
+      "climb",
+      "fireworks",
+      "ship"
+    ],
+    "glossary": {
+      "backpack": "배낭",
+      "puppet": "손 인형",
+      "boxing": "박싱(Boxing Day: 크리스마스 다음 날)",
+      "giant": "거대한",
+      "glow": "빛나다",
+      "fairy": "요정(fairy bread: 스프링클 뿌린 빵, fairy floss: 솜사탕)",
+      "floss": "솜사탕(fairy floss)",
+      "sprinkle": "스프링클(알록달록 설탕 가루)",
+      "butter": "버터",
+      "jacket": "재킷",
+      "purple": "보라색의",
+      "silver": "은색의",
+      "hang": "걸려 있다",
+      "seat": "자리",
+      "ferris": "페리스(Ferris wheel: 대관람차)",
+      "wheel": "바퀴",
+      "gate": "정문",
+      "joke": "농담",
+      "whisper": "속삭이다",
+      "crew": "공연 스태프들",
+      "clipboard": "클립보드(종이를 끼우는 판)",
+      "harbour": "항구, 만",
+      "fireworks": "불꽃놀이",
+      "midnight": "자정(밤 12시)",
+      "climb": "오르다, 등반",
+      "bridge": "다리",
+      "sail": "배가 떠나다",
+      "ship": "배",
+      "gift": "선물",
+      "goodbye": "작별",
+      "book": "예약하다; 책",
+      "noon": "정오(낮 12시)",
+      "arrive": "도착하다",
+      "suit": "옷(한 벌)",
+      "free": "비어 있는",
+      "base": "출발 장소, 기지",
+      "bow": "나비 모양(bow tie: 나비넥타이)",
+      "tie": "넥타이",
+      "mate": "친구(호주 말)",
+      "g'day": "안녕!(호주 인사)",
+      "worry": "걱정(No worries! = 괜찮아!)",
+      "eve": "전날 밤(New Year's Eve: 12월 31일 밤)",
+      "tight": "꽉",
+      "grin": "활짝 웃다",
+      "tear": "찢다",
+      "gap": "빈틈",
+      "careful": "조심하는",
+      "coloured": "색색의",
+      "stage": "무대",
+      "anywhere": "아무 데나",
+      "everywhere": "어디에나",
+      "southern": "남쪽의(Southern Star: 배 이름)",
+      "left": "두고 갔다(leave의 과거); 왼쪽",
+      "told": "말해 주었다(tell의 과거)",
+      "wrote": "썼다(write의 과거)",
+      "gave": "주었다(give의 과거)",
+      "between": "~사이에",
+      "luna": "루나(공원 이름, 달)",
+      "busy": "바쁜",
+      "smell": "냄새",
+      "kevin": "케빈(맥스의 코알라 인형 이름)",
+      "party": "파티",
+      "marvel": "마블(맥스의 무대 이름)",
+      "corner": "모퉁이",
+      "ride": "(차를) 타고 가기",
+      "leaves": "나뭇잎들; 남기다(leave)",
+      "never": "한 번도 ~않다",
+      "found": "찾았다(find의 과거)",
+      "star": "별",
+      "plate": "접시",
+      "turn": "돌리다",
+      "detective": "탐정",
+      "run": "운영하다; 달리다(run sheet 진행표)",
+      "plans": "계획",
+      "kids": "아이들",
+      "rides": "타고 다니다",
+      "order": "순서",
+      "fair": "공정한(fair go = 공평하게 봐 줘)",
+      "grab": "잡다, 집다",
+      "touch": "만지다",
+      "holds": "들고 있다",
+      "clock": "시계",
+      "letter": "편지; 글자",
+      "rule": "규칙",
+      "easy": "쉬운(Too easy! = 식은 죽 먹기!)",
+      "later": "나중에",
+      "wrong": "틀린, 잘못된",
+      "copy": "사본, 복사본",
+      "real": "진짜의"
+    }
+  },
+  "notes": [
+    "Season 8 Case 10 (planned, not generated). Facts from CASE_CONTRACT.md: the Luna Park crew party the day after Boxing Day at 7 PM; Priya tells Max's last day (New Year's Eve 2 PM Harbour Bridge climb 'goodbye Sydney', 9 PM fireworks on a harbour boat, New Year's Day 7 AM the Southern Star).",
+    "Takes from Case 09 (contract ids): s8_ep09_e4 (the real Kevin in the black backpack) and s8_ep09_c2/c3 in M1, s8_ep09_e4 again as a card Priya accepts in M2. Nothing older.",
+    "Gives: c1 THE BACKPACK NEVER LEAVES MAX (M1), c2 MAX'S LAST DAY (M2), c3 THE PLAN IN ORDER (M3); e1 Max's Black Backpack (pictured by Case 09's s8_sydney.asset.ev_black_backpack, objects/black_backpack.webp, reused; also M1's cut-out; its card restates that the stage puppet is new, for Case 11), e2 The Crew's Goodbye Gift (objects/goodbye_gift.webp), e3 Priya's Clipboard Page (objects/priya_clipboard.webp), e4 2 PM: The Climb (objects/climb_suit.webp).",
+    "Details this case adds (true to the bible): the climb is the crew's goodbye gift (why Priya knows it); a crew lunch at noon; the ticket's lines (arrive 1:30, start 2:00, back down 5:30, bags stay at the base).",
+    "Reading count: M3 (order_sequence) and the final (number_entry), as the contract's grid."
+  ]
+}

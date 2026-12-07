@@ -1,0 +1,972 @@
+{
+  "schemaVersion": 1,
+  "caseId": "s8_ep12",
+  "seasonId": "s8_sydney",
+  "number": 12,
+  "actId": "act3",
+  "title": "Fireworks for the Rainbow Heart",
+  "synopsis": [
+    "New Year's Eve on the Opera House steps.",
+    "Kevin's pocket holds two dark stones. Only one is real.",
+    "The family fireworks start at 9 PM."
+  ],
+  "goal": "Find Nan and Brodie. Bring the real opal home.",
+  "characters": [
+    "ruby_clarke",
+    "pearl_walker",
+    "brodie_walker",
+    "max_marvel"
+  ],
+  "locations": [
+    "opera_house"
+  ],
+  "missions": [
+    {
+      "missionId": "s8_ep12_m1",
+      "slot": "m1",
+      "placeId": "s8_sydney.opera_steps_nye",
+      "puzzle": {
+        "paletteId": "scene_explore_choose",
+        "surface": "mission",
+        "engineTable": "explores",
+        "missionType": "multipleChoice",
+        "answerSpec": {
+          "answer": "nan",
+          "options": [
+            {
+              "id": "straw",
+              "label": "The group with a straw sun hat",
+              "feedback": "That hat is straw. Nan wears her bush hat."
+            },
+            {
+              "id": "nan",
+              "label": "The group with a bush hat and a lifesaver flag"
+            },
+            {
+              "id": "stars",
+              "label": "The group with a flag of stars",
+              "feedback": "That flag has stars. Brodie's flag is red and yellow."
+            }
+          ]
+        },
+        "assetNeeds": [
+          "s8_sydney.asset.c12_steps_explore",
+          "s8_sydney.asset.c12_group_nan",
+          "s8_sydney.asset.c12_group_straw",
+          "s8_sydney.asset.c12_group_stars"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "Played as a look round (ExploreScene) of the Opera House steps on New Year's Eve: the info tent's board (the document) says families with kids sit on the lower steps and lost people look for their group's flag; once read, the lower steps open the choice board.",
+          "Brodie's message (in the question) gives Nan's brown bush hat and his red and yellow lifesaver flag. The three group pictures are the same view of an old woman and a young man on the steps from behind-and-side, drawn from the right one: the right group (bush hat, red-and-yellow halves flag), a straw sun hat with the same flag, a bush hat with a flag of stars. Told apart by hat shape and flag pattern, never by colour alone.",
+          "Australian culture: Sydney's two New Year's Eve fireworks (9 PM family, midnight); the lifesavers' red and yellow flag ('swim between the flags').",
+          "Areas, marks and guideAt read off the made steps_explore.webp on its 50-pixel grid sheet (2026-12-07): the white info tent with its blank board top left, the lit Harbour Bridge, the boats on the harbour, the man holding up glow sticks bottom left, the families on the lower steps; the upper steps by the Opera House; no two areas overlap."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s8_ep11_e4",
+          "use": "textMention",
+          "note": "Max's confession: the opal is in Kevin's pocket. Take it to Nan."
+        },
+        {
+          "ref": "s8_ep11_c3",
+          "use": "textMention",
+          "note": "Kevin came out of locker 18."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s8_ep12_c1",
+        "evidence": "s8_ep12_e1"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "application",
+        "objective": "안내 천막 게시판(Families with kids sit on the lower steps.)과 브로디의 메시지(Nan has her bush hat. Our flag is red and yellow.)를 읽고, 계단의 세 무리 중 낸과 브로디를 고른다.",
+        "skill": "sentenceMeaning",
+        "expressions": [
+          "on the lower steps",
+          "Look for your group's flag."
+        ]
+      },
+      "play": {
+        "title": "Nan and Brodie on the Steps",
+        "location": "THE OPERA HOUSE STEPS",
+        "story": [
+          "The steps are full of families and glow sticks.",
+          "Brodie sends a message: \"We're here! Find us!\"",
+          "Ruby points at the info tent at the top."
+        ],
+        "letterIntro": "The info tent board says:",
+        "letter": "NEW YEAR'S EVE ON THE STEPS\nFamily fireworks: 9 PM, for kids.\nMidnight fireworks: for adults.\nFamilies with kids sit on the lower steps.\nLost? Look for your group's flag.",
+        "question": "Brodie: \"Nan has her bush hat. Our flag is red and yellow.\" Which group?",
+        "hints": [
+          "Read the info tent board. Then look at the lower steps.",
+          "Look at each hat and each flag. Both must match."
+        ],
+        "successMessage": "Nan and Brodie, side by side!",
+        "transition": [
+          "Nan waves her bush hat. \"Over here, love!\"",
+          "Brodie jumps up. His flag flaps in the wind.",
+          "Max walks behind you, very quiet."
+        ],
+        "mapX": 0.55,
+        "mapY": 0.42,
+        "clue": {
+          "title": "Nan and Brodie on the Steps",
+          "value": "BUSH HAT · RED AND YELLOW FLAG",
+          "note": "Nan and Brodie sit together on the lower steps. They wait for the opal.",
+          "symbol": "map"
+        },
+        "evidence": {
+          "name": "Brodie's Lifesaver Flag",
+          "icon": "cloth",
+          "description": "Brodie's red and yellow flag. Lifesavers use these colours.",
+          "inscription": "Swim between the flags!"
+        },
+        "explore": {
+          "picture": {
+            "file": "assets/seasons/season_08_sydney/cases/case_12/steps_explore.webp",
+            "pixels": {
+              "width": 1536,
+              "height": 1024
+            },
+            "measuredOn": "sha256:2a5599414a089eb01a9a574b21b63d2d9284de6b8dcc5064e061d5dbb9313801"
+          },
+          "place": "The Opera House steps",
+          "task": "Look around the steps. Find the info tent.",
+          "nextTask": "Where are Nan and Brodie? Check the lower steps.",
+          "missLine": "Nothing here. Find the info tent first.",
+          "guideAt": [
+            400,
+            420
+          ],
+          "spots": [
+            {
+              "id": "tent",
+              "kind": "document",
+              "title": "THE INFO TENT",
+              "label": "An info tent at the top of the steps",
+              "areas": [
+                [
+                  0,
+                  170,
+                  210,
+                  400
+                ]
+              ],
+              "mark": [
+                120,
+                310
+              ]
+            },
+            {
+              "id": "bridge",
+              "kind": "note",
+              "title": "THE HARBOUR BRIDGE",
+              "label": "The Harbour Bridge, lit up",
+              "areas": [
+                [
+                  860,
+                  245,
+                  1515,
+                  445
+                ]
+              ],
+              "mark": [
+                1180,
+                320
+              ],
+              "line": "The Bridge glows. Max climbed it today."
+            },
+            {
+              "id": "boats",
+              "kind": "note",
+              "title": "BOATS ON THE HARBOUR",
+              "label": "Little boats on the harbour",
+              "areas": [
+                [
+                  740,
+                  448,
+                  1536,
+                  535
+                ],
+                [
+                  1000,
+                  535,
+                  1536,
+                  615
+                ]
+              ],
+              "mark": [
+                1440,
+                555
+              ],
+              "line": "Boats wait for the fireworks. One was for Max."
+            },
+            {
+              "id": "seller",
+              "kind": "note",
+              "title": "THE GLOW STICK SELLER",
+              "label": "A man selling glow sticks",
+              "areas": [
+                [
+                  0,
+                  415,
+                  340,
+                  1000
+                ],
+                [
+                  340,
+                  455,
+                  445,
+                  650
+                ]
+              ],
+              "mark": [
+                390,
+                530
+              ],
+              "line": "Glow sticks for the kids. Everyone waits for 9 PM."
+            },
+            {
+              "id": "lower",
+              "kind": "choice",
+              "title": "THE LOWER STEPS",
+              "label": "Families on the lower steps",
+              "areas": [
+                [
+                  380,
+                  650,
+                  1536,
+                  1000
+                ],
+                [
+                  445,
+                  560,
+                  1000,
+                  650
+                ]
+              ],
+              "mark": [
+                880,
+                780
+              ],
+              "requires": "tent",
+              "lockedLine": "Families everywhere! Read the info tent board first.",
+              "unreadLine": "Read the info tent board first."
+            }
+          ],
+          "others": [
+            {
+              "label": "The upper steps",
+              "areas": [
+                [
+                  445,
+                  375,
+                  740,
+                  555
+                ]
+              ],
+              "line": "Adults sit up here. Families sit lower down."
+            }
+          ],
+          "choiceTitle": "THREE GROUPS ON THE LOWER STEPS",
+          "choiceHow": "Which group is Nan and Brodie? Tap one.",
+          "choicePixels": {
+            "width": 1536,
+            "height": 1024
+          },
+          "choices": [
+            {
+              "optionId": "straw",
+              "picture": "assets/seasons/season_08_sydney/cases/case_12/group_straw.webp",
+              "description": "a straw sun hat and a red and yellow flag"
+            },
+            {
+              "optionId": "nan",
+              "picture": "assets/seasons/season_08_sydney/cases/case_12/group_nan.webp",
+              "description": "a brown bush hat and a red and yellow flag"
+            },
+            {
+              "optionId": "stars",
+              "picture": "assets/seasons/season_08_sydney/cases/case_12/group_stars.webp",
+              "description": "a brown bush hat and a flag of white stars"
+            }
+          ],
+          "opening": [
+            20,
+            20,
+            1516,
+            1004
+          ]
+        },
+        "talk": {
+          "speaker": "brodie_walker",
+          "portrait": "assets/seasons/season_08_sydney/characters/brodie_base.webp",
+          "goal": "Get the first glow letters.",
+          "after": {
+            "lines": [
+              {
+                "by": "speaker",
+                "text": "Good on ya, mate! You found us."
+              },
+              {
+                "by": "speaker",
+                "text": "My nippers made five glow letters for Nan."
+              },
+              {
+                "by": "speaker",
+                "text": "The kids ran off with three of them!"
+              },
+              {
+                "by": "narrator",
+                "text": "Two glow letters lie on the rug: E and H."
+              }
+            ]
+          }
+        },
+        "discovery": {
+          "type": "storyDiscovery",
+          "title": "NAN AND BRODIE, TOGETHER",
+          "detail": "They sit side by side again. Now open Kevin's pocket."
+        }
+      }
+    },
+    {
+      "missionId": "s8_ep12_m2",
+      "slot": "m2",
+      "placeId": "s8_sydney.opera_steps_nye",
+      "puzzle": {
+        "paletteId": "picture_choice",
+        "surface": "mission",
+        "engineTable": null,
+        "missionType": "imageChoice",
+        "answerSpec": {
+          "answer": "real",
+          "options": [
+            {
+              "id": "line",
+              "label": "The back with five specks in a line",
+              "feedback": "Five specks, but in a straight line. Read Nan's words.",
+              "altText": "dark opal back, five white specks in a line",
+              "picture": "assets/seasons/season_08_sydney/cases/case_12/back_line.webp"
+            },
+            {
+              "id": "glass",
+              "label": "The back with no specks",
+              "feedback": "No specks, only tiny round bubbles. That is glass!",
+              "altText": "dark glass back, no specks, tiny round bubbles",
+              "picture": "assets/seasons/season_08_sydney/cases/case_12/back_glass.webp"
+            },
+            {
+              "id": "real",
+              "label": "The back with a kite and one small speck",
+              "altText": "dark opal back, four specks in a kite, one small",
+              "picture": "assets/seasons/season_08_sydney/objects/opal_back.webp"
+            },
+            {
+              "id": "four",
+              "label": "The back with four specks",
+              "feedback": "Count the specks. Nan's opal has five.",
+              "altText": "dark opal back, four white specks in a kite",
+              "picture": "assets/seasons/season_08_sydney/cases/case_12/back_four.webp"
+            }
+          ]
+        },
+        "assetNeeds": [
+          "s8_sydney.asset.opal_back",
+          "s8_sydney.asset.c12_back_line",
+          "s8_sydney.asset.c12_back_four",
+          "s8_sydney.asset.c12_back_glass"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "A picture choice with the names hidden: Kevin's pocket holds two stones (the real opal and Max's spare glass stone); Nan lays two of her own Lightning Ridge opals beside them as a test. Nan says the Southern Cross mark again in this case (the fixed fact, not an older card): five tiny white specks, four in a kite shape and one small one, like the stars on the Australian flag.",
+          "The four backs are drawn from objects/opal_back.webp (reused, the right one): five specks in a straight line (a count match, wrong shape), four specks in a kite (right shape, wrong count), and the glass stone's plain back with tiny round bubbles (drawn from objects/glass_stone.webp). Told apart by count and shape, never by colour.",
+          "After the choice Nan turns it over: the red, green and blue flashes move (c2). A nipper brings the glow letter A."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s8_ep12_c1",
+          "use": "textMention",
+          "note": "Nan and Brodie are found; Kevin's pocket is opened in front of Nan."
+        },
+        {
+          "ref": "s8_ep11_e4",
+          "use": "textMention",
+          "note": "Max's confession: Kevin's pocket holds the opal."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s8_ep12_c2",
+        "evidence": "s8_ep12_e2"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "application",
+        "objective": "낸 할머니의 말(five tiny white specks, four in a kite shape and one small one)을 읽고, 네 돌의 뒷면 그림 중 진짜 레인보우 하트를 고른다.",
+        "skill": "sentenceMeaning",
+        "expressions": [
+          "in a kite shape",
+          "The colours move when you turn it."
+        ]
+      },
+      "play": {
+        "title": "Which Is the Rainbow Heart?",
+        "location": "THE OPERA HOUSE STEPS",
+        "story": [
+          "Max unzips Kevin's tummy pocket.",
+          "Two dark stones roll into Nan's hand!",
+          "Nan lays two of her own opals beside them."
+        ],
+        "letterIntro": "Nan Pearl says:",
+        "letter": "My Rainbow Heart is dark, with red, green and blue.\nThe colours move when you turn it.\nTurn the stones over. Look at the backs.\nMine has five tiny white specks.\nThey make the Southern Cross, like on our flag.\nFour specks in a kite shape, and one small one.",
+        "question": "Which back is the Rainbow Heart's?",
+        "hints": [
+          "Read Nan's words. Then look at each back.",
+          "Count the specks first. Then look at their shape."
+        ],
+        "successMessage": "The Southern Cross! The real Rainbow Heart!",
+        "transition": [
+          "Nan turns the opal in the lamp light.",
+          "Red, green and blue flash and move.",
+          "\"Home at last,\" she whispers."
+        ],
+        "mapX": 0.55,
+        "mapY": 0.42,
+        "clue": {
+          "title": "The Real Opal",
+          "value": "FIVE SPECKS · SOUTHERN CROSS · MOVING COLOURS",
+          "note": "The real opal has the Southern Cross on its back. Its colours move when you turn it.",
+          "symbol": "gem"
+        },
+        "evidence": {
+          "name": "The Rainbow Heart, Found",
+          "icon": "gem",
+          "description": "Nan's black opal, back in her hand. Five white specks on its back.",
+          "inscription": "Four in a kite, and one small one."
+        },
+        "hideOptionNames": true,
+        "talk": {
+          "speaker": "pearl_walker",
+          "portrait": "assets/seasons/season_08_sydney/characters/pearl_base.webp",
+          "goal": "Find the real opal.",
+          "before": {
+            "lines": [
+              {
+                "by": "speaker",
+                "text": "Fair dinkum! Two stones in a puppet!"
+              },
+              {
+                "by": "speaker",
+                "text": "And here are two opals from my mine."
+              },
+              {
+                "by": "speaker",
+                "text": "Go on, detective. Which one is mine?"
+              }
+            ]
+          },
+          "after": {
+            "lines": [
+              {
+                "by": "speaker",
+                "text": "That's my Rainbow Heart! Look, the colours move!"
+              },
+              {
+                "by": "detective",
+                "text": "And the other one from Kevin is glass."
+              },
+              {
+                "by": "narrator",
+                "text": "A nipper runs up with a glow letter: A."
+              }
+            ]
+          }
+        },
+        "discovery": {
+          "type": "clueConfirmed",
+          "title": "NAN'S OPAL, FOUND",
+          "detail": "Five white specks on its back. The Rainbow Heart is found."
+        }
+      }
+    },
+    {
+      "missionId": "s8_ep12_m3",
+      "slot": "m3",
+      "placeId": "s8_sydney.opera_steps_nye",
+      "puzzle": {
+        "paletteId": "order_sequence",
+        "surface": "mission",
+        "engineTable": null,
+        "missionType": "sequence",
+        "answerSpec": {
+          "answer": "buy,feed,trick,bird,puppet",
+          "options": [
+            {
+              "id": "trick",
+              "label": "The opal goes into Kevin's pocket"
+            },
+            {
+              "id": "puppet",
+              "label": "A new puppet goes on stage"
+            },
+            {
+              "id": "steal",
+              "label": "Cookie steals the real opal"
+            },
+            {
+              "id": "buy",
+              "label": "Max buys a glass stone"
+            },
+            {
+              "id": "bird",
+              "label": "Cookie flies off with the glass stone"
+            },
+            {
+              "id": "feed",
+              "label": "Max feeds Cookie at 4 PM"
+            }
+          ],
+          "codeLength": 5
+        },
+        "assetNeeds": [],
+        "status": "ready",
+        "notes": [
+          "Max's sorry letter to Nan tells the whole trick out of order, each line with its day or time: Sunday six days before (the glass stone), Monday to Friday at 4 PM (feeding Cookie), Saturday 4:00 PM (the opal into Kevin's pocket), 4:02 PM (Cookie flies off with the glass stone), Boxing Day (the new puppet). The decoy 'Cookie steals the real opal' is ruled out by the letter (she took the glass stone).",
+          "Every fact is said again in this letter (and in Case 11's confession, e4): no older card is needed. Options listed trick, puppet, steal, buy, bird, feed: never in the answer's order. After it, a nipper brings R and T."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s8_ep11_e4",
+          "use": "answerDerivation",
+          "note": "Max's confession told the trick; his letter puts it in writing."
+        },
+        {
+          "ref": "s8_ep12_c2",
+          "use": "textMention",
+          "note": "The real opal is found; the other stone is glass."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s8_ep12_c3",
+        "evidence": "s8_ep12_e3"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "application",
+        "objective": "맥스의 사과 편지(Six days before, on Sunday ... From Monday to Friday ... On Saturday at 4:00 PM ... At 4:02 PM ... On Boxing Day)를 읽고 다섯 사건을 순서대로 놓으며, 거짓 카드(Cookie steals the real opal)는 뺀다.",
+        "skill": "grammarInContext",
+        "expressions": [
+          "six days before",
+          "from Monday to Friday"
+        ]
+      },
+      "play": {
+        "title": "The Whole Story",
+        "location": "THE OPERA HOUSE STEPS",
+        "story": [
+          "Max holds out a folded letter.",
+          "\"I wrote it all down. I'm so sorry, Nan.\"",
+          "Nan reads it. Brodie reads over her shoulder."
+        ],
+        "letterIntro": "Max's letter to Nan:",
+        "letter": "Dear Nan Pearl,\nOn Saturday at 4:00 PM, I did the trick.\nYour opal went up my sleeve, then into Kevin's pocket.\nAt 4:02 PM, Cookie took my glass stone.\nSix days before, on Sunday, I bought that glass stone.\nFrom Monday to Friday, I fed Cookie at 4 PM.\nOn Boxing Day, after Christmas, a new puppet went on stage.\nI am sorry.\nMax",
+        "question": "Put it in order. One card did not happen. Leave it out.",
+        "hints": [
+          "Find the day or the time on each line.",
+          "Six days before comes first. Leave one card out."
+        ],
+        "successMessage": "The whole story, in order!",
+        "transition": [
+          "Nan folds the letter slowly.",
+          "She looks at Brodie, then at the opal.",
+          "\"A bird was never the thief,\" she says."
+        ],
+        "orderFeedback": "Not yet. Read the days and times again.",
+        "mapX": 0.55,
+        "mapY": 0.42,
+        "clue": {
+          "title": "The Whole Story in Order",
+          "value": "STONE · SEEDS · TRICK · BIRD · NEW PUPPET",
+          "note": "Max bought a glass stone. He taught Cookie to come at 4. Then he did the trick.",
+          "symbol": "letter"
+        },
+        "evidence": {
+          "name": "Max's Letter to Nan",
+          "icon": "letter",
+          "description": "Max's sorry letter. It tells the whole trick, day by day.",
+          "inscription": "I am sorry. Max"
+        },
+        "talk": {
+          "speaker": "brodie_walker",
+          "portrait": "assets/seasons/season_08_sydney/characters/brodie_base.webp",
+          "goal": "Get the last glow letters.",
+          "after": {
+            "lines": [
+              {
+                "by": "speaker",
+                "text": "So Cookie never stole it. And I didn't either."
+              },
+              {
+                "by": "speaker",
+                "text": "Nan, I'm sorry I said, \"Sell it.\""
+              },
+              {
+                "by": "narrator",
+                "text": "Two nippers bring the last letters: R and T."
+              }
+            ]
+          }
+        },
+        "discovery": {
+          "type": "deduction",
+          "title": "THE WHOLE STORY",
+          "detail": "A glass stone, a hungry bird and a puppet's pocket."
+        }
+      }
+    }
+  ],
+  "final": {
+    "missionId": "s8_ep12_final",
+    "slot": "final",
+    "placeId": "s8_sydney.opera_steps_nye",
+    "puzzle": {
+      "paletteId": "letter_tile_lock",
+      "surface": "finalMission",
+      "engineTable": null,
+      "missionType": "letterLock",
+      "answerSpec": {
+        "answer": "HEART",
+        "options": [
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "h",
+            "label": "H"
+          },
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "r",
+            "label": "R"
+          },
+          {
+            "id": "t",
+            "label": "T"
+          }
+        ]
+      },
+      "assetNeeds": [],
+      "status": "ready",
+      "notes": [
+        "The season's letter-collecting final (contract: Case 12 = HEART): Brodie's nippers' five glow letters, collected in this case's missions (M1: E and H on the rug; M2: A; M3: R and T), spell the second word of the opal's name. The tiles are listed E, H, A, R, T (the order found), so they never spell the answer.",
+        "EARTH can be made from the same tiles; the letter rules it out ('the second word of the opal's name' = the Rainbow Heart), and the second hint says it.",
+        "The ending closes the whole season (story bible ending): at the 9 PM family fireworks Nan holds the opal up and its colours move; she and Brodie make up; the opal goes to a museum show whose visitors help Brodie's school; Cookie is home in her fig tree; Max says sorry and does not sail."
+      ]
+    },
+    "clueInputs": [
+      {
+        "ref": "s8_ep12_c1",
+        "use": "answerDerivation",
+        "note": "Glow letters E and H, on the rug."
+      },
+      {
+        "ref": "s8_ep12_c2",
+        "use": "answerDerivation",
+        "note": "Glow letter A, after the real opal was found."
+      },
+      {
+        "ref": "s8_ep12_c3",
+        "use": "answerDerivation",
+        "note": "Glow letters R and T, after Max's letter."
+      },
+      {
+        "ref": "s8_ep12_e2",
+        "use": "textMention",
+        "note": "The Rainbow Heart, found: the opal's name gives the word."
+      }
+    ],
+    "clueOutputs": {
+      "evidence": "s8_ep12_e4"
+    },
+    "learning": {
+      "dependency": "essential",
+      "level": "application",
+      "objective": "브로디의 쪽지(E and H ... A ... R and T. The word is the second word of the opal's name.)를 읽고 다섯 타일로 HEART를 만든다.",
+      "skill": "vocabulary",
+      "expressions": [
+        "the second word of the opal's name",
+        "glow letters"
+      ]
+    },
+    "play": {
+      "title": "Five Glow Letters",
+      "location": "THE OPERA HOUSE STEPS",
+      "story": [
+        "8:59 PM. Everyone looks at the harbour.",
+        "Brodie's nippers stand in a row.",
+        "\"Quick! Put Nan's letters in order!\""
+      ],
+      "letterIntro": "Brodie's note:",
+      "letter": "My nippers made five glow letters for Nan.\nE and H were on our rug.\nA came when the real opal was found.\nR and T came after Max's letter.\nThe word is the second word of the opal's name.",
+      "question": "What do the five glow letters spell?",
+      "hints": [
+        "Use every letter once: E, H, A, R, T.",
+        "The opal is the Rainbow what?"
+      ],
+      "successMessage": "HEART! The Rainbow Heart is home.",
+      "transition": [
+        "Boom! The 9 PM fireworks fill the sky.",
+        "Nan holds the opal up high.",
+        "Its colours move like the fireworks.",
+        "Ruby cheers. \"Happy New Year, everyone!\""
+      ],
+      "orderFeedback": "All five letters are right. Now put them in order.",
+      "mapX": 0.55,
+      "mapY": 0.42,
+      "evidence": {
+        "name": "HEART",
+        "icon": "gem",
+        "description": "Five glow letters, held up for Nan. The Rainbow Heart is home.",
+        "inscription": "HEART"
+      },
+      "lockTitle": "FIVE GLOW LETTERS",
+      "ending": [
+        {
+          "by": "narrator",
+          "text": "9 PM. Fireworks bloom over the Harbour Bridge."
+        },
+        {
+          "by": "speaker",
+          "text": "Look! Its colours dance with the fireworks!",
+          "speaker": "pearl_walker",
+          "portrait": "assets/seasons/season_08_sydney/characters/pearl_base.webp",
+          "evidence": "s8_ep12_e2"
+        },
+        {
+          "by": "speaker",
+          "text": "Brodie, love, I'm sorry we fought.",
+          "speaker": "pearl_walker",
+          "portrait": "assets/seasons/season_08_sydney/characters/pearl_base.webp"
+        },
+        {
+          "by": "speaker",
+          "text": "Me too, Nan. Family first. Always.",
+          "speaker": "brodie_walker",
+          "portrait": "assets/seasons/season_08_sydney/characters/brodie_base.webp"
+        },
+        {
+          "by": "speaker",
+          "text": "The opal will go in a museum show.",
+          "speaker": "pearl_walker",
+          "portrait": "assets/seasons/season_08_sydney/characters/pearl_base.webp"
+        },
+        {
+          "by": "speaker",
+          "text": "Its visitors will help your surf school too.",
+          "speaker": "pearl_walker",
+          "portrait": "assets/seasons/season_08_sydney/characters/pearl_base.webp"
+        },
+        {
+          "by": "speaker",
+          "text": "The Southern Star sails without me. I'm sorry.",
+          "speaker": "max_marvel",
+          "portrait": "assets/seasons/season_08_sydney/characters/max_base.webp"
+        },
+        {
+          "by": "speaker",
+          "text": "And Cookie? Home in her big fig tree. No worries!",
+          "speaker": "ruby_clarke",
+          "portrait": "assets/seasons/season_08_sydney/characters/ruby_base.webp"
+        },
+        {
+          "by": "detective",
+          "text": "Every trick has a secret. This time, we watched the hands.",
+          "evidence": "s8_ep12_e4"
+        },
+        {
+          "by": "speaker",
+          "text": "Too easy! Happy New Year, detective!",
+          "speaker": "ruby_clarke",
+          "portrait": "assets/seasons/season_08_sydney/characters/ruby_base.webp"
+        }
+      ]
+    }
+  },
+  "hook": "Two stones in a puppet's pocket. One heart.",
+  "learningGoal": {
+    "title": "Describing, telling the real one, the whole story in order",
+    "titleKo": "묘사로 진짜 고르기·이야기 전체를 순서대로"
+  },
+  "play": {
+    "objectives": [
+      "Find Nan and Brodie on the steps.",
+      "Choose the real Rainbow Heart.",
+      "Put the whole story in order.",
+      "Spell Nan's word with the glow letters."
+    ],
+    "intro": [
+      "New Year's Eve, 8:30 PM. The Opera House steps.",
+      "Thousands of people wait for the fireworks.",
+      "You carry Kevin. His tummy feels round.",
+      "Max walks beside you, quiet.",
+      "\"Nan and Brodie are here somewhere,\" says Ruby."
+    ],
+    "caseSummary": "On the Opera House steps, Nan and Brodie sat together. Max opened Kevin's pocket. Two stones fell out. One had five white specks, like the Southern Cross. It was the real Rainbow Heart. The other was glass. Max wrote the whole story to Nan. He bought a glass stone. He taught Cookie to come at 4. At the trick, the opal went into Kevin's pocket. Cookie took only the glass. At 9 PM, the fireworks lit the harbour. Brodie's nippers held up five glow letters: HEART. Nan and Brodie made up. The opal went home.",
+    "place": "SYDNEY OPERA HOUSE, NEW YEAR'S EVE",
+    "keyWords": [
+      "opal",
+      "specks",
+      "flag",
+      "story",
+      "heart"
+    ],
+    "glossary": {
+      "opera": "오페라",
+      "step": "계단",
+      "harbour": "항구, 만",
+      "fireworks": "불꽃놀이",
+      "midnight": "자정(밤 12시)",
+      "eve": "전날 밤(New Year's Eve: 12월 31일 밤)",
+      "info": "안내",
+      "tent": "천막",
+      "board": "게시판",
+      "lower": "아래쪽의",
+      "upper": "위쪽의",
+      "adult": "어른",
+      "lost": "길을 잃은",
+      "flag": "깃발",
+      "group": "무리",
+      "bush": "호주의 시골(bush hat: 챙 넓은 호주 모자)",
+      "straw": "밀짚",
+      "lifesaver": "인명 구조원",
+      "nipper": "어린이 인명 구조 교실 아이",
+      "glow": "빛나다",
+      "stick": "막대",
+      "message": "메시지",
+      "flap": "펄럭이다",
+      "wind": "바람",
+      "seller": "파는 사람",
+      "rug": "깔개",
+      "opal": "오팔(보석)",
+      "speck": "작은 점",
+      "kite": "연",
+      "shape": "모양",
+      "cross": "십자(Southern Cross: 남십자성)",
+      "southern": "남쪽의",
+      "dinkum": "진짜(Fair dinkum! = 정말이야!)",
+      "unzip": "지퍼를 열다",
+      "tummy": "배(신체)",
+      "pocket": "주머니",
+      "roll": "굴러가다",
+      "lay": "놓다",
+      "beside": "~옆에",
+      "mine": "나의 것; 광산",
+      "turn": "돌리다",
+      "bubble": "기포, 거품",
+      "straight": "곧은",
+      "lamp": "등불",
+      "flash": "번쩍이다",
+      "whisper": "속삭이다",
+      "letter": "편지; 글자",
+      "fold": "접다",
+      "sleeve": "소매",
+      "trick": "마술",
+      "shoulder": "어깨",
+      "thief": "도둑",
+      "stole": "훔쳤다(steal의 과거)",
+      "steal": "훔치다",
+      "flies": "날아가다(fly)",
+      "hungry": "배고픈",
+      "feed": "먹이를 주다",
+      "fed": "먹이를 주었다(feed의 과거)",
+      "bought": "샀다(buy의 과거)",
+      "buy": "사다",
+      "glass": "유리",
+      "boxing": "박싱(Boxing Day: 크리스마스 다음 날)",
+      "museum": "박물관",
+      "visitor": "방문객",
+      "surf": "파도타기",
+      "fought": "다퉜다(fight의 과거)",
+      "fig": "무화과나무",
+      "bloom": "꽃처럼 피어나다",
+      "boom": "쾅!",
+      "cheer": "환호하다",
+      "worry": "걱정(No worries! = 괜찮아!)",
+      "thousand": "천(1,000)",
+      "somewhere": "어딘가에",
+      "heart": "심장, 마음",
+      "rainbow": "무지개",
+      "second": "두 번째의",
+      "spell": "철자로 쓰다",
+      "lie": "놓여 있다",
+      "ran": "달려갔다(run의 과거)",
+      "held": "들어 올렸다(hold의 과거)",
+      "fell": "떨어졌다(fall의 과거)",
+      "lit": "밝혔다(light의 과거)",
+      "sat": "앉았다(sit의 과거)",
+      "taught": "가르쳤다(teach의 과거)",
+      "took": "가져갔다(take의 과거)",
+      "ya": "너(호주 말, Good on ya! = 잘했어!)",
+      "mate": "친구(호주 말)",
+      "love": "얘야(다정한 호칭)",
+      "puppet": "손 인형",
+      "match": "맞다, 일치하다",
+      "quiet": "조용한",
+      "detective": "탐정",
+      "nan": "할머니",
+      "stage": "무대",
+      "cookie": "쿠키(앵무새 이름)",
+      "easy": "쉬운(Too easy! = 식은 죽 먹기!)",
+      "sail": "배가 떠나다",
+      "kevin": "케빈(맥스의 코알라 인형 이름)",
+      "holds": "들고 있다",
+      "stone": "돌",
+      "marvel": "마블(맥스의 무대 이름)",
+      "star": "별",
+      "kids": "아이들",
+      "wave": "손을 흔들다",
+      "map": "지도",
+      "swim": "수영하다",
+      "between": "~사이에",
+      "bridge": "다리",
+      "climb": "오르다, 등반",
+      "sell": "팔다",
+      "everywhere": "어디에나",
+      "found": "찾았다(find의 과거)",
+      "made": "만들었다(make의 과거)",
+      "round": "둥근",
+      "count": "세다",
+      "fair": "공정한(fair go = 공평하게 봐 줘)",
+      "run": "운영하다; 달리다(run sheet 진행표)",
+      "wrote": "썼다(write의 과거)",
+      "went": "갔다(go의 과거)",
+      "order": "순서",
+      "slow": "느린",
+      "bird": "새",
+      "never": "한 번도 ~않다",
+      "seeds": "씨앗",
+      "row": "줄",
+      "came": "왔다(come의 과거)",
+      "school": "학교(Board School = 서핑 학교)",
+      "secret": "비밀",
+      "carry": "들고 가다",
+      "real": "진짜의"
+    }
+  },
+  "notes": [
+    "Season 8 Case 12, the season's last case (coreMystery.resolvedCase). New Year's Eve, 8:30 PM to 9 PM on the Opera House steps.",
+    "Takes from Case 11 only: s8_ep11_e4 and c3 (M1), s8_ep11_e4 (M2, M3). The Southern Cross mark is said again by Nan (M2 letter); the trick, the glass stone and the slow feeding are said again in Max's letter (M3). No older card.",
+    "Gives: c1 NAN AND BRODIE ON THE STEPS (M1), c2 THE REAL OPAL (M2), c3 THE WHOLE STORY IN ORDER (M3); e1 Brodie's Lifesaver Flag (objects/lifesaver_flag.webp), e2 The Rainbow Heart, Found (pictured by objects/opal_back.webp, reused), e3 Max's Letter to Nan (objects/max_letter.webp), e4 HEART (pictured by objects/rainbow_heart.webp, reused).",
+    "Details this case adds (true to the bible): Brodie's nippers made five glow letters for Nan (how HEART's letters are collected); Nan brings two of her own opals as a test; Max's sorry letter; the info tent board.",
+    "Reading count: M3 (order_sequence) and the final (letter_tile_lock), as the contract's grid."
+  ]
+}

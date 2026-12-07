@@ -7,8 +7,8 @@ import 'package:world_mystery/features/game/game_providers.dart';
 import 'package:world_mystery/features/game/wallet_controller.dart';
 
 import '../full_playthrough_test.dart' show tapText, wait;
-import 'generated/s8_timeline/s8_timeline_cases.g.dart';
-import 'generated/s8_timeline/s8_timeline_season.g.dart';
+import 'generated/s88_timeline/s88_timeline_cases.g.dart';
+import 'generated/s88_timeline/s88_timeline_season.g.dart';
 import 'single_case.dart';
 
 /// The single-case path (Seoul Pilot): a case of a sandbox season played
@@ -19,35 +19,35 @@ import 'single_case.dart';
 /// history is approved and its content made (s7_pilot_gate_test).
 void main() {
   final season = SeasonContent(
-    info: s8TimelineInfoJson,
-    episodes: s8TimelineEpisodes,
-    places: s8TimelinePlaces,
+    info: s88TimelineInfoJson,
+    episodes: s88TimelineEpisodes,
+    places: s88TimelinePlaces,
     released: false,
-    storyGreeting: s8TimelineStoryGreeting,
-    learning: s8TimelineLearning,
-    languageTopics: s8TimelineLanguageTopics,
-    evidenceLinks: s8TimelineEvidenceLinks,
-    explores: s8TimelineExplores,
-    investigations: s8TimelineInvestigations,
-    dialogues: s8TimelineDialogues,
-    timelines: s8TimelineTimelines,
-    deductions: s8TimelineDeductions,
-    inspections: s8TimelineInspections,
-    records: s8TimelineRecords,
-    talks: s8TimelineTalks,
-    talkMissions: s8TimelineTalkMissions,
-    discoveries: s8TimelineDiscoveries,
-    endings: s8TimelineEndings,
+    storyGreeting: s88TimelineStoryGreeting,
+    learning: s88TimelineLearning,
+    languageTopics: s88TimelineLanguageTopics,
+    evidenceLinks: s88TimelineEvidenceLinks,
+    explores: s88TimelineExplores,
+    investigations: s88TimelineInvestigations,
+    dialogues: s88TimelineDialogues,
+    timelines: s88TimelineTimelines,
+    deductions: s88TimelineDeductions,
+    inspections: s88TimelineInspections,
+    records: s88TimelineRecords,
+    talks: s88TimelineTalks,
+    talkMissions: s88TimelineTalkMissions,
+    discoveries: s88TimelineDiscoveries,
+    endings: s88TimelineEndings,
   );
 
   test('one case alone: the game\'s validator takes it, the game\'s own seasons untouched', () {
     expect(SeasonContentValidator.validate(season), isEmpty);
-    final one = SingleCase(season, 's8_ep02');
-    expect(one.episode.id, 's8_ep02');
+    final one = SingleCase(season, 's88_ep02');
+    expect(one.episode.id, 's88_ep02');
     expect(SeasonCatalog.all.any((s) => s.id == one.seasonId), isFalse);
   });
 
-  for (final caseId in ['s8_ep01', 's8_ep02']) {
+  for (final caseId in ['s88_ep01', 's88_ep02']) {
     testWidgets('$caseId alone, from the map to its final solved: a miss, closed and opened again, paid once', (t) async {
       final one = SingleCase(season, caseId)..register();
       addTearDown(one.unregister);

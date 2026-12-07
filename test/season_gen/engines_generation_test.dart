@@ -14,13 +14,13 @@ import '../../tool/season_gen/season_cases.dart';
 /// Puzzle Engine 2.0 STEP 1: five engines the game already played, now made
 /// by the generator from a plan (`number_entry`, `trace_deduction`,
 /// `lens_inspect_word`, `record_mismatch`, `evidence_talk`) — on the
-/// sandbox's Case 02 (`test/sandbox/plans/s8_timeline/cases/s8_ep02`,
+/// sandbox's Case 02 (`test/sandbox/plans/s88_timeline/cases/s88_ep02`,
 /// played in the app by `test/sandbox/engines_season_test.dart`): every
 /// broken plan refused before anything is written, and the case made at
 /// Rookie, Junior and Master with the same answers.
 void main() {
-  const plans = 'test/sandbox/plans/s8_timeline';
-  const casePath = '$plans/cases/s8_ep02/case.plan.json';
+  const plans = 'test/sandbox/plans/s88_timeline';
+  const casePath = '$plans/cases/s88_ep02/case.plan.json';
   final season = PlanFiles.loadSeasonPlan('$plans/season.plan.json');
   Map<String, dynamic> raw() => jsonDecode(File(casePath).readAsStringSync()) as Map<String, dynamic>;
   Map<String, dynamic> missionOf(Map<String, dynamic> plan, int i) =>
@@ -79,10 +79,10 @@ void main() {
     });
 
     test('talk: evidence not in the notebook yet, a step that is not there, cards without the answer', () {
-      expect(codesAfter(4, (m) => m['play']['interview']['presents'][0]['accepted'] = ['s8_ep02_e5']), contains('talk_evidence_unheld'));
+      expect(codesAfter(4, (m) => m['play']['interview']['presents'][0]['accepted'] = ['s88_ep02_e5']), contains('talk_evidence_unheld'));
       expect(codesAfter(4, (m) => m['play']['interview']['finishWhen'] = ['time', 'tools', 'ghost']), contains('scene_invalid'));
       expect(codesAfter(4, (m) => m['play']['interview']['finishWhen'] = ['time']), contains('scene_invalid'));
-      expect(codesAfter(4, (m) => m['play']['interview']['presents'][0]['offered'] = ['s8_ep02_e2', 's8_ep02_e4']), contains('scene_answer_mismatch'));
+      expect(codesAfter(4, (m) => m['play']['interview']['presents'][0]['offered'] = ['s88_ep02_e2', 's88_ep02_e4']), contains('scene_answer_mismatch'));
       expect(codesAfter(4, (m) => m['play']['interview']['speaker'] = 'nobody'), contains('play_story_person'));
     });
 
@@ -122,7 +122,7 @@ void main() {
           ..createSync(recursive: true)
           ..writeAsBytesSync(f.readAsBytesSync());
       }
-      for (final id in ['s8_ep01', 's8_ep02']) {
+      for (final id in ['s88_ep01', 's88_ep02']) {
         final plan = jsonDecode(File('$dir/cases/$id/case.plan.json').readAsStringSync());
         File('$dir/cases/$id/levels.json').writeAsStringSync(jsonEncode({
           'schemaVersion': 1,
@@ -138,7 +138,7 @@ void main() {
 
     test('the same game at Junior and Master: every engine\'s check holds, the answers never change', () {
       final s = PlanFiles.loadSeasonPlan('$dir/season.plan.json');
-      final path = '$dir/cases/s8_ep02/case.plan.json';
+      final path = '$dir/cases/s88_ep02/case.plan.json';
       expect(CaseLevels.checkCase(path, s, SchemaSet.load('tool/season_gen/schema')), isEmpty);
       final levels = CaseLevels.load(path)!;
       final rookie = CasePlan.fromJson(raw());
@@ -150,26 +150,26 @@ void main() {
     });
 
     test('a level that drops a trace\'s note from its letter is refused at that level', () {
-      final file = File('$dir/cases/s8_ep02/levels.json');
+      final file = File('$dir/cases/s88_ep02/levels.json');
       final json = jsonDecode(file.readAsStringSync()) as Map;
       final letter = (json['lines'] as List).cast<Map>().firstWhere((l) => (l['rookie'] as String).startsWith('The footprints stop at the tower wall.\n'));
       // The note keeps its Master words; the letter no longer says them.
       letter['master'] = 'The footprints go round the tower.\nThe lamp shines on one stone in the wall.\nThat stone has fresh scratches around it.';
       file.writeAsStringSync(jsonEncode(json));
       final s = PlanFiles.loadSeasonPlan('$dir/season.plan.json');
-      expect(CaseLevels.checkCase('$dir/cases/s8_ep02/case.plan.json', s, SchemaSet.load('tool/season_gen/schema')).join('\n'), contains('scene_text_mismatch'));
+      expect(CaseLevels.checkCase('$dir/cases/s88_ep02/case.plan.json', s, SchemaSet.load('tool/season_gen/schema')).join('\n'), contains('scene_text_mismatch'));
     });
 
     test('generated: each engine\'s scene at Junior and Master in its own words, the same bytes twice', () {
       Generated make() => CaseGenerator.sandbox(seasonPath: '$dir/season.plan.json', casePaths: SeasonCases.of('$dir/season.plan.json'));
       final made = make();
-      final levels = made.files['s8_ep02_levels.g.dart']!;
+      final levels = made.files['s88_ep02_levels.g.dart']!;
       expect(levels, allOf(contains("line: 'The footprints end at the tower wall.'"), contains("line: 'The trail of footprints ends at the tower wall.'")));
       expect(levels, allOf(contains("line: 'Strange script on a large grey slab.'"), contains("readTask: 'Tap each record and read it through.'")));
       expect(levels, contains("'I arrived at 4:00 PM, just as the notice states.'"));
       expect(RegExp(r"answer: 'bell'").allMatches(levels), hasLength(2), reason: 'the talk gives the same answer at Junior and Master');
       expect(RegExp(r"optionId: 'b'").allMatches(levels), hasLength(2), reason: 'the stone is a place at both levels');
-      expect(made.files['s8_timeline_levels.g.dart'], allOf(contains('deductions: {'), contains('inspections: {'), contains('records: {'), contains('talks: {')));
+      expect(made.files['s88_timeline_levels.g.dart'], allOf(contains('deductions: {'), contains('inspections: {'), contains('records: {'), contains('talks: {')));
       expect(make().files, made.files);
     });
   });

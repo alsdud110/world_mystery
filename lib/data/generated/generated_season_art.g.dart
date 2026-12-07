@@ -10,6 +10,7 @@ import 's6_tokyo/s6_tokyo_art.g.dart';
 import 's3_rome/s3_rome_art.g.dart';
 import 's4_newyork/s4_newyork_art.g.dart';
 import 's7_cairo/s7_cairo_art.g.dart';
+import 's8_sydney/s8_sydney_art.g.dart';
 
 /// Their maps, by season id (`SeasonMap.bySeason`).
 const generatedSeasonMaps = <String, SeasonMap>{
@@ -18,6 +19,7 @@ const generatedSeasonMaps = <String, SeasonMap>{
   's3_rome': s3RomeMap,
   's4_newyork': s4NewyorkMap,
   's7_cairo': s7CairoMap,
+  's8_sydney': s8SydneyMap,
 };
 
 /// Their covers, by season id (`ArtAssets.seasonCovers`).
@@ -27,6 +29,7 @@ const generatedSeasonCovers = <String, SeasonCover>{
   's3_rome': s3RomeCover,
   's4_newyork': s4NewyorkCover,
   's7_cairo': s7CairoCover,
+  's8_sydney': s8SydneyCover,
 };
 
 /// Their cities on the World Map (`WorldCities.all`): one already drawn
@@ -37,6 +40,7 @@ const generatedWorldCities = <WorldCity>[
   s3RomeWorldCity,
   s4NewyorkWorldCity,
   s7CairoWorldCity,
+  s8SydneyWorldCity,
 ];
 
 /// Their evidence pictures, by evidence id (`ArtAssets.evidencePictures`).
@@ -46,4 +50,5 @@ const generatedEvidencePictures = <String, String>{
   ...s3RomeEvidencePictures,
   ...s4NewyorkEvidencePictures,
   ...s7CairoEvidencePictures,
+  ...s8SydneyEvidencePictures,
 };

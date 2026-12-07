@@ -1,0 +1,1092 @@
+{
+  "schemaVersion": 1,
+  "caseId": "s8_ep02",
+  "seasonId": "s8_sydney",
+  "number": 2,
+  "actId": "act1",
+  "title": "A Bird Called Cookie",
+  "synopsis": [
+    "Bird 18 has a name, and a favourite tree.",
+    "Her hollow is full of shiny things."
+  ],
+  "goal": "Find where the cockatoo took the shiny stone.",
+  "characters": [
+    "ruby_clarke",
+    "jarrah_williams"
+  ],
+  "locations": [
+    "botanic_garden"
+  ],
+  "missions": [
+    {
+      "missionId": "s8_ep02_m1",
+      "slot": "m1",
+      "placeId": "s8_sydney.garden_lawn",
+      "puzzle": {
+        "paletteId": "evidence_talk",
+        "surface": "mission",
+        "engineTable": "talks",
+        "missionType": "examine",
+        "answerSpec": {
+          "answer": "cookie"
+        },
+        "assetNeeds": [
+          "s8_sydney.asset.garden_lawn",
+          "s8_sydney.asset.char_jarrah_base"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "A talk in which evidence is shown (TalkScene) on the garden lawn (its place picture as background), as CASE_CONTRACT.md says: Jarrah welcomes the visitors to Gadigal Country, asks which bird it was (show Sam's Bird Photo, s8_ep01_e2: tag 18) and when it took the stone (show 4:02 PM: the bird and the flash, s8_ep01_e4). Then he tells who bird 18 is: Cookie, who loves shiny things, opens wheelie bins and sleeps in a big fig by Farm Cove.",
+          "Jarrah says 'Never feed wild birds' (the theme; the sign at the stage in Case 04). He does not know yet that Cookie came to the Opera House at 4 all week (the Bird Watch log is Case 04)."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s8_ep01_e2",
+          "use": "talkPresent",
+          "note": "Shown for 'Which bird was it?': the yellow wing tag 18."
+        },
+        {
+          "ref": "s8_ep01_e4",
+          "use": "talkPresent",
+          "note": "Shown for 'When did she take it?': 4:02 PM."
+        },
+        {
+          "ref": "s8_ep01_c2",
+          "use": "textMention",
+          "note": "Wing tag 18."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s8_ep02_c1",
+        "evidence": "s8_ep02_e1"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "comprehension",
+        "objective": "자라의 질문(Which bird was it? When did she take it?)에 맞는 증거(샘의 새 사진, 4시 2분 카드)를 보여 주고, 18번 새 쿠키 이야기(She sleeps in a big fig by Farm Cove.)를 듣는다.",
+        "skill": "sentenceMeaning",
+        "expressions": [
+          "shiny things",
+          "open wheelie bins",
+          "sleeps in a big fig"
+        ]
+      },
+      "play": {
+        "title": "Who Is Bird 18?",
+        "location": "THE GARDEN LAWN",
+        "story": [
+          "White cockatoos squawk all over the lawn.",
+          "An ibis pokes its long beak into a bin.",
+          "Ruby laughs. \"We call them bin chickens!\""
+        ],
+        "letterIntro": "Ranger Jarrah says:",
+        "letter": "Welcome to Gadigal Country, the land of the Gadigal people.\nI'm Jarrah, a ranger here.\nWe tag our cockatoos to learn about them.\nShow me your bird.\nThen I'll tell you who she is.",
+        "question": "Who is bird 18, and where does she sleep?",
+        "hints": [
+          "Show the cards Jarrah asks for. First the bird, then the time.",
+          "Sam's photo shows the wing tag. The 4:02 card shows the time."
+        ],
+        "successMessage": "Bird 18 is Cookie, and she sleeps by Farm Cove!",
+        "transition": [
+          "Cookie sleeps in a big fig by Farm Cove.",
+          "\"But we have lots of big figs,\" says Jarrah.",
+          "\"Cookie always leaves a trail. Let's follow it.\""
+        ],
+        "orderFeedback": "Jarrah wants to see the bird. Read his question again.",
+        "mapX": 0.62,
+        "mapY": 0.42,
+        "clue": {
+          "title": "Cookie, Number 18",
+          "value": "LOVES SHINY THINGS · SLEEPS BY FARM COVE",
+          "note": "Bird 18 is Cookie. She loves shiny things and opens wheelie bins. She sleeps in a big fig by Farm Cove.",
+          "symbol": "feather"
+        },
+        "evidence": {
+          "name": "Cookie's Bird Card",
+          "icon": "feather",
+          "description": "Jarrah's card for bird 18. A white cockatoo with a yellow crest.",
+          "inscription": "Cookie. Loves shiny things. Sleeps by Farm Cove."
+        },
+        "interview": {
+          "speaker": "jarrah_williams",
+          "portrait": "assets/seasons/season_08_sydney/characters/jarrah_base.webp",
+          "goal": "Show Jarrah which bird took the stone.",
+          "opening": [
+            {
+              "by": "speaker",
+              "text": "Welcome to Gadigal Country."
+            },
+            {
+              "by": "speaker",
+              "text": "I look after the birds in this garden."
+            },
+            {
+              "by": "detective",
+              "text": "We are looking for one bird."
+            }
+          ],
+          "questions": [
+            {
+              "id": "who",
+              "text": "Who is bird 18?",
+              "lines": [
+                {
+                  "by": "speaker",
+                  "text": "Her name is Cookie. She is a sulphur-crested cockatoo."
+                },
+                {
+                  "by": "speaker",
+                  "text": "Cookie loves shiny things: caps, foil, spoons."
+                },
+                {
+                  "by": "speaker",
+                  "text": "She can open wheelie bins with her beak!"
+                },
+                {
+                  "by": "speaker",
+                  "text": "She sleeps in a big fig by Farm Cove."
+                },
+                {
+                  "by": "speaker",
+                  "text": "And please, never feed wild birds."
+                },
+                {
+                  "by": "detective",
+                  "text": "Then the shiny stone may be in her tree."
+                }
+              ],
+              "requires": [
+                "p_photo",
+                "p_time"
+              ]
+            }
+          ],
+          "presents": [
+            {
+              "id": "p_photo",
+              "prompt": "Jarrah asks: \"Which bird was it?\"",
+              "accepted": [
+                "s8_ep01_e2"
+              ],
+              "lines": [
+                {
+                  "by": "detective",
+                  "text": "This one. Look at the wing tag: 18."
+                },
+                {
+                  "by": "speaker",
+                  "text": "Eighteen! I know that cheeky girl."
+                }
+              ],
+              "miss": "That card does not show the bird's wing.",
+              "offered": [
+                "s8_ep01_e1",
+                "s8_ep01_e2",
+                "s8_ep01_e3"
+              ],
+              "tell": "Which card shows the bird's wing tag?",
+              "litAfter": 3
+            },
+            {
+              "id": "p_time",
+              "prompt": "Jarrah asks: \"When did she take it?\"",
+              "accepted": [
+                "s8_ep01_e4"
+              ],
+              "lines": [
+                {
+                  "by": "detective",
+                  "text": "At 4:02 PM, at the Opera House stage."
+                },
+                {
+                  "by": "speaker",
+                  "text": "Odd. She lives here, just over the wall."
+                }
+              ],
+              "miss": "That card does not say when the bird came.",
+              "offered": [
+                "s8_ep01_e3",
+                "s8_ep01_e4",
+                "s8_ep01_e2"
+              ],
+              "tell": "Which card says when the bird took it?",
+              "litAfter": 3,
+              "requires": [
+                "p_photo"
+              ]
+            }
+          ],
+          "finishWhen": [
+            "p_photo",
+            "p_time",
+            "who"
+          ],
+          "finishLabel": "TAKE COOKIE'S BIRD CARD"
+        },
+        "discovery": {
+          "type": "newLead",
+          "title": "BIRD 18 IS COOKIE",
+          "detail": "She loves shiny things and sleeps by Farm Cove. Is the stone in her tree?"
+        }
+      }
+    },
+    {
+      "missionId": "s8_ep02_m2",
+      "slot": "m2",
+      "placeId": "s8_sydney.garden_lawn",
+      "puzzle": {
+        "paletteId": "trace_deduction",
+        "surface": "mission",
+        "engineTable": "deductions",
+        "missionType": "multipleChoice",
+        "answerSpec": {
+          "answer": "water",
+          "options": [
+            {
+              "id": "palms",
+              "label": "The fig by the palm trees",
+              "feedback": "No feather or shells there. Follow the trail."
+            },
+            {
+              "id": "glass",
+              "label": "The fig by the glasshouse",
+              "feedback": "Farm Cove is harbour water. Is this fig by the water?"
+            },
+            {
+              "id": "water",
+              "label": "The fig by the water"
+            }
+          ]
+        },
+        "assetNeeds": [
+          "s8_sydney.asset.c02_lawn_traces"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "Traces read (DeductionScene) on the garden lawn in the evening (about 6:30 PM; Sydney sets near 8 PM): three big figs (by the palm trees, by a small glasshouse, by the water of Farm Cove). Three traces from Jarrah's notes point to the fig by the water: an open wheelie bin lid on the path toward it, a white feather in the grass near the water, seed shells between its big roots. The other two figs have nothing at their feet.",
+          "Takes c1 (Cookie opens bins; she sleeps in a big fig by Farm Cove) as the reason for the trail. The seed shells are Cookie's own supper; the sunflower seeds of the feeder come in Case 03–04.",
+          "measured on the made picture's 50-px grid sheet (2026-12-07)"
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s8_ep02_c1",
+          "use": "answerDerivation",
+          "note": "Cookie opens bins and sleeps in a big fig by Farm Cove."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s8_ep02_c2",
+        "evidence": "s8_ep02_e2"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "application",
+        "objective": "자라의 메모(A white feather lies in the grass near the water.)를 읽고 흔적 세 가지를 모두 확인한 뒤, 쿠키가 자는 무화과나무(물가의 나무)를 고른다.",
+        "skill": "sentenceMeaning",
+        "expressions": [
+          "near the water",
+          "between the big roots",
+          "on the path to"
+        ]
+      },
+      "play": {
+        "title": "Which Fig Is Cookie's?",
+        "location": "THE GARDEN LAWN",
+        "story": [
+          "The evening sun shines gold on the harbour.",
+          "Three giant fig trees stand on the lawn.",
+          "\"Cookie went home,\" says Jarrah. \"But which tree?\""
+        ],
+        "letterIntro": "Jarrah's notes:",
+        "letter": "Cookie sleeps in a big fig by Farm Cove.\nFarm Cove is the little bay of harbour water.\nOn her way home, she opens a bin.\nAn open bin lies on the path to the water.\nA white feather lies in the grass near the water.\nSeed shells lie between the big roots of her fig.",
+        "question": "Which fig tree is Cookie's?",
+        "hints": [
+          "Tap the bin lid, the feather and the seed shells.",
+          "Where do the three things lead? Which fig is by the water?"
+        ],
+        "successMessage": "The fig by the water, at Farm Cove!",
+        "transition": [
+          "The lid, the feather and the shells lead one way.",
+          "The giant fig by Farm Cove.",
+          "Something white moves high in its branches."
+        ],
+        "mapX": 0.62,
+        "mapY": 0.42,
+        "clue": {
+          "title": "The Trail to the Big Fig",
+          "value": "BIN LID · FEATHER · SEED SHELLS",
+          "note": "A lid, a feather and shells lead to her fig. It stands by the water of Farm Cove.",
+          "symbol": "footprint"
+        },
+        "evidence": {
+          "name": "A White Feather",
+          "icon": "feather",
+          "description": "A long white feather from the lawn. It is a cockatoo feather.",
+          "inscription": "Found near the water at Farm Cove."
+        },
+        "traces": {
+          "picture": {
+            "file": "assets/seasons/season_08_sydney/cases/case_02/lawn_traces.webp",
+            "pixels": {
+              "width": 1536,
+              "height": 1024
+            },
+            "measuredOn": "sha256:2fdfb2dbbdfc1e46b118d3bcc4494e7702e43349878ded7be601867969fbb993"
+          },
+          "place": "The garden lawn in the evening",
+          "task": "Look for three things in Jarrah's notes.",
+          "chooseTask": "Which fig is Cookie's? Tap the tree.",
+          "missLine": "Nothing here. Look at the path and the grass.",
+          "notPlaceLine": "Where does Cookie sleep? Tap a tree.",
+          "guideAt": [
+            300,
+            880
+          ],
+          "clues": [
+            {
+              "id": "feather",
+              "label": "A white feather",
+              "areas": [
+                [
+                  1145,
+                  845,
+                  1265,
+                  922
+                ]
+              ],
+              "mark": [
+                1205,
+                885
+              ],
+              "line": "A white feather lies in the grass near the water."
+            },
+            {
+              "id": "lid",
+              "label": "An open bin",
+              "areas": [
+                [
+                  545,
+                  612,
+                  700,
+                  895
+                ]
+              ],
+              "mark": [
+                622,
+                755
+              ],
+              "line": "An open bin lies on the path to the water."
+            },
+            {
+              "id": "shells",
+              "label": "Seed shells",
+              "areas": [
+                [
+                  1090,
+                  690,
+                  1360,
+                  800
+                ]
+              ],
+              "mark": [
+                1225,
+                745
+              ],
+              "line": "Seed shells lie between the big roots of her fig."
+            }
+          ],
+          "places": [
+            {
+              "optionId": "palms",
+              "areas": [
+                [
+                  40,
+                  20,
+                  430,
+                  590
+                ]
+              ],
+              "mark": [
+                225,
+                420
+              ]
+            },
+            {
+              "optionId": "glass",
+              "areas": [
+                [
+                  440,
+                  190,
+                  950,
+                  590
+                ]
+              ],
+              "mark": [
+                700,
+                430
+              ]
+            },
+            {
+              "optionId": "water",
+              "areas": [
+                [
+                  960,
+                  60,
+                  1530,
+                  680
+                ]
+              ],
+              "mark": [
+                1240,
+                450
+              ]
+            }
+          ],
+          "others": [
+            {
+              "label": "The lawn",
+              "areas": [
+                [
+                  20,
+                  605,
+                  530,
+                  1004
+                ]
+              ],
+              "line": "Soft green grass. Look for the things in Jarrah's notes."
+            }
+          ],
+          "inside": [
+            10,
+            10,
+            1526,
+            1014
+          ],
+          "opening": [
+            10,
+            10,
+            1526,
+            1014
+          ],
+          "rereadLetter": true
+        },
+        "talk": {
+          "speaker": "ruby_clarke",
+          "portrait": "assets/seasons/season_08_sydney/characters/ruby_base.webp",
+          "goal": "Think about Cookie.",
+          "after": {
+            "lines": [
+              {
+                "by": "speaker",
+                "text": "Cockatoos are clever birds."
+              },
+              {
+                "by": "speaker",
+                "text": "Some even open bins all over Sydney!"
+              },
+              {
+                "by": "detective",
+                "text": "And Cookie hides her shiny things somewhere."
+              }
+            ]
+          }
+        },
+        "discovery": {
+          "type": "deduction",
+          "title": "COOKIE'S TREE",
+          "detail": "Her trail ends at the fig by Farm Cove. Where does she keep her things?"
+        }
+      }
+    },
+    {
+      "missionId": "s8_ep02_m3",
+      "slot": "m3",
+      "placeId": "s8_sydney.big_fig",
+      "puzzle": {
+        "paletteId": "scene_explore_choose",
+        "surface": "mission",
+        "engineTable": "explores",
+        "missionType": "multipleChoice",
+        "answerSpec": {
+          "answer": "high",
+          "options": [
+            {
+              "id": "low",
+              "label": "The low hollow by the roots",
+              "feedback": "Rain water fills this one. Cookie's is up high."
+            },
+            {
+              "id": "side",
+              "label": "The hollow on a side branch",
+              "feedback": "A possum sleeps here! Read the board again."
+            },
+            {
+              "id": "high",
+              "label": "The hollow high in the trunk"
+            }
+          ]
+        },
+        "assetNeeds": [
+          "s8_sydney.asset.c02_fig_explore",
+          "s8_sydney.asset.c02_hollow_low",
+          "s8_sydney.asset.c02_hollow_side",
+          "s8_sydney.asset.c02_hollow_high"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "Played as a look round (ExploreScene) at the big fig by Farm Cove: the ranger's board (the document) says the tree has three hollows: a possum's on a side branch, a low one full of rain water, Cookie's high in the trunk above the biggest branch. Once it is read, the trunk opens the choice board.",
+          "The three choice pictures are the same close view of the trunk; each shows one hollow: low by the roots with rain water; on a side branch with a sleepy brushtail possum; high in the trunk above the biggest branch. Told apart by place words (low, side branch, high above the biggest branch) and what is in them, never by colour.",
+          "Note spots: the twisting roots, Farm Cove's water with the Opera House across it, an ibis.",
+          "Areas, marks and guideAt read off the made fig_explore.webp on its 50-pixel grid sheet (2026-12-07): the blank ranger's board on its post left, the big roots across the grass, Farm Cove's water with the Opera House right, the ibis bottom right, the trunk with its hollows in the middle; guideAt on the leaves top left; no two areas overlap."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s8_ep02_c2",
+          "use": "textMention",
+          "note": "The trail led to the fig by Farm Cove."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s8_ep02_c3",
+        "evidence": "s8_ep02_e3"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "application",
+        "objective": "관리인 안내판(Cookie's hollow is high up, above the biggest branch.)을 읽고, 세 구멍(뿌리 옆, 곁가지, 줄기 높은 곳) 중 쿠키의 구멍을 고른다.",
+        "skill": "sentenceMeaning",
+        "expressions": [
+          "high in the trunk",
+          "above the biggest branch",
+          "on a side branch"
+        ]
+      },
+      "play": {
+        "title": "Cookie's Hollow",
+        "location": "THE BIG FIG, FARM COVE",
+        "story": [
+          "The big fig is as wide as a house.",
+          "Its roots twist over the grass like snakes.",
+          "High up, a white bird watches you."
+        ],
+        "letterIntro": "The ranger's board says:",
+        "letter": "COOKIE'S FIG TREE\nThis fig is over 100 years old.\nThree hollows are in it.\nA possum sleeps in the hollow on a side branch.\nRain water fills the low hollow by the roots.\nCookie's hollow is high up, above the biggest branch.",
+        "question": "Which hollow is Cookie's?",
+        "hints": [
+          "Start with the board by the path. Then look at the tree.",
+          "Not low, not on a side branch. Where is Cookie's?"
+        ],
+        "successMessage": "The hollow high in the trunk!",
+        "transition": [
+          "Jarrah climbs his ranger's ladder.",
+          "Out come bottle caps, foil and old spoons.",
+          "And one dark, round stone!"
+        ],
+        "mapX": 0.64,
+        "mapY": 0.4,
+        "clue": {
+          "title": "A Hollow Full of Shiny Things",
+          "value": "CAPS · FOIL · SPOONS · A DARK STONE",
+          "note": "Cookie's hollow is full of shiny things. Bottle caps, foil, old spoons, and one dark stone.",
+          "symbol": "gem"
+        },
+        "evidence": {
+          "name": "Cookie's Shiny Things",
+          "icon": "gem",
+          "description": "From Cookie's hollow: caps, foil, spoons and a dark stone.",
+          "inscription": "All shiny. All from bins and picnics."
+        },
+        "explore": {
+          "picture": {
+            "file": "assets/seasons/season_08_sydney/cases/case_02/fig_explore.webp",
+            "pixels": {
+              "width": 1536,
+              "height": 1024
+            },
+            "measuredOn": "sha256:b1323c0e3c2d7b27102b7aa9b0c141da8f05f3cfa5c1fe04878d39a130ff5971"
+          },
+          "place": "The big fig by Farm Cove",
+          "task": "Look around the tree. Find the ranger's board.",
+          "nextTask": "Now look at the tree and its hollows.",
+          "missLine": "Nothing here. Find the ranger's board first.",
+          "guideAt": [
+            300,
+            300
+          ],
+          "spots": [
+            {
+              "id": "board",
+              "kind": "document",
+              "title": "THE RANGER'S BOARD",
+              "label": "A board on a post by the path",
+              "areas": [
+                [
+                  50,
+                  440,
+                  270,
+                  880
+                ]
+              ],
+              "mark": [
+                165,
+                610
+              ]
+            },
+            {
+              "id": "roots",
+              "kind": "note",
+              "title": "THE ROOTS",
+              "label": "Big roots on the grass",
+              "areas": [
+                [
+                  330,
+                  700,
+                  1160,
+                  1000
+                ]
+              ],
+              "mark": [
+                750,
+                900
+              ],
+              "line": "Huge twisting roots. Seed shells lie between them."
+            },
+            {
+              "id": "cove",
+              "kind": "note",
+              "title": "FARM COVE",
+              "label": "The harbour water",
+              "areas": [
+                [
+                  1110,
+                  450,
+                  1536,
+                  690
+                ]
+              ],
+              "mark": [
+                1310,
+                610
+              ],
+              "line": "Farm Cove's water. The Opera House shines across it."
+            },
+            {
+              "id": "ibis",
+              "kind": "note",
+              "title": "AN IBIS",
+              "label": "A bird with a long beak",
+              "areas": [
+                [
+                  1170,
+                  700,
+                  1450,
+                  955
+                ]
+              ],
+              "mark": [
+                1330,
+                820
+              ],
+              "line": "An ibis looks for chips. It does not like shiny things."
+            },
+            {
+              "id": "tree",
+              "kind": "choice",
+              "title": "THE FIG TREE",
+              "label": "The trunk and branches",
+              "areas": [
+                [
+                  590,
+                  40,
+                  1100,
+                  690
+                ]
+              ],
+              "mark": [
+                850,
+                350
+              ],
+              "requires": "board",
+              "lockedLine": "Three hollows. Which one? Read the board first.",
+              "unreadLine": "Read the ranger's board first."
+            }
+          ],
+          "others": [
+            {
+              "label": "Leaves and sky",
+              "areas": [
+                [
+                  0,
+                  0,
+                  560,
+                  430
+                ]
+              ],
+              "line": "Green leaves and evening sky. Look at the tree."
+            }
+          ],
+          "choiceTitle": "THREE HOLLOWS",
+          "choiceHow": "Tap the hollow the board describes.",
+          "choicePixels": {
+            "width": 1536,
+            "height": 1024
+          },
+          "choices": [
+            {
+              "optionId": "low",
+              "picture": "assets/seasons/season_08_sydney/cases/case_02/hollow_low.webp",
+              "description": "a hollow low by the roots, full of rain water"
+            },
+            {
+              "optionId": "side",
+              "picture": "assets/seasons/season_08_sydney/cases/case_02/hollow_side.webp",
+              "description": "a hollow on a side branch, with a possum"
+            },
+            {
+              "optionId": "high",
+              "picture": "assets/seasons/season_08_sydney/cases/case_02/hollow_high.webp",
+              "description": "a hollow high up, above the biggest branch"
+            }
+          ],
+          "opening": [
+            20,
+            20,
+            1516,
+            1004
+          ]
+        },
+        "talk": {
+          "speaker": "jarrah_williams",
+          "portrait": "assets/seasons/season_08_sydney/characters/jarrah_base.webp",
+          "goal": "Find Cookie's hollow.",
+          "before": {
+            "lines": [
+              {
+                "by": "speaker",
+                "text": "Cockatoos keep their treasures in tree hollows."
+              },
+              {
+                "by": "speaker",
+                "text": "I'll get my ladder. You find the right hollow."
+              },
+              {
+                "by": "detective",
+                "text": "I'll read your board first."
+              }
+            ]
+          }
+        },
+        "discovery": {
+          "type": "evidenceFound",
+          "title": "COOKIE'S TREASURE",
+          "detail": "Caps, foil, spoons and one dark stone. Which one flashed at 4:02?",
+          "showEvidence": true
+        }
+      }
+    }
+  ],
+  "final": {
+    "missionId": "s8_ep02_final",
+    "slot": "final",
+    "placeId": "s8_sydney.big_fig",
+    "puzzle": {
+      "paletteId": "picture_choice",
+      "surface": "finalMission",
+      "engineTable": null,
+      "missionType": "imageChoice",
+      "answerSpec": {
+        "answer": "stone",
+        "options": [
+          {
+            "id": "cap",
+            "label": "A red bottle cap",
+            "feedback": "A cap is flat and red. The flash had three colours.",
+            "altText": "a flat red bottle cap",
+            "picture": "assets/seasons/season_08_sydney/cases/case_02/thing_cap.webp"
+          },
+          {
+            "id": "foil",
+            "label": "A ball of foil",
+            "feedback": "Foil is silver, not dark. Read your notes again.",
+            "altText": "a crumpled ball of silver foil",
+            "picture": "assets/seasons/season_08_sydney/cases/case_02/thing_foil.webp"
+          },
+          {
+            "id": "spoon",
+            "label": "An old spoon",
+            "feedback": "A spoon is long, not round. Read your notes again.",
+            "altText": "an old silver teaspoon",
+            "picture": "assets/seasons/season_08_sydney/cases/case_02/thing_spoon.webp"
+          },
+          {
+            "id": "stone",
+            "label": "A dark rainbow stone",
+            "altText": "a round dark stone with red, green and blue swirls",
+            "picture": "assets/seasons/season_08_sydney/objects/glass_stone.webp"
+          }
+        ]
+      },
+      "assetNeeds": [
+        "s8_sydney.asset.c02_thing_cap",
+        "s8_sydney.asset.c02_thing_foil",
+        "s8_sydney.asset.c02_thing_spoon",
+        "s8_sydney.asset.glass_stone"
+      ],
+      "status": "awaitingAssets",
+      "notes": [
+        "A picture choice with the names hidden: four shiny things from Cookie's hollow. The notes (from Case 01's e4) say the flash was red, green and blue, and the thing was round, dark and as big as a walnut. The cap is flat and one colour, the foil a crumpled silver ball, the spoon long: told apart by shape and size as well as colour.",
+        "The right picture is the base object objects/glass_stone.webp (e4's picture, The Rainbow Stone). It is glass, but nobody knows it yet: Case 03 tests it.",
+        "Its transition is the 02→03 handoff: Nan wants an opal expert at The Rocks to look at it."
+      ]
+    },
+    "clueInputs": [
+      {
+        "ref": "s8_ep01_e4",
+        "use": "answerDerivation",
+        "note": "At 4:02 everyone saw a red, green and blue flash."
+      },
+      {
+        "ref": "s8_ep02_c3",
+        "use": "textMention",
+        "note": "The hollow is full of shiny things."
+      },
+      {
+        "ref": "s8_ep01_c3",
+        "use": "textMention",
+        "note": "Nan must check the back for the Southern Cross."
+      }
+    ],
+    "clueOutputs": {
+      "evidence": "s8_ep02_e4"
+    },
+    "learning": {
+      "dependency": "essential",
+      "level": "application",
+      "objective": "공연 메모(It was round and dark, as big as a walnut.)를 읽고, 4시 2분에 빨강·초록·파랑으로 번쩍인 물건(검은 무지개 돌)을 그림에서 고른다.",
+      "skill": "vocabulary",
+      "expressions": [
+        "round and dark",
+        "as big as a walnut",
+        "red, green and blue"
+      ]
+    },
+    "play": {
+      "title": "What Made the Flash?",
+      "location": "THE BIG FIG, FARM COVE",
+      "story": [
+        "Jarrah lays Cookie's things on the grass.",
+        "Caps, foil, spoons, and one dark stone.",
+        "Ruby frowns. \"Which one did Max hold up?\""
+      ],
+      "letterIntro": "Your notes from the show:",
+      "letter": "At 4:02 PM, everyone saw a flash.\nThe flash was red, green and blue.\nMax held the thing up in his fingers.\nIt was round and dark, as big as a walnut.\nCookie took it in her beak.",
+      "question": "Which shiny thing made the 4:02 flash?",
+      "hints": [
+        "Read the notes: the colours, the shape, the size.",
+        "Which thing is round and dark, with three colours?"
+      ],
+      "successMessage": "The dark rainbow stone made the flash!",
+      "transition": [
+        "A dark stone with red, green and blue.",
+        "Is it the Rainbow Heart?",
+        "Ruby phones Nan Pearl.",
+        "\"Bring it to the opal shop at The Rocks. Tomorrow, ten o'clock!\""
+      ],
+      "mapX": 0.64,
+      "mapY": 0.4,
+      "evidence": {
+        "name": "The Rainbow Stone",
+        "icon": "gem",
+        "description": "A dark round stone from Cookie's hollow. It flashes red, green and blue.",
+        "inscription": "As big as a walnut. Is it the Rainbow Heart?"
+      },
+      "hideOptionNames": true,
+      "ending": [
+        {
+          "by": "speaker",
+          "text": "Cookie just liked the shine, I reckon.",
+          "speaker": "jarrah_williams",
+          "portrait": "assets/seasons/season_08_sydney/characters/jarrah_base.webp"
+        },
+        {
+          "by": "speaker",
+          "text": "Too easy! We got it back!",
+          "speaker": "ruby_clarke",
+          "portrait": "assets/seasons/season_08_sydney/characters/ruby_base.webp"
+        },
+        {
+          "by": "detective",
+          "text": "Maybe. Nan must check the back first.",
+          "evidence": "s8_ep02_e4"
+        },
+        {
+          "by": "speaker",
+          "text": "Remember: never feed wild birds, okay?",
+          "speaker": "jarrah_williams",
+          "portrait": "assets/seasons/season_08_sydney/characters/jarrah_base.webp"
+        },
+        {
+          "by": "narrator",
+          "text": "Is this stone really the Rainbow Heart?"
+        }
+      ]
+    }
+  },
+  "hook": "Follow a cheeky cockatoo to her secret treasure.",
+  "learningGoal": {
+    "title": "Showing proof, following a trail, place words",
+    "titleKo": "증거 보여 주기·흔적 따라가기·위치 말(high, low, side)"
+  },
+  "play": {
+    "objectives": [
+      "Find out who bird 18 is.",
+      "Follow Cookie's trail to her tree.",
+      "Find Cookie's hollow.",
+      "Find what made the 4:02 flash."
+    ],
+    "intro": [
+      "Saturday, 6 PM. The Royal Botanic Garden.",
+      "Giant fig trees and palm trees grow by the harbour.",
+      "It is still warm. Summer evenings are long here.",
+      "A ranger with binoculars walks over to you.",
+      "Ruby waves. \"G'day, Jarrah! We need your help!\""
+    ],
+    "caseSummary": "Bird 18 is Cookie, a cockatoo with a yellow crest. She loves shiny things and opens wheelie bins. She sleeps in a big fig by Farm Cove. A lid, a feather and shells led there. Her hollow is high in the trunk. It held caps, foil, spoons and one dark stone. The stone flashes red, green and blue.",
+    "place": "THE ROYAL BOTANIC GARDEN",
+    "keyWords": [
+      "cockatoo",
+      "hollow",
+      "fig",
+      "trail",
+      "shiny"
+    ],
+    "glossary": {
+      "botanic": "식물의(Botanic Garden 식물원)",
+      "ranger": "공원 관리인",
+      "binoculars": "쌍안경",
+      "gadigal": "가디갈(시드니 땅의 원래 주인인 원주민 부족)",
+      "country": "땅, 나라(Gadigal Country 가디갈 사람들의 땅)",
+      "cockatoo": "코카투(앵무새의 한 종류)",
+      "sulphur": "유황색(밝은 노란색)",
+      "crested": "볏이 있는",
+      "crest": "새의 볏",
+      "ibis": "따오기(시드니의 흰 새)",
+      "squawk": "꽥꽥 울다",
+      "beak": "부리",
+      "bin": "쓰레기통",
+      "wheelie": "바퀴 달린(wheelie bin 바퀴 쓰레기통)",
+      "chickens": "닭들(bin chicken 따오기 별명)",
+      "tag": "표, 꼬리표",
+      "cheeky": "장난꾸러기의",
+      "shiny": "반짝이는",
+      "caps": "병뚜껑",
+      "foil": "은박지",
+      "spoons": "숟가락",
+      "fig": "무화과나무",
+      "cove": "작은 만(Farm Cove 팜 코브)",
+      "bay": "만(바다가 육지로 들어온 곳)",
+      "harbour": "항구, 만",
+      "trail": "흔적, 지나간 길",
+      "lid": "뚜껑",
+      "feather": "깃털",
+      "seed": "씨앗",
+      "shells": "껍질",
+      "roots": "뿌리",
+      "twist": "구불구불 휘다",
+      "glasshouse": "온실",
+      "palm": "야자나무",
+      "hollow": "나무 구멍",
+      "trunk": "나무 줄기",
+      "branch": "나뭇가지",
+      "possum": "주머니여우(호주 동물)",
+      "ladder": "사다리",
+      "treasure": "보물",
+      "treasures": "보물들",
+      "wild": "야생의",
+      "feed": "먹이를 주다",
+      "flash": "번쩍임",
+      "walnut": "호두",
+      "frowns": "얼굴을 찌푸리다",
+      "reckon": "생각하다(호주 말)",
+      "lawn": "잔디밭",
+      "giant": "거대한",
+      "lays": "내려놓다",
+      "odd": "이상한",
+      "clever": "영리한",
+      "picnics": "소풍",
+      "chips": "감자칩",
+      "board": "안내판",
+      "rainbow": "무지개",
+      "opal": "오팔(보석)",
+      "flew": "날아갔다(fly의 과거)",
+      "took": "가져갔다(take의 과거)",
+      "led": "이끌었다(lead의 과거)",
+      "held": "들고 있었다, 담고 있었다(hold의 과거)",
+      "lies": "놓여 있다",
+      "fingers": "손가락",
+      "phones": "전화하다",
+      "pokes": "쿡 찌르다",
+      "favourite": "가장 좋아하는",
+      "proof": "증거",
+      "silver": "은색",
+      "found": "찾았다(find의 과거)",
+      "leaves": "나뭇잎들; 남기다(leave)",
+      "snakes": "뱀들",
+      "climbs": "오르다",
+      "hides": "숨기다",
+      "describes": "설명하다",
+      "bird": "새",
+      "cookie": "쿠키(앵무새 이름)",
+      "stone": "돌",
+      "garden": "정원",
+      "love": "얘야(다정한 호칭)",
+      "photo": "사진",
+      "wing": "날개",
+      "detective": "탐정",
+      "never": "한 번도 ~않다",
+      "eighteen": "18, 열여덟",
+      "opera": "오페라",
+      "stage": "무대",
+      "came": "왔다(come의 과거)",
+      "between": "~사이에",
+      "went": "갔다(go의 과거)",
+      "grass": "풀(sea grass = 해초)",
+      "lie": "놓여 있다",
+      "somewhere": "어딘가에",
+      "fills": "채우다",
+      "round": "둥근",
+      "cap": "모자",
+      "flat": "평평한(flat white 호주식 우유 커피)",
+      "made": "만들었다(make의 과거)",
+      "saw": "보았다(see의 과거)",
+      "shape": "모양",
+      "heart": "심장, 마음",
+      "nan": "할머니",
+      "rocks": "록스(The Rocks: 시드니의 옛 거리)",
+      "o'clock": "~시 정각",
+      "easy": "쉬운(Too easy! = 식은 죽 먹기!)",
+      "remember": "기억하다",
+      "secret": "비밀",
+      "summer": "여름",
+      "wave": "손을 흔들다",
+      "g'day": "안녕!(호주 인사)",
+      "crumpled": "구겨진",
+      "footprint": "발자국",
+      "teaspoon": "찻숟가락",
+      "gold": "금빛",
+      "shine": "빛나다",
+      "got": "받았다(get의 과거)",
+      "real": "진짜의"
+    }
+  },
+  "notes": [
+    "Season 8 Case 02 (planned, not generated). Facts from CASE_CONTRACT.md: Cookie, a sulphur-crested cockatoo with yellow wing tag 18, opens wheelie bins, loves shiny things, sleeps in the big Moreton Bay fig by Farm Cove with a hollow full of bottle caps, foil and spoons; the dark rainbow stone is in it (objects/glass_stone.webp).",
+    "Gives: c1 COOKIE, NUMBER 18 (M1), c2 THE TRAIL TO THE BIG FIG (M2), c3 A HOLLOW FULL OF SHINY THINGS (M3); e1 Cookie's Bird Card (objects/cookie_card.webp), e2 A White Feather (objects/white_feather.webp), e3 Cookie's Shiny Things (objects/shiny_things.webp), e4 The Rainbow Stone (base objects/glass_stone.webp).",
+    "Takes from Case 01: e2 Sam's Bird Photo and e4 4:02 PM (shown to Jarrah), c2 wing tag 18, e4 again for the final's flash. Nothing from further back.",
+    "Respect: Jarrah, a Gadigal ranger, welcomes visitors to Gadigal Country; no sacred objects or stories are used. Australian culture in the play: ibis 'bin chickens', wheelie bins, brushtail possum, G'day, reckon, Too easy, a long summer evening.",
+    "02→03 handoff: the final's transition sends Nan and the stone to the opal shop at The Rocks, Sunday 10 AM."
+  ]
+}
