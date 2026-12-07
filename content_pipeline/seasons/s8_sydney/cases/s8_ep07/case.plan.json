@@ -1,0 +1,1178 @@
+{
+  "schemaVersion": 1,
+  "caseId": "s8_ep07",
+  "seasonId": "s8_sydney",
+  "number": 7,
+  "actId": "act2",
+  "title": "Kevin's Christmas Show",
+  "synopsis": [
+    "A ferry to the zoo on Christmas Eve.",
+    "The magician says \"never\". His tent says something else."
+  ],
+  "goal": "Find Max at the zoo. Check his words against his tent.",
+  "characters": [
+    "ruby_clarke",
+    "brodie_walker",
+    "max_marvel"
+  ],
+  "locations": [
+    "taronga_zoo"
+  ],
+  "missions": [
+    {
+      "missionId": "s8_ep07_m1",
+      "slot": "m1",
+      "placeId": "s8_sydney.zoo_path",
+      "puzzle": {
+        "paletteId": "scene_explore_choose",
+        "surface": "mission",
+        "engineTable": "explores",
+        "missionType": "multipleChoice",
+        "answerSpec": {
+          "answer": "koalas",
+          "options": [
+            {
+              "id": "seals",
+              "label": "The tent next to the seal pool",
+              "feedback": "That tent is Seal Splash. Which tent is Kevin's Magic?"
+            },
+            {
+              "id": "kangaroos",
+              "label": "The tent by the kangaroos",
+              "feedback": "That tent is Bush Hop. Kevin's Magic is under gum trees."
+            },
+            {
+              "id": "koalas",
+              "label": "The tent under the koalas' gum trees"
+            }
+          ]
+        },
+        "assetNeeds": [
+          "s8_sydney.asset.c07_zoo_explore",
+          "s8_sydney.asset.c07_tent_koalas",
+          "s8_sydney.asset.c07_tent_kangaroos",
+          "s8_sydney.asset.c07_tent_seals",
+          "s8_sydney.asset.char_brodie_base"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "Played as a look round (ExploreScene) on a Taronga Zoo path after the ferry: the zoo's show board (the document) names three striped show tents by the animals next to them. Once it is read, the tents at the end of the path open the choice board.",
+          "The three tent pictures are the same striped tent; only what is next to it differs: koalas asleep in gum trees above it (Kevin's Magic), kangaroos lying in the shade of a grassy yard (Bush Hop), seals in a blue pool (Seal Splash). Told apart by the animals, never by colour. The note spots teach koala and kangaroo before the choice.",
+          "Australian culture in the play: the ferry across the harbour to Taronga, koalas sleeping in gum trees, kangaroos resting in the heat, Christmas Eve in summer.",
+          "Areas, marks and guideAt read off the made zoo_explore.webp on its 50-pixel grid sheet (2026-12-07): the blank show board left, two koalas in the gum tree, the harbour with the ferry, Opera House and Bridge, two kangaroos resting in the shade, the three striped tents at the end of the path; the path is the 'others' area and holds guideAt; no two areas overlap."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s8_ep06_e4",
+          "use": "textMention",
+          "note": "Brodie's hat book: Max Marvel bought a hat; Max's Christmas Eve show is at Taronga Zoo."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s8_ep07_c1",
+        "evidence": "s8_ep07_e1"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "application",
+        "objective": "동물원 공연 안내판(next to the seal pool, by the kangaroos, under the koalas' gum trees)을 읽고, 세 천막 그림 중 맥스의 공연 천막을 고른다.",
+        "skill": "grammarInContext",
+        "expressions": [
+          "next to the seal pool",
+          "by the kangaroos",
+          "under the koalas' gum trees"
+        ]
+      },
+      "play": {
+        "title": "A Tent Under the Gum Trees",
+        "location": "TARONGA ZOO",
+        "story": [
+          "The green and yellow ferry crosses the harbour.",
+          "Brodie points up the hill. \"Taronga Zoo, mate!\"",
+          "\"Max has a Christmas show here today,\" says Ruby."
+        ],
+        "letterIntro": "The zoo's show board says:",
+        "letter": "CHRISTMAS EVE SHOWS\nEach show has its own striped tent.\nSeal Splash, 10 AM: next to the seal pool.\nBush Hop, 10:30 AM: by the kangaroos.\nKevin's Magic, 11 AM: under the koalas' gum trees.",
+        "question": "Which tent is Max and Kevin's show?",
+        "hints": [
+          "Max's show is Kevin's Magic. Find it on the board.",
+          "Kevin's Magic is under trees. Which animals sleep in the trees?"
+        ],
+        "successMessage": "The tent under the koalas' gum trees!",
+        "transition": [
+          "Under the gum trees, a striped tent.",
+          "Children sit on the grass in the hot sun.",
+          "Max comes out with Kevin on his hand."
+        ],
+        "mapX": 0.62,
+        "mapY": 0.3,
+        "clue": {
+          "title": "Max's Show Tent",
+          "value": "UNDER THE KOALAS' GUM TREES",
+          "note": "Max's show tent is under the koalas' gum trees. His show is at 11 AM.",
+          "symbol": "map"
+        },
+        "evidence": {
+          "name": "Max's Show Tent",
+          "icon": "map",
+          "description": "A striped tent under the gum trees at Taronga Zoo. Koalas sleep above it.",
+          "inscription": "Kevin's Magic, 11 AM, Christmas Eve."
+        },
+        "explore": {
+          "picture": {
+            "file": "assets/seasons/season_08_sydney/cases/case_07/zoo_explore.webp",
+            "pixels": {
+              "width": 1536,
+              "height": 1024
+            },
+            "measuredOn": "sha256:4f046105d94dba6ad5dfa77b4cf404abc55f847a87fc8cc5d2db6a4084e0047f"
+          },
+          "place": "A path at Taronga Zoo",
+          "task": "Look around the path. Find the show board.",
+          "nextTask": "Which tent is Max's? Check the tents.",
+          "missLine": "Nothing here. Find the show board first.",
+          "guideAt": [
+            960,
+            850
+          ],
+          "spots": [
+            {
+              "id": "board",
+              "kind": "document",
+              "title": "THE SHOW BOARD",
+              "label": "A wooden board by the path",
+              "areas": [
+                [
+                  30,
+                  265,
+                  320,
+                  1000
+                ]
+              ],
+              "mark": [
+                190,
+                520
+              ]
+            },
+            {
+              "id": "ferry",
+              "kind": "note",
+              "title": "THE HARBOUR",
+              "label": "The harbour far below",
+              "areas": [
+                [
+                  700,
+                  200,
+                  1300,
+                  345
+                ]
+              ],
+              "mark": [
+                915,
+                290
+              ],
+              "line": "Our ferry, far below. The Opera House is tiny from here!"
+            },
+            {
+              "id": "koalas",
+              "kind": "note",
+              "title": "KOALAS",
+              "label": "Grey animals up in the trees",
+              "areas": [
+                [
+                  345,
+                  125,
+                  530,
+                  495
+                ]
+              ],
+              "mark": [
+                440,
+                320
+              ],
+              "line": "Koalas asleep in the gum trees. They sleep most of the day!"
+            },
+            {
+              "id": "kangaroos",
+              "kind": "note",
+              "title": "KANGAROOS",
+              "label": "Brown animals in the shade",
+              "areas": [
+                [
+                  495,
+                  550,
+                  890,
+                  675
+                ]
+              ],
+              "mark": [
+                700,
+                620
+              ],
+              "line": "Kangaroos rest in the shade. Too hot to hop today!"
+            },
+            {
+              "id": "tents",
+              "kind": "choice",
+              "title": "THE SHOW TENTS",
+              "label": "Striped tents at the end of the path",
+              "areas": [
+                [
+                  975,
+                  350,
+                  1460,
+                  580
+                ]
+              ],
+              "mark": [
+                1210,
+                480
+              ],
+              "requires": "board",
+              "lockedLine": "Three striped tents. Which one? Read the show board first.",
+              "unreadLine": "Read the show board first."
+            }
+          ],
+          "others": [
+            {
+              "label": "The path",
+              "areas": [
+                [
+                  700,
+                  720,
+                  1536,
+                  1024
+                ]
+              ],
+              "line": "A hot, sunny path. Look at the tents."
+            }
+          ],
+          "choiceTitle": "THREE SHOW TENTS",
+          "choiceHow": "Which tent is Kevin's Magic? Tap one tent.",
+          "choicePixels": {
+            "width": 1536,
+            "height": 1024
+          },
+          "choices": [
+            {
+              "optionId": "seals",
+              "picture": "assets/seasons/season_08_sydney/cases/case_07/tent_seals.webp",
+              "description": "a striped tent next to a blue pool, seals swimming"
+            },
+            {
+              "optionId": "kangaroos",
+              "picture": "assets/seasons/season_08_sydney/cases/case_07/tent_kangaroos.webp",
+              "description": "a striped tent by kangaroos in the shade"
+            },
+            {
+              "optionId": "koalas",
+              "picture": "assets/seasons/season_08_sydney/cases/case_07/tent_koalas.webp",
+              "description": "a striped tent under gum trees, koalas asleep above it"
+            }
+          ],
+          "opening": [
+            20,
+            20,
+            1516,
+            1004
+          ]
+        },
+        "talk": {
+          "speaker": "brodie_walker",
+          "portrait": "assets/seasons/season_08_sydney/characters/brodie_base.webp",
+          "goal": "Find Max's show.",
+          "before": {
+            "lines": [
+              {
+                "by": "speaker",
+                "text": "Max bought one of my green hats."
+              },
+              {
+                "by": "speaker",
+                "text": "And he asked where cockatoos sleep."
+              },
+              {
+                "by": "speaker",
+                "text": "Now he has a show here. Let's find him!"
+              },
+              {
+                "by": "detective",
+                "text": "First, let's read the show board."
+              }
+            ],
+            "finishLabel": "LOOK AROUND"
+          }
+        },
+        "discovery": {
+          "type": "newLead",
+          "title": "MAX'S SHOW TENT",
+          "detail": "Max and Kevin are here. Time for some questions."
+        }
+      }
+    },
+    {
+      "missionId": "s8_ep07_m2",
+      "slot": "m2",
+      "placeId": "s8_sydney.zoo_show_tent",
+      "puzzle": {
+        "paletteId": "evidence_talk",
+        "surface": "mission",
+        "engineTable": "talks",
+        "missionType": "examine",
+        "answerSpec": {
+          "answer": "max_words"
+        },
+        "assetNeeds": [
+          "s8_sydney.asset.zoo_path",
+          "s8_sydney.asset.char_max_base"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "A talk in which evidence is shown (TalkScene) outside Max's tent after his show (the zoo_path place picture as background). Max asks how we found him (show his show tent, s8_ep07_e1) and says he never bought a green hat (show Brodie's hat book, s8_ep06_e4). Then he says the two lies of the contract word for word: \"I never went to Bondi\" and \"I never fed a bird\", and tells his plan: the Southern Star, New Year's Day, 7 AM (c2).",
+          "Max is still not named the thief: he only says 'never'. His tent (M3) and the final show the lies."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s8_ep07_e1",
+          "use": "talkPresent",
+          "note": "Shown for 'How did you find me here?'."
+        },
+        {
+          "ref": "s8_ep06_e4",
+          "use": "talkPresent",
+          "note": "Brodie's hat book: one hat, Max Marvel. Shown for 'I never bought one!'."
+        },
+        {
+          "ref": "s8_ep07_c1",
+          "use": "textMention",
+          "note": "Max's show tent at the zoo."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s8_ep07_c2",
+        "evidence": "s8_ep07_e2"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "comprehension",
+        "objective": "맥스의 질문(How did you find me here? A green hat? I never bought one!)에 맞는 증거를 보여 주고, 그가 하는 말(I never went to Bondi. I never fed a bird.)과 배 일정(New Year's Day, 7 AM)을 듣는다.",
+        "skill": "sentenceMeaning",
+        "expressions": [
+          "I never went to Bondi.",
+          "I never fed a bird.",
+          "New Year's Day"
+        ]
+      },
+      "play": {
+        "title": "Max Says \"Never\"",
+        "location": "MAX'S SHOW TENT",
+        "story": [
+          "The show ends. The children clap and cheer.",
+          "Max bows low, with Kevin on his hand.",
+          "Brodie folds his arms. \"Ask him about my hat.\""
+        ],
+        "letterIntro": "Max says:",
+        "letter": "G'day, kids! Merry Christmas!\nKevin and I just finished our show.\nQuestions? Make them quick.\nAnd remember: nobody touches Kevin!",
+        "question": "What does Max say about Bondi and the bird?",
+        "hints": [
+          "Show the cards Max asks for. First the tent, then the hat.",
+          "Brodie's hat book is on the card Brodie Is Cleared."
+        ],
+        "successMessage": "Max says: never Bondi, never a bird!",
+        "transition": [
+          "Max walks off for lunch, Kevin on his hand.",
+          "\"He says 'never' a lot,\" says Brodie.",
+          "The wind lifts the flap of Max's tent."
+        ],
+        "orderFeedback": "Max wants to see a card. Which one fits?",
+        "mapX": 0.62,
+        "mapY": 0.3,
+        "clue": {
+          "title": "Max's Words",
+          "value": "\"NEVER BONDI · NEVER A BIRD\" · SHIP: 1 JAN, 7 AM",
+          "note": "Max says: \"I never went to Bondi. I never fed a bird.\" His ship sails on New Year's Day, 7 AM.",
+          "symbol": "letter"
+        },
+        "evidence": {
+          "name": "Max's Words",
+          "icon": "letter",
+          "description": "Ruby wrote down Max's words on Christmas Eve.",
+          "inscription": "\"I never went to Bondi. I never fed a bird.\""
+        },
+        "interview": {
+          "speaker": "max_marvel",
+          "portrait": "assets/seasons/season_08_sydney/characters/max_base.webp",
+          "goal": "Ask Max about the green hat.",
+          "opening": [
+            {
+              "by": "speaker",
+              "text": "G'day! Did you like the show?"
+            },
+            {
+              "by": "speaker",
+              "text": "Careful now. Nobody touches Kevin!"
+            },
+            {
+              "by": "detective",
+              "text": "We have some questions, Max."
+            }
+          ],
+          "questions": [
+            {
+              "id": "bird",
+              "text": "Did you feed a white cockatoo?",
+              "lines": [
+                {
+                  "by": "speaker",
+                  "text": "A cockatoo? I never fed a bird. Never!"
+                },
+                {
+                  "by": "speaker",
+                  "text": "Birds are noisy and messy."
+                },
+                {
+                  "by": "detective",
+                  "text": "Never? I will write that down."
+                }
+              ],
+              "requires": [
+                "p_hat"
+              ]
+            },
+            {
+              "id": "plans",
+              "text": "What will you do after Christmas?",
+              "lines": [
+                {
+                  "by": "speaker",
+                  "text": "I sail away on a big ship, the Southern Star."
+                },
+                {
+                  "by": "speaker",
+                  "text": "New Year's Day, at 7 AM. Goodbye, Sydney!"
+                },
+                {
+                  "by": "speaker",
+                  "text": "Now excuse me. Kevin and I want lunch."
+                }
+              ],
+              "requires": [
+                "p_tent"
+              ]
+            }
+          ],
+          "presents": [
+            {
+              "id": "p_tent",
+              "prompt": "Max asks: \"How did you find me here?\"",
+              "accepted": [
+                "s8_ep07_e1"
+              ],
+              "lines": [
+                {
+                  "by": "detective",
+                  "text": "Your tent is on the zoo's show board."
+                },
+                {
+                  "by": "detective",
+                  "text": "Under the koalas' gum trees."
+                },
+                {
+                  "by": "speaker",
+                  "text": "Ha! Everyone loves Kevin's Magic."
+                }
+              ],
+              "miss": "That card does not show Max's tent.",
+              "offered": [
+                "s8_ep06_e4",
+                "s8_ep07_e1"
+              ],
+              "tell": "Which card shows Max's show tent?",
+              "litAfter": 3
+            },
+            {
+              "id": "p_hat",
+              "prompt": "Max says: \"A green hat? I never bought one!\"",
+              "accepted": [
+                "s8_ep06_e4"
+              ],
+              "lines": [
+                {
+                  "by": "detective",
+                  "text": "Brodie's hat book says: one hat, Max Marvel."
+                },
+                {
+                  "by": "detective",
+                  "text": "You asked him where cockatoos sleep."
+                },
+                {
+                  "by": "speaker",
+                  "text": "Another Max, maybe. I never went to Bondi!"
+                }
+              ],
+              "miss": "That card is not about the green hat.",
+              "offered": [
+                "s8_ep07_e1",
+                "s8_ep06_e4"
+              ],
+              "tell": "Which card says who bought a green hat?",
+              "litAfter": 3,
+              "requires": [
+                "p_tent"
+              ]
+            }
+          ],
+          "finishWhen": [
+            "p_tent",
+            "p_hat",
+            "bird",
+            "plans"
+          ],
+          "finishLabel": "WRITE DOWN HIS WORDS"
+        },
+        "discovery": {
+          "type": "storyDiscovery",
+          "title": "NEVER, NEVER",
+          "detail": "No Bondi, no birds, says Max. Is it true?"
+        }
+      }
+    },
+    {
+      "missionId": "s8_ep07_m3",
+      "slot": "m3",
+      "placeId": "s8_sydney.prop_tent",
+      "puzzle": {
+        "paletteId": "dark_room_search",
+        "surface": "mission",
+        "engineTable": "investigations",
+        "missionType": "multipleChoice",
+        "answerSpec": {
+          "answer": "hat",
+          "options": [
+            {
+              "id": "hat",
+              "label": "The green hat on the coat rack"
+            },
+            {
+              "id": "bag",
+              "label": "The paper bag next to the mirror",
+              "feedback": "A Bright Glass bag is from The Rocks. Which find is from Bondi?"
+            },
+            {
+              "id": "seeds",
+              "label": "The seeds under the folding table",
+              "feedback": "Seeds come from any shop. Which find comes from Brodie's hut?"
+            },
+            {
+              "id": "contract",
+              "label": "The long paper in the open trunk",
+              "feedback": "That is Max's ship paper. Which find comes from Bondi?"
+            }
+          ]
+        },
+        "assetNeeds": [
+          "s8_sydney.asset.c07_tent_search",
+          "s8_sydney.asset.c07_find_hat",
+          "s8_sydney.asset.c07_find_glass_bag",
+          "s8_sydney.asset.c07_find_seeds",
+          "s8_sydney.asset.c07_find_contract"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "Played as a search (InvestigationScene) of Max's dim prop tent through the open flap, by Brodie's report of what he saw when the wind lifted it (on, next to, under, in). The four finds are cut-outs laid by the app: the green bucket hat with an empty pin hole on the coat rack, the Bright Glass paper bag next to the mirror, the half-empty bag of sunflower seeds with a white feather under the folding table, the Southern Star contract in the open trunk. Nothing is taken: they only look.",
+          "Brodie's words in the letter say again what Case 05 showed (his Board School hats are green with a gold kangaroo pin, sold at his hut on Bondi Beach), so the answer needs no card from two cases back. Ruby says again that Bright Glass sold the glass stone the bird took.",
+          "measured on the made picture's 50-px grid sheet (2026-12-07)"
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s8_ep07_c2",
+          "use": "textMention",
+          "note": "Max: \"I never went to Bondi. I never fed a bird.\""
+        },
+        {
+          "ref": "s8_ep06_e4",
+          "use": "answerDerivation",
+          "note": "Brodie's hat book: Max Marvel bought one of his hats."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s8_ep07_c3",
+        "evidence": "s8_ep07_e3"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "application",
+        "objective": "브로디가 본 것(on the coat rack, next to the mirror, under the folding table, in the open trunk)을 읽고 천막 그림에서 네 물건을 찾은 뒤, 맥스가 본다이에 갔다는 것을 보여 주는 물건(핀이 빠진 초록 모자)을 고른다.",
+        "skill": "grammarInContext",
+        "expressions": [
+          "on the coat rack",
+          "next to the mirror",
+          "under the folding table",
+          "in the open trunk"
+        ]
+      },
+      "play": {
+        "title": "Inside the Prop Tent",
+        "location": "MAX'S PROP TENT",
+        "story": [
+          "The tent flap is open. It is dim inside.",
+          "Ruby turns on her torch. \"We only look, okay?\"",
+          "Brodie whispers what he saw in the wind."
+        ],
+        "letterIntro": "Brodie saw inside when the flap blew open:",
+        "letter": "A green hat is on the coat rack.\nA paper bag is next to the mirror.\nA bag of seeds is under the folding table.\nA long paper is in the open trunk.\nBrodie says: \"My hats are green, with a kangaroo pin.\"\n\"I sell them at my hut on Bondi Beach.\"",
+        "question": "Which find shows that Max went to Bondi?",
+        "hints": [
+          "Each line says where a thing is. Find all four.",
+          "Max says no Bondi. What comes from Brodie's hut?"
+        ],
+        "successMessage": "Brodie's green hat, with its pin gone!",
+        "transition": [
+          "\"That's my Board School hat!\" says Brodie.",
+          "\"See the little hole? The pin is gone.\"",
+          "Ruby looks at the seeds. A white feather is in the bag."
+        ],
+        "mapX": 0.62,
+        "mapY": 0.3,
+        "clue": {
+          "title": "In Max's Tent",
+          "value": "A HAT WITH NO PIN · SEEDS · A BRIGHT GLASS BAG",
+          "note": "In Max's tent: a Board School hat with no pin. Sunflower seeds with a white feather. A Bright Glass bag.",
+          "symbol": "bag"
+        },
+        "evidence": {
+          "name": "The Things in Max's Tent",
+          "icon": "bag",
+          "description": "A green Board School hat with an empty pin hole. Sunflower seeds with a white feather. A Bright Glass paper bag.",
+          "inscription": "Seen in Max's tent, Christmas Eve."
+        },
+        "search": {
+          "picture": {
+            "file": "assets/seasons/season_08_sydney/cases/case_07/tent_search.webp",
+            "pixels": {
+              "width": 1536,
+              "height": 1024
+            },
+            "measuredOn": "sha256:e7f81824251ec9c60a7c050fc86f49c3b2f8f7072524a6bd2942dc4fe90bbdc8"
+          },
+          "task": "Find the four things Brodie saw.",
+          "documentTitle": "WHAT BRODIE SAW",
+          "missLine": "Nothing here. Read what Brodie saw again.",
+          "doneLine": "All four things are found!",
+          "arrival": [
+            "The tent smells of dust and old velvet.",
+            "Ruby's torch moves over the props."
+          ],
+          "guideAt": [
+            1400,
+            900
+          ],
+          "finds": [
+            {
+              "id": "hat",
+              "name": "The green hat",
+              "title": "A GREEN BUCKET HAT",
+              "reportLine": "A green hat is on the coat rack.",
+              "spot": "On the coat rack",
+              "areas": [
+                [
+                  55,
+                  75,
+                  225,
+                  210
+                ]
+              ],
+              "foundLine": "A green bucket hat. A tiny empty pin hole!",
+              "picture": {
+                "file": "assets/seasons/season_08_sydney/cases/case_07/find_hat.webp",
+                "pixels": {
+                  "width": 828,
+                  "height": 610
+                }
+              },
+              "at": [
+                140,
+                145
+              ],
+              "width": 170
+            },
+            {
+              "id": "bag",
+              "name": "The paper bag",
+              "title": "A BRIGHT GLASS BAG",
+              "reportLine": "A paper bag is next to the mirror.",
+              "spot": "Next to the mirror",
+              "areas": [
+                [
+                  730,
+                  570,
+                  850,
+                  720
+                ]
+              ],
+              "foundLine": "A paper bag from Bright Glass, at The Rocks!",
+              "picture": {
+                "file": "assets/seasons/season_08_sydney/cases/case_07/find_glass_bag.webp",
+                "pixels": {
+                  "width": 525,
+                  "height": 662
+                }
+              },
+              "at": [
+                790,
+                645
+              ],
+              "width": 110
+            },
+            {
+              "id": "seeds",
+              "name": "The bag of seeds",
+              "title": "SUNFLOWER SEEDS",
+              "reportLine": "A bag of seeds is under the folding table.",
+              "spot": "Under the folding table",
+              "areas": [
+                [
+                  990,
+                  750,
+                  1170,
+                  930
+                ]
+              ],
+              "foundLine": "Sunflower seeds, half gone. And a white feather!",
+              "picture": {
+                "file": "assets/seasons/season_08_sydney/cases/case_07/find_seeds.webp",
+                "pixels": {
+                  "width": 668,
+                  "height": 950
+                }
+              },
+              "at": [
+                1080,
+                840
+              ],
+              "width": 170
+            },
+            {
+              "id": "contract",
+              "name": "The long paper",
+              "title": "A SHIP PAPER",
+              "reportLine": "A long paper is in the open trunk.",
+              "spot": "In the open trunk",
+              "areas": [
+                [
+                  470,
+                  645,
+                  630,
+                  845
+                ]
+              ],
+              "foundLine": "Max's paper from the Southern Star. A little ship on top!",
+              "picture": {
+                "file": "assets/seasons/season_08_sydney/cases/case_07/find_contract.webp",
+                "pixels": {
+                  "width": 730,
+                  "height": 921
+                }
+              },
+              "at": [
+                550,
+                745
+              ],
+              "width": 150
+            }
+          ],
+          "spots": [
+            {
+              "label": "The mirror",
+              "areas": [
+                [
+                  520,
+                  150,
+                  810,
+                  460
+                ]
+              ],
+              "line": "A mirror with round bulbs. The bag is NEXT TO it."
+            },
+            {
+              "label": "The table top",
+              "areas": [
+                [
+                  985,
+                  480,
+                  1500,
+                  660
+                ]
+              ],
+              "line": "Cards and scarves on top. The seeds are UNDER the table."
+            },
+            {
+              "label": "The trunk lid",
+              "areas": [
+                [
+                  275,
+                  465,
+                  610,
+                  640
+                ]
+              ],
+              "line": "The lid of the trunk. The paper is IN the trunk."
+            },
+            {
+              "label": "The jackets",
+              "areas": [
+                [
+                  15,
+                  215,
+                  260,
+                  790
+                ]
+              ],
+              "line": "Max's shiny jackets. The hat is ON the rack, at the top."
+            }
+          ],
+          "opening": [
+            20,
+            20,
+            1516,
+            1004
+          ],
+          "inside": [
+            10,
+            10,
+            1526,
+            1014
+          ],
+          "startLabel": "SEARCH THE TENT"
+        },
+        "talk": {
+          "speaker": "ruby_clarke",
+          "portrait": "assets/seasons/season_08_sydney/characters/ruby_base.webp",
+          "goal": "Think about the finds.",
+          "after": {
+            "lines": [
+              {
+                "by": "speaker",
+                "text": "A bag from Bright Glass, at The Rocks."
+              },
+              {
+                "by": "speaker",
+                "text": "That stall sold the glass stone Cookie took!"
+              },
+              {
+                "by": "speaker",
+                "text": "And seeds with a white cockatoo feather."
+              },
+              {
+                "by": "detective",
+                "text": "Let's put his words next to his tent."
+              }
+            ]
+          }
+        },
+        "discovery": {
+          "type": "evidenceFound",
+          "title": "A HAT WITH NO PIN",
+          "detail": "He says no Bondi. But his hat is from Brodie's hut.",
+          "showEvidence": true
+        }
+      }
+    }
+  ],
+  "final": {
+    "missionId": "s8_ep07_final",
+    "slot": "final",
+    "placeId": "s8_sydney.prop_tent",
+    "puzzle": {
+      "paletteId": "text_choice",
+      "surface": "finalMission",
+      "engineTable": null,
+      "missionType": "multipleChoice",
+      "answerSpec": {
+        "answer": "bird",
+        "options": [
+          {
+            "id": "ship",
+            "label": "\"I sail on the Southern Star.\"",
+            "feedback": "His ship paper says the Southern Star too. That is true."
+          },
+          {
+            "id": "day",
+            "label": "\"I sail on New Year's Day, at 7 AM.\"",
+            "feedback": "His ship paper says New Year's Day, 7 AM. That is true."
+          },
+          {
+            "id": "bird",
+            "label": "\"I never fed a bird.\""
+          },
+          {
+            "id": "show",
+            "label": "\"Kevin and I just finished our show.\"",
+            "feedback": "Everyone saw the show at 11 AM. That is true."
+          }
+        ]
+      },
+      "assetNeeds": [],
+      "status": "ready",
+      "notes": [
+        "CONTRACT KIND CHANGED: the contract's grid has record_mismatch here, but the engine plays record_mismatch on missions only (plan_season check: surface_unsupported). The same comparison is played as text_choice, also a reading kind, so the season keeps 13 reading kinds: the letter puts Ruby's notes of Max's words (M2) next to Brodie's list of what is in the tent (M3), line by line; only the bird line does not match (\"I never fed a bird\" against seeds with a white cockatoo feather). The ship, day and time match the ship paper; the show everyone saw.",
+        "The Bondi lie was caught in M3 (the hat); this is the second lie. Together they are e4, Max Lied.",
+        "Its transition is the 07→08 handoff: Brodie says Archie, one of his nippers, filmed the trick in slow motion, and his family has Christmas lunch at Bondi tomorrow."
+      ]
+    },
+    "clueInputs": [
+      {
+        "ref": "s8_ep07_c2",
+        "use": "answerDerivation",
+        "note": "Max's words: never fed a bird; the Southern Star, New Year's Day, 7 AM."
+      },
+      {
+        "ref": "s8_ep07_c3",
+        "use": "answerDerivation",
+        "note": "In the tent: seeds with a white feather; the ship paper."
+      }
+    ],
+    "clueOutputs": {
+      "evidence": "s8_ep07_e4"
+    },
+    "learning": {
+      "dependency": "essential",
+      "level": "application",
+      "objective": "루비가 받아 적은 맥스의 말과 브로디가 적은 천막 목록을 줄마다 비교해, 사실이 아닌 맥스의 말(I never fed a bird.)을 고른다.",
+      "skill": "sentenceMeaning",
+      "expressions": [
+        "Max's words",
+        "I never fed a bird."
+      ]
+    },
+    "play": {
+      "title": "His Words and His Tent",
+      "location": "MAX'S PROP TENT",
+      "story": [
+        "Ruby opens her notepad. Brodie opens his hat book.",
+        "\"I wrote his words,\" says Ruby.",
+        "\"And I wrote what is in his tent,\" says Brodie."
+      ],
+      "letterIntro": "Ruby's notes, and Brodie's list:",
+      "letter": "MAX SAID:\nShip: \"I sail on the Southern Star.\"\nDay: \"New Year's Day, at 7 AM.\"\nBirds: \"I never fed a bird.\"\nIN HIS TENT:\nShip paper: Southern Star, New Year's Day, 7 AM.\nUnder the table: sunflower seeds, half gone.\nIn the seeds: a white cockatoo feather.",
+      "question": "Which of Max's words is not true?",
+      "hints": [
+        "Read each line of Max's words. Then find it in his tent.",
+        "His ship paper agrees with him. What about the seeds?"
+      ],
+      "successMessage": "\"I never fed a bird\" is not true!",
+      "transition": [
+        "Brodie pulls out his phone.",
+        "\"Archie, one of my nippers, was at the concert.\"",
+        "\"He filmed the whole trick in slow motion!\"",
+        "\"His family has Christmas lunch at Bondi tomorrow.\""
+      ],
+      "mapX": 0.62,
+      "mapY": 0.3,
+      "evidence": {
+        "name": "Max Lied",
+        "icon": "seal",
+        "description": "No Bondi? He has a Board School hat. No birds? He has seeds and a cockatoo feather.",
+        "inscription": "Two lies: Bondi and the bird."
+      },
+      "ending": [
+        {
+          "by": "speaker",
+          "text": "He bought my hat. And he fed Cookie.",
+          "speaker": "brodie_walker",
+          "portrait": "assets/seasons/season_08_sydney/characters/brodie_base.webp"
+        },
+        {
+          "by": "detective",
+          "text": "Max lied twice: about Bondi, and about the bird.",
+          "evidence": "s8_ep07_e4"
+        },
+        {
+          "by": "speaker",
+          "text": "But where is the real opal now?",
+          "speaker": "ruby_clarke",
+          "portrait": "assets/seasons/season_08_sydney/characters/ruby_base.webp"
+        },
+        {
+          "by": "narrator",
+          "text": "Did anyone see Max's hands at the trick?"
+        }
+      ]
+    }
+  },
+  "hook": "The magician says \"never\". His tent says something else.",
+  "learningGoal": {
+    "title": "Place words, a man's words and his tent compared",
+    "titleKo": "위치 표현·맥스의 말·두 기록 비교하기"
+  },
+  "play": {
+    "objectives": [
+      "Find Max's show tent.",
+      "Ask Max about the green hat.",
+      "Search Max's prop tent.",
+      "Compare his words with his tent."
+    ],
+    "intro": [
+      "Christmas Eve, 9 AM. Circular Quay.",
+      "It is hot and sunny. Christmas is in summer here!",
+      "Brodie is free now. He comes with you.",
+      "His hat book says Max Marvel bought a green hat.",
+      "And Max has a Christmas show at Taronga Zoo."
+    ],
+    "caseSummary": "On Christmas Eve you took the ferry to Taronga Zoo. Max's show tent is under the koalas' gum trees. Max said he never went to Bondi. He said he never fed a bird. His ship sails on New Year's Day, at 7 AM. His tent had a Board School hat with no pin. Also: seeds, a white feather and a Bright Glass bag. Max lied. Archie, a nipper, filmed the trick in slow motion.",
+    "place": "TARONGA ZOO, SYDNEY",
+    "keyWords": [
+      "ferry",
+      "koala",
+      "tent",
+      "never",
+      "feather"
+    ],
+    "glossary": {
+      "ferry": "페리(여객선)",
+      "harbour": "항구, 만",
+      "quay": "부두",
+      "circular": "원형의",
+      "taronga": "타롱가(시드니의 동물원)",
+      "zoo": "동물원",
+      "koala": "코알라",
+      "kangaroo": "캥거루",
+      "gum": "검트리(유칼립투스 나무)",
+      "asleep": "잠든",
+      "shade": "그늘",
+      "hop": "깡충 뛰다",
+      "yard": "마당, 울타리 친 곳",
+      "grassy": "풀이 많은",
+      "seal": "물개",
+      "splash": "첨벙",
+      "pool": "물웅덩이, 수영장",
+      "tent": "천막",
+      "striped": "줄무늬의",
+      "bush": "(호주의) 숲, 시골",
+      "magic": "마술",
+      "magician": "마술사",
+      "kevin": "케빈(맥스의 코알라 인형)",
+      "puppet": "손인형",
+      "touch": "만지다",
+      "g'day": "안녕!(호주식 인사)",
+      "mate": "친구(호주 말)",
+      "merry": "즐거운",
+      "cheer": "환호하다",
+      "clap": "박수 치다",
+      "bows": "절하다(인사하다)",
+      "fold": "접다, 팔짱을 끼다",
+      "cockatoo": "코카투(흰 앵무새)",
+      "feed": "먹이를 주다",
+      "fed": "먹이를 주었다(feed의 과거)",
+      "never": "한 번도 ~않다",
+      "noisy": "시끄러운",
+      "messy": "지저분한",
+      "excuse": "용서하다(Excuse me = 실례합니다)",
+      "bucket": "양동이(bucket hat = 벙거지 모자)",
+      "pin": "핀, 배지",
+      "hole": "구멍",
+      "empty": "빈",
+      "bondi": "본다이(시드니의 해변)",
+      "hut": "오두막",
+      "school": "학교(Board School = 서핑 학교)",
+      "bought": "샀다(buy의 과거)",
+      "sold": "팔았다(sell의 과거)",
+      "took": "가져갔다(take의 과거)",
+      "went": "갔다(go의 과거)",
+      "wrote": "썼다(write의 과거)",
+      "blew": "(바람이) 불었다(blow의 과거)",
+      "saw": "보았다(see의 과거)",
+      "found": "찾았다(find의 과거)",
+      "sail": "배를 타고 가다",
+      "ship": "배",
+      "southern": "남쪽의(Southern Star = 남십자성 배 이름)",
+      "plans": "계획",
+      "prop": "(무대) 소품",
+      "flap": "(천막) 문 자락",
+      "dim": "어두컴컴한",
+      "torch": "손전등",
+      "whispers": "속삭이다",
+      "wind": "바람",
+      "lifts": "들어 올리다",
+      "coat": "외투",
+      "rack": "걸이",
+      "mirror": "거울",
+      "bulbs": "전구",
+      "folding": "접이식의",
+      "trunk": "큰 상자(트렁크)",
+      "lid": "뚜껑",
+      "velvet": "벨벳(천)",
+      "dust": "먼지",
+      "jackets": "재킷",
+      "scarves": "스카프들(scarf의 복수)",
+      "scarf": "스카프",
+      "seeds": "씨앗",
+      "sunflower": "해바라기",
+      "feather": "깃털",
+      "half": "반",
+      "stall": "가판대",
+      "rocks": "바위(The Rocks = 시드니의 옛 거리)",
+      "glass": "유리",
+      "stone": "돌",
+      "lie": "거짓말(하다)",
+      "lied": "거짓말했다",
+      "twice": "두 번",
+      "true": "사실인",
+      "notepad": "메모장",
+      "nippers": "니퍼스(어린이 인명구조 교실)",
+      "filmed": "촬영했다",
+      "slow": "느린",
+      "motion": "동작(slow motion = 슬로모션)",
+      "concert": "공연",
+      "opal": "오팔(보석)",
+      "cookie": "쿠키(앵무새 이름)",
+      "detective": "탐정",
+      "trick": "속임수, 마술 트릭",
+      "nipper": "니퍼(어린이 인명구조원)",
+      "shiny": "반짝이는",
+      "remember": "기억하다",
+      "crosses": "건너다",
+      "christmas": "크리스마스",
+      "eve": "전날 밤(New Year's Eve: 12월 31일 밤)",
+      "else": "그 밖의",
+      "marvel": "마블(맥스의 무대 이름)",
+      "board": "게시판",
+      "grass": "풀(sea grass = 해초)",
+      "map": "지도",
+      "below": "아래에",
+      "opera": "오페라",
+      "asked": "물었다",
+      "bird": "새",
+      "kids": "아이들",
+      "nobody": "아무도 ~않다",
+      "book": "예약하다; 책",
+      "fit": "튼튼한(as fit as = ~만큼 튼튼한)",
+      "letter": "편지; 글자",
+      "careful": "조심하는",
+      "star": "별",
+      "goodbye": "작별",
+      "love": "얘야(다정한 호칭)",
+      "turn": "돌리다",
+      "sell": "팔다",
+      "smell": "냄새",
+      "round": "둥근",
+      "match": "맞다, 일치하다",
+      "agree": "의견이 같다",
+      "pull": "당기다",
+      "compare": "비교하다",
+      "summer": "여름",
+      "free": "비어 있는",
+      "real": "진짜의"
+    }
+  },
+  "notes": [
+    "Case 07 of Season 8, written to planning/CASE_CONTRACT.md: gives c1 MAX'S SHOW TENT (M1), c2 MAX'S WORDS (M2), c3 THE HAT WITH NO PIN, the seeds and the Bright Glass bag (M3), e4 Max Lied (final). Evidence: e1 Max's Show Tent (picture: the right tent choice), e2 Max's Words (ev_ruby_notepad), e3 The Things in Max's Tent (ev_tent_things), e4 Max Lied (ev_max_lied).",
+    "Takes s8_ep06_e4 (Brodie's hat book and Max's zoo show) in M1, M2 and M3. Kinds as the contract's grid (scene_explore_choose, evidence_talk, dark_room_search), except the final: text_choice instead of record_mismatch, which the engine plays on missions only (see the final's notes).",
+    "Older facts are said again in this case, not taken from cards two or more cases back: Brodie says his hats are green with a gold kangaroo pin and sold at his Bondi hut; Ruby says Bright Glass sold the glass stone Cookie took.",
+    "Australian culture: Christmas Eve in summer heat, the ferry across the harbour to Taronga Zoo, koalas asleep in gum trees, kangaroos in the shade, G'day and mate.",
+    "Archie is only named (Brodie's handoff); he first appears in Case 08."
+  ]
+}

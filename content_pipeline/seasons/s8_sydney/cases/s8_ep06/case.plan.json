@@ -1,0 +1,1029 @@
+{
+  "schemaVersion": 1,
+  "caseId": "s8_ep06",
+  "seasonId": "s8_sydney",
+  "number": 6,
+  "actId": "act2",
+  "title": "The Patrol Log",
+  "synopsis": [
+    "Brodie says he was on patrol at Bondi on Saturday.",
+    "Could he be at the Opera House at four?"
+  ],
+  "goal": "Find out where Brodie was at 4 PM on Saturday.",
+  "characters": [
+    "ruby_clarke",
+    "brodie_walker"
+  ],
+  "locations": [
+    "north_bondi_club"
+  ],
+  "missions": [
+    {
+      "missionId": "s8_ep06_m1",
+      "slot": "m1",
+      "placeId": "s8_sydney.surf_club",
+      "puzzle": {
+        "paletteId": "lens_inspect_word",
+        "surface": "mission",
+        "engineTable": "inspections",
+        "missionType": "wordInput",
+        "answerSpec": {
+          "answer": "IN",
+          "acceptedAnswers": [
+            "IN",
+            "in",
+            "In",
+            "SIGNED IN",
+            "signed in",
+            "ON PATROL",
+            "on patrol"
+          ]
+        },
+        "assetNeeds": [
+          "s8_sydney.asset.c06_club_lens"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "Played under the glass (InspectScene) on the surf club's long table: the patrol radio, a pile of old logs from last summer, the patrol caps on pegs, and this summer's patrol log lying open at Saturday (the match: the letter's line 'This summer's log lies open on the table'). Its right-hand page, Brodie's line, is the label (locked until the log is found): IN 2:55 PM, OUT 5:05 PM, signed by Kylie the captain. A second line under it, also signed by Kylie: 'MON–FRI: NIPPERS COACH, 3:30–4:30 PM, signed Kylie.' (the weekday alibi for the Monday-to-Friday 4 PM feeding). The typed answer stays IN: the question is Saturday 4 PM.",
+          "The word typed answers the letter's last line: at 4 PM, between 2:55 PM and 5:05 PM, Brodie was IN (on patrol). OUT is the trap.",
+          "The log's pages are blank in the picture; the game writes the lines. measured on the made picture's 50-px grid sheet (2026-12-07)"
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s8_ep05_e4",
+          "use": "answerDerivation",
+          "note": "Brodie says he was on patrol at North Bondi, 3 to 5 PM."
+        },
+        {
+          "ref": "s8_ep05_c2",
+          "use": "textMention",
+          "note": "He wanted the opal sold: still a suspect."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s8_ep06_c1",
+        "evidence": "s8_ep06_e1"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "application",
+        "objective": "클럽 규칙(Sign IN when your patrol starts. Sign OUT when it ends.)을 읽고, 순찰 기록의 브로디 줄(IN 2:55 PM, OUT 5:05 PM)을 돋보기로 찾아 오후 4시에 그가 IN이었는지 OUT이었는지 쓴다.",
+        "skill": "vocabulary",
+        "expressions": [
+          "sign in",
+          "sign out"
+        ]
+      },
+      "play": {
+        "title": "Brodie's Line",
+        "location": "THE NORTH BONDI SURF CLUB",
+        "story": [
+          "Tuesday, 8 AM. The surf club smells of salt.",
+          "Boards stand in racks. Caps hang on pegs.",
+          "Ruby leads you to the long table."
+        ],
+        "letterIntro": "The club rule, and Brodie's words:",
+        "letter": "CLUB RULE: Every lifesaver signs the patrol log.\nSign IN when your patrol starts.\nSign OUT when it ends.\nThis summer's log lies open on the table.\nBRODIE: I was on patrol at 4 PM on Saturday.\nAt 4 PM on Saturday, was Brodie IN or OUT?",
+        "question": "At 4 PM on Saturday, was Brodie IN or OUT?",
+        "prompt": "AT 4 PM, BRODIE WAS __",
+        "hints": [
+          "Find this summer's log. Then read Brodie's line.",
+          "Is 4 PM after 2:55 PM? Is it before 5:05 PM?"
+        ],
+        "successMessage": "IN! At 4 PM, Brodie was on patrol.",
+        "transition": [
+          "IN at 2:55 PM. OUT at 5:05 PM.",
+          "Kylie, the patrol captain, signed his line.",
+          "\"A log is good,\" says Ruby. \"People are better.\""
+        ],
+        "feedback": {
+          "OUT": "His OUT time is 5:05 PM. Is 4 PM before that?",
+          "HOME": "The log says IN at 2:55 PM. Read his line again.",
+          "BONDI": "Yes, at Bondi. But was he IN or OUT?"
+        },
+        "orderFeedback": "Check the spelling. Read the club rule again.",
+        "mapX": 0.87,
+        "mapY": 0.58,
+        "clue": {
+          "title": "The Patrol Log",
+          "value": "BRODIE · IN 2:55 PM · OUT 5:05 PM",
+          "note": "Brodie signed in at 2:55 PM. He signed out at 5:05 PM. On weekdays he coaches the nippers, 3:30 to 4:30 PM.",
+          "symbol": "letter"
+        },
+        "evidence": {
+          "name": "Saturday's Patrol Log",
+          "icon": "letter",
+          "description": "The North Bondi patrol log. Saturday's patrol and the weekday nippers.",
+          "inscription": "Brodie Walker. IN 2:55 PM. OUT 5:05 PM. Weekdays: nippers, 3:30–4:30 PM."
+        },
+        "inspect": {
+          "picture": {
+            "file": "assets/seasons/season_08_sydney/cases/case_06/club_lens.webp",
+            "pixels": {
+              "width": 1536,
+              "height": 1024
+            },
+            "measuredOn": "sha256:b570fe541383d53276edcb5e3a5c3f7f296ca33eea4c9558697b2a473c17705e"
+          },
+          "place": "The surf club table",
+          "task": "Find this summer's patrol log.",
+          "nextTask": "Now tap the right page and read Brodie's line.",
+          "dragGuide": "Move the glass over the table.",
+          "tapGuide": "Or tap a thing.",
+          "missLine": "Nothing here. Look at the things on the table.",
+          "spots": [
+            {
+              "id": "radio",
+              "kind": "exhibit",
+              "title": "THE RADIO",
+              "label": "A radio on the left",
+              "areas": [
+                [
+                  195,
+                  490,
+                  330,
+                  795
+                ]
+              ],
+              "line": "The patrol radio. The tower calls the club on it.",
+              "checks": [
+                0
+              ]
+            },
+            {
+              "id": "old_logs",
+              "kind": "exhibit",
+              "title": "OLD LOGS",
+              "label": "A pile of old books",
+              "areas": [
+                [
+                  345,
+                  505,
+                  705,
+                  815
+                ]
+              ],
+              "line": "Old logs from last summer. Every line is signed.",
+              "checks": [
+                0
+              ]
+            },
+            {
+              "id": "caps",
+              "kind": "exhibit",
+              "title": "PATROL CAPS",
+              "label": "Caps on pegs",
+              "areas": [
+                [
+                  355,
+                  40,
+                  1165,
+                  480
+                ]
+              ],
+              "line": "Red and yellow patrol caps. Lifesavers wear them on the tower.",
+              "checks": [
+                4
+              ]
+            },
+            {
+              "id": "log",
+              "kind": "match",
+              "title": "THIS SUMMER'S LOG",
+              "label": "An open book, left page",
+              "areas": [
+                [
+                  730,
+                  585,
+                  1095,
+                  875
+                ]
+              ],
+              "line": "This summer's patrol log, open at Saturday!",
+              "checks": [
+                0,
+                3
+              ]
+            },
+            {
+              "id": "brodie_line",
+              "kind": "label",
+              "title": "BRODIE'S LINE",
+              "label": "An open book, right page",
+              "areas": [
+                [
+                  1100,
+                  585,
+                  1480,
+                  875
+                ]
+              ],
+              "line": "Brodie Walker. IN: 2:55 PM. OUT: 5:05 PM. MON–FRI: NIPPERS COACH, 3:30–4:30 PM, signed Kylie.",
+              "checks": [
+                1,
+                2,
+                4
+              ],
+              "requires": "log",
+              "lockedLine": "A page of names and times. Find this summer's log first."
+            }
+          ],
+          "labelTitle": "BRODIE'S LINE",
+          "labelRoom": "THE NORTH BONDI SURF CLUB",
+          "labelWorn": "IN: 2:55 PM. OUT: 5:05 PM. Signed by Kylie, the captain.\nMON–FRI: NIPPERS COACH, 3:30–4:30 PM, signed Kylie.",
+          "taskLine": 5,
+          "lensAt": [
+            760,
+            960
+          ],
+          "inside": [
+            20,
+            20,
+            1516,
+            1004
+          ],
+          "labelPicture": "assets/seasons/season_08_sydney/objects/patrol_log.webp"
+        },
+        "talk": {
+          "speaker": "brodie_walker",
+          "portrait": "assets/seasons/season_08_sydney/characters/brodie_base.webp",
+          "goal": "Check Brodie's patrol.",
+          "before": {
+            "lines": [
+              {
+                "by": "speaker",
+                "text": "I sign the log every patrol. Every time!"
+              },
+              {
+                "by": "speaker",
+                "text": "Go on. Read Saturday's page."
+              },
+              {
+                "by": "detective",
+                "text": "We will. A log tells the truth."
+              }
+            ]
+          }
+        },
+        "discovery": {
+          "type": "clueFound",
+          "title": "SIGNED IN AT 2:55",
+          "detail": "The log says Brodie was on patrol at 4 PM. Who saw him there?"
+        }
+      }
+    },
+    {
+      "missionId": "s8_ep06_m2",
+      "slot": "m2",
+      "placeId": "s8_sydney.surf_club",
+      "puzzle": {
+        "paletteId": "witness_compare",
+        "surface": "mission",
+        "engineTable": "dialogues",
+        "missionType": "multipleChoice",
+        "answerSpec": {
+          "answer": "bondi",
+          "options": [
+            {
+              "id": "bondi",
+              "label": "At North Bondi"
+            },
+            {
+              "id": "opera",
+              "label": "At the Opera House",
+              "feedback": "Kylie and Gus both saw him somewhere else. Where?"
+            },
+            {
+              "id": "bus",
+              "label": "On a bus to the city",
+              "feedback": "Both saw him at the beach. Read their answers."
+            }
+          ]
+        },
+        "assetNeeds": [
+          "s8_sydney.asset.surf_club",
+          "s8_sydney.asset.c06_kylie_base",
+          "s8_sydney.asset.c06_gus_base"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "Played as a talk (DialogueScene) in the surf club, the place picture surf_club.webp as background. Kylie, the patrol captain, and Gus, the ice-cream van man, agree: Brodie was at North Bondi on Saturday afternoon. Only that pair says the same thing about where he was; their other answers differ.",
+          "Heard after the deduction (then): Kylie's time (4:05 PM, a rescue) and Gus's time (4:10 PM, an ice block), which complete c2 KYLIE AND GUS. Kylie's 'what' answer adds the weekday alibi: he coaches her nippers at Bondi every weekday, 3:30 to 4:30 PM.",
+          "Kylie and Gus are not season characters: each has a portrait in assets_part_s8_ep06.json."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s8_ep05_e4",
+          "use": "textMention",
+          "note": "Brodie's story: on patrol at North Bondi."
+        },
+        {
+          "ref": "s8_ep06_c1",
+          "use": "textMention",
+          "note": "Kylie signed his line in the log."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s8_ep06_c2",
+        "evidence": "s8_ep06_e2"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "comprehension",
+        "objective": "카일리와 거스에게 같은 질문(Where was Brodie on Saturday afternoon?)을 하고, 같은 곳(at North Bondi)을 말한 두 진술을 찾는다. 이어서 두 사람이 본 시각(4:05, 4:10)을 듣는다.",
+        "skill": "sentenceMeaning",
+        "expressions": [
+          "all afternoon",
+          "at 4:05 PM"
+        ]
+      },
+      "play": {
+        "title": "Who Saw Brodie?",
+        "location": "THE NORTH BONDI SURF CLUB",
+        "story": [
+          "Kylie is the patrol captain. She runs the tower.",
+          "Gus sells ice cream from a van by the club.",
+          "Both were at the beach on Saturday afternoon."
+        ],
+        "letterIntro": "Your notes say:",
+        "letter": "Ask Kylie and Gus the same questions.\nFind two answers that agree about Brodie.",
+        "question": "Where was Brodie on Saturday afternoon?",
+        "hints": [
+          "Ask both people where Brodie was.",
+          "Two answers name the same place. Which place?"
+        ],
+        "successMessage": "Both saw Brodie at North Bondi!",
+        "transition": [
+          "Kylie saw him at 4:05 PM. Gus saw him at 4:10 PM.",
+          "Brodie grins. \"Told you, mate!\"",
+          "Ruby looks at the bus stop outside."
+        ],
+        "mapX": 0.87,
+        "mapY": 0.58,
+        "clue": {
+          "title": "Kylie and Gus",
+          "value": "4:05 PM A RESCUE · 4:10 PM AN ICE BLOCK",
+          "note": "Kylie saw Brodie at Bondi at 4:05 PM. Gus saw him at 4:10 PM.",
+          "symbol": "whistle"
+        },
+        "evidence": {
+          "name": "Kylie and Gus",
+          "icon": "whistle",
+          "description": "Two people saw Brodie at North Bondi on Saturday.",
+          "inscription": "4:05 PM, a rescue. 4:10 PM, an ice block."
+        },
+        "dialogue": {
+          "place": "THE NORTH BONDI SURF CLUB",
+          "background": "assets/seasons/season_08_sydney/locations/surf_club.webp",
+          "goal": "Where was Brodie? Find out.",
+          "how": "Ask each person. Their answers go in your notebook.",
+          "guide": "Talk to a person.",
+          "questions": [
+            {
+              "id": "where",
+              "text": "Where was Brodie on Saturday afternoon?"
+            },
+            {
+              "id": "when",
+              "text": "What time did you see him?"
+            },
+            {
+              "id": "what",
+              "text": "What was he doing?"
+            }
+          ],
+          "witnesses": [
+            {
+              "id": "kylie",
+              "name": "Kylie",
+              "title": "THE PATROL CAPTAIN",
+              "portrait": "assets/seasons/season_08_sydney/characters/kylie_base.webp",
+              "description": "a patrol captain with a whistle and a radio",
+              "greeting": "G'day. I run the patrol here.",
+              "answers": {
+                "where": {
+                  "line": "At North Bondi, on my tower. All afternoon.",
+                  "thing": "at north bondi"
+                },
+                "when": {
+                  "line": "At 4:05 PM, a rescue. I wrote it down.",
+                  "thing": "at 4:05 pm"
+                },
+                "what": {
+                  "line": "He coaches my nippers here. Every weekday, 3:30 to 4:30 PM.",
+                  "thing": "nippers every weekday"
+                }
+              }
+            },
+            {
+              "id": "gus",
+              "name": "Gus",
+              "title": "THE ICE CREAM MAN",
+              "portrait": "assets/seasons/season_08_sydney/characters/gus_base.webp",
+              "description": "a smiling man with an ice cream van",
+              "greeting": "Ice block, mate? No? Then ask away!",
+              "answers": {
+                "where": {
+                  "line": "Right here at North Bondi, by my van.",
+                  "thing": "at north bondi"
+                },
+                "when": {
+                  "line": "At 4:10 PM. My van clock said so.",
+                  "thing": "at 4:10 pm"
+                },
+                "what": {
+                  "line": "He bought a lemon ice block. Still wet!",
+                  "thing": "an ice block"
+                }
+              }
+            }
+          ],
+          "deduction": {
+            "topic": "where",
+            "pair": [
+              "kylie.where",
+              "gus.where"
+            ],
+            "then": [
+              "kylie.when",
+              "gus.when"
+            ],
+            "askLine": "Ask a question.",
+            "anotherLine": "Ask another person.",
+            "readyLine": "Compare two answers.",
+            "compareGoal": "Find two people who agree about Brodie.",
+            "compareHow": "Tap two answers, side by side.",
+            "matchLine": "Both saw Brodie at North Bondi.",
+            "offTopicLine": "These answers are not about the place.",
+            "checkLine": "Where was Brodie? Look for it.",
+            "differentLine": "These two do not agree.",
+            "retryLine": "Try another pair.",
+            "thenGoal": "When did they see him? Find out.",
+            "thenHow": "Ask Kylie and Gus about the time.",
+            "doneLine": "Kylie at 4:05 PM. Gus at 4:10 PM.",
+            "notesLine": "Your notes are ready."
+          }
+        },
+        "talk": {
+          "speaker": "ruby_clarke",
+          "portrait": "assets/seasons/season_08_sydney/characters/ruby_base.webp",
+          "goal": "Think about the times.",
+          "after": {
+            "lines": [
+              {
+                "by": "speaker",
+                "text": "A rescue at 4:05. An ice block at 4:10."
+              },
+              {
+                "by": "detective",
+                "text": "The trick was at 4:00. At the Opera House."
+              },
+              {
+                "by": "speaker",
+                "text": "How far is the Opera House from here?"
+              }
+            ]
+          }
+        },
+        "discovery": {
+          "type": "deduction",
+          "title": "SEEN AT BONDI AT FOUR",
+          "detail": "Kylie and Gus saw Brodie at the beach. Could he get to the stage?"
+        }
+      }
+    },
+    {
+      "missionId": "s8_ep06_m3",
+      "slot": "m3",
+      "placeId": "s8_sydney.surf_club",
+      "puzzle": {
+        "paletteId": "number_entry",
+        "surface": "mission",
+        "engineTable": null,
+        "missionType": "numberCode",
+        "answerSpec": {
+          "answer": "0442",
+          "codeLength": 4,
+          "codeFormat": "time"
+        },
+        "assetNeeds": [],
+        "status": "ready",
+        "notes": [
+          "A time worked out from the words: say Brodie left the stage at 4:02 PM, when Cookie took the stone (Case 01); the bus between the Opera House and Bondi takes 40 minutes (the timetable card at the club's bus stop). So the earliest he could reach Bondi is 4:42 PM (HHMM 0442). But Kylie saw him at Bondi at 4:05 PM (c2): he could not have been at the stage (c3).",
+          "Traps: 0402 (Cookie), 0400 (the trick), 0440 (from 4:00, not 4:02), 0405 (Kylie), 0450 (from 4:10), 0502 (one hour), 1642 (24-hour form)."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s8_ep06_c2",
+          "use": "answerDerivation",
+          "note": "Kylie saw Brodie at Bondi at 4:05 PM; Cookie took the stone at 4:02 PM."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s8_ep06_c3",
+        "evidence": "s8_ep06_e3"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "application",
+        "objective": "버스 시간표(The bus takes 40 minutes.)와 쿠키가 돌을 가져간 시각(4:02 PM)을 읽고, 브로디가 무대에서 떠났다면 본다이에 가장 빨리 닿는 시각(4:42)을 네 자리 숫자로 넣는다. 카일리는 4:05에 그를 본다이에서 보았다.",
+        "skill": "sentenceMeaning",
+        "expressions": [
+          "takes 40 minutes",
+          "add 40 minutes"
+        ]
+      },
+      "play": {
+        "title": "Forty Minutes by Bus",
+        "location": "THE NORTH BONDI SURF CLUB",
+        "story": [
+          "A blue city bus stops outside the club.",
+          "Ruby reads the timetable card at the stop.",
+          "\"Let us do the maths,\" she says."
+        ],
+        "letterIntro": "The bus stop card, and your notes:",
+        "letter": "THE OPERA HOUSE TO BONDI BEACH\nThe bus takes 40 minutes.\n\nYOUR NOTES\nThe trick was at 4:00 PM.\nCookie took the stone at 4:02 PM.\nKylie saw Brodie at Bondi at 4:05 PM.",
+        "question": "Say Brodie left the stage at 4:02 PM. The bus takes 40 minutes. When could he reach Bondi? Type four numbers.",
+        "hints": [
+          "Start at 4:02 PM. Cookie took the stone then.",
+          "Add 40 minutes to 4:02 PM."
+        ],
+        "successMessage": "4:42 PM. But Kylie saw him at Bondi at 4:05!",
+        "transition": [
+          "The stage at 4:02, Bondi at 4:05? Too fast!",
+          "Brodie was at Bondi, not at the stage.",
+          "Brodie sits down. \"Fair go. I told you!\""
+        ],
+        "feedback": {
+          "0402": "At 4:02 PM, Cookie took the stone. Add the bus ride.",
+          "0400": "At 4:00 PM, the trick began. Start from 4:02 PM.",
+          "0440": "Start from 4:02 PM, not 4:00 PM.",
+          "0405": "At 4:05 PM, Kylie saw him at Bondi. Start from 4:02 PM.",
+          "0450": "Start from 4:02 PM, not 4:10 PM.",
+          "0502": "That is one hour. The ride is only 40 minutes.",
+          "1642": "Yes, 4:42 PM! But type it as 0442."
+        },
+        "orderFeedback": "Good numbers, but the order is wrong. Hours first.",
+        "mapX": 0.87,
+        "mapY": 0.58,
+        "clue": {
+          "title": "40 Minutes by Bus",
+          "value": "AT BONDI 4:42 PM AT THE EARLIEST",
+          "note": "The bus ride is 40 minutes. From the stage at 4:02, Bondi is 4:42. Kylie saw him at 4:05.",
+          "symbol": "ticket"
+        },
+        "evidence": {
+          "name": "The Bondi Bus",
+          "icon": "ticket",
+          "description": "The bus between Bondi and the Opera House takes 40 minutes.",
+          "inscription": "4:02 PM at the stage. 4:42 PM at Bondi."
+        },
+        "talk": {
+          "speaker": "ruby_clarke",
+          "portrait": "assets/seasons/season_08_sydney/characters/ruby_base.webp",
+          "goal": "Check the bus.",
+          "before": {
+            "lines": [
+              {
+                "by": "speaker",
+                "text": "I take this bus to the city every week."
+              },
+              {
+                "by": "speaker",
+                "text": "It is never fast. Not in summer!"
+              },
+              {
+                "by": "detective",
+                "text": "Then let us count the minutes."
+              }
+            ]
+          }
+        },
+        "discovery": {
+          "type": "deduction",
+          "title": "TOO FAR AT FOUR",
+          "detail": "At 4 PM Brodie was always at Bondi. Not on Saturday, not on any weekday."
+        }
+      }
+    }
+  ],
+  "final": {
+    "missionId": "s8_ep06_final",
+    "slot": "final",
+    "placeId": "s8_sydney.surf_club",
+    "puzzle": {
+      "paletteId": "evidence_talk",
+      "surface": "finalMission",
+      "engineTable": "talks",
+      "missionType": "examine",
+      "answerSpec": {
+        "answer": "brodie_cleared"
+      },
+      "assetNeeds": [
+        "s8_sydney.asset.surf_club",
+        "s8_sydney.asset.char_brodie_base"
+      ],
+      "status": "awaitingAssets",
+      "notes": [
+        "Played as a talk in which evidence is shown (TalkScene) in the surf club: Brodie asks the detective to show where he was at 4 PM (the patrol log, e1), who saw him (Kylie and Gus, e2) and whether he could reach the Opera House in time (the bus, e3). He is cleared (e4). The patrol log (e1) also has his weekday line: he coaches the nippers 3:30 to 4:30 PM, so he could not feed Cookie at the stage Monday to Friday either.",
+        "Then, asked who else bought a green hat, he opens his hat book: 'Saturday, a week before the concert: one hat. Max Marvel.' Max asked him where cockatoos sleep. Max does a Christmas Eve show at Taronga Zoo. These are told in the talk and kept in e4 (the hat book), which Case 07 takes.",
+        "The background is the place picture surf_club.webp. Its ending is the 06→07 handoff: Max's Christmas Eve show at Taronga Zoo."
+      ]
+    },
+    "clueInputs": [
+      {
+        "ref": "s8_ep05_c3",
+        "use": "textMention",
+        "note": "The bench pin is from a Board School hat: so who else bought one?"
+      },
+      {
+        "ref": "s8_ep06_c1",
+        "use": "answerDerivation",
+        "note": "IN 2:55 PM, OUT 5:05 PM; weekdays, nippers 3:30 to 4:30 PM."
+      },
+      {
+        "ref": "s8_ep06_c2",
+        "use": "answerDerivation",
+        "note": "Kylie at 4:05 PM, Gus at 4:10 PM."
+      },
+      {
+        "ref": "s8_ep06_c3",
+        "use": "answerDerivation",
+        "note": "40 minutes by bus: from the stage at 4:02, Bondi at 4:42 at the earliest; Kylie saw him at 4:05."
+      },
+      {
+        "ref": "s8_ep06_e1",
+        "use": "talkPresent",
+        "note": "Shown for 'Where was I at 4 PM?'."
+      },
+      {
+        "ref": "s8_ep06_e2",
+        "use": "talkPresent",
+        "note": "Shown for 'Who saw me there?'."
+      },
+      {
+        "ref": "s8_ep06_e3",
+        "use": "talkPresent",
+        "note": "Shown for 'Could I get to the Opera House?'."
+      }
+    ],
+    "clueOutputs": {
+      "evidence": "s8_ep06_e4"
+    },
+    "learning": {
+      "dependency": "essential",
+      "level": "application",
+      "objective": "브로디의 질문(Where was I at 4 PM? Who saw me there? Could I get to the Opera House?)에 맞는 증거(순찰 기록, 카일리와 거스, 버스)를 보여 주며 그의 혐의를 풀고, 모자 장부(one hat: Max Marvel)를 듣는다.",
+      "skill": "sentenceMeaning",
+      "expressions": [
+        "Where was I at 4 PM?",
+        "one hat"
+      ]
+    },
+    "play": {
+      "title": "Brodie Is Cleared",
+      "location": "THE NORTH BONDI SURF CLUB",
+      "story": [
+        "Brodie puts his hat book on the table.",
+        "\"Show me, detective. Am I the thief?\"",
+        "Ruby squeezes his arm."
+      ],
+      "letterIntro": "Your notebook says:",
+      "letter": "The trick was at 4:00 PM on Saturday.\nThe feeder came Monday to Friday at 4 PM.\nThe feeder wore a Board School hat.\nBrodie owns Board School.\nBut where was Brodie at 4 PM?",
+      "question": "Show Brodie where he was on Saturday.",
+      "hints": [
+        "Show the patrol log first.",
+        "Then show Kylie and Gus, and then the bus."
+      ],
+      "successMessage": "Brodie is not the thief!",
+      "transition": [
+        "Brodie was at Bondi at 4, every day. He is cleared.",
+        "His hat book names one buyer: Max Marvel.",
+        "On Christmas Eve, Max has a show at Taronga Zoo.",
+        "Ruby grins. \"We will take the ferry!\""
+      ],
+      "orderFeedback": "Read Brodie's question again. Which card has the answer?",
+      "mapX": 0.87,
+      "mapY": 0.58,
+      "evidence": {
+        "name": "Brodie Is Cleared",
+        "icon": "key",
+        "description": "Brodie was at Bondi at 4 PM, Saturday and weekdays. His hat book names a buyer.",
+        "inscription": "A week before the concert: one hat, Max Marvel."
+      },
+      "interview": {
+        "speaker": "brodie_walker",
+        "portrait": "assets/seasons/season_08_sydney/characters/brodie_base.webp",
+        "goal": "Show Brodie that he is not the thief.",
+        "opening": [
+          {
+            "by": "speaker",
+            "text": "I wanted Nan to sell. But I would never steal!"
+          },
+          {
+            "by": "detective",
+            "text": "Let me check my notebook."
+          }
+        ],
+        "questions": [
+          {
+            "id": "hatbook",
+            "text": "Who else bought a Board School hat?",
+            "lines": [
+              {
+                "by": "speaker",
+                "text": "I write every hat in my hat book."
+              },
+              {
+                "by": "speaker",
+                "text": "Saturday, a week before the concert. One hat."
+              },
+              {
+                "by": "speaker",
+                "text": "The buyer was Max Marvel!"
+              },
+              {
+                "by": "speaker",
+                "text": "He asked me where cockatoos sleep."
+              },
+              {
+                "by": "speaker",
+                "text": "Max has a Christmas Eve show at Taronga Zoo."
+              }
+            ],
+            "requires": [
+              "p_bus"
+            ]
+          }
+        ],
+        "presents": [
+          {
+            "id": "p_log",
+            "prompt": "Brodie asks: \"Where was I at 4 PM?\"",
+            "accepted": [
+              "s8_ep06_e1"
+            ],
+            "lines": [
+              {
+                "by": "detective",
+                "text": "On patrol. You signed in at 2:55 PM."
+              },
+              {
+                "by": "speaker",
+                "text": "And out at 5:05 PM. Every time!"
+              },
+              {
+                "by": "speaker",
+                "text": "And on weekdays I coach the nippers at 4."
+              }
+            ],
+            "miss": "That card is not the patrol log.",
+            "offered": [
+              "s8_ep06_e1",
+              "s8_ep05_e2"
+            ],
+            "tell": "Which card has his IN and OUT times?"
+          },
+          {
+            "id": "p_seen",
+            "prompt": "Brodie asks: \"Who saw me there?\"",
+            "accepted": [
+              "s8_ep06_e2"
+            ],
+            "lines": [
+              {
+                "by": "detective",
+                "text": "Kylie at 4:05 PM. Gus at 4:10 PM."
+              },
+              {
+                "by": "speaker",
+                "text": "The rescue! And my lemon ice block."
+              }
+            ],
+            "miss": "That card does not name people who saw him.",
+            "offered": [
+              "s8_ep06_e3",
+              "s8_ep06_e2"
+            ],
+            "tell": "Kylie and Gus saw him.",
+            "requires": [
+              "p_log"
+            ]
+          },
+          {
+            "id": "p_bus",
+            "prompt": "Brodie asks: \"Could I get to the Opera House?\"",
+            "accepted": [
+              "s8_ep06_e3"
+            ],
+            "lines": [
+              {
+                "by": "detective",
+                "text": "No. The ride is 40 minutes long."
+              },
+              {
+                "by": "detective",
+                "text": "From the stage at 4:02, you reach Bondi at 4:42."
+              },
+              {
+                "by": "detective",
+                "text": "But Kylie saw you at Bondi at 4:05."
+              },
+              {
+                "by": "speaker",
+                "text": "So I am not the man in the hat!"
+              }
+            ],
+            "miss": "That card is not about the bus.",
+            "offered": [
+              "s8_ep06_e3",
+              "s8_ep05_e3"
+            ],
+            "tell": "The bus card has the minutes.",
+            "requires": [
+              "p_seen"
+            ]
+          }
+        ],
+        "finishWhen": [
+          "p_log",
+          "p_seen",
+          "p_bus",
+          "hatbook"
+        ],
+        "finishLabel": "THANK BRODIE"
+      },
+      "ending": [
+        {
+          "by": "speaker",
+          "text": "So I am cleared? Fair dinkum?",
+          "speaker": "brodie_walker",
+          "portrait": "assets/seasons/season_08_sydney/characters/brodie_base.webp"
+        },
+        {
+          "by": "speaker",
+          "text": "Cleared! Saturday and every weekday, he was at Bondi.",
+          "speaker": "ruby_clarke",
+          "portrait": "assets/seasons/season_08_sydney/characters/ruby_base.webp"
+        },
+        {
+          "by": "detective",
+          "text": "And your hat book points at Max Marvel.",
+          "evidence": "s8_ep06_e4"
+        },
+        {
+          "by": "speaker",
+          "text": "I will ring Nan. She will be so happy.",
+          "speaker": "brodie_walker",
+          "portrait": "assets/seasons/season_08_sydney/characters/brodie_base.webp"
+        },
+        {
+          "by": "narrator",
+          "text": "Why did a magician ask where cockatoos sleep?"
+        }
+      ]
+    }
+  },
+  "hook": "Was Brodie really on the tower at four?",
+  "learningGoal": {
+    "title": "Reading a log, agreeing answers and adding times",
+    "titleKo": "기록 읽기·같은 진술 찾기·시간 더하기"
+  },
+  "play": {
+    "objectives": [
+      "Read Brodie's line in the patrol log.",
+      "Find who saw Brodie.",
+      "Work out the bus time.",
+      "Show Brodie he is not the thief."
+    ],
+    "intro": [
+      "Tuesday, 8 AM. North Bondi Surf Club, Sydney.",
+      "Brodie says he was on patrol on Saturday.",
+      "From 3 to 5 PM, on the tower.",
+      "Lifesavers sign a patrol log for every patrol.",
+      "Ruby pushes open the club door. \"G'day, team!\""
+    ],
+    "caseSummary": "The patrol log says Brodie signed in at 2:55 PM. He signed out at 5:05 PM. On weekdays he coaches nippers, 3:30 to 4:30 PM. Kylie saw him at a rescue at 4:05 PM. Gus sold him an ice block at 4:10 PM. The bus from the Opera House takes 40 minutes. Leaving the stage at 4:02, he reaches Bondi at 4:42. So Brodie was not at the stage. He is cleared. His hat book says Max Marvel bought a green hat. Max asked where cockatoos sleep. Max has a show at Taronga Zoo on Christmas Eve.",
+    "place": "NORTH BONDI SURF CLUB, SYDNEY",
+    "keyWords": [
+      "patrol log",
+      "sign in",
+      "rescue",
+      "bus",
+      "cleared"
+    ],
+    "glossary": {
+      "asked": "물었다",
+      "block": "덩어리(ice block = 막대 얼음과자)",
+      "bought": "샀다(buy의 과거)",
+      "buyer": "산 사람",
+      "captain": "대장",
+      "cleared": "혐의가 풀린",
+      "cockatoo": "코카투(흰 앵무새)",
+      "cockatoos": "코카투들(흰 앵무새)",
+      "concert": "음악회",
+      "count": "세다",
+      "dinkum": "진짜(fair dinkum = 정말이야)",
+      "earliest": "가장 이른",
+      "eve": "전날 밤(Christmas Eve = 크리스마스 이브)",
+      "fair": "공정한(fair go = 공평하게 봐 줘)",
+      "feed": "먹이를 주다",
+      "feeder": "먹이를 주는 사람",
+      "ferry": "여객선, 페리",
+      "g'day": "안녕(호주식 인사)",
+      "glass": "유리",
+      "grins": "활짝 웃다",
+      "kid": "아이",
+      "left": "왼쪽",
+      "lemon": "레몬",
+      "lifesaver": "인명 구조원",
+      "lifesavers": "인명 구조원들",
+      "log": "기록, 일지",
+      "logs": "기록, 일지",
+      "magician": "마술사",
+      "mate": "친구(호주 말)",
+      "maths": "계산, 수학",
+      "minutes": "분",
+      "patrol": "순찰",
+      "pegs": "옷걸이 못",
+      "racks": "거치대",
+      "radio": "무전기",
+      "reach": "도착하다",
+      "rescue": "구조",
+      "ring": "전화하다",
+      "rule": "규칙",
+      "salt": "소금",
+      "saw": "보았다(see의 과거)",
+      "sign": "서명하다(sign in = 들어왔다고 적다)",
+      "signed": "서명했다",
+      "sold": "팔았다(sell의 과거)",
+      "spelling": "철자",
+      "squeezes": "꼭 쥐다",
+      "stage": "무대",
+      "steal": "훔치다",
+      "stone": "돌",
+      "summer": "여름",
+      "swam": "헤엄쳤다(swim의 과거)",
+      "thief": "도둑",
+      "timetable": "시간표",
+      "told": "말했다(tell의 과거)",
+      "took": "가져갔다(take의 과거)",
+      "tower": "감시탑",
+      "trick": "마술, 속임수",
+      "truth": "진실",
+      "van": "승합차",
+      "wore": "썼다, 입었다(wear의 과거)",
+      "ride": "(차를) 타고 가기",
+      "bondi": "본다이(시드니의 해변)",
+      "opera": "오페라",
+      "surf": "파도타기",
+      "smell": "냄새",
+      "board": "게시판",
+      "caps": "병뚜껑",
+      "hang": "걸려 있다",
+      "lies": "놓여 있다",
+      "letter": "편지; 글자",
+      "book": "예약하다; 책",
+      "match": "맞다, 일치하다",
+      "detective": "탐정",
+      "somewhere": "어딘가에",
+      "else": "그 밖의",
+      "run": "운영하다; 달리다(run sheet 진행표)",
+      "sell": "팔다",
+      "ice": "얼음",
+      "agree": "의견이 같다",
+      "notebook": "수첩",
+      "wrote": "썼다(write의 과거)",
+      "clock": "시계",
+      "compare": "비교하다",
+      "cookie": "쿠키(앵무새 이름)",
+      "began": "시작했다(begin의 과거)",
+      "order": "순서",
+      "wrong": "틀린, 잘못된",
+      "never": "한 번도 ~않다",
+      "school": "학교(Board School = 서핑 학교)",
+      "marvel": "마블(맥스의 무대 이름)",
+      "christmas": "크리스마스",
+      "taronga": "타롱가(시드니의 동물원)",
+      "zoo": "동물원",
+      "key": "열쇠",
+      "nan": "할머니",
+      "exhibit": "전시회",
+      "whistle": "호루라기",
+      "weekday": "평일",
+      "coach": "코치, 가르치다",
+      "nippers": "어린이 인명구조 교실 아이들",
+      "came": "왔다(come의 과거)",
+      "real": "진짜의"
+    }
+  },
+  "notes": [
+    "Season 8 Case 06 (planned, not generated). Takes s8_ep05_e4 (M1: Brodie's story, 3 to 5 PM; M2 mention), s8_ep05_c2 (M1 mention), s8_ep05_c3 (final mention), s8_ep05_e2 and s8_ep05_e3 (offered as wrong cards in the final's talk). Gives c1 THE PATROL LOG (M1), c2 KYLIE AND GUS (M2), c3 40 MINUTES BY BUS (M3); e1 Saturday's Patrol Log, e2 Kylie and Gus, e3 The Bondi Bus, e4 Brodie Is Cleared + his hat book (final).",
+    "Kinds as the contract grid: lens_inspect_word, witness_compare, number_entry, evidence_talk (one reading puzzle).",
+    "05→06: opens Tuesday 8 AM at the North Bondi Surf Club. 06→07: Brodie's hat book names Max Marvel; Max's Christmas Eve show at Taronga Zoo.",
+    "Australian culture in the play: the volunteer patrol and its log, the red and yellow patrol caps, a rescue, the ice-cream van's ice block, the city bus, G'day, mate, Fair go, Fair dinkum. Kylie and Gus are made up, each with a portrait. mapX/mapY are planned positions on the Sydney map."
+  ]
+}

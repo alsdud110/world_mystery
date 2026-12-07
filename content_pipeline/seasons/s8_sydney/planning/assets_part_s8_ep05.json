@@ -1,0 +1,202 @@
+[
+  {
+    "assetId": "s8_sydney.asset.c05_bondi_explore",
+    "type": "scene",
+    "use": "puzzle",
+    "subject": "s8_sydney.c05_bondi_explore",
+    "caseIds": [
+      "s8_ep05"
+    ],
+    "description": "M1's look round: Bondi Beach on a Monday morning, the notice board, the flags, the tower, the sunscreen station and three surf school huts.",
+    "prompt": "Bondi Beach in Sydney on a sunny summer morning, seen from the sand looking along the beach. On the far left by sandstone steps (4 to 20 percent of the width, 25 to 62 percent of the height), a tall wooden notice board on two posts with a plain blank white panel. Left of centre by the water's edge (31 to 47 percent of the width, 29 to 55 percent of the height), two red and yellow lifesaving flags on poles stuck in the sand, a stretch of calm water between them. In the middle (51 to 65 percent of the width, 18 to 55 percent of the height), a lifesaver tower on stilts with a small roof. Lower left on the sand (21 to 34 percent of the width, 62 to 88 percent of the height), a small free sunscreen station: a post with a big pump bottle of sunscreen. On the right, further along the sand (70 to 99 percent of the width, 29 to 70 percent of the height), a row of three small wooden surf school huts side by side, surfboards leaning on them, each with a small hanging sign. The open golden sand in the lower middle (36 to 69 percent of the width, 61 to 88 percent of the height) is empty with footprints. Far away, children in red and yellow caps run by the waves, small. No close people, no text, letters or numbers anywhere.",
+    "stylePreset": "sydney_scene",
+    "width": 1536,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_08_sydney/cases/case_05/bondi_explore.webp",
+    "references": [
+      "s8_sydney.asset.bondi_sand"
+    ],
+    "status": "planned",
+    "notes": [
+      "Drawn for M1's look round; the beach's look from the place picture bondi_sand.webp (referenced), with this layout. The huts' signs may stay small here: the choice board shows each hut large. The notice board stays blank: the game writes it.",
+      "UNMEASURED: the areas in s8_ep05_m1's play.explore are where this prompt puts things; measure them on the made picture."
+    ]
+  },
+  {
+    "assetId": "s8_sydney.asset.c05_hut_kangaroo",
+    "type": "scene",
+    "use": "puzzle",
+    "subject": "s8_ep05_e1",
+    "caseIds": [
+      "s8_ep05"
+    ],
+    "description": "M1's right choice and e1: Brodie's Board School hut, a kangaroo standing on a wave on its sign, green bucket hats on hooks.",
+    "prompt": "The front of a small wooden surf school hut on Bondi Beach in bright morning light, seen straight on: weathered blue-grey boards, an open door, three surfboards leaning on the left, a row of hooks on the right with green cotton bucket hats hanging on them. Above the door, a large hanging wooden sign, cream, painted in the middle with one big gold kangaroo standing upright on a curling blue wave, like a surfer. Golden sand in front. No people, no text, letters or numbers anywhere.",
+    "stylePreset": "sydney_scene",
+    "width": 1536,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_08_sydney/cases/case_05/hut_kangaroo.webp",
+    "references": [],
+    "status": "planned",
+    "notes": [
+      "Drawn first; the two wrong huts are drawn from it. Its kangaroo on a wave matches the kangaroo pin (objects/kangaroo_pin.webp). Also the picture of evidence s8_ep05_e1."
+    ]
+  },
+  {
+    "assetId": "s8_sydney.asset.c05_hut_dolphin",
+    "type": "scene",
+    "use": "puzzle",
+    "subject": "s8_sydney.c05_hut_dolphin",
+    "caseIds": [
+      "s8_ep05"
+    ],
+    "description": "M1's wrong choice: the same hut with a dolphin on a wave on its sign.",
+    "prompt": "The same picture exactly (the same hut, boards, door, surfboards, hooks and hats, light, colours and positions), with only one change: the sign's animal is now one big gold dolphin leaping over the same curling blue wave, the same size, in the same place. No people, no text, letters or numbers anywhere.",
+    "stylePreset": "sydney_scene",
+    "width": 1536,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_08_sydney/cases/case_05/hut_dolphin.webp",
+    "references": [
+      "s8_sydney.asset.c05_hut_kangaroo"
+    ],
+    "status": "planned"
+  },
+  {
+    "assetId": "s8_sydney.asset.c05_hut_turtle",
+    "type": "scene",
+    "use": "puzzle",
+    "subject": "s8_sydney.c05_hut_turtle",
+    "caseIds": [
+      "s8_ep05"
+    ],
+    "description": "M1's wrong choice: the same hut with a turtle on a wave on its sign.",
+    "prompt": "The same picture exactly (the same hut, boards, door, surfboards, hooks and hats, light, colours and positions), with only one change: the sign's animal is now one big gold sea turtle swimming on the same curling blue wave, the same size, in the same place. No people, no text, letters or numbers anywhere.",
+    "stylePreset": "sydney_scene",
+    "width": 1536,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_08_sydney/cases/case_05/hut_turtle.webp",
+    "references": [
+      "s8_sydney.asset.c05_hut_kangaroo"
+    ],
+    "status": "planned"
+  },
+  {
+    "assetId": "s8_sydney.asset.c05_hat_board",
+    "type": "object",
+    "use": "puzzle",
+    "subject": "s8_ep05_e3",
+    "caseIds": [
+      "s8_ep05"
+    ],
+    "description": "M3's right choice and e3: a Board School green bucket hat, its gold pin a kangaroo standing on a little wave.",
+    "prompt": "A green cotton bucket hat seen from the front, with a small shiny gold pin on the band: a kangaroo standing upright on a little curling wave, like a surfer. Close view, the pin large and clear on the front, on a plain sandy-cream background. No people, no text, letters or numbers anywhere.",
+    "stylePreset": "object",
+    "width": 1536,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_08_sydney/cases/case_05/hat_board.webp",
+    "references": [
+      "s8_sydney.asset.green_hat"
+    ],
+    "status": "planned",
+    "notes": [
+      "Drawn from the base green_hat.webp (referenced): the same hat. Its pin is the kangaroo pin of objects/kangaroo_pin.webp. Also the picture of evidence s8_ep05_e3."
+    ]
+  },
+  {
+    "assetId": "s8_sydney.asset.c05_hat_cork",
+    "type": "object",
+    "use": "puzzle",
+    "subject": "s8_sydney.c05_hat_cork",
+    "caseIds": [
+      "s8_ep05"
+    ],
+    "description": "M3's wrong choice: a souvenir cork hat, its gold pin a kangaroo sitting down, no wave.",
+    "prompt": "A brown bush hat with wine corks hanging on strings all round its brim, a traditional Australian souvenir, seen from the front, with a small shiny gold pin on the band: a kangaroo sitting down on its tail, with no wave under it. Close view, the pin large and clear on the front, on a plain sandy-cream background. No people, no text, letters or numbers anywhere.",
+    "stylePreset": "object",
+    "width": 1536,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_08_sydney/cases/case_05/hat_cork.webp",
+    "references": [],
+    "status": "planned"
+  },
+  {
+    "assetId": "s8_sydney.asset.c05_hat_dolphin",
+    "type": "object",
+    "use": "puzzle",
+    "subject": "s8_sydney.c05_hat_dolphin",
+    "caseIds": [
+      "s8_ep05"
+    ],
+    "description": "M3's wrong choice: a blue cap, its gold pin a dolphin on a little wave.",
+    "prompt": "A plain blue baseball cap seen from the front, with a small shiny gold pin on the front: a dolphin leaping over a little curling wave. Close view, the pin large and clear on the front, on a plain sandy-cream background. No people, no text, letters or numbers anywhere.",
+    "stylePreset": "object",
+    "width": 1536,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_08_sydney/cases/case_05/hat_dolphin.webp",
+    "references": [],
+    "status": "planned"
+  },
+  {
+    "assetId": "s8_sydney.asset.c05_hat_koala",
+    "type": "object",
+    "use": "puzzle",
+    "subject": "s8_sydney.c05_hat_koala",
+    "caseIds": [
+      "s8_ep05"
+    ],
+    "description": "M3's wrong choice: a straw sun hat, its gold pin a koala.",
+    "prompt": "A wide straw sun hat seen from the front, with a small shiny gold pin on its band: a round koala sitting and hugging a little branch. Close view, the pin large and clear on the front, on a plain sandy-cream background. No people, no text, letters or numbers anywhere.",
+    "stylePreset": "object",
+    "width": 1536,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_08_sydney/cases/case_05/hat_koala.webp",
+    "references": [],
+    "status": "planned"
+  },
+  {
+    "assetId": "s8_sydney.asset.ev_school_money",
+    "type": "object",
+    "use": "puzzle",
+    "subject": "s8_ep05_e2",
+    "caseIds": [
+      "s8_ep05",
+      "s8_ep06"
+    ],
+    "description": "Brodie's money worry: an old cracked surfboard, a bucket under a leaking roof and an empty money tin.",
+    "prompt": "Inside a small wooden surf hut: an old surfboard with a long crack and tape on it leaning on the wall, a red bucket on the floor catching drips from a hole in the roof, and a small open tin money box on a shelf, empty. Plain light background. No letters or numbers.",
+    "stylePreset": "object",
+    "width": 1024,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_08_sydney/objects/school_money.webp",
+    "references": [],
+    "status": "planned"
+  },
+  {
+    "assetId": "s8_sydney.asset.ev_patrol_tower",
+    "type": "object",
+    "use": "puzzle",
+    "subject": "s8_ep05_e4",
+    "caseIds": [
+      "s8_ep05",
+      "s8_ep06"
+    ],
+    "description": "Brodie's story: the patrol at North Bondi, the lifesaver tower and the red and yellow flags on a sunny afternoon.",
+    "prompt": "A lifesaver tower on stilts on a golden beach on a sunny afternoon, two red and yellow flags on poles in the sand in front of it, a yellow rescue board lying on the sand, the sea bright blue behind. No people. Plain light background. No letters or numbers.",
+    "stylePreset": "object",
+    "width": 1024,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_08_sydney/objects/patrol_tower.webp",
+    "references": [],
+    "status": "planned"
+  }
+]

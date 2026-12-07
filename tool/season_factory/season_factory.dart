@@ -547,7 +547,12 @@ abstract final class SeasonFactory {
       final need = toMake.fold(0.0, (sum, a) => sum + plan.costOf(a).conservativeUsd);
       say('pictures', '${toMake.length} to make, ${ImagePricing.usd(need)} at their conservative cost (dry run); '
           '${ImagePricing.usd(spent)} of ${budget == null ? 'no budget' : ImagePricing.usd(budget)} spent');
-      if (pictureStop(seasonId: seasonId, budget: budget, spentUsd: spent, needUsd: need, hasKey: pipeline.studio.findKey() != null) case (final code, final why)) {
+      // The user's choice (2026-12-07): the budget is a hard ceiling checked
+      // batch by batch, not the whole season's conservative cost up front, so
+      // a run goes on until the money left cannot pay the next pictures.
+      final costs = [for (final a in toMake) plan.costOf(a).conservativeUsd]..sort((a, b) => b.compareTo(a));
+      final nextBatch = costs.take(batch).fold(0.0, (sum, c) => sum + c);
+      if (pictureStop(seasonId: seasonId, budget: budget, spentUsd: spent, needUsd: budget == null ? need : nextBatch, hasKey: pipeline.studio.findKey() != null) case (final code, final why)) {
         say('budget', why);
         return code;
       }

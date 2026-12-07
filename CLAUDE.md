@@ -783,7 +783,7 @@ World Mystery is a detective adventure game in which players use English to solv
 - Do not design gameplay as a sequence of educational quizzes.
 - English clues, dialogue, letters, signs, and instructions must contribute meaningfully to solving the case.
 - Favor investigation, exploration, evidence collection, physical interactions, and deduction.
-- Target approximately 60–70% reading/deduction puzzles and 30–40% observation/manipulation puzzles across the season.
+- Target approximately 30–40% reading/deduction puzzles and 60–70% observation/manipulation puzzles across each new season (the user, 2026-12-07; seasons 1–8 keep their mix).
 - Every Case should include at least one meaningful interactive puzzle.
 - Vary puzzle mechanics between Cases.
 - Include occasional Final Missions where players collect letters during investigations and arrange them into a meaningful word.

@@ -1,0 +1,663 @@
+{
+  "schemaVersion": 1,
+  "seasonId": "s8_sydney",
+  "tool": "tool/season_planner/plan_season.dart check",
+  "counts": {
+    "ERROR": 0,
+    "WARNING": 69,
+    "INFO": 13
+  },
+  "summary": {
+    "bible": {
+      "characters": 7,
+      "locations": 9,
+      "mysteryQuestions": 8,
+      "clueThreads": 28,
+      "longRangeThreads": 0,
+      "englishReviews": 12
+    },
+    "assets": {
+      "total": 149,
+      "byType": {
+        "cover": 1,
+        "map": 1,
+        "prologue": 1,
+        "place": 20,
+        "scene": 40,
+        "character": 20,
+        "object": 54,
+        "document": 12
+      },
+      "backgrounds": 63,
+      "characters": 20,
+      "objects": 66,
+      "reusedAcrossCases": 36,
+      "planned": 0,
+      "generated": 149,
+      "shownBySeasonPlaces": 20,
+      "model": "gpt-image-2",
+      "quality": "medium",
+      "estimatedUsd": 13.090985,
+      "estimateNote": "List prices of 2026-10-29 (image_pricing.dart), an estimate before any call, each reference picture priced as 8000 image input tokens; nothing was sent."
+    },
+    "generator": {
+      "run": true,
+      "compatible": true,
+      "files": 28,
+      "blockedByPictures": 0
+    },
+    "cases": 12,
+    "plannedCases": 12,
+    "acts": 3,
+    "missions": 36,
+    "finals": 12,
+    "puzzlesByKind": {
+      "witness_compare": 6,
+      "lens_inspect_word": 5,
+      "picture_choice": 4,
+      "number_entry": 3,
+      "evidence_talk": 7,
+      "trace_deduction": 2,
+      "scene_explore_choose": 7,
+      "text_choice": 4,
+      "record_mismatch": 1,
+      "order_sequence": 3,
+      "dark_room_search": 3,
+      "spot_difference": 1,
+      "letter_tile_lock": 2
+    },
+    "puzzlesOnPictures": 36,
+    "finalsByKind": {
+      "number_entry": 2,
+      "picture_choice": 1,
+      "text_choice": 4,
+      "order_sequence": 1,
+      "evidence_talk": 2,
+      "letter_tile_lock": 2
+    },
+    "crossCaseClueInputs": 43,
+    "recallSteps": 0,
+    "evidenceLinks": 0,
+    "characters": 7,
+    "locations": 9,
+    "places": 20,
+    "picturesPending": 0,
+    "apiCalls": 0
+  },
+  "findings": [
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s8_ep01 $.missions[0].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s8_ep01_e1 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s8_ep01 $.missions[2].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s8_ep01_e3 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s8_ep02 $.missions[0].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s8_ep02_e1 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s8_ep02 $.missions[1].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s8_ep02_e2 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s8_ep02 $.missions[2].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s8_ep02_e3 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s8_ep03 $.missions[0].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s8_ep03_e1 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s8_ep03 $.missions[1].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s8_ep03_e2 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s8_ep04 $.missions[0].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s8_ep04_e1 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s8_ep04 $.missions[1].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s8_ep04_e2 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s8_ep05 $.missions[0].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s8_ep05_e1 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s8_ep05 $.missions[1].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s8_ep05_e2 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s8_ep05 $.missions[2].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s8_ep05_e3 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s8_ep07 $.missions[1].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s8_ep07_e2 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s8_ep08 $.missions[0].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s8_ep08_e1 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s8_ep08 $.missions[1].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s8_ep08_e2 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s8_ep08 $.missions[2].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s8_ep08_e3 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s8_ep09 $.missions[0].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s8_ep09_e1 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s8_ep09 $.missions[1].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s8_ep09_e2 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s8_ep09 $.missions[2].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s8_ep09_e3 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s8_ep10 $.missions[2].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s8_ep10_e3 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s8_ep12 $.missions[0].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s8_ep12_e1 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s8_ep12 $.missions[2].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s8_ep12_e3 is left, but no mission is given it"
+    },
+    {
+      "level": "INFO",
+      "code": "english_review",
+      "where": "planning/story_bible.json s8_ep01",
+      "source": "claudeReview",
+      "message": "A1 (ages 8-10): Fits."
+    },
+    {
+      "level": "INFO",
+      "code": "english_review",
+      "where": "planning/story_bible.json s8_ep02",
+      "source": "claudeReview",
+      "message": "A1 (ages 8-10): Fits."
+    },
+    {
+      "level": "INFO",
+      "code": "english_review",
+      "where": "planning/story_bible.json s8_ep03",
+      "source": "claudeReview",
+      "message": "A1 (ages 8-10): Fits."
+    },
+    {
+      "level": "INFO",
+      "code": "english_review",
+      "where": "planning/story_bible.json s8_ep04",
+      "source": "claudeReview",
+      "message": "A1 (ages 8-10): Fits."
+    },
+    {
+      "level": "INFO",
+      "code": "english_review",
+      "where": "planning/story_bible.json s8_ep05",
+      "source": "claudeReview",
+      "message": "A1 (ages 8-10): Fits."
+    },
+    {
+      "level": "INFO",
+      "code": "english_review",
+      "where": "planning/story_bible.json s8_ep06",
+      "source": "claudeReview",
+      "message": "A1 (ages 8-10): Fits."
+    },
+    {
+      "level": "INFO",
+      "code": "english_review",
+      "where": "planning/story_bible.json s8_ep07",
+      "source": "claudeReview",
+      "message": "A1 (ages 8-10): Fits."
+    },
+    {
+      "level": "INFO",
+      "code": "english_review",
+      "where": "planning/story_bible.json s8_ep08",
+      "source": "claudeReview",
+      "message": "A1 (ages 8-10): Fits."
+    },
+    {
+      "level": "INFO",
+      "code": "english_review",
+      "where": "planning/story_bible.json s8_ep09",
+      "source": "claudeReview",
+      "message": "A1 (ages 8-10): Fits."
+    },
+    {
+      "level": "INFO",
+      "code": "english_review",
+      "where": "planning/story_bible.json s8_ep10",
+      "source": "claudeReview",
+      "message": "A1 (ages 8-10): Fits."
+    },
+    {
+      "level": "INFO",
+      "code": "english_review",
+      "where": "planning/story_bible.json s8_ep11",
+      "source": "claudeReview",
+      "message": "A1 (ages 8-10): Fits."
+    },
+    {
+      "level": "INFO",
+      "code": "english_review",
+      "where": "planning/story_bible.json s8_ep12",
+      "source": "claudeReview",
+      "message": "A1 (ages 8-10): Fits."
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_size_unusual",
+      "where": "assets.manifest.json $.assets[63].width",
+      "source": "assets",
+      "message": "1536x1024, object is made at 1024x1024"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_size_unusual",
+      "where": "assets.manifest.json $.assets[64].width",
+      "source": "assets",
+      "message": "1536x1024, object is made at 1024x1024"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_size_unusual",
+      "where": "assets.manifest.json $.assets[73].width",
+      "source": "assets",
+      "message": "1536x1024, object is made at 1024x1024"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_size_unusual",
+      "where": "assets.manifest.json $.assets[74].width",
+      "source": "assets",
+      "message": "1536x1024, object is made at 1024x1024"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_size_unusual",
+      "where": "assets.manifest.json $.assets[75].width",
+      "source": "assets",
+      "message": "1536x1024, object is made at 1024x1024"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_size_unusual",
+      "where": "assets.manifest.json $.assets[76].width",
+      "source": "assets",
+      "message": "1536x1024, object is made at 1024x1024"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_need_missing",
+      "where": "cases/s8_ep01 $.missions[1].puzzle.assetNeeds",
+      "source": "assets",
+      "message": "s8_sydney.asset.c01_tag_zoom is shown (assets/seasons/season_08_sydney/cases/case_01/tag_zoom.webp) but not asked for"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_need_missing",
+      "where": "cases/s8_ep03 $.missions[0].puzzle.assetNeeds",
+      "source": "assets",
+      "message": "s8_sydney.asset.glass_stone is shown (assets/seasons/season_08_sydney/objects/glass_stone.webp) but not asked for"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_need_missing",
+      "where": "cases/s8_ep06 $.missions[0].puzzle.assetNeeds",
+      "source": "assets",
+      "message": "s8_sydney.asset.ev_patrol_log is shown (assets/seasons/season_08_sydney/objects/patrol_log.webp) but not asked for"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_need_missing",
+      "where": "cases/s8_ep09 $.missions[1].puzzle.assetNeeds",
+      "source": "assets",
+      "message": "s8_sydney.asset.ev_new_puppet is shown (assets/seasons/season_08_sydney/objects/new_puppet.webp) but not asked for"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_need_missing",
+      "where": "cases/s8_ep11 $.missions[0].puzzle.assetNeeds",
+      "source": "assets",
+      "message": "s8_sydney.asset.c11_find_locker is shown (assets/seasons/season_08_sydney/cases/case_11/find_locker.webp) but not asked for"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s8_sydney.asset.rainbow_heart",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s8_sydney.asset.kevin",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s8_sydney.asset.green_hat",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s8_sydney.asset.ev_run_sheet",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s8_sydney.asset.ev_bird_photo",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s8_sydney.asset.ev_bird_flash",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s8_sydney.asset.ev_cookie_card",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s8_sydney.asset.ev_white_feather",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s8_sydney.asset.ev_shiny_things",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s8_sydney.asset.ev_helen_card",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s8_sydney.asset.ev_stone_tray",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s8_sydney.asset.ev_planned_it",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s8_sydney.asset.ev_feeder_cockatoo",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s8_sydney.asset.ev_kangaroo_pin",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s8_sydney.asset.ev_rehearsal_four",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s8_sydney.asset.ev_school_money",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s8_sydney.asset.ev_patrol_tower",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s8_sydney.asset.ev_ice_block",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s8_sydney.asset.ev_bondi_bus",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s8_sydney.asset.ev_hat_book",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s8_sydney.asset.ev_ruby_notepad",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s8_sydney.asset.ev_tent_things",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s8_sydney.asset.ev_max_lied",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s8_sydney.asset.ev_christmas_crackers",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s8_sydney.asset.ev_star_ear",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s8_sydney.asset.ev_goodbye_gift",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s8_sydney.asset.ev_priya_clipboard",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s8_sydney.asset.ev_climb_suit",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s8_sydney.asset.ev_climb_rules",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s8_sydney.asset.ev_climb_sheet",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s8_sydney.asset.ev_locker_key",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s8_sydney.asset.ev_lifesaver_flag",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s8_sydney.asset.ev_max_letter",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s8_sydney.asset.ev_backpack_party",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s8_sydney.asset.ev_opal_in_palm",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s8_sydney.asset.ev_heart_home",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "INFO",
+      "code": "generator_ok",
+      "where": "generate_season",
+      "source": "generator",
+      "message": "28 files made in memory (nothing written)"
+    }
+  ]
+}

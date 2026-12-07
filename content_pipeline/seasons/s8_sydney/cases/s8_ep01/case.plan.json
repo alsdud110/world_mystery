@@ -1,0 +1,933 @@
+{
+  "schemaVersion": 1,
+  "caseId": "s8_ep01",
+  "seasonId": "s8_sydney",
+  "number": 1,
+  "actId": "act1",
+  "title": "The Vanishing Rainbow",
+  "synopsis": [
+    "A black opal vanishes in a magic trick.",
+    "Then a white cockatoo flies away with it."
+  ],
+  "goal": "Find out what happened to the opal at the trick.",
+  "characters": [
+    "ruby_clarke",
+    "pearl_walker",
+    "max_marvel",
+    "priya_shah"
+  ],
+  "locations": [
+    "opera_house"
+  ],
+  "missions": [
+    {
+      "missionId": "s8_ep01_m1",
+      "slot": "m1",
+      "placeId": "s8_sydney.forecourt_stage",
+      "puzzle": {
+        "paletteId": "witness_compare",
+        "surface": "mission",
+        "engineTable": "dialogues",
+        "missionType": "multipleChoice",
+        "answerSpec": {
+          "answer": "garden",
+          "options": [
+            {
+              "id": "harbour",
+              "label": "Out over the harbour",
+              "feedback": "Nobody says the harbour. Find two answers that agree."
+            },
+            {
+              "id": "garden",
+              "label": "Toward the Botanic Garden"
+            },
+            {
+              "id": "roof",
+              "label": "Up to the Opera House roof",
+              "feedback": "Only Max says the roof. Two other people agree."
+            }
+          ]
+        },
+        "assetNeeds": [
+          "s8_sydney.asset.forecourt_stage",
+          "s8_sydney.asset.char_pearl_base",
+          "s8_sydney.asset.char_max_base",
+          "s8_sydney.asset.c01_sam_base",
+          "s8_sydney.asset.char_priya_base"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "Played as a talk (DialogueScene) on the forecourt stage (its place picture as background), as CASE_CONTRACT.md says: Nan Pearl, Max and Sam the dad tell what happened from 4:00 to 4:02. Only Nan and Sam agree on where the bird flew: toward the Botanic Garden. Max says 'over the Opera House roof' (showy, not a clue against him).",
+          "Heard after the deduction (then): Sam says the bird came two minutes after the trick (the final adds it to the run sheet's 4:00).",
+          "Max's greeting 'Nobody touches Kevin!' plants the koala puppet (fixed fact) with no hint. Priya gives her run sheet (e1) in the talk before."
+        ]
+      },
+      "clueInputs": [],
+      "clueOutputs": {
+        "clue": "s8_ep01_c1",
+        "evidence": "s8_ep01_e1"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "comprehension",
+        "objective": "세 사람에게 같은 질문(Where did the bird fly?)을 하고 같은 곳(toward the Botanic Garden)을 말한 두 진술을 찾는다. 이어서 샘에게 새가 온 때(two minutes after the trick)를 듣는다.",
+        "skill": "sentenceMeaning",
+        "expressions": [
+          "toward the Botanic Garden",
+          "two minutes after the trick"
+        ]
+      },
+      "play": {
+        "title": "Where Did the Bird Go?",
+        "location": "THE FORECOURT STAGE",
+        "story": [
+          "The stage is quiet now. The glass box is empty.",
+          "Nan Pearl sits on the steps, very cross.",
+          "Max Marvel holds his koala puppet close."
+        ],
+        "letterIntro": "Your notes say:",
+        "letter": "Ask each person the same questions.\nFind two answers that agree about the bird.",
+        "question": "Where did the cockatoo fly with the shiny stone?",
+        "hints": [
+          "Ask all three people where the bird flew.",
+          "Two people say the same place. Which place?"
+        ],
+        "successMessage": "Two people agree: toward the Botanic Garden!",
+        "transition": [
+          "Toward the Botanic Garden, two minutes after the trick.",
+          "Sam waves from the Sails Café.",
+          "\"Come and see my photos!\""
+        ],
+        "mapX": 0.58,
+        "mapY": 0.36,
+        "clue": {
+          "title": "A Cockatoo Took It",
+          "value": "4:00 TRICK + 2 MINUTES · TO THE GARDEN",
+          "note": "Two minutes after the trick, a cockatoo took the stone. Nan and Sam saw it go toward the Botanic Garden.",
+          "symbol": "feather"
+        },
+        "evidence": {
+          "name": "Priya's Run Sheet",
+          "icon": "letter",
+          "description": "Priya's list of who is on stage and when.",
+          "inscription": "Max Marvel: 3:45 to 4:15 PM. The trick: 4:00 PM."
+        },
+        "dialogue": {
+          "place": "THE FORECOURT STAGE",
+          "background": "assets/seasons/season_08_sydney/locations/forecourt_stage.webp",
+          "goal": "Find out where the bird flew.",
+          "how": "Ask each person. Their answers go in your notes.",
+          "guide": "Talk to a person.",
+          "questions": [
+            {
+              "id": "trick",
+              "text": "What happened at the trick?"
+            },
+            {
+              "id": "bird",
+              "text": "Where did the bird fly?"
+            },
+            {
+              "id": "when",
+              "text": "When did the bird come?"
+            }
+          ],
+          "witnesses": [
+            {
+              "id": "nan",
+              "name": "Nan Pearl",
+              "title": "THE OPAL OWNER",
+              "portrait": "assets/seasons/season_08_sydney/characters/pearl_base.webp",
+              "description": "an old woman in a brown bush hat",
+              "greeting": "Ask away, love. I'm very cross!",
+              "answers": {
+                "trick": {
+                  "line": "Max put a scarf over my opal. Then the box was empty!",
+                  "thing": "the box was empty"
+                },
+                "bird": {
+                  "line": "It flew toward the Botanic Garden. Over those trees.",
+                  "thing": "toward the Botanic Garden"
+                },
+                "when": {
+                  "line": "Just after the trick. I was still clapping.",
+                  "thing": "just after the trick"
+                }
+              }
+            },
+            {
+              "id": "max",
+              "name": "Max Marvel",
+              "title": "THE MAGICIAN",
+              "portrait": "assets/seasons/season_08_sydney/characters/max_base.webp",
+              "description": "a tall man in a purple jacket with stars",
+              "greeting": "Careful! Nobody touches Kevin!",
+              "answers": {
+                "trick": {
+                  "line": "Abra-kanga-dabra! Then I found it behind a girl's ear!",
+                  "thing": "behind a girl's ear"
+                },
+                "bird": {
+                  "line": "Up, up, over the Opera House roof! Gone!",
+                  "thing": "over the roof"
+                },
+                "when": {
+                  "line": "Who knows? Magic has no clock.",
+                  "thing": "he does not know"
+                }
+              }
+            },
+            {
+              "id": "sam",
+              "name": "Sam",
+              "title": "A DAD AT THE SHOW",
+              "portrait": "assets/seasons/season_08_sydney/characters/sam_base.webp",
+              "description": "a dad with a camera round his neck",
+              "greeting": "Hi. I took photos for my kids.",
+              "answers": {
+                "trick": {
+                  "line": "My kids screamed! The glass box was empty.",
+                  "thing": "an empty box"
+                },
+                "bird": {
+                  "line": "Toward the Botanic Garden. I got a photo of it!",
+                  "thing": "toward the Botanic Garden"
+                },
+                "when": {
+                  "line": "Two minutes after the trick. My camera keeps the time.",
+                  "thing": "two minutes after the trick"
+                }
+              }
+            }
+          ],
+          "deduction": {
+            "topic": "bird",
+            "pair": [
+              "nan.bird",
+              "sam.bird"
+            ],
+            "then": [
+              "sam.when"
+            ],
+            "askLine": "Ask a question.",
+            "anotherLine": "Ask another person.",
+            "readyLine": "Compare two answers.",
+            "compareGoal": "Find two people who agree about the bird.",
+            "compareHow": "Tap two answers to compare them.",
+            "matchLine": "Both say: toward the Botanic Garden.",
+            "offTopicLine": "These answers are not about that.",
+            "checkLine": "Where did the bird fly? Look for it.",
+            "differentLine": "These two say different things.",
+            "retryLine": "Try another pair.",
+            "thenGoal": "When did the bird come? Find out.",
+            "thenHow": "Ask Sam about the time.",
+            "doneLine": "Toward the garden, two minutes after the trick.",
+            "notesLine": "Your witness notes are ready."
+          }
+        },
+        "talk": {
+          "speaker": "priya_shah",
+          "portrait": "assets/seasons/season_08_sydney/characters/priya_base.webp",
+          "goal": "Find out what happened at the trick.",
+          "before": {
+            "lines": [
+              {
+                "by": "speaker",
+                "text": "I'm Priya. I run this stage."
+              },
+              {
+                "by": "speaker",
+                "text": "Here is my run sheet for today."
+              },
+              {
+                "by": "speaker",
+                "text": "The trick was at 4:00, right on time."
+              },
+              {
+                "by": "detective",
+                "text": "Let's ask what everyone saw."
+              }
+            ]
+          }
+        },
+        "discovery": {
+          "type": "clueFound",
+          "title": "A THIEF BIRD?",
+          "detail": "A white cockatoo took the shiny stone. Did anyone get a photo?"
+        }
+      }
+    },
+    {
+      "missionId": "s8_ep01_m2",
+      "slot": "m2",
+      "placeId": "s8_sydney.sails_cafe",
+      "puzzle": {
+        "paletteId": "lens_inspect_word",
+        "surface": "mission",
+        "engineTable": "inspections",
+        "missionType": "wordInput",
+        "answerSpec": {
+          "answer": "EIGHTEEN",
+          "acceptedAnswers": [
+            "EIGHTEEN",
+            "eighteen",
+            "Eighteen"
+          ]
+        },
+        "assetNeeds": [
+          "s8_sydney.asset.c01_photo_table"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "Played under the glass (InspectScene) on Sam's table at the Sails Café: his flat white, three printed photos (the crowd, Max with his scarf, the bird) and his camera on a little stand. Photo three is the match; the camera's zoom screen (label, locked until photo three is found) shows the bird's wing with a yellow tag. The tag is blank in the picture; the game writes 18 in the label line. The word typed answers letter line 6: the number in words.",
+          "The digits 18 are not accepted as the answer (the English is the tool); their feedback asks for the word.",
+          "measured on the made picture's 50-px grid sheet (2026-12-07)"
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s8_ep01_c1",
+          "use": "textMention",
+          "note": "A white cockatoo took the shiny stone; Sam got a photo."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s8_ep01_c2",
+        "evidence": "s8_ep01_e2"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "application",
+        "objective": "샘의 사진 메모(A tag is on the bird's wing.)를 읽고 돋보기로 세 번째 사진과 카메라 확대 화면을 찾아, 날개 표의 숫자 18을 영어 단어(EIGHTEEN)로 쓴다.",
+        "skill": "vocabulary",
+        "expressions": [
+          "zoom in",
+          "on the bird's wing",
+          "the wing tag number"
+        ]
+      },
+      "play": {
+        "title": "The Tag on the Wing",
+        "location": "THE SAILS CAFÉ",
+        "story": [
+          "Sam spreads three photos on a café table.",
+          "His flat white is getting cold.",
+          "\"Look at photo three,\" he says. \"The bird!\""
+        ],
+        "letterIntro": "Sam's note:",
+        "letter": "SAM'S PHOTOS\nPhoto one: the crowd before the show.\nPhoto two: Max with his silk scarf.\nPhoto three: the bird with the shiny stone.\nMy camera can zoom in on a photo.\nA small tag is on the bird's wing.\nWhat number is on the tag? Write it in words.",
+        "question": "What number is on the bird's wing tag?",
+        "prompt": "THE WING TAG NUMBER: ________",
+        "hints": [
+          "Find photo three. Then look at Sam's camera.",
+          "Read the number on the tag. Write it in English words."
+        ],
+        "successMessage": "Eighteen! Bird number 18!",
+        "transition": [
+          "A yellow wing tag, number 18.",
+          "Ruby smiles. \"Garden rangers tag their cockatoos.\"",
+          "Nan Pearl taps your arm. \"Now learn my opal.\""
+        ],
+        "feedback": {
+          "18": "Yes, 18! Now write it in English words.",
+          "EIGHT": "Look again. A 1 comes before the 8.",
+          "EIGHTY": "Eighty is 80. Read the tag again.",
+          "TEN": "Ten is 10. Read the tag again.",
+          "ONE": "The tag has two numbers together. Read it again."
+        },
+        "orderFeedback": "Check the spelling of the number.",
+        "mapX": 0.58,
+        "mapY": 0.36,
+        "clue": {
+          "title": "Wing Tag 18",
+          "value": "A YELLOW WING TAG · NUMBER 18",
+          "note": "A yellow tag is on the cockatoo's wing. It says 18.",
+          "symbol": "ticket"
+        },
+        "evidence": {
+          "name": "Sam's Bird Photo",
+          "icon": "frame",
+          "description": "A dad's photo from the show. A white cockatoo flies off with a shiny stone.",
+          "inscription": "A yellow wing tag: 18."
+        },
+        "inspect": {
+          "picture": {
+            "file": "assets/seasons/season_08_sydney/cases/case_01/photo_table.webp",
+            "pixels": {
+              "width": 1536,
+              "height": 1024
+            },
+            "measuredOn": "sha256:245a996c52cb08e6a10886ee1841ce5fbacf753fefdf50788730edd06fc3752a"
+          },
+          "place": "Sam's café table",
+          "task": "Find the photo of the bird.",
+          "nextTask": "Now tap the camera and zoom in.",
+          "dragGuide": "Move the glass over the table.",
+          "tapGuide": "Or tap a thing.",
+          "missLine": "Nothing here. Look at the things on the table.",
+          "spots": [
+            {
+              "id": "coffee",
+              "kind": "exhibit",
+              "title": "A FLAT WHITE",
+              "label": "A cup of coffee",
+              "areas": [
+                [
+                  0,
+                  500,
+                  228,
+                  785
+                ]
+              ],
+              "line": "Sam's flat white. He forgot to drink it.",
+              "checks": [
+                0
+              ]
+            },
+            {
+              "id": "crowd",
+              "kind": "exhibit",
+              "title": "PHOTO ONE",
+              "label": "A photo of a crowd",
+              "areas": [
+                [
+                  232,
+                  410,
+                  562,
+                  622
+                ]
+              ],
+              "line": "Kids and parents on the steps. No bird yet.",
+              "checks": [
+                1
+              ]
+            },
+            {
+              "id": "scarf",
+              "kind": "exhibit",
+              "title": "PHOTO TWO",
+              "label": "A photo of Max",
+              "areas": [
+                [
+                  236,
+                  640,
+                  592,
+                  985
+                ]
+              ],
+              "line": "Max holds up a silk scarf. Kevin sits on his arm.",
+              "checks": [
+                2
+              ]
+            },
+            {
+              "id": "bird",
+              "kind": "match",
+              "title": "PHOTO THREE",
+              "label": "A photo of a white bird",
+              "areas": [
+                [
+                  580,
+                  425,
+                  1050,
+                  945
+                ]
+              ],
+              "line": "A white cockatoo with the stone. Something small is on its wing!",
+              "checks": [
+                3,
+                5
+              ]
+            },
+            {
+              "id": "zoom",
+              "kind": "label",
+              "title": "THE ZOOM",
+              "label": "Sam's camera on a stand",
+              "areas": [
+                [
+                  1058,
+                  310,
+                  1510,
+                  925
+                ]
+              ],
+              "line": "Zoomed in: a yellow tag on a white wing. It says 18.",
+              "checks": [
+                4
+              ],
+              "requires": "bird",
+              "lockedLine": "Sam's camera. What should it zoom in on? Find the bird first."
+            }
+          ],
+          "labelTitle": "THE WING TAG",
+          "labelRoom": "THE SAILS CAFÉ",
+          "labelWorn": "A yellow tag on a white wing. The number is 18.",
+          "taskLine": 6,
+          "lensAt": [
+            760,
+            150
+          ],
+          "inside": [
+            20,
+            20,
+            1516,
+            1004
+          ],
+          "labelPicture": "assets/seasons/season_08_sydney/cases/case_01/tag_zoom.webp"
+        },
+        "talk": {
+          "speaker": "ruby_clarke",
+          "portrait": "assets/seasons/season_08_sydney/characters/ruby_base.webp",
+          "goal": "Think about the tag.",
+          "after": {
+            "lines": [
+              {
+                "by": "speaker",
+                "text": "Rangers tag the garden's cockatoos."
+              },
+              {
+                "by": "speaker",
+                "text": "Each bird gets its own number."
+              },
+              {
+                "by": "speaker",
+                "text": "So bird 18 has a name. Too easy!"
+              },
+              {
+                "by": "detective",
+                "text": "Then we can find bird 18."
+              }
+            ]
+          }
+        },
+        "discovery": {
+          "type": "clueFound",
+          "title": "BIRD NUMBER 18",
+          "detail": "The thief bird has a yellow wing tag. Someone knows this bird."
+        }
+      }
+    },
+    {
+      "missionId": "s8_ep01_m3",
+      "slot": "m3",
+      "placeId": "s8_sydney.forecourt_stage",
+      "puzzle": {
+        "paletteId": "picture_choice",
+        "surface": "mission",
+        "engineTable": null,
+        "missionType": "imageChoice",
+        "answerSpec": {
+          "answer": "cross",
+          "options": [
+            {
+              "id": "two",
+              "label": "Two white specks",
+              "feedback": "Count the specks. Nan says five.",
+              "altText": "the back of a black opal with two white specks",
+              "picture": "assets/seasons/season_08_sydney/cases/case_01/back_two.webp"
+            },
+            {
+              "id": "line",
+              "label": "Five specks in a straight line",
+              "feedback": "Five specks, yes. But is a straight line a kite?",
+              "altText": "an opal back with five white specks in a line",
+              "picture": "assets/seasons/season_08_sydney/cases/case_01/back_line.webp"
+            },
+            {
+              "id": "cross",
+              "label": "Five specks: a kite and one small speck",
+              "altText": "an opal back: five specks, a kite and one",
+              "picture": "assets/seasons/season_08_sydney/objects/opal_back.webp"
+            },
+            {
+              "id": "plain",
+              "label": "No specks",
+              "feedback": "Nan's opal has specks on the back. Read her words.",
+              "altText": "a dark, smooth opal back with no specks",
+              "picture": "assets/seasons/season_08_sydney/cases/case_01/back_plain.webp"
+            }
+          ]
+        },
+        "assetNeeds": [
+          "s8_sydney.asset.c01_back_two",
+          "s8_sydney.asset.c01_back_line",
+          "s8_sydney.asset.opal_back",
+          "s8_sydney.asset.c01_back_plain"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "A picture choice with the names hidden: Nan's tin of photos of opal backs from her mine. All four are black opal backs on the same green velvet; they differ only by the white specks (two; five in a line; five as the Southern Cross: a kite of four and one small; none). Told apart by count and shape in Nan's words, never by colour.",
+          "The right picture is the base object objects/opal_back.webp (e3's picture); the three wrong ones are drawn from it (references).",
+          "Gives c3 THE SOUTHERN CROSS MARK and e3 Nan's Opal Card (base pictures rainbow_heart.webp, opal_back.webp). Case 03 cannot take c3 (two cases on): Nan repeats the mark herself there."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s8_ep01_c1",
+          "use": "textMention",
+          "note": "The bird took a shiny stone. Nan wants you to know her opal."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s8_ep01_c3",
+        "evidence": "s8_ep01_e3"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "application",
+        "objective": "펄 할머니의 말(Four specks make a kite. One small speck sits beside it.)을 읽고, 남십자성 모양의 흰 점 다섯 개가 있는 오팔 뒷면 사진을 고른다.",
+        "skill": "vocabulary",
+        "expressions": [
+          "five tiny white specks",
+          "like on our flag",
+          "a kite"
+        ]
+      },
+      "play": {
+        "title": "Which One Is the Rainbow Heart?",
+        "location": "THE FORECOURT STAGE",
+        "story": [
+          "Nan Pearl opens a small tin of photos.",
+          "\"Opals from our mine at Lightning Ridge,\" she says.",
+          "\"Learn my opal well. Then you will know it.\""
+        ],
+        "letterIntro": "Nan Pearl's words:",
+        "letter": "My family found the Rainbow Heart in 1968.\nIt is a black opal, as big as a walnut.\nTurn it, and its red, green and blue colours move.\nTurn it over. Five tiny white specks are on the back.\nThey make the Southern Cross, like on our flag.\nFour specks make a kite. One small speck sits beside it.",
+        "question": "Which photo shows the back of the Rainbow Heart?",
+        "hints": [
+          "Count the white specks in each photo.",
+          "Four specks make a kite. One more sits beside it."
+        ],
+        "successMessage": "Five specks, like the Southern Cross!",
+        "transition": [
+          "Five white specks, like the stars on the flag.",
+          "\"Remember the back,\" says Nan. \"The back never lies.\"",
+          "Priya comes over with her clipboard."
+        ],
+        "mapX": 0.58,
+        "mapY": 0.36,
+        "clue": {
+          "title": "The Southern Cross Mark",
+          "value": "FIVE WHITE SPECKS ON THE BACK",
+          "note": "The Rainbow Heart has five white specks on its back. They make the Southern Cross. Its colours move when you turn it.",
+          "symbol": "gem"
+        },
+        "evidence": {
+          "name": "Nan's Opal Card",
+          "icon": "gem",
+          "description": "Nan's photos of the Rainbow Heart, front and back. A black opal as big as a walnut.",
+          "inscription": "Five white specks on the back: the Southern Cross."
+        },
+        "hideOptionNames": true,
+        "talk": {
+          "speaker": "pearl_walker",
+          "portrait": "assets/seasons/season_08_sydney/characters/pearl_base.webp",
+          "goal": "Learn the Rainbow Heart.",
+          "after": {
+            "lines": [
+              {
+                "by": "speaker",
+                "text": "That's my girl! Fair dinkum."
+              },
+              {
+                "by": "speaker",
+                "text": "Many stones look pretty from the front."
+              },
+              {
+                "by": "speaker",
+                "text": "Only mine has the Southern Cross on its back."
+              },
+              {
+                "by": "detective",
+                "text": "I will remember the back."
+              }
+            ]
+          }
+        },
+        "discovery": {
+          "type": "clueFound",
+          "title": "THE SOUTHERN CROSS",
+          "detail": "Five white specks on the back. That is how to know the real opal."
+        }
+      }
+    }
+  ],
+  "final": {
+    "missionId": "s8_ep01_final",
+    "slot": "final",
+    "placeId": "s8_sydney.forecourt_stage",
+    "puzzle": {
+      "paletteId": "number_entry",
+      "surface": "finalMission",
+      "engineTable": null,
+      "missionType": "numberCode",
+      "answerSpec": {
+        "answer": "0402",
+        "codeLength": 4,
+        "codeFormat": "time"
+      },
+      "assetNeeds": [],
+      "status": "ready",
+      "notes": [
+        "A time read in words: Priya's run sheet (e1) puts the trick at 4:00 PM; Sam says the bird came two minutes after the trick began (c1, heard in M1). 4:00 + 2 minutes = 4:02 (HHMM 0402). 4:00 (the trick), 3:45 (Max starts) and 4:15 (Max ends) are the traps.",
+        "Gives e4 '4:02 PM: the bird and the flash' (everyone saw a red, green and blue flash), taken by Case 02's talk and final.",
+        "Its transition is the 01→02 handoff: Ruby knows a ranger at the Botanic Garden."
+      ]
+    },
+    "clueInputs": [
+      {
+        "ref": "s8_ep01_c1",
+        "use": "answerDerivation",
+        "note": "The bird came two minutes after the trick."
+      },
+      {
+        "ref": "s8_ep01_c2",
+        "use": "textMention",
+        "note": "Bird number 18."
+      }
+    ],
+    "clueOutputs": {
+      "evidence": "s8_ep01_e4"
+    },
+    "learning": {
+      "dependency": "essential",
+      "level": "application",
+      "objective": "프리야의 진행표(4:00 PM: The Vanishing Rainbow trick.)와 샘의 말(two minutes after the trick began)을 읽고 새가 온 시각(4:02)을 네 자리 숫자로 넣는다.",
+      "skill": "sentenceMeaning",
+      "expressions": [
+        "run sheet",
+        "two minutes after"
+      ]
+    },
+    "play": {
+      "title": "Two Minutes After the Trick",
+      "location": "THE FORECOURT STAGE",
+      "story": [
+        "The afternoon sun is hot on the harbour.",
+        "Priya checks her clipboard again.",
+        "\"The police will want the exact time,\" she says."
+      ],
+      "letterIntro": "Priya's run sheet, and Sam's words:",
+      "letter": "SUMMER LIGHTS RUN SHEET, SATURDAY\n3:30 PM: The Kids' Choir.\n3:45 PM: Max Marvel starts.\n4:00 PM: The Vanishing Rainbow trick.\n4:15 PM: Max Marvel ends.\n\nSam says:\n\"The bird came two minutes after the trick began.\"",
+      "question": "When did the bird take the stone? Type four numbers. 3:45 is 0345.",
+      "hints": [
+        "Find the trick's time on the run sheet.",
+        "Add Sam's two minutes to it."
+      ],
+      "successMessage": "The bird took it at 4:02 PM!",
+      "transition": [
+        "4:02 PM. A cockatoo with tag 18.",
+        "Bird 18 headed for the garden trees.",
+        "Ruby grins. \"I know a ranger there. Too easy!\""
+      ],
+      "feedback": {
+        "0400": "At 4:00 the trick began. The bird came later.",
+        "0345": "At 3:45 Max started. Read Sam's words.",
+        "0415": "At 4:15 Max ended. The bird came before that.",
+        "0330": "At 3:30 the choir sang. Find the trick.",
+        "0002": "Two minutes after the trick. When was the trick?",
+        "1602": "Yes, 4:02 PM! But type it like the run sheet: 0402."
+      },
+      "orderFeedback": "Right numbers, wrong order. Hours first.",
+      "mapX": 0.58,
+      "mapY": 0.36,
+      "evidence": {
+        "name": "4:02 PM: The Bird and the Flash",
+        "icon": "clock",
+        "description": "At 4:02 PM, bird 18 took the stone from Max. Everyone saw a red, green and blue flash.",
+        "inscription": "Trick: 4:00 PM. Bird: 4:02 PM."
+      },
+      "ending": [
+        {
+          "by": "speaker",
+          "text": "My family found it at Lightning Ridge in 1968.",
+          "speaker": "pearl_walker",
+          "portrait": "assets/seasons/season_08_sydney/characters/pearl_base.webp"
+        },
+        {
+          "by": "detective",
+          "text": "Bird 18 took it at 4:02 PM.",
+          "evidence": "s8_ep01_e4"
+        },
+        {
+          "by": "speaker",
+          "text": "A thief bird! In all my years of magic!",
+          "speaker": "max_marvel",
+          "portrait": "assets/seasons/season_08_sydney/characters/max_base.webp"
+        },
+        {
+          "by": "speaker",
+          "text": "No worries, Nan. We'll find bird 18.",
+          "speaker": "ruby_clarke",
+          "portrait": "assets/seasons/season_08_sydney/characters/ruby_base.webp"
+        },
+        {
+          "by": "narrator",
+          "text": "Where did the cockatoo take the shiny stone?"
+        }
+      ]
+    }
+  },
+  "hook": "A magic trick, a black opal, and a thief bird!",
+  "learningGoal": {
+    "title": "Agreeing answers, numbers in words, times",
+    "titleKo": "같은 진술 찾기·숫자를 단어로 쓰기·시각 계산하기"
+  },
+  "play": {
+    "objectives": [
+      "Find out where the bird flew.",
+      "Read the number on the bird's wing.",
+      "Find which opal is the Rainbow Heart.",
+      "Find when the bird took the stone."
+    ],
+    "intro": [
+      "Saturday arvo, six days before Christmas.",
+      "It is summer in Sydney. The sun is hot.",
+      "Summer Lights is a free concert for kids.",
+      "Max Marvel did a magic trick with a real opal.",
+      "Then a white cockatoo flew off with something shiny!",
+      "Ruby the lifesaver runs over. \"Quick, mate! Follow me!\""
+    ],
+    "caseSummary": "On Saturday at 4:00 PM, Max Marvel did a trick. He made Nan Pearl's black opal vanish. At 4:02 PM a cockatoo took the shiny stone. Then it flew off to the Botanic Garden. Sam's photo shows a yellow tag on its wing: 18. The real Rainbow Heart has five specks on its back. They look like the Southern Cross.",
+    "place": "THE SYDNEY OPERA HOUSE",
+    "keyWords": [
+      "opal",
+      "cockatoo",
+      "tag",
+      "specks",
+      "trick"
+    ],
+    "glossary": {
+      "arvo": "오후(호주 말)",
+      "concert": "음악회",
+      "magician": "마술사",
+      "trick": "마술, 속임수",
+      "opal": "오팔(보석)",
+      "cockatoo": "코카투(앵무새의 한 종류)",
+      "lifesaver": "인명 구조원",
+      "mate": "친구(호주 말)",
+      "forecourt": "건물 앞마당",
+      "stage": "무대",
+      "puppet": "손 인형",
+      "koala": "코알라",
+      "vanishing": "사라지는",
+      "vanish": "사라지다",
+      "scarf": "스카프",
+      "silk": "비단",
+      "ear": "귀",
+      "botanic": "식물의(Botanic Garden 식물원)",
+      "garden": "정원",
+      "harbour": "항구, 만",
+      "roof": "지붕",
+      "clapping": "박수 치기",
+      "cross": "화가 난; 십자(Southern Cross 남십자성)",
+      "witness": "목격자",
+      "agree": "의견이 같다",
+      "flat": "평평한(flat white 호주식 우유 커피)",
+      "crowd": "많은 사람들, 관중",
+      "zoom": "확대하다",
+      "tag": "표, 꼬리표",
+      "wing": "날개",
+      "ranger": "공원 관리인",
+      "eighteen": "18, 열여덟",
+      "photo": "사진",
+      "specks": "작은 점들",
+      "speck": "작은 점",
+      "kite": "연(마름모꼴)",
+      "flag": "깃발, 국기",
+      "southern": "남쪽의",
+      "walnut": "호두",
+      "mine": "광산; 나의 것",
+      "tin": "깡통, 작은 통",
+      "dinkum": "진짜(Fair dinkum! 정말이야!)",
+      "fair": "공정한(Fair dinkum! 정말이야!)",
+      "worries": "걱정(No worries! 괜찮아!)",
+      "run": "운영하다; 달리다(run sheet 진행표)",
+      "sheet": "종이 한 장, 표",
+      "choir": "합창단",
+      "exact": "정확한",
+      "clipboard": "클립보드(종이 끼우는 판)",
+      "police": "경찰",
+      "flash": "번쩍임",
+      "shiny": "반짝이는",
+      "thief": "도둑",
+      "grins": "활짝 웃다",
+      "screamed": "소리를 질렀다",
+      "spreads": "펼쳐 놓다",
+      "kids": "아이들",
+      "purple": "보라색",
+      "jacket": "재킷",
+      "clock": "시계",
+      "abra": "마법 주문 소리(Abra-kanga-dabra!)",
+      "lightning": "번개(Lightning Ridge 오팔 광산 마을)",
+      "ridge": "산등성이",
+      "found": "찾았다(find의 과거)",
+      "flew": "날아갔다(fly의 과거)",
+      "took": "가져갔다(take의 과거)",
+      "began": "시작했다(begin의 과거)",
+      "came": "왔다(come의 과거)",
+      "lies": "거짓말하다; 놓여 있다",
+      "rainbow": "무지개",
+      "heart": "하트, 심장",
+      "headed": "향했다",
+      "forgot": "잊어버렸다(forget의 과거)",
+      "toward": "~쪽으로",
+      "touches": "만지다",
+      "magic": "마술",
+      "parents": "부모님",
+      "quiet": "조용한",
+      "flies": "날아가다(fly)",
+      "marvel": "마블(맥스의 무대 이름)",
+      "opera": "오페라",
+      "nobody": "아무도 ~않다",
+      "minutes": "분",
+      "bird": "새",
+      "glass": "유리",
+      "box": "상자",
+      "empty": "빈",
+      "nan": "할머니",
+      "step": "계단",
+      "holds": "들고 있다",
+      "stone": "돌",
+      "wave": "손을 흔들다",
+      "sails": "돛",
+      "feather": "깃털",
+      "letter": "편지; 글자",
+      "love": "얘야(다정한 호칭)",
+      "careful": "조심하는",
+      "kevin": "케빈(맥스의 코알라 인형 이름)",
+      "compare": "비교하다",
+      "detective": "탐정",
+      "saw": "보았다(see의 과거)",
+      "cold": "감기",
+      "spelling": "철자",
+      "frame": "(영상의) 한 장면",
+      "match": "맞다, 일치하다",
+      "easy": "쉬운(Too easy! = 식은 죽 먹기!)",
+      "count": "세다",
+      "straight": "곧은",
+      "turn": "돌리다",
+      "beside": "~옆에",
+      "star": "별",
+      "remember": "기억하다",
+      "never": "한 번도 ~않다",
+      "summer": "여름",
+      "later": "나중에",
+      "wrong": "틀린, 잘못된",
+      "order": "순서",
+      "christmas": "크리스마스",
+      "free": "비어 있는",
+      "made": "만들었다(make의 과거)",
+      "exhibit": "전시회",
+      "got": "받았다(get의 과거)",
+      "real": "진짜의"
+    }
+  },
+  "notes": [
+    "Season 8 Case 01 (planned, not generated). Facts from CASE_CONTRACT.md: Summer Lights on the Opera House forecourt, Saturday six days before Christmas; Priya's run sheet (Max 3:45–4:15, the trick 4:00); the scarf, the empty glass box, the opal 'behind a girl's ear'; a white cockatoo with yellow wing tag 18 at 4:02 toward the Botanic Garden; everyone saw a red, green and blue flash; the Southern Cross mark (five white specks) on the opal's back; 'Nobody touches Kevin!'.",
+    "Gives: c1 A COCKATOO TOOK IT (M1; worded 'two minutes after the 4:00 trick' so the final still has a sum to make; e4 says 4:02), c2 WING TAG 18 (M2), c3 THE SOUTHERN CROSS MARK (M3); e1 Priya's Run Sheet (objects/run_sheet.webp), e2 Sam's Bird Photo (objects/bird_photo.webp), e3 Nan's Opal Card (base objects/rainbow_heart.webp, opal_back.webp), e4 4:02 PM: the bird and the flash (objects/bird_flash.webp).",
+    "Max is the culprit (secret until Case 11): nothing here points at him. Kevin is named only as his puppet. Australian culture in the play: arvo, mate, flat white, Fair dinkum, No worries, Too easy, the Southern Cross on the flag, Lightning Ridge opal, Christmas in summer.",
+    "01→02 handoff: the final's transition sends the detective to a ranger at the Botanic Garden."
+  ]
+}

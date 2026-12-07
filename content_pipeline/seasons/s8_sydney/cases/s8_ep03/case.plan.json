@@ -1,0 +1,1099 @@
+{
+  "schemaVersion": 1,
+  "caseId": "s8_ep03",
+  "seasonId": "s8_sydney",
+  "number": 3,
+  "actId": "act1",
+  "title": "Glass or Opal?",
+  "synopsis": [
+    "The stone from the hollow flashes like the opal.",
+    "But under a loupe, it tells another story."
+  ],
+  "goal": "Is the stone from the hollow the Rainbow Heart?",
+  "characters": [
+    "ruby_clarke",
+    "pearl_walker"
+  ],
+  "locations": [
+    "the_rocks"
+  ],
+  "missions": [
+    {
+      "missionId": "s8_ep03_m1",
+      "slot": "m1",
+      "placeId": "s8_sydney.opal_shop",
+      "puzzle": {
+        "paletteId": "lens_inspect_word",
+        "surface": "mission",
+        "engineTable": "inspections",
+        "missionType": "wordInput",
+        "answerSpec": {
+          "answer": "BUBBLES",
+          "acceptedAnswers": [
+            "BUBBLES",
+            "bubbles",
+            "Bubbles",
+            "BUBBLE",
+            "bubble",
+            "Bubble"
+          ]
+        },
+        "assetNeeds": [
+          "s8_sydney.asset.c03_shop_lens"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "Played under the glass (InspectScene) on Helen's work counter in the opal shop, as CASE_CONTRACT.md says: her bright lamp, a real opal in a glass case, Nan's photo of the Rainbow Heart's back, the stone from the hollow on a black cloth (the match) and a jeweller's loupe on a stand (the label, locked until the stone is found), which shows tiny round air bubbles inside it. The word typed answers letter line 6 from Helen's card (line 4: 'Bubbles: tiny round balls of air'; 'cracks' is the trap).",
+          "Case 01's c3 (the Southern Cross) is two cases back: Nan says the mark again herself (letter line 5, her photo on the counter).",
+          "Helen the opal cutter is named only; she is not a witness of a talk, so no portrait is planned.",
+          "measured on the made picture's 50-px grid sheet (2026-12-07)"
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s8_ep02_e4",
+          "use": "answerDerivation",
+          "note": "The Rainbow Stone from Cookie's hollow is what Helen looks at."
+        },
+        {
+          "ref": "s8_ep02_c3",
+          "use": "textMention",
+          "note": "It was in a hollow full of shiny things."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s8_ep03_c1",
+        "evidence": "s8_ep03_e1"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "application",
+        "objective": "헬렌의 카드(Bubbles: tiny round balls of air. Only glass has them.)를 읽고 돋보기로 돌과 루페를 찾아, 돌 속에 있는 것(BUBBLES)을 쓴다.",
+        "skill": "vocabulary",
+        "expressions": [
+          "tiny round balls of air",
+          "from every side",
+          "Only glass has them"
+        ]
+      },
+      "play": {
+        "title": "Under the Loupe",
+        "location": "THE OPAL SHOP",
+        "story": [
+          "Helen the opal cutter turns on a bright lamp.",
+          "She puts Cookie's stone on a black cloth.",
+          "Nan Pearl holds her breath."
+        ],
+        "letterIntro": "Helen's card, and Nan's words:",
+        "letter": "OPAL OR GLASS? LOOK INSIDE.\nOpal: its colours move when you turn it.\nGlass: the same colours from every side.\nCracks: thin dark lines.\nBubbles: tiny round balls of air. Only glass has them.\nNan: \"My opal has the Southern Cross on its back.\"\nWhat is inside the stone from the hollow?",
+        "question": "What is inside the stone from the hollow?",
+        "prompt": "INSIDE THE STONE: TINY ROUND _______",
+        "hints": [
+          "Find the stone from the hollow. Then look through the loupe.",
+          "Tiny round balls of air. Read Helen's card for their name."
+        ],
+        "successMessage": "Bubbles! Tiny round bubbles inside!",
+        "transition": [
+          "Tiny round bubbles. No Southern Cross on the back.",
+          "\"It's glass,\" says Helen softly. \"Good glass, but glass.\"",
+          "\"Bright Glass makes stones like this. Their stall is outside!\""
+        ],
+        "feedback": {
+          "CRACKS": "Cracks are thin dark lines. Are these lines?",
+          "AIR": "Yes, air! What are round balls of air called?",
+          "GLASS": "It is glass! But what is inside the glass?",
+          "SPECKS": "Specks are on the back of Nan's opal. What is inside this stone?",
+          "BALLS": "Round balls of air have a name. Read Helen's card."
+        },
+        "orderFeedback": "Check the spelling. Read Helen's card again.",
+        "mapX": 0.52,
+        "mapY": 0.32,
+        "clue": {
+          "title": "It Is Glass",
+          "value": "TINY ROUND BUBBLES · NO SOUTHERN CROSS",
+          "note": "The stone from the hollow has tiny round bubbles inside. It has no Southern Cross on its back. It is glass, not the opal.",
+          "symbol": "gem"
+        },
+        "evidence": {
+          "name": "Helen's Opal Card",
+          "icon": "letter",
+          "description": "Helen's card: how to tell opal from glass.",
+          "inscription": "Only glass has bubbles."
+        },
+        "inspect": {
+          "picture": {
+            "file": "assets/seasons/season_08_sydney/cases/case_03/shop_lens.webp",
+            "pixels": {
+              "width": 1536,
+              "height": 1024
+            },
+            "measuredOn": "sha256:01e3259cd4f8a6dd335c5e96637331abc2368380c4c6d86866ace14599cd73d5"
+          },
+          "place": "Helen's work counter",
+          "task": "Find the stone from the hollow.",
+          "nextTask": "Now tap the loupe and look inside.",
+          "dragGuide": "Move the glass over the counter.",
+          "tapGuide": "Or tap a thing.",
+          "missLine": "Nothing here. Look at the things on the counter.",
+          "spots": [
+            {
+              "id": "lamp",
+              "kind": "exhibit",
+              "title": "A BRIGHT LAMP",
+              "label": "A lamp on the counter",
+              "areas": [
+                [
+                  20,
+                  20,
+                  470,
+                  480
+                ],
+                [
+                  20,
+                  480,
+                  155,
+                  665
+                ]
+              ],
+              "line": "Helen's bright lamp. Good light shows what is inside.",
+              "checks": [
+                0
+              ]
+            },
+            {
+              "id": "opal",
+              "kind": "exhibit",
+              "title": "A REAL OPAL",
+              "label": "An opal in a glass case",
+              "areas": [
+                [
+                  160,
+                  488,
+                  605,
+                  865
+                ]
+              ],
+              "line": "Helen's own opal. Turn it, and the colours move!",
+              "checks": [
+                1
+              ]
+            },
+            {
+              "id": "photo",
+              "kind": "exhibit",
+              "title": "NAN'S PHOTO",
+              "label": "A photo of an opal's back",
+              "areas": [
+                [
+                  610,
+                  708,
+                  940,
+                  995
+                ]
+              ],
+              "line": "The Rainbow Heart's back: five white specks, the Southern Cross.",
+              "checks": [
+                5
+              ]
+            },
+            {
+              "id": "stone",
+              "kind": "match",
+              "title": "THE STONE FROM THE HOLLOW",
+              "label": "A stone on a black cloth",
+              "areas": [
+                [
+                  945,
+                  588,
+                  1195,
+                  795
+                ]
+              ],
+              "line": "The same colours from every side. No specks on its back!",
+              "checks": [
+                2
+              ]
+            },
+            {
+              "id": "loupe",
+              "kind": "label",
+              "title": "THE LOUPE",
+              "label": "A loupe on a stand",
+              "areas": [
+                [
+                  1200,
+                  350,
+                  1485,
+                  865
+                ]
+              ],
+              "line": "Through the loupe: tiny round balls of air. No dark lines.",
+              "checks": [
+                3,
+                4
+              ],
+              "requires": "stone",
+              "lockedLine": "A loupe. What should it look at? Find the stone first."
+            }
+          ],
+          "labelTitle": "INSIDE THE STONE",
+          "labelRoom": "THE OPAL SHOP",
+          "labelWorn": "Tiny round balls of air inside. What are they called?",
+          "taskLine": 6,
+          "lensAt": [
+            760,
+            180
+          ],
+          "inside": [
+            20,
+            20,
+            1516,
+            1004
+          ],
+          "labelPicture": "assets/seasons/season_08_sydney/objects/glass_stone.webp"
+        },
+        "talk": {
+          "speaker": "pearl_walker",
+          "portrait": "assets/seasons/season_08_sydney/characters/pearl_base.webp",
+          "goal": "Hear what Nan thinks.",
+          "after": {
+            "lines": [
+              {
+                "by": "speaker",
+                "text": "Glass! Fair dinkum, it's only glass!"
+              },
+              {
+                "by": "speaker",
+                "text": "Then where is my real opal?"
+              },
+              {
+                "by": "detective",
+                "text": "First, let's find who made this stone."
+              }
+            ]
+          }
+        },
+        "discovery": {
+          "type": "clueFound",
+          "title": "ONLY GLASS",
+          "detail": "The stone has bubbles and no Southern Cross. Who made it?"
+        }
+      }
+    },
+    {
+      "missionId": "s8_ep03_m2",
+      "slot": "m2",
+      "placeId": "s8_sydney.rocks_market",
+      "puzzle": {
+        "paletteId": "scene_explore_choose",
+        "surface": "mission",
+        "engineTable": "explores",
+        "missionType": "multipleChoice",
+        "answerSpec": {
+          "answer": "stones",
+          "options": [
+            {
+              "id": "sunglasses",
+              "label": "The sunglasses stall",
+              "feedback": "Sunglasses are glasses, not glass stones. Read the board."
+            },
+            {
+              "id": "bottles",
+              "label": "The bottle stall",
+              "feedback": "Bottles and vases, not stones. Read the board again."
+            },
+            {
+              "id": "stones",
+              "label": "The stone stall by the coffee cart"
+            }
+          ]
+        },
+        "assetNeeds": [
+          "s8_sydney.asset.c03_market_explore",
+          "s8_sydney.asset.c03_stall_sunglasses",
+          "s8_sydney.asset.c03_stall_bottles",
+          "s8_sydney.asset.c03_stall_stones"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "Played as a look round (ExploreScene) at The Rocks Markets: the market board (the document) says Bright Glass sells round stones of glass, 'not glasses, not bottles', next to the coffee cart. Once it is read, the row of glass stalls opens the choice board.",
+          "The three stall pictures are the same white tent from the front; only the goods differ (sunglasses on stands; glass bottles and vases; round dark rainbow glass stones in trays) and only the stone stall has a coffee cart beside it. Told apart by what they sell and the coffee cart, never by colour. 'Glass' vs 'glasses' is the English.",
+          "Note spots: the board, a lamington cake stall, a busker by the sandstone steps (met in M3), the Harbour Bridge over the roofs.",
+          "Areas, marks and guideAt read off the made market_explore.webp on its 50-pixel grid sheet (2026-12-07): the blank market board on its easel left, the lamington table, the busker with his guitar by the sandstone steps, the Harbour Bridge arch top right, the glass stalls down the right of the lane; the empty lane is the 'others' area and holds guideAt; no two areas overlap."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s8_ep03_c1",
+          "use": "answerDerivation",
+          "note": "The stone is glass, so look for a glass-stone stall."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s8_ep03_c2",
+        "evidence": "s8_ep03_e2"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "application",
+        "objective": "시장 안내판(Not glasses, not bottles: round stones of glass.)을 읽고 glass와 glasses의 차이를 구별해, 커피 카트 옆 유리 돌 가게를 고른다.",
+        "skill": "vocabulary",
+        "expressions": [
+          "not glasses, not bottles",
+          "next to the coffee cart",
+          "made by hand"
+        ]
+      },
+      "play": {
+        "title": "The Bright Glass Stall",
+        "location": "THE ROCKS MARKETS",
+        "story": [
+          "The Rocks Markets are busy this Sunday morning.",
+          "White tents line the old stone lane.",
+          "Someone sings by the steps with a guitar."
+        ],
+        "letterIntro": "The market board says:",
+        "letter": "THE ROCKS MARKETS: SATURDAY AND SUNDAY\nThree stalls here sell glass things.\nBright Glass: rainbow stones, made by hand.\nNot glasses, not bottles: round stones of glass.\nFind Bright Glass next to the coffee cart.",
+        "question": "Which stall is Bright Glass?",
+        "hints": [
+          "Start with the market board. Then look at the stalls.",
+          "Glasses are for your eyes. Which stall sells stones?"
+        ],
+        "successMessage": "The stone stall by the coffee cart!",
+        "transition": [
+          "Trays of round glass stones shine in the sun.",
+          "A young man with a ponytail looks up.",
+          "\"G'day! I'm Ollie. I make every stone here.\""
+        ],
+        "mapX": 0.5,
+        "mapY": 0.3,
+        "clue": {
+          "title": "The Bright Glass Stall",
+          "value": "THE ROCKS MARKETS · BY THE COFFEE CART",
+          "note": "Bright Glass sells round rainbow stones of glass. They look just like the stone from Cookie's hollow.",
+          "symbol": "map"
+        },
+        "evidence": {
+          "name": "Ollie's Rainbow Stones",
+          "icon": "gem",
+          "description": "A tray of glass stones at Bright Glass. Each has tiny bubbles inside.",
+          "inscription": "Made by hand at The Rocks."
+        },
+        "explore": {
+          "picture": {
+            "file": "assets/seasons/season_08_sydney/cases/case_03/market_explore.webp",
+            "pixels": {
+              "width": 1536,
+              "height": 1024
+            },
+            "measuredOn": "sha256:a96babc40155c6bc85c50f24ff11199ed411f466e0ba7bb8caaccd7a711459bd"
+          },
+          "place": "The Rocks Markets",
+          "task": "Look around the market. Find the market board.",
+          "nextTask": "Now check the three glass stalls.",
+          "missLine": "Nothing here. Find the market board first.",
+          "guideAt": [
+            900,
+            800
+          ],
+          "spots": [
+            {
+              "id": "board",
+              "kind": "document",
+              "title": "THE MARKET BOARD",
+              "label": "A board at the lane's corner",
+              "areas": [
+                [
+                  10,
+                  515,
+                  218,
+                  975
+                ]
+              ],
+              "mark": [
+                120,
+                700
+              ]
+            },
+            {
+              "id": "cakes",
+              "kind": "note",
+              "title": "THE CAKE STALL",
+              "label": "A stall of little square cakes",
+              "areas": [
+                [
+                  222,
+                  590,
+                  460,
+                  800
+                ]
+              ],
+              "mark": [
+                330,
+                650
+              ],
+              "line": "Lamingtons: sponge squares in chocolate and coconut. Yum!"
+            },
+            {
+              "id": "busker",
+              "kind": "note",
+              "title": "THE BUSKER",
+              "label": "A man with a guitar",
+              "areas": [
+                [
+                  515,
+                  360,
+                  770,
+                  900
+                ]
+              ],
+              "mark": [
+                625,
+                560
+              ],
+              "line": "A busker sings by the sandstone steps every Sunday."
+            },
+            {
+              "id": "bridge",
+              "kind": "note",
+              "title": "THE HARBOUR BRIDGE",
+              "label": "A big steel arch over the roofs",
+              "areas": [
+                [
+                  850,
+                  25,
+                  1470,
+                  290
+                ]
+              ],
+              "mark": [
+                1150,
+                110
+              ],
+              "line": "The Harbour Bridge rises over the old roofs."
+            },
+            {
+              "id": "stalls",
+              "kind": "choice",
+              "title": "THE GLASS STALLS",
+              "label": "Three stalls down the lane",
+              "areas": [
+                [
+                  1030,
+                  300,
+                  1536,
+                  960
+                ]
+              ],
+              "mark": [
+                1300,
+                600
+              ],
+              "requires": "board",
+              "lockedLine": "Three glass stalls. Which one? Read the board first.",
+              "unreadLine": "Read the market board first."
+            }
+          ],
+          "others": [
+            {
+              "label": "The lane",
+              "areas": [
+                [
+                  780,
+                  640,
+                  1025,
+                  1010
+                ]
+              ],
+              "line": "Old cobblestones. Look at the stalls."
+            }
+          ],
+          "choiceTitle": "THREE GLASS STALLS",
+          "choiceHow": "Tap the stall the board describes.",
+          "choicePixels": {
+            "width": 1536,
+            "height": 1024
+          },
+          "choices": [
+            {
+              "optionId": "sunglasses",
+              "picture": "assets/seasons/season_08_sydney/cases/case_03/stall_sunglasses.webp",
+              "description": "a stall with rows of sunglasses on stands"
+            },
+            {
+              "optionId": "bottles",
+              "picture": "assets/seasons/season_08_sydney/cases/case_03/stall_bottles.webp",
+              "description": "a stall with glass bottles and vases"
+            },
+            {
+              "optionId": "stones",
+              "picture": "assets/seasons/season_08_sydney/cases/case_03/stall_stones.webp",
+              "description": "a stall of round glass stones, by a coffee cart"
+            }
+          ],
+          "opening": [
+            20,
+            20,
+            1516,
+            1004
+          ]
+        },
+        "discovery": {
+          "type": "newLead",
+          "title": "BRIGHT GLASS",
+          "detail": "Ollie makes stones like Cookie's. Who bought the darkest one?"
+        }
+      }
+    },
+    {
+      "missionId": "s8_ep03_m3",
+      "slot": "m3",
+      "placeId": "s8_sydney.bright_glass_stall",
+      "puzzle": {
+        "paletteId": "witness_compare",
+        "surface": "mission",
+        "engineTable": "dialogues",
+        "missionType": "multipleChoice",
+        "answerSpec": {
+          "answer": "hat",
+          "options": [
+            {
+              "id": "straw",
+              "label": "A lady in a straw hat",
+              "feedback": "Only the busker says that, and he is not sure."
+            },
+            {
+              "id": "hat",
+              "label": "A man in a green bucket hat"
+            },
+            {
+              "id": "nobody",
+              "label": "Nobody. It was never sold.",
+              "feedback": "Ollie sold it. Ask who bought it."
+            }
+          ]
+        },
+        "assetNeeds": [
+          "s8_sydney.asset.c03_ollie_base",
+          "s8_sydney.asset.c03_bec_base",
+          "s8_sydney.asset.c03_jack_base",
+          "s8_sydney.asset.bright_glass_stall"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "Played as a talk (DialogueScene) at the market (its place picture as background), as CASE_CONTRACT.md says: Ollie the glass maker and Bec at the coffee cart agree the buyer wore a green bucket hat with a little gold kangaroo pin; Jack the busker only half remembers a lady in a straw hat. Only that pair says 'a green bucket hat with a gold kangaroo pin'.",
+          "Heard after the deduction (then): Bec says he bought sunflower seeds 'for a bird friend' (part of c3). Ollie: last Sunday at 11 AM, cash, sunglasses on.",
+          "Nobody names or hints the buyer: Max is never mentioned here. Ollie, Bec and Jack are made up, not season characters: portraits in this case's assets part."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s8_ep03_c2",
+          "use": "textMention",
+          "note": "Bright Glass made the stone."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s8_ep03_c3",
+        "evidence": "s8_ep03_e3"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "comprehension",
+        "objective": "세 사람에게 같은 질문(Who bought the darkest stone?)을 하고 같은 사람(a man in a green bucket hat)을 말한 두 진술을 찾는다. 이어서 벡에게 그 남자가 산 것(sunflower seeds for a bird friend)을 듣는다.",
+        "skill": "sentenceMeaning",
+        "expressions": [
+          "a green bucket hat",
+          "a gold kangaroo pin",
+          "for a bird friend"
+        ]
+      },
+      "play": {
+        "title": "Who Bought the Darkest Stone?",
+        "location": "THE BRIGHT GLASS STALL",
+        "story": [
+          "Ollie turns the stone in the sun.",
+          "\"That's mine! My darkest rainbow stone.\"",
+          "\"I made only one like it. I sold it last Sunday.\""
+        ],
+        "letterIntro": "Your notes say:",
+        "letter": "Ask each person the same questions.\nFind two answers that agree about the buyer.",
+        "question": "Who bought the darkest rainbow stone?",
+        "hints": [
+          "Ask all three people about the buyer.",
+          "Two people saw the buyer up close. What do they both say?"
+        ],
+        "successMessage": "Two people saw a man in a green bucket hat!",
+        "transition": [
+          "Last Sunday, 11 AM. A green bucket hat with a kangaroo pin.",
+          "He paid cash. He kept his sunglasses on.",
+          "And he bought seeds for a bird friend."
+        ],
+        "mapX": 0.5,
+        "mapY": 0.3,
+        "clue": {
+          "title": "The Green-Hat Buyer",
+          "value": "LAST SUNDAY 11 AM · GREEN HAT · CASH",
+          "note": "Last Sunday at 11 AM, a man bought it. He paid cash. He wore a green bucket hat with a kangaroo pin. He also bought sunflower seeds \"for a bird friend\".",
+          "symbol": "mask"
+        },
+        "evidence": {
+          "name": "The Green Hat",
+          "icon": "cloth",
+          "description": "A green bucket hat with a little gold kangaroo pin. The buyer wore one.",
+          "inscription": "Last Sunday, 11 AM: the stone and the seeds."
+        },
+        "dialogue": {
+          "place": "THE BRIGHT GLASS STALL",
+          "background": "assets/seasons/season_08_sydney/locations/bright_glass_stall.webp",
+          "goal": "Find out who bought the stone.",
+          "how": "Ask each person. Their answers go in your notes.",
+          "guide": "Talk to a person.",
+          "questions": [
+            {
+              "id": "buyer",
+              "text": "Who bought the darkest stone?"
+            },
+            {
+              "id": "when",
+              "text": "When was it?"
+            },
+            {
+              "id": "what",
+              "text": "What else did he do?"
+            }
+          ],
+          "witnesses": [
+            {
+              "id": "ollie",
+              "name": "Ollie",
+              "title": "THE GLASS MAKER",
+              "portrait": "assets/seasons/season_08_sydney/characters/ollie_base.webp",
+              "description": "a young man with a ponytail and burnt fingers",
+              "greeting": "Ask me anything, mate. I remember my stones.",
+              "answers": {
+                "buyer": {
+                  "line": "A man in a green bucket hat. A gold kangaroo pin on it.",
+                  "thing": "a green hat with a kangaroo pin"
+                },
+                "when": {
+                  "line": "Last Sunday at 11 AM. I had just opened.",
+                  "thing": "last Sunday, 11 AM"
+                },
+                "what": {
+                  "line": "He paid cash. He kept his sunglasses on.",
+                  "thing": "cash and sunglasses"
+                }
+              }
+            },
+            {
+              "id": "bec",
+              "name": "Bec",
+              "title": "THE COFFEE CART",
+              "portrait": "assets/seasons/season_08_sydney/characters/bec_base.webp",
+              "description": "a woman in an apron behind a coffee cart",
+              "greeting": "Quick, love. The flat whites won't wait!",
+              "answers": {
+                "buyer": {
+                  "line": "A green bucket hat with a little gold kangaroo pin!",
+                  "thing": "a green hat with a kangaroo pin"
+                },
+                "when": {
+                  "line": "Last Sunday, around eleven. A busy morning.",
+                  "thing": "Sunday, around eleven"
+                },
+                "what": {
+                  "line": "He bought sunflower seeds from me. \"For a bird friend,\" he said.",
+                  "thing": "seeds for a bird friend"
+                }
+              }
+            },
+            {
+              "id": "jack",
+              "name": "Jack",
+              "title": "THE BUSKER",
+              "portrait": "assets/seasons/season_08_sydney/characters/jack_base.webp",
+              "description": "an old man with a guitar and a beard",
+              "greeting": "G'day! Want a song?",
+              "answers": {
+                "buyer": {
+                  "line": "A lady in a straw hat? I'm not sure.",
+                  "thing": "maybe a lady in a straw hat"
+                },
+                "when": {
+                  "line": "Sunday? I sing here every Sunday!",
+                  "thing": "every Sunday"
+                },
+                "what": {
+                  "line": "Nobody put a coin in my hat!",
+                  "thing": "no coin"
+                }
+              }
+            }
+          ],
+          "deduction": {
+            "topic": "buyer",
+            "pair": [
+              "ollie.buyer",
+              "bec.buyer"
+            ],
+            "then": [
+              "bec.what"
+            ],
+            "askLine": "Ask a question.",
+            "anotherLine": "Ask another person.",
+            "readyLine": "Compare two answers.",
+            "compareGoal": "Find two people who agree about the buyer.",
+            "compareHow": "Tap two answers to compare them.",
+            "matchLine": "Both say: a green bucket hat with a kangaroo pin.",
+            "offTopicLine": "These answers are not about that.",
+            "checkLine": "Who bought the stone? Look for it.",
+            "differentLine": "These two say different things.",
+            "retryLine": "Try another pair.",
+            "thenGoal": "What else did he buy? Find out.",
+            "thenHow": "Ask Bec what else he did.",
+            "doneLine": "A green-hat man. Seeds for a bird friend.",
+            "notesLine": "Your witness notes are ready."
+          }
+        },
+        "talk": {
+          "speaker": "ruby_clarke",
+          "portrait": "assets/seasons/season_08_sydney/characters/ruby_base.webp",
+          "goal": "Think about the buyer.",
+          "after": {
+            "lines": [
+              {
+                "by": "speaker",
+                "text": "Seeds for a bird friend?"
+              },
+              {
+                "by": "speaker",
+                "text": "A bird friend like Cookie, maybe?"
+              },
+              {
+                "by": "detective",
+                "text": "Maybe he fed her on purpose."
+              }
+            ]
+          }
+        },
+        "discovery": {
+          "type": "deduction",
+          "title": "THE MAN IN THE GREEN HAT",
+          "detail": "He bought the stone and seeds six days before."
+        }
+      }
+    }
+  ],
+  "final": {
+    "missionId": "s8_ep03_final",
+    "slot": "final",
+    "placeId": "s8_sydney.rocks_market",
+    "puzzle": {
+      "paletteId": "text_choice",
+      "surface": "finalMission",
+      "engineTable": null,
+      "missionType": "multipleChoice",
+      "answerSpec": {
+        "answer": "glass",
+        "options": [
+          {
+            "id": "opal",
+            "label": "The real Rainbow Heart",
+            "feedback": "The stone has bubbles and no Southern Cross. Is it opal?"
+          },
+          {
+            "id": "glass",
+            "label": "A glass stone, bought six days before"
+          },
+          {
+            "id": "cap",
+            "label": "A bottle cap from a bin",
+            "feedback": "A cap can't flash red, green and blue. Read the notes."
+          },
+          {
+            "id": "nothing",
+            "label": "Nothing at all",
+            "feedback": "Everyone saw the flash. Cookie took something."
+          }
+        ]
+      },
+      "assetNeeds": [],
+      "status": "ready",
+      "notes": [
+        "Read the case's findings together: the stone that made the 4:02 flash (Case 02's e4) has bubbles and no Southern Cross (c1); Ollie sold it last Sunday at 11 AM to the green-hat man (c3), six days before the concert. So Cookie took a glass stone bought six days before: someone planned it (e4 'Someone Planned It').",
+        "Its transition is the 03→04 handoff: seeds for a bird friend → the café by the stage sees the birds every day (Case 04, Sunday 3:45 PM).",
+        "Why Max is not the obvious answer yet: Cookie took glass from Max's hand, but the opal's glass box waited on the backstage side table from 3 PM, before the act, and only the four with Priya's run sheet (its backstage pass) could go there. So any of the four could have swapped it before the show (Ruby and Nan in the ending; Case 04 keeps the thread). Case 08's slow-motion video settles it: the opal was real in the box at 4:00:05, and the swap happened in Max's hands."
+      ]
+    },
+    "clueInputs": [
+      {
+        "ref": "s8_ep03_c1",
+        "use": "answerDerivation",
+        "note": "Bubbles, no Southern Cross: it is glass."
+      },
+      {
+        "ref": "s8_ep03_c3",
+        "use": "answerDerivation",
+        "note": "Bought last Sunday, six days before the show."
+      },
+      {
+        "ref": "s8_ep02_e4",
+        "use": "textMention",
+        "note": "The stone from Cookie's hollow made the 4:02 flash."
+      }
+    ],
+    "clueOutputs": {
+      "evidence": "s8_ep03_e4"
+    },
+    "learning": {
+      "dependency": "essential",
+      "level": "application",
+      "objective": "메모(It has tiny round bubbles. The concert was six days later.)를 읽고, 쿠키가 마술사 손에서 정말 가져간 것(6일 전에 산 유리 돌)을 고른다.",
+      "skill": "sentenceMeaning",
+      "expressions": [
+        "six days before",
+        "six days later",
+        "What did that bird really take?"
+      ]
+    },
+    "play": {
+      "title": "What Did Cookie Really Take?",
+      "location": "THE ROCKS MARKETS",
+      "story": [
+        "Nan Pearl sits on an old sandstone step.",
+        "She turns the glass stone in her hand.",
+        "\"So what did that bird really take?\""
+      ],
+      "letterIntro": "Your notes:",
+      "letter": "The stone in Cookie's hollow made the 4:02 flash.\nIt has tiny round bubbles. It has no Southern Cross.\nOllie made it. He sold it last Sunday at 11 AM.\nThe buyer wore a green bucket hat.\nThe concert was six days later.",
+      "question": "What did Cookie really take from Max's hand?",
+      "hints": [
+        "Read about the bubbles first. Opal or glass?",
+        "When was the stone bought? Before or after the concert?"
+      ],
+      "successMessage": "A glass stone, bought six days before!",
+      "transition": [
+        "Cookie took glass, bought six days before.",
+        "Someone planned this.",
+        "And who buys seeds for a bird friend?",
+        "Ruby snaps her fingers. \"The café by the stage sees birds every day!\""
+      ],
+      "mapX": 0.5,
+      "mapY": 0.3,
+      "evidence": {
+        "name": "Someone Planned It",
+        "icon": "key",
+        "description": "Cookie took a glass stone. It was bought six days before the show.",
+        "inscription": "Not a thief bird. A plan."
+      },
+      "ending": [
+        {
+          "by": "speaker",
+          "text": "Then where is my real opal?",
+          "speaker": "pearl_walker",
+          "portrait": "assets/seasons/season_08_sydney/characters/pearl_base.webp"
+        },
+        {
+          "by": "detective",
+          "text": "Not in Cookie's hollow. Someone planned this trick.",
+          "evidence": "s8_ep03_e4"
+        },
+        {
+          "by": "speaker",
+          "text": "Max held it up. But was it glass before the show?",
+          "speaker": "ruby_clarke",
+          "portrait": "assets/seasons/season_08_sydney/characters/ruby_base.webp"
+        },
+        {
+          "by": "speaker",
+          "text": "The box sat backstage from 3 PM.",
+          "speaker": "pearl_walker",
+          "portrait": "assets/seasons/season_08_sydney/characters/pearl_base.webp"
+        },
+        {
+          "by": "speaker",
+          "text": "A man in a green hat, with bird seeds.",
+          "speaker": "ruby_clarke",
+          "portrait": "assets/seasons/season_08_sydney/characters/ruby_base.webp"
+        },
+        {
+          "by": "speaker",
+          "text": "Fair dinkum, I'll find that man myself!",
+          "speaker": "pearl_walker",
+          "portrait": "assets/seasons/season_08_sydney/characters/pearl_base.webp"
+        },
+        {
+          "by": "narrator",
+          "text": "Why did Cookie come at just the right time?"
+        }
+      ]
+    }
+  },
+  "hook": "It flashes like an opal. But is it one?",
+  "learningGoal": {
+    "title": "Glass and glasses, agreeing answers, before and after",
+    "titleKo": "glass와 glasses·같은 진술 찾기·이전과 이후"
+  },
+  "play": {
+    "objectives": [
+      "Find out if the stone is glass or opal.",
+      "Find the stall that sells stones like it.",
+      "Find out who bought the stone.",
+      "Find what Cookie really took."
+    ],
+    "intro": [
+      "Sunday, 10 AM. The Rocks, by the Harbour Bridge.",
+      "Old sandstone streets and a busy Sunday market.",
+      "Christmas songs play from a shop. It is hot and sunny.",
+      "Nan Pearl holds the stone from Cookie's hollow.",
+      "\"I need an opal expert,\" she says.",
+      "Ruby points to a little opal shop. \"Too easy!\""
+    ],
+    "caseSummary": "The stone from Cookie's hollow is glass. It has tiny round bubbles inside. It has no Southern Cross on its back. Ollie made it at the Bright Glass stall. Last Sunday at 11 AM, a man bought it. He paid cash. He wore a green bucket hat with a kangaroo pin. He also bought sunflower seeds \"for a bird friend\".",
+    "place": "THE ROCKS",
+    "keyWords": [
+      "glass",
+      "bubbles",
+      "stall",
+      "buyer",
+      "seeds"
+    ],
+    "glossary": {
+      "opal": "오팔(보석)",
+      "glass": "유리",
+      "glasses": "안경",
+      "sunglasses": "선글라스",
+      "loupe": "보석 감정용 확대경",
+      "cutter": "(보석) 깎는 사람",
+      "expert": "전문가",
+      "bubbles": "거품, 기포",
+      "bubble": "거품, 기포",
+      "cracks": "금, 갈라진 틈",
+      "specks": "작은 점들",
+      "southern": "남쪽의",
+      "cross": "십자(Southern Cross 남십자성)",
+      "hollow": "나무 구멍",
+      "breath": "숨",
+      "softly": "부드럽게, 조용히",
+      "market": "시장",
+      "markets": "시장",
+      "stall": "가판대, 노점",
+      "stalls": "가판대들",
+      "tents": "천막",
+      "lane": "좁은 길, 골목",
+      "sandstone": "사암(누런 돌)",
+      "cobblestones": "자갈 포장길",
+      "bottles": "병",
+      "vases": "꽃병",
+      "cart": "수레(coffee cart 커피 수레)",
+      "busker": "길거리 음악가",
+      "guitar": "기타",
+      "lamingtons": "래밍턴(호주 초콜릿 코코넛 케이크)",
+      "sponge": "스펀지 케이크",
+      "coconut": "코코넛",
+      "harbour": "항구, 만",
+      "arch": "아치, 둥근 다리 모양",
+      "steel": "강철",
+      "rises": "솟아 있다",
+      "trays": "쟁반들",
+      "ponytail": "말총머리",
+      "darkest": "가장 어두운",
+      "buyer": "산 사람",
+      "bucket": "양동이(bucket hat 벙거지 모자)",
+      "kangaroo": "캥거루",
+      "pin": "핀, 배지",
+      "cash": "현금",
+      "sunflower": "해바라기",
+      "seeds": "씨앗",
+      "straw": "밀짚",
+      "coin": "동전",
+      "apron": "앞치마",
+      "flat": "평평한(flat white 호주식 우유 커피)",
+      "purpose": "목적(on purpose 일부러)",
+      "fed": "먹이를 주었다(feed의 과거)",
+      "sold": "팔았다(sell의 과거)",
+      "bought": "샀다(buy의 과거)",
+      "made": "만들었다(make의 과거)",
+      "kept": "계속 쓰고 있었다(keep의 과거)",
+      "wore": "입었다, 썼다(wear의 과거)",
+      "took": "가져갔다(take의 과거)",
+      "paid": "냈다(pay의 과거)",
+      "planned": "계획했다",
+      "concert": "음악회",
+      "flash": "번쩍임",
+      "snaps": "(손가락을) 딱 튕기다",
+      "dinkum": "진짜(Fair dinkum! 정말이야!)",
+      "fair": "공정한(Fair dinkum! 정말이야!)",
+      "mate": "친구(호주 말)",
+      "burnt": "덴, 탄",
+      "beard": "턱수염",
+      "rainbow": "무지개",
+      "cockatoo": "코카투(앵무새의 한 종류)",
+      "counter": "계산대, 작업대",
+      "thief": "도둑",
+      "witness": "목격자",
+      "agree": "의견이 같다",
+      "trick": "마술, 속임수",
+      "maker": "만드는 사람",
+      "corner": "모퉁이",
+      "chocolate": "초콜릿",
+      "stone": "돌",
+      "heart": "심장, 마음",
+      "rocks": "록스(The Rocks: 시드니의 옛 거리)",
+      "round": "둥근",
+      "turn": "돌리다",
+      "lamp": "등불",
+      "cookie": "쿠키(앵무새 이름)",
+      "nan": "할머니",
+      "holds": "들고 있다",
+      "spelling": "철자",
+      "letter": "편지; 글자",
+      "photo": "사진",
+      "match": "맞다, 일치하다",
+      "detective": "탐정",
+      "board": "게시판",
+      "busy": "바쁜",
+      "step": "계단",
+      "sell": "팔다",
+      "g'day": "안녕!(호주 인사)",
+      "map": "지도",
+      "bridge": "다리",
+      "roof": "지붕",
+      "describes": "설명하다",
+      "nobody": "아무도 ~않다",
+      "never": "한 번도 ~않다",
+      "bird": "새",
+      "mine": "나의 것; 광산",
+      "saw": "보았다(see의 과거)",
+      "else": "그 밖의",
+      "remember": "기억하다",
+      "love": "얘야(다정한 호칭)",
+      "compare": "비교하다",
+      "buy": "사다",
+      "cap": "모자",
+      "bin": "쓰레기통",
+      "later": "나중에",
+      "fingers": "손가락",
+      "stage": "무대",
+      "key": "열쇠",
+      "christmas": "크리스마스",
+      "easy": "쉬운(Too easy! = 식은 죽 먹기!)",
+      "exhibit": "전시회",
+      "backstage": "무대 뒤",
+      "real": "진짜의",
+      "shine": "빛나다",
+      "gold": "금빛",
+      "held": "들어 올렸다(hold의 과거)",
+      "box": "상자",
+      "sat": "앉았다(sit의 과거)"
+    }
+  },
+  "notes": [
+    "Season 8 Case 03 (planned, not generated). Facts from CASE_CONTRACT.md: glass copies show the same colours from every side and have tiny round bubbles under a lens; no Southern Cross; the Bright Glass stall at The Rocks Markets (glass artist Ollie); bought Sunday six days before the concert, 11 AM, the darkest rainbow stone, cash, by a man in a green bucket hat with a little gold kangaroo pin and sunglasses; at the coffee cart beside it, sunflower seeds 'for a bird friend'.",
+    "Gives: c1 IT IS GLASS (M1), c2 THE BRIGHT GLASS STALL (M2), c3 THE GREEN-HAT BUYER (M3); e1 Helen's Opal Card (objects/helen_card.webp), e2 Ollie's Rainbow Stones (objects/stone_tray.webp), e3 The Green Hat (base objects/green_hat.webp), e4 Someone Planned It (objects/planned_it.webp).",
+    "Takes from Case 02 only: e4 The Rainbow Stone, c3 the hollow of shiny things. Case 01's Southern Cross (c3) is said again by Nan in M1's letter and on her photo, not taken as a clue (two cases back).",
+    "Australian culture in the play: The Rocks' sandstone and Sunday markets, lamingtons, a busker, flat whites, G'day, mate, Fair dinkum, Too easy, Christmas songs in hot sunshine.",
+    "03→04 handoff: the final's transition sends the detective to the café by the stage, which sees the birds every day."
+  ]
+}

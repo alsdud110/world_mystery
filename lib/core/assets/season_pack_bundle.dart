@@ -40,8 +40,9 @@ class SeasonPack {
   static const seoul = SeasonPack(seasonId: SeasonIds.seoul, folder: 'season_05_seoul');
   static const tokyo = SeasonPack(seasonId: SeasonIds.tokyo, folder: 'season_06_tokyo');
   static const cairo = SeasonPack(seasonId: SeasonIds.cairo, folder: 'season_07_cairo');
+  static const sydney = SeasonPack(seasonId: SeasonIds.sydney, folder: 'season_08_sydney');
 
-  static const all = [london, paris, rome, newyork, seoul, tokyo, cairo];
+  static const all = [london, paris, rome, newyork, seoul, tokyo, cairo, sydney];
 
   /// The pack [key] belongs to, or null: an app file (logo, UI, sounds,
   /// World Map), or a path a pack must never answer for (`..`, `\`, an

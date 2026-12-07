@@ -159,7 +159,7 @@ void main() {
           for (final m in e.allMissions)
             if (SeasonCatalog.caseTalk(m) != null) m.id,
       ];
-      expect(talked.where((id) => !id.startsWith('s5_') && !id.startsWith('s6_') && !id.startsWith('s7_')), ['s2_ep11_final'], reason: 'hand-made seasons');
+      expect(talked.where((id) => !id.startsWith('s5_') && !id.startsWith('s6_') && !id.startsWith('s7_') && !id.startsWith('s8_')), ['s2_ep11_final'], reason: 'hand-made seasons');
       // Tokyo (Season 6): talks as missions of their own (its evidence_talk puzzles), two of them finals.
       expect(talked.where((id) => id.startsWith('s6_')), ['s6_ep02_m1', 's6_ep05_m3', 's6_ep06_final', 's6_ep08_m2', 's6_ep10_final', 's6_ep11_m2']);
       // Cairo (Season 7): talks as missions of their own (its evidence_talk puzzles), two of them finals.

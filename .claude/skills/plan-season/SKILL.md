@@ -5,6 +5,17 @@ description: Plan a whole new World Mystery season (12 cases, 3 acts) from just 
 
 # Plan a season
 
+**Standing rules (the user, 2026-12-07, every season):** follow
+`tool/season_planner/PLAYBOOK.md` "Standing rules for every season" —
+no story-logic dead ends, a clue used at most one case later, level
+sentence length and words checked line by line, a glossary that covers
+every form on screen, the city's real culture in the story, and every
+evidence card drawn as its own real picture (never an icon), and a
+different place picture for every different mission place. About 60–70% of missions are
+observation/manipulation, 30–40% reading/deduction (rule 8).
+A typed answer's blank has one _ per letter, and a lens card gets a
+close-up picture (rule 9). Check all nine before reporting.
+
 The user gives a season number and a city. You plan everything else yourself
 — title, mystery, characters, places, twelve cases, puzzles, answers, hints,
 clue links, ending, pictures — and report back. Do not ask them for titles

@@ -44,9 +44,9 @@ String? shownBy(String id) => ArtAssets.evidencePictures.containsKey(id)
 
 void main() {
   group('every piece of evidence is a picture', () {
-    test('the 338 of the seven seasons, at every level: none left as an ink line', () {
-      expect(evidence, hasLength(338));
-      for (final s in ['ep', 's2_', 's3_', 's4_', 's5_', 's6_', 's7_']) {
+    test('the 386 of the eight seasons, at every level: none left as an ink line', () {
+      expect(evidence, hasLength(386));
+      for (final s in ['ep', 's2_', 's3_', 's4_', 's5_', 's6_', 's7_', 's8_']) {
         expect(evidence.keys.where((id) => s == 'ep' ? !id.startsWith('s') : id.startsWith(s)), hasLength(s == 'ep' ? 50 : 48), reason: s);
       }
       for (final level in Difficulty.values) {
@@ -61,8 +61,8 @@ void main() {
         by.update(shownBy(id)!, (n) => n + 1, ifAbsent: () => 1);
       }
       // London's map pieces became pictures (2026-11-03, 3c7e9b7); Seoul: 9 pictures (C09's note and sign-out book since 2026-11-11), 39 papers.
-      // Tokyo: all 48 pictures (2026-11-29). Cairo: all 48 pictures (2026-12-06).
-      expect(by, {'picture': 187, 'drawn': 33, 'paper': 118});
+      // Tokyo: all 48 pictures (2026-11-29). Cairo: all 48 pictures (2026-12-06). Sydney: all 48 pictures, each its own (2026-12-07).
+      expect(by, {'picture': 235, 'drawn': 33, 'paper': 118});
     });
 
     test('each is registered once, under a real evidence id', () {

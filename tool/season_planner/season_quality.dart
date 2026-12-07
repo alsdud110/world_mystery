@@ -161,6 +161,9 @@ abstract final class SeasonQuality {
     _people(season, plans, out);
     _prologue(season, out);
     _puzzles(plans, out);
+    _clueDistance(season, plans, out);
+    _placePictures(season, plans, out);
+    _blankLength(season, plans, out);
     _play(plans, out);
     _story(plans, out);
     // A timeline's one order is checked (PlayCheck: TimelineRules); whether a
@@ -191,6 +194,8 @@ abstract final class SeasonQuality {
             out.error('asset_manifest_missing', AssetManifest.fileName, 'no asset manifest', source: Source.assets);
             return null;
           })();
+
+    if (summary['assets'] != null) _evidencePictures(season, plans, _json(manifestPath, out), out);
 
     // 6b. A historical season's dossier (brief.json's `mode`; never in the standard mode).
     Map<String, Object?>? selection;
@@ -260,6 +265,75 @@ abstract final class SeasonQuality {
           if (!city.contains(other) && lower.contains(other)) {
             out.warning('story_other_season', 'cases/${c.caseId} $path', '"$other": another season\'s story', source: Source.season);
           }
+        }
+      }
+    }
+  }
+
+  /// A clue is used in its own case or the very next one (the user,
+  /// 2026-12-07; PLAYBOOK standing rule 2). Seasons before 8 shipped under
+  /// older rules and are left as they are.
+  static void _clueDistance(SeasonPlan season, List<CasePlan> plans, Findings out) {
+    if (season.number < 8) return;
+    final order = season.caseIds;
+    for (final c in plans) {
+      final at = order.indexOf(c.caseId);
+      for (final m in c.allMissions) {
+        for (final i in m.clueInputs) {
+          final from = order.indexOf(PlanIds.caseOfChild(i.ref) ?? '');
+          if (from >= 0 && at - from > 1) {
+            out.error('clue_too_far', 'cases/${c.caseId} ${m.missionId}', '${i.ref} is ${at - from} cases back: give it again in this case or the one before', source: Source.season);
+          }
+        }
+      }
+    }
+  }
+
+  /// Missions in different places show different place pictures: one
+  /// `placeId` is always one place name (the user, 2026-12-07; PLAYBOOK
+  /// standing rule 7). Seasons before 8 are left as they are.
+  static void _placePictures(SeasonPlan season, List<CasePlan> plans, Findings out) {
+    if (season.number < 8) return;
+    final names = <String, Map<String, String>>{};
+    for (final c in plans) {
+      for (final m in c.allMissions) {
+        if (m.play?.location case final name?) (names[m.placeId] ??= {}).putIfAbsent(name, () => m.missionId);
+      }
+    }
+    for (final MapEntry(key: place, value: byName) in names.entries) {
+      if (byName.length < 2) continue;
+      out.error('place_picture_shared', place, '${byName.length} places share its picture (${byName.entries.map((e) => '${e.key}: ${e.value}').join(', ')}): give each place its own', source: Source.season);
+    }
+  }
+
+  /// A typed answer's blank (`play.prompt`'s run of `_`) has one `_` per
+  /// letter of the answer, so its length never misleads (the user,
+  /// 2026-12-07; PLAYBOOK standing rule 9). Seasons before 8 are left as they are.
+  static void _blankLength(SeasonPlan season, List<CasePlan> plans, Findings out) {
+    if (season.number < 8) return;
+    for (final c in plans) {
+      for (final m in c.allMissions) {
+        final blanks = RegExp(r'_{2,}').allMatches(m.play?.prompt ?? '').map((b) => b.group(0)!.length).toList();
+        final want = m.puzzle.answerSpec.answer.replaceAll(' ', '').length;
+        if (blanks.isEmpty || m.puzzle.missionType != 'wordInput') continue;
+        if (blanks.length != 1 || blanks.single != want) {
+          out.error('blank_length', 'cases/${c.caseId} ${m.missionId}', 'its blank has ${blanks.join('+')} _ but the answer ${m.puzzle.answerSpec.answer} has $want letters', source: Source.puzzle);
+        }
+      }
+    }
+  }
+
+  /// Every evidence card has its own made picture (an asset whose `subject`
+  /// is its id), never the ink-icon fallback (the user, 2026-12-07; PLAYBOOK
+  /// standing rule 6). Seasons before 8 are left as they are.
+  static void _evidencePictures(SeasonPlan season, List<CasePlan> plans, Object? manifest, Findings out) {
+    if (season.number < 8 || manifest is! Map) return;
+    final subjects = {for (final a in manifest['assets'] as List? ?? const []) if (a is Map) '${a['subject']}'};
+    for (final c in plans) {
+      for (final m in c.allMissions) {
+        final id = m.clueOutputs.evidence;
+        if (!subjects.contains(id)) {
+          out.error('evidence_picture_missing', 'cases/${c.caseId} ${m.missionId}', '$id has no picture of its own (an asset with subject $id)', source: Source.assets);
         }
       }
     }

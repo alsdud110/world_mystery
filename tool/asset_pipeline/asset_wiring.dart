@@ -89,6 +89,7 @@ abstract final class AssetWiring {
     '.play.explore.choices[].picture': ('Look round, its choice page (SceneExplore)', 'SeasonContent.explores → ExplorePicture.picture'),
     '.play.search.picture.file': ('Search (InvestigationSearch, investigation_search.dart)', 'SeasonContent.investigations → InvestigationScene.picture'),
     '.play.search.finds[].picture.file': ('Search, a find laid over the scene (InvestigationSearch)', 'SeasonContent.investigations → InvestigationFind'),
+    '.play.inspect.labelPicture': ('Lens, its label card close-up (InspectScene, lens_inspect.dart)', 'SeasonContent.inspections → InspectScene.labelPicture'),
     '.play.dialogue.background': ('Talk with witnesses (DialogueInvestigation)', 'SeasonContent.dialogues → DialogueScene.background'),
     '.play.dialogue.witnesses[].portrait': ('Talk with witnesses (DialogueInvestigation, dialogue_investigation.dart)', 'SeasonContent.dialogues → DialogueSpeaker.portrait'),
     '.puzzle.answerSpec.options[].picture': ('Picture choice (question_widgets.dart)', 'case JSON → ChoiceOption.picture'),

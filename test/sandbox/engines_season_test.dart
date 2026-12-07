@@ -20,41 +20,41 @@ import 'package:world_mystery/features/mission_map/map_world.dart';
 import '../full_playthrough_test.dart' show tapText, wait;
 import '../helpers.dart';
 import '../mission_play.dart';
-import 'generated/s8_timeline/s8_timeline_cases.g.dart';
-import 'generated/s8_timeline/s8_timeline_season.g.dart';
+import 'generated/s88_timeline/s88_timeline_cases.g.dart';
+import 'generated/s88_timeline/s88_timeline_season.g.dart';
 import 'sandbox_play.dart';
 import '../reading_finders.dart';
 
 /// Puzzle Engine 2.0 STEP 1: five engines the game already played, made by
-/// the season factory from a plan (`test/sandbox/plans/s8_timeline/cases/s8_ep02`):
+/// the season factory from a plan (`test/sandbox/plans/s88_timeline/cases/s88_ep02`):
 /// two records compared, a keypad, traces read, the magnifying glass, and a
 /// final talk in which evidence is shown — checked by the game's validator
 /// and played in the real app with each engine's own controls.
 void main() {
-  const seasonId = 's8_timeline';
+  const seasonId = 's88_timeline';
   final season = SeasonContent(
-    info: s8TimelineInfoJson,
-    episodes: s8TimelineEpisodes,
-    places: s8TimelinePlaces,
+    info: s88TimelineInfoJson,
+    episodes: s88TimelineEpisodes,
+    places: s88TimelinePlaces,
     released: false,
-    storyGreeting: s8TimelineStoryGreeting,
-    learning: s8TimelineLearning,
-    languageTopics: s8TimelineLanguageTopics,
-    evidenceLinks: s8TimelineEvidenceLinks,
-    explores: s8TimelineExplores,
-    investigations: s8TimelineInvestigations,
-    dialogues: s8TimelineDialogues,
-    timelines: s8TimelineTimelines,
-    deductions: s8TimelineDeductions,
-    inspections: s8TimelineInspections,
-    records: s8TimelineRecords,
-    talks: s8TimelineTalks,
-    talkMissions: s8TimelineTalkMissions,
-    discoveries: s8TimelineDiscoveries,
-    endings: s8TimelineEndings,
+    storyGreeting: s88TimelineStoryGreeting,
+    learning: s88TimelineLearning,
+    languageTopics: s88TimelineLanguageTopics,
+    evidenceLinks: s88TimelineEvidenceLinks,
+    explores: s88TimelineExplores,
+    investigations: s88TimelineInvestigations,
+    dialogues: s88TimelineDialogues,
+    timelines: s88TimelineTimelines,
+    deductions: s88TimelineDeductions,
+    inspections: s88TimelineInspections,
+    records: s88TimelineRecords,
+    talks: s88TimelineTalks,
+    talkMissions: s88TimelineTalkMissions,
+    discoveries: s88TimelineDiscoveries,
+    endings: s88TimelineEndings,
   );
   List<Episode> episodes() => [for (final json in season.episodes.values) Episode.fromJson(json)];
-  Episode ep02() => episodes().firstWhere((e) => e.id == 's8_ep02');
+  Episode ep02() => episodes().firstWhere((e) => e.id == 's88_ep02');
 
   group('made by the factory', () {
     test("the game's validator takes it whole; each mission on its engine's table", () {
@@ -114,11 +114,11 @@ void main() {
       expect(ctrl.openSeason(seasonId), isTrue);
       if (fresh) {
         // Case 01 is the timeline's (timeline_season_test): solved here to open Case 02.
-        expect(ctrl.openEpisode('s8_ep01'), isTrue);
+        expect(ctrl.openEpisode('s88_ep01'), isTrue);
         for (final m in episodes().first.allMissions) {
           ctrl.submitAnswer(m, m.answer);
         }
-        expect(ctrl.openEpisode('s8_ep02'), isTrue);
+        expect(ctrl.openEpisode('s88_ep02'), isTrue);
         ctrl.startInvestigation();
       }
       await t.pumpWidget(const SizedBox());
@@ -144,7 +144,7 @@ void main() {
       final mp = MissionPlay();
       final [m1, m2, m3, m4] = c.read(currentEpisodeProvider).missions;
       final fin = c.read(currentEpisodeProvider).finalMission;
-      expect(c.read(currentEpisodeProvider).id, 's8_ep02');
+      expect(c.read(currentEpisodeProvider).id, 's88_ep02');
       bool done(Mission m) => c.read(gameControllerProvider).isCompleted(m.id);
       // A scene engine may open on its scene, with no sealed letter first.
       Future<void> toPuzzle(Mission m) async {
@@ -222,14 +222,14 @@ void main() {
       }
 
       await heard();
-      expect(find.byKey(const ValueKey('case-talk-choice-s8_ep02_e2')), findsOneWidget, reason: play.texts());
-      await mp.tapKey(t, 'case-talk-choice-s8_ep02_e2', after: const Duration(milliseconds: 600));
+      expect(find.byKey(const ValueKey('case-talk-choice-s88_ep02_e2')), findsOneWidget, reason: play.texts());
+      await mp.tapKey(t, 'case-talk-choice-s88_ep02_e2', after: const Duration(milliseconds: 600));
       await heard();
       expect(done(fin), isFalse, reason: 'a miss is never wrong, never solved');
-      await mp.tapKey(t, 'case-talk-choice-s8_ep02_e1', after: const Duration(milliseconds: 600));
+      await mp.tapKey(t, 'case-talk-choice-s88_ep02_e1', after: const Duration(milliseconds: 600));
       await heard();
-      expect(talk.present('tools')!.accepted, {'s8_ep02_e3'});
-      await mp.tapKey(t, 'case-talk-choice-s8_ep02_e3', after: const Duration(milliseconds: 600));
+      expect(talk.present('tools')!.accepted, {'s88_ep02_e3'});
+      await mp.tapKey(t, 'case-talk-choice-s88_ep02_e3', after: const Duration(milliseconds: 600));
       await heard();
       await mp.tapKey(t, 'case-talk-finish', after: const Duration(milliseconds: 1500));
       expect(done(fin), isTrue, reason: play.texts());

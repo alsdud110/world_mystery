@@ -15,15 +15,15 @@ import '../../tool/season_planner/season_quality.dart';
 /// generator makes, with the season's variety — the same every time, and
 /// reported beside the plan's own choice.
 void main() {
-  const casePath = 'test/sandbox/plans/s8_timeline/cases/s8_ep02/case.plan.json';
+  const casePath = 'test/sandbox/plans/s88_timeline/cases/s88_ep02/case.plan.json';
   Map<String, dynamic> raw() => jsonDecode(File(casePath).readAsStringSync()) as Map<String, dynamic>;
 
   /// The sandbox's Case 02 as case [n] of a season, each mission's letter
   /// [letters] (by index, 4 the final) when given.
   CasePlan caseOf(int n, {Map<int, String> letters = const {}}) {
     final plan = raw();
-    final id = 's8_ep${n.toString().padLeft(2, '0')}';
-    final text = jsonEncode(plan).replaceAll('s8_ep02', id);
+    final id = 's88_ep${n.toString().padLeft(2, '0')}';
+    final text = jsonEncode(plan).replaceAll('s88_ep02', id);
     final json = jsonDecode(text) as Map<String, dynamic>;
     json['number'] = n;
     for (final MapEntry(key: i, value: letter) in letters.entries) {

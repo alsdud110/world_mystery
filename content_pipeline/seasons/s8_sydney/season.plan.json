@@ -1,0 +1,478 @@
+{
+  "schemaVersion": 1,
+  "seasonId": "s8_sydney",
+  "number": 8,
+  "city": "Sydney",
+  "title": "The Rainbow Heart",
+  "tagline": "EVERY TRICK HAS A SECRET",
+  "plannedCases": 12,
+  "mainMystery": {
+    "truth": "Magician Max Marvel palmed Nan Pearl's black opal into the tummy pocket of Kevin, his koala puppet, during his Vanishing Rainbow trick at the Opera House, while a cockatoo he had taught with seeds to come at 4 PM flew off with a glass stone from his hand. He kept the real Kevin hidden and planned to sail away with the opal on New Year's Day.",
+    "culprit": "Max Marvel (Maxwell Price), magician of the Summer Lights concert.",
+    "motive": "He wanted to sell the opal overseas and buy his own theatre.",
+    "revealCase": "s8_ep11"
+  },
+  "characters": [
+    {
+      "charId": "ruby_clarke",
+      "name": "Ruby Clarke",
+      "role": "Surf lifesaver and marine-biology student, the detective's friend in Sydney",
+      "firstCase": "s8_ep01"
+    },
+    {
+      "charId": "pearl_walker",
+      "name": "Nan Pearl Walker",
+      "role": "Opal miner from Lightning Ridge, owner of the Rainbow Heart",
+      "firstCase": "s8_ep01"
+    },
+    {
+      "charId": "max_marvel",
+      "name": "Max Marvel",
+      "role": "Stage magician of the Summer Lights concert, secretly the one who took the opal",
+      "firstCase": "s8_ep01",
+      "revealCase": "s8_ep11",
+      "secretUntil": "s8_ep11"
+    },
+    {
+      "charId": "priya_shah",
+      "name": "Priya Shah",
+      "role": "Stage manager of the Summer Lights concert at the Opera House",
+      "firstCase": "s8_ep01"
+    },
+    {
+      "charId": "jarrah_williams",
+      "name": "Jarrah Williams",
+      "role": "Gadigal ranger and bird expert at the Royal Botanic Garden",
+      "firstCase": "s8_ep02"
+    },
+    {
+      "charId": "brodie_walker",
+      "name": "Brodie Walker",
+      "role": "Nan Pearl's grandson, owner of a small Bondi surf school, first a suspect, then a helper",
+      "firstCase": "s8_ep05",
+      "revealCase": "s8_ep06"
+    },
+    {
+      "charId": "archie_nguyen",
+      "name": "Archie Nguyen",
+      "role": "A ten-year-old nipper (junior lifesaver) who filmed the trick in slow motion",
+      "firstCase": "s8_ep08"
+    }
+  ],
+  "locations": [
+    {
+      "locId": "opera_house",
+      "name": "Sydney Opera House",
+      "landmarkKey": "operaHouse"
+    },
+    {
+      "locId": "botanic_garden",
+      "name": "Royal Botanic Garden",
+      "landmarkKey": "botanicGarden"
+    },
+    {
+      "locId": "the_rocks",
+      "name": "The Rocks",
+      "landmarkKey": "theRocks"
+    },
+    {
+      "locId": "bondi_beach",
+      "name": "Bondi Beach",
+      "landmarkKey": "bondiBeach"
+    },
+    {
+      "locId": "north_bondi_club",
+      "name": "North Bondi Surf Club",
+      "landmarkKey": "northBondiClub"
+    },
+    {
+      "locId": "taronga_zoo",
+      "name": "Taronga Zoo",
+      "landmarkKey": "tarongaZoo"
+    },
+    {
+      "locId": "sea_life",
+      "name": "SEA LIFE Sydney Aquarium",
+      "landmarkKey": "seaLife"
+    },
+    {
+      "locId": "luna_park",
+      "name": "Luna Park",
+      "landmarkKey": "lunaPark"
+    },
+    {
+      "locId": "harbour_bridge",
+      "name": "Sydney Harbour Bridge",
+      "landmarkKey": "harbourBridge"
+    }
+  ],
+  "acts": [
+    {
+      "actId": "act1",
+      "theme": "THE BIRD AND THE FLASH",
+      "caseIds": [
+        "s8_ep01",
+        "s8_ep02",
+        "s8_ep03",
+        "s8_ep04"
+      ]
+    },
+    {
+      "actId": "act2",
+      "theme": "THE GREEN HAT",
+      "caseIds": [
+        "s8_ep05",
+        "s8_ep06",
+        "s8_ep07",
+        "s8_ep08"
+      ]
+    },
+    {
+      "actId": "act3",
+      "theme": "THE KOALA'S POCKET",
+      "caseIds": [
+        "s8_ep09",
+        "s8_ep10",
+        "s8_ep11",
+        "s8_ep12"
+      ]
+    }
+  ],
+  "prologue": {
+    "city": "Sydney is sunny and bright.\nBut something is wrong.",
+    "cases": [
+      "A black opal vanishes in a trick.",
+      "A white cockatoo flies off with it.",
+      "A green hat waits under a bench.",
+      "And a koala puppet keeps a secret."
+    ],
+    "separate": [
+      "They look like different cases.",
+      "But a good detective\nputs the pieces together."
+    ],
+    "question": "Was it a bird, or a person?",
+    "bigger": "Every trick may be a piece\nof one big plan.",
+    "promise": [
+      "Find the pieces.",
+      "Watch the hands.",
+      "Every trick has a secret."
+    ],
+    "firstCase": {
+      "picture": "assets/seasons/season_08_sydney/objects/rainbow_heart.webp",
+      "line": "Your first case starts\nat the Opera House."
+    },
+    "hero": {
+      "file": "assets/seasons/season_08_sydney/cover/season8_prologue_night.webp",
+      "pixels": {
+        "width": 1024,
+        "height": 1536
+      }
+    },
+    "pieces": [
+      "assets/seasons/season_08_sydney/objects/opal_back.webp",
+      "assets/seasons/season_08_sydney/objects/bird_photo.webp",
+      "assets/seasons/season_08_sydney/objects/green_hat.webp",
+      "assets/seasons/season_08_sydney/objects/kevin.webp"
+    ]
+  },
+  "outro": [
+    "The Rainbow Heart is home with Nan Pearl.",
+    "There was no thief bird. Only a magician with a plan."
+  ],
+  "finale": [
+    "Sydney shines in summer, from the beach to the harbour.",
+    "This time, you watched the hands. You found the truth."
+  ],
+  "languageArc": [
+    "Act 1: describing things (colour, size, shape, what it has), times (at, before, after), animals and what they do.",
+    "Act 2: telling a fact from a guess (must, can't, maybe), where people were and when, comparing what people say with what is there.",
+    "Act 3: plans and timetables, rules (must, can't), putting the whole story in order."
+  ],
+  "places": [
+    {
+      "placeId": "s8_sydney.forecourt_stage",
+      "file": "assets/seasons/season_08_sydney/locations/forecourt_stage.webp",
+      "pixels": {
+        "width": 1536,
+        "height": 1024
+      },
+      "locId": "opera_house"
+    },
+    {
+      "placeId": "s8_sydney.sails_cafe",
+      "file": "assets/seasons/season_08_sydney/locations/sails_cafe.webp",
+      "pixels": {
+        "width": 1536,
+        "height": 1024
+      },
+      "locId": "opera_house"
+    },
+    {
+      "placeId": "s8_sydney.opera_steps_nye",
+      "file": "assets/seasons/season_08_sydney/locations/opera_steps_nye.webp",
+      "pixels": {
+        "width": 1536,
+        "height": 1024
+      },
+      "locId": "opera_house"
+    },
+    {
+      "placeId": "s8_sydney.garden_lawn",
+      "file": "assets/seasons/season_08_sydney/locations/garden_lawn.webp",
+      "pixels": {
+        "width": 1536,
+        "height": 1024
+      },
+      "locId": "botanic_garden"
+    },
+    {
+      "placeId": "s8_sydney.big_fig",
+      "file": "assets/seasons/season_08_sydney/locations/big_fig.webp",
+      "pixels": {
+        "width": 1536,
+        "height": 1024
+      },
+      "locId": "botanic_garden"
+    },
+    {
+      "placeId": "s8_sydney.opal_shop",
+      "file": "assets/seasons/season_08_sydney/locations/opal_shop.webp",
+      "pixels": {
+        "width": 1536,
+        "height": 1024
+      },
+      "locId": "the_rocks"
+    },
+    {
+      "placeId": "s8_sydney.rocks_market",
+      "file": "assets/seasons/season_08_sydney/locations/rocks_market.webp",
+      "pixels": {
+        "width": 1536,
+        "height": 1024
+      },
+      "locId": "the_rocks"
+    },
+    {
+      "placeId": "s8_sydney.bondi_sand",
+      "file": "assets/seasons/season_08_sydney/locations/bondi_sand.webp",
+      "pixels": {
+        "width": 1536,
+        "height": 1024
+      },
+      "locId": "bondi_beach"
+    },
+    {
+      "placeId": "s8_sydney.bondi_christmas",
+      "file": "assets/seasons/season_08_sydney/locations/bondi_christmas.webp",
+      "pixels": {
+        "width": 1536,
+        "height": 1024
+      },
+      "locId": "bondi_beach"
+    },
+    {
+      "placeId": "s8_sydney.surf_club",
+      "file": "assets/seasons/season_08_sydney/locations/surf_club.webp",
+      "pixels": {
+        "width": 1536,
+        "height": 1024
+      },
+      "locId": "north_bondi_club"
+    },
+    {
+      "placeId": "s8_sydney.zoo_path",
+      "file": "assets/seasons/season_08_sydney/locations/zoo_path.webp",
+      "pixels": {
+        "width": 1536,
+        "height": 1024
+      },
+      "locId": "taronga_zoo"
+    },
+    {
+      "placeId": "s8_sydney.prop_tent",
+      "file": "assets/seasons/season_08_sydney/locations/prop_tent.webp",
+      "pixels": {
+        "width": 1536,
+        "height": 1024
+      },
+      "locId": "taronga_zoo"
+    },
+    {
+      "placeId": "s8_sydney.aquarium_tunnel",
+      "file": "assets/seasons/season_08_sydney/locations/aquarium_tunnel.webp",
+      "pixels": {
+        "width": 1536,
+        "height": 1024
+      },
+      "locId": "sea_life"
+    },
+    {
+      "placeId": "s8_sydney.luna_park_night",
+      "file": "assets/seasons/season_08_sydney/locations/luna_park_night.webp",
+      "pixels": {
+        "width": 1536,
+        "height": 1024
+      },
+      "locId": "luna_park"
+    },
+    {
+      "placeId": "s8_sydney.climb_base",
+      "file": "assets/seasons/season_08_sydney/locations/climb_base.webp",
+      "pixels": {
+        "width": 1536,
+        "height": 1024
+      },
+      "locId": "harbour_bridge"
+    },
+    {
+      "placeId": "s8_sydney.climb_lockers",
+      "file": "assets/seasons/season_08_sydney/locations/climb_lockers.webp",
+      "pixels": {
+        "width": 1536,
+        "height": 1024
+      },
+      "locId": "harbour_bridge"
+    },
+    {
+      "placeId": "s8_sydney.bright_glass_stall",
+      "file": "assets/seasons/season_08_sydney/locations/bright_glass_stall.webp",
+      "pixels": {
+        "width": 1536,
+        "height": 1024
+      },
+      "locId": "the_rocks"
+    },
+    {
+      "placeId": "s8_sydney.zoo_show_tent",
+      "file": "assets/seasons/season_08_sydney/locations/zoo_show_tent.webp",
+      "pixels": {
+        "width": 1536,
+        "height": 1024
+      },
+      "locId": "taronga_zoo"
+    },
+    {
+      "placeId": "s8_sydney.archie_picnic",
+      "file": "assets/seasons/season_08_sydney/locations/archie_picnic.webp",
+      "pixels": {
+        "width": 1536,
+        "height": 1024
+      },
+      "locId": "bondi_beach"
+    },
+    {
+      "placeId": "s8_sydney.aquarium_show_corner",
+      "file": "assets/seasons/season_08_sydney/locations/aquarium_show_corner.webp",
+      "pixels": {
+        "width": 1536,
+        "height": 1024
+      },
+      "locId": "sea_life"
+    }
+  ],
+  "art": {
+    "worldCity": {
+      "cityId": "sydney",
+      "latitude": -33.87,
+      "longitude": 151.21
+    },
+    "map": {
+      "file": "assets/seasons/season_08_sydney/locations/map/sydney_map.webp",
+      "pixels": {
+        "width": 1536,
+        "height": 1024
+      },
+      "measuredOn": "sha256:dc7a2da55aa1b40fa5302381ce7cf3ee6459fb91a4655e981556f20e9795d136",
+      "landmarks": [
+        {
+          "locId": "opera_house",
+          "at": [
+            700,
+            560
+          ]
+        },
+        {
+          "locId": "botanic_garden",
+          "at": [
+            1000,
+            610
+          ]
+        },
+        {
+          "locId": "the_rocks",
+          "at": [
+            320,
+            560
+          ]
+        },
+        {
+          "locId": "harbour_bridge",
+          "at": [
+            580,
+            340
+          ]
+        },
+        {
+          "locId": "luna_park",
+          "at": [
+            540,
+            210
+          ]
+        },
+        {
+          "locId": "taronga_zoo",
+          "at": [
+            1050,
+            210
+          ]
+        },
+        {
+          "locId": "sea_life",
+          "at": [
+            150,
+            760
+          ]
+        },
+        {
+          "locId": "bondi_beach",
+          "at": [
+            1330,
+            830
+          ]
+        },
+        {
+          "locId": "north_bondi_club",
+          "at": [
+            1420,
+            560
+          ]
+        }
+      ]
+    },
+    "cover": {
+      "file": "assets/seasons/season_08_sydney/cover/season8_cover_sydney.webp",
+      "pixels": {
+        "width": 1024,
+        "height": 1536
+      },
+      "archiveLook": [
+        0,
+        -0.1
+      ],
+      "crop": [
+        0,
+        0
+      ],
+      "push": [
+        0,
+        -0.1
+      ]
+    }
+  },
+  "notes": [
+    "Season 8, planned by Claude Code with tool/season_planner (PLAYBOOK.md) from the input 'Season 8, Sydney'. Not released: not in SeasonCatalog.",
+    "Every place's picture is planned in assets.manifest.json and not made yet.",
+    "Every location is a real place in Sydney; the concert, the shops, the ship and every person are made up.",
+    "art (cover framing, map landmarks) is written by the season factory once the pictures are made."
+  ]
+}

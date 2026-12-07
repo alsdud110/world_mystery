@@ -618,7 +618,7 @@ void main() {
     });
 
     test("a record's value is read: a year it says is one the dossier holds up", () {
-      final records = (jsonDecode(File('test/sandbox/plans/s8_timeline/cases/s8_ep02/case.plan.json').readAsStringSync())['missions'] as List).first['play']['records'] as Map;
+      final records = (jsonDecode(File('test/sandbox/plans/s88_timeline/cases/s88_ep02/case.plan.json').readAsStringSync())['missions'] as List).first['play']['records'] as Map;
       ((records['second'] as Map)['lines'] as List).cast<Map>().last['value'] = 'IN 1450';
       edit('cases/s3_ep05/case.plan.json', (p) => (((p['missions'] as List).first as Map)['play'] as Map)['records'] = records);
       expect(messagesOf(check(), 'history_year_unsupported'), contains('s3_ep05_m1 says 1450'));

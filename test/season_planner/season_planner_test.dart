@@ -97,6 +97,32 @@ void main() {
       expect(errors(check()), contains('clue_not_found'));
     });
 
+    test('from Season 8 a clue two or more cases back is an ERROR; older seasons keep their rules', () {
+      expect(errors(check()), isNot(contains('clue_too_far')), reason: 'Rome is Season 3');
+      edit('season.plan.json', (s) => s['number'] = 8);
+      expect(errors(check()), contains('clue_too_far'), reason: "Rome's long-range recalls");
+    });
+
+    test('from Season 8 an evidence card with no picture of its own is an ERROR', () {
+      expect(errors(check()), isNot(contains('evidence_picture_missing')), reason: 'Rome is Season 3');
+      edit('season.plan.json', (s) => s['number'] = 8);
+      expect(errors(check()), contains('evidence_picture_missing'), reason: "Rome's evidence shown by ink icons");
+    });
+
+    test('from Season 8 a blank with more or fewer _ than the answer has letters is an ERROR', () {
+      expect(errors(check()), isNot(contains('blank_length')), reason: 'Rome is Season 3');
+      edit('season.plan.json', (s) => s['number'] = 8);
+      expect(errors(check()), isNot(contains('blank_length')), reason: 'CRANE has its five _');
+      edit('cases/s3_ep03/case.plan.json', (c) => (((c['missions'] as List)[2] as Map)['play'] as Map)['prompt'] = 'The helmet had a ___ on it.');
+      expect(errors(check()), contains('blank_length'));
+    });
+
+    test('from Season 8 two place names on one place picture is an ERROR', () {
+      expect(errors(check()), isNot(contains('place_picture_shared')), reason: 'Rome is Season 3');
+      edit('season.plan.json', (s) => s['number'] = 8);
+      expect(errors(check()), contains('place_picture_shared'), reason: 'Rome names two places on one picture');
+    });
+
     test('evidence used before it is found', () {
       edit('cases/s3_ep02/case.plan.json', (c) => ((((c['missions'] as List)[0] as Map)['clueInputs'] as List)).add({'ref': 's3_ep09_c1', 'use': 'textMention'}));
       expect(errors(check()), contains('clue_used_before_discovery'));

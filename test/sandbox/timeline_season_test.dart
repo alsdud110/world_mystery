@@ -22,37 +22,37 @@ import '../../tool/season_gen/generate_case.dart';
 import '../../tool/season_gen/season_cases.dart';
 import '../full_playthrough_test.dart' show tapText, wait;
 import '../helpers.dart';
-import 'generated/s8_timeline/s8_timeline_cases.g.dart';
-import 'generated/s8_timeline/s8_timeline_season.g.dart';
+import 'generated/s88_timeline/s88_timeline_cases.g.dart';
+import 'generated/s88_timeline/s88_timeline_season.g.dart';
 import 'sandbox_play.dart';
 
 /// Puzzle Engine 2.0 PART 3C: a timeline made by the season factory from
-/// its plan (`test/sandbox/plans/s8_timeline/`, the sandbox's Case 01 with
+/// its plan (`test/sandbox/plans/s88_timeline/`, the sandbox's Case 01 with
 /// its Mission 2 a timeline), checked by the game's validator and played in
 /// the real app. A test-only season: never in `SeasonCatalog.all`.
 void main() {
-  const plans = 'test/sandbox/plans/s8_timeline';
-  const seasonId = 's8_timeline';
+  const plans = 'test/sandbox/plans/s88_timeline';
+  const seasonId = 's88_timeline';
   final season = SeasonContent(
-    info: s8TimelineInfoJson,
-    episodes: s8TimelineEpisodes,
-    places: s8TimelinePlaces,
+    info: s88TimelineInfoJson,
+    episodes: s88TimelineEpisodes,
+    places: s88TimelinePlaces,
     released: false,
-    storyGreeting: s8TimelineStoryGreeting,
-    learning: s8TimelineLearning,
-    languageTopics: s8TimelineLanguageTopics,
-    evidenceLinks: s8TimelineEvidenceLinks,
-    explores: s8TimelineExplores,
-    investigations: s8TimelineInvestigations,
-    dialogues: s8TimelineDialogues,
-    timelines: s8TimelineTimelines,
-    deductions: s8TimelineDeductions,
-    inspections: s8TimelineInspections,
-    records: s8TimelineRecords,
-    talks: s8TimelineTalks,
-    talkMissions: s8TimelineTalkMissions,
-    discoveries: s8TimelineDiscoveries,
-    endings: s8TimelineEndings,
+    storyGreeting: s88TimelineStoryGreeting,
+    learning: s88TimelineLearning,
+    languageTopics: s88TimelineLanguageTopics,
+    evidenceLinks: s88TimelineEvidenceLinks,
+    explores: s88TimelineExplores,
+    investigations: s88TimelineInvestigations,
+    dialogues: s88TimelineDialogues,
+    timelines: s88TimelineTimelines,
+    deductions: s88TimelineDeductions,
+    inspections: s88TimelineInspections,
+    records: s88TimelineRecords,
+    talks: s88TimelineTalks,
+    talkMissions: s88TimelineTalkMissions,
+    discoveries: s88TimelineDiscoveries,
+    endings: s88TimelineEndings,
   );
   List<Episode> episodes() => [for (final json in season.episodes.values) Episode.fromJson(json)];
 
@@ -104,7 +104,7 @@ void main() {
       if (fresh) ctrl.createDetective('Kim', DetectiveAvatar.girl);
       expect(ctrl.openSeason(seasonId), isTrue);
       if (fresh) {
-        expect(ctrl.openEpisode('s8_ep01'), isTrue);
+        expect(ctrl.openEpisode('s88_ep01'), isTrue);
         ctrl.startInvestigation();
       }
       await t.pumpWidget(const SizedBox());

@@ -1,0 +1,1007 @@
+{
+  "schemaVersion": 1,
+  "caseId": "s8_ep08",
+  "seasonId": "s8_sydney",
+  "number": 8,
+  "actId": "act2",
+  "title": "Christmas at Bondi",
+  "synopsis": [
+    "Christmas lunch on the sand, and five crackers.",
+    "A video in slow motion shows where the opal went."
+  ],
+  "goal": "Find Archie at Bondi. Watch his video. Where did the opal go?",
+  "characters": [
+    "ruby_clarke",
+    "archie_nguyen"
+  ],
+  "locations": [
+    "bondi_beach"
+  ],
+  "missions": [
+    {
+      "missionId": "s8_ep08_m1",
+      "slot": "m1",
+      "placeId": "s8_sydney.bondi_christmas",
+      "puzzle": {
+        "paletteId": "scene_explore_choose",
+        "surface": "mission",
+        "engineTable": "explores",
+        "missionType": "multipleChoice",
+        "answerSpec": {
+          "answer": "archie",
+          "options": [
+            {
+              "id": "surf",
+              "label": "The picnic with a surfboard",
+              "feedback": "A pavlova, yes. But where is the cricket bat?"
+            },
+            {
+              "id": "archie",
+              "label": "The picnic with a pavlova and a cricket bat"
+            },
+            {
+              "id": "prawns",
+              "label": "The picnic with a plate of prawns",
+              "feedback": "A cricket bat, yes. But where is the pavlova?"
+            }
+          ]
+        },
+        "assetNeeds": [
+          "s8_sydney.asset.c08_beach_explore",
+          "s8_sydney.asset.c08_picnic_surf",
+          "s8_sydney.asset.c08_picnic_archie",
+          "s8_sydney.asset.c08_picnic_prawns"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "Played as a look round (ExploreScene) on Bondi Beach on Christmas Day: the lifesavers' chalkboard by the tower (the document) holds Brodie's message about Archie's family picnic. Once it is read, the families between the flags open the choice board.",
+          "The three picnic pictures share the same striped umbrella and towels; each wrong one lacks one thing the message names: the surfboard picnic has a pavlova but no cricket bat (and a Santa hat, not a nippers cap, on the umbrella); the prawns picnic has a cricket bat but no pavlova. Archie's has a pavlova, a cricket bat and a red and yellow nippers cap on the umbrella. Told apart by things, never by colour; the letter says what a pavlova is.",
+          "Australian culture in the play: Christmas lunch on the beach in summer, Santa in board shorts, swimming between the red and yellow flags, beach cricket, pavlova, prawns.",
+          "Areas, marks and guideAt read off the made beach_explore.webp on its 50-pixel grid sheet (2026-12-07): the blank chalkboard under the lifesaver tower, the two red and yellow flags on their poles, Santa in red board shorts, the beach cricket kids with bat and stumps, the picnics on the right; the sea strip behind; no two areas overlap."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s8_ep07_e4",
+          "use": "textMention",
+          "note": "Max lied. Archie filmed the trick: find him."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s8_ep08_c1",
+        "evidence": "s8_ep08_e1"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "application",
+        "objective": "브로디의 메시지(a big striped umbrella, a pavlova and a cricket bat, his nippers cap hangs on the umbrella)를 읽고, 세 소풍 자리 그림 중 아치 가족의 자리를 고른다.",
+        "skill": "sentenceMeaning",
+        "expressions": [
+          "between the flags",
+          "a pavlova and a cricket bat",
+          "hangs on the umbrella"
+        ]
+      },
+      "play": {
+        "title": "Christmas Lunch on the Sand",
+        "location": "BONDI BEACH",
+        "story": [
+          "Bondi is full on Christmas Day.",
+          "Families eat lunch on towels in the sun.",
+          "\"Brodie left us a message,\" says Ruby."
+        ],
+        "letterIntro": "Brodie's message on the lifesaver board:",
+        "letter": "MERRY CHRISTMAS, RUBY!\nArchie's family sits between the flags.\nLook for a big striped umbrella.\nThey have a pavlova and a cricket bat.\n(A pavlova is a white cake with fruit on top.)\nArchie's nippers cap hangs on the umbrella.",
+        "question": "Which picnic is Archie's family?",
+        "hints": [
+          "Read Brodie's message. Then look at each picnic.",
+          "Look for all three: the cake, the bat, the cap."
+        ],
+        "successMessage": "A pavlova, a cricket bat and a nippers cap!",
+        "transition": [
+          "A boy jumps up. \"Merry Christmas! I'm Archie!\"",
+          "\"Pull a Christmas cracker with me!\"",
+          "Bang! Paper crowns and two little cards: T and R.",
+          "\"My magic word is in five crackers,\" says Archie."
+        ],
+        "mapX": 0.85,
+        "mapY": 0.62,
+        "clue": {
+          "title": "Archie's Family Picnic",
+          "value": "BETWEEN THE FLAGS · PAVLOVA AND A CRICKET BAT",
+          "note": "Archie's family has Christmas lunch at Bondi, between the flags.",
+          "symbol": "umbrella"
+        },
+        "evidence": {
+          "name": "Archie's Christmas Crackers",
+          "icon": "ticket",
+          "description": "Archie hid his favourite magic word in five Christmas crackers. One letter is in each cracker.",
+          "inscription": "Crackers 1 and 2: T and R."
+        },
+        "explore": {
+          "picture": {
+            "file": "assets/seasons/season_08_sydney/cases/case_08/beach_explore.webp",
+            "pixels": {
+              "width": 1536,
+              "height": 1024
+            },
+            "measuredOn": "sha256:4812eaf63a2c63d8760dc6619fd6d0b85eec6d7d16e7ea9d21168dd2d8bbc00b"
+          },
+          "place": "Bondi Beach on Christmas Day",
+          "task": "Look around the beach. Find Brodie's message.",
+          "nextTask": "Where is Archie's family? Check the picnics.",
+          "missLine": "Nothing here. Find Brodie's message first.",
+          "guideAt": [
+            730,
+            890
+          ],
+          "spots": [
+            {
+              "id": "board",
+              "kind": "document",
+              "title": "THE LIFESAVER BOARD",
+              "label": "A chalkboard by the lifesaver tower",
+              "areas": [
+                [
+                  165,
+                  385,
+                  360,
+                  615
+                ]
+              ],
+              "mark": [
+                262,
+                495
+              ]
+            },
+            {
+              "id": "flags",
+              "kind": "note",
+              "title": "THE FLAGS",
+              "label": "Two red and yellow flags by the sea",
+              "areas": [
+                [
+                  620,
+                  140,
+                  800,
+                  340
+                ]
+              ],
+              "mark": [
+                715,
+                200
+              ],
+              "line": "Red and yellow flags. Always swim between the flags!"
+            },
+            {
+              "id": "santa",
+              "kind": "note",
+              "title": "SANTA",
+              "label": "A man in a red hat",
+              "areas": [
+                [
+                  800,
+                  288,
+                  990,
+                  870
+                ]
+              ],
+              "mark": [
+                900,
+                450
+              ],
+              "line": "Santa in red board shorts! Christmas is in summer here."
+            },
+            {
+              "id": "cricket",
+              "kind": "note",
+              "title": "BEACH CRICKET",
+              "label": "Children playing a game",
+              "areas": [
+                [
+                  100,
+                  615,
+                  670,
+                  975
+                ]
+              ],
+              "mark": [
+                570,
+                750
+              ],
+              "line": "Kids play beach cricket. The bat is long and flat."
+            },
+            {
+              "id": "picnics",
+              "kind": "choice",
+              "title": "THE PICNICS",
+              "label": "Families on towels between the flags",
+              "areas": [
+                [
+                  1000,
+                  318,
+                  1536,
+                  960
+                ]
+              ],
+              "mark": [
+                1290,
+                700
+              ],
+              "requires": "board",
+              "lockedLine": "So many picnics. Which one? Read Brodie's message first.",
+              "unreadLine": "Read Brodie's message first."
+            }
+          ],
+          "others": [
+            {
+              "label": "The sea",
+              "areas": [
+                [
+                  810,
+                  195,
+                  1536,
+                  286
+                ]
+              ],
+              "line": "The blue sea. Lots of swimmers today."
+            }
+          ],
+          "choiceTitle": "THREE PICNICS",
+          "choiceHow": "Which picnic has everything in the message? Tap one.",
+          "choicePixels": {
+            "width": 1536,
+            "height": 1024
+          },
+          "choices": [
+            {
+              "optionId": "surf",
+              "picture": "assets/seasons/season_08_sydney/cases/case_08/picnic_surf.webp",
+              "description": "a Santa hat, a pavlova and a surfboard"
+            },
+            {
+              "optionId": "archie",
+              "picture": "assets/seasons/season_08_sydney/cases/case_08/picnic_archie.webp",
+              "description": "a nippers cap, a pavlova and a cricket bat"
+            },
+            {
+              "optionId": "prawns",
+              "picture": "assets/seasons/season_08_sydney/cases/case_08/picnic_prawns.webp",
+              "description": "a cricket bat and a big plate of prawns"
+            }
+          ],
+          "opening": [
+            20,
+            20,
+            1516,
+            1004
+          ]
+        },
+        "talk": {
+          "speaker": "ruby_clarke",
+          "portrait": "assets/seasons/season_08_sydney/characters/ruby_base.webp",
+          "goal": "Find Archie's family.",
+          "before": {
+            "lines": [
+              {
+                "by": "speaker",
+                "text": "Merry Christmas, mate! Sunscreen on?"
+              },
+              {
+                "by": "speaker",
+                "text": "Archie's family comes here every Christmas."
+              },
+              {
+                "by": "speaker",
+                "text": "Brodie said he left a message for us."
+              },
+              {
+                "by": "detective",
+                "text": "No worries. Let's find it."
+              }
+            ],
+            "finishLabel": "LOOK AROUND"
+          }
+        },
+        "discovery": {
+          "type": "evidenceFound",
+          "title": "FIVE CHRISTMAS CRACKERS",
+          "detail": "Two letters so far: T and R. Three crackers to go.",
+          "showEvidence": true
+        }
+      }
+    },
+    {
+      "missionId": "s8_ep08_m2",
+      "slot": "m2",
+      "placeId": "s8_sydney.archie_picnic",
+      "puzzle": {
+        "paletteId": "evidence_talk",
+        "surface": "mission",
+        "engineTable": "talks",
+        "missionType": "examine",
+        "answerSpec": {
+          "answer": "video"
+        },
+        "assetNeeds": [
+          "s8_sydney.asset.bondi_christmas",
+          "s8_sydney.asset.char_archie_base"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "A talk in which evidence is shown (TalkScene) at the picnic (the bondi_christmas place picture as background). Archie loves Max: he asks if Max would lie (show Max Lied, s8_ep07_e4) and says the bird took the opal (show The Things in Max's Tent, s8_ep07_e3: the Bright Glass bag; Ruby's words repeat that Bright Glass sold the glass stone the bird took). Then he tells of his slow-motion video (c2).",
+          "After the talk the third cracker gives I (transition)."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s8_ep07_e4",
+          "use": "talkPresent",
+          "note": "Shown for 'Max would never lie. Would he?'."
+        },
+        {
+          "ref": "s8_ep07_e3",
+          "use": "talkPresent",
+          "note": "The Bright Glass bag: shown for 'But the bird took the opal. Right?'."
+        },
+        {
+          "ref": "s8_ep08_c1",
+          "use": "textMention",
+          "note": "Archie's family picnic."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s8_ep08_c2",
+        "evidence": "s8_ep08_e2"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "comprehension",
+        "objective": "아치의 질문(Max would never lie. Would he? But the bird took the opal. Right?)에 맞는 증거를 보여 주고, 아치가 트릭을 슬로모션으로 찍었다는 이야기를 듣는다.",
+        "skill": "sentenceMeaning",
+        "expressions": [
+          "Would he?",
+          "Right?",
+          "in slow motion"
+        ]
+      },
+      "play": {
+        "title": "Archie's Hero",
+        "location": "ARCHIE'S PICNIC",
+        "story": [
+          "Archie wears his nippers cap and a paper crown.",
+          "He has Max's photo on his phone case.",
+          "\"Max Marvel is the best magician ever!\""
+        ],
+        "letterIntro": "Archie says:",
+        "letter": "Max Marvel is my hero!\nI watch all his shows.\nHe would never lie. Would he?\nAnd the bird took the opal. Right?",
+        "question": "What did Archie do at the trick?",
+        "hints": [
+          "Show the cards Archie asks for. First about Max, then the bird.",
+          "The tent had a Bright Glass bag. What does that shop sell?"
+        ],
+        "successMessage": "Archie filmed the trick in slow motion!",
+        "transition": [
+          "Archie and his sister pull the third cracker.",
+          "Bang! A little card with the letter I.",
+          "Then Archie opens the video on his mum's phone."
+        ],
+        "orderFeedback": "Archie wants to see a card. Which one fits?",
+        "mapX": 0.85,
+        "mapY": 0.62,
+        "clue": {
+          "title": "Archie's Video in Slow Motion",
+          "value": "THE TRICK · SLOW MOTION · 4:00 PM",
+          "note": "Archie filmed the trick in slow motion on Mum's phone.",
+          "symbol": "watch"
+        },
+        "evidence": {
+          "name": "Archie's Video in Slow Motion",
+          "icon": "watch",
+          "description": "The trick in slow motion. Very fast hands look slow.",
+          "inscription": "Saturday, 4:00 PM. Cracker 3: I."
+        },
+        "interview": {
+          "speaker": "archie_nguyen",
+          "portrait": "assets/seasons/season_08_sydney/characters/archie_base.webp",
+          "goal": "Tell Archie the truth about Max.",
+          "opening": [
+            {
+              "by": "speaker",
+              "text": "Coach Brodie says you're detectives!"
+            },
+            {
+              "by": "speaker",
+              "text": "Max is my hero. His hands are so fast!"
+            },
+            {
+              "by": "detective",
+              "text": "Archie, we need your help."
+            }
+          ],
+          "questions": [
+            {
+              "id": "trick",
+              "text": "Did you see the trick on Saturday?",
+              "lines": [
+                {
+                  "by": "speaker",
+                  "text": "I filmed it! In slow motion, on Mum's phone."
+                },
+                {
+                  "by": "speaker",
+                  "text": "Slow motion makes fast hands slow."
+                },
+                {
+                  "by": "speaker",
+                  "text": "Let's watch it, one frame at a time!"
+                },
+                {
+                  "by": "detective",
+                  "text": "Great! Show us, Archie."
+                }
+              ],
+              "requires": [
+                "p_lied",
+                "p_glass"
+              ]
+            }
+          ],
+          "presents": [
+            {
+              "id": "p_lied",
+              "prompt": "Archie asks: \"Max would never lie. Would he?\"",
+              "accepted": [
+                "s8_ep07_e4"
+              ],
+              "lines": [
+                {
+                  "by": "detective",
+                  "text": "He said he never went to Bondi."
+                },
+                {
+                  "by": "detective",
+                  "text": "But he has a hat from Brodie's hut."
+                },
+                {
+                  "by": "speaker",
+                  "text": "Max lied? I can't believe it."
+                }
+              ],
+              "miss": "That card is not about Max's words.",
+              "offered": [
+                "s8_ep08_e1",
+                "s8_ep07_e4"
+              ],
+              "tell": "Which card shows that Max lied?",
+              "litAfter": 3
+            },
+            {
+              "id": "p_glass",
+              "prompt": "Archie asks: \"But the bird took the opal. Right?\"",
+              "accepted": [
+                "s8_ep07_e3"
+              ],
+              "lines": [
+                {
+                  "by": "detective",
+                  "text": "Max had a Bright Glass bag in his tent."
+                },
+                {
+                  "by": "detective",
+                  "text": "Bright Glass sold the glass stone the bird took."
+                },
+                {
+                  "by": "speaker",
+                  "text": "Glass? Then where is the real opal?"
+                }
+              ],
+              "miss": "That card is not about the bird's stone.",
+              "offered": [
+                "s8_ep08_e1",
+                "s8_ep07_e3"
+              ],
+              "tell": "Which card has the Bright Glass bag?",
+              "litAfter": 3,
+              "requires": [
+                "p_lied"
+              ]
+            }
+          ],
+          "finishWhen": [
+            "p_lied",
+            "p_glass",
+            "trick"
+          ],
+          "finishLabel": "WATCH THE VIDEO"
+        },
+        "discovery": {
+          "type": "newLead",
+          "title": "A VIDEO IN SLOW MOTION",
+          "detail": "Fast hands look slow. What did Max's hands really do?"
+        }
+      }
+    },
+    {
+      "missionId": "s8_ep08_m3",
+      "slot": "m3",
+      "placeId": "s8_sydney.archie_picnic",
+      "puzzle": {
+        "paletteId": "spot_difference",
+        "surface": "mission",
+        "engineTable": "compares",
+        "missionType": "spotDifferences",
+        "answerSpec": {
+          "answer": "box,hand,sleeve,kevin",
+          "options": [
+            {
+              "id": "box",
+              "label": "The glass box is empty"
+            },
+            {
+              "id": "hand",
+              "label": "His right hand holds up a stone"
+            },
+            {
+              "id": "sleeve",
+              "label": "A sparkle at his sleeve"
+            },
+            {
+              "id": "kevin",
+              "label": "Kevin's zip is closed, his tummy round"
+            }
+          ]
+        },
+        "assetNeeds": [
+          "s8_sydney.asset.c08_frame_0005",
+          "s8_sydney.asset.c08_frame_0015"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "Spot the difference (SpotDifferences, CompareScene) as the contract says: two frames of Archie's slow-motion video. 4:00:05: the opal in the glass box on the round table, Max's right hand raised open and empty, Kevin on his left hand with his tummy zip open and his tummy flat. 4:00:15: the box empty, the right hand holding up a dark rainbow stone, a rainbow sparkle at the left sleeve below Kevin, Kevin's zip closed and his tummy round.",
+          "The four changes are far apart: the raised hand upper left, the box lower middle, Kevin's tummy upper right, the sleeve sparkle below Kevin on the forearm. Each at least 130 px wide.",
+          "measured on the made picture's 50-px grid sheet (2026-12-07)",
+          "The reveal answers Case 03–04's backstage doubt: at 4:00:05 the opal in the box is the real one, so it was not swapped backstage before the show; the swap happened in Max's hands."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s8_ep08_c2",
+          "use": "answerDerivation",
+          "note": "Archie's slow-motion video of the trick."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s8_ep08_c3",
+        "evidence": "s8_ep08_e3"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "comprehension",
+        "objective": "4:00:05와 10초 뒤의 두 장면을 비교해 달라진 네 곳(빈 상자, 돌을 든 손, 소매의 반짝임, 닫힌 지퍼와 둥근 배)을 찾는다.",
+        "skill": "vocabulary",
+        "expressions": [
+          "ten seconds later",
+          "empty",
+          "His tummy is round."
+        ]
+      },
+      "play": {
+        "title": "Ten Seconds, Slowly",
+        "location": "ARCHIE'S PICNIC",
+        "story": [
+          "Everyone sits close around the phone.",
+          "Archie stops the video at 4:00:05.",
+          "Then he stops it again, ten seconds later."
+        ],
+        "letterIntro": "Archie says:",
+        "letter": "Here are two frames from my video.\nThe first is at 4:00:05.\nThe real opal is in the glass box.\nThe second is ten seconds later.\nLook at the box, both hands and Kevin.\nFind every change.",
+        "question": "What changed in ten seconds?",
+        "hints": [
+          "Look at the box, then each hand, then Kevin.",
+          "Check one part at a time. Is it the same in the first frame?"
+        ],
+        "successMessage": "You found all four changes!",
+        "transition": [
+          "The opal was real in the box. Max swapped it in his hands.",
+          "Archie's mum brings out the pavlova.",
+          "The last two crackers go bang: C and K!"
+        ],
+        "mapX": 0.85,
+        "mapY": 0.62,
+        "clue": {
+          "title": "Into Kevin's Pocket",
+          "value": "SLEEVE, THEN KEVIN'S TUMMY POCKET",
+          "note": "At 4:00:15 the box is empty. A sparkle is at Max's sleeve. Kevin's zip is closed and his tummy is round.",
+          "symbol": "button"
+        },
+        "evidence": {
+          "name": "The Two Frames",
+          "icon": "frame",
+          "description": "Ten seconds of the trick. The sparkle goes up Max's sleeve. Then Kevin's tummy is round.",
+          "inscription": "4:00:05 and 4:00:15. Crackers 4 and 5: C and K."
+        },
+        "compare": {
+          "before": {
+            "file": "assets/seasons/season_08_sydney/cases/case_08/frame_0005.webp",
+            "measuredOn": "sha256:c697f3a2d76e40703c1ef8aceb99aeb5b41388f335b6b1d063d43c790542f304"
+          },
+          "after": {
+            "file": "assets/seasons/season_08_sydney/cases/case_08/frame_0015.webp",
+            "measuredOn": "sha256:a4f17d138a76f951906d4d1cd78c767972691394ccc3cecc047e531908b32dff"
+          },
+          "pixels": {
+            "width": 1536,
+            "height": 1024
+          },
+          "beforeLabel": "4:00:05 PM",
+          "afterLabel": "4:00:15 PM",
+          "task": "Tap every change in the second frame.",
+          "missLine": "This is the same as the first frame. Look again.",
+          "changes": [
+            {
+              "optionId": "box",
+              "area": [
+                495,
+                650,
+                780,
+                890
+              ],
+              "found": "The glass box is empty now!",
+              "checklist": "The box is empty."
+            },
+            {
+              "optionId": "hand",
+              "area": [
+                335,
+                100,
+                535,
+                335
+              ],
+              "found": "His right hand holds up a rainbow stone!",
+              "checklist": "His hand holds up a stone."
+            },
+            {
+              "optionId": "sleeve",
+              "area": [
+                995,
+                505,
+                1125,
+                620
+              ],
+              "found": "A rainbow sparkle at his sleeve!",
+              "checklist": "A sparkle at his sleeve."
+            },
+            {
+              "optionId": "kevin",
+              "area": [
+                1050,
+                380,
+                1230,
+                500
+              ],
+              "found": "Kevin's zip is closed. His tummy is round now!",
+              "checklist": "Kevin's tummy is round."
+            }
+          ]
+        },
+        "talk": {
+          "speaker": "archie_nguyen",
+          "portrait": "assets/seasons/season_08_sydney/characters/archie_base.webp",
+          "goal": "Think about the frames.",
+          "after": {
+            "lines": [
+              {
+                "by": "speaker",
+                "text": "Look! The sparkle goes into his sleeve."
+              },
+              {
+                "by": "speaker",
+                "text": "Then Kevin's tummy gets round!"
+              },
+              {
+                "by": "detective",
+                "text": "His other hand holds up the glass stone."
+              },
+              {
+                "by": "speaker",
+                "text": "So nobody touches Kevin because of the opal!"
+              }
+            ]
+          }
+        },
+        "discovery": {
+          "type": "deduction",
+          "title": "THE OPAL WENT INTO KEVIN",
+          "detail": "The bird took glass. The real opal is in Kevin's pocket."
+        }
+      }
+    }
+  ],
+  "final": {
+    "missionId": "s8_ep08_final",
+    "slot": "final",
+    "placeId": "s8_sydney.archie_picnic",
+    "puzzle": {
+      "paletteId": "letter_tile_lock",
+      "surface": "finalMission",
+      "engineTable": null,
+      "missionType": "letterLock",
+      "answerSpec": {
+        "answer": "TRICK",
+        "options": [
+          {
+            "id": "k",
+            "label": "K"
+          },
+          {
+            "id": "i",
+            "label": "I"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "t",
+            "label": "T"
+          },
+          {
+            "id": "r",
+            "label": "R"
+          }
+        ]
+      },
+      "assetNeeds": [],
+      "status": "ready",
+      "notes": [
+        "The five tiles are the letters of Archie's five Christmas crackers, collected in this case's missions: T and R (M1, before lunch), I (M2, after the talk), C and K (M3, with the pavlova). The letter lists them by mission and says the word is what a magician does: TRICK. Listed so they never spell the answer.",
+        "Its transition is the 08→09 handoff: Max has a show at SEA LIFE tomorrow, Boxing Day, and Archie's mum has tickets."
+      ]
+    },
+    "clueInputs": [
+      {
+        "ref": "s8_ep08_c1",
+        "use": "answerDerivation",
+        "note": "Crackers 1 and 2 at the picnic: T and R."
+      },
+      {
+        "ref": "s8_ep08_c2",
+        "use": "answerDerivation",
+        "note": "Cracker 3 after the talk: I."
+      },
+      {
+        "ref": "s8_ep08_c3",
+        "use": "answerDerivation",
+        "note": "Crackers 4 and 5 after the frames: C and K."
+      }
+    ],
+    "clueOutputs": {
+      "evidence": "s8_ep08_e4"
+    },
+    "learning": {
+      "dependency": "essential",
+      "level": "recall",
+      "objective": "세 미션에서 모은 크래커 글자(T, R / I / C, K)를 당긴 순서대로 놓아, 마술사가 하는 일을 뜻하는 단어(TRICK)를 만든다.",
+      "skill": "vocabulary",
+      "expressions": [
+        "in the order we pulled them",
+        "what a magician does"
+      ],
+      "recallFrom": "s8_ep08_m1"
+    },
+    "play": {
+      "title": "Archie's Magic Word",
+      "location": "ARCHIE'S PICNIC",
+      "story": [
+        "Archie lays five little cards on the towel.",
+        "\"My favourite magic word!\" he says.",
+        "\"Can you make it?\""
+      ],
+      "letterIntro": "Archie's five cracker letters:",
+      "letter": "Before lunch: T and R.\nAfter the talk: I.\nWith the pavlova: C and K.\nArchie says: \"It's what a magician does.\"\n\"Put them in the order we pulled them.\"",
+      "question": "What is Archie's magic word? Use the five tiles.",
+      "hints": [
+        "Every tile is used once.",
+        "Start with the two letters from before lunch."
+      ],
+      "successMessage": "TRICK! It was all a trick!",
+      "transition": [
+        "Archie waves two tickets.",
+        "\"Max has a show at SEA LIFE tomorrow!\"",
+        "\"Boxing Day, 11 AM. Mum got us tickets!\"",
+        "\"Too easy,\" says Ruby. \"We'll watch Kevin closely.\""
+      ],
+      "orderFeedback": "All letters right. Now use the order they were pulled.",
+      "mapX": 0.85,
+      "mapY": 0.62,
+      "evidence": {
+        "name": "TRICK: The Opal in Kevin's Pocket",
+        "icon": "gem",
+        "description": "It was a trick. The opal in the box was real. Max swapped it in his hands. The real opal went into Kevin's tummy pocket.",
+        "inscription": "Nobody touches Kevin!"
+      },
+      "lockTitle": "ARCHIE'S MAGIC WORD",
+      "ending": [
+        {
+          "by": "speaker",
+          "text": "My hero played a trick on everyone.",
+          "speaker": "archie_nguyen",
+          "portrait": "assets/seasons/season_08_sydney/characters/archie_base.webp"
+        },
+        {
+          "by": "speaker",
+          "text": "Even the bird was part of his trick.",
+          "speaker": "ruby_clarke",
+          "portrait": "assets/seasons/season_08_sydney/characters/ruby_base.webp"
+        },
+        {
+          "by": "speaker",
+          "text": "So nobody swapped it backstage. Max swapped it on stage!",
+          "speaker": "ruby_clarke",
+          "portrait": "assets/seasons/season_08_sydney/characters/ruby_base.webp"
+        },
+        {
+          "by": "detective",
+          "text": "The real opal is in Kevin's tummy pocket.",
+          "evidence": "s8_ep08_e4"
+        },
+        {
+          "by": "narrator",
+          "text": "And Kevin never leaves Max's side. Or does he?"
+        }
+      ]
+    }
+  },
+  "hook": "Five crackers, one video, and a koala's secret.",
+  "learningGoal": {
+    "title": "A beach message, a boy's questions and two video frames",
+    "titleKo": "해변 메시지·아치의 질문·두 장면 비교하기"
+  },
+  "play": {
+    "objectives": [
+      "Find Archie's family picnic.",
+      "Tell Archie the truth about Max.",
+      "Compare two frames of the video.",
+      "Make Archie's magic word."
+    ],
+    "intro": [
+      "Christmas Day, 11 AM. Bondi Beach.",
+      "In Sydney, Christmas is hot and sunny.",
+      "Families have Christmas lunch on the sand.",
+      "Archie, ten, filmed the trick in slow motion.",
+      "Find him, and watch his video."
+    ],
+    "caseSummary": "On Christmas Day, Archie's family sat between the flags. Archie loves Max. But Max lied, and the bird took glass. Archie filmed the trick in slow motion. At 4:00:05 the real opal is in the box. So nobody swapped it backstage. At 4:00:15 the box is empty. Max holds up a stone. A sparkle goes up his sleeve. Kevin's zip is closed and his tummy is round. The real opal is in Kevin's tummy pocket. It was a TRICK.",
+    "place": "BONDI BEACH, SYDNEY",
+    "keyWords": [
+      "cracker",
+      "pavlova",
+      "slow motion",
+      "frame",
+      "pocket"
+    ],
+    "glossary": {
+      "bondi": "본다이(시드니의 해변)",
+      "christmas": "크리스마스",
+      "merry": "즐거운",
+      "sunscreen": "선크림",
+      "mate": "친구(호주 말)",
+      "worries": "걱정(No worries! = 괜찮아요!)",
+      "easy": "쉬운(Too easy! = 문제없어!)",
+      "picnic": "소풍",
+      "towel": "수건",
+      "umbrella": "파라솔, 우산",
+      "striped": "줄무늬의",
+      "pavlova": "파블로바(과일을 올린 흰 머랭 케이크)",
+      "fruit": "과일",
+      "cricket": "크리켓(공을 방망이로 치는 경기)",
+      "bat": "방망이",
+      "prawns": "새우",
+      "surfboard": "서핑보드",
+      "flags": "깃발",
+      "swim": "수영하다",
+      "swimmers": "수영하는 사람들",
+      "between": "~사이에",
+      "lifesaver": "인명구조원",
+      "chalkboard": "칠판",
+      "tower": "망루(감시탑)",
+      "message": "메시지",
+      "santa": "산타",
+      "shorts": "반바지(board shorts = 서핑 반바지)",
+      "nippers": "니퍼스(어린이 인명구조 교실)",
+      "cap": "모자",
+      "hangs": "걸려 있다",
+      "left": "남겼다(leave의 과거), 왼쪽",
+      "cracker": "크리스마스 크래커(당기면 '펑' 하는 장난감)",
+      "crown": "왕관",
+      "bang": "펑!",
+      "pull": "당기다",
+      "favourite": "가장 좋아하는",
+      "secret": "비밀",
+      "order": "순서",
+      "hero": "영웅",
+      "magician": "마술사",
+      "coach": "코치",
+      "detectives": "탐정들",
+      "lie": "거짓말(하다)",
+      "lied": "거짓말했다",
+      "believe": "믿다",
+      "hut": "오두막",
+      "glass": "유리",
+      "stone": "돌",
+      "opal": "오팔(보석)",
+      "bird": "새",
+      "took": "가져갔다(take의 과거)",
+      "sold": "팔았다(sell의 과거)",
+      "rocks": "바위(The Rocks = 시드니의 옛 거리)",
+      "video": "동영상",
+      "slow": "느린",
+      "motion": "동작(slow motion = 슬로모션)",
+      "filmed": "촬영했다",
+      "frame": "(영상의) 한 장면",
+      "seconds": "초",
+      "later": "나중에",
+      "box": "상자",
+      "empty": "빈",
+      "sleeve": "소매",
+      "sparkle": "반짝임",
+      "tummy": "배",
+      "pocket": "주머니",
+      "zip": "지퍼",
+      "closed": "닫힌",
+      "round": "둥근",
+      "rainbow": "무지개",
+      "held": "들었다(hold의 과거)",
+      "holds": "들고 있다",
+      "kevin": "케빈(맥스의 코알라 인형)",
+      "touches": "만지다",
+      "trick": "속임수, 마술 트릭",
+      "tile": "글자 타일",
+      "boxing": "박싱(Boxing Day = 크리스마스 다음 날)",
+      "tickets": "표",
+      "vanishing": "사라지는",
+      "stage": "무대",
+      "puppet": "손인형",
+      "part": "일부",
+      "koala": "코알라",
+      "magic": "마술",
+      "plate": "접시",
+      "found": "찾았다(find의 과거)",
+      "sister": "여동생, 누나",
+      "went": "갔다(go의 과거)",
+      "board": "게시판",
+      "summer": "여름",
+      "kids": "아이들",
+      "flat": "평평한(flat white 호주식 우유 커피)",
+      "detective": "탐정",
+      "letter": "편지; 글자",
+      "photo": "사진",
+      "marvel": "마블(맥스의 무대 이름)",
+      "never": "한 번도 ~않다",
+      "tent": "천막",
+      "sell": "팔다",
+      "third": "세 번째",
+      "fit": "튼튼한(as fit as = ~만큼 튼튼한)",
+      "truth": "진실",
+      "compare": "비교하다",
+      "second": "두 번째의",
+      "nobody": "아무도 ~않다",
+      "lays": "내려놓다",
+      "wave": "손을 흔들다",
+      "leaves": "나뭇잎들; 남기다(leave)",
+      "sat": "앉았다(sit의 과거)",
+      "love": "얘야(다정한 호칭)",
+      "real": "진짜의",
+      "swap": "바꿔치기하다",
+      "got": "받았다(get의 과거)",
+      "backstage": "무대 뒤"
+    }
+  },
+  "notes": [
+    "Case 08 of Season 8, written to planning/CASE_CONTRACT.md: gives c1 ARCHIE'S FAMILY (M1), c2 THE SLOW-MOTION VIDEO (M2), c3 INTO KEVIN'S POCKET (M3) and e4 TRICK. Evidence: e1 Archie's Christmas Crackers (ev_christmas_crackers), e2 Archie's Video in Slow Motion (picture: frame_0005), e3 The Two Frames (picture: frame_0015), e4 the opal in Kevin's pocket (objects/kevin.webp, already planned).",
+    "Takes s8_ep07_e4 (M1, M2) and s8_ep07_e3 (M2). Kinds as the contract's grid: scene_explore_choose, evidence_talk, spot_difference, letter_tile_lock (TRICK from the five cracker letters collected in M1–M3).",
+    "Australian culture in the play: Christmas Day on the beach in summer, Santa in board shorts, the red and yellow flags, beach cricket, pavlova, prawns, Christmas crackers with paper crowns, nippers.",
+    "Max does not appear; he is only seen in Archie's frames."
+  ]
+}

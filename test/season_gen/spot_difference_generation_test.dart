@@ -18,8 +18,8 @@ import '../../tool/season_gen/play_check.dart';
 /// and written back, a broken one refused, the scene written as the game
 /// reads it.
 void main() {
-  const plans = 'test/sandbox/plans/s8_timeline';
-  const casePath = '$plans/cases/s8_ep02/case.plan.json';
+  const plans = 'test/sandbox/plans/s88_timeline';
+  const casePath = '$plans/cases/s88_ep02/case.plan.json';
   const street = 'assets/seasons/season_02_paris/cases/case_02/montmartre_street_real.webp';
   const painting = 'assets/seasons/season_02_paris/cases/case_02/montmartre_street_painted.webp';
   final season = PlanFiles.loadSeasonPlan('$plans/season.plan.json');
