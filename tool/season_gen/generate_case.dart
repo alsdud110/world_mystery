@@ -780,7 +780,7 @@ abstract final class CaseGenerator {
 
   static String _slashes(String path) => path.replaceAll(r'\', '/');
 
-  /// `s9_sandbox` → `s9Sandbox`.
+  /// `s99_sandbox` → `s99Sandbox`.
   static String constName(String id) {
     final parts = id.split('_');
     return [parts.first, for (final p in parts.skip(1)) if (p.isNotEmpty) '${p[0].toUpperCase()}${p.substring(1)}'].join();

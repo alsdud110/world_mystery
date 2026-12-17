@@ -1,0 +1,868 @@
+{
+  "schemaVersion": 1,
+  "caseId": "s9_ep09",
+  "seasonId": "s9_beijing",
+  "number": 9,
+  "actId": "act3",
+  "title": "The Red String",
+  "synopsis": [
+    "Song says he was in the kitchen.",
+    "But a red string tells another story."
+  ],
+  "goal": "Check Song's story about 7:30.",
+  "characters": [
+    "li_mei",
+    "wang_nainai",
+    "song_wen",
+    "xiao_bao",
+    "wang_tao"
+  ],
+  "locations": [
+    "red_lantern_teahouse"
+  ],
+  "missions": [
+    {
+      "missionId": "s9_ep09_m1",
+      "slot": "m1",
+      "placeId": "s9_beijing.teahouse_kitchen",
+      "puzzle": {
+        "paletteId": "witness_compare",
+        "surface": "mission",
+        "engineTable": "dialogues",
+        "missionType": "multipleChoice",
+        "answerSpec": {
+          "answer": "at740",
+          "options": [
+            {
+              "id": "at725",
+              "label": "At 7:25",
+              "feedback": "Only Song says that. Two others agree."
+            },
+            {
+              "id": "at740",
+              "label": "At 7:40, after the lion dance"
+            },
+            {
+              "id": "at800",
+              "label": "At 8:00",
+              "feedback": "Nobody says 8:00. Read the answers again."
+            }
+          ]
+        },
+        "assetNeeds": [
+          "s9_beijing.asset.teahouse_kitchen",
+          "s9_beijing.asset.c09_uncle_ma_base",
+          "s9_beijing.asset.char_nainai_base",
+          "s9_beijing.asset.char_song_base"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "A talk in the tea house kitchen: Uncle Ma the cook, Grandma and Song. Ma and Grandma agree Song came into the kitchen at 7:40, after the lion dance; Song says 7:25 (his story from Case 07).",
+          "Heard after the deduction (then): Ma says nobody was in the kitchen at 7:30 but him."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s9_ep08_e4",
+          "use": "textMention",
+          "note": "The hand at the box had a red string."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s9_ep09_c1",
+        "evidence": "s9_ep09_e1"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "comprehension",
+        "objective": "세 사람에게 같은 질문(When did Song come into the kitchen?)을 하고 같은 시각(7:40)을 말한 두 진술을 찾는다. 이어서 7시 30분 부엌에 아무도 없었다는 말을 듣는다.",
+        "skill": "sentenceMeaning",
+        "expressions": [
+          "came into the kitchen",
+          "after the drums stopped",
+          "nobody but me"
+        ]
+      },
+      "play": {
+        "title": "The Kitchen at 7:30",
+        "location": "THE TEA HOUSE KITCHEN",
+        "story": [
+          "Steam rises from a big round steamer.",
+          "Uncle Ma folds dumplings very fast.",
+          "Song leans by the door, smiling."
+        ],
+        "letterIntro": "Your notes say:",
+        "letter": "Song says he was in the kitchen at 7:30.\nAsk each person about the kitchen.\nWhich two answers match?",
+        "question": "When did Song come into the kitchen?",
+        "hints": [
+          "Ask all three people when Song came in.",
+          "Two people say the same time. Which time?"
+        ],
+        "successMessage": "Two people agree: 7:40!",
+        "transition": [
+          "Song came in at 7:40, not 7:25.",
+          "Outside, the troupe starts to practise.",
+          "Grandma says, \"Look at their wrists.\""
+        ],
+        "mapX": 0.44,
+        "mapY": 0.31,
+        "clue": {
+          "title": "Song Came at 7:40",
+          "value": "KITCHEN AT 7:40 · NOBODY THERE AT 7:30",
+          "note": "Song came into the kitchen at 7:40. At 7:30, nobody was there.",
+          "symbol": "clock"
+        },
+        "evidence": {
+          "name": "Uncle Ma's Clock",
+          "icon": "clock",
+          "description": "The kitchen clock. Song came in at 7:40, after the lion dance.",
+          "inscription": "At 7:30, only Uncle Ma was there."
+        },
+        "dialogue": {
+          "place": "THE TEA HOUSE KITCHEN",
+          "background": "assets/seasons/season_09_beijing/locations/teahouse_kitchen.webp",
+          "goal": "Find out when Song came in.",
+          "how": "Ask everyone. Write each answer down.",
+          "guide": "Talk to a person.",
+          "questions": [
+            {
+              "id": "came",
+              "text": "When did Song come into the kitchen?"
+            },
+            {
+              "id": "did",
+              "text": "What did Song do in here?"
+            },
+            {
+              "id": "who",
+              "text": "Who was in the kitchen at 7:30?"
+            }
+          ],
+          "witnesses": [
+            {
+              "id": "ma",
+              "name": "Uncle Ma",
+              "title": "THE COOK",
+              "portrait": "assets/seasons/season_09_beijing/characters/uncle_ma_base.webp",
+              "description": "a big man in a white cook's cap",
+              "greeting": "Dumplings! One has a lucky coin inside!",
+              "answers": {
+                "came": {
+                  "line": "At 7:40, after the drums stopped.",
+                  "thing": "at 7:40"
+                },
+                "did": {
+                  "line": "He drank honey tea for his voice.",
+                  "thing": "honey tea"
+                },
+                "who": {
+                  "line": "Nobody. Just me and my dumplings.",
+                  "thing": "nobody but Ma"
+                }
+              }
+            },
+            {
+              "id": "nainai",
+              "name": "Grandma Wang",
+              "title": "THE OWNER",
+              "portrait": "assets/seasons/season_09_beijing/characters/nainai_base.webp",
+              "description": "an old woman in a red padded jacket",
+              "greeting": "Ask, ask. I want the truth too.",
+              "answers": {
+                "came": {
+                  "line": "At 7:40. I saw him go in.",
+                  "thing": "at 7:40"
+                },
+                "did": {
+                  "line": "He came out with tea. He looked happy.",
+                  "thing": "he looked happy"
+                },
+                "who": {
+                  "line": "I was at my box, not in the kitchen.",
+                  "thing": "she was at her box"
+                }
+              }
+            },
+            {
+              "id": "song",
+              "name": "Song Wen",
+              "title": "THE MONKEY KING",
+              "portrait": "assets/seasons/season_09_beijing/characters/song_base.webp",
+              "description": "a man with a neat little beard",
+              "greeting": "Ha! The young detective again!",
+              "answers": {
+                "came": {
+                  "line": "At 7:25! I was there all through the lion dance.",
+                  "thing": "at 7:25"
+                },
+                "did": {
+                  "line": "I rested my voice and drank honey tea.",
+                  "thing": "honey tea"
+                },
+                "who": {
+                  "line": "Me, of course! Ask the cook!",
+                  "thing": "Song himself"
+                }
+              }
+            }
+          ],
+          "deduction": {
+            "topic": "came",
+            "pair": [
+              "ma.came",
+              "nainai.came"
+            ],
+            "then": [
+              "ma.who"
+            ],
+            "askLine": "Ask a question.",
+            "anotherLine": "Ask another person.",
+            "readyLine": "Compare two answers.",
+            "compareGoal": "Find two people who agree about Song.",
+            "compareHow": "Tap two answers. Do they match?",
+            "matchLine": "Both say: Song came in at 7:40.",
+            "offTopicLine": "Those two are about other things.",
+            "checkLine": "When did Song come in? Look for it.",
+            "differentLine": "No match. Try again.",
+            "retryLine": "Try another pair.",
+            "thenGoal": "Who was in the kitchen at 7:30? Find out.",
+            "thenHow": "Ask Uncle Ma.",
+            "doneLine": "Song came at 7:40. Nobody was there at 7:30.",
+            "notesLine": "Every answer is in your notes."
+          }
+        },
+        "talk": {
+          "speaker": "li_mei",
+          "portrait": "assets/seasons/season_09_beijing/characters/mei_base.webp",
+          "goal": "Check Song's story.",
+          "before": {
+            "lines": [
+              {
+                "by": "speaker",
+                "text": "Song says he was in the kitchen at 7:30."
+              },
+              {
+                "by": "speaker",
+                "text": "Let's ask the cook and Grandma."
+              },
+              {
+                "by": "detective",
+                "text": "And Song himself."
+              }
+            ]
+          }
+        },
+        "discovery": {
+          "type": "clueFound",
+          "title": "NOT IN THE KITCHEN",
+          "detail": "At 7:30 nobody was in the kitchen. Where was Song?"
+        }
+      }
+    },
+    {
+      "missionId": "s9_ep09_m2",
+      "slot": "m2",
+      "placeId": "s9_beijing.teahouse_courtyard",
+      "puzzle": {
+        "paletteId": "picture_choice",
+        "surface": "mission",
+        "engineTable": null,
+        "missionType": "imageChoice",
+        "answerSpec": {
+          "answer": "red",
+          "options": [
+            {
+              "id": "plain",
+              "label": "A plain wrist and a practice staff",
+              "feedback": "No string on this wrist. Look again.",
+              "altText": "a young hand with no string, holding a practice staff",
+              "picture": "assets/seasons/season_09_beijing/cases/case_09/hand_plain.webp"
+            },
+            {
+              "id": "jade",
+              "label": "A jade bangle and a teapot",
+              "feedback": "A jade bangle, not a red string.",
+              "altText": "an old hand with a jade bangle and a teapot",
+              "picture": "assets/seasons/season_09_beijing/cases/case_09/hand_jade.webp"
+            },
+            {
+              "id": "red",
+              "label": "A thin red string and a golden staff",
+              "altText": "a hand with a thin red string, holding a golden staff",
+              "picture": "assets/seasons/season_09_beijing/cases/case_09/hand_red.webp"
+            },
+            {
+              "id": "glove",
+              "label": "A green glove and a lion head",
+              "feedback": "A green glove. No red string.",
+              "altText": "a hand in a green glove holding a lion head",
+              "picture": "assets/seasons/season_09_beijing/cases/case_09/hand_glove.webp"
+            }
+          ]
+        },
+        "assetNeeds": [
+          "s9_beijing.asset.c09_hand_plain",
+          "s9_beijing.asset.c09_hand_jade",
+          "s9_beijing.asset.c09_hand_red",
+          "s9_beijing.asset.c09_hand_glove"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "A picture choice with the names hidden: Mei's photos of four hands in the yard (Bao, Grandma, Song, Tao). Grandma explains the red string: in your own zodiac year you wear red for luck; this is the Year of the Goat; Song was born in a Year of the Goat, Bao in a Year of the Rabbit. Only one wrist has the thin red string from Dou Dou's video (Case 08), and that hand holds Song's golden staff.",
+          "Told apart by what is on the wrist and what the hand holds, never by colour alone."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s9_ep08_e4",
+          "use": "answerDerivation",
+          "note": "The hand at the box had a thin red string on its wrist."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s9_ep09_c2",
+        "evidence": "s9_ep09_e2"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "application",
+        "objective": "할머니의 말(In your own zodiac year, you wear red for luck.)을 읽고, 네 손 사진 중 붉은 실을 맨 손(송 원의 손)을 고른다.",
+        "skill": "sentenceMeaning",
+        "expressions": [
+          "zodiac year",
+          "born in a Year of the Goat",
+          "for luck"
+        ]
+      },
+      "play": {
+        "title": "A Red String for Luck",
+        "location": "THE COURTYARD",
+        "story": [
+          "Song and Bao spin their staffs in the yard.",
+          "Tao and Grandma watch from the steps.",
+          "Mei quietly takes four photos of hands."
+        ],
+        "letterIntro": "Grandma Wang says:",
+        "letter": "This is the Year of the Goat.\nIn your own zodiac year, you wear red for luck.\nMany people tie a red string on the wrist.\nSong was born in a Year of the Goat.\nBao was born in a Year of the Rabbit.",
+        "question": "Which hand matches Dou Dou's video?",
+        "hints": [
+          "Dou Dou's video showed a red string on a wrist.",
+          "Look at each wrist. Which one has a red string?"
+        ],
+        "successMessage": "The red string, and Song's golden staff!",
+        "transition": [
+          "Only Song wears a red string this year.",
+          "And he was not in the kitchen at 7:30.",
+          "Mei opens her notebook again."
+        ],
+        "mapX": 0.42,
+        "mapY": 0.3,
+        "clue": {
+          "title": "Song's Red String",
+          "value": "YEAR OF THE GOAT · SONG'S RED STRING",
+          "note": "Song was born in a Goat year. He wears a red string this year.",
+          "symbol": "watch"
+        },
+        "evidence": {
+          "name": "Song's Wrist",
+          "icon": "watch",
+          "description": "Song's hand at practice. A thin red string, and his golden staff.",
+          "inscription": "Born in a Year of the Goat."
+        },
+        "hideOptionNames": true,
+        "talk": {
+          "speaker": "wang_nainai",
+          "portrait": "assets/seasons/season_09_beijing/characters/nainai_base.webp",
+          "goal": "Think about the red string.",
+          "after": {
+            "lines": [
+              {
+                "by": "speaker",
+                "text": "Red for luck in your own zodiac year."
+              },
+              {
+                "by": "speaker",
+                "text": "Song put his on at New Year's Eve."
+              },
+              {
+                "by": "detective",
+                "text": "And it was in Dou Dou's video."
+              }
+            ]
+          }
+        },
+        "discovery": {
+          "type": "deduction",
+          "title": "SONG'S WRIST",
+          "detail": "Only Song wears a red string this year. The hand in the video wore one."
+        }
+      }
+    },
+    {
+      "missionId": "s9_ep09_m3",
+      "slot": "m3",
+      "placeId": "s9_beijing.teahouse_kitchen",
+      "puzzle": {
+        "paletteId": "order_sequence",
+        "surface": "mission",
+        "engineTable": null,
+        "missionType": "sequence",
+        "answerSpec": {
+          "answer": "sing,take,tea,shed",
+          "options": [
+            {
+              "id": "tea",
+              "label": "7:40 PM · Song comes in for honey tea"
+            },
+            {
+              "id": "shed",
+              "label": "After 9:00 PM · Someone walks to the shed in the snow"
+            },
+            {
+              "id": "early",
+              "label": "7:25 PM · Song comes into the kitchen"
+            },
+            {
+              "id": "sing",
+              "label": "7:00 PM · The Monkey King sings"
+            },
+            {
+              "id": "take",
+              "label": "7:30 PM · A hand with a red string takes the seal"
+            }
+          ],
+          "codeLength": 4
+        },
+        "assetNeeds": [],
+        "status": "ready",
+        "notes": [
+          "Song's evening in order, from this case and Case 08: 7:00 the Monkey King sings (programme, said again); 7:30 a hand with a red string takes the seal (Dou Dou's video); 7:40 Song comes in for honey tea (Ma and Grandma); after 9:00 someone walks to the shed in the new snow (Grandma, said again). 'Song comes into the kitchen at 7:25' is Song's story: Ma and Grandma both say 7:40, so it is left out."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s9_ep09_c1",
+          "use": "answerDerivation",
+          "note": "Song came in at 7:40; nobody was there at 7:30."
+        },
+        {
+          "ref": "s9_ep08_c2",
+          "use": "answerDerivation",
+          "note": "At 7:30 a hand with a red string took the seal."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s9_ep09_c3",
+        "evidence": "s9_ep09_e3"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "application",
+        "objective": "여러 사람의 말과 시각을 읽고 송 원의 저녁을 순서대로 놓고, 사실이 아닌 송 원의 말(7:25) 카드를 뺀다.",
+        "skill": "sentenceMeaning",
+        "expressions": [
+          "comes in for",
+          "after nine",
+          "is not true"
+        ]
+      },
+      "play": {
+        "title": "Song's Evening",
+        "location": "THE TEA HOUSE KITCHEN",
+        "story": [
+          "Uncle Ma gives you a hot dumpling.",
+          "You bite it. A lucky coin!",
+          "\"Good luck for a detective!\" he laughs."
+        ],
+        "letterIntro": "Your notebook:",
+        "letter": "The programme: The Monkey King sings at 7:00 PM.\nThe video: At 7:30, a red string hand takes the seal.\nUncle Ma: Song came in for honey tea at 7:40.\nGrandma: The snow began at nine.\nGrandma: Someone walked to the shed after that.\nSong: I came into the kitchen at 7:25.",
+        "question": "Put Song's evening in order. One card is not true. Leave it out.",
+        "hints": [
+          "Start with the singing at 7:00.",
+          "Song says 7:25. Two people say 7:40. Leave his card out."
+        ],
+        "successMessage": "Song's evening is in order!",
+        "transition": [
+          "There is no room for Song in the kitchen at 7:30.",
+          "Song walks in, humming an opera song.",
+          "\"Still looking for the seal?\" he asks, smiling."
+        ],
+        "orderFeedback": "Not yet. Uncle Ma and Grandma both said 7:40.",
+        "mapX": 0.44,
+        "mapY": 0.31,
+        "clue": {
+          "title": "Song's Story Is Wrong",
+          "value": "NOT 7:25 · 7:40",
+          "note": "Song said 7:25. Two people saw him come at 7:40.",
+          "symbol": "clock"
+        },
+        "evidence": {
+          "name": "Song's Evening",
+          "icon": "clock",
+          "description": "Song came for honey tea at 7:40. At 7:30, a hand with a red string took the seal.",
+          "inscription": "Not in the kitchen at 7:30."
+        },
+        "discovery": {
+          "type": "deduction",
+          "title": "NO ROOM FOR HIS STORY",
+          "detail": "Song was not in the kitchen at 7:30. His story is wrong."
+        }
+      }
+    }
+  ],
+  "final": {
+    "missionId": "s9_ep09_final",
+    "slot": "final",
+    "placeId": "s9_beijing.teahouse_hall",
+    "puzzle": {
+      "paletteId": "evidence_talk",
+      "surface": "finalMission",
+      "engineTable": "talks",
+      "missionType": "examine",
+      "answerSpec": {
+        "answer": "no_seal"
+      },
+      "assetNeeds": [
+        "s9_beijing.asset.teahouse_hall",
+        "s9_beijing.asset.char_song_base"
+      ],
+      "status": "awaitingAssets",
+      "notes": [
+        "A talk with evidence shown in the hall: Song asks whose hand is in the video (show Song's Wrist, e2) and where he was at 7:30 (show Uncle Ma's Clock, e1). He laughs: without the seal, there is no proof. He walks off humming, like the buyer.",
+        "09→10: Bao says his teacher sings every morning at the Temple of Heaven, with the old singers."
+      ]
+    },
+    "clueInputs": [
+      {
+        "ref": "s9_ep09_e2",
+        "use": "talkPresent",
+        "note": "Shown for 'Whose hand is in your video?'"
+      },
+      {
+        "ref": "s9_ep09_e1",
+        "use": "talkPresent",
+        "note": "Shown for 'Where was I at 7:30?'"
+      },
+      {
+        "ref": "s9_ep09_c2",
+        "use": "textMention",
+        "note": "Only Song wears a red string this year."
+      },
+      {
+        "ref": "s9_ep09_c3",
+        "use": "textMention",
+        "note": "Song's story (7:25) is wrong."
+      }
+    ],
+    "clueOutputs": {
+      "evidence": "s9_ep09_e4"
+    },
+    "learning": {
+      "dependency": "essential",
+      "level": "comprehension",
+      "objective": "송 원의 질문에 맞는 증거를 보여 주고, 도장이 없으면 증거가 아니라는 그의 말을 듣는다.",
+      "skill": "sentenceMeaning",
+      "expressions": [
+        "whose hand",
+        "you have nothing",
+        "I must go"
+      ]
+    },
+    "play": {
+      "title": "Show Me the Seal",
+      "location": "THE TEA HOUSE HALL",
+      "story": [
+        "Song sits at the front table.",
+        "He spins his golden staff, slowly.",
+        "\"So, young detective. Show me.\""
+      ],
+      "letterIntro": "Song says:",
+      "letter": "You think I took the seal?\nThen show me your cards.\nShow me, one by one.",
+      "question": "What does Song say?",
+      "hints": [
+        "First show the card of Song's wrist.",
+        "Then show Uncle Ma's clock card."
+      ],
+      "successMessage": "He says you have no seal!",
+      "transition": [
+        "Song walks out, humming an opera song.",
+        "Mei's eyes go wide. \"He hums, like the buyer!\"",
+        "\"Tomorrow, the Temple of Heaven.\""
+      ],
+      "orderFeedback": "Song asks about the hand first.",
+      "mapX": 0.42,
+      "mapY": 0.3,
+      "evidence": {
+        "name": "Song Walks Away",
+        "icon": "mask",
+        "description": "Song smiles. Without the seal, he says, we cannot be sure.",
+        "inscription": "We must find the seal."
+      },
+      "interview": {
+        "speaker": "song_wen",
+        "portrait": "assets/seasons/season_09_beijing/characters/song_base.webp",
+        "goal": "Show Song what you know.",
+        "opening": [
+          {
+            "by": "speaker",
+            "text": "A red string? A clock? Ha!"
+          },
+          {
+            "by": "detective",
+            "text": "Let me show you, Song."
+          }
+        ],
+        "questions": [
+          {
+            "id": "seal",
+            "text": "Where is Grandma's seal?",
+            "lines": [
+              {
+                "by": "speaker",
+                "text": "The seal? Did you find it on me?"
+              },
+              {
+                "by": "speaker",
+                "text": "No? Then you cannot be sure."
+              },
+              {
+                "by": "speaker",
+                "text": "Excuse me. I must go and sing."
+              },
+              {
+                "by": "detective",
+                "text": "He did not say no."
+              }
+            ],
+            "requires": [
+              "p_hand",
+              "p_time"
+            ]
+          }
+        ],
+        "presents": [
+          {
+            "id": "p_hand",
+            "prompt": "Song asks: \"Whose hand is in your video?\"",
+            "accepted": [
+              "s9_ep09_e2"
+            ],
+            "lines": [
+              {
+                "by": "detective",
+                "text": "Yours. Only you wear a red string this year."
+              },
+              {
+                "by": "speaker",
+                "text": "Many people wear red at New Year!"
+              }
+            ],
+            "miss": "That card does not show a wrist.",
+            "offered": [
+              "s9_ep09_e1",
+              "s9_ep09_e2",
+              "s9_ep09_e3"
+            ],
+            "tell": "Which card shows Song's wrist?",
+            "litAfter": 3
+          },
+          {
+            "id": "p_time",
+            "prompt": "Song asks: \"So where was I at 7:30?\"",
+            "accepted": [
+              "s9_ep09_e1"
+            ],
+            "lines": [
+              {
+                "by": "detective",
+                "text": "Not in the kitchen. You came in at 7:40."
+              },
+              {
+                "by": "speaker",
+                "text": "Clocks can be wrong, my young friend."
+              }
+            ],
+            "miss": "That card does not say when Song came in.",
+            "offered": [
+              "s9_ep09_e1",
+              "s9_ep09_e3"
+            ],
+            "tell": "Which card is Uncle Ma's clock?",
+            "litAfter": 2,
+            "requires": [
+              "p_hand"
+            ]
+          }
+        ],
+        "finishWhen": [
+          "p_hand",
+          "p_time",
+          "seal"
+        ],
+        "finishLabel": "HEAR SONG'S ANSWER"
+      },
+      "ending": [
+        {
+          "by": "speaker",
+          "text": "He would not answer! In my own tea house!",
+          "speaker": "wang_nainai",
+          "portrait": "assets/seasons/season_09_beijing/characters/nainai_base.webp"
+        },
+        {
+          "by": "speaker",
+          "text": "We know it was him. But where is the seal?",
+          "speaker": "li_mei",
+          "portrait": "assets/seasons/season_09_beijing/characters/mei_base.webp"
+        },
+        {
+          "by": "speaker",
+          "text": "Teacher sings every morning at the Temple of Heaven.",
+          "speaker": "xiao_bao",
+          "portrait": "assets/seasons/season_09_beijing/characters/bao_base.webp"
+        },
+        {
+          "by": "detective",
+          "text": "Then we will be there tomorrow.",
+          "evidence": "s9_ep09_e4"
+        },
+        {
+          "by": "narrator",
+          "text": "Will Song lead us to the seal?"
+        }
+      ]
+    }
+  },
+  "hook": "A kitchen clock, a lucky coin, and a red string!",
+  "learningGoal": {
+    "title": "Agreeing answers, zodiac years, checking a story",
+    "titleKo": "같은 진술 찾기·띠의 해·이야기 확인하기"
+  },
+  "play": {
+    "objectives": [
+      "Find when Song came into the kitchen.",
+      "Find the hand from Dou Dou's video.",
+      "Put Song's evening in order.",
+      "Show Song what you know."
+    ],
+    "intro": [
+      "The eighth day of the New Year.",
+      "The opera troupe practises at the tea house.",
+      "Their Lantern Festival show is in one week.",
+      "Uncle Ma the cook is making dumplings.",
+      "And Song is here too."
+    ],
+    "caseSummary": "Song came into the kitchen at 7:40, not 7:25. At 7:30 nobody was there. This is the Year of the Goat. Song was born in a Goat year. He wears a red string for luck. The hand in the video wore one too. But Song says we have no seal.",
+    "place": "THE RED LANTERN TEA HOUSE",
+    "keyWords": [
+      "kitchen",
+      "string",
+      "zodiac",
+      "goat",
+      "staff"
+    ],
+    "glossary": {
+      "agree": "의견이 같다",
+      "bangle": "팔찌",
+      "beard": "턱수염",
+      "began": "시작했다(begin의 과거)",
+      "bite": "물어뜯은 자국(여기서는 깨진 자국)",
+      "born": "태어난",
+      "buyer": "산 사람",
+      "cap": "뚜껑, 덮개",
+      "card": "카드",
+      "check": "확인하다",
+      "clock": "시계",
+      "coin": "동전",
+      "compare": "비교하다",
+      "cook": "요리사",
+      "course": "물론(of course)",
+      "courtyard": "안뜰",
+      "dance": "춤; 춤추다",
+      "detective": "탐정",
+      "drank": "마셨다(drink의 과거)",
+      "drum": "북",
+      "dumpling": "만두",
+      "dumplings": "만두(여러 개)",
+      "eighth": "여덟 번째의",
+      "eve": "전날 밤(New Year's Eve 섣달그믐)",
+      "excuse": "실례하다(Excuse me)",
+      "festival": "축제(Lantern Festival 정월 대보름 등불 축제)",
+      "fold": "접다",
+      "glove": "장갑",
+      "goat": "양(염소)",
+      "golden": "금빛의",
+      "hall": "홀, 큰 방",
+      "heaven": "하늘",
+      "honey": "꿀",
+      "hum": "콧노래를 부르다",
+      "humming": "콧노래를 부르는",
+      "jacket": "재킷",
+      "jade": "옥(초록빛 보석 돌)",
+      "king": "왕",
+      "kitchen": "부엌",
+      "lantern": "등, 등롱",
+      "lead": "이끌다",
+      "lean": "기대다",
+      "leave": "떠나다",
+      "lion": "사자(사자춤의 사자)",
+      "luck": "행운",
+      "lucky": "행운의",
+      "match": "맞다, 일치하다",
+      "monkey": "원숭이(Monkey King 손오공)",
+      "neat": "단정한",
+      "note": "쪽지, 메모",
+      "notebook": "공책, 수첩",
+      "opera": "오페라, 경극(Beijing opera 베이징 경극)",
+      "order": "주문; 순서",
+      "owner": "주인",
+      "padded": "솜을 넣은",
+      "pair": "짝, 한 쌍",
+      "photo": "사진",
+      "plain": "무늬 없는",
+      "practice": "연습",
+      "practise": "연습하다",
+      "programme": "공연 순서표",
+      "quietly": "조용히",
+      "rabbit": "토끼",
+      "rested": "쉬었다",
+      "rise": "피어오르다",
+      "saw": "보았다(see의 과거)",
+      "seal": "도장",
+      "shed": "창고, 헛간",
+      "show": "공연; 보여 주다",
+      "sing": "노래하다",
+      "slowly": "천천히",
+      "smiling": "웃는",
+      "spin": "돌리다",
+      "staff": "봉, 막대(손오공의 여의봉)",
+      "steam": "김",
+      "steamer": "찜통",
+      "step": "계단",
+      "story": "이야기",
+      "string": "실, 끈",
+      "tea": "차",
+      "teacher": "선생님",
+      "teapot": "찻주전자",
+      "temple": "사원(Temple of Heaven 천단)",
+      "tie": "묶다",
+      "troupe": "극단, 공연단",
+      "true": "사실인",
+      "truth": "진실",
+      "uncle": "아저씨",
+      "video": "동영상",
+      "voice": "목소리",
+      "wear": "입다",
+      "whose": "누구의",
+      "wide": "크게 뜬, 넓은",
+      "wore": "입었다(wear의 과거)",
+      "wrist": "손목",
+      "yard": "마당",
+      "zodiac": "띠(12지)"
+    }
+  },
+  "notes": [
+    "Season 9 Case 09 (planned, not generated). Act 3: Song's alibi breaks; he walks off because the seal is not found.",
+    "Gives c1 SONG CAME AT 7:40, c2 SONG'S RED STRING, c3 SONG'S STORY IS WRONG; e1 Uncle Ma's Clock, e2 Song's Wrist, e3 Song's Evening, e4 Song Walks Away.",
+    "Chinese culture: dumplings with a lucky coin, honey tea for an opera voice, the zodiac (Year of the Goat, Year of the Rabbit) and the red string worn in your own zodiac year."
+  ]
+}

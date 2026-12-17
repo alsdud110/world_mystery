@@ -1,0 +1,317 @@
+[
+  {
+    "assetId": "s10_rio.asset.c03_storeroom",
+    "type": "scene",
+    "use": "puzzle",
+    "subject": "s10_rio.c03_storeroom",
+    "caseIds": [
+      "s10_ep03"
+    ],
+    "description": "M1's search: Casa Folia's dim back room: tubes on the top shelf, a red tin on a middle shelf, a sales book under a small desk.",
+    "prompt": "The dim little back room of a Carnival shop, seen from the doorway, one bare lamp: tall wooden shelves along the back wall; on the top shelf across the upper left (13 to 59 percent of the width, 6 to 25 percent of the height), a row of long royal-blue cardboard tubes lying side by side; carnival masks hanging on the left wall (4 to 32 percent of the width, 32 to 60 percent of the height); a middle shelf on the right with jars and boxes, and space for a small round tin (68 to 82 percent of the width, 41 to 57 percent of the height); a small wooden desk in the lower middle with an empty shelf under it (36 to 63 percent of the width, 55 to 90 percent of the height); on the far right, colourful feather boas hanging next to the door (81 to 98 percent of the width, 14 to 70 percent of the height). Cosy, a little dim, never scary. No people. No text, letters or numbers anywhere.",
+    "stylePreset": "rio_scene",
+    "width": 1536,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_10_rio/cases/case_03/storeroom.webp",
+    "references": [
+      "s10_rio.asset.casa_folia"
+    ],
+    "status": "planned",
+    "notes": [
+      "UNMEASURED: the areas in the plan are where this prompt puts things; measure them on the made picture before generation. The three finds are cut-outs laid by the game; their places in the room are left plain."
+    ]
+  },
+  {
+    "assetId": "s10_rio.asset.c03_find_tube",
+    "type": "object",
+    "use": "puzzle",
+    "subject": "s10_rio.c03_find_tube",
+    "caseIds": [
+      "s10_ep03"
+    ],
+    "description": "M1's find: one new long blue tube with a lighter lid and a small white price sticker on its side.",
+    "prompt": "A long royal-blue cardboard flag tube with a black strap, brand new, its round lid a lighter blue with no sticker on it, a small white price sticker on its side, lying on its side. Alone on a plain flat pure white background with nothing else in the picture, the whole thing inside the frame with a clear white margin all round, a dark outline around it. No letters or numbers.",
+    "stylePreset": "object",
+    "width": 1024,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_10_rio/cases/case_03/find_tube.webp",
+    "references": [
+      "s10_rio.asset.tube_no_sticker"
+    ],
+    "status": "planned",
+    "notes": [
+      "Trim to the object after making; the plan's pixels follow the trimmed file.",
+      "Made on a plain white background; the background is cut away after making, before the search is measured: the game lays it on the scene as a cut-out.",
+      "The same kind as the wrong tube (objects/tube_no_sticker.webp)."
+    ]
+  },
+  {
+    "assetId": "s10_rio.asset.c03_find_tin",
+    "type": "object",
+    "use": "puzzle",
+    "subject": "s10_rio.c03_find_tin",
+    "caseIds": [
+      "s10_ep03"
+    ],
+    "description": "M1's find: a small red tin full of white price stickers.",
+    "prompt": "A small round red metal tin, open, full of small white rectangular paper price stickers with a tiny gold sun drawing in one corner and blank lines. Alone on a plain flat pure white background with nothing else in the picture, the whole thing inside the frame with a clear white margin all round, a dark outline around it. No letters or numbers.",
+    "stylePreset": "object",
+    "width": 1024,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_10_rio/cases/case_03/find_tin.webp",
+    "references": [
+      "s10_rio.asset.ev_price_sticker"
+    ],
+    "status": "planned",
+    "notes": [
+      "Trim to the object after making; the plan's pixels follow the trimmed file.",
+      "Made on a plain white background; the background is cut away after making, before the search is measured: the game lays it on the scene as a cut-out."
+    ]
+  },
+  {
+    "assetId": "s10_rio.asset.c03_find_book",
+    "type": "object",
+    "use": "puzzle",
+    "subject": "s10_rio.c03_find_book",
+    "caseIds": [
+      "s10_ep03"
+    ],
+    "description": "M1's find: Rita's old sales book with a red cover.",
+    "prompt": "An old fat sales book with a worn red cloth cover and a pencil tucked in it, closed, lying flat. Alone on a plain flat pure white background with nothing else in the picture, the whole thing inside the frame with a clear white margin all round, a dark outline around it. No letters or numbers.",
+    "stylePreset": "object",
+    "width": 1024,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_10_rio/cases/case_03/find_book.webp",
+    "references": [],
+    "status": "planned",
+    "notes": [
+      "Trim to the object after making; the plan's pixels follow the trimmed file.",
+      "Made on a plain white background; the background is cut away after making, before the search is measured: the game lays it on the scene as a cut-out."
+    ]
+  },
+  {
+    "assetId": "s10_rio.asset.ev_new_tube",
+    "type": "object",
+    "use": "puzzle",
+    "subject": "s10_ep03_e1",
+    "caseIds": [
+      "s10_ep03",
+      "s10_ep04"
+    ],
+    "description": "e1 A New Blue Tube: a new tube from Casa Folia with its price sticker still on.",
+    "prompt": "A long royal-blue cardboard flag tube with a black strap, brand new, its round lid a lighter blue, a small white price sticker with a tiny gold sun drawing still on its side, standing on a wooden shop counter. Plain light background, dark outline. No letters or numbers.",
+    "stylePreset": "object",
+    "width": 1024,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_10_rio/objects/new_tube.webp",
+    "references": [
+      "s10_rio.asset.c03_find_tube"
+    ],
+    "status": "planned",
+    "notes": [
+      "e1's card picture."
+    ]
+  },
+  {
+    "assetId": "s10_rio.asset.c03_rita_base",
+    "type": "character",
+    "use": "puzzle",
+    "subject": "s10_rio.rita",
+    "caseIds": [
+      "s10_ep03"
+    ],
+    "description": "Dona Rita, owner of Casa Folia (not a season character): M2's witness.",
+    "prompt": "Dona Rita, a lively Brazilian shop owner of about fifty-five, light brown skin, short red-dyed hair, big glasses on a chain, gold earrings, a colourful flowered blouse, a tape measure round her neck.",
+    "stylePreset": "character",
+    "width": 1024,
+    "height": 1536,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_10_rio/characters/rita_base.webp",
+    "references": [],
+    "status": "planned",
+    "notes": [
+      "Made up. A witness of Case 03 only."
+    ],
+    "pose": "base"
+  },
+  {
+    "assetId": "s10_rio.asset.c03_davi_base",
+    "type": "character",
+    "use": "puzzle",
+    "subject": "s10_rio.davi",
+    "caseIds": [
+      "s10_ep03"
+    ],
+    "description": "Davi, Rita's nephew who helps in the shop (not a season character): M2's witness.",
+    "prompt": "Davi, a Brazilian teenager of sixteen, brown skin, curly black hair, a bright green T-shirt, a pencil behind his ear, a friendly grin.",
+    "stylePreset": "character",
+    "width": 1024,
+    "height": 1536,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_10_rio/characters/davi_base.webp",
+    "references": [],
+    "status": "planned",
+    "notes": [
+      "Made up. A witness of Case 03 only."
+    ],
+    "pose": "base"
+  },
+  {
+    "assetId": "s10_rio.asset.c03_neide_base",
+    "type": "character",
+    "use": "puzzle",
+    "subject": "s10_rio.neide",
+    "caseIds": [
+      "s10_ep03"
+    ],
+    "description": "Dona Neide, a costume maker sewing sequins in the shop (not a season character): M2's witness.",
+    "prompt": "Dona Neide, a kind Brazilian woman of about seventy, dark skin, grey hair in a bun, small round glasses on her nose, a blue apron covered in tiny shiny sequins, a needle and thread in her hand.",
+    "stylePreset": "character",
+    "width": 1024,
+    "height": 1536,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_10_rio/characters/neide_base.webp",
+    "references": [],
+    "status": "planned",
+    "notes": [
+      "Made up. A witness of Case 03 only."
+    ],
+    "pose": "base"
+  },
+  {
+    "assetId": "s10_rio.asset.ev_sales_book",
+    "type": "document",
+    "use": "puzzle",
+    "subject": "s10_ep03_e2",
+    "caseIds": [
+      "s10_ep03",
+      "s10_ep04"
+    ],
+    "description": "e2 Rita's Sales Book: the old red book open on a line, its page with blank lines.",
+    "prompt": "An old sales book with a red cloth cover lying open on a wooden counter, its pages with neat blank ruled lines (no writing), a pencil across it, a few sequins beside it. Plain light background. No letters or numbers.",
+    "stylePreset": "object",
+    "width": 1024,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_10_rio/objects/sales_book.webp",
+    "references": [
+      "s10_rio.asset.c03_find_book"
+    ],
+    "status": "planned",
+    "notes": [
+      "e2's card picture; the game writes the Thursday line."
+    ]
+  },
+  {
+    "assetId": "s10_rio.asset.ev_school_card",
+    "type": "object",
+    "use": "puzzle",
+    "subject": "s10_ep03_e3",
+    "caseIds": [
+      "s10_ep03",
+      "s10_ep04"
+    ],
+    "description": "e3 The School Card (M3's right picture): a blue card with a gold star and a little drum.",
+    "prompt": "A small plastic member card, royal blue, with a big shiny gold five-point star on the left and a small drawing of a samba drum on the right, rounded corners, a blank white strip at the bottom with no writing. Plain light background, dark outline. No letters or numbers.",
+    "stylePreset": "object",
+    "width": 1024,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_10_rio/objects/school_card.webp",
+    "references": [],
+    "status": "planned",
+    "notes": [
+      "e3's card picture and M3's right picture. Drawn first; the three wrong cards are drawn from it."
+    ]
+  },
+  {
+    "assetId": "s10_rio.asset.c03_card_crown",
+    "type": "object",
+    "use": "puzzle",
+    "subject": "s10_rio.c03_card_crown",
+    "caseIds": [
+      "s10_ep03"
+    ],
+    "description": "M3's wrong card: blue, gold star, little crown.",
+    "prompt": "The same small plastic card, royal blue, with the same big shiny gold five-point star on the left, but a small gold CROWN drawing on the right instead of a drum. Plain light background, dark outline. No letters or numbers.",
+    "stylePreset": "object",
+    "width": 1024,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_10_rio/cases/case_03/card_crown.webp",
+    "references": [
+      "s10_rio.asset.ev_school_card"
+    ],
+    "status": "planned"
+  },
+  {
+    "assetId": "s10_rio.asset.c03_card_silver",
+    "type": "object",
+    "use": "puzzle",
+    "subject": "s10_rio.c03_card_silver",
+    "caseIds": [
+      "s10_ep03"
+    ],
+    "description": "M3's wrong card: blue, silver star, little drum.",
+    "prompt": "The same small plastic card, royal blue, with a big shiny SILVER five-point star on the left and the same small samba drum drawing on the right. Plain light background, dark outline. No letters or numbers.",
+    "stylePreset": "object",
+    "width": 1024,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_10_rio/cases/case_03/card_silver.webp",
+    "references": [
+      "s10_rio.asset.ev_school_card"
+    ],
+    "status": "planned"
+  },
+  {
+    "assetId": "s10_rio.asset.c03_card_shell",
+    "type": "object",
+    "use": "puzzle",
+    "subject": "s10_rio.c03_card_shell",
+    "caseIds": [
+      "s10_ep03"
+    ],
+    "description": "M3's wrong card: white, gold shell, little drum.",
+    "prompt": "The same small plastic card shape but WHITE, with a big shiny gold SEA SHELL on the left and the same small samba drum drawing on the right. Plain light background, dark outline round the white card. No letters or numbers.",
+    "stylePreset": "object",
+    "width": 1024,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_10_rio/cases/case_03/card_shell.webp",
+    "references": [
+      "s10_rio.asset.ev_school_card"
+    ],
+    "status": "planned"
+  },
+  {
+    "assetId": "s10_rio.asset.ev_planned",
+    "type": "object",
+    "use": "puzzle",
+    "subject": "s10_ep03_e4",
+    "caseIds": [
+      "s10_ep03",
+      "s10_ep04"
+    ],
+    "description": "e4 Planned by Someone of the School: the blue school card lying on the lighter blue lid of a new tube.",
+    "prompt": "A small royal-blue member card with a gold star and a little drum lying on the round lighter-blue lid of a long blue cardboard tube, beside a small paper wall calendar page with blank squares (no writing). Plain light background, dark outline. No letters or numbers.",
+    "stylePreset": "object",
+    "width": 1024,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_10_rio/objects/planned.webp",
+    "references": [
+      "s10_rio.asset.ev_school_card",
+      "s10_rio.asset.tube_no_sticker"
+    ],
+    "status": "planned",
+    "notes": [
+      "e4's card picture."
+    ]
+  }
+]

@@ -1,0 +1,1169 @@
+{
+  "schemaVersion": 1,
+  "caseId": "s10_ep04",
+  "seasonId": "s10_rio",
+  "number": 4,
+  "actId": "act1",
+  "title": "Rehearsal Night",
+  "synopsis": [
+    "The practice flag lives in the school's costume room.",
+    "Is it still there? And who knew about the photo?"
+  ],
+  "goal": "Find who could take the practice flag.",
+  "characters": [
+    "duda_costa",
+    "celeste_moreira",
+    "bia_rocha",
+    "tiao_alves",
+    "kaua_silva",
+    "leo_vidal"
+  ],
+  "locations": [
+    "morro_estrela"
+  ],
+  "missions": [
+    {
+      "missionId": "s10_ep04_m1",
+      "slot": "m1",
+      "placeId": "s10_rio.costume_room",
+      "puzzle": {
+        "paletteId": "dark_room_search",
+        "surface": "mission",
+        "engineTable": "investigations",
+        "missionType": "multipleChoice",
+        "answerSpec": {
+          "answer": "box",
+          "options": [
+            {
+              "id": "box",
+              "label": "The long blue box on the top shelf"
+            },
+            {
+              "id": "scarf",
+              "label": "The blue headscarf on the hook",
+              "feedback": "Bia's headscarf is here. Where should the flag be?"
+            },
+            {
+              "id": "shoes",
+              "label": "The dance shoes under the bench",
+              "feedback": "Shoes are not a flag. Read the first line again."
+            },
+            {
+              "id": "skirt",
+              "label": "The blue skirt in the big basket",
+              "feedback": "The skirt is here. Which box should hold the flag?"
+            }
+          ]
+        },
+        "assetNeeds": [
+          "s10_rio.asset.c04_costume_search",
+          "s10_rio.asset.c04_find_box",
+          "s10_rio.asset.c04_find_headscarf",
+          "s10_rio.asset.c04_find_shoes",
+          "s10_rio.asset.c04_find_skirt"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "Played as a search (InvestigationScene) of the dim costume room, by Bia's note of where her things are (on, under, in). The four finds are cut-outs laid by the app: the long blue box (open, empty) on the top shelf, Bia's blue headscarf with white dots on the hook, her dance shoes under the bench, her blue dance skirt in the big basket.",
+          "Why here: Celeste brought back the practice flag that was in the wrong tube (Case 01), and Case 03 says someone of the school planned the swap. The practice flag lives in this room, so the team checks its box.",
+          "The answer: the box is empty, so the practice flag in the wrong tube came from here. Bia: 'It was here on Wednesday!' (true: Tião gave it to Leo on Thursday).",
+          "The find c04_find_box is also e1's card picture (cases/case_04/empty_box.webp, an opening piece); c04_find_headscarf is also e4's card picture.",
+          "UNMEASURED: finds, spots and guideAt are where c04_costume_search's prompt puts things; the find pictures' pixels are guesses until trimmed. Measure them on the made pictures."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s10_ep03_e4",
+          "use": "textMention",
+          "note": "Someone of the school planned the swap."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s10_ep04_c1",
+        "evidence": "s10_ep04_e1"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "application",
+        "objective": "비아의 메모(on the top shelf, on the hook, under the bench, in the big basket)를 읽고 의상실에서 네 물건을 찾은 뒤, 연습용 깃발이 사라졌다는 것을 보여 주는 물건(빈 파란 상자)을 고른다.",
+        "skill": "grammarInContext",
+        "expressions": [
+          "on the top shelf",
+          "on the hook",
+          "under the bench",
+          "in the big basket"
+        ]
+      },
+      "play": {
+        "title": "The Long Blue Box",
+        "location": "THE COSTUME ROOM",
+        "story": [
+          "Celeste holds up the practice flag from the wrong tube.",
+          "\"This flag lives in our costume room,\" says Bia.",
+          "\"Is its box still full? Let's look.\""
+        ],
+        "letterIntro": "Bia's note says where her things are:",
+        "letter": "BIA'S THINGS\nThe long blue box is on the top shelf.\nMy practice flag sleeps inside it.\nMy blue headscarf hangs on the hook.\nMy dance shoes are under the bench.\nMy blue skirt is in the big basket.",
+        "question": "Which find shows the practice flag is gone?",
+        "hints": [
+          "Find all four things. Each line says where.",
+          "The flag sleeps in one of them. Is it there?"
+        ],
+        "successMessage": "The long blue box is empty!",
+        "transition": [
+          "Bia stares into the empty box.",
+          "\"It was here on Wednesday!\" she says.",
+          "Duda nods. \"So someone took it after that.\"",
+          "\"But who knew about Saturday's photo?\""
+        ],
+        "mapX": 0.62,
+        "mapY": 0.55,
+        "clue": {
+          "title": "The Box Is Empty",
+          "value": "BIA'S BLUE BOX · EMPTY",
+          "note": "The practice flag's box on the top shelf is empty. Bia says it was full on Wednesday.",
+          "symbol": "cloth"
+        },
+        "evidence": {
+          "name": "The Empty Blue Box",
+          "icon": "cloth",
+          "description": "The practice flag's long blue box. Nothing is inside.",
+          "inscription": "Full on Wednesday. Empty now."
+        },
+        "search": {
+          "picture": {
+            "file": "assets/seasons/season_10_rio/cases/case_04/costume_search.webp",
+            "pixels": {
+              "width": 1536,
+              "height": 1024
+            }
+          },
+          "task": "Find the four things in Bia's note.",
+          "documentTitle": "BIA'S THINGS",
+          "missLine": "Nothing here. Read Bia's note again.",
+          "doneLine": "All four things are found!",
+          "arrival": [
+            "The costume room is dim and quiet.",
+            "Sequins shine in the light of one lamp."
+          ],
+          "guideAt": [
+            760,
+            80
+          ],
+          "finds": [
+            {
+              "id": "box",
+              "name": "The long blue box",
+              "title": "THE LONG BLUE BOX",
+              "reportLine": "The long blue box is on the top shelf.",
+              "spot": "On the top shelf",
+              "areas": [
+                [
+                  120,
+                  110,
+                  560,
+                  250
+                ]
+              ],
+              "foundLine": "The lid is open. The box is empty!",
+              "picture": {
+                "file": "assets/seasons/season_10_rio/cases/case_04/empty_box.webp",
+                "pixels": {
+                  "width": 900,
+                  "height": 400
+                }
+              },
+              "at": [
+                340,
+                180
+              ],
+              "width": 400
+            },
+            {
+              "id": "scarf",
+              "name": "The blue headscarf",
+              "title": "A BLUE HEADSCARF",
+              "reportLine": "My blue headscarf hangs on the hook.",
+              "spot": "On the hook",
+              "areas": [
+                [
+                  1180,
+                  200,
+                  1360,
+                  460
+                ]
+              ],
+              "foundLine": "Bia's blue headscarf, with little white dots.",
+              "picture": {
+                "file": "assets/seasons/season_10_rio/cases/case_04/find_headscarf.webp",
+                "pixels": {
+                  "width": 600,
+                  "height": 800
+                }
+              },
+              "at": [
+                1270,
+                330
+              ],
+              "width": 160
+            },
+            {
+              "id": "shoes",
+              "name": "The dance shoes",
+              "title": "DANCE SHOES",
+              "reportLine": "My dance shoes are under the bench.",
+              "spot": "Under the bench",
+              "areas": [
+                [
+                  700,
+                  830,
+                  940,
+                  960
+                ]
+              ],
+              "foundLine": "Silver dance shoes, ready for the parade.",
+              "picture": {
+                "file": "assets/seasons/season_10_rio/cases/case_04/find_shoes.webp",
+                "pixels": {
+                  "width": 800,
+                  "height": 500
+                }
+              },
+              "at": [
+                820,
+                895
+              ],
+              "width": 220
+            },
+            {
+              "id": "skirt",
+              "name": "The blue skirt",
+              "title": "A BLUE SKIRT",
+              "reportLine": "My blue skirt is in the big basket.",
+              "spot": "In the big basket",
+              "areas": [
+                [
+                  1100,
+                  640,
+                  1420,
+                  900
+                ]
+              ],
+              "foundLine": "Bia's big blue dance skirt, with white waves.",
+              "picture": {
+                "file": "assets/seasons/season_10_rio/cases/case_04/find_skirt.webp",
+                "pixels": {
+                  "width": 800,
+                  "height": 700
+                }
+              },
+              "at": [
+                1260,
+                750
+              ],
+              "width": 260
+            }
+          ],
+          "spots": [
+            {
+              "label": "The lower shelves",
+              "areas": [
+                [
+                  120,
+                  280,
+                  560,
+                  760
+                ]
+              ],
+              "line": "Folded costumes. The box is ON the top shelf."
+            },
+            {
+              "label": "The bench top",
+              "areas": [
+                [
+                  640,
+                  640,
+                  1000,
+                  800
+                ]
+              ],
+              "line": "A plain wooden bench. The shoes are UNDER it."
+            },
+            {
+              "label": "The feather headdresses",
+              "areas": [
+                [
+                  640,
+                  220,
+                  1000,
+                  560
+                ]
+              ],
+              "line": "Feathers for the parade. Bia's things are elsewhere."
+            },
+            {
+              "label": "The basket lid",
+              "areas": [
+                [
+                  1100,
+                  540,
+                  1420,
+                  630
+                ]
+              ],
+              "line": "The basket is open. The skirt is IN it."
+            }
+          ],
+          "opening": [
+            20,
+            20,
+            1516,
+            1004
+          ],
+          "inside": [
+            10,
+            10,
+            1526,
+            1014
+          ],
+          "startLabel": "SEARCH THE ROOM"
+        },
+        "talk": {
+          "speaker": "bia_rocha",
+          "portrait": "assets/seasons/season_10_rio/characters/bia_base.webp",
+          "goal": "Check the practice flag's box.",
+          "before": {
+            "lines": [
+              {
+                "by": "speaker",
+                "text": "The practice flag is mine. I train with it."
+              },
+              {
+                "by": "speaker",
+                "text": "The real flag is too heavy for every day."
+              },
+              {
+                "by": "speaker",
+                "text": "Come. I have my key."
+              },
+              {
+                "by": "detective",
+                "text": "Let's see if the box is full."
+              }
+            ]
+          }
+        },
+        "discovery": {
+          "type": "evidenceFound",
+          "title": "AN EMPTY BOX",
+          "detail": "The practice flag left this room after Wednesday. Who took it?",
+          "showEvidence": true
+        }
+      }
+    },
+    {
+      "missionId": "s10_ep04_m2",
+      "slot": "m2",
+      "placeId": "s10_rio.school_hall",
+      "puzzle": {
+        "paletteId": "witness_compare",
+        "surface": "mission",
+        "engineTable": "dialogues",
+        "missionType": "multipleChoice",
+        "answerSpec": {
+          "answer": "four",
+          "options": [
+            {
+              "id": "all",
+              "label": "Everyone in the samba school",
+              "feedback": "Nobody says everyone. Find two answers that agree."
+            },
+            {
+              "id": "four",
+              "label": "Four people: Celeste, Bia, Tião and Leo"
+            },
+            {
+              "id": "kids",
+              "label": "The kids of the drum group",
+              "feedback": "Kauã heard on Saturday morning. Find two answers that agree."
+            }
+          ]
+        },
+        "assetNeeds": [
+          "s10_rio.asset.school_hall",
+          "s10_rio.asset.char_celeste_base",
+          "s10_rio.asset.char_tiao_base",
+          "s10_rio.asset.char_kaua_base"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "Played as a talk (DialogueScene) in the hall during the rehearsal (its place picture as background). Celeste, Tião and Kauã are asked who knew about Saturday's photo, when it was planned, and about the old flag. Only Celeste and Tião agree: four people knew (the Wednesday meeting). Kauã heard only on Saturday morning.",
+          "Heard after the deduction (then): Kauã repeats Bia's old words, 'I wish this heavy old flag would disappear!'. Used in this case's final.",
+          "Why here: Case 03 says the buyer had a school card and planned it on Thursday; whoever planned it knew about the photo before Saturday.",
+          "Bia hears Kauã and runs out (transition): the reason the team must find her tomorrow at her aunt's kiosk."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s10_ep03_c3",
+          "use": "textMention",
+          "note": "The buyer showed an Estrela do Morro card: someone of this school."
+        },
+        {
+          "ref": "s10_ep04_c1",
+          "use": "textMention",
+          "note": "The practice flag's box is empty."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s10_ep04_c2",
+        "evidence": "s10_ep04_e2"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "comprehension",
+        "objective": "세 사람에게 같은 질문(Who knew about the photo?)을 하고, 같은 답(four people: Celeste, Bia, Tião and Leo)을 한 두 진술을 찾는다.",
+        "skill": "sentenceMeaning",
+        "expressions": [
+          "Who knew about the photo?",
+          "on Wednesday night",
+          "only four of us"
+        ]
+      },
+      "play": {
+        "title": "Who Knew?",
+        "location": "THE SAMBA SCHOOL HALL",
+        "story": [
+          "The buyer had our school card. So it is someone of ours.",
+          "But that person knew about the photo before Saturday.",
+          "Tião blows his whistle. All the drums stop at once!"
+        ],
+        "letterIntro": "Your notes say:",
+        "letter": "The tube was bought on Thursday.\nSo the buyer knew about Saturday's photo early.\nAsk each person the same questions.\nFind two answers that agree.",
+        "question": "Who knew about the photo before Saturday?",
+        "hints": [
+          "Ask all three people who knew about the photo.",
+          "Two people give the same names. Which names?"
+        ],
+        "successMessage": "Only four people knew!",
+        "transition": [
+          "Celeste, Bia, Tião and Leo. Only four.",
+          "Then Kauã says Bia's old words, loud and clear.",
+          "Bia hears it. Her eyes fill with tears.",
+          "She grabs her bag and runs out of the hall."
+        ],
+        "mapX": 0.62,
+        "mapY": 0.55,
+        "clue": {
+          "title": "Only Four Knew",
+          "value": "CELESTE · BIA · TIÃO · LEO",
+          "note": "On Wednesday night, four people planned the photo. Celeste, Bia, Tião and Leo.",
+          "symbol": "letter"
+        },
+        "evidence": {
+          "name": "Wednesday's Poster Plan",
+          "icon": "letter",
+          "description": "Celeste's notebook page from the Wednesday meeting.",
+          "inscription": "Saturday, 9:00 AM: the poster photo, on Sugarloaf. Celeste, Bia, Tião, Leo."
+        },
+        "dialogue": {
+          "place": "THE SAMBA SCHOOL HALL",
+          "background": "assets/seasons/season_10_rio/locations/school_hall.webp",
+          "goal": "Find out who knew about the photo.",
+          "how": "Ask each person. Their answers go in your notes.",
+          "guide": "Talk to a person.",
+          "questions": [
+            {
+              "id": "knew",
+              "text": "Who knew about the photo?"
+            },
+            {
+              "id": "when",
+              "text": "When did you plan it?"
+            },
+            {
+              "id": "flag",
+              "text": "What about the old flag?"
+            }
+          ],
+          "witnesses": [
+            {
+              "id": "celeste",
+              "name": "Dona Celeste",
+              "title": "THE SCHOOL PRESIDENT",
+              "portrait": "assets/seasons/season_10_rio/characters/celeste_base.webp",
+              "description": "an old woman in a white lace dress",
+              "greeting": "Ask, my dear. I want my star back.",
+              "answers": {
+                "knew": {
+                  "line": "Only four of us. Me, Bia, Tião and Leo.",
+                  "thing": "Celeste, Bia, Tião and Leo"
+                },
+                "when": {
+                  "line": "On Wednesday night, here in the hall.",
+                  "thing": "Wednesday night"
+                },
+                "flag": {
+                  "line": "My mother sewed it in 1958. It is my star.",
+                  "thing": "sewn in 1958"
+                }
+              }
+            },
+            {
+              "id": "tiao",
+              "name": "Mestre Tião",
+              "title": "THE DRUM MASTER",
+              "portrait": "assets/seasons/season_10_rio/characters/tiao_base.webp",
+              "description": "a big man with a whistle on a red cord",
+              "greeting": "Bora! Ask fast. My drums are waiting.",
+              "answers": {
+                "knew": {
+                  "line": "Just four. Celeste, Bia, Leo and me.",
+                  "thing": "Celeste, Bia, Tião and Leo"
+                },
+                "when": {
+                  "line": "Wednesday, after drum practice. Leo loved the idea.",
+                  "thing": "Wednesday"
+                },
+                "flag": {
+                  "line": "It is heavy. But it is our heart.",
+                  "thing": "heavy, but our heart"
+                }
+              }
+            },
+            {
+              "id": "kaua",
+              "name": "Kauã",
+              "title": "A DRUM KID",
+              "portrait": "assets/seasons/season_10_rio/characters/kaua_base.webp",
+              "description": "a boy with a small tamborim drum",
+              "greeting": "Hi! I play the tamborim. Tak tak!",
+              "answers": {
+                "knew": {
+                  "line": "Me? I heard on Saturday, in the van!",
+                  "thing": "only on Saturday"
+                },
+                "when": {
+                  "line": "Nobody told me before. I'm only ten.",
+                  "thing": "nobody told him"
+                },
+                "flag": {
+                  "line": "Bia once said: \"I wish this heavy flag would disappear!\"",
+                  "thing": "Bia's wish"
+                }
+              }
+            }
+          ],
+          "deduction": {
+            "topic": "knew",
+            "pair": [
+              "celeste.knew",
+              "tiao.knew"
+            ],
+            "then": [
+              "kaua.flag"
+            ],
+            "askLine": "Ask a question.",
+            "anotherLine": "Ask another person.",
+            "readyLine": "Compare two answers.",
+            "compareGoal": "Find two people who agree about who knew.",
+            "compareHow": "Tap two answers to compare them.",
+            "matchLine": "Both say: Celeste, Bia, Tião and Leo.",
+            "offTopicLine": "These answers are not about that.",
+            "checkLine": "Who knew about the photo? Look for it.",
+            "differentLine": "These two say different things.",
+            "retryLine": "Try another pair.",
+            "thenGoal": "What about the old flag? Find out.",
+            "thenHow": "Ask Kauã about the flag.",
+            "doneLine": "Four people knew. And Bia once wished something.",
+            "notesLine": "Your witness notes are ready."
+          }
+        },
+        "discovery": {
+          "type": "newLead",
+          "title": "ONLY FOUR KNEW",
+          "detail": "One of four people planned the swap. Bia ran away. Why?"
+        }
+      }
+    },
+    {
+      "missionId": "s10_ep04_m3",
+      "slot": "m3",
+      "placeId": "s10_rio.school_hall",
+      "puzzle": {
+        "paletteId": "timeline_board",
+        "surface": "mission",
+        "engineTable": "timelines",
+        "missionType": "sequence",
+        "answerSpec": {
+          "answer": "meet,buy,sticker,bench,swap",
+          "options": [
+            {
+              "id": "meet",
+              "label": "THE MEETING"
+            },
+            {
+              "id": "buy",
+              "label": "THE SECOND TUBE"
+            },
+            {
+              "id": "sticker",
+              "label": "THE GOLD STICKER"
+            },
+            {
+              "id": "bench",
+              "label": "THE BENCH"
+            },
+            {
+              "id": "swap",
+              "label": "THE SWAP"
+            },
+            {
+              "id": "parade",
+              "label": "THE PARADE"
+            }
+          ],
+          "codeLength": 5
+        },
+        "assetNeeds": [],
+        "status": "ready",
+        "notes": [
+          "A timeline board: the meeting (fixed first, Wednesday 7:00 PM) and the swap (fixed last, Saturday 9:45 AM) are anchors; the second tube (Thursday 5:00 PM, Case 03's c2), the gold sticker (Friday night) and the bench at 9:40 AM are placed by the letter's words. The parade card has not happened yet: it goes aside.",
+          "Why here: four people knew on Wednesday; the order shows the tube was bought the day after the meeting, so the plan started at the meeting. Gives c3 THE PLAN STARTED ON WEDNESDAY.",
+          "Exactly one order: meet → buy → sticker → bench → swap (each relation is one line of the letter)."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s10_ep03_c2",
+          "use": "answerDerivation",
+          "note": "The second tube was bought on Thursday at 5:00 PM."
+        },
+        {
+          "ref": "s10_ep04_c2",
+          "use": "textMention",
+          "note": "Four people planned the photo on Wednesday night."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s10_ep04_c3",
+        "evidence": "s10_ep04_e3"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "comprehension",
+        "objective": "메모의 순서 표현(the next day, on Friday night, five minutes later)을 읽고 일어난 일을 시간순으로 놓는다. 아직 일어나지 않은 퍼레이드 카드는 뺀다.",
+        "skill": "grammarInContext",
+        "expressions": [
+          "the next day",
+          "on Friday night",
+          "five minutes later"
+        ]
+      },
+      "play": {
+        "title": "The Plan, Day by Day",
+        "location": "THE SAMBA SCHOOL HALL",
+        "story": [
+          "Four people knew about the photo on Wednesday.",
+          "Duda lays your notes on a big drum.",
+          "\"When did this plan begin?\" she asks."
+        ],
+        "letterIntro": "Your notes:",
+        "letter": "Wednesday, 7:00 PM: the poster meeting.\nThe second tube was bought the next day, at 5:00 PM.\nFriday night: Bia put a gold star on our tube.\nOn Saturday at 9:40 AM, our tube was on the bench.\nFive minutes later, a tube with no sticker was there.\nThe parade is on Carnival Sunday night.",
+        "question": "Put what happened in order. One card has not happened yet.",
+        "hints": [
+          "The meeting is first. The swap is last.",
+          "The parade has not happened yet. Set it aside."
+        ],
+        "successMessage": "The plan is in order!",
+        "transition": [
+          "The meeting was on Wednesday.",
+          "The tube was bought the very next day.",
+          "So the plan started at that meeting.",
+          "Celeste sits down slowly. \"One of my four...\""
+        ],
+        "orderFeedback": "Not yet. Look for: the next day, Friday night, five minutes later.",
+        "mapX": 0.62,
+        "mapY": 0.55,
+        "clue": {
+          "title": "The Plan Started on Wednesday",
+          "value": "WEDNESDAY MEETING → THURSDAY TUBE",
+          "note": "The second tube was bought the day after the meeting. The plan started at the Wednesday meeting.",
+          "symbol": "clock"
+        },
+        "evidence": {
+          "name": "The Plan in Order",
+          "icon": "clock",
+          "description": "Your notes, day by day, laid out on a drum.",
+          "inscription": "Wednesday meeting. Thursday tube. Friday sticker. Saturday swap."
+        },
+        "timeline": {
+          "cards": [
+            {
+              "id": "meet",
+              "title": "THE MEETING",
+              "text": "Four people plan the poster photo.",
+              "anchor": "WED 7:00 PM"
+            },
+            {
+              "id": "buy",
+              "title": "THE SECOND TUBE",
+              "text": "Someone buys a blue tube at Casa Folia."
+            },
+            {
+              "id": "sticker",
+              "title": "THE GOLD STICKER",
+              "text": "Bia puts a gold star on our tube."
+            },
+            {
+              "id": "bench",
+              "title": "THE BENCH",
+              "text": "Our tube is on the bench, sticker on."
+            },
+            {
+              "id": "swap",
+              "title": "THE SWAP",
+              "text": "A tube with no sticker is on the bench.",
+              "anchor": "SAT 9:45 AM"
+            },
+            {
+              "id": "parade",
+              "title": "THE PARADE",
+              "text": "Bia carries the flag at the parade.",
+              "discard": true
+            }
+          ],
+          "relations": [
+            {
+              "earlier": "meet",
+              "later": "buy",
+              "line": "The second tube was bought the next day, at 5:00 PM."
+            },
+            {
+              "earlier": "buy",
+              "later": "sticker",
+              "line": "Friday night: Bia put a gold star on our tube."
+            },
+            {
+              "earlier": "sticker",
+              "later": "bench",
+              "line": "On Saturday at 9:40 AM, our tube was on the bench."
+            },
+            {
+              "earlier": "bench",
+              "later": "swap",
+              "line": "Five minutes later, a tube with no sticker was there."
+            }
+          ]
+        },
+        "discovery": {
+          "type": "deduction",
+          "title": "IT STARTED WEDNESDAY",
+          "detail": "The buyer knew on Wednesday. So it is one of the four."
+        }
+      }
+    }
+  ],
+  "final": {
+    "missionId": "s10_ep04_final",
+    "slot": "final",
+    "placeId": "s10_rio.school_hall",
+    "puzzle": {
+      "paletteId": "picture_choice",
+      "surface": "finalMission",
+      "engineTable": null,
+      "missionType": "imageChoice",
+      "answerSpec": {
+        "answer": "bia",
+        "options": [
+          {
+            "id": "celeste",
+            "label": "An old woman in a white lace dress",
+            "feedback": "No headscarf here. Read the first clue again.",
+            "altText": "an old woman in a white lace dress",
+            "picture": "assets/seasons/season_10_rio/characters/celeste_base.webp"
+          },
+          {
+            "id": "tiao",
+            "label": "A big man in a white cap",
+            "feedback": "A cap is not a headscarf. Whose box was empty?",
+            "altText": "a big man with a white cap and whistle",
+            "picture": "assets/seasons/season_10_rio/characters/tiao_base.webp"
+          },
+          {
+            "id": "bia",
+            "label": "A young woman in a blue headscarf",
+            "altText": "a young woman with braids and a blue headscarf",
+            "picture": "assets/seasons/season_10_rio/characters/bia_base.webp"
+          },
+          {
+            "id": "leo",
+            "label": "A man in a black cap with cameras",
+            "feedback": "A black cap is not a headscarf. Read all three clues.",
+            "altText": "a slim man with a black cap and cameras",
+            "picture": "assets/seasons/season_10_rio/characters/leo_base.webp"
+          }
+        ]
+      },
+      "assetNeeds": [
+        "s10_rio.asset.char_celeste_base",
+        "s10_rio.asset.char_tiao_base",
+        "s10_rio.asset.char_bia_base",
+        "s10_rio.asset.char_leo_base"
+      ],
+      "status": "awaitingAssets",
+      "notes": [
+        "A picture choice with names hidden: the four who knew (their base portraits, one size). The clues say again what Case 02 showed (Seu Zé saw a blue headscarf by the bench), so no card from two cases back is needed. Only Bia wears a headscarf; the box (m1) and the wish (m2) are hers too.",
+        "Act 1's turn (e4): pointing is not proof. The ending says so, and the transition sends the team to Bia's aunt's kiosk because Bia ran out of the hall.",
+        "e4's picture is the find c04_find_headscarf: Bia left her headscarf on the hook when she ran."
+      ]
+    },
+    "clueInputs": [
+      {
+        "ref": "s10_ep04_c1",
+        "use": "answerDerivation",
+        "note": "The practice flag came from Bia's box."
+      },
+      {
+        "ref": "s10_ep04_c2",
+        "use": "answerDerivation",
+        "note": "Bia is one of the four; Kauã heard her wish."
+      },
+      {
+        "ref": "s10_ep04_c3",
+        "use": "textMention",
+        "note": "The plan started at the Wednesday meeting."
+      }
+    ],
+    "clueOutputs": {
+      "evidence": "s10_ep04_e4"
+    },
+    "learning": {
+      "dependency": "essential",
+      "level": "application",
+      "objective": "세 단서(a blue headscarf by the bench, the practice flag from one dancer's box, the wish)를 읽고 네 사람의 그림 중 모든 단서가 가리키는 사람(파란 머릿수건의 비아)을 고른다.",
+      "skill": "sentenceMeaning",
+      "expressions": [
+        "a blue headscarf",
+        "point to",
+        "a clue is not proof"
+      ]
+    },
+    "play": {
+      "title": "Three Clues, One Person",
+      "location": "THE SAMBA SCHOOL HALL",
+      "story": [
+        "The drums are quiet now.",
+        "Bia's headscarf still hangs on the costume room hook.",
+        "Duda reads her notes out loud."
+      ],
+      "letterIntro": "Three clues from your notes:",
+      "letter": "1. Seu Zé saw a blue headscarf by the bench.\n2. The practice flag came from one dancer's box.\n3. Kauã heard: \"I wish this heavy flag would disappear!\"\nAll three clues point to one of the four.",
+      "question": "Which person do all three clues point to?",
+      "hints": [
+        "Look for the blue headscarf first.",
+        "Whose box was empty? Whose wish did Kauã hear?"
+      ],
+      "successMessage": "All three clues point to Bia.",
+      "transition": [
+        "Bia? The flag bearer?",
+        "Celeste shakes her head. \"Not my Bia.\"",
+        "\"She works mornings at her aunt's açaí kiosk.\"",
+        "\"Go to Copacabana tomorrow. Ask her yourself.\""
+      ],
+      "mapX": 0.62,
+      "mapY": 0.55,
+      "evidence": {
+        "name": "Bia Must Answer Questions",
+        "icon": "cloth",
+        "description": "Bia ran out. Her blue headscarf stayed on the hook.",
+        "inscription": "Headscarf, box, wish. Clues, not proof."
+      },
+      "hideOptionNames": true,
+      "ending": [
+        {
+          "by": "speaker",
+          "text": "Bia carries our flag. She loves it.",
+          "speaker": "celeste_moreira",
+          "portrait": "assets/seasons/season_10_rio/characters/celeste_base.webp"
+        },
+        {
+          "by": "detective",
+          "text": "Three clues point to her. That is not proof.",
+          "evidence": "s10_ep04_e4"
+        },
+        {
+          "by": "speaker",
+          "text": "Then let's hear her story. Tudo bem?",
+          "speaker": "duda_costa",
+          "portrait": "assets/seasons/season_10_rio/characters/duda_base.webp"
+        },
+        {
+          "by": "speaker",
+          "text": "Bora! I'll drive you to Copacabana.",
+          "speaker": "tiao_alves",
+          "portrait": "assets/seasons/season_10_rio/characters/tiao_base.webp"
+        },
+        {
+          "by": "narrator",
+          "text": "Where was Bia when the tube was bought?"
+        }
+      ]
+    }
+  },
+  "hook": "An empty box, four people, and one blue headscarf.",
+  "learningGoal": {
+    "title": "Where things are, agreeing answers, putting days in order",
+    "titleKo": "물건 위치 찾기·같은 진술 찾기·날짜 순서 정하기"
+  },
+  "play": {
+    "objectives": [
+      "Check the practice flag's box.",
+      "Find out who knew about the photo.",
+      "Put the plan in order.",
+      "Find who the clues point to."
+    ],
+    "intro": [
+      "Sunday night on Morro da Estrela.",
+      "Colourful houses climb the green hill.",
+      "In the school hall, the drums are loud.",
+      "It is rehearsal night. The parade is in seven days.",
+      "Someone of this school planned the swap.",
+      "Duda squeezes your arm. \"Nossa! Feel the drums!\""
+    ],
+    "caseSummary": "Bia's practice flag box was empty. Only four people knew about Saturday's photo. They were Celeste, Bia, Tião and Leo. They planned it on Wednesday night. The second tube was bought the next day. Three clues point to Bia: headscarf, box and wish. But clues are not proof.",
+    "place": "THE SAMBA SCHOOL HALL",
+    "keyWords": [
+      "rehearsal",
+      "costume",
+      "headscarf",
+      "meeting",
+      "clue"
+    ],
+    "glossary": {
+      "rehearsal": "리허설, 연습",
+      "hall": "강당, 홀",
+      "samba": "삼바(브라질 춤과 음악)",
+      "school": "학교; 삼바 학교(삼바 팀)",
+      "drum": "북",
+      "drums": "북들",
+      "whistle": "호루라기; 호루라기를 불다",
+      "parade": "퍼레이드, 행진",
+      "costume": "의상",
+      "room": "방",
+      "shelf": "선반",
+      "top": "맨 위의",
+      "box": "상자",
+      "long": "긴",
+      "empty": "빈",
+      "headscarf": "머릿수건",
+      "hook": "고리, 옷걸이",
+      "hangs": "걸려 있다",
+      "hang": "걸다, 걸려 있다",
+      "dance": "춤; 춤추다",
+      "shoes": "신발",
+      "bench": "긴 의자, 벤치",
+      "under": "~아래에",
+      "basket": "바구니",
+      "skirt": "치마",
+      "practice": "연습",
+      "flag": "깃발",
+      "bearer": "드는 사람(flag bearer 기수)",
+      "tube": "통, 원통",
+      "sticker": "스티커",
+      "gold": "금, 금색의",
+      "star": "별",
+      "poster": "포스터",
+      "photo": "사진",
+      "sugarloaf": "슈가로프(리우의 산)",
+      "meeting": "회의, 모임",
+      "plan": "계획; 계획하다",
+      "wednesday": "수요일",
+      "thursday": "목요일",
+      "friday": "금요일",
+      "saturday": "토요일",
+      "sunday": "일요일",
+      "second": "두 번째의",
+      "buyer": "산 사람, 구매자",
+      "card": "카드",
+      "clue": "단서",
+      "clues": "단서들",
+      "point": "가리키다",
+      "proof": "증거, 확실한 증명",
+      "wish": "바라다; 소원",
+      "heavy": "무거운",
+      "disappear": "사라지다",
+      "heard": "들었다(hear의 과거)",
+      "hear": "듣다",
+      "said": "말했다(say의 과거)",
+      "says": "말하다",
+      "told": "말해 주었다(tell의 과거)",
+      "knew": "알았다(know의 과거)",
+      "know": "알다",
+      "bought": "샀다(buy의 과거)",
+      "put": "놓았다, 붙였다(put의 과거도 put)",
+      "ran": "달려갔다(run의 과거)",
+      "runs": "달리다",
+      "grabs": "움켜잡다",
+      "tears": "눈물",
+      "eyes": "눈",
+      "fill": "가득 차다",
+      "left": "두고 갔다(leave의 과거); 왼쪽",
+      "sewed": "바느질했다(sew의 과거)",
+      "mother": "어머니",
+      "president": "회장",
+      "mestre": "마스터, 대장(포르투갈어)",
+      "dona": "~부인(나이 든 여성을 높이는 말, 포르투갈어)",
+      "seu": "~씨(남성을 높이는 말, 포르투갈어)",
+      "bora": "가자!(포르투갈어)",
+      "nossa": "와!(놀람, 포르투갈어)",
+      "tudo": "모두(Tudo bem? 잘 지내? 괜찮아?)",
+      "bem": "좋게(Tudo bem? 괜찮아?)",
+      "tamborim": "탐보림(작은 삼바 북)",
+      "tak": "탁(북 소리)",
+      "morro": "언덕(포르투갈어)",
+      "estrela": "별(포르투갈어)",
+      "kiosk": "가판대, 작은 가게",
+      "acai": "아사이(보라색 열매, 아사이 볼)",
+      "copacabana": "코파카바나(리우의 해변)",
+      "aunt": "이모, 고모",
+      "mornings": "아침마다",
+      "tomorrow": "내일",
+      "swap": "바꿔치기",
+      "order": "순서",
+      "next": "다음의",
+      "later": "나중에",
+      "minutes": "분",
+      "night": "밤",
+      "loud": "시끄러운, 큰 소리의",
+      "quiet": "조용한",
+      "dim": "어둑한",
+      "lamp": "등, 램프",
+      "sequins": "반짝이 장식",
+      "feather": "깃털",
+      "headdresses": "머리 장식",
+      "folded": "접힌",
+      "lid": "뚜껑",
+      "open": "열린",
+      "silver": "은색의",
+      "waves": "물결, 파도",
+      "dots": "점들",
+      "train": "연습하다; 기차",
+      "elsewhere": "다른 곳에",
+      "stares": "빤히 보다",
+      "nods": "고개를 끄덕이다",
+      "squeezes": "꽉 쥐다",
+      "colourful": "색이 화려한",
+      "climb": "오르다",
+      "hill": "언덕",
+      "green": "초록색의",
+      "rehearse": "연습하다",
+      "notes": "메모, 기록",
+      "notebook": "공책",
+      "lays": "놓다, 펼치다",
+      "slowly": "천천히",
+      "shakes": "흔들다",
+      "carries": "나르다, 들고 가다",
+      "loves": "사랑하다",
+      "drive": "차로 데려다주다",
+      "dear": "얘야(다정한 호칭)",
+      "heart": "마음, 심장",
+      "kids": "아이들",
+      "van": "승합차",
+      "idea": "생각, 아이디어",
+      "agree": "의견이 같다",
+      "compare": "비교하다",
+      "begin": "시작하다",
+      "began": "시작했다(begin의 과거)",
+      "aside": "옆으로, 따로",
+      "happened": "일어났다",
+      "carry": "나르다",
+      "detective": "탐정",
+      "seven": "7, 일곱",
+      "four": "4, 넷",
+      "only": "오직, ~뿐",
+      "stop": "멈추다",
+      "once": "한 번; 한꺼번에(at once)",
+      "early": "일찍",
+      "busy": "바쁜",
+      "ready": "준비된",
+      "wrong": "틀린, 잘못된",
+      "still": "아직, 여전히",
+      "loudly": "크게",
+      "sleeps": "자다(여기서는 들어 있다)",
+      "inside": "안에",
+      "find": "찾다",
+      "finds": "찾은 물건들",
+      "found": "찾았다(find의 과거)",
+      "white": "흰색의",
+      "lace": "레이스",
+      "cap": "모자(챙 있는)",
+      "cameras": "카메라들",
+      "beard": "턱수염",
+      "braids": "땋은 머리",
+      "old": "오래된, 늙은",
+      "carnival": "카니발(브라질 축제)",
+      "blows": "불다(whistle을 불다)",
+      "cord": "끈",
+      "dress": "드레스, 원피스",
+      "sewn": "바느질된(sew의 과거분사)",
+      "shelves": "선반들(shelf의 복수)",
+      "laid": "놓았다(lay의 과거)",
+      "sat": "앉았다(sit의 과거)",
+      "saw": "보았다(see의 과거)",
+      "took": "가져갔다(take의 과거)",
+      "wait": "기다리다",
+      "gone": "사라진(go의 과거분사)",
+      "master": "대장, 마스터",
+      "lives": "살다, 있다(live)",
+      "houses": "집들",
+      "black": "검은색의",
+      "red": "빨간",
+      "page": "쪽, 페이지",
+      "light": "빛",
+      "shine": "반짝이다",
+      "group": "그룹, 무리",
+      "full": "가득 찬",
+      "key": "열쇠",
+      "everyone": "모든 사람",
+      "nobody": "아무도 ~ 않다",
+      "arm": "팔",
+      "away": "멀리",
+      "bag": "가방",
+      "blue": "파란색의",
+      "buy": "사다",
+      "buys": "사다",
+      "check": "확인하다",
+      "dancer": "춤추는 사람",
+      "fast": "빨리",
+      "feel": "느끼다",
+      "hold": "들다, 잡다",
+      "holds": "들다, 잡다",
+      "lower": "아래쪽의",
+      "pair": "쌍, 짝",
+      "plain": "무늬 없는",
+      "question": "질문",
+      "questions": "질문들",
+      "search": "찾다, 수색하다",
+      "someone": "누군가",
+      "something": "무언가",
+      "started": "시작했다",
+      "story": "이야기",
+      "talk": "이야기하다",
+      "witness": "목격자",
+      "wooden": "나무로 된",
+      "works": "일하다",
+      "young": "젊은",
+      "morning": "아침",
+      "casa": "집, 가게(포르투갈어 Casa Folia 가게 이름)",
+      "folia": "축제 놀이(포르투갈어 Casa Folia 가게 이름)",
+      "kids'": "아이들의"
+    }
+  },
+  "notes": [
+    "Season 10 Case 04 (planned, not generated). Facts from CASE_CONTRACT.md: the practice flag lives in the long blue box on the top shelf of the costume room; the Wednesday 7:00 PM poster meeting (Celeste, Bia, Tião, Leo); the second tube bought Thursday 5:00 PM (Case 03); Bia's gold star sticker on Friday night; Kauã's 9:40 / 9:45 AM bench photos (Case 02, said again here in the timeline's own words); Bia's wish for a lighter flag.",
+    "Takes: s10_ep03_e4 (m1), s10_ep03_c3 (m2), s10_ep03_c2 (m3). Gives: c1 THE BOX IS EMPTY, c2 ONLY FOUR KNEW, c3 THE PLAN STARTED ON WEDNESDAY; e1 The Empty Blue Box (cases/case_04/empty_box.webp, an opening piece), e2 Wednesday's Poster Plan, e3 The Plan in Order, e4 Bia Must Answer Questions (Act 1's turn: one of the four planned it; the clues point to Bia).",
+    "Leo is at the rehearsal (he is one of the four and one of the final's pictures); nothing here points at him. Rio culture in the play: the samba school hall on the hill, the drum group (bateria), the paradinha (all drums stop at the whistle), the flag bearer, the tamborim, 'Bora!', 'Nossa!', 'Tudo bem?'.",
+    "04→05 handoff: Bia ran out of the hall (m2's transition); Celeste sends the team to her aunt's açaí kiosk in Copacabana tomorrow morning."
+  ]
+}

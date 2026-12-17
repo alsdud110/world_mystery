@@ -1,0 +1,1177 @@
+{
+  "schemaVersion": 1,
+  "seasonId": "s9_beijing",
+  "city": "Beijing",
+  "title": "The Jade Dragon Seal",
+  "tagline": "EVERY MASK HIDES A FACE",
+  "logline": "At a New Year show in an old Beijing tea house, a jade seal vanishes in the one minute when firecrackers make everyone look away. A seal turns up in the lion dancer's costume, but it is a copy. Who wore the mask that night?",
+  "coreMystery": {
+    "question": "Who took the Jade Dragon Seal, how, and where is it?",
+    "truth": "Opera actor Song Wen, the Monkey King of the tea house's New Year show, took Grandma Wang's Jade Dragon Seal at 7:30 PM on New Year's Day, while firecrackers made everyone look at the door. He hid it in his wide yellow sleeve, then in the hollow gold cap of his golden staff. That night, after the snow began, he put a green stone copy (ordered at Master Zhou's shop in Tao's name and picked up on New Year's Eve) into Tao's lion head. He planned to take the seal away on the 10 PM train after his Lantern Festival show.",
+    "culprit": "Song Wen, Beijing opera actor who plays the Monkey King.",
+    "motive": "A hundred-year-old museum photo shows his great-grandfather carving the seal with Grandma Wang's great-grandfather. Song decided the seal was his family's and took it.",
+    "method": "Ordered a copy in Tao's name; at 7:30, in his Monkey King costume, took the seal into his sleeve during the firecrackers; hid it in his staff's gold cap; after the snow began, put the copy in Tao's lion to blame Tao and stop the search; claimed his student Bao was the Monkey King at 7:30.",
+    "revealCase": "s9_ep11",
+    "resolvedCase": "s9_ep12"
+  },
+  "themes": [
+    "Look past the mask: a face paint, a name or a story can hide the truth.",
+    "Do not blame too fast: Tao was cleared by facts.",
+    "Old treasures can bring families together."
+  ],
+  "startingSituation": "New Year's Day evening at the Red Lantern Tea House, a courtyard house in a hutong near Houhai. Grandma Wang shows her family's Jade Dragon Seal before it goes to the Palace Museum. Mei, her neighbour, has brought the detective to the show. At 7:35 the red box is empty.",
+  "ending": "On the sixteenth day, the seal goes on show at the Palace Museum beside the old photo of two young carvers. Grandma Wang invites Song to tea; Tao and Bao practise the lion and the Monkey King together. The word is FRIENDS.",
+  "characters": [
+    {
+      "charId": "li_mei",
+      "name": "Li Mei",
+      "role": "University student and kite flyer, the detective's friend in Beijing",
+      "personality": "Bright, quick and kind; loves kites, dumplings and old Beijing; says \"Jiayou!\" (Come on, you can do it!).",
+      "purpose": "The player's companion: explains Beijing words and customs (hutong, red envelopes, zodiac years), keeps the team moving.",
+      "appearance": "A Chinese woman of nineteen, a black ponytail with a red ribbon, bright eyes, a red padded winter jacket over a white jumper, blue jeans, a small swallow-shaped kite tucked under one arm, a warm smile.",
+      "relationships": [
+        {
+          "charId": "wang_nainai",
+          "relation": "Her neighbour in the hutong; calls her Nainai."
+        }
+      ],
+      "cases": [
+        "s9_ep01",
+        "s9_ep02",
+        "s9_ep03",
+        "s9_ep04",
+        "s9_ep05",
+        "s9_ep06",
+        "s9_ep07",
+        "s9_ep08",
+        "s9_ep09",
+        "s9_ep10",
+        "s9_ep11",
+        "s9_ep12"
+      ]
+    },
+    {
+      "charId": "wang_nainai",
+      "name": "Grandma Wang",
+      "role": "Owner of the Red Lantern Tea House, keeper of the Jade Dragon Seal",
+      "personality": "Warm, proud and quick to worry; pours tea for everyone; loves her grandson.",
+      "purpose": "The seal's owner: her family story starts the case; she blames Tao too fast and learns to trust again.",
+      "appearance": "A Chinese grandmother of seventy-five, short grey hair with a jade hairpin, round kind face, a red padded jacket with knot buttons, black trousers, cloth shoes, a small teapot in her hands.",
+      "relationships": [
+        {
+          "charId": "wang_tao",
+          "relation": "Her grandson; she blames him too fast."
+        },
+        {
+          "charId": "song_wen",
+          "relation": "Lets his troupe play at her tea house."
+        }
+      ],
+      "cases": [
+        "s9_ep01",
+        "s9_ep02",
+        "s9_ep04",
+        "s9_ep06",
+        "s9_ep09",
+        "s9_ep11",
+        "s9_ep12"
+      ]
+    },
+    {
+      "charId": "song_wen",
+      "name": "Song Wen",
+      "role": "Beijing opera actor who plays the Monkey King, secretly the one who took the seal",
+      "personality": "Charming, proud, a great singer; jokes a lot; hides his anger well.",
+      "purpose": "The culprit: he took the seal at 7:30 in his Monkey King costume and left a copy in Tao's lion.",
+      "appearance": "A Chinese man of forty-eight, slim and strong, short black hair, a neat small beard, a long dark blue scholar's coat over his practice clothes, a thin red string bracelet on his left wrist, a golden opera staff in one hand.",
+      "relationships": [
+        {
+          "charId": "lin_fang",
+          "relation": "His cousin."
+        },
+        {
+          "charId": "xiao_bao",
+          "relation": "His student; he blames him."
+        }
+      ],
+      "cases": [
+        "s9_ep01",
+        "s9_ep07",
+        "s9_ep09",
+        "s9_ep10",
+        "s9_ep11",
+        "s9_ep12"
+      ]
+    },
+    {
+      "charId": "wang_tao",
+      "name": "Tao",
+      "role": "Grandma Wang's grandson, the head of the lion in the lion dance; first a suspect, then a helper",
+      "personality": "Kind, shy, hot-tempered when he is not believed; loves the Great Wall and his late grandpa.",
+      "purpose": "The red herring: the copy is found in his lion and his name is on the order slip; cleared at the Great Wall.",
+      "appearance": "A Chinese young man of twenty-two, messy black hair, a long green knitted scarf, a red puffer jacket, black trousers, lion dance shoes with red pompoms.",
+      "relationships": [
+        {
+          "charId": "wang_nainai",
+          "relation": "His grandma."
+        }
+      ],
+      "cases": [
+        "s9_ep01",
+        "s9_ep02",
+        "s9_ep04",
+        "s9_ep05",
+        "s9_ep06",
+        "s9_ep09",
+        "s9_ep11",
+        "s9_ep12"
+      ]
+    },
+    {
+      "charId": "lin_fang",
+      "name": "Lin Fang",
+      "role": "Curator at the Palace Museum, planning the New Year show \"Dragons of the Palace\"; Song Wen's cousin",
+      "personality": "Careful, gentle, loves old things; feels guilty and keeps a secret.",
+      "purpose": "The helper with a secret: she showed Song an old photo of the seal; she tells the truth at the zoo.",
+      "appearance": "A Chinese woman of thirty-five, a neat black bob, round glasses, a long grey wool coat, a pale blue scarf, a grey museum bag over her shoulder.",
+      "relationships": [
+        {
+          "charId": "song_wen",
+          "relation": "Her cousin; she showed him the old photo."
+        }
+      ],
+      "cases": [
+        "s9_ep01",
+        "s9_ep08",
+        "s9_ep10",
+        "s9_ep12"
+      ]
+    },
+    {
+      "charId": "zhou_ming",
+      "name": "Master Zhou",
+      "role": "Old seal carver with a shop on Liulichang",
+      "personality": "Slow, honest and proud of his work; signs every seal with a plum blossom.",
+      "purpose": "Made the copy from an old photo; remembers the buyer.",
+      "appearance": "A Chinese man of seventy, thin white hair, small round glasses on his nose, a dark green cotton jacket, a carving knife and a small stone block in his hands.",
+      "relationships": [
+        {
+          "charId": "wang_nainai",
+          "relation": "Knows her family seal from an old book."
+        }
+      ],
+      "cases": [
+        "s9_ep03",
+        "s9_ep04"
+      ]
+    },
+    {
+      "charId": "dou_dou",
+      "name": "Dou Dou",
+      "role": "A nine-year-old girl from the hutong who loves pandas and filmed the lion dance",
+      "personality": "Chatty, funny, sharp-eyed; visits the pandas every day of the holiday.",
+      "purpose": "The witness with a video: her slow-motion film shows the hand at the box.",
+      "appearance": "A Chinese girl of nine, round cheeks, two short pigtails, a white and black panda hat with ears, a red padded coat, a phone in a panda case.",
+      "relationships": [
+        {
+          "charId": "wang_nainai",
+          "relation": "Lives in the same hutong."
+        }
+      ],
+      "cases": [
+        "s9_ep08",
+        "s9_ep11",
+        "s9_ep12"
+      ]
+    },
+    {
+      "charId": "xiao_bao",
+      "name": "Bao",
+      "role": "Song Wen's sixteen-year-old opera student",
+      "personality": "Shy, honest, hard-working; looks up to his teacher.",
+      "purpose": "A second suspect: Song says Bao was the Monkey King at 7:30; Bao was home with a cold.",
+      "appearance": "A Chinese boy of sixteen, short spiky black hair, a white cotton practice shirt and black practice trousers, a red-tipped practice staff, a shy smile.",
+      "relationships": [
+        {
+          "charId": "song_wen",
+          "relation": "His teacher."
+        }
+      ],
+      "cases": [
+        "s9_ep07",
+        "s9_ep09",
+        "s9_ep11"
+      ]
+    }
+  ],
+  "locations": [
+    {
+      "locId": "red_lantern_teahouse",
+      "name": "The Red Lantern Tea House",
+      "cityArea": "A hutong near Houhai, Xicheng (made up)",
+      "visual": "An old courtyard house with red lanterns, a tea hall with a little stage, a snowy courtyard with a plum tree, a costume shed.",
+      "storyRole": "The seal vanishes at the New Year show (Case 01); the copy in the lion (Case 02); Tao's room (Case 04); the 7:30 moment again (Case 06); the kitchen and the red string (Case 09).",
+      "cases": [
+        "s9_ep01",
+        "s9_ep02",
+        "s9_ep04",
+        "s9_ep06",
+        "s9_ep09"
+      ],
+      "placeIds": [
+        "s9_beijing.teahouse_hall",
+        "s9_beijing.teahouse_courtyard",
+        "s9_beijing.costume_shed",
+        "s9_beijing.tao_room",
+        "s9_beijing.teahouse_kitchen"
+      ]
+    },
+    {
+      "locId": "liulichang",
+      "name": "Liulichang Culture Street",
+      "cityArea": "Xicheng, south of Hepingmen",
+      "visual": "An old street of shops for brushes, ink, paper, books and seal carving.",
+      "storyRole": "The plum blossom mark and Master Zhou's shop (Cases 03-04).",
+      "cases": [
+        "s9_ep03",
+        "s9_ep04"
+      ],
+      "placeIds": [
+        "s9_beijing.liulichang_street",
+        "s9_beijing.zhou_shop"
+      ]
+    },
+    {
+      "locId": "great_wall",
+      "name": "The Great Wall at Mutianyu",
+      "cityArea": "Huairou, about two hours north of the city",
+      "visual": "The wall winds over the mountains, with numbered watchtowers, a cable car and a toboggan ride.",
+      "storyRole": "Tao hides at Tower 20 and is cleared (Case 05).",
+      "cases": [
+        "s9_ep05"
+      ],
+      "placeIds": [
+        "s9_beijing.wall_walk",
+        "s9_beijing.tower_twenty"
+      ]
+    },
+    {
+      "locId": "summer_palace",
+      "name": "The Summer Palace",
+      "cityArea": "Haidian, by Kunming Lake",
+      "visual": "An old royal garden with a frozen lake, the painted Long Corridor and an old three-storey opera stage.",
+      "storyRole": "The opera troupe's trunk and Bao in the Long Corridor (Case 07).",
+      "cases": [
+        "s9_ep07"
+      ],
+      "placeIds": [
+        "s9_beijing.grand_stage",
+        "s9_beijing.long_corridor"
+      ]
+    },
+    {
+      "locId": "beijing_zoo",
+      "name": "Beijing Zoo",
+      "cityArea": "Xicheng, Xizhimen",
+      "visual": "A big old zoo with the giant pandas' house and bamboo yards.",
+      "storyRole": "Dou Dou and her video of 7:30 (Case 08).",
+      "cases": [
+        "s9_ep08"
+      ],
+      "placeIds": [
+        "s9_beijing.panda_house"
+      ]
+    },
+    {
+      "locId": "temple_of_heaven",
+      "name": "The Temple of Heaven",
+      "cityArea": "Dongcheng, south of the old city",
+      "visual": "A park of old trees around the round Hall of Prayer; people sing opera, do tai chi and fly kites; the round Echo Wall carries whispers.",
+      "storyRole": "Song's plan overheard at the Echo Wall (Case 10).",
+      "cases": [
+        "s9_ep10"
+      ],
+      "placeIds": [
+        "s9_beijing.temple_park",
+        "s9_beijing.echo_wall"
+      ]
+    },
+    {
+      "locId": "houhai",
+      "name": "Houhai Lake",
+      "cityArea": "Xicheng, north of the Forbidden City",
+      "visual": "A lake of the old city, frozen in winter, with lanterns along its shore at the Lantern Festival.",
+      "storyRole": "The Lantern Festival show and the golden staff (Case 11).",
+      "cases": [
+        "s9_ep11"
+      ],
+      "placeIds": [
+        "s9_beijing.houhai_lanterns",
+        "s9_beijing.lantern_tent"
+      ]
+    },
+    {
+      "locId": "forbidden_city",
+      "name": "The Forbidden City (Palace Museum)",
+      "cityArea": "Dongcheng, the centre of Beijing",
+      "visual": "The old emperors' palace, now the Palace Museum: red walls, golden roofs, halls of treasures.",
+      "storyRole": "The seal comes to the museum, and the truth of two families (Case 12).",
+      "cases": [
+        "s9_ep12"
+      ],
+      "placeIds": [
+        "s9_beijing.palace_exhibition",
+        "s9_beijing.palace_archive"
+      ]
+    }
+  ],
+  "acts": [
+    {
+      "actId": "act1",
+      "title": "THE EMPTY RED BOX",
+      "caseIds": [
+        "s9_ep01",
+        "s9_ep02",
+        "s9_ep03",
+        "s9_ep04"
+      ],
+      "summary": "The seal vanishes at 7:30 while everyone looks at the door. A seal turns up in Tao's lion, but its print has no bite: it is a copy, carved at Liulichang from a 30-year-old photo and ordered in Tao's name.",
+      "turningPoint": "Case 04: the copy was ordered ten days before New Year. The buyer wore a long grey coat, hummed opera and borrowed Tao's name. Tao has no grey coat and cannot sing: someone planned it."
+    },
+    {
+      "actId": "act2",
+      "title": "THE MONKEY KING'S HAND",
+      "caseIds": [
+        "s9_ep05",
+        "s9_ep06",
+        "s9_ep07",
+        "s9_ep08"
+      ],
+      "summary": "Tao was on the Great Wall when the copy was picked up. From inside the lion he saw two long feathers over the box: the Monkey King's. The coat, hat and old book are in the opera troupe's trunk; Song says his student Bao was the Monkey King at 7:30. Dou Dou's video shows a hand with a red string taking the seal.",
+      "turningPoint": "Case 08: the video shows the Monkey King's hand, with a red string on its wrist, at the box before the lion came. Lin Fang tells her secret: Song is her cousin, and he said the seal was 'half ours'."
+    },
+    {
+      "actId": "act3",
+      "title": "THE GOLDEN STAFF",
+      "caseIds": [
+        "s9_ep09",
+        "s9_ep10",
+        "s9_ep11",
+        "s9_ep12"
+      ],
+      "summary": "Song came into the kitchen at 7:40, not 7:25, and only he wears a red string this year. At the Echo Wall he whispers his plan: the seal is in his golden staff, and he leaves on the 10 PM train. At the Lantern Festival the seal is found in the staff. At the Palace Museum, an old record shows two friends carved it together.",
+      "turningPoint": "Case 11: the seal is found in the gold cap of the staff, and Song tells the truth."
+    }
+  ],
+  "cases": [
+    {
+      "caseId": "s9_ep01",
+      "title": "The Empty Red Box",
+      "question": "When did the seal vanish from the red box?",
+      "solution": "In the box at 7:25, empty at 7:35. At 7:30 firecrackers made everyone look at the door; after the bang the lion was at the front table. The real print has a tiny bite at the top left.",
+      "fromPrevious": "The season opens at the New Year show; the detective is there with Mei.",
+      "toNext": "At 9 PM snow begins; Grandma will search the house in the morning."
+    },
+    {
+      "caseId": "s9_ep02",
+      "title": "The Lion's Secret",
+      "question": "Where is the seal, and is it the real one?",
+      "solution": "New footprints in the snow lead from the hall's back door to the costume shed. A seal is in the mouth of Tao's lion head, and Grandma blames Tao. But its print has no bite: it is a copy with a tiny plum blossom on its side.",
+      "fromPrevious": "Fresh snow (from 9 PM) shows who walked in the night.",
+      "toNext": "Seal carvers sign with a tiny picture; the seal carvers' street is Liulichang."
+    },
+    {
+      "caseId": "s9_ep03",
+      "title": "The Plum Blossom Mark",
+      "question": "Who made the copy, and from what?",
+      "solution": "Master Zhou's shop has the plum blossom mark. He carved the copy from a 30-year-old book photo, made before the seal broke, so it has no bite. His order slip says Wang Tao.",
+      "fromPrevious": "The copy's plum blossom mark.",
+      "toNext": "The slip says Wang Tao: who came for it?"
+    },
+    {
+      "caseId": "s9_ep04",
+      "title": "A Borrowed Name",
+      "question": "Did Tao order the copy?",
+      "solution": "The buyer wore a long grey coat and a black wool hat, hummed opera, and picked the copy up on New Year's Eve at 11 AM. Tao has no grey coat and cannot sing. Tao has gone to Tower 20 of the Great Wall. Someone borrowed his name.",
+      "fromPrevious": "The name Wang Tao on the slip.",
+      "toNext": "Tao's note: Grandpa's tower, six towers past the cable car: Tower 20."
+    },
+    {
+      "caseId": "s9_ep05",
+      "title": "Tower Twenty",
+      "question": "Where was Tao when the copy was picked up?",
+      "solution": "Kai's photo shows Tao at Tower 20 at 11 AM on New Year's Eve, with snow and Kai's red lantern on the pine. Liulichang is two hours away: Tao could not pick up the copy.",
+      "fromPrevious": "Tao's note and the tower number.",
+      "toNext": "On the way down, Tao remembers what he saw from inside the lion."
+    },
+    {
+      "caseId": "s9_ep06",
+      "title": "Two Long Feathers",
+      "question": "Who came to the box first at 7:30?",
+      "solution": "From inside the lion Tao saw two long feathers and a gold-yellow sleeve over the box. Only the Monkey King wears them. The Monkey King went to the box before the lion and then backstage.",
+      "fromPrevious": "Tao, cleared, shows what he saw.",
+      "toNext": "The Monkey King is Song Wen's troupe; they play at the Summer Palace next."
+    },
+    {
+      "caseId": "s9_ep07",
+      "title": "The Troupe's Trunk",
+      "question": "What is in the opera troupe's trunk?",
+      "solution": "The troupe's trunk holds a long grey coat, a black wool hat and the book with the seal's old photo. Only Song and Bao use it. Song says Bao was the Monkey King at 7:30; Bao says he was at home with a fever.",
+      "fromPrevious": "The Monkey King belongs to the opera troupe.",
+      "toNext": "Two stories; a video of 7:30 would show the truth. Dou Dou filmed the lion dance."
+    },
+    {
+      "caseId": "s9_ep08",
+      "title": "Dou Dou's Video",
+      "question": "What does the video of 7:30 show?",
+      "solution": "Two frames ten seconds apart: the box is emptied, and a hand with a thin red string on its wrist reaches over it, before the lion comes. Lin Fang tells her secret: Song is her cousin; she showed him an old photo, and he said the seal was 'half ours'.",
+      "fromPrevious": "Song and Bao tell two stories.",
+      "toNext": "Whose wrist wears a red string? The troupe practises at the tea house."
+    },
+    {
+      "caseId": "s9_ep09",
+      "title": "The Red String",
+      "question": "Was Song in the kitchen at 7:30?",
+      "solution": "The cook and Grandma agree Song came into the kitchen at 7:40. This is the Year of the Goat; Song, born in a Year of the Goat, is the only one with a red string. His evening in order leaves no room for his story.",
+      "fromPrevious": "The red string in the video.",
+      "toNext": "Song laughs: \"Where is the seal?\" He sings every morning at the Temple of Heaven."
+    },
+    {
+      "caseId": "s9_ep10",
+      "title": "Whispers at the Echo Wall",
+      "question": "Where is the seal, and what is Song going to do?",
+      "solution": "At the Echo Wall, Mei hears Song: the seal is inside the gold cap of his golden staff, and he will take the 10 PM train after his 8 PM Lantern Festival show.",
+      "fromPrevious": "Song sings every morning at the Temple of Heaven.",
+      "toNext": "The Lantern Festival show at Houhai."
+    },
+    {
+      "caseId": "s9_ep11",
+      "title": "The Golden Staff",
+      "question": "Can we find the seal before the train?",
+      "solution": "The dragon-cap staff leaves the rack; Bao and Dou Dou saw the Monkey King take it into the red tent. In the tent the seal is in the staff's gold cap. Song tells the truth.",
+      "fromPrevious": "The staff with a dragon on its cap, and the 10 PM train.",
+      "toNext": "Lin asks everyone to the Palace Museum: two families must see an old record."
+    },
+    {
+      "caseId": "s9_ep12",
+      "title": "One Seal, Two Families",
+      "question": "Is it the real seal, and whose is it?",
+      "solution": "Its print has the bite: it is the real seal. The museum's record says two friends, Wang Shan and Song He, carved it together; Song's family notebook left out Wang Shan. The seal goes on show with both names. FRIENDS.",
+      "fromPrevious": "The seal is back.",
+      "toNext": "The season ends."
+    }
+  ],
+  "mysteryQuestions": [
+    {
+      "question": "When did the seal vanish?",
+      "raisedIn": "s9_ep01",
+      "answeredIn": "s9_ep01",
+      "answer": "At 7:30, when the firecrackers made everyone look at the door."
+    },
+    {
+      "question": "Is the seal in the lion's head the real one?",
+      "raisedIn": "s9_ep02",
+      "answeredIn": "s9_ep02",
+      "answer": "No: its print has no bite. It is a copy."
+    },
+    {
+      "question": "Who made the copy?",
+      "raisedIn": "s9_ep02",
+      "answeredIn": "s9_ep03",
+      "answer": "Master Zhou, from a 30-year-old book photo, for a man who gave the name Wang Tao."
+    },
+    {
+      "question": "Did Tao take the seal?",
+      "raisedIn": "s9_ep02",
+      "answeredIn": "s9_ep05",
+      "answer": "No. He was on the Great Wall when the copy was picked up, and his hands held the lion's head."
+    },
+    {
+      "question": "Who came to the box first at 7:30?",
+      "raisedIn": "s9_ep06",
+      "answeredIn": "s9_ep06",
+      "answer": "The Monkey King, with two long feathers."
+    },
+    {
+      "question": "Who was the Monkey King at 7:30, Song or Bao?",
+      "raisedIn": "s9_ep07",
+      "answeredIn": "s9_ep09",
+      "answer": "Song: the hand in the video wears his red string, and he came to the kitchen only at 7:40."
+    },
+    {
+      "question": "Why did Song take the seal?",
+      "raisedIn": "s9_ep08",
+      "answeredIn": "s9_ep11",
+      "answer": "He believed the seal was his family's, from an old photo of his great-grandfather carving it."
+    },
+    {
+      "question": "Where is the real seal?",
+      "raisedIn": "s9_ep02",
+      "answeredIn": "s9_ep11",
+      "answer": "In the gold cap of his golden staff."
+    },
+    {
+      "question": "Whose seal is it?",
+      "raisedIn": "s9_ep08",
+      "answeredIn": "s9_ep12",
+      "answer": "Two friends carved it together; it goes on show with both names."
+    }
+  ],
+  "timeline": [
+    {
+      "when": "About 100 years ago",
+      "what": "Two young friends, Wang Shan and Song He, carve the Jade Dragon Seal at Liulichang. A museum photographer photographs them."
+    },
+    {
+      "when": "30 years ago",
+      "what": "A photo of the seal (no chip yet) is printed in the book 'Seals of Old Beijing'."
+    },
+    {
+      "when": "Last spring",
+      "what": "Grandma Wang drops the seal; one corner chips. Every print since has a tiny bite at the top left."
+    },
+    {
+      "when": "Last autumn",
+      "what": "Lin Fang finds the old photo in the museum archive and shows her cousin Song Wen. He says the seal is \"half ours\"."
+    },
+    {
+      "when": "Ten days before New Year",
+      "what": "A man in a long grey coat and black wool hat orders a copy at Master Zhou's shop from the book photo. He gives the name Wang Tao and hums opera."
+    },
+    {
+      "when": "New Year's Eve, 11 AM",
+      "what": "He picks up the copy. Tao and Kai are at Tower 20 of the Great Wall; Kai photographs Tao by the pine with a red lantern."
+    },
+    {
+      "when": "New Year's Day, 7:20 PM",
+      "what": "Grandma shows the seal at the New Year show; at 7:25 she closes the lid."
+    },
+    {
+      "when": "New Year's Day, 7:30 PM",
+      "what": "Firecrackers bang; everyone looks at the door. The Monkey King (Song) leaps to the front table for peaches and slips the seal into his sleeve. Dou Dou films it. Then the lion comes and eats the red envelope."
+    },
+    {
+      "when": "New Year's Day, 7:35-7:40 PM",
+      "what": "Grandma finds the box empty. At 7:40 Song walks into the kitchen for honey tea."
+    },
+    {
+      "when": "New Year's Day, 9 PM and after",
+      "what": "Snow begins. Song walks from the hall's back door to the shed and puts the copy, with the seal's red cord, in the lion's mouth. The seal is in his staff's gold cap."
+    },
+    {
+      "when": "Second day of the New Year",
+      "what": "The copy is found in the lion; its print has no bite. Liulichang: Master Zhou."
+    },
+    {
+      "when": "Third and fourth days",
+      "what": "The buyer's coat and hat; Tao found and cleared at the Great Wall."
+    },
+    {
+      "when": "Fifth to seventh days",
+      "what": "The feathers; the troupe's trunk at the Summer Palace; Dou Dou's video at the zoo; Lin's secret."
+    },
+    {
+      "when": "Ninth day",
+      "what": "The kitchen clock and the red string."
+    },
+    {
+      "when": "Twelfth day",
+      "what": "The Echo Wall: the plan is heard."
+    },
+    {
+      "when": "Lantern Festival (fifteenth day), 8 PM",
+      "what": "Song's show at Houhai. The seal is found in the staff before the 10 PM train."
+    },
+    {
+      "when": "Sixteenth day",
+      "what": "The Palace Museum: both families, one seal, FRIENDS."
+    }
+  ],
+  "clueThreads": [
+    {
+      "from": "s9_ep01_c1",
+      "to": [
+        "s9_ep01_final",
+        "s9_ep01_m2",
+        "s9_ep01_m3"
+      ],
+      "meaning": "The seal is gone; the museum must know what it looks like."
+    },
+    {
+      "from": "s9_ep01_c2",
+      "to": [
+        "s9_ep02_final"
+      ],
+      "meaning": "The real print has a tiny bite at the top left."
+    },
+    {
+      "from": "s9_ep01_c3",
+      "to": [
+        "s9_ep01_final"
+      ],
+      "meaning": "After the bang, the lion was at the box."
+    },
+    {
+      "from": "s9_ep01_e1",
+      "to": [
+        "s9_ep01_final"
+      ],
+      "meaning": "The programme: the lion dance at 7:30."
+    },
+    {
+      "from": "s9_ep01_e3",
+      "to": [
+        "s9_ep02_m3"
+      ],
+      "meaning": "Shown for 'What happened at 7:30?': the lion at the front table."
+    },
+    {
+      "from": "s9_ep01_e4",
+      "to": [
+        "s9_ep02_m1"
+      ],
+      "meaning": "The seal vanished at 7:30; snow began at nine."
+    },
+    {
+      "from": "s9_ep02_c1",
+      "to": [
+        "s9_ep02_m2"
+      ],
+      "meaning": "Someone walked to the shed; a red silk thread like the seal's cord."
+    },
+    {
+      "from": "s9_ep02_c2",
+      "to": [
+        "s9_ep02_m3"
+      ],
+      "meaning": "The seal was in the lion's mouth."
+    },
+    {
+      "from": "s9_ep02_c3",
+      "to": [
+        "s9_ep03_m3"
+      ],
+      "meaning": "Grandma blamed Tao; Mei says Tao would never do it."
+    },
+    {
+      "from": "s9_ep02_e2",
+      "to": [
+        "s9_ep02_final",
+        "s9_ep02_m3"
+      ],
+      "meaning": "Shown for 'Where was it?'"
+    },
+    {
+      "from": "s9_ep02_e4",
+      "to": [
+        "s9_ep03_m1"
+      ],
+      "meaning": "The copy has a tiny plum blossom on its side."
+    },
+    {
+      "from": "s9_ep03_c1",
+      "to": [
+        "s9_ep03_m2"
+      ],
+      "meaning": "Master Zhou's shop carved the copy."
+    },
+    {
+      "from": "s9_ep03_c2",
+      "to": [
+        "s9_ep03_final",
+        "s9_ep03_m3"
+      ],
+      "meaning": "Zhou carved the copy from the book photo."
+    },
+    {
+      "from": "s9_ep03_c3",
+      "to": [
+        "s9_ep03_final",
+        "s9_ep04_final"
+      ],
+      "meaning": "Ordered ten days before New Year, picked up on New Year's Eve."
+    },
+    {
+      "from": "s9_ep03_e3",
+      "to": [
+        "s9_ep04_m1"
+      ],
+      "meaning": "The slip says Wang Tao."
+    },
+    {
+      "from": "s9_ep03_e4",
+      "to": [
+        "s9_ep04_m1"
+      ],
+      "meaning": "The copy was picked up on New Year's Eve."
+    },
+    {
+      "from": "s9_ep04_c1",
+      "to": [
+        "s9_ep04_final",
+        "s9_ep04_m2",
+        "s9_ep05_final"
+      ],
+      "meaning": "The buyer wore a long grey coat and hummed opera."
+    },
+    {
+      "from": "s9_ep04_c2",
+      "to": [
+        "s9_ep04_final",
+        "s9_ep04_m3"
+      ],
+      "meaning": "Tao went to the Great Wall by the cable car."
+    },
+    {
+      "from": "s9_ep04_c3",
+      "to": [
+        "s9_ep05_m1"
+      ],
+      "meaning": "Grandpa's tower is Tower 20, with a little pine."
+    },
+    {
+      "from": "s9_ep04_e1",
+      "to": [
+        "s9_ep05_m2"
+      ],
+      "meaning": "Shown for 'When did he pick it up?': 11 AM on New Year's Eve."
+    },
+    {
+      "from": "s9_ep04_e4",
+      "to": [
+        "s9_ep05_m2"
+      ],
+      "meaning": "Shown for 'Why do people think it was me?'"
+    },
+    {
+      "from": "s9_ep05_c1",
+      "to": [
+        "s9_ep05_m2"
+      ],
+      "meaning": "Tao is at Tower 20, by the pine."
+    },
+    {
+      "from": "s9_ep05_c2",
+      "to": [
+        "s9_ep05_m3"
+      ],
+      "meaning": "Kai hung the red lantern on New Year's Eve and took photos."
+    },
+    {
+      "from": "s9_ep05_c3",
+      "to": [
+        "s9_ep05_final"
+      ],
+      "meaning": "Tao at Tower 20 at 11 AM on New Year's Eve."
+    },
+    {
+      "from": "s9_ep05_e3",
+      "to": [
+        "s9_ep06_m1"
+      ],
+      "meaning": "Shown for 'Does Grandma know?'"
+    },
+    {
+      "from": "s9_ep05_e4",
+      "to": [
+        "s9_ep06_m1"
+      ],
+      "meaning": "Shown for 'Who was at the shop at 11?'"
+    },
+    {
+      "from": "s9_ep06_c1",
+      "to": [
+        "s9_ep06_final",
+        "s9_ep06_m2"
+      ],
+      "meaning": "Two long feathers and a yellow sleeve."
+    },
+    {
+      "from": "s9_ep06_c2",
+      "to": [
+        "s9_ep06_final",
+        "s9_ep06_m3"
+      ],
+      "meaning": "The Monkey King came to the box."
+    },
+    {
+      "from": "s9_ep06_c3",
+      "to": [
+        "s9_ep06_final"
+      ],
+      "meaning": "He ran behind the side curtain."
+    },
+    {
+      "from": "s9_ep06_e4",
+      "to": [
+        "s9_ep07_m1"
+      ],
+      "meaning": "The Monkey King came first; the troupe plays here."
+    },
+    {
+      "from": "s9_ep07_c1",
+      "to": [
+        "s9_ep07_m2"
+      ],
+      "meaning": "The coat, hat and seal book are in the trunk room."
+    },
+    {
+      "from": "s9_ep07_c2",
+      "to": [
+        "s9_ep07_m3"
+      ],
+      "meaning": "Bao ran off after Song blamed him."
+    },
+    {
+      "from": "s9_ep07_c3",
+      "to": [
+        "s9_ep07_final"
+      ],
+      "meaning": "Bao sits under the Monkey King painting."
+    },
+    {
+      "from": "s9_ep07_e1",
+      "to": [
+        "s9_ep07_final"
+      ],
+      "meaning": "Shown for 'What did you find in our trunk?'"
+    },
+    {
+      "from": "s9_ep07_e2",
+      "to": [
+        "s9_ep07_final",
+        "s9_ep08_m3"
+      ],
+      "meaning": "Shown for 'What did Teacher say about me?'"
+    },
+    {
+      "from": "s9_ep07_e4",
+      "to": [
+        "s9_ep08_m1"
+      ],
+      "meaning": "Two stories: a video of 7:30 would show the truth."
+    },
+    {
+      "from": "s9_ep08_c1",
+      "to": [
+        "s9_ep08_final",
+        "s9_ep08_m2"
+      ],
+      "meaning": "Dou Dou, who filmed the lion dance."
+    },
+    {
+      "from": "s9_ep08_c2",
+      "to": [
+        "s9_ep08_final",
+        "s9_ep09_m3"
+      ],
+      "meaning": "Sticker I; the red string."
+    },
+    {
+      "from": "s9_ep08_c3",
+      "to": [
+        "s9_ep08_final"
+      ],
+      "meaning": "Stickers S and T."
+    },
+    {
+      "from": "s9_ep08_e2",
+      "to": [
+        "s9_ep08_m3"
+      ],
+      "meaning": "Shown for 'What does the video show?'"
+    },
+    {
+      "from": "s9_ep08_e4",
+      "to": [
+        "s9_ep09_m1",
+        "s9_ep09_m2"
+      ],
+      "meaning": "The hand at the box had a red string."
+    },
+    {
+      "from": "s9_ep09_c1",
+      "to": [
+        "s9_ep09_m3"
+      ],
+      "meaning": "Song came in at 7:40; nobody was there at 7:30."
+    },
+    {
+      "from": "s9_ep09_c2",
+      "to": [
+        "s9_ep09_final"
+      ],
+      "meaning": "Only Song wears a red string this year."
+    },
+    {
+      "from": "s9_ep09_c3",
+      "to": [
+        "s9_ep09_final"
+      ],
+      "meaning": "Song's story (7:25) is wrong."
+    },
+    {
+      "from": "s9_ep09_e1",
+      "to": [
+        "s9_ep09_final"
+      ],
+      "meaning": "Shown for 'Where was I at 7:30?'"
+    },
+    {
+      "from": "s9_ep09_e2",
+      "to": [
+        "s9_ep09_final"
+      ],
+      "meaning": "Shown for 'Whose hand is in your video?'"
+    },
+    {
+      "from": "s9_ep09_e4",
+      "to": [
+        "s9_ep10_m1"
+      ],
+      "meaning": "Song walked away; he sings every morning at the Temple of Heaven."
+    },
+    {
+      "from": "s9_ep10_c1",
+      "to": [
+        "s9_ep10_m2"
+      ],
+      "meaning": "Whispers travel round the Echo Wall."
+    },
+    {
+      "from": "s9_ep10_c2",
+      "to": [
+        "s9_ep10_final",
+        "s9_ep10_m3",
+        "s9_ep11_m3"
+      ],
+      "meaning": "The seal is in the gold cap of his staff."
+    },
+    {
+      "from": "s9_ep10_c3",
+      "to": [
+        "s9_ep10_final"
+      ],
+      "meaning": "Show at 8, train at 10."
+    },
+    {
+      "from": "s9_ep10_e2",
+      "to": [
+        "s9_ep11_m1"
+      ],
+      "meaning": "The gold cap with a little dragon."
+    },
+    {
+      "from": "s9_ep10_e4",
+      "to": [
+        "s9_ep11_m1"
+      ],
+      "meaning": "Song sings at 8 PM; the train at 10 PM."
+    },
+    {
+      "from": "s9_ep11_c1",
+      "to": [
+        "s9_ep11_m2"
+      ],
+      "meaning": "The dragon staff vanished in the fireworks."
+    },
+    {
+      "from": "s9_ep11_c2",
+      "to": [
+        "s9_ep11_m3"
+      ],
+      "meaning": "The staff is in the red tent."
+    },
+    {
+      "from": "s9_ep11_c3",
+      "to": [
+        "s9_ep11_final"
+      ],
+      "meaning": "The seal was in the gold cap."
+    },
+    {
+      "from": "s9_ep11_e2",
+      "to": [
+        "s9_ep11_final"
+      ],
+      "meaning": "Shown for 'Who says I put it there?'"
+    },
+    {
+      "from": "s9_ep11_e3",
+      "to": [
+        "s9_ep11_final",
+        "s9_ep12_m1"
+      ],
+      "meaning": "Shown for 'What do you have there?'"
+    },
+    {
+      "from": "s9_ep11_e4",
+      "to": [
+        "s9_ep12_m2"
+      ],
+      "meaning": "Song thought a man of his family carved it."
+    },
+    {
+      "from": "s9_ep12_c1",
+      "to": [
+        "s9_ep12_final",
+        "s9_ep12_m2"
+      ],
+      "meaning": "The real seal is back."
+    },
+    {
+      "from": "s9_ep12_c2",
+      "to": [
+        "s9_ep12_final",
+        "s9_ep12_m3"
+      ],
+      "meaning": "Two friends carved it; their photo goes beside it."
+    },
+    {
+      "from": "s9_ep12_c3",
+      "to": [
+        "s9_ep12_final"
+      ],
+      "meaning": "Letters N, D and S."
+    }
+  ],
+  "englishReview": [
+    {
+      "caseId": "s9_ep01",
+      "level": "Rookie A1 (ages 7-10); Junior and Master later in levels.json",
+      "verdict": "Fits.",
+      "notes": [
+        "Rookie rule met: every on-screen sentence 10 words or fewer (counted by script, times like 7:30 PM counted as words), longest letter 67 words.",
+        "Glossary 101 words, built from the words this case shows: every glossary word resolves in each form on screen (plural, past, -ing; irregular pasts such as saw, sat, wore, leapt, bought have their own entries); no hyphenated keys.",
+        "Chinese culture in the play: New Year in a hutong tea house: red lanterns, firecrackers, the lion dance eating the lucky red envelope, dumplings, a jade seal and red ink.",
+        "Logic walked as a child (2026-12-17): each mission says why we go there, every answer is read or seen on the screen, clues come from this case or the one before; day words are plain (the second day of the New Year, New Year's Eve), times typed as four numbers with an example."
+      ]
+    },
+    {
+      "caseId": "s9_ep02",
+      "level": "Rookie A1 (ages 7-10); Junior and Master later in levels.json",
+      "verdict": "Fits.",
+      "notes": [
+        "Rookie rule met: every on-screen sentence 10 words or fewer (counted by script, times like 7:30 PM counted as words), longest letter 53 words.",
+        "Glossary 104 words, built from the words this case shows: every glossary word resolves in each form on screen (plural, past, -ing; irregular pasts such as saw, sat, wore, leapt, bought have their own entries); no hyphenated keys.",
+        "Chinese culture in the play: Stamping the New Year red paper for the gate; the lion costume, drum and cymbals; a courtyard house with a plum tree in snow.",
+        "Logic walked as a child (2026-12-17): each mission says why we go there, every answer is read or seen on the screen, clues come from this case or the one before; day words are plain (the second day of the New Year, New Year's Eve), times typed as four numbers with an example."
+      ]
+    },
+    {
+      "caseId": "s9_ep03",
+      "level": "Rookie A1 (ages 7-10); Junior and Master later in levels.json",
+      "verdict": "Fits.",
+      "notes": [
+        "Rookie rule met: every on-screen sentence 10 words or fewer (counted by script, times like 7:30 PM counted as words), longest letter 51 words.",
+        "Glossary 97 words, built from the words this case shows: every glossary word resolves in each form on screen (plural, past, -ing; irregular pasts such as saw, sat, wore, leapt, bought have their own entries); no hyphenated keys.",
+        "Chinese culture in the play: Liulichang's brushes, ink stones and seal shops; a carver's mark; tea for guests.",
+        "Logic walked as a child (2026-12-17): each mission says why we go there, every answer is read or seen on the screen, clues come from this case or the one before; day words are plain (the second day of the New Year, New Year's Eve), times typed as four numbers with an example."
+      ]
+    },
+    {
+      "caseId": "s9_ep04",
+      "level": "Rookie A1 (ages 7-10); Junior and Master later in levels.json",
+      "verdict": "Fits.",
+      "notes": [
+        "Rookie rule met: every on-screen sentence 10 words or fewer (counted by script, times like 7:30 PM counted as words), longest letter 39 words.",
+        "Glossary 99 words, built from the words this case shows: every glossary word resolves in each form on screen (plural, past, -ing; irregular pasts such as saw, sat, wore, leapt, bought have their own entries); no hyphenated keys.",
+        "Chinese culture in the play: A tea seller on Liulichang, lion dance shoes, the Great Wall at Mutianyu with numbered towers and a cable car.",
+        "Logic walked as a child (2026-12-17): each mission says why we go there, every answer is read or seen on the screen, clues come from this case or the one before; day words are plain (the second day of the New Year, New Year's Eve), times typed as four numbers with an example."
+      ]
+    },
+    {
+      "caseId": "s9_ep05",
+      "level": "Rookie A1 (ages 7-10); Junior and Master later in levels.json",
+      "verdict": "Fits.",
+      "notes": [
+        "Rookie rule met: every on-screen sentence 10 words or fewer (counted by script, times like 7:30 PM counted as words), longest letter 37 words.",
+        "Glossary 65 words, built from the words this case shows: every glossary word resolves in each form on screen (plural, past, -ing; irregular pasts such as saw, sat, wore, leapt, bought have their own entries); no hyphenated keys.",
+        "Chinese culture in the play: The Great Wall: towers, cable car, toboggan; a red lantern for New Year luck; dumplings.",
+        "Logic walked as a child (2026-12-17): each mission says why we go there, every answer is read or seen on the screen, clues come from this case or the one before; day words are plain (the second day of the New Year, New Year's Eve), times typed as four numbers with an example."
+      ]
+    },
+    {
+      "caseId": "s9_ep06",
+      "level": "Rookie A1 (ages 7-10); Junior and Master later in levels.json",
+      "verdict": "Fits.",
+      "notes": [
+        "Rookie rule met: every on-screen sentence 10 words or fewer (counted by script, times like 7:30 PM counted as words), longest letter 46 words.",
+        "Glossary 77 words, built from the words this case shows: every glossary word resolves in each form on screen (plural, past, -ing; irregular pasts such as saw, sat, wore, leapt, bought have their own entries); no hyphenated keys.",
+        "Chinese culture in the play: Beijing opera costumes and face paint, the Monkey King stealing peaches, how lion dancers see.",
+        "Logic walked as a child (2026-12-17): each mission says why we go there, every answer is read or seen on the screen, clues come from this case or the one before; day words are plain (the second day of the New Year, New Year's Eve), times typed as four numbers with an example."
+      ]
+    },
+    {
+      "caseId": "s9_ep07",
+      "level": "Rookie A1 (ages 7-10); Junior and Master later in levels.json",
+      "verdict": "Fits.",
+      "notes": [
+        "Rookie rule met: every on-screen sentence 10 words or fewer (counted by script, times like 7:30 PM counted as words), longest letter 37 words.",
+        "Glossary 130 words, built from the words this case shows: every glossary word resolves in each form on screen (plural, past, -ing; irregular pasts such as saw, sat, wore, leapt, bought have their own entries); no hyphenated keys.",
+        "Chinese culture in the play: The Summer Palace's old Grand Stage and the painted Long Corridor; skating on the frozen lake.",
+        "Logic walked as a child (2026-12-17): each mission says why we go there, every answer is read or seen on the screen, clues come from this case or the one before; day words are plain (the second day of the New Year, New Year's Eve), times typed as four numbers with an example."
+      ]
+    },
+    {
+      "caseId": "s9_ep08",
+      "level": "Rookie A1 (ages 7-10); Junior and Master later in levels.json",
+      "verdict": "Fits.",
+      "notes": [
+        "Rookie rule met: every on-screen sentence 10 words or fewer (counted by script, times like 7:30 PM counted as words), longest letter 36 words.",
+        "Glossary 89 words, built from the words this case shows: every glossary word resolves in each form on screen (plural, past, -ing; irregular pasts such as saw, sat, wore, leapt, bought have their own entries); no hyphenated keys.",
+        "Chinese culture in the play: Giant pandas at Beijing Zoo; the red string worn in your own zodiac year.",
+        "Logic walked as a child (2026-12-17): each mission says why we go there, every answer is read or seen on the screen, clues come from this case or the one before; day words are plain (the second day of the New Year, New Year's Eve), times typed as four numbers with an example."
+      ]
+    },
+    {
+      "caseId": "s9_ep09",
+      "level": "Rookie A1 (ages 7-10); Junior and Master later in levels.json",
+      "verdict": "Fits.",
+      "notes": [
+        "Rookie rule met: every on-screen sentence 10 words or fewer (counted by script, times like 7:30 PM counted as words), longest letter 52 words.",
+        "Glossary 97 words, built from the words this case shows: every glossary word resolves in each form on screen (plural, past, -ing; irregular pasts such as saw, sat, wore, leapt, bought have their own entries); no hyphenated keys.",
+        "Chinese culture in the play: Dumplings with a lucky coin, honey tea for an opera voice, the Year of the Goat and the Year of the Rabbit.",
+        "Logic walked as a child (2026-12-17): each mission says why we go there, every answer is read or seen on the screen, clues come from this case or the one before; day words are plain (the second day of the New Year, New Year's Eve), times typed as four numbers with an example."
+      ]
+    },
+    {
+      "caseId": "s9_ep10",
+      "level": "Rookie A1 (ages 7-10); Junior and Master later in levels.json",
+      "verdict": "Fits.",
+      "notes": [
+        "Rookie rule met: every on-screen sentence 10 words or fewer (counted by script, times like 7:30 PM counted as words), longest letter 44 words.",
+        "Glossary 91 words, built from the words this case shows: every glossary word resolves in each form on screen (plural, past, -ing; irregular pasts such as saw, sat, wore, leapt, bought have their own entries); no hyphenated keys.",
+        "Chinese culture in the play: Morning life at the Temple of Heaven (tai chi, kites, opera singers) and the Echo Wall that carries whispers.",
+        "Logic walked as a child (2026-12-17): each mission says why we go there, every answer is read or seen on the screen, clues come from this case or the one before; day words are plain (the second day of the New Year, New Year's Eve), times typed as four numbers with an example."
+      ]
+    },
+    {
+      "caseId": "s9_ep11",
+      "level": "Rookie A1 (ages 7-10); Junior and Master later in levels.json",
+      "verdict": "Fits.",
+      "notes": [
+        "Rookie rule met: every on-screen sentence 10 words or fewer (counted by script, times like 7:30 PM counted as words), longest letter 36 words.",
+        "Glossary 123 words, built from the words this case shows: every glossary word resolves in each form on screen (plural, past, -ing; irregular pasts such as saw, sat, wore, leapt, bought have their own entries); no hyphenated keys.",
+        "Chinese culture in the play: The Lantern Festival at Houhai: lantern riddles, tangyuan, fireworks, skating.",
+        "Logic walked as a child (2026-12-17): each mission says why we go there, every answer is read or seen on the screen, clues come from this case or the one before; day words are plain (the second day of the New Year, New Year's Eve), times typed as four numbers with an example."
+      ]
+    },
+    {
+      "caseId": "s9_ep12",
+      "level": "Rookie A1 (ages 7-10); Junior and Master later in levels.json",
+      "verdict": "Fits.",
+      "notes": [
+        "Rookie rule met: every on-screen sentence 10 words or fewer (counted by script, times like 7:30 PM counted as words), longest letter 38 words.",
+        "Glossary 76 words, built from the words this case shows: every glossary word resolves in each form on screen (plural, past, -ing; irregular pasts such as saw, sat, wore, leapt, bought have their own entries); no hyphenated keys.",
+        "Chinese culture in the play: The Palace Museum in the Forbidden City: a dragon robe, bronze dragons, tea as a peace offering.",
+        "Logic walked as a child (2026-12-17): each mission says why we go there, every answer is read or seen on the screen, clues come from this case or the one before; day words are plain (the second day of the New Year, New Year's Eve), times typed as four numbers with an example."
+      ]
+    }
+  ],
+  "notes": [
+    "Planned by Claude Code with tool/season_planner (PLAYBOOK.md) from the input 'Season 9, Beijing'. Not released: not in SeasonCatalog.",
+    "clueThreads are read from the case plans' clueInputs (every ref is from its own case or the one before: standing rule 2).",
+    "Chinese culture carries the story: New Year and the Lantern Festival, the lion dance and lucky red envelopes, dumplings and tangyuan, Beijing opera and the Monkey King, zodiac years and red strings, seal carving at Liulichang, the Great Wall, the Summer Palace, the pandas, the Echo Wall, the Palace Museum."
+  ]
+}

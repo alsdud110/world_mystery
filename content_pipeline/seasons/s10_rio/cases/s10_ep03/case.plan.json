@@ -1,0 +1,1023 @@
+{
+  "schemaVersion": 1,
+  "caseId": "s10_ep03",
+  "seasonId": "s10_rio",
+  "number": 3,
+  "actId": "act1",
+  "title": "Under the Sun Mask",
+  "synopsis": [
+    "A price sticker leads to a Carnival shop.",
+    "The buyer had a samba school card."
+  ],
+  "goal": "Find out who bought the second blue tube.",
+  "characters": [
+    "duda_costa",
+    "celeste_moreira",
+    "kaua_silva"
+  ],
+  "locations": [
+    "saara_market"
+  ],
+  "missions": [
+    {
+      "missionId": "s10_ep03_m1",
+      "slot": "m1",
+      "placeId": "s10_rio.casa_folia",
+      "puzzle": {
+        "paletteId": "dark_room_search",
+        "surface": "mission",
+        "engineTable": "investigations",
+        "missionType": "multipleChoice",
+        "answerSpec": {
+          "answer": "tube",
+          "options": [
+            {
+              "id": "tube",
+              "label": "The blue tube on the top shelf"
+            },
+            {
+              "id": "tin",
+              "label": "The red tin on the middle shelf",
+              "feedback": "Stickers, yes. But which find looks like the tube from the bench?"
+            },
+            {
+              "id": "book",
+              "label": "The book under the desk",
+              "feedback": "A book tells sales. Which find looks like the tube?"
+            }
+          ]
+        },
+        "assetNeeds": [
+          "s10_rio.asset.c03_storeroom",
+          "s10_rio.asset.c03_find_tube",
+          "s10_rio.asset.c03_find_tin",
+          "s10_rio.asset.c03_find_book"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "Played as a search (InvestigationScene) of Casa Folia's dim back room by Rita's note (on, in, under). Finds: a new blue tube on the top shelf (lighter lid, no star, a price sticker on its side), the red tin of the same price stickers, the sales book under the desk. Nothing is taken without Rita.",
+          "The question asks which find is the same as the tube from the bench (the wrong tube, Case 01 e3, said again in the letter: a lighter lid, no gold star). The sales book leads to M2.",
+          "Why here: the price sticker under the bench (Case 02) says Casa Folia; does it sell the same tube?"
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s10_ep02_c2",
+          "use": "textMention",
+          "note": "The price sticker came from Casa Folia, under the gold sun mask."
+        },
+        {
+          "ref": "s10_ep02_e2",
+          "use": "answerDerivation",
+          "note": "The price sticker: Casa Folia, long blue flag tube."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s10_ep03_c1",
+        "evidence": "s10_ep03_e1"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "application",
+        "objective": "리타의 메모(on the top shelf, in the red tin, under the desk)를 읽고 창고에서 세 물건을 찾은 뒤, 벤치의 통과 같은 통을 고른다.",
+        "skill": "grammarInContext",
+        "expressions": [
+          "on the top shelf",
+          "in the red tin",
+          "under the desk"
+        ]
+      },
+      "play": {
+        "title": "The Back Room of Casa Folia",
+        "location": "CASA FOLIA",
+        "story": [
+          "A big gold sun mask hangs over the door.",
+          "The price sticker came from this shop.",
+          "Dona Rita smiles. \"Tubes? In the back room!\""
+        ],
+        "letterIntro": "Dona Rita's note, and your notes:",
+        "letter": "The light is weak back there, sorry!\nThe long blue tubes are on the top shelf.\nMy price stickers are in the red tin.\nMy sales book is under the desk.\nYOUR NOTES: the bench tube had a light lid.\nIt had no star sticker on it.",
+        "question": "Which find matches the tube from the bench?",
+        "hints": [
+          "Each line of Rita's note says where a thing is.",
+          "Which find has a light lid and no sticker?"
+        ],
+        "successMessage": "The same tube! A light lid, no sticker.",
+        "transition": [
+          "Casa Folia sells the very same tube.",
+          "Rita opens her red sales book.",
+          "\"One blue tube this week,\" she reads."
+        ],
+        "mapX": 0.42,
+        "mapY": 0.32,
+        "clue": {
+          "title": "The Same Tube",
+          "value": "SAME LIGHT LID · SAME STICKER",
+          "note": "Casa Folia sells the same long blue tube. Its lid is light blue, with no sticker.",
+          "symbol": "bag"
+        },
+        "evidence": {
+          "name": "A New Blue Tube",
+          "icon": "bag",
+          "description": "A new tube from Casa Folia. Its price sticker is still on.",
+          "inscription": "The same as the tube on the bench."
+        },
+        "search": {
+          "picture": {
+            "file": "assets/seasons/season_10_rio/cases/case_03/storeroom.webp",
+            "pixels": {
+              "width": 1536,
+              "height": 1024
+            }
+          },
+          "task": "Find the three things in Rita's note.",
+          "documentTitle": "RITA'S NOTE",
+          "missLine": "Nothing here. Read Rita's note again.",
+          "doneLine": "All three things are found!",
+          "arrival": [
+            "The back room smells of feathers and glue.",
+            "Duda turns on her phone light."
+          ],
+          "guideAt": [
+            1100,
+            960
+          ],
+          "finds": [
+            {
+              "id": "tube",
+              "name": "The blue tube",
+              "title": "A NEW BLUE TUBE",
+              "reportLine": "The long blue tubes are on the top shelf.",
+              "spot": "On the top shelf",
+              "areas": [
+                [
+                  200,
+                  60,
+                  900,
+                  260
+                ]
+              ],
+              "foundLine": "A new blue tube. A light lid, and no sticker!",
+              "picture": {
+                "file": "assets/seasons/season_10_rio/cases/case_03/find_tube.webp",
+                "pixels": {
+                  "width": 1024,
+                  "height": 1024
+                }
+              },
+              "at": [
+                550,
+                160
+              ],
+              "width": 420
+            },
+            {
+              "id": "tin",
+              "name": "The red tin",
+              "title": "THE STICKER TIN",
+              "reportLine": "My price stickers are in the red tin.",
+              "spot": "In the red tin",
+              "areas": [
+                [
+                  1045,
+                  420,
+                  1260,
+                  585
+                ]
+              ],
+              "foundLine": "The same price stickers! A tiny gold sun on each.",
+              "picture": {
+                "file": "assets/seasons/season_10_rio/cases/case_03/find_tin.webp",
+                "pixels": {
+                  "width": 1024,
+                  "height": 1024
+                }
+              },
+              "at": [
+                1150,
+                500
+              ],
+              "width": 170
+            },
+            {
+              "id": "book",
+              "name": "The sales book",
+              "title": "THE SALES BOOK",
+              "reportLine": "My sales book is under the desk.",
+              "spot": "Under the desk",
+              "areas": [
+                [
+                  600,
+                  760,
+                  900,
+                  920
+                ]
+              ],
+              "foundLine": "Rita's red sales book. Every sale is in it.",
+              "picture": {
+                "file": "assets/seasons/season_10_rio/cases/case_03/find_book.webp",
+                "pixels": {
+                  "width": 1024,
+                  "height": 1024
+                }
+              },
+              "at": [
+                750,
+                840
+              ],
+              "width": 220
+            }
+          ],
+          "spots": [
+            {
+              "label": "The masks",
+              "areas": [
+                [
+                  60,
+                  330,
+                  490,
+                  610
+                ]
+              ],
+              "line": "Carnival masks. The tin is on the middle shelf."
+            },
+            {
+              "label": "The desk top",
+              "areas": [
+                [
+                  560,
+                  565,
+                  960,
+                  740
+                ]
+              ],
+              "line": "The top of the desk. The book is UNDER it."
+            },
+            {
+              "label": "The feather boas",
+              "areas": [
+                [
+                  1250,
+                  145,
+                  1505,
+                  715
+                ]
+              ],
+              "line": "Feather boas by the door. The tubes are ON the top shelf."
+            }
+          ],
+          "opening": [
+            20,
+            20,
+            1516,
+            1004
+          ],
+          "inside": [
+            10,
+            10,
+            1526,
+            1014
+          ],
+          "startLabel": "SEARCH THE BACK ROOM"
+        },
+        "talk": {
+          "speaker": "duda_costa",
+          "portrait": "assets/seasons/season_10_rio/characters/duda_base.webp",
+          "goal": "Think about the finds.",
+          "after": {
+            "lines": [
+              {
+                "by": "speaker",
+                "text": "Same tube, same sticker. It came from here!"
+              },
+              {
+                "by": "speaker",
+                "text": "And Rita's book has every sale."
+              },
+              {
+                "by": "detective",
+                "text": "Then her book can tell us the day."
+              }
+            ]
+          }
+        },
+        "discovery": {
+          "type": "clueConfirmed",
+          "title": "THE SAME TUBE",
+          "detail": "Casa Folia sells the swapper's tube. Who bought one this week?"
+        }
+      }
+    },
+    {
+      "missionId": "s10_ep03_m2",
+      "slot": "m2",
+      "placeId": "s10_rio.casa_folia",
+      "puzzle": {
+        "paletteId": "witness_compare",
+        "surface": "mission",
+        "engineTable": "dialogues",
+        "missionType": "multipleChoice",
+        "answerSpec": {
+          "answer": "card",
+          "options": [
+            {
+              "id": "card",
+              "label": "Cash, with a school card for 10% off"
+            },
+            {
+              "id": "bank",
+              "label": "With a bank card",
+              "feedback": "Only Dona Neide says that. Two others agree."
+            },
+            {
+              "id": "free",
+              "label": "Nobody paid. It was taken.",
+              "feedback": "Rita sold it. How was it paid?"
+            }
+          ]
+        },
+        "assetNeeds": [
+          "s10_rio.asset.casa_folia",
+          "s10_rio.asset.c03_rita_base",
+          "s10_rio.asset.c03_davi_base",
+          "s10_rio.asset.c03_neide_base"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "Played as a talk (DialogueScene) in the shop. Rita and Davi agree: paid in cash, with a school card for 10% off. Neide (busy sewing) thinks a bank card.",
+          "Heard after (then): Rita: Thursday at 5:00 PM, just before closing at six; Davi: the card was blue, with a gold star and a little drum. M3 and the final use both.",
+          "Why here: the sales book (M1) shows one blue tube sold this week; who bought it?"
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s10_ep03_c1",
+          "use": "textMention",
+          "note": "The same tube; the sales book shows one sold this week."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s10_ep03_c2",
+        "evidence": "s10_ep03_e2"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "comprehension",
+        "objective": "세 사람에게 같은 질문(How did the buyer pay?)을 하고 같은 답(cash and a school card)을 말한 두 진술을 찾는다. 이어서 날짜와 카드 모양을 듣는다.",
+        "skill": "sentenceMeaning",
+        "expressions": [
+          "paid cash",
+          "10% off",
+          "on Thursday at 5:00 PM"
+        ]
+      },
+      "play": {
+        "title": "Who Bought a Blue Tube?",
+        "location": "CASA FOLIA",
+        "story": [
+          "Rita's book says one blue tube was sold.",
+          "Rita, Davi and Dona Neide were all here.",
+          "Who remembers the buyer?"
+        ],
+        "letterIntro": "Your notes say:",
+        "letter": "Ask each person the same questions.\nFind two answers that agree about the buyer.",
+        "question": "How did the buyer pay for the tube?",
+        "hints": [
+          "Ask all three people how the buyer paid.",
+          "Two people say the same thing. What is it?"
+        ],
+        "successMessage": "Two people agree: cash, and a school card!",
+        "transition": [
+          "Cash, and a school card for 10% off.",
+          "On Thursday at 5:00 PM.",
+          "Davi: \"Blue, with a gold star and a little drum.\""
+        ],
+        "mapX": 0.42,
+        "mapY": 0.32,
+        "clue": {
+          "title": "Thursday, 5:00 PM, a School Card",
+          "value": "THURSDAY 5:00 PM · CASH · SCHOOL CARD",
+          "note": "The tube was sold on Thursday at 5:00 PM. The buyer paid cash and showed a school card.",
+          "symbol": "ticket"
+        },
+        "evidence": {
+          "name": "Dona Rita's Sales Book",
+          "icon": "letter",
+          "description": "The red sales book of Casa Folia.",
+          "inscription": "Thursday, 5:00 PM: one long blue tube. Cash. 10% off."
+        },
+        "dialogue": {
+          "place": "CASA FOLIA",
+          "background": "assets/seasons/season_10_rio/locations/casa_folia.webp",
+          "goal": "Find out how the buyer paid.",
+          "how": "Ask each person. Their answers go in your notes.",
+          "guide": "Talk to a person.",
+          "questions": [
+            {
+              "id": "pay",
+              "text": "How did the buyer pay?"
+            },
+            {
+              "id": "when",
+              "text": "When was the tube sold?"
+            },
+            {
+              "id": "card",
+              "text": "What did the card look like?"
+            }
+          ],
+          "witnesses": [
+            {
+              "id": "rita",
+              "name": "Dona Rita",
+              "title": "THE SHOP OWNER",
+              "portrait": "assets/seasons/season_10_rio/characters/rita_base.webp",
+              "description": "a lady with big glasses",
+              "greeting": "Welcome to Casa Folia! Ask me!",
+              "answers": {
+                "pay": {
+                  "line": "Cash. And a school card, for 10% off.",
+                  "thing": "cash and a school card"
+                },
+                "when": {
+                  "line": "Thursday at 5:00 PM. I close at six.",
+                  "thing": "Thursday, 5:00 PM"
+                },
+                "card": {
+                  "line": "I didn't look closely. Sorry!",
+                  "thing": "she did not look"
+                }
+              }
+            },
+            {
+              "id": "davi",
+              "name": "Davi",
+              "title": "RITA'S NEPHEW",
+              "portrait": "assets/seasons/season_10_rio/characters/davi_base.webp",
+              "description": "a boy with a pencil",
+              "greeting": "Oi! I help my aunt here.",
+              "answers": {
+                "pay": {
+                  "line": "Cash, and a school card. 10% off!",
+                  "thing": "cash and a school card"
+                },
+                "when": {
+                  "line": "Thursday, I think. Or was it Wednesday?",
+                  "thing": "he is not sure"
+                },
+                "card": {
+                  "line": "Blue, with a gold star and a little drum.",
+                  "thing": "blue, a gold star, a little drum"
+                }
+              }
+            },
+            {
+              "id": "neide",
+              "name": "Dona Neide",
+              "title": "THE COSTUME MAKER",
+              "portrait": "assets/seasons/season_10_rio/characters/neide_base.webp",
+              "description": "a lady covered in sequins",
+              "greeting": "Shh, I am sewing sequins.",
+              "answers": {
+                "pay": {
+                  "line": "A bank card, I think.",
+                  "thing": "a bank card"
+                },
+                "when": {
+                  "line": "I don't know. I sew all day.",
+                  "thing": "she does not know"
+                },
+                "card": {
+                  "line": "I didn't see any card.",
+                  "thing": "she did not see"
+                }
+              }
+            }
+          ],
+          "deduction": {
+            "topic": "pay",
+            "pair": [
+              "rita.pay",
+              "davi.pay"
+            ],
+            "then": [
+              "rita.when",
+              "davi.card"
+            ],
+            "askLine": "Ask a question.",
+            "anotherLine": "Ask another person.",
+            "readyLine": "Compare two answers.",
+            "compareGoal": "Find two people who agree about the buyer.",
+            "compareHow": "Tap two answers to compare them.",
+            "matchLine": "Both say: cash and a school card.",
+            "offTopicLine": "These answers are not about that.",
+            "checkLine": "How did the buyer pay? Look for it.",
+            "differentLine": "These two say different things.",
+            "retryLine": "Try another pair.",
+            "thenGoal": "When, and what card? Find out.",
+            "thenHow": "Ask Rita about the day. Ask Davi about the card.",
+            "doneLine": "Thursday at 5:00 PM. A blue school card.",
+            "notesLine": "Your witness notes are ready."
+          }
+        },
+        "discovery": {
+          "type": "newLead",
+          "title": "A SCHOOL CARD",
+          "detail": "The buyer showed a samba school card. Which school?"
+        }
+      }
+    },
+    {
+      "missionId": "s10_ep03_m3",
+      "slot": "m3",
+      "placeId": "s10_rio.saara_street",
+      "puzzle": {
+        "paletteId": "picture_choice",
+        "surface": "mission",
+        "engineTable": null,
+        "missionType": "imageChoice",
+        "answerSpec": {
+          "answer": "drum",
+          "options": [
+            {
+              "id": "crown",
+              "label": "Blue card, gold star, little crown",
+              "feedback": "A crown is not a drum. Read Davi's words.",
+              "altText": "a blue card with a gold star and a crown",
+              "picture": "assets/seasons/season_10_rio/cases/case_03/card_crown.webp"
+            },
+            {
+              "id": "silver",
+              "label": "Blue card, silver star, little drum",
+              "feedback": "Davi said a gold star. Look at the star.",
+              "altText": "a blue card with a silver star and a drum",
+              "picture": "assets/seasons/season_10_rio/cases/case_03/card_silver.webp"
+            },
+            {
+              "id": "drum",
+              "label": "Blue card, gold star, little drum",
+              "altText": "a blue card with a gold star and a drum",
+              "picture": "assets/seasons/season_10_rio/objects/school_card.webp"
+            },
+            {
+              "id": "shell",
+              "label": "White card, gold shell, little drum",
+              "feedback": "Davi said blue, with a star.",
+              "altText": "a white card with a gold shell and a drum",
+              "picture": "assets/seasons/season_10_rio/cases/case_03/card_shell.webp"
+            }
+          ]
+        },
+        "assetNeeds": [
+          "s10_rio.asset.c03_card_crown",
+          "s10_rio.asset.c03_card_silver",
+          "s10_rio.asset.ev_school_card",
+          "s10_rio.asset.c03_card_shell"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "A picture choice with the names hidden: the Saara street's Carnival poster wall shows the member cards of four samba schools (made up). They differ only by colour of card and star and by the small picture (drum, crown, shell). Davi's words decide: blue, a gold star, a little drum. Not by colour alone: the drum and the star's shape count too.",
+          "The right picture is e3's (objects/school_card.webp); the three wrong cards are drawn from it.",
+          "Why here: Davi said the card was blue, with a gold star and a little drum (M2). Every samba school has its own card: which one?"
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s10_ep03_c2",
+          "use": "answerDerivation",
+          "note": "Davi: blue, with a gold star and a little drum."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s10_ep03_c3",
+        "evidence": "s10_ep03_e3"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "application",
+        "objective": "다비의 말(Blue, with a gold star and a little drum.)을 읽고 네 삼바 스쿨 카드 중 맞는 카드를 고른다.",
+        "skill": "vocabulary",
+        "expressions": [
+          "a gold star",
+          "a little drum",
+          "a member card"
+        ]
+      },
+      "play": {
+        "title": "Which School Card?",
+        "location": "THE SAARA MARKET",
+        "story": [
+          "Out on the busy Saara street, Duda stops.",
+          "A Carnival poster wall shows school cards.",
+          "\"Every samba school has its own card,\" she says."
+        ],
+        "letterIntro": "Davi said:",
+        "letter": "The card was blue.\nIt had a gold star.\nIt had a little drum on it.",
+        "question": "Which card did the buyer show?",
+        "hints": [
+          "Look at the colour of each card. Then the star.",
+          "Blue card, gold star. Now find the little drum."
+        ],
+        "successMessage": "Blue, a gold star, and a little drum!",
+        "transition": [
+          "Duda pulls out her own card. The same one!",
+          "\"That is our card. Estrela do Morro!\"",
+          "\"Only people of our school have one.\""
+        ],
+        "mapX": 0.4,
+        "mapY": 0.3,
+        "clue": {
+          "title": "An Estrela do Morro Card",
+          "value": "BLUE · GOLD STAR · LITTLE DRUM",
+          "note": "The buyer showed an Estrela do Morro card. Only people of the school have one.",
+          "symbol": "ticket"
+        },
+        "evidence": {
+          "name": "The School Card",
+          "icon": "ticket",
+          "description": "A blue card with a gold star and a drum.",
+          "inscription": "Estrela do Morro. Only for people of the school."
+        },
+        "hideOptionNames": true,
+        "talk": {
+          "speaker": "duda_costa",
+          "portrait": "assets/seasons/season_10_rio/characters/duda_base.webp",
+          "goal": "Think about the card.",
+          "after": {
+            "lines": [
+              {
+                "by": "speaker",
+                "text": "Nossa! That is our school card."
+              },
+              {
+                "by": "speaker",
+                "text": "I have one too. Look!"
+              },
+              {
+                "by": "speaker",
+                "text": "Tourists don't have them. Only school people."
+              },
+              {
+                "by": "detective",
+                "text": "So the buyer is someone of your school."
+              }
+            ]
+          }
+        },
+        "discovery": {
+          "type": "deduction",
+          "title": "OUR OWN SCHOOL CARD",
+          "detail": "The buyer had an Estrela do Morro card. Someone of the school?"
+        }
+      }
+    }
+  ],
+  "final": {
+    "missionId": "s10_ep03_final",
+    "slot": "final",
+    "placeId": "s10_rio.saara_street",
+    "puzzle": {
+      "paletteId": "text_choice",
+      "surface": "finalMission",
+      "engineTable": null,
+      "missionType": "multipleChoice",
+      "answerSpec": {
+        "answer": "school",
+        "options": [
+          {
+            "id": "tourist",
+            "label": "A tourist, by chance",
+            "feedback": "A tourist has no school card. Read your notes."
+          },
+          {
+            "id": "school",
+            "label": "Someone of Estrela do Morro, on Thursday"
+          },
+          {
+            "id": "marmoset",
+            "label": "A marmoset",
+            "feedback": "Marmosets can't buy things! Who showed a card?"
+          },
+          {
+            "id": "rita",
+            "label": "Dona Rita",
+            "feedback": "Rita sold the tube. Who bought it?"
+          }
+        ]
+      },
+      "assetNeeds": [],
+      "status": "ready",
+      "notes": [
+        "Read the case's findings together: the same tube is sold at Casa Folia (c1); it was sold on Thursday at 5:00 PM for cash with a school card (c2); the card is Estrela do Morro's, which only school people have (c3); the swap was on Saturday (said again from Case 02 e4). So someone of the school bought it two days before the trip: it was planned.",
+        "Its transition is the 03→04 handoff: the practice flag lives at the school hall, and tonight (Sunday 7:00 PM) is rehearsal there: who could take it?"
+      ]
+    },
+    "clueInputs": [
+      {
+        "ref": "s10_ep03_c3",
+        "use": "answerDerivation",
+        "note": "An Estrela do Morro card: only school people have one."
+      },
+      {
+        "ref": "s10_ep03_c2",
+        "use": "answerDerivation",
+        "note": "Sold on Thursday at 5:00 PM."
+      },
+      {
+        "ref": "s10_ep02_e4",
+        "use": "textMention",
+        "note": "The swap was on Saturday at the bench."
+      }
+    ],
+    "clueOutputs": {
+      "evidence": "s10_ep03_e4"
+    },
+    "learning": {
+      "dependency": "essential",
+      "level": "application",
+      "objective": "메모(It was sold on Thursday. Only school people have that card.)를 읽고, 두 번째 통을 산 사람이 학교 사람이며 미리 계획했다는 것을 고른다.",
+      "skill": "sentenceMeaning",
+      "expressions": [
+        "two days before",
+        "only school people",
+        "by chance"
+      ]
+    },
+    "play": {
+      "title": "Who Bought the Second Tube?",
+      "location": "THE SAARA MARKET",
+      "story": [
+        "Drums play somewhere down the busy street.",
+        "Dona Celeste holds the school card tight.",
+        "\"Who bought that tube?\" she whispers."
+      ],
+      "letterIntro": "Your notes:",
+      "letter": "Casa Folia sells the same blue tube.\nOne was sold on Thursday at 5:00 PM.\nThe buyer showed an Estrela do Morro card.\nOnly school people have that card.\nThe swap at Urca Hill was on Saturday.\nThat is two days later.",
+      "question": "Who bought the second tube?",
+      "hints": [
+        "Who has an Estrela do Morro card?",
+        "Thursday, then the swap on Saturday. By chance, or planned?"
+      ],
+      "successMessage": "Someone of Estrela do Morro planned it!",
+      "transition": [
+        "Someone of the school planned the swap.",
+        "They bought the tube two days before.",
+        "And they had Bia's practice flag.",
+        "Dona Celeste: \"It lives at our hall. Rehearsal is tonight at seven!\""
+      ],
+      "mapX": 0.4,
+      "mapY": 0.3,
+      "evidence": {
+        "name": "Planned by Someone of the School",
+        "icon": "key",
+        "description": "Someone with our school card bought it on Thursday. The swap came two days later.",
+        "inscription": "Not a tourist. Not by chance."
+      },
+      "ending": [
+        {
+          "by": "speaker",
+          "text": "Someone of my own school? No!",
+          "speaker": "celeste_moreira",
+          "portrait": "assets/seasons/season_10_rio/characters/celeste_base.webp"
+        },
+        {
+          "by": "speaker",
+          "text": "And they had our practice flag, too.",
+          "speaker": "duda_costa",
+          "portrait": "assets/seasons/season_10_rio/characters/duda_base.webp"
+        },
+        {
+          "by": "detective",
+          "text": "They bought the tube two days before. A plan.",
+          "evidence": "s10_ep03_e4"
+        },
+        {
+          "by": "speaker",
+          "text": "The practice flag lives in the costume room!",
+          "speaker": "kaua_silva",
+          "portrait": "assets/seasons/season_10_rio/characters/kaua_base.webp"
+        },
+        {
+          "by": "speaker",
+          "text": "Everyone comes to rehearsal tonight. Come at seven.",
+          "speaker": "celeste_moreira",
+          "portrait": "assets/seasons/season_10_rio/characters/celeste_base.webp"
+        },
+        {
+          "by": "narrator",
+          "text": "Who could take the practice flag from the hall?"
+        }
+      ]
+    }
+  },
+  "hook": "Masks, feathers, sequins, and one blue tube sold on Thursday!",
+  "learningGoal": {
+    "title": "Place words, agreeing answers, describing a card",
+    "titleKo": "위치 말(on/in/under)·같은 진술 찾기·카드 묘사 읽기"
+  },
+  "play": {
+    "objectives": [
+      "Find the same tube in the back room.",
+      "Find out how the buyer paid.",
+      "Find which school card the buyer showed.",
+      "Find who bought the second tube."
+    ],
+    "intro": [
+      "Sunday morning. The parade is in seven days.",
+      "The Saara market is busy before Carnival.",
+      "Masks, feathers and sequins shine everywhere.",
+      "The price sticker came from Casa Folia.",
+      "Over one door hangs a big gold sun mask.",
+      "Dona Rita waves you in. \"Bom dia!\""
+    ],
+    "caseSummary": "Casa Folia sells the same blue tube. One was sold on Thursday at 5:00 PM. The buyer paid cash and showed a school card. It was blue, with a gold star and a drum. That is the Estrela do Morro card. Someone of the school planned the swap.",
+    "place": "THE SAARA MARKET",
+    "keyWords": [
+      "shop",
+      "tube",
+      "card",
+      "cash",
+      "planned"
+    ],
+    "glossary": {
+      "samba": "삼바(브라질 춤과 음악)",
+      "school": "학교; 삼바 스쿨(삼바 팀)",
+      "flag": "깃발",
+      "gold": "금, 금색",
+      "star": "별",
+      "tube": "긴 통",
+      "lid": "뚜껑",
+      "sticker": "스티커",
+      "price": "가격",
+      "peeled": "떼어 냈다",
+      "mask": "가면",
+      "masks": "가면들",
+      "shop": "가게",
+      "market": "시장",
+      "saara": "사아라(리우의 큰 시장)",
+      "downtown": "시내",
+      "folia": "폴리아(축제의 흥, 가게 이름)",
+      "casa": "집(포르투갈어, 가게 이름 Casa Folia)",
+      "feather": "깃털",
+      "swap": "바꿔치기",
+      "practice": "연습",
+      "bench": "벤치, 긴 의자",
+      "urca": "우르카(슈가로프 옆 언덕)",
+      "hill": "언덕",
+      "bought": "샀다(buy의 과거)",
+      "sold": "팔았다(sell의 과거)",
+      "nossa": "우와!(포르투갈어)",
+      "bora": "가자!(포르투갈어)",
+      "obrigada": "고마워요(포르투갈어, 여자가 말할 때)",
+      "obrigado": "고마워요(포르투갈어, 남자가 말할 때)",
+      "dona": "~부인(포르투갈어 존칭)",
+      "witness": "목격자",
+      "agree": "의견이 같다",
+      "compare": "비교하다",
+      "planned": "계획했다",
+      "plan": "계획",
+      "someone": "누군가",
+      "carnival": "카니발(브라질 축제)",
+      "parade": "퍼레이드, 행진",
+      "marmoset": "마모셋(작은 원숭이)",
+      "monkey": "원숭이",
+      "kiosk": "매점, 가판대",
+      "tamborim": "탐보림(작은 손북)",
+      "detective": "탐정",
+      "new": "새",
+      "same": "같은",
+      "different": "다른",
+      "own": "자기 자신의",
+      "came": "왔다(came from ~에서 왔다)",
+      "found": "찾았다(find의 과거)",
+      "saw": "보았다(see의 과거)",
+      "took": "찍었다, 가져갔다(take의 과거)",
+      "put": "놓다, 붙이다(과거도 put)",
+      "went": "갔다(go의 과거)",
+      "busy": "바쁜",
+      "sunday": "일요일",
+      "morning": "아침",
+      "sequin": "반짝이 장식(스팽글)",
+      "boa": "깃털 목도리",
+      "shelf": "선반",
+      "shelves": "선반들",
+      "tin": "깡통, 작은 통",
+      "sales": "판매",
+      "book": "책, 장부",
+      "desk": "책상",
+      "counter": "계산대",
+      "storeroom": "창고",
+      "weak": "약한",
+      "light": "불빛; 가벼운",
+      "thursday": "목요일",
+      "closed": "닫았다",
+      "close": "닫다",
+      "closing": "닫는",
+      "cash": "현금",
+      "card": "카드",
+      "off": "할인(10% off 10% 할인)",
+      "bank": "은행",
+      "sewing": "바느질하기",
+      "nephew": "조카",
+      "costume": "의상",
+      "maker": "만드는 사람",
+      "crown": "왕관",
+      "shell": "조개껍데기",
+      "silver": "은색",
+      "drum": "북",
+      "little": "작은",
+      "poster": "포스터",
+      "wall": "벽",
+      "window": "창문",
+      "member": "회원",
+      "tourist": "관광객",
+      "chance": "우연(by chance 우연히)",
+      "before": "~전에",
+      "trip": "여행, 이동",
+      "days": "날들",
+      "seven": "7, 일곱",
+      "hurry": "서두름",
+      "hold": "들다",
+      "holds": "들고 있다",
+      "held": "들었다(hold의 과거)",
+      "knew": "알았다(know의 과거)",
+      "shine": "빛나다",
+      "shines": "빛난다",
+      "everywhere": "어디에나",
+      "waves": "손을 흔든다",
+      "wave": "손을 흔들다; 물결",
+      "pay": "돈을 내다",
+      "paid": "냈다(pay의 과거)",
+      "buyer": "산 사람, 구매자",
+      "buy": "사다",
+      "sell": "팔다",
+      "look": "보다; 모습",
+      "hall": "회관, 강당",
+      "rehearsal": "리허설, 연습",
+      "tonight": "오늘 밤",
+      "lives": "산다; (물건이) 놓여 있다",
+      "box": "상자",
+      "everyone": "모두",
+      "top": "꼭대기, 맨 위",
+      "red": "빨간색",
+      "find": "찾다",
+      "finds": "찾은 것들",
+      "search": "찾다, 수색하다",
+      "kind": "종류",
+      "lighter": "더 연한",
+      "note": "메모",
+      "sun": "해, 태양",
+      "only": "오직, ~만",
+      "people": "사람들",
+      "wrong": "틀린",
+      "luck": "행운",
+      "whose": "누구의",
+      "frowns": "얼굴을 찌푸린다",
+      "cheap": "싼",
+      "pretty": "예쁜",
+      "swapped": "바꿔치기했다",
+      "aunt": "이모, 고모",
+      "colour": "색깔",
+      "covered": "덮인",
+      "glasses": "안경",
+      "glue": "풀, 접착제",
+      "hangs": "매달려 있다",
+      "lady": "부인, 여성",
+      "later": "나중에",
+      "leads": "이어진다",
+      "matches": "맞다, 일치하다",
+      "owner": "주인",
+      "pencil": "연필",
+      "pulls": "꺼낸다",
+      "remembers": "기억한다",
+      "sale": "판매",
+      "sew": "바느질하다",
+      "shh": "쉿",
+      "smells": "냄새가 난다",
+      "smiles": "미소 짓는다",
+      "somewhere": "어딘가에",
+      "swapper": "바꿔치기한 사람",
+      "taken": "가져가진(take의 과거분사)",
+      "tight": "꽉",
+      "tiny": "아주 작은",
+      "welcome": "환영합니다",
+      "whispers": "속삭인다",
+      "estrela": "별(포르투갈어, 학교 이름)",
+      "morro": "언덕(포르투갈어, 학교 이름)",
+      "bom": "좋은(포르투갈어, Bom dia! 좋은 아침!)",
+      "dia": "날, 아침(포르투갈어, Bom dia!)",
+      "oi": "안녕(포르투갈어)",
+      "phone": "휴대폰",
+      "apron": "앞치마",
+      "grin": "활짝 웃음",
+      "help": "돕다"
+    }
+  },
+  "notes": [
+    "Season 10 Case 03 (planned, not generated). Facts from CASE_CONTRACT.md: Casa Folia (gold sun mask over the door, Dona Rita) sold one long blue flag tube on Thursday at 5:00 PM, cash, 10% off with a blue school card with a gold star and a little drum (Estrela do Morro); Rita closes at 6:00 PM.",
+    "Gives: c1 THE SAME TUBE (M1), c2 THURSDAY 5:00 PM, A SCHOOL CARD (M2), c3 AN ESTRELA DO MORRO CARD (M3); e1 A New Blue Tube, e2 Rita's Sales Book, e3 The School Card (objects/school_card.webp), e4 Planned by Someone of the School.",
+    "Takes from Case 02: c2 and e2 (the price sticker), e4 (the swap). Nothing from further back: the wrong tube's look is said again in Rita's note.",
+    "Rita did not read the card's word (FRIEND); Case 08 finds it on the receipt. Culture in the play: the Saara market before Carnival, masks, sequins, feather boas, Bom dia, Oi.",
+    "Causal links: Case 02 (the sticker says Casa Folia) → M1 (search the back room: the same tube; the sales book) → M2 (the book shows one sale: who bought it? cash + school card) → M3 (which school card: Estrela do Morro) → final (someone of the school planned it) → Case 04 (the practice flag lives at the hall; rehearsal tonight)."
+  ]
+}

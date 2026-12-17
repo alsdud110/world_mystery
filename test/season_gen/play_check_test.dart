@@ -13,9 +13,9 @@ import '../../tool/season_gen/play_check.dart';
 /// content, on the sandbox plans and on changed copies of them. A plan with
 /// no words written still keeps its format and structure.
 void main() {
-  const seasonDir = 'content_pipeline/seasons/s9_sandbox';
+  const seasonDir = 'content_pipeline/seasons/s99_sandbox';
   final seasonJson = PlanFiles.readJson('$seasonDir/season.plan.json') as Map<String, Object?>;
-  final caseJson = PlanFiles.readJson('$seasonDir/cases/s9_ep01/case.plan.json') as Map<String, Object?>;
+  final caseJson = PlanFiles.readJson('$seasonDir/cases/s99_ep01/case.plan.json') as Map<String, Object?>;
   final season = SeasonPlan.fromJson(seasonJson);
 
   Map<String, Object?> copy(Map<String, Object?> json) => jsonDecode(jsonEncode(json)) as Map<String, Object?>;
@@ -47,7 +47,7 @@ void main() {
     expect(PlanFiles.loadCasePlan('${tmp.path}/case.plan.json').toJson(), plan.toJson());
     expect(PlanFiles.loadSeasonPlan('${tmp.path}/season.plan.json').toJson(), season.toJson());
     String onDisk(String path) => File(path).readAsStringSync().replaceAll('\r\n', '\n');
-    expect(onDisk('${tmp.path}/case.plan.json'), onDisk('$seasonDir/cases/s9_ep01/case.plan.json'), reason: 'the canonical form');
+    expect(onDisk('${tmp.path}/case.plan.json'), onDisk('$seasonDir/cases/s99_ep01/case.plan.json'), reason: 'the canonical form');
     expect(onDisk('${tmp.path}/season.plan.json'), onDisk('$seasonDir/season.plan.json'), reason: 'the canonical form');
   });
 
@@ -127,7 +127,7 @@ void main() {
 
   // STEP 3-13: puzzles played on pictures (the sandbox's Case 03).
   group('scenes and picture options', () {
-    final scened = PlanFiles.readJson('$seasonDir/cases/s9_ep03/case.plan.json') as Map<String, Object?>;
+    final scened = PlanFiles.readJson('$seasonDir/cases/s99_ep03/case.plan.json') as Map<String, Object?>;
     List<String> on(void Function(Map<String, Object?> c) change) =>
         [for (final i in PlayCheck.casePlan(CasePlan.fromJson(copy(scened)..let(change)), season)) '[${i.code}] ${i.path}'];
     Map<String, Object?> scene(Map<String, Object?> j, int i, String key) => words(j, i)[key] as Map<String, Object?>;
@@ -213,7 +213,7 @@ void main() {
 
   // STEP 3-13B: the story around the puzzles (the sandbox's Case 02).
   group('the story around the puzzles', () {
-    final storyJson = PlanFiles.readJson('$seasonDir/cases/s9_ep02/case.plan.json') as Map<String, Object?>;
+    final storyJson = PlanFiles.readJson('$seasonDir/cases/s99_ep02/case.plan.json') as Map<String, Object?>;
     Map<String, Object?> fin(Map<String, Object?> c) => (c['final'] as Map<String, Object?>)['play'] as Map<String, Object?>;
     Map<String, Object?> talk(Map<String, Object?> c, int i) => words(c, i)['talk'] as Map<String, Object?>;
     Map<String, Object?> found(Map<String, Object?> c, int i) => words(c, i)['discovery'] as Map<String, Object?>;
@@ -298,7 +298,7 @@ void main() {
       });
 
       test('evidence not held, a step unknown or given twice, one card, are refused as in a talk played alone', () {
-        expect(on((c) => finalTalk(c, [shown('one', 's9_ep03_e1')])), ['[talk_evidence_unheld] \$.final.play.talk.before.presents[0].accepted']);
+        expect(on((c) => finalTalk(c, [shown('one', 's99_ep03_e1')])), ['[talk_evidence_unheld] \$.final.play.talk.before.presents[0].accepted']);
         expect(on((c) => finalTalk(c, [shown('one', held(c, 0), requires: ['nobody'])])), ['[scene_invalid] \$.final.play.talk.before.presents[0].requires']);
         expect(on((c) => finalTalk(c, [shown('one', held(c, 0), offered: [held(c, 0)])])), ['[scene_invalid] \$.final.play.talk.before.presents[0].offered']);
         expect(on((c) => finalTalk(c, [shown('one', held(c, 0)), shown('one', held(c, 1))])), hasLength(1));
@@ -313,9 +313,9 @@ void main() {
       expect(on((c) => talk(c, 0)['speaker'] = 'mrs_lee'), ['[play_story_person] \$.missions[0].play.talk.speaker']);
       expect(on((c) => line(c, 0).remove('speaker')), ['[play_field_missing] \$.final.play.ending[0].speaker']);
       expect(on((c) => line(c, 3)['speaker'] = 'ms_rosa'), ['[play_range] \$.final.play.ending[3].speaker']);
-      expect(on((c) => line(c, 1)['evidence'] = 's9_ep03_e1'), ['[play_range] \$.final.play.ending[1].evidence'], reason: 'a later case');
-      expect(on((c) => line(c, 1)['evidence'] = 's9_ep02_e9'), ['[play_range] \$.final.play.ending[1].evidence'], reason: 'none of the case');
-      expect(on((c) => line(c, 1)['evidence'] = 's9_ep01_e2'), isEmpty, reason: 'an earlier case: in the notebook');
+      expect(on((c) => line(c, 1)['evidence'] = 's99_ep03_e1'), ['[play_range] \$.final.play.ending[1].evidence'], reason: 'a later case');
+      expect(on((c) => line(c, 1)['evidence'] = 's99_ep02_e9'), ['[play_range] \$.final.play.ending[1].evidence'], reason: 'none of the case');
+      expect(on((c) => line(c, 1)['evidence'] = 's99_ep01_e2'), isEmpty, reason: 'an earlier case: in the notebook');
       // A face not drawn yet is the story's (STEP 3-15A): said, never stopping the case.
       expect(on((c) => talk(c, 0)['portrait'] = 'assets/sandbox/not_made.png'), ['[story_picture_missing] \$.missions[0].play.talk.portrait']);
       expect(on((c) => line(c, 0)['portrait'] = 'assets/sandbox/not_made.png'), ['[story_picture_missing] \$.final.play.ending[0].portrait']);

@@ -18,7 +18,7 @@ A season planned with `tool/season_planner` (STEP 3-11) also has
 `assets.manifest.json` (its pictures, planned) and `planning/` (its brief,
 story bible and quality report): see `tool/season_planner/README.md`.
 
-- `s9_sandbox`: the pipeline's trial cases (STEP 3-6 to 3-9).
+- `s99_sandbox`: the pipeline's trial cases (STEP 3-6 to 3-9).
 - `s3_rome`: "The Broken Map of Rome", Season 3: all twelve cases planned by
   Claude Code, drawn by the asset pipeline and in the game since the Rome
   integration (`lib/data/generated/s3_rome/`, `tool/season_factory/`).

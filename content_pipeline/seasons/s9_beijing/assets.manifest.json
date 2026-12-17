@@ -1,0 +1,3110 @@
+{
+  "schemaVersion": 1,
+  "seasonId": "s9_beijing",
+  "assetRoot": "assets/seasons/season_09_beijing",
+  "model": "gpt-image-2",
+  "quality": "medium",
+  "seasonStyles": [
+    {
+      "id": "beijing_scene",
+      "kind": "scene",
+      "size": "1536x1024",
+      "background": "opaque",
+      "text": "Storybook illustration for a children's detective mystery game (ages 8-12): bright, warm, inviting and gently mysterious, never scary. No text, letters, numbers, signatures, watermarks or logos anywhere in the image. Style: soft watercolour and ink like a fine travel sketchbook, clean line work, flat areas of colour with light washes, soft paper grain; Beijing winter colours of lantern red, imperial gold, jade green, grey brick and snow white, with warm lamp light at night; bright natural light with soft shadows; clear perspective; full-bleed composition with no border."
+    }
+  ],
+  "assets": [
+    {
+      "assetId": "s9_beijing.asset.teahouse_hall",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s9_beijing.teahouse_hall",
+      "caseIds": [
+        "s9_ep01",
+        "s9_ep06",
+        "s9_ep09"
+      ],
+      "description": "The inside of an old Beijing tea house in a hutong courtyard house on a winter evening",
+      "prompt": "The inside of an old Beijing tea house in a hutong courtyard house on a winter evening: dark wooden beams with red paper lanterns, a small wooden stage with a red curtain at the back, square wooden tea tables with blue and white teacups, a big red drum on a stand, a red front door. Warm, cosy, nobody there. Bright, inviting, a little mysterious; no people unless said. No letters, numbers or writing anywhere.",
+      "stylePreset": "beijing_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/locations/teahouse_hall.webp",
+      "references": [],
+      "status": "planned"
+    },
+    {
+      "assetId": "s9_beijing.asset.teahouse_courtyard",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s9_beijing.teahouse_courtyard",
+      "caseIds": [
+        "s9_ep02",
+        "s9_ep09"
+      ],
+      "description": "The square courtyard of an old Beijing courtyard house on a winter morning after light snow",
+      "prompt": "The square courtyard of an old Beijing courtyard house on a winter morning after light snow: grey tiled roofs with snow, red wooden doors and windows on four sides, red lanterns, a bare plum tree with a few pink buds in the middle, a small wooden shed in one corner, white snow on the ground. Bright, inviting, a little mysterious; no people unless said. No letters, numbers or writing anywhere.",
+      "stylePreset": "beijing_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/locations/teahouse_courtyard.webp",
+      "references": [],
+      "status": "planned"
+    },
+    {
+      "assetId": "s9_beijing.asset.costume_shed",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s9_beijing.costume_shed",
+      "caseIds": [
+        "s9_ep02"
+      ],
+      "description": "The inside of a small, dim wooden shed in a Beijing courtyard, lit by the morning light from its open door",
+      "prompt": "The inside of a small, dim wooden shed in a Beijing courtyard, lit by the morning light from its open door: wooden shelves, a bench, a red trunk, a big red drum, brass cymbals, dusty and quiet. Bright, inviting, a little mysterious; no people unless said. No letters, numbers or writing anywhere.",
+      "stylePreset": "beijing_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/locations/costume_shed.webp",
+      "references": [],
+      "status": "planned"
+    },
+    {
+      "assetId": "s9_beijing.asset.tao_room",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s9_beijing.tao_room",
+      "caseIds": [
+        "s9_ep04"
+      ],
+      "description": "A young man's small bedroom in an old Beijing courtyard house",
+      "prompt": "A young man's small bedroom in an old Beijing courtyard house: a neat bed with a red blanket, a desk by a paper lattice window, lion dance shoes by the bed, old family photos on the wall, a winter afternoon light. Bright, inviting, a little mysterious; no people unless said. No letters, numbers or writing anywhere.",
+      "stylePreset": "beijing_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/locations/tao_room.webp",
+      "references": [],
+      "status": "planned"
+    },
+    {
+      "assetId": "s9_beijing.asset.teahouse_kitchen",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s9_beijing.teahouse_kitchen",
+      "caseIds": [
+        "s9_ep09"
+      ],
+      "description": "A busy old tea house kitchen in Beijing",
+      "prompt": "A busy old tea house kitchen in Beijing: a big round steamer of dumplings, a wooden table dusted with flour, a kettle on the stove, a round wall clock, copper pots, steam in warm light. Bright, inviting, a little mysterious; no people unless said. No letters, numbers or writing anywhere.",
+      "stylePreset": "beijing_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/locations/teahouse_kitchen.webp",
+      "references": [],
+      "status": "planned"
+    },
+    {
+      "assetId": "s9_beijing.asset.liulichang_street",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s9_beijing.liulichang_street",
+      "caseIds": [
+        "s9_ep03"
+      ],
+      "description": "Liulichang Culture Street in Beijing on a cold winter afternoon",
+      "prompt": "Liulichang Culture Street in Beijing on a cold winter afternoon: two-storey old shops with grey tiles and painted red and green beams, shop fronts selling brushes, ink stones, paper and seals, blank wooden shop signs, a few red lanterns, a light dusting of snow. Bright, inviting, a little mysterious; no people unless said. No letters, numbers or writing anywhere.",
+      "stylePreset": "beijing_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/locations/liulichang_street.webp",
+      "references": [],
+      "status": "planned"
+    },
+    {
+      "assetId": "s9_beijing.asset.zhou_shop",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s9_beijing.zhou_shop",
+      "caseIds": [
+        "s9_ep03",
+        "s9_ep04"
+      ],
+      "description": "The inside of a small old seal-carving shop on Liulichang, Beijing",
+      "prompt": "The inside of a small old seal-carving shop on Liulichang, Beijing: a wooden desk by the window with carving knives, small stone blocks and a red ink pad, glass cases of carved seals, scrolls on the wall, warm lamp light on a winter afternoon. Bright, inviting, a little mysterious; no people unless said. No letters, numbers or writing anywhere.",
+      "stylePreset": "beijing_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/locations/zhou_shop.webp",
+      "references": [],
+      "status": "planned"
+    },
+    {
+      "assetId": "s9_beijing.asset.wall_walk",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s9_beijing.wall_walk",
+      "caseIds": [
+        "s9_ep05"
+      ],
+      "description": "The Great Wall at Mutianyu on a bright winter morning",
+      "prompt": "The Great Wall at Mutianyu on a bright winter morning: the stone wall winds up and down green-grey mountains with a light dusting of snow, square watchtowers along it, a cable car line far below, blue sky. Bright, inviting, a little mysterious; no people unless said. No letters, numbers or writing anywhere.",
+      "stylePreset": "beijing_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/locations/wall_walk.webp",
+      "references": [],
+      "status": "planned"
+    },
+    {
+      "assetId": "s9_beijing.asset.tower_twenty",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s9_beijing.tower_twenty",
+      "caseIds": [
+        "s9_ep05"
+      ],
+      "description": "Inside the top of a stone watchtower of the Great Wall at Mutianyu in winter",
+      "prompt": "Inside the top of a stone watchtower of the Great Wall at Mutianyu in winter: arched windows looking out on snowy mountains, worn grey bricks, a small pine tree growing beside the tower door, cold blue sky. Bright, inviting, a little mysterious; no people unless said. No letters, numbers or writing anywhere.",
+      "stylePreset": "beijing_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/locations/tower_twenty.webp",
+      "references": [],
+      "status": "planned"
+    },
+    {
+      "assetId": "s9_beijing.asset.grand_stage",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s9_beijing.grand_stage",
+      "caseIds": [
+        "s9_ep07"
+      ],
+      "description": "Backstage at the old Grand Theatre of the Summer Palace in Beijing in winter",
+      "prompt": "Backstage at the old Grand Theatre of the Summer Palace in Beijing in winter: a three-storey painted wooden opera stage seen from the side, red pillars, painted beams, racks of colourful Beijing opera costumes, a big wooden prop trunk, warm lamps. Bright, inviting, a little mysterious; no people unless said. No letters, numbers or writing anywhere.",
+      "stylePreset": "beijing_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/locations/grand_stage.webp",
+      "references": [],
+      "status": "planned"
+    },
+    {
+      "assetId": "s9_beijing.asset.long_corridor",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s9_beijing.long_corridor",
+      "caseIds": [
+        "s9_ep07"
+      ],
+      "description": "The Long Corridor of the Summer Palace in Beijing in winter",
+      "prompt": "The Long Corridor of the Summer Palace in Beijing in winter: a long covered wooden walkway with red pillars and green railings, every beam above painted with small colourful pictures, the frozen white lake on one side. Bright, inviting, a little mysterious; no people unless said. No letters, numbers or writing anywhere.",
+      "stylePreset": "beijing_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/locations/long_corridor.webp",
+      "references": [],
+      "status": "planned"
+    },
+    {
+      "assetId": "s9_beijing.asset.panda_house",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s9_beijing.panda_house",
+      "caseIds": [
+        "s9_ep08"
+      ],
+      "description": "The Panda House at Beijing Zoo on a cold sunny winter day",
+      "prompt": "The Panda House at Beijing Zoo on a cold sunny winter day: an outdoor yard with wooden climbing frames, rocks and bamboo, two giant pandas eating bamboo, a low glass fence with children watching, bare trees. Bright, inviting, a little mysterious; no people unless said. No letters, numbers or writing anywhere.",
+      "stylePreset": "beijing_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/locations/panda_house.webp",
+      "references": [],
+      "status": "planned"
+    },
+    {
+      "assetId": "s9_beijing.asset.temple_park",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s9_beijing.temple_park",
+      "caseIds": [
+        "s9_ep10"
+      ],
+      "description": "The park of the Temple of Heaven in Beijing on an early winter morning",
+      "prompt": "The park of the Temple of Heaven in Beijing on an early winter morning: the round blue-roofed Hall of Prayer on its white marble terraces in the distance, old cypress trees, older people doing tai chi, a kite in the sky, soft morning light. Bright, inviting, a little mysterious; no people unless said. No letters, numbers or writing anywhere.",
+      "stylePreset": "beijing_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/locations/temple_park.webp",
+      "references": [],
+      "status": "planned"
+    },
+    {
+      "assetId": "s9_beijing.asset.echo_wall",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s9_beijing.echo_wall",
+      "caseIds": [
+        "s9_ep10"
+      ],
+      "description": "The Echo Wall at the Temple of Heaven in Beijing in winter morning light",
+      "prompt": "The Echo Wall at the Temple of Heaven in Beijing in winter morning light: a smooth round grey brick wall with blue glazed tiles on top, circling a courtyard with a small round blue-roofed hall in the middle, stone paths, quiet. Bright, inviting, a little mysterious; no people unless said. No letters, numbers or writing anywhere.",
+      "stylePreset": "beijing_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/locations/echo_wall.webp",
+      "references": [],
+      "status": "planned"
+    },
+    {
+      "assetId": "s9_beijing.asset.houhai_lanterns",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s9_beijing.houhai_lanterns",
+      "caseIds": [
+        "s9_ep11"
+      ],
+      "description": "Houhai Lake in Beijing on Lantern Festival night",
+      "prompt": "Houhai Lake in Beijing on Lantern Festival night: the frozen lake under a full moon, hundreds of glowing red and gold lanterns along the shore, lantern stalls, an old stone bridge, a small open-air stage with red curtains. Bright, inviting, a little mysterious; no people unless said. No letters, numbers or writing anywhere.",
+      "stylePreset": "beijing_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/locations/houhai_lanterns.webp",
+      "references": [],
+      "status": "planned"
+    },
+    {
+      "assetId": "s9_beijing.asset.lantern_tent",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s9_beijing.lantern_tent",
+      "caseIds": [
+        "s9_ep11"
+      ],
+      "description": "The inside of a red canvas tent behind an open-air stage at night, lit by red lanterns",
+      "prompt": "The inside of a red canvas tent behind an open-air stage at night, lit by red lanterns: a mirror table, Beijing opera costumes on a rail, a long wooden case on a bench, quiet. Bright, inviting, a little mysterious; no people unless said. No letters, numbers or writing anywhere.",
+      "stylePreset": "beijing_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/locations/lantern_tent.webp",
+      "references": [],
+      "status": "planned"
+    },
+    {
+      "assetId": "s9_beijing.asset.palace_exhibition",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s9_beijing.palace_exhibition",
+      "caseIds": [
+        "s9_ep12"
+      ],
+      "description": "A hall of the Palace Museum in the Forbidden City in winter",
+      "prompt": "A hall of the Palace Museum in the Forbidden City in winter: red walls, golden roof beams painted blue and green, glass display cases on red stands, soft light, a snowy courtyard through the open doors. Bright, inviting, a little mysterious; no people unless said. No letters, numbers or writing anywhere.",
+      "stylePreset": "beijing_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/locations/palace_exhibition.webp",
+      "references": [],
+      "status": "planned"
+    },
+    {
+      "assetId": "s9_beijing.asset.palace_archive",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s9_beijing.palace_archive",
+      "caseIds": [
+        "s9_ep12"
+      ],
+      "description": "A quiet archive room of the Palace Museum in Beijing",
+      "prompt": "A quiet archive room of the Palace Museum in Beijing: tall wooden shelves of old boxes and books, a long wooden table with a green lamp, two old papers laid flat, winter light from a lattice window. Bright, inviting, a little mysterious; no people unless said. No letters, numbers or writing anywhere.",
+      "stylePreset": "beijing_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/locations/palace_archive.webp",
+      "references": [],
+      "status": "planned"
+    },
+    {
+      "assetId": "s9_beijing.asset.char_mei_base",
+      "type": "character",
+      "use": "puzzle",
+      "subject": "li_mei",
+      "caseIds": [
+        "s9_ep01",
+        "s9_ep02",
+        "s9_ep03",
+        "s9_ep04",
+        "s9_ep05",
+        "s9_ep06",
+        "s9_ep07",
+        "s9_ep08",
+        "s9_ep09",
+        "s9_ep10",
+        "s9_ep11",
+        "s9_ep12"
+      ],
+      "description": "Li Mei, University student and kite flyer, the detective's friend in Beijing.",
+      "prompt": "A Chinese woman of nineteen, a black ponytail with a red ribbon, bright eyes, a red padded winter jacket over a white jumper, blue jeans, a small swallow-shaped kite tucked under one arm, a warm smile.",
+      "stylePreset": "character",
+      "width": 1024,
+      "height": 1536,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/characters/mei_base.webp",
+      "references": [],
+      "status": "planned",
+      "pose": "base",
+      "notes": [
+        "Shown by the generated content: a witness of a talk or the face of a talk or an ending."
+      ]
+    },
+    {
+      "assetId": "s9_beijing.asset.char_nainai_base",
+      "type": "character",
+      "use": "puzzle",
+      "subject": "wang_nainai",
+      "caseIds": [
+        "s9_ep01",
+        "s9_ep02",
+        "s9_ep04",
+        "s9_ep06",
+        "s9_ep09",
+        "s9_ep11",
+        "s9_ep12"
+      ],
+      "description": "Grandma Wang, Owner of the Red Lantern Tea House, keeper of the Jade Dragon Seal.",
+      "prompt": "A Chinese grandmother of seventy-five, short grey hair with a jade hairpin, round kind face, a red padded jacket with knot buttons, black trousers, cloth shoes, a small teapot in her hands.",
+      "stylePreset": "character",
+      "width": 1024,
+      "height": 1536,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/characters/nainai_base.webp",
+      "references": [],
+      "status": "planned",
+      "pose": "base",
+      "notes": [
+        "Shown by the generated content: a witness of a talk or the face of a talk or an ending."
+      ]
+    },
+    {
+      "assetId": "s9_beijing.asset.char_song_base",
+      "type": "character",
+      "use": "puzzle",
+      "subject": "song_wen",
+      "caseIds": [
+        "s9_ep01",
+        "s9_ep07",
+        "s9_ep09",
+        "s9_ep10",
+        "s9_ep11",
+        "s9_ep12"
+      ],
+      "description": "Song Wen, Beijing opera actor who plays the Monkey King, secretly the one who took the seal.",
+      "prompt": "A Chinese man of forty-eight, slim and strong, short black hair, a neat small beard, a long dark blue scholar's coat over his practice clothes, a thin red string bracelet on his left wrist, a golden opera staff in one hand.",
+      "stylePreset": "character",
+      "width": 1024,
+      "height": 1536,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/characters/song_base.webp",
+      "references": [],
+      "status": "planned",
+      "pose": "base",
+      "notes": [
+        "Shown by the generated content: a witness of a talk or the face of a talk or an ending."
+      ]
+    },
+    {
+      "assetId": "s9_beijing.asset.char_tao_base",
+      "type": "character",
+      "use": "puzzle",
+      "subject": "wang_tao",
+      "caseIds": [
+        "s9_ep01",
+        "s9_ep02",
+        "s9_ep04",
+        "s9_ep05",
+        "s9_ep06",
+        "s9_ep09",
+        "s9_ep11",
+        "s9_ep12"
+      ],
+      "description": "Tao, Grandma Wang's grandson, the head of the lion in the lion dance; first a suspect, then a helper.",
+      "prompt": "A Chinese young man of twenty-two, messy black hair, a long green knitted scarf, a red puffer jacket, black trousers, lion dance shoes with red pompoms.",
+      "stylePreset": "character",
+      "width": 1024,
+      "height": 1536,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/characters/tao_base.webp",
+      "references": [],
+      "status": "planned",
+      "pose": "base",
+      "notes": [
+        "Shown by the generated content: a witness of a talk or the face of a talk or an ending."
+      ]
+    },
+    {
+      "assetId": "s9_beijing.asset.char_lin_base",
+      "type": "character",
+      "use": "puzzle",
+      "subject": "lin_fang",
+      "caseIds": [
+        "s9_ep01",
+        "s9_ep08",
+        "s9_ep10",
+        "s9_ep12"
+      ],
+      "description": "Lin Fang, Curator at the Palace Museum, planning the New Year show \"Dragons of the Palace\"; Song Wen's cousin.",
+      "prompt": "A Chinese woman of thirty-five, a neat black bob, round glasses, a long grey wool coat, a pale blue scarf, a grey museum bag over her shoulder.",
+      "stylePreset": "character",
+      "width": 1024,
+      "height": 1536,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/characters/lin_base.webp",
+      "references": [],
+      "status": "planned",
+      "pose": "base",
+      "notes": [
+        "Shown by the generated content: a witness of a talk or the face of a talk or an ending."
+      ]
+    },
+    {
+      "assetId": "s9_beijing.asset.char_zhou_base",
+      "type": "character",
+      "use": "puzzle",
+      "subject": "zhou_ming",
+      "caseIds": [
+        "s9_ep03",
+        "s9_ep04"
+      ],
+      "description": "Master Zhou, Old seal carver with a shop on Liulichang.",
+      "prompt": "A Chinese man of seventy, thin white hair, small round glasses on his nose, a dark green cotton jacket, a carving knife and a small stone block in his hands.",
+      "stylePreset": "character",
+      "width": 1024,
+      "height": 1536,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/characters/zhou_base.webp",
+      "references": [],
+      "status": "planned",
+      "pose": "base",
+      "notes": [
+        "Shown by the generated content: a witness of a talk or the face of a talk or an ending."
+      ]
+    },
+    {
+      "assetId": "s9_beijing.asset.char_doudou_base",
+      "type": "character",
+      "use": "puzzle",
+      "subject": "dou_dou",
+      "caseIds": [
+        "s9_ep08",
+        "s9_ep11",
+        "s9_ep12"
+      ],
+      "description": "Dou Dou, A nine-year-old girl from the hutong who loves pandas and filmed the lion dance.",
+      "prompt": "A Chinese girl of nine, round cheeks, two short pigtails, a white and black panda hat with ears, a red padded coat, a phone in a panda case.",
+      "stylePreset": "character",
+      "width": 1024,
+      "height": 1536,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/characters/doudou_base.webp",
+      "references": [],
+      "status": "planned",
+      "pose": "base",
+      "notes": [
+        "Shown by the generated content: a witness of a talk or the face of a talk or an ending."
+      ]
+    },
+    {
+      "assetId": "s9_beijing.asset.char_bao_base",
+      "type": "character",
+      "use": "puzzle",
+      "subject": "xiao_bao",
+      "caseIds": [
+        "s9_ep07",
+        "s9_ep09",
+        "s9_ep11"
+      ],
+      "description": "Bao, Song Wen's sixteen-year-old opera student.",
+      "prompt": "A Chinese boy of sixteen, short spiky black hair, a white cotton practice shirt and black practice trousers, a red-tipped practice staff, a shy smile.",
+      "stylePreset": "character",
+      "width": 1024,
+      "height": 1536,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/characters/bao_base.webp",
+      "references": [],
+      "status": "planned",
+      "pose": "base",
+      "notes": [
+        "Shown by the generated content: a witness of a talk or the face of a talk or an ending."
+      ]
+    },
+    {
+      "assetId": "s9_beijing.asset.c04_ling_base",
+      "type": "character",
+      "use": "puzzle",
+      "subject": "s9_beijing.ling",
+      "caseIds": [
+        "s9_ep04"
+      ],
+      "description": "Ling, Master Zhou's young helper (not a season character): Case 04 witness.",
+      "prompt": "Ling, a cheerful Chinese young woman of twenty, a short ponytail, a blue apron over a white jumper, red ink on her fingertips, a broom in one hand.",
+      "stylePreset": "character",
+      "width": 1024,
+      "height": 1536,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/characters/ling_base.webp",
+      "references": [],
+      "status": "planned",
+      "pose": "base",
+      "notes": [
+        "Made up. A witness of one case only."
+      ]
+    },
+    {
+      "assetId": "s9_beijing.asset.c04_mr_fu_base",
+      "type": "character",
+      "use": "puzzle",
+      "subject": "s9_beijing.mr_fu",
+      "caseIds": [
+        "s9_ep04"
+      ],
+      "description": "Old Fu, the tea seller next to Master Zhou (not a season character): Case 04 witness.",
+      "prompt": "Old Fu, a round, jolly Chinese man of sixty, a black fur hat, a brown padded jacket, a glass jar of green tea leaves in his hands.",
+      "stylePreset": "character",
+      "width": 1024,
+      "height": 1536,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/characters/mr_fu_base.webp",
+      "references": [],
+      "status": "planned",
+      "pose": "base",
+      "notes": [
+        "Made up. A witness of one case only."
+      ]
+    },
+    {
+      "assetId": "s9_beijing.asset.c07_auntie_hu_base",
+      "type": "character",
+      "use": "puzzle",
+      "subject": "s9_beijing.auntie_hu",
+      "caseIds": [
+        "s9_ep07"
+      ],
+      "description": "Auntie Hu, the opera troupe's costume keeper (not a season character): Case 07 witness.",
+      "prompt": "Auntie Hu, a Chinese woman of fifty-five, hair in a bun with a pencil in it, a purple cardigan, a tape measure round her neck, a needle and red thread in her hand.",
+      "stylePreset": "character",
+      "width": 1024,
+      "height": 1536,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/characters/auntie_hu_base.webp",
+      "references": [],
+      "status": "planned",
+      "pose": "base",
+      "notes": [
+        "Made up. A witness of one case only."
+      ]
+    },
+    {
+      "assetId": "s9_beijing.asset.c09_uncle_ma_base",
+      "type": "character",
+      "use": "puzzle",
+      "subject": "s9_beijing.uncle_ma",
+      "caseIds": [
+        "s9_ep09"
+      ],
+      "description": "Uncle Ma, the tea house cook (not a season character): Case 09 witness.",
+      "prompt": "Uncle Ma, a big, smiling Chinese man of fifty, a white cook's cap and white apron dusted with flour, a rolling pin in one hand.",
+      "stylePreset": "character",
+      "width": 1024,
+      "height": 1536,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/characters/uncle_ma_base.webp",
+      "references": [],
+      "status": "planned",
+      "pose": "base",
+      "notes": [
+        "Made up. A witness of one case only."
+      ]
+    },
+    {
+      "assetId": "s9_beijing.asset.jade_seal",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s9_beijing.jade_seal",
+      "caseIds": [
+        "s9_ep01",
+        "s9_ep12"
+      ],
+      "description": "The Jade Dragon Seal (the opening's first case and the ending).",
+      "prompt": "A small green jade seal as tall as a thumb, a square base, a little dragon curled on top holding a round pearl, a red silk cord with a Chinese knot tied through the dragon, lying on red silk. One corner of the base has a tiny chip. Plain light background. No letters, numbers or writing anywhere.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/objects/jade_seal.webp",
+      "references": [],
+      "status": "planned"
+    },
+    {
+      "assetId": "s9_beijing.asset.cover",
+      "type": "cover",
+      "use": "notWired",
+      "subject": "s9_beijing.cover",
+      "caseIds": [],
+      "description": "Season cover (portrait): the Forbidden City's golden roofs in snow at dusk, red lanterns, the Jade Dragon Seal in front.",
+      "prompt": "A tall portrait view of Beijing at a snowy winter dusk at New Year: golden roofs and red walls of the Forbidden City in the middle, soft snow on the roofs, red lanterns glowing, a swallow-shaped kite high in the violet sky. In front, on red silk, a small green jade seal with a little dragon on top, softly glowing. Calm, warm, a little mysterious. Composition for a phone screen: the upper third is open evening sky with only the small kite; the palace fills the middle; the seal sits in the lower middle above a plain dark red strip along the bottom; keep everything important within the central two-thirds of the width. No letters, numbers or writing anywhere.",
+      "stylePreset": "beijing_scene",
+      "width": 1024,
+      "height": 1536,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/cover/season9_cover_beijing.webp",
+      "references": [],
+      "status": "planned"
+    },
+    {
+      "assetId": "s9_beijing.asset.city_map",
+      "type": "map",
+      "use": "notWired",
+      "subject": "s9_beijing.map",
+      "caseIds": [],
+      "description": "The season map of Beijing for the mission pins: the season's eight places as small drawn landmarks, roughly where they really are.",
+      "prompt": "An illustrated bird's-eye picture map of Beijing in winter on light paper, north at the top, like a friendly travel map. Eight landmarks drawn larger and clearly apart, roughly where they really are: in the centre, the Forbidden City with golden roofs and red walls; just north-west of it, a lake with lanterns along its shore; north-west of that, beside the lake, a little grey courtyard house with red lanterns; south-west of the centre, an old street of two-storey shops; south-east of the centre, a park with a round blue-roofed temple; west of the centre, a zoo with a panda; far north-west, a royal garden with a big lake and a hill; far north at the top edge, the Great Wall winding over mountains. Soft, clear, no labels, no names, no pins. No letters, numbers or writing anywhere.",
+      "stylePreset": "beijing_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/locations/map/beijing_map.webp",
+      "references": [],
+      "status": "planned",
+      "notes": [
+        "art.map landmarks are measured on the made picture by the season factory."
+      ]
+    },
+    {
+      "assetId": "s9_beijing.asset.prologue",
+      "type": "prologue",
+      "use": "notWired",
+      "subject": "s9_beijing.prologue",
+      "caseIds": [],
+      "description": "Season opening, first scene (portrait, full screen): a hutong tea house at night with one warm lit window.",
+      "prompt": "A tall portrait view of an old Beijing hutong lane at New Year night: grey tiled roofs with a little snow, red lanterns, and in the upper middle the red gate of an old courtyard tea house with one warm lit paper window; the corner of the Forbidden City's dark roofs far behind under a deep blue sky with stars. Quiet, mysterious, inviting, never scary. Composition for a full-screen phone opening scene (portrait, shown edge to edge by cover-fit): the top 12% is quiet night sky; the main subject sits in the upper middle (between 15% and 55% of the height) and within the central two-thirds of the width; the lower 40% is calm, darker foreground (a dark snowy lane) with no important detail, because words are laid over it. No letters, numbers or writing anywhere.",
+      "stylePreset": "beijing_scene",
+      "width": 1024,
+      "height": 1536,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/cover/season9_prologue_night.webp",
+      "references": [],
+      "status": "planned"
+    },
+    {
+      "assetId": "s9_beijing.asset.programme",
+      "type": "document",
+      "use": "puzzle",
+      "subject": "s9_ep01_e1",
+      "caseIds": [
+        "s9_ep01",
+        "s9_ep02"
+      ],
+      "description": "e1: Grandma Wang's New Year show programme (the game writes the times).",
+      "prompt": "A long red paper poster for a New Year show, with gold edges and a small paper-cut of a lion in one corner, its rows left empty, pinned to an old wooden wall with two pins. Plain light background. No letters, numbers or writing anywhere.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/objects/programme.webp",
+      "references": [],
+      "status": "planned"
+    },
+    {
+      "assetId": "s9_beijing.asset.real_print",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s9_ep01_e2",
+      "caseIds": [
+        "s9_ep01",
+        "s9_ep02",
+        "s9_ep12"
+      ],
+      "description": "e2 and M2's right picture: the real seal's print, a red square with a curling dragon and a tiny bite out of its top left corner.",
+      "prompt": "A single square red ink seal print on cream rice paper, seen flat from above and filling the middle: inside the square, a curling Chinese dragon drawn in red lines with a pearl. The top left corner of the red square has a tiny bite missing (a small notch where the corner is broken); the other three corners are sharp and whole. Plain light background. No letters, numbers or writing anywhere.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/objects/real_print.webp",
+      "references": [],
+      "status": "planned",
+      "notes": [
+        "The notch must be at the TOP LEFT only. M2 choices print_perfect / print_bottom / print_round are drawn from this picture."
+      ]
+    },
+    {
+      "assetId": "s9_beijing.asset.c01_print_perfect",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s9_beijing.c01_print_perfect",
+      "caseIds": [
+        "s9_ep01",
+        "s9_ep12"
+      ],
+      "description": "M2 wrong choice: the same print with four sharp corners.",
+      "prompt": "The same picture as the reference exactly (a square red seal print with a curling dragon, on the same cream paper), with one change: all four corners of the red square are sharp and whole, no bite anywhere. Plain light background. No letters, numbers or writing anywhere.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/cases/case_01/print_perfect.webp",
+      "references": [
+        "s9_beijing.asset.real_print"
+      ],
+      "status": "planned"
+    },
+    {
+      "assetId": "s9_beijing.asset.c01_print_bottom",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s9_beijing.c01_print_bottom",
+      "caseIds": [
+        "s9_ep01",
+        "s9_ep12"
+      ],
+      "description": "M2 wrong choice: the same print with the bite at the bottom right.",
+      "prompt": "The same picture as the reference exactly, with one change: the small bite is at the BOTTOM RIGHT corner of the red square, and the top left corner is sharp and whole. Plain light background. No letters, numbers or writing anywhere.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/cases/case_01/print_bottom.webp",
+      "references": [
+        "s9_beijing.asset.real_print"
+      ],
+      "status": "planned"
+    },
+    {
+      "assetId": "s9_beijing.asset.c01_print_round",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s9_beijing.c01_print_round",
+      "caseIds": [
+        "s9_ep01",
+        "s9_ep12"
+      ],
+      "description": "M2 wrong choice: a round red print with a dragon.",
+      "prompt": "The same red ink and cream paper as the reference, but the print is a red CIRCLE with a curling dragon inside, no corners. Plain light background. No letters, numbers or writing anywhere.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/cases/case_01/print_round.webp",
+      "references": [
+        "s9_beijing.asset.real_print"
+      ],
+      "status": "planned"
+    },
+    {
+      "assetId": "s9_beijing.asset.c01_hall_explore",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s9_beijing.c01_hall_explore",
+      "caseIds": [
+        "s9_ep01"
+      ],
+      "description": "M3's look round: the tea house hall after the show, the empty red box on the front table.",
+      "prompt": "The inside of an old Beijing tea house in a hutong courtyard house on a winter evening, warm and red: red paper lanterns hang from dark wooden beams. Far left on the wall (3 to 15 percent of the width, 20 to 55 percent of the height), a long blank red paper poster pinned up. Back left (18 to 45 percent of the width, 10 to 45 percent of the height), a small wooden stage with a red curtain and an empty plate on a little stool. In the middle front (40 to 62 percent of the width, 55 to 85 percent of the height), a square wooden table with a small open red box (empty) and a plate of peaches. Right of it (66 to 80 percent of the width, 50 to 85 percent of the height), a wooden chair with a grey museum bag on it. Far right (84 to 99 percent of the width, 15 to 80 percent of the height), the open red front door with bits of red firecracker paper on the floor. Front left (3 to 22 percent of the width, 62 to 95 percent of the height), a big red drum on a stand. Nobody is in the room. Everything clearly apart. No letters, numbers or writing anywhere.",
+      "stylePreset": "beijing_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/cases/case_01/hall_explore.webp",
+      "references": [
+        "s9_beijing.asset.teahouse_hall"
+      ],
+      "status": "planned",
+      "notes": [
+        "UNMEASURED: areas in the plan are where this prompt puts things; measure them on the made picture."
+      ]
+    },
+    {
+      "assetId": "s9_beijing.asset.c01_lion_door",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s9_beijing.c01_lion_door",
+      "caseIds": [
+        "s9_ep01"
+      ],
+      "description": "M3 choice: the lion at the front door.",
+      "prompt": "A Chinese lion dance costume (a big gold and red lion head with fluffy fur, two dancers' legs in red trousers under it) dancing at an open red door of a tea house, bits of red firecracker paper in the air. Plain light background. No letters, numbers or writing anywhere.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/cases/case_01/lion_door.webp",
+      "references": [],
+      "status": "planned"
+    },
+    {
+      "assetId": "s9_beijing.asset.c01_lion_table",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s9_beijing.c01_lion_table",
+      "caseIds": [
+        "s9_ep01"
+      ],
+      "description": "M3 choice (right): the lion at the front table, eating the red envelope.",
+      "prompt": "The same lion dance costume as the reference, at a square wooden table in a tea house: the big lion head bends right over a small red box on the table, and its mouth holds a small red paper envelope. Plain light background. No letters, numbers or writing anywhere.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/cases/case_01/lion_table.webp",
+      "references": [
+        "s9_beijing.asset.c01_lion_door"
+      ],
+      "status": "planned"
+    },
+    {
+      "assetId": "s9_beijing.asset.c01_lion_drum",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s9_beijing.c01_lion_drum",
+      "caseIds": [
+        "s9_ep01"
+      ],
+      "description": "M3 choice: the lion by the big drum.",
+      "prompt": "The same lion dance costume as the reference, sitting down beside a big red drum on a stand, its head resting low, in a tea house. Plain light background. No letters, numbers or writing anywhere.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/cases/case_01/lion_drum.webp",
+      "references": [
+        "s9_beijing.asset.c01_lion_door"
+      ],
+      "status": "planned"
+    },
+    {
+      "assetId": "s9_beijing.asset.lin_note",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s9_ep01_e3",
+      "caseIds": [
+        "s9_ep01"
+      ],
+      "description": "e3: Lin Fang's museum notebook with a quick pencil sketch of the lion's head over the box.",
+      "prompt": "A small grey museum notebook lying open, one page with a quick pencil sketch of a Chinese lion dance head bending over a small square box; a pencil beside it. Plain light background. No letters, numbers or writing anywhere.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/objects/lin_note.webp",
+      "references": [],
+      "status": "planned"
+    },
+    {
+      "assetId": "s9_beijing.asset.firecracker_clock",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s9_ep01_e4",
+      "caseIds": [
+        "s9_ep01"
+      ],
+      "description": "e4: 7:30, the minute nobody looked: a round tea house clock and red firecracker paper.",
+      "prompt": "An old round wall clock with a dark wooden frame and plain hands showing half past seven (no numbers on its face, only small marks), with bits of red firecracker paper lying in front of it. Plain light background. No letters, numbers or writing anywhere.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/objects/firecracker_clock.webp",
+      "references": [],
+      "status": "planned"
+    },
+    {
+      "assetId": "s9_beijing.asset.red_thread",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s9_ep02_e1",
+      "caseIds": [
+        "s9_ep02"
+      ],
+      "description": "e1: a red silk thread caught on a plum tree twig.",
+      "prompt": "A thin red silk thread caught on a bare plum tree twig with two small pink buds, a little snow on the twig. Plain light background. No letters, numbers or writing anywhere.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/objects/red_thread.webp",
+      "references": [],
+      "status": "planned"
+    },
+    {
+      "assetId": "s9_beijing.asset.c02_yard_traces",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s9_beijing.c02_yard_traces",
+      "caseIds": [
+        "s9_ep02"
+      ],
+      "description": "M1's traces: the snowy courtyard in the morning, footprints from the hall's back door to the costume shed.",
+      "prompt": "The square courtyard of an old Beijing courtyard house on a winter morning, fresh smooth snow on the ground, seen from the front. Left (2 to 16 percent of the width, 25 to 70 percent of the height), the red back door of the tea hall, closed. Back wall (20 to 34 percent of the width, 15 to 50 percent of the height), a red front gate, closed, smooth snow in front of it. In the middle (42 to 56 percent of the width, 20 to 55 percent of the height), a bare plum tree with pink buds; a thin red silk thread hangs on one low twig (44 to 54 percent of the width, 35 to 50 percent of the height). Back right (58 to 72 percent of the width, 20 to 55 percent of the height), a kitchen door with smooth untouched snow in front of it. Right (76 to 98 percent of the width, 25 to 72 percent of the height), a small wooden shed with its door a little open. A clear line of footprints in the snow starts at the hall door (12 to 35 percent of the width, 70 to 90 percent of the height) and goes right, past the plum tree, to the shed; in front of the shed door the snow is pushed back in a curve (74 to 90 percent of the width, 75 to 92 percent of the height). Nobody there. No letters, numbers or writing anywhere.",
+      "stylePreset": "beijing_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/cases/case_02/yard_traces.webp",
+      "references": [
+        "s9_beijing.asset.teahouse_courtyard"
+      ],
+      "status": "planned",
+      "notes": [
+        "UNMEASURED: areas in the plan are where this prompt puts things; measure them on the made picture."
+      ]
+    },
+    {
+      "assetId": "s9_beijing.asset.c02_find_head",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s9_beijing.c02_find_head",
+      "caseIds": [
+        "s9_ep02"
+      ],
+      "description": "M2 find: the lion head with a red silk cord hanging from its mouth.",
+      "prompt": "A Chinese lion dance head, gold and red with white fur and big round eyes, its mouth a little open, a red silk cord with a small knot hanging out of the mouth. Alone on a plain flat pure white background (#FFFFFF, no texture, no shadow), the whole thing inside the frame with a clear white margin all round, drawn with a clear dark outline so it never gets lost on white. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/cases/case_02/find_head.webp",
+      "references": [],
+      "status": "planned",
+      "notes": [
+        "Trim to the object after making; the plan's pixels follow the trimmed file.",
+        "Made on plain white; the background is cut away before the search is measured."
+      ]
+    },
+    {
+      "assetId": "s9_beijing.asset.c02_find_drum",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s9_beijing.c02_find_drum",
+      "caseIds": [
+        "s9_ep02"
+      ],
+      "description": "M2 find: the lion dance drum.",
+      "prompt": "A big round red Chinese drum with brass studs, two wooden sticks on top. Alone on a plain flat pure white background (#FFFFFF, no texture, no shadow), the whole thing inside the frame with a clear white margin all round, drawn with a clear dark outline so it never gets lost on white. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/cases/case_02/find_drum.webp",
+      "references": [],
+      "status": "planned",
+      "notes": [
+        "Trim to the object after making; the plan's pixels follow the trimmed file.",
+        "Made on plain white; the background is cut away before the search is measured."
+      ]
+    },
+    {
+      "assetId": "s9_beijing.asset.c02_find_cymbals",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s9_beijing.c02_find_cymbals",
+      "caseIds": [
+        "s9_ep02"
+      ],
+      "description": "M2 find: two brass cymbals.",
+      "prompt": "A pair of round brass cymbals with red cloth handles, one leaning on the other. Alone on a plain flat pure white background (#FFFFFF, no texture, no shadow), the whole thing inside the frame with a clear white margin all round, drawn with a clear dark outline so it never gets lost on white. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/cases/case_02/find_cymbals.webp",
+      "references": [],
+      "status": "planned",
+      "notes": [
+        "Trim to the object after making; the plan's pixels follow the trimmed file.",
+        "Made on plain white; the background is cut away before the search is measured."
+      ]
+    },
+    {
+      "assetId": "s9_beijing.asset.c02_find_tail",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s9_beijing.c02_find_tail",
+      "caseIds": [
+        "s9_ep02"
+      ],
+      "description": "M2 find: the folded lion tail.",
+      "prompt": "A folded lion dance tail cloth, gold and red with white fur fringes. Alone on a plain flat pure white background (#FFFFFF, no texture, no shadow), the whole thing inside the frame with a clear white margin all round, drawn with a clear dark outline so it never gets lost on white. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/cases/case_02/find_tail.webp",
+      "references": [],
+      "status": "planned",
+      "notes": [
+        "Trim to the object after making; the plan's pixels follow the trimmed file.",
+        "Made on plain white; the background is cut away before the search is measured."
+      ]
+    },
+    {
+      "assetId": "s9_beijing.asset.c02_shed_search",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s9_beijing.c02_shed_search",
+      "caseIds": [
+        "s9_ep02"
+      ],
+      "description": "M2's search: the dim costume shed with the lion head on the top shelf.",
+      "prompt": "The inside of a small dim wooden shed in a Beijing courtyard, morning light from a door on the right. Wooden shelves on the left wall: the top shelf (15 to 45 percent of the width, 8 to 30 percent of the height) is empty in the middle, a lower shelf (15 to 45 percent of the width, 35 to 50 percent of the height) has paint pots. A plain wooden bench (38 to 62 percent of the width, 52 to 66 percent of the height) with an empty space under it (40 to 60 percent of the width, 70 to 92 percent of the height). Bottom left (5 to 25 percent of the width, 45 to 88 percent of the height), an open red trunk with its lid up, empty inside. Right (80 to 98 percent of the width, 10 to 40 percent of the height), the open door with daylight; an empty space on the floor next to the door (78 to 90 percent of the width, 45 to 65 percent of the height). The finds are laid on later as cut-outs: keep these spaces empty and clear. No letters, numbers or writing anywhere.",
+      "stylePreset": "beijing_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/cases/case_02/shed_search.webp",
+      "references": [
+        "s9_beijing.asset.costume_shed"
+      ],
+      "status": "planned",
+      "notes": [
+        "UNMEASURED: areas in the plan are where this prompt puts things; measure them on the made picture."
+      ]
+    },
+    {
+      "assetId": "s9_beijing.asset.lion_head_copy",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s9_ep02_e2",
+      "caseIds": [
+        "s9_ep02"
+      ],
+      "description": "e2: the seal from the lion: a green seal with a little dragon, lying in the open mouth of a lion dance head.",
+      "prompt": "A small green stone seal with a little dragon on top and a red silk cord, lying in the open mouth of a gold and red Chinese lion dance head. On the side of the seal a tiny carved plum blossom. Plain light background. No letters, numbers or writing anywhere.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/objects/lion_head_copy.webp",
+      "references": [],
+      "status": "planned"
+    },
+    {
+      "assetId": "s9_beijing.asset.tao_lion_head",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s9_ep02_e3",
+      "caseIds": [
+        "s9_ep02"
+      ],
+      "description": "e3: Tao's lion head on its shelf, two hand grips inside.",
+      "prompt": "A gold and red Chinese lion dance head on a wooden shelf, turned a little so you can see inside it: two wooden hand grips where a dancer holds it up. Plain light background. No letters, numbers or writing anywhere.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/objects/tao_lion_head.webp",
+      "references": [],
+      "status": "planned"
+    },
+    {
+      "assetId": "s9_beijing.asset.copy_print",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s9_ep02_e4",
+      "caseIds": [
+        "s9_ep02"
+      ],
+      "description": "e4: the print of the seal from the lion: a red square with four sharp corners, on red New Year paper.",
+      "prompt": "A square red-paper New Year sheet with gold flecks; in its middle a darker red seal print: a square with a curling dragon inside and four sharp, whole corners. Beside it a small green seal lying on its side, a tiny plum blossom carved on its side. Plain light background. No letters, numbers or writing anywhere.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/objects/copy_print.webp",
+      "references": [
+        "s9_beijing.asset.real_print"
+      ],
+      "status": "planned"
+    },
+    {
+      "assetId": "s9_beijing.asset.c03_street_explore",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s9_beijing.c03_street_explore",
+      "caseIds": [
+        "s9_ep03"
+      ],
+      "description": "M1's look round: Liulichang Culture Street, a notice board and a row of three seal shops.",
+      "prompt": "Liulichang Culture Street in Beijing on a cold winter afternoon, seen from the street, two-storey old shops with grey tiles and painted beams. Far left (4 to 18 percent of the width, 35 to 70 percent of the height), a blank wooden notice board on two posts. Next (22 to 40 percent of the width, 20 to 60 percent of the height), a brush shop front with long calligraphy brushes hanging in rows. Then (44 to 60 percent of the width, 20 to 60 percent of the height), an ink shop front with black ink stones and ink sticks in its window. Right (64 to 97 percent of the width, 15 to 65 percent of the height), a row of three small seal shop doors side by side, each with a small blank wooden sign above it. The snowy street in front (20 to 60 percent of the width, 75 to 98 percent of the height), red lanterns. Nobody there. No letters, numbers or writing anywhere.",
+      "stylePreset": "beijing_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/cases/case_03/street_explore.webp",
+      "references": [
+        "s9_beijing.asset.liulichang_street"
+      ],
+      "status": "planned",
+      "notes": [
+        "UNMEASURED: areas in the plan are where this prompt puts things; measure them on the made picture."
+      ]
+    },
+    {
+      "assetId": "s9_beijing.asset.c03_sign_bamboo",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s9_beijing.c03_sign_bamboo",
+      "caseIds": [
+        "s9_ep03"
+      ],
+      "description": "M1 choice: a shop sign carved with bamboo leaves.",
+      "prompt": "A small square dark wooden shop sign with a carving of three long thin bamboo leaves, painted green, hanging on a red cord. Plain light background. No letters, numbers or writing anywhere.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/cases/case_03/sign_bamboo.webp",
+      "references": [],
+      "status": "planned"
+    },
+    {
+      "assetId": "s9_beijing.asset.c03_sign_orchid",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s9_beijing.c03_sign_orchid",
+      "caseIds": [
+        "s9_ep03"
+      ],
+      "description": "M1 choice: a shop sign carved with an orchid flower with long petals.",
+      "prompt": "The same small square dark wooden shop sign as the reference, with a carving of an orchid flower with long thin curving petals, painted pale purple. Plain light background. No letters, numbers or writing anywhere.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/cases/case_03/sign_orchid.webp",
+      "references": [
+        "s9_beijing.asset.c03_sign_bamboo"
+      ],
+      "status": "planned"
+    },
+    {
+      "assetId": "s9_beijing.asset.plum_mark",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s9_ep03_e1",
+      "caseIds": [
+        "s9_ep03"
+      ],
+      "description": "e1 and M1's right choice: Master Zhou's sign, a plum blossom with five round petals.",
+      "prompt": "The same small square dark wooden shop sign, with a carving of one plum blossom with five round petals, painted pink with a white centre, hanging on a red cord. Plain light background. No letters, numbers or writing anywhere.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/objects/plum_mark.webp",
+      "references": [
+        "s9_beijing.asset.c03_sign_bamboo"
+      ],
+      "status": "planned"
+    },
+    {
+      "assetId": "s9_beijing.asset.c03_desk_lens",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s9_beijing.c03_desk_lens",
+      "caseIds": [
+        "s9_ep03"
+      ],
+      "description": "M2's lens: Master Zhou's desk with knives, stone blocks, a red ink pad and an old open book with a photo of the seal.",
+      "prompt": "A wooden seal carver's desk by a window in an old Beijing shop, seen from above and a little in front, filling the picture. Left (4 to 22 percent of the width, 20 to 60 percent of the height), a row of small carving knives on a cloth. Lower left (5 to 25 percent of the width, 65 to 92 percent of the height), a few small blank green stone blocks. Middle (32 to 64 percent of the width, 30 to 85 percent of the height), a big old book lying open: one page has a black and white photo of a small square seal with a dragon on top, all corners whole; a small blank caption strip under the photo (40 to 58 percent of the width, 72 to 82 percent of the height). Right (70 to 88 percent of the width, 25 to 50 percent of the height), a round red ink pad in a white dish. The top of the picture (30 to 70 percent of the width, 0 to 18 percent of the height) is the soft blurred window. Every thing clearly apart. No letters, numbers or writing anywhere.",
+      "stylePreset": "beijing_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/cases/case_03/desk_lens.webp",
+      "references": [
+        "s9_beijing.asset.zhou_shop"
+      ],
+      "status": "planned",
+      "notes": [
+        "UNMEASURED: areas in the plan are where this prompt puts things; measure them on the made picture."
+      ]
+    },
+    {
+      "assetId": "s9_beijing.asset.c03_book_photo_zoom",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s9_beijing.c03_book_photo_zoom",
+      "caseIds": [
+        "s9_ep03"
+      ],
+      "description": "M2's label card close-up: the old book's black and white photo of the seal, every corner whole.",
+      "prompt": "A close-up of an old book page with a black and white photo of a small square stone seal with a little dragon curled on top, seen from the side and a little above; every corner of its base is sharp and whole; a blank caption strip under the photo. Plain light background. No letters, numbers or writing anywhere.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/cases/case_03/book_photo_zoom.webp",
+      "references": [],
+      "status": "planned"
+    },
+    {
+      "assetId": "s9_beijing.asset.old_book",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s9_ep03_e2",
+      "caseIds": [
+        "s9_ep03",
+        "s9_ep04"
+      ],
+      "description": "e2: the old book 'Seals of Old Beijing', open at the seal's photo.",
+      "prompt": "An old thick cloth-bound book lying open, its yellowed page showing a black and white photo of a small square seal with a dragon on top. Plain light background. No letters, numbers or writing anywhere.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/objects/old_book.webp",
+      "references": [],
+      "status": "planned"
+    },
+    {
+      "assetId": "s9_beijing.asset.c03_slip_round",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s9_beijing.c03_slip_round",
+      "caseIds": [
+        "s9_ep03"
+      ],
+      "description": "M3 choice: an order slip with a drawing of a dragon on a round base.",
+      "prompt": "A small cream paper order slip with a neat ink drawing of a seal: a little dragon curled on top of a ROUND base. No writing. Plain light background. No letters, numbers or writing anywhere.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/cases/case_03/slip_round.webp",
+      "references": [],
+      "status": "planned"
+    },
+    {
+      "assetId": "s9_beijing.asset.c03_slip_lion",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s9_beijing.c03_slip_lion",
+      "caseIds": [
+        "s9_ep03"
+      ],
+      "description": "M3 choice: an order slip with a drawing of a lion on a square base.",
+      "prompt": "The same small cream paper order slip as the reference, with a neat ink drawing of a seal: a little sitting lion on top of a SQUARE base. No writing. Plain light background. No letters, numbers or writing anywhere.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/cases/case_03/slip_lion.webp",
+      "references": [
+        "s9_beijing.asset.c03_slip_round"
+      ],
+      "status": "planned"
+    },
+    {
+      "assetId": "s9_beijing.asset.c03_slip_tortoise",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s9_beijing.c03_slip_tortoise",
+      "caseIds": [
+        "s9_ep03"
+      ],
+      "description": "M3 choice: an order slip with a drawing of a tortoise on a square base.",
+      "prompt": "The same small cream paper order slip as the reference, with a neat ink drawing of a seal: a little tortoise on top of a SQUARE base. No writing. Plain light background. No letters, numbers or writing anywhere.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/cases/case_03/slip_tortoise.webp",
+      "references": [
+        "s9_beijing.asset.c03_slip_round"
+      ],
+      "status": "planned"
+    },
+    {
+      "assetId": "s9_beijing.asset.order_slip_name",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s9_ep03_e3",
+      "caseIds": [
+        "s9_ep03",
+        "s9_ep04"
+      ],
+      "description": "e3 and M3's right choice: the order slip for the copy, a drawing of a dragon on a square base.",
+      "prompt": "The same small cream paper order slip as the reference, with a neat ink drawing of a seal: a little dragon curled on top of a SQUARE base, and a small red plum blossom stamp in one corner. No writing. Plain light background. No letters, numbers or writing anywhere.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/objects/order_slip_name.webp",
+      "references": [
+        "s9_beijing.asset.c03_slip_round"
+      ],
+      "status": "planned"
+    },
+    {
+      "assetId": "s9_beijing.asset.copy_story",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s9_ep03_e4",
+      "caseIds": [
+        "s9_ep03",
+        "s9_ep04"
+      ],
+      "description": "e4: the copy's story: the green copy, the old book and the order slip together.",
+      "prompt": "A small green stone seal with a dragon on top lying on an old open book, a cream paper order slip beside it, on a wooden desk. Plain light background. No letters, numbers or writing anywhere.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/objects/copy_story.webp",
+      "references": [
+        "s9_beijing.asset.old_book"
+      ],
+      "status": "planned"
+    },
+    {
+      "assetId": "s9_beijing.asset.ling_drawing",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s9_ep04_e1",
+      "caseIds": [
+        "s9_ep04"
+      ],
+      "description": "e1: Ling's pencil drawing of the buyer: a long grey coat, a black wool hat pulled low, a scarf over his face.",
+      "prompt": "A pencil drawing on cream paper of a tall man seen from the front: a long grey coat to his knees, a black wool hat pulled low, a big scarf over his mouth and nose so his face cannot be seen. Plain light background. No letters, numbers or writing anywhere.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/objects/ling_drawing.webp",
+      "references": [],
+      "status": "planned"
+    },
+    {
+      "assetId": "s9_beijing.asset.c04_room_explore",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s9_beijing.c04_room_explore",
+      "caseIds": [
+        "s9_ep04"
+      ],
+      "description": "M2's look round: Tao's empty bedroom, a note on the desk, a photo wall.",
+      "prompt": "A young man's small bedroom in an old Beijing courtyard house on a winter morning. Left (5 to 30 percent of the width, 45 to 75 percent of the height), a wooden desk with a folded paper note and a small leaflet on it. Middle (35 to 55 percent of the width, 15 to 75 percent of the height), an open wardrobe with a red puffer jacket hook empty and bright red, green and blue clothes; no grey or black clothes. Upper right (62 to 96 percent of the width, 10 to 45 percent of the height), a wall of old family photos in frames (the photos are small and soft). Right (78 to 98 percent of the width, 55 to 78 percent of the height), a neatly made bed with a red blanket. By the bed on the floor (60 to 75 percent of the width, 80 to 96 percent of the height), a pair of lion dance shoes with red pompoms. Nobody there. No letters, numbers or writing anywhere.",
+      "stylePreset": "beijing_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/cases/case_04/room_explore.webp",
+      "references": [
+        "s9_beijing.asset.tao_room"
+      ],
+      "status": "planned",
+      "notes": [
+        "UNMEASURED: areas in the plan are where this prompt puts things; measure them on the made picture."
+      ]
+    },
+    {
+      "assetId": "s9_beijing.asset.c04_photo_wall",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s9_beijing.c04_photo_wall",
+      "caseIds": [
+        "s9_ep04"
+      ],
+      "description": "M2 choice (right): Grandpa's photo: an old man and a small boy on the Great Wall, watchtowers and a cable car behind.",
+      "prompt": "An old faded family photo in a thin wooden frame: an old Chinese man and a small boy sitting on the Great Wall in winter, stone watchtowers along the mountains behind them and a little cable car on its wire in the valley. Plain light background. No letters, numbers or writing anywhere.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/cases/case_04/photo_wall.webp",
+      "references": [],
+      "status": "planned"
+    },
+    {
+      "assetId": "s9_beijing.asset.c04_photo_boat",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s9_beijing.c04_photo_boat",
+      "caseIds": [
+        "s9_ep04"
+      ],
+      "description": "M2 choice: Grandpa's photo at the Summer Palace lake with the marble boat.",
+      "prompt": "The same kind of old faded family photo in a thin wooden frame: an old Chinese man and a small boy by a big frozen lake, a white stone boat by the shore behind them; no wall, no mountains. Plain light background. No letters, numbers or writing anywhere.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/cases/case_04/photo_boat.webp",
+      "references": [
+        "s9_beijing.asset.c04_photo_wall"
+      ],
+      "status": "planned"
+    },
+    {
+      "assetId": "s9_beijing.asset.c04_photo_hall",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s9_beijing.c04_photo_hall",
+      "caseIds": [
+        "s9_ep04"
+      ],
+      "description": "M2 choice: Grandpa's photo at the round blue hall of the Temple of Heaven.",
+      "prompt": "The same kind of old faded family photo in a thin wooden frame: an old Chinese man and a small boy in front of a round hall with a blue roof on white stone steps; no wall, no mountains. Plain light background. No letters, numbers or writing anywhere.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/cases/case_04/photo_hall.webp",
+      "references": [
+        "s9_beijing.asset.c04_photo_wall"
+      ],
+      "status": "planned"
+    },
+    {
+      "assetId": "s9_beijing.asset.tao_note",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s9_ep04_e2",
+      "caseIds": [
+        "s9_ep04"
+      ],
+      "description": "e2: Tao's folded note on his desk.",
+      "prompt": "A folded sheet of paper lying on a wooden desk next to a small toy lion dance head and a green knitted scarf's end. Plain light background. No letters, numbers or writing anywhere.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/objects/tao_note.webp",
+      "references": [],
+      "status": "planned"
+    },
+    {
+      "assetId": "s9_beijing.asset.mutianyu_leaflet",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s9_ep04_e3",
+      "caseIds": [
+        "s9_ep04",
+        "s9_ep05"
+      ],
+      "description": "e3: a leaflet of the Great Wall at Mutianyu, a drawing of the wall, towers and a cable car.",
+      "prompt": "A folded travel leaflet with a bright drawing of the Great Wall on green mountains, small square watchtowers along it and a little cable car going up to one tower. No writing or numbers. Plain light background. No letters, numbers or writing anywhere.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/objects/mutianyu_leaflet.webp",
+      "references": [],
+      "status": "planned"
+    },
+    {
+      "assetId": "s9_beijing.asset.borrowed_name",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s9_ep04_e4",
+      "caseIds": [
+        "s9_ep04",
+        "s9_ep05"
+      ],
+      "description": "e4: a borrowed name: the cream order slip lying on a long grey wool coat with a black wool hat.",
+      "prompt": "A small cream paper order slip with an ink drawing of a dragon seal, lying on a folded long grey wool coat, a black wool hat beside it. Plain light background. No letters, numbers or writing anywhere.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/objects/borrowed_name.webp",
+      "references": [
+        "s9_beijing.asset.order_slip_name"
+      ],
+      "status": "planned"
+    },
+    {
+      "assetId": "s9_beijing.asset.c05_wall_explore",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s9_beijing.c05_wall_explore",
+      "caseIds": [
+        "s9_ep05"
+      ],
+      "description": "M1's look round: the Great Wall at Mutianyu by the cable car stop, a board, the toboggan, and towers along the wall.",
+      "prompt": "The Great Wall at Mutianyu on a bright snowy winter morning, seen from the wall walk by a cable car stop. Left (4 to 20 percent of the width, 40 to 75 percent of the height), a blank wooden trail board on a post. Next (22 to 40 percent of the width, 60 to 90 percent of the height), the small cable car station with a red cable car cabin. Middle (45 to 60 percent of the width, 55 to 85 percent of the height), steep stone steps going up the wall. Right (62 to 80 percent of the width, 65 to 95 percent of the height), the top of a shiny metal toboggan slide going down the mountain. Far up the wall (50 to 98 percent of the width, 8 to 45 percent of the height), three square stone watchtowers in a row: one with a red flag on top, one with three arch windows, one with a little green pine tree by its door. Snowy mountains top left (0 to 45 percent of the width, 0 to 35 percent of the height). Nobody there. No letters, numbers or writing anywhere.",
+      "stylePreset": "beijing_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/cases/case_05/wall_explore.webp",
+      "references": [
+        "s9_beijing.asset.wall_walk"
+      ],
+      "status": "planned",
+      "notes": [
+        "UNMEASURED: areas in the plan are where this prompt puts things; measure them on the made picture."
+      ]
+    },
+    {
+      "assetId": "s9_beijing.asset.c05_tower_flag",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s9_beijing.c05_tower_flag",
+      "caseIds": [
+        "s9_ep05"
+      ],
+      "description": "M1 choice: a watchtower with a red flag on top.",
+      "prompt": "A square stone watchtower of the Great Wall in winter with a red flag on a pole on top, two small windows, snow on the bricks, no tree. Plain light background. No letters, numbers or writing anywhere.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/cases/case_05/tower_flag.webp",
+      "references": [],
+      "status": "planned"
+    },
+    {
+      "assetId": "s9_beijing.asset.c05_tower_arches",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s9_beijing.c05_tower_arches",
+      "caseIds": [
+        "s9_ep05"
+      ],
+      "description": "M1 choice: a watchtower with three arch windows.",
+      "prompt": "The same kind of square stone watchtower of the Great Wall in winter with three arch windows in a row, no flag, no tree, snow on the bricks. Plain light background. No letters, numbers or writing anywhere.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/cases/case_05/tower_arches.webp",
+      "references": [
+        "s9_beijing.asset.c05_tower_flag"
+      ],
+      "status": "planned"
+    },
+    {
+      "assetId": "s9_beijing.asset.pine_tower",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s9_ep05_e1",
+      "caseIds": [
+        "s9_ep05"
+      ],
+      "description": "e1 and M1's right choice: Tower 20, a watchtower with a little pine tree by its door.",
+      "prompt": "The same kind of square stone watchtower of the Great Wall in winter with two small windows, no flag, and a little green pine tree growing right by its arched door, snow on the bricks. Plain light background. No letters, numbers or writing anywhere.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/objects/pine_tower.webp",
+      "references": [
+        "s9_beijing.asset.c05_tower_flag"
+      ],
+      "status": "planned"
+    },
+    {
+      "assetId": "s9_beijing.asset.red_lantern_pine",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s9_ep05_e2",
+      "caseIds": [
+        "s9_ep05"
+      ],
+      "description": "e2: Kai's little red lantern hanging on the pine by Tower 20.",
+      "prompt": "A small round red paper lantern with a gold tassel hanging on a branch of a little green pine tree, snow on the needles, grey stone bricks behind. Plain light background. No letters, numbers or writing anywhere.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/objects/red_lantern_pine.webp",
+      "references": [],
+      "status": "planned"
+    },
+    {
+      "assetId": "s9_beijing.asset.c05_photo_summer",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s9_beijing.c05_photo_summer",
+      "caseIds": [
+        "s9_ep05"
+      ],
+      "description": "M3 choice: Tao by the pine in summer, a red lantern on it, no snow.",
+      "prompt": "A phone photo: a Chinese young man in a red puffer jacket and green scarf smiling by a little pine tree at the door of a Great Wall tower; a small red lantern hangs on the pine; green summer leaves on the mountains, no snow. Plain light background. No letters, numbers or writing anywhere.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/cases/case_05/photo_summer.webp",
+      "references": [
+        "s9_beijing.asset.char_tao_base"
+      ],
+      "status": "planned"
+    },
+    {
+      "assetId": "s9_beijing.asset.c05_photo_nolantern",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s9_beijing.c05_photo_nolantern",
+      "caseIds": [
+        "s9_ep05"
+      ],
+      "description": "M3 choice: Tao by the pine in snow, no lantern.",
+      "prompt": "The same phone photo as the reference, with snow on the wall and mountains, and NO lantern on the pine. Plain light background. No letters, numbers or writing anywhere.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/cases/case_05/photo_nolantern.webp",
+      "references": [
+        "s9_beijing.asset.c05_photo_summer"
+      ],
+      "status": "planned"
+    },
+    {
+      "assetId": "s9_beijing.asset.c05_photo_autumn",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s9_beijing.c05_photo_autumn",
+      "caseIds": [
+        "s9_ep05"
+      ],
+      "description": "M3 choice: Tao by the pine in autumn, no lantern, no snow.",
+      "prompt": "The same phone photo as the reference, with orange autumn leaves on the mountains, no snow, and NO lantern on the pine. Plain light background. No letters, numbers or writing anywhere.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/cases/case_05/photo_autumn.webp",
+      "references": [
+        "s9_beijing.asset.c05_photo_summer"
+      ],
+      "status": "planned"
+    },
+    {
+      "assetId": "s9_beijing.asset.kai_photo",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s9_ep05_e3",
+      "caseIds": [
+        "s9_ep05",
+        "s9_ep06"
+      ],
+      "description": "e3 and M3's right choice: Kai's photo of Tao by the pine, snow, the red lantern on the pine.",
+      "prompt": "The same phone photo as the reference, with snow on the wall and mountains, and the small red lantern hanging on the pine. Plain light background. No letters, numbers or writing anywhere.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/objects/kai_photo.webp",
+      "references": [
+        "s9_beijing.asset.c05_photo_summer"
+      ],
+      "status": "planned"
+    },
+    {
+      "assetId": "s9_beijing.asset.two_places",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s9_ep05_e4",
+      "caseIds": [
+        "s9_ep05",
+        "s9_ep06"
+      ],
+      "description": "e4: two places at 11 AM: a little clock at eleven in front of a postcard of the Great Wall.",
+      "prompt": "A small round travel alarm clock with plain hands showing eleven o'clock (no numbers on its face), standing in front of a postcard drawing of the Great Wall on mountains. Plain light background. No letters, numbers or writing anywhere.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/objects/two_places.webp",
+      "references": [],
+      "status": "planned"
+    },
+    {
+      "assetId": "s9_beijing.asset.lion_mouth_view",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s9_ep06_e1",
+      "caseIds": [
+        "s9_ep06"
+      ],
+      "description": "e1: what Tao saw through the lion's mouth: two long feathers and a yellow sleeve over a red box.",
+      "prompt": "A view from inside a Chinese lion dance head, looking out through its open mouth framed by gold fur and white teeth: outside, on a table, a small red box, and over it two long striped pheasant feathers and the edge of a bright yellow sleeve, a little blurred. Plain light background. No letters, numbers or writing anywhere.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/objects/lion_mouth_view.webp",
+      "references": [],
+      "status": "planned"
+    },
+    {
+      "assetId": "s9_beijing.asset.c06_costume_lion",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s9_beijing.c06_costume_lion",
+      "caseIds": [
+        "s9_ep06"
+      ],
+      "description": "M2 choice: the lion dance costume (fur, no feathers).",
+      "prompt": "A photo-like picture of a Chinese lion dance costume standing ready before a show: a big gold and red lion head with white fur, no feathers. Plain light background. No letters, numbers or writing anywhere.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/cases/case_06/costume_lion.webp",
+      "references": [],
+      "status": "planned"
+    },
+    {
+      "assetId": "s9_beijing.asset.c06_costume_drummer",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s9_beijing.c06_costume_drummer",
+      "caseIds": [
+        "s9_ep06"
+      ],
+      "description": "M2 choice: the drummer, a red cap with one short feather, a blue jacket.",
+      "prompt": "A Chinese drummer standing ready before a show, a red cap with one short feather, a blue jacket with blue sleeves, drumsticks in hand. Plain light background. No letters, numbers or writing anywhere.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/cases/case_06/costume_drummer.webp",
+      "references": [],
+      "status": "planned"
+    },
+    {
+      "assetId": "s9_beijing.asset.c06_costume_general",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s9_beijing.c06_costume_general",
+      "caseIds": [
+        "s9_ep06"
+      ],
+      "description": "M2 choice: a Beijing opera general with red face paint, four flags on his back, green sleeves.",
+      "prompt": "A Beijing opera actor dressed as a general standing ready before a show: red face paint, a green robe with green sleeves, four small flags standing up on his back, no feathers. Plain light background. No letters, numbers or writing anywhere.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/cases/case_06/costume_general.webp",
+      "references": [],
+      "status": "planned"
+    },
+    {
+      "assetId": "s9_beijing.asset.monkey_costume",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s9_ep06_e2",
+      "caseIds": [
+        "s9_ep06",
+        "s9_ep07"
+      ],
+      "description": "e2 and M2's right choice: the Monkey King costume, a hat with two long feathers, gold face paint, yellow sleeves.",
+      "prompt": "A Beijing opera actor dressed as the Monkey King standing ready before a show: gold and red monkey face paint, a small hat with two very long striped pheasant feathers standing up and curving back, a bright yellow costume with yellow sleeves, a golden staff in hand. Plain light background. No letters, numbers or writing anywhere.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/objects/monkey_costume.webp",
+      "references": [],
+      "status": "planned"
+    },
+    {
+      "assetId": "s9_beijing.asset.c06_hall_traces",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s9_beijing.c06_hall_traces",
+      "caseIds": [
+        "s9_ep06"
+      ],
+      "description": "M3's traces: the tea house hall by day, a peach by the stage steps, a yellow thread and a feather tip by the side curtain.",
+      "prompt": "The inside of an old Beijing tea house by day, seen from the tables. Left (4 to 18 percent of the width, 20 to 65 percent of the height), the kitchen door. Back middle (30 to 68 percent of the width, 10 to 45 percent of the height), a small wooden stage with a red curtain, little steps in front. Right of the stage (70 to 82 percent of the width, 10 to 60 percent of the height), a side curtain of dark red cloth leading backstage. Far right (84 to 99 percent of the width, 15 to 80 percent of the height), the red front door. On the floor by the stage steps (40 to 52 percent of the width, 55 to 68 percent of the height), one fallen peach. On the curtain's wooden rail low down (70 to 80 percent of the width, 62 to 72 percent of the height), a short yellow thread caught. On the floor under the side curtain (72 to 84 percent of the width, 75 to 88 percent of the height), the tip of a long striped feather. Lower left (20 to 38 percent of the width, 70 to 95 percent of the height), the front table. Nobody there. No letters, numbers or writing anywhere.",
+      "stylePreset": "beijing_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/cases/case_06/hall_traces.webp",
+      "references": [
+        "s9_beijing.asset.teahouse_hall"
+      ],
+      "status": "planned",
+      "notes": [
+        "UNMEASURED: areas in the plan are where this prompt puts things; measure them on the made picture."
+      ]
+    },
+    {
+      "assetId": "s9_beijing.asset.feather_tip",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s9_ep06_e3",
+      "caseIds": [
+        "s9_ep06"
+      ],
+      "description": "e3: the tip of a long striped pheasant feather.",
+      "prompt": "The tip of a long brown and gold striped pheasant feather, lying on dark wooden floorboards. Plain light background. No letters, numbers or writing anywhere.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/objects/feather_tip.webp",
+      "references": [],
+      "status": "planned"
+    },
+    {
+      "assetId": "s9_beijing.asset.peach_feather_box",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s9_ep06_e4",
+      "caseIds": [
+        "s9_ep06",
+        "s9_ep07"
+      ],
+      "description": "e4: the Monkey King came first: a peach and a long feather on a small empty red box.",
+      "prompt": "A small empty open red box on a wooden table, a pink peach and a long striped feather lying beside it. Plain light background. No letters, numbers or writing anywhere.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/objects/peach_feather_box.webp",
+      "references": [],
+      "status": "planned"
+    },
+    {
+      "assetId": "s9_beijing.asset.c07_backstage_search",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s9_beijing.c07_backstage_search",
+      "caseIds": [
+        "s9_ep07"
+      ],
+      "description": "M1's search: backstage at the Grand Stage, a coat hook, a top shelf, an open trunk and a mirror.",
+      "prompt": "Backstage of the old Grand Theatre at the Summer Palace in winter, warm lamps. Far left on the wall (4 to 16 percent of the width, 15 to 55 percent of the height), an empty iron coat hook. Top left (20 to 45 percent of the width, 5 to 22 percent of the height), a high wooden shelf with an empty space in its middle. Below it (20 to 38 percent of the width, 35 to 70 percent of the height), a rack of colourful Beijing opera costumes. Bottom middle (40 to 62 percent of the width, 62 to 92 percent of the height), a big open wooden trunk, empty inside; its lid (40 to 62 percent of the width, 45 to 60 percent of the height) stands up. Right (68 to 86 percent of the width, 20 to 55 percent of the height), a mirror with round bulbs on a make-up table, an empty space on the table next to it (87 to 97 percent of the width, 30 to 52 percent of the height). The finds are laid on later as cut-outs: keep these spaces empty. Nobody there. No letters, numbers or writing anywhere.",
+      "stylePreset": "beijing_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/cases/case_07/backstage_search.webp",
+      "references": [
+        "s9_beijing.asset.grand_stage"
+      ],
+      "status": "planned",
+      "notes": [
+        "UNMEASURED: areas in the plan are where this prompt puts things; measure them on the made picture."
+      ]
+    },
+    {
+      "assetId": "s9_beijing.asset.c07_find_coat",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s9_beijing.c07_find_coat",
+      "caseIds": [
+        "s9_ep07"
+      ],
+      "description": "M1 find: a long grey wool coat on a hook.",
+      "prompt": "A long grey wool coat hanging from a hook, seen from the front, reaching to the knees. Alone on a plain flat pure white background (#FFFFFF, no texture, no shadow), the whole thing inside the frame with a clear white margin all round, drawn with a clear dark outline so it never gets lost on white. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/cases/case_07/find_coat.webp",
+      "references": [],
+      "status": "planned",
+      "notes": [
+        "Trim to the object after making; the plan's pixels follow the trimmed file.",
+        "Made on plain white; the background is cut away before the search is measured."
+      ]
+    },
+    {
+      "assetId": "s9_beijing.asset.c07_find_hat",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s9_beijing.c07_find_hat",
+      "caseIds": [
+        "s9_ep07"
+      ],
+      "description": "M1 find: a black wool hat.",
+      "prompt": "A black knitted wool hat, folded, lying flat. Alone on a plain flat pure white background (#FFFFFF, no texture, no shadow), the whole thing inside the frame with a clear white margin all round, drawn with a clear dark outline so it never gets lost on white. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/cases/case_07/find_hat.webp",
+      "references": [],
+      "status": "planned",
+      "notes": [
+        "Trim to the object after making; the plan's pixels follow the trimmed file.",
+        "Made on plain white; the background is cut away before the search is measured."
+      ]
+    },
+    {
+      "assetId": "s9_beijing.asset.c07_find_book",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s9_beijing.c07_find_book",
+      "caseIds": [
+        "s9_ep07"
+      ],
+      "description": "M1 find: the old seal book with a red bookmark.",
+      "prompt": "An old thick cloth-bound book, closed, a red ribbon bookmark sticking out from the middle pages. Alone on a plain flat pure white background (#FFFFFF, no texture, no shadow), the whole thing inside the frame with a clear white margin all round, drawn with a clear dark outline so it never gets lost on white. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/cases/case_07/find_book.webp",
+      "references": [
+        "s9_beijing.asset.old_book"
+      ],
+      "status": "planned",
+      "notes": [
+        "Trim to the object after making; the plan's pixels follow the trimmed file.",
+        "Made on plain white; the background is cut away before the search is measured."
+      ]
+    },
+    {
+      "assetId": "s9_beijing.asset.c07_find_monkey_hat",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s9_beijing.c07_find_monkey_hat",
+      "caseIds": [
+        "s9_ep07"
+      ],
+      "description": "M1 find: the Monkey King hat with two long feathers.",
+      "prompt": "A small Beijing opera Monkey King hat with gold decorations and two very long striped pheasant feathers curving up from it. Alone on a plain flat pure white background (#FFFFFF, no texture, no shadow), the whole thing inside the frame with a clear white margin all round, drawn with a clear dark outline so it never gets lost on white. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/cases/case_07/find_monkey_hat.webp",
+      "references": [
+        "s9_beijing.asset.monkey_costume"
+      ],
+      "status": "planned",
+      "notes": [
+        "Trim to the object after making; the plan's pixels follow the trimmed file.",
+        "Made on plain white; the background is cut away before the search is measured."
+      ]
+    },
+    {
+      "assetId": "s9_beijing.asset.bookmark_page",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s9_ep07_e1",
+      "caseIds": [
+        "s9_ep07",
+        "s9_ep08"
+      ],
+      "description": "e1: the seal book from the troupe's trunk, open at the bookmark: the photo of the Jade Dragon Seal.",
+      "prompt": "An old cloth-bound book lying open at a page with a red ribbon bookmark; the page shows a black and white photo of a small square seal with a dragon on top. Plain light background. No letters, numbers or writing anywhere.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/objects/bookmark_page.webp",
+      "references": [
+        "s9_beijing.asset.old_book"
+      ],
+      "status": "planned"
+    },
+    {
+      "assetId": "s9_beijing.asset.two_staffs",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s9_ep07_e2",
+      "caseIds": [
+        "s9_ep07",
+        "s9_ep08"
+      ],
+      "description": "e2: Song's words: two opera staffs side by side, a golden one and a red-tipped practice staff.",
+      "prompt": "Two Beijing opera staffs lying side by side on a red cloth: one long golden staff with gold caps at both ends, and one plain wooden practice staff with red tips. Plain light background. No letters, numbers or writing anywhere.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/objects/two_staffs.webp",
+      "references": [],
+      "status": "planned"
+    },
+    {
+      "assetId": "s9_beijing.asset.c07_corridor_explore",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s9_beijing.c07_corridor_explore",
+      "caseIds": [
+        "s9_ep07"
+      ],
+      "description": "M3's look round: the Long Corridor of the Summer Palace, a guide board, painted beams above, the frozen lake.",
+      "prompt": "The Long Corridor of the Summer Palace in winter, seen along its length. Left (4 to 18 percent of the width, 40 to 75 percent of the height), a blank wooden guide board. Left middle (22 to 32 percent of the width, 20 to 90 percent of the height), tall red pillars. Above (30 to 75 percent of the width, 3 to 30 percent of the height), painted beams full of small colourful pictures. Lower middle (40 to 58 percent of the width, 70 to 92 percent of the height), green railings with a long bench, empty. Middle far away (50 to 70 percent of the width, 35 to 60 percent of the height), the corridor going on and on. Right (75 to 99 percent of the width, 40 to 90 percent of the height), the frozen white lake with a few skaters far away. No letters, numbers or writing anywhere.",
+      "stylePreset": "beijing_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/cases/case_07/corridor_explore.webp",
+      "references": [
+        "s9_beijing.asset.long_corridor"
+      ],
+      "status": "planned",
+      "notes": [
+        "UNMEASURED: areas in the plan are where this prompt puts things; measure them on the made picture."
+      ]
+    },
+    {
+      "assetId": "s9_beijing.asset.c07_beam_lady",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s9_beijing.c07_beam_lady",
+      "caseIds": [
+        "s9_ep07"
+      ],
+      "description": "M3 choice: a beam painting of a lady with a fan by a lake.",
+      "prompt": "A small painting on a wooden beam of a Chinese palace in the old style, framed in blue and green patterns: a lady with a round fan standing by a lake with lotus flowers. Plain light background. No letters, numbers or writing anywhere.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/cases/case_07/beam_lady.webp",
+      "references": [],
+      "status": "planned"
+    },
+    {
+      "assetId": "s9_beijing.asset.c07_beam_fisher",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s9_beijing.c07_beam_fisher",
+      "caseIds": [
+        "s9_ep07"
+      ],
+      "description": "M3 choice: a beam painting of a fisherman on a boat.",
+      "prompt": "The same style of small painting on a wooden beam, framed in blue and green patterns: an old fisherman in a straw hat on a little boat among reeds. Plain light background. No letters, numbers or writing anywhere.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/cases/case_07/beam_fisher.webp",
+      "references": [
+        "s9_beijing.asset.c07_beam_lady"
+      ],
+      "status": "planned"
+    },
+    {
+      "assetId": "s9_beijing.asset.beam_monkey",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s9_ep07_e3",
+      "caseIds": [
+        "s9_ep07"
+      ],
+      "description": "e3 and M3's right choice: a beam painting of the Monkey King on a cloud with his staff.",
+      "prompt": "The same style of small painting on a wooden beam, framed in blue and green patterns: the Monkey King flying on a white cloud, holding his golden staff. Plain light background. No letters, numbers or writing anywhere.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/objects/beam_monkey.webp",
+      "references": [
+        "s9_beijing.asset.c07_beam_lady"
+      ],
+      "status": "planned"
+    },
+    {
+      "assetId": "s9_beijing.asset.bao_fever",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s9_ep07_e4",
+      "caseIds": [
+        "s9_ep07",
+        "s9_ep08"
+      ],
+      "description": "e4: Bao's story: a thermometer and a bowl of rice porridge by a bed.",
+      "prompt": "A glass thermometer and a steaming bowl of white rice porridge on a small bedside table, a warm blanket on the bed behind. Plain light background. No letters, numbers or writing anywhere.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/objects/bao_fever.webp",
+      "references": [],
+      "status": "planned"
+    },
+    {
+      "assetId": "s9_beijing.asset.c08_panda_explore",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s9_beijing.c08_panda_explore",
+      "caseIds": [
+        "s9_ep08"
+      ],
+      "description": "M1's look round: the Panda House yard, a fans' board, two pandas, bamboo, children at the glass.",
+      "prompt": "The outdoor yard of the Panda House at Beijing Zoo on a cold sunny winter day. Left (4 to 18 percent of the width, 35 to 70 percent of the height), a blank wooden board with a few blank children's drawings pinned on it. Middle left (25 to 55 percent of the width, 20 to 60 percent of the height), two giant pandas sitting and eating bamboo. Middle (58 to 72 percent of the width, 50 to 75 percent of the height), a pile of fresh green bamboo. Upper right (60 to 95 percent of the width, 10 to 45 percent of the height), a wooden climbing frame with a panda asleep on top. Lower right (60 to 98 percent of the width, 55 to 95 percent of the height), a low glass fence with three children seen from behind, watching the pandas. Snowy ground lower left (20 to 55 percent of the width, 70 to 98 percent of the height). No letters, numbers or writing anywhere.",
+      "stylePreset": "beijing_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/cases/case_08/panda_explore.webp",
+      "references": [
+        "s9_beijing.asset.panda_house"
+      ],
+      "status": "planned",
+      "notes": [
+        "UNMEASURED: areas in the plan are where this prompt puts things; measure them on the made picture."
+      ]
+    },
+    {
+      "assetId": "s9_beijing.asset.c08_girl_blue",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s9_beijing.c08_girl_blue",
+      "caseIds": [
+        "s9_ep08"
+      ],
+      "description": "M1 choice: a girl in a panda hat and a blue coat.",
+      "prompt": "A Chinese girl of nine with two short pigtails, a white and black panda hat with ears, a BLUE padded coat, waving, at a zoo. Plain light background. No letters, numbers or writing anywhere.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/cases/case_08/girl_blue.webp",
+      "references": [],
+      "status": "planned"
+    },
+    {
+      "assetId": "s9_beijing.asset.c08_girl_tiger",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s9_beijing.c08_girl_tiger",
+      "caseIds": [
+        "s9_ep08"
+      ],
+      "description": "M1 choice: a girl in a tiger hat and a red coat.",
+      "prompt": "The same kind of picture as the reference: a Chinese girl of nine with two short pigtails, an orange and black TIGER hat with ears, a RED padded coat, waving, at a zoo. Plain light background. No letters, numbers or writing anywhere.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/cases/case_08/girl_tiger.webp",
+      "references": [
+        "s9_beijing.asset.c08_girl_blue"
+      ],
+      "status": "planned"
+    },
+    {
+      "assetId": "s9_beijing.asset.c08_girl_panda",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s9_beijing.c08_girl_panda",
+      "caseIds": [
+        "s9_ep08"
+      ],
+      "description": "M1 choice (right): Dou Dou, a panda hat and a red coat.",
+      "prompt": "The same kind of picture as the reference: a Chinese girl of nine with two short pigtails, a white and black PANDA hat with ears, a RED padded coat, waving, at a zoo. Plain light background. No letters, numbers or writing anywhere.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/cases/case_08/girl_panda.webp",
+      "references": [
+        "s9_beijing.asset.c08_girl_blue",
+        "s9_beijing.asset.char_doudou_base"
+      ],
+      "status": "planned"
+    },
+    {
+      "assetId": "s9_beijing.asset.doudou_drawing",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s9_ep08_e1",
+      "caseIds": [
+        "s9_ep08"
+      ],
+      "description": "e1: Dou Dou's crayon drawing of two pandas eating bamboo.",
+      "prompt": "A child's crayon drawing on white paper of two round giant pandas eating green bamboo under a yellow sun, pinned with a red pin. Plain light background. No letters, numbers or writing anywhere.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/objects/doudou_drawing.webp",
+      "references": [],
+      "status": "planned"
+    },
+    {
+      "assetId": "s9_beijing.asset.c08_frame_0005",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s9_beijing.c08_frame_0005",
+      "caseIds": [
+        "s9_ep08"
+      ],
+      "description": "M2's 'before': Dou Dou's video at 7:30:05: the closed red box, five peaches, the Monkey King beside the table, the lion at the door.",
+      "prompt": "A slightly blurry phone video frame inside a red-lit Beijing tea house in the evening, seen from a seat at the side. Middle (35 to 55 percent of the width, 55 to 85 percent of the height), a square table with a small CLOSED red box. Next to the box (57 to 72 percent of the width, 60 to 80 percent of the height), a plate with five peaches. Standing right beside the table (20 to 40 percent of the width, 15 to 80 percent of the height), the Monkey King seen from behind: a yellow costume, a hat with two very long striped feathers, his right hand on a golden staff, his other hand down at his side. Far right (80 to 99 percent of the width, 25 to 75 percent of the height), a gold lion dance lion at the open front door, guests turned towards the door. No faces turned to the camera. No letters, numbers or writing anywhere.",
+      "stylePreset": "beijing_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/cases/case_08/frame_0005.webp",
+      "references": [],
+      "status": "planned",
+      "notes": [
+        "The before frame of the compare; e2 is the after frame.",
+        "UNMEASURED: areas in the plan are where this prompt puts things; measure them on the made picture."
+      ]
+    },
+    {
+      "assetId": "s9_beijing.asset.frame_0015",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s9_ep08_e2",
+      "caseIds": [
+        "s9_ep08"
+      ],
+      "description": "M2's 'after' and e2 (Dou Dou's Frames): 7:30:15: the box open and empty, a hand with a red string over it, one peach gone.",
+      "prompt": "The same picture exactly, the same view, size, light, colours and positions, with only these three changes and nothing else different: (1) the small red box on the table is OPEN and EMPTY; (2) the Monkey King's other hand now reaches over the box, a thin red string tied round its wrist, the wide yellow sleeve hanging over it; (3) only FOUR peaches are on the plate. The lion is still at the front door. No text, letters or numbers anywhere.",
+      "stylePreset": "beijing_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/cases/case_08/frame_0015.webp",
+      "references": [
+        "s9_beijing.asset.c08_frame_0005"
+      ],
+      "status": "planned",
+      "notes": [
+        "An edit of frame_0005.webp: only the three changes, each at least 130 px wide and apart. Check the two pictures line up before measuring."
+      ]
+    },
+    {
+      "assetId": "s9_beijing.asset.two_carvers_photo",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s9_ep08_e3",
+      "caseIds": [
+        "s9_ep08",
+        "s9_ep09"
+      ],
+      "description": "e3: Lin's old museum photo: two young carvers holding the seal, about 100 years ago.",
+      "prompt": "An old faded sepia photograph with a white border: two young Chinese men in long gowns side by side at a wooden carving table, smiling, one holding up a small seal with a dragon on top between them. Plain light background. No letters, numbers or writing anywhere.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/objects/two_carvers_photo.webp",
+      "references": [],
+      "status": "planned"
+    },
+    {
+      "assetId": "s9_beijing.asset.red_string_wrist",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s9_ep08_e4",
+      "caseIds": [
+        "s9_ep08",
+        "s9_ep09"
+      ],
+      "description": "e4: look at the wrist: a hand with a thin red string tied round the wrist.",
+      "prompt": "A close-up of a man's hand and wrist with a thin red string tied round the wrist in a small knot, the edge of a wide yellow silk sleeve above it. Plain light background. No letters, numbers or writing anywhere.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/objects/red_string_wrist.webp",
+      "references": [],
+      "status": "planned"
+    },
+    {
+      "assetId": "s9_beijing.asset.kitchen_clock",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s9_ep09_e1",
+      "caseIds": [
+        "s9_ep09"
+      ],
+      "description": "e1: Uncle Ma's kitchen clock and the dumpling steamer.",
+      "prompt": "An old round kitchen wall clock with plain hands at twenty to eight (no numbers, only small marks) above a round bamboo steamer of dumplings, steam rising. Plain light background. No letters, numbers or writing anywhere.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/objects/kitchen_clock.webp",
+      "references": [],
+      "status": "planned"
+    },
+    {
+      "assetId": "s9_beijing.asset.c09_hand_red",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s9_beijing.c09_hand_red",
+      "caseIds": [
+        "s9_ep09"
+      ],
+      "description": "M2 choice (right): a hand with a thin red string, holding a golden staff, a dark blue sleeve.",
+      "prompt": "A close-up of a man's hand holding a golden opera staff, a thin red string tied round the wrist, the edge of a dark blue sleeve. Plain light background. No letters, numbers or writing anywhere.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/cases/case_09/hand_red.webp",
+      "references": [
+        "s9_beijing.asset.red_string_wrist"
+      ],
+      "status": "planned"
+    },
+    {
+      "assetId": "s9_beijing.asset.c09_hand_plain",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s9_beijing.c09_hand_plain",
+      "caseIds": [
+        "s9_ep09"
+      ],
+      "description": "M2 choice: a plain hand holding a red-tipped practice staff, a white sleeve.",
+      "prompt": "The same kind of close-up: a young man's hand holding a plain wooden practice staff with a red tip, NO string on the wrist, the edge of a white cotton sleeve. Plain light background. No letters, numbers or writing anywhere.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/cases/case_09/hand_plain.webp",
+      "references": [
+        "s9_beijing.asset.c09_hand_red"
+      ],
+      "status": "planned"
+    },
+    {
+      "assetId": "s9_beijing.asset.c09_hand_jade",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s9_beijing.c09_hand_jade",
+      "caseIds": [
+        "s9_ep09"
+      ],
+      "description": "M2 choice: an old hand with a green jade bangle, holding a teapot.",
+      "prompt": "The same kind of close-up: an old woman's hand with a green jade bangle on the wrist, holding a small clay teapot, the edge of a red padded sleeve. No red string. Plain light background. No letters, numbers or writing anywhere.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/cases/case_09/hand_jade.webp",
+      "references": [
+        "s9_beijing.asset.c09_hand_red"
+      ],
+      "status": "planned"
+    },
+    {
+      "assetId": "s9_beijing.asset.c09_hand_glove",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s9_beijing.c09_hand_glove",
+      "caseIds": [
+        "s9_ep09"
+      ],
+      "description": "M2 choice: a hand in a green knitted glove, holding a lion dance head.",
+      "prompt": "The same kind of close-up: a hand in a green knitted glove holding the wooden grip of a lion dance head, the edge of a red puffer sleeve. Plain light background. No letters, numbers or writing anywhere.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/cases/case_09/hand_glove.webp",
+      "references": [
+        "s9_beijing.asset.c09_hand_red"
+      ],
+      "status": "planned"
+    },
+    {
+      "assetId": "s9_beijing.asset.honey_tea",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s9_ep09_e3",
+      "caseIds": [
+        "s9_ep09"
+      ],
+      "description": "e3: Song's evening: a cup of honey tea and a honey jar with a spoon.",
+      "prompt": "A white teacup of golden honey tea next to a small clay honey jar with a wooden spoon in it, on a kitchen table dusted with flour. Plain light background. No letters, numbers or writing anywhere.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/objects/honey_tea.webp",
+      "references": [],
+      "status": "planned"
+    },
+    {
+      "assetId": "s9_beijing.asset.staff_by_door",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s9_ep09_e4",
+      "caseIds": [
+        "s9_ep09",
+        "s9_ep10"
+      ],
+      "description": "e4: Song walks away: a golden opera staff leaning on a red door.",
+      "prompt": "A long golden Beijing opera staff with gold caps leaning against a red wooden door in a snowy courtyard. Plain light background. No letters, numbers or writing anywhere.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/objects/staff_by_door.webp",
+      "references": [],
+      "status": "planned"
+    },
+    {
+      "assetId": "s9_beijing.asset.song_wrist",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s9_ep09_e2",
+      "caseIds": [
+        "s9_ep09",
+        "s9_ep10"
+      ],
+      "description": "e2: Song's wrist at practice: a thin red string and his golden staff.",
+      "prompt": "A man's hand holding a golden opera staff with gold caps at practice in a snowy courtyard, a thin red string tied round the wrist. Plain light background. No letters, numbers or writing anywhere.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/objects/song_wrist.webp",
+      "references": [
+        "s9_beijing.asset.c09_hand_red"
+      ],
+      "status": "planned"
+    },
+    {
+      "assetId": "s9_beijing.asset.c10_park_explore",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s9_beijing.c10_park_explore",
+      "caseIds": [
+        "s9_ep10"
+      ],
+      "description": "M1's look round: the Temple of Heaven park in the morning, a board, tai chi, a kite, a signpost.",
+      "prompt": "The park of the Temple of Heaven in Beijing on an early winter morning. Left (4 to 18 percent of the width, 40 to 75 percent of the height), a blank wooden park board. Left middle (22 to 42 percent of the width, 55 to 85 percent of the height), a group of older people doing tai chi in a row. Up in the sky (45 to 60 percent of the width, 3 to 25 percent of the height), a swallow-shaped kite on a long string. Right (62 to 96 percent of the width, 30 to 80 percent of the height), a stone signpost with three blank arms pointing different ways. Old cypress trees top right (70 to 100 percent of the width, 0 to 25 percent of the height); the round blue-roofed Hall of Prayer small in the far distance. Soft morning light. No letters, numbers or writing anywhere.",
+      "stylePreset": "beijing_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/cases/case_10/park_explore.webp",
+      "references": [
+        "s9_beijing.asset.temple_park"
+      ],
+      "status": "planned",
+      "notes": [
+        "UNMEASURED: areas in the plan are where this prompt puts things; measure them on the made picture."
+      ]
+    },
+    {
+      "assetId": "s9_beijing.asset.c10_place_hall",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s9_beijing.c10_place_hall",
+      "caseIds": [
+        "s9_ep10"
+      ],
+      "description": "M1 choice: the round Hall of Prayer with its blue roof on white terraces.",
+      "prompt": "The round Hall of Prayer for Good Harvests at the Temple of Heaven: a round building with three blue tiled roofs and a gold top, on three white marble terraces, winter morning. Plain light background. No letters, numbers or writing anywhere.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/cases/case_10/place_hall.webp",
+      "references": [],
+      "status": "planned"
+    },
+    {
+      "assetId": "s9_beijing.asset.c10_place_walkway",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s9_beijing.c10_place_walkway",
+      "caseIds": [
+        "s9_ep10"
+      ],
+      "description": "M1 choice: the long covered walkway with card players.",
+      "prompt": "A long covered walkway with red pillars and painted beams in a Beijing park, older people playing cards and chess on benches, winter morning. Plain light background. No letters, numbers or writing anywhere.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/cases/case_10/place_walkway.webp",
+      "references": [],
+      "status": "planned"
+    },
+    {
+      "assetId": "s9_beijing.asset.echo_wall_pic",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s9_ep10_e1",
+      "caseIds": [
+        "s9_ep10"
+      ],
+      "description": "e1 and M1's right choice: the Echo Wall, a smooth round grey wall with blue tiles on top.",
+      "prompt": "The Echo Wall at the Temple of Heaven: a smooth round grey brick wall with blue glazed tiles on top, curving round a courtyard with a small round blue-roofed hall, winter morning. Plain light background. No letters, numbers or writing anywhere.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/objects/echo_wall_pic.webp",
+      "references": [],
+      "status": "planned"
+    },
+    {
+      "assetId": "s9_beijing.asset.c10_bench_lens",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s9_beijing.c10_bench_lens",
+      "caseIds": [
+        "s9_ep10"
+      ],
+      "description": "M2's lens: Song's things on a bench by the Echo Wall: a thermos, an opera script, a scarf and a long staff case open a little.",
+      "prompt": "A long stone bench by a smooth round grey wall with blue tiles on top, winter morning, seen from the front and a little above. On the bench from left to right, each clearly apart: (4 to 18 percent of the width, 45 to 80 percent of the height) a tall thermos flask; (22 to 38 percent of the width, 50 to 75 percent of the height) a rolled paper script tied with a ribbon; (42 to 56 percent of the width, 55 to 80 percent of the height) a folded dark blue scarf; (60 to 96 percent of the width, 40 to 70 percent of the height) a long black case lying open a little, a golden staff inside, its gold cap at the right end (84 to 96 percent of the width, 30 to 45 percent of the height) with a little dragon carved on it. The wall fills the top (0 to 100 percent of the width, 0 to 30 percent of the height). Nobody there. No letters, numbers or writing anywhere.",
+      "stylePreset": "beijing_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/cases/case_10/bench_lens.webp",
+      "references": [
+        "s9_beijing.asset.echo_wall"
+      ],
+      "status": "planned",
+      "notes": [
+        "UNMEASURED: areas in the plan are where this prompt puts things; measure them on the made picture."
+      ]
+    },
+    {
+      "assetId": "s9_beijing.asset.gold_cap",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s9_ep10_e2",
+      "caseIds": [
+        "s9_ep10",
+        "s9_ep11"
+      ],
+      "description": "e2 and M2's label close-up: the gold cap at the top of the golden staff, a little dragon carved on it, a thin gap where it turns.",
+      "prompt": "A close-up of the gold cap at the end of a golden Beijing opera staff: a little dragon carved on the cap, and a thin dark gap line where the cap screws on. Plain light background. No letters, numbers or writing anywhere.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/objects/gold_cap.webp",
+      "references": [],
+      "status": "planned"
+    },
+    {
+      "assetId": "s9_beijing.asset.lantern_ticket",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s9_ep10_e3",
+      "caseIds": [
+        "s9_ep10",
+        "s9_ep11"
+      ],
+      "description": "e3: Song's plan: a red lantern and a blank train ticket.",
+      "prompt": "A small red paper lantern lying next to a plain blank train ticket on a stone step at night. Plain light background. No letters, numbers or writing anywhere.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/objects/lantern_ticket.webp",
+      "references": [],
+      "status": "planned"
+    },
+    {
+      "assetId": "s9_beijing.asset.houhai_poster",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s9_ep10_e4",
+      "caseIds": [
+        "s9_ep10",
+        "s9_ep11"
+      ],
+      "description": "e4: the Lantern Festival at Houhai: a poster of lanterns over a frozen lake and a little stage.",
+      "prompt": "A bright festival poster with no writing: red lanterns over a frozen lake at night, a full moon, and a small stage with a Monkey King figure. Plain light background. No letters, numbers or writing anywhere.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/objects/houhai_poster.webp",
+      "references": [],
+      "status": "planned"
+    },
+    {
+      "assetId": "s9_beijing.asset.c11_fair_explore",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s9_beijing.c11_fair_explore",
+      "caseIds": [
+        "s9_ep11"
+      ],
+      "description": "M1's look round: the Lantern Festival at Houhai, Grandma's riddle lantern, a tangyuan stall, the bridge, the ice, and the prop rack by the stage.",
+      "prompt": "Houhai Lake in Beijing on Lantern Festival night under a full moon. Left (4 to 22 percent of the width, 30 to 75 percent of the height), a riddle stall with one big red lantern, a blank paper strip hanging from it. Next (25 to 42 percent of the width, 45 to 80 percent of the height), a stall with a steaming pot of round white tangyuan. Middle top (45 to 70 percent of the width, 20 to 45 percent of the height), an old stone bridge covered in lanterns. Middle bottom (45 to 70 percent of the width, 60 to 95 percent of the height), the frozen lake with a few skaters. Right (75 to 97 percent of the width, 35 to 85 percent of the height), the side of a small stage with a wooden prop rack holding three opera staffs. The full moon top right (75 to 100 percent of the width, 0 to 25 percent of the height). No letters, numbers or writing anywhere.",
+      "stylePreset": "beijing_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/cases/case_11/fair_explore.webp",
+      "references": [
+        "s9_beijing.asset.houhai_lanterns"
+      ],
+      "status": "planned",
+      "notes": [
+        "UNMEASURED: areas in the plan are where this prompt puts things; measure them on the made picture."
+      ]
+    },
+    {
+      "assetId": "s9_beijing.asset.c11_staff_plain",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s9_beijing.c11_staff_plain",
+      "caseIds": [
+        "s9_ep11"
+      ],
+      "description": "M1 choice: a golden staff with a plain round gold cap.",
+      "prompt": "A long golden Beijing opera staff standing in a wooden rack, its gold cap plain and round with no carving. Plain light background. No letters, numbers or writing anywhere.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/cases/case_11/staff_plain.webp",
+      "references": [],
+      "status": "planned"
+    },
+    {
+      "assetId": "s9_beijing.asset.c11_staff_red",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s9_beijing.c11_staff_red",
+      "caseIds": [
+        "s9_ep11"
+      ],
+      "description": "M1 choice: a plain wooden practice staff with red tips.",
+      "prompt": "A long plain wooden practice staff with red tips standing in the same wooden rack. Plain light background. No letters, numbers or writing anywhere.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/cases/case_11/staff_red.webp",
+      "references": [
+        "s9_beijing.asset.c11_staff_plain"
+      ],
+      "status": "planned"
+    },
+    {
+      "assetId": "s9_beijing.asset.c11_staff_dragon",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s9_beijing.c11_staff_dragon",
+      "caseIds": [
+        "s9_ep11"
+      ],
+      "description": "M1 choice (right): the golden staff with a little dragon carved on its gold cap.",
+      "prompt": "The same long golden staff in the same wooden rack, but a little dragon is carved on its gold cap. Plain light background. No letters, numbers or writing anywhere.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/cases/case_11/staff_dragon.webp",
+      "references": [
+        "s9_beijing.asset.c11_staff_plain",
+        "s9_beijing.asset.gold_cap"
+      ],
+      "status": "planned"
+    },
+    {
+      "assetId": "s9_beijing.asset.riddle_lantern",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s9_ep11_e1",
+      "caseIds": [
+        "s9_ep11"
+      ],
+      "description": "e1: Grandma's riddle lantern, a red lantern with a blank paper strip hanging from it.",
+      "prompt": "A big round red paper lantern with a gold tassel, a long blank paper strip hanging from its bottom, glowing at night. Plain light background. No letters, numbers or writing anywhere.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/objects/riddle_lantern.webp",
+      "references": [],
+      "status": "planned"
+    },
+    {
+      "assetId": "s9_beijing.asset.red_tent",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s9_ep11_e2",
+      "caseIds": [
+        "s9_ep11"
+      ],
+      "description": "e2: the red tent behind the stage, a lantern by its door.",
+      "prompt": "A red canvas tent at night behind a small stage, its door flap closed, one red lantern hanging by the door, snow on the ground. Plain light background. No letters, numbers or writing anywhere.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/objects/red_tent.webp",
+      "references": [],
+      "status": "planned"
+    },
+    {
+      "assetId": "s9_beijing.asset.c11_tent_search",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s9_beijing.c11_tent_search",
+      "caseIds": [
+        "s9_ep11"
+      ],
+      "description": "M3's search: inside the red tent: a bench, a costume rail, a mirror table and a stool.",
+      "prompt": "The inside of a red canvas tent at night, lit by red lanterns, seen from the door. Top left (5 to 35 percent of the width, 8 to 40 percent of the height), a costume rail with an empty space at its left end (10 to 28 percent of the width, 12 to 40 percent of the height). Left bottom (10 to 40 percent of the width, 55 to 70 percent of the height), a wooden bench with an empty space under it (12 to 38 percent of the width, 75 to 92 percent of the height). Middle (45 to 58 percent of the width, 72 to 92 percent of the height), a small wooden stool with its top empty (46 to 57 percent of the width, 60 to 70 percent of the height). Right (60 to 85 percent of the width, 25 to 55 percent of the height), a mirror on a table, an empty space next to it (86 to 97 percent of the width, 35 to 55 percent of the height). Opera costumes at the top middle (36 to 55 percent of the width, 8 to 40 percent of the height). The finds are laid on later as cut-outs: keep these spaces empty. Nobody there. No letters, numbers or writing anywhere.",
+      "stylePreset": "beijing_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/cases/case_11/tent_search.webp",
+      "references": [
+        "s9_beijing.asset.lantern_tent"
+      ],
+      "status": "planned",
+      "notes": [
+        "UNMEASURED: areas in the plan are where this prompt puts things; measure them on the made picture."
+      ]
+    },
+    {
+      "assetId": "s9_beijing.asset.c11_find_case",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s9_beijing.c11_find_case",
+      "caseIds": [
+        "s9_ep11"
+      ],
+      "description": "M3 find: the long black staff case, open, the golden staff with the dragon cap inside.",
+      "prompt": "A long black case lying open, a golden opera staff inside it, a little dragon carved on its gold cap. Alone on a plain flat pure white background (#FFFFFF, no texture, no shadow), the whole thing inside the frame with a clear white margin all round, drawn with a clear dark outline so it never gets lost on white. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/cases/case_11/find_case.webp",
+      "references": [
+        "s9_beijing.asset.gold_cap"
+      ],
+      "status": "planned",
+      "notes": [
+        "Trim to the object after making; the plan's pixels follow the trimmed file.",
+        "Made on plain white; the background is cut away before the search is measured."
+      ]
+    },
+    {
+      "assetId": "s9_beijing.asset.c11_find_coat",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s9_beijing.c11_find_coat",
+      "caseIds": [
+        "s9_ep11"
+      ],
+      "description": "M3 find: a dark blue winter coat on a hanger.",
+      "prompt": "A dark blue padded winter coat on a wooden hanger, its pockets flat and empty. Alone on a plain flat pure white background (#FFFFFF, no texture, no shadow), the whole thing inside the frame with a clear white margin all round, drawn with a clear dark outline so it never gets lost on white. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/cases/case_11/find_coat.webp",
+      "references": [],
+      "status": "planned",
+      "notes": [
+        "Trim to the object after making; the plan's pixels follow the trimmed file.",
+        "Made on plain white; the background is cut away before the search is measured."
+      ]
+    },
+    {
+      "assetId": "s9_beijing.asset.c11_find_tea",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s9_beijing.c11_find_tea",
+      "caseIds": [
+        "s9_ep11"
+      ],
+      "description": "M3 find: a thermos of honey tea.",
+      "prompt": "A tall silver thermos flask with a cup on top. Alone on a plain flat pure white background (#FFFFFF, no texture, no shadow), the whole thing inside the frame with a clear white margin all round, drawn with a clear dark outline so it never gets lost on white. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/cases/case_11/find_tea.webp",
+      "references": [],
+      "status": "planned",
+      "notes": [
+        "Trim to the object after making; the plan's pixels follow the trimmed file.",
+        "Made on plain white; the background is cut away before the search is measured."
+      ]
+    },
+    {
+      "assetId": "s9_beijing.asset.c11_find_ticket",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s9_beijing.c11_find_ticket",
+      "caseIds": [
+        "s9_ep11"
+      ],
+      "description": "M3 find: a train ticket.",
+      "prompt": "A small blank pale blue train ticket with a little drawing of a train on one corner. Alone on a plain flat pure white background (#FFFFFF, no texture, no shadow), the whole thing inside the frame with a clear white margin all round, drawn with a clear dark outline so it never gets lost on white. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/cases/case_11/find_ticket.webp",
+      "references": [],
+      "status": "planned",
+      "notes": [
+        "Trim to the object after making; the plan's pixels follow the trimmed file.",
+        "Made on plain white; the background is cut away before the search is measured."
+      ]
+    },
+    {
+      "assetId": "s9_beijing.asset.seal_in_cap",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s9_ep11_e3",
+      "caseIds": [
+        "s9_ep11",
+        "s9_ep12"
+      ],
+      "description": "e3: the seal from the staff: the gold cap turned off, a small green jade seal with a dragon inside it.",
+      "prompt": "The gold cap of an opera staff turned off and lying open, a small green jade seal with a little dragon on top and a red silk knot sitting inside it. Plain light background. No letters, numbers or writing anywhere.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/objects/seal_in_cap.webp",
+      "references": [
+        "s9_beijing.asset.jade_seal",
+        "s9_beijing.asset.gold_cap"
+      ],
+      "status": "planned"
+    },
+    {
+      "assetId": "s9_beijing.asset.monkey_mask_staff",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s9_ep11_e4",
+      "caseIds": [
+        "s9_ep11",
+        "s9_ep12"
+      ],
+      "description": "e4: Song tells the truth: a Monkey King face mask lying beside the golden staff with its cap open.",
+      "prompt": "A Beijing opera Monkey King face mask in gold and red lying on a red cloth beside a golden staff whose gold cap is open. Plain light background. No letters, numbers or writing anywhere.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/objects/monkey_mask_staff.webp",
+      "references": [],
+      "status": "planned"
+    },
+    {
+      "assetId": "s9_beijing.asset.museum_print",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s9_ep12_e1",
+      "caseIds": [
+        "s9_ep12"
+      ],
+      "description": "e1: the real print on museum paper: a red square with a dragon and the bite at the top left, the seal beside it.",
+      "prompt": "A sheet of white museum paper with one square red seal print of a curling dragon, a tiny bite missing from its top left corner; beside it a small green jade seal with a dragon on top, on a grey felt mat. Plain light background. No letters, numbers or writing anywhere.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/objects/museum_print.webp",
+      "references": [
+        "s9_beijing.asset.real_print",
+        "s9_beijing.asset.jade_seal"
+      ],
+      "status": "planned"
+    },
+    {
+      "assetId": "s9_beijing.asset.c12_archive_card",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s9_beijing.c12_archive_card",
+      "caseIds": [
+        "s9_ep12"
+      ],
+      "description": "M2's first record: the museum's archive card, blank, on the archive table.",
+      "prompt": "A long wooden archive table under a green lamp, seen from above. In the middle (30 to 70 percent of the width, 10 to 92 percent of the height), one plain cream museum record card lying flat with a black clip at the top and an old small sepia photo clipped at its top right corner; the card is blank, no writing. Plain dark wood around it. No letters, numbers or writing anywhere.",
+      "stylePreset": "beijing_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/cases/case_12/archive_card.webp",
+      "references": [
+        "s9_beijing.asset.palace_archive"
+      ],
+      "status": "planned",
+      "notes": [
+        "Records sheet: the card's four corners, crop and layout are planned; measure on the made picture.",
+        "UNMEASURED: areas in the plan are where this prompt puts things; measure them on the made picture."
+      ]
+    },
+    {
+      "assetId": "s9_beijing.asset.c12_family_notebook",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s9_beijing.c12_family_notebook",
+      "caseIds": [
+        "s9_ep12"
+      ],
+      "description": "M2's second record: Song's family notebook, open at a blank page.",
+      "prompt": "The same long wooden archive table under a green lamp, seen from above. In the middle (30 to 70 percent of the width, 10 to 92 percent of the height), an old family notebook with a faded blue cloth cover lying open, its right page plain and blank, yellowed, no writing. Plain dark wood around it. No letters, numbers or writing anywhere.",
+      "stylePreset": "beijing_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/cases/case_12/family_notebook.webp",
+      "references": [
+        "s9_beijing.asset.palace_archive"
+      ],
+      "status": "planned",
+      "notes": [
+        "Records sheet: the page's four corners, crop and layout are planned; measure on the made picture.",
+        "UNMEASURED: areas in the plan are where this prompt puts things; measure them on the made picture."
+      ]
+    },
+    {
+      "assetId": "s9_beijing.asset.archive_record",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s9_ep12_e2",
+      "caseIds": [
+        "s9_ep12"
+      ],
+      "description": "e2: the museum record: the cream record card with the old photo of two carvers clipped to it.",
+      "prompt": "A cream museum record card with a black clip, an old sepia photo of two young men at a carving table clipped to its corner. Plain light background. No letters, numbers or writing anywhere.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/objects/archive_record.webp",
+      "references": [
+        "s9_beijing.asset.two_carvers_photo"
+      ],
+      "status": "planned"
+    },
+    {
+      "assetId": "s9_beijing.asset.c12_hall_explore",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s9_beijing.c12_hall_explore",
+      "caseIds": [
+        "s9_ep12"
+      ],
+      "description": "M3's look round: an exhibition hall of the Palace Museum, a plan on a stand, three glass cases.",
+      "prompt": "An exhibition hall of the Palace Museum in the Forbidden City in winter. Left (4 to 18 percent of the width, 40 to 75 percent of the height), a blank exhibition plan on a wooden stand. Left middle (20 to 35 percent of the width, 30 to 70 percent of the height), an old red wall. Top (20 to 80 percent of the width, 0 to 20 percent of the height), golden roof beams painted blue and green. Middle (40 to 80 percent of the width, 35 to 80 percent of the height), three glass display cases on red stands in a row. Right (82 to 99 percent of the width, 20 to 70 percent of the height), open doors to a snowy courtyard with golden roofs. Floor (25 to 80 percent of the width, 85 to 100 percent of the height). Nobody there. No letters, numbers or writing anywhere.",
+      "stylePreset": "beijing_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/cases/case_12/hall_explore.webp",
+      "references": [
+        "s9_beijing.asset.palace_exhibition"
+      ],
+      "status": "planned",
+      "notes": [
+        "UNMEASURED: areas in the plan are where this prompt puts things; measure them on the made picture."
+      ]
+    },
+    {
+      "assetId": "s9_beijing.asset.c12_case_robe",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s9_beijing.c12_case_robe",
+      "caseIds": [
+        "s9_ep12"
+      ],
+      "description": "M3 choice: a glass case with a yellow dragon robe.",
+      "prompt": "A glass display case on a red stand holding a bright yellow silk emperor's robe embroidered with dragons. Plain light background. No letters, numbers or writing anywhere.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/cases/case_12/case_robe.webp",
+      "references": [],
+      "status": "planned"
+    },
+    {
+      "assetId": "s9_beijing.asset.c12_case_bronze",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s9_beijing.c12_case_bronze",
+      "caseIds": [
+        "s9_ep12"
+      ],
+      "description": "M3 choice: a glass case with a bronze dragon.",
+      "prompt": "The same kind of glass display case on a red stand holding an old green-brown bronze dragon statue. Plain light background. No letters, numbers or writing anywhere.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/cases/case_12/case_bronze.webp",
+      "references": [
+        "s9_beijing.asset.c12_case_robe"
+      ],
+      "status": "planned"
+    },
+    {
+      "assetId": "s9_beijing.asset.case_seal",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s9_ep12_e3",
+      "caseIds": [
+        "s9_ep12"
+      ],
+      "description": "e3 and M3's right choice: a small glass case on a red stand, an empty red silk cushion and the old photo of two friends beside it.",
+      "prompt": "The same kind of glass display case, smaller, on a red stand: inside, an empty red silk cushion for a small seal, and beside it an old sepia photo of two young men at a carving table. Plain light background. No letters, numbers or writing anywhere.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/objects/case_seal.webp",
+      "references": [
+        "s9_beijing.asset.c12_case_robe",
+        "s9_beijing.asset.two_carvers_photo"
+      ],
+      "status": "planned"
+    },
+    {
+      "assetId": "s9_beijing.asset.friends_banner",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s9_ep12_e4",
+      "caseIds": [
+        "s9_ep12"
+      ],
+      "description": "e4: Dou Dou's banner: a long red cloth banner with paper-cut flowers, its letters left out.",
+      "prompt": "A long red cloth banner with gold edges and small paper-cut plum blossoms at both ends, hanging between two red pillars; the middle of the banner is plain, no letters. Plain light background. No letters, numbers or writing anywhere.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_09_beijing/objects/friends_banner.webp",
+      "references": [],
+      "status": "planned"
+    }
+  ],
+  "notes": [
+    "Season 9 Beijing, planned: no picture made, no image budget set."
+  ]
+}

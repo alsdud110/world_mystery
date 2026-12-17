@@ -73,7 +73,7 @@ failed (recorded); `2` refused before sending (nothing recorded); `64` usage.
   "entries": [{
     "key": "sha256:…", "status": "generated", "output": "qa/ai_image_tests/….png",
     "model": "gpt-image-2", "size": "1536x1024", "quality": "medium", "background": "opaque",
-    "style": "london_scene", "subject": "s9_sandbox.front_desk", "references": [], "prompt": "…",
+    "style": "london_scene", "subject": "s99_sandbox.front_desk", "references": [], "prompt": "…",
     "requestedAt": "…Z", "completedAt": "…Z", "durationMs": 32098, "apiCalled": true, "callNumber": 1,
     "usage": {"input_tokens": 213, "output_tokens": 1372, "…": "…"},
     "cost": {"estimatedUsd": 0.04823, "fromUsageUsd": 0.042225, "note": "…"},

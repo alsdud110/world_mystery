@@ -1,0 +1,916 @@
+{
+  "schemaVersion": 1,
+  "caseId": "s10_ep12",
+  "seasonId": "s10_rio",
+  "number": 12,
+  "actId": "act3",
+  "title": "The Golden Star Parades",
+  "synopsis": [
+    "Carnival Sunday at the Sambadrome.",
+    "Is the flag real, and can the school parade?"
+  ],
+  "goal": "Check the flag and help Estrela do Morro parade.",
+  "characters": [
+    "duda_costa",
+    "celeste_moreira",
+    "bia_rocha",
+    "tiao_alves",
+    "kaua_silva",
+    "leo_vidal"
+  ],
+  "locations": [
+    "sambadrome"
+  ],
+  "missions": [
+    {
+      "missionId": "s10_ep12_m1",
+      "slot": "m1",
+      "placeId": "s10_rio.sambadrome_floats",
+      "puzzle": {
+        "paletteId": "scene_explore_choose",
+        "surface": "mission",
+        "engineTable": "explores",
+        "missionType": "multipleChoice",
+        "answerSpec": {
+          "answer": "star_waves",
+          "options": [
+            {
+              "id": "star_waves",
+              "label": "The float with a gold star and blue waves"
+            },
+            {
+              "id": "star_leaves",
+              "label": "The float with a gold star and green leaves",
+              "feedback": "A gold star, yes. But leaves? Read the note again."
+            },
+            {
+              "id": "moon_waves",
+              "label": "The float with a silver moon and blue waves",
+              "feedback": "Blue waves, yes. But a moon? Read the note again."
+            }
+          ]
+        },
+        "assetNeeds": [
+          "s10_rio.asset.c12_floats_explore",
+          "s10_rio.asset.c12_float_star_waves",
+          "s10_rio.asset.c12_float_star_leaves",
+          "s10_rio.asset.c12_float_moon_waves"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "Played as a look round (ExploreScene) in the waiting area before the parade. Why here: at the end of Case 11 Celeste took the flag home to check it and asked everyone to meet her before the parade. Kauã runs up with her note (the document).",
+          "The floats are under covers in the look round (a surprise for the crowd); the choice pictures show their fronts: gold star + blue waves (right), gold star + green leaves, silver moon + blue waves. Told apart by star/moon AND waves/leaves, never by colour alone.",
+          "The drum kids of Kauã's group wear one big letter each on their parade shirts (they spell the school's drum word when they stand in a row): the first two arrive at the float here, S and A (for the final). Areas are where the prompt puts things; measure them on the made picture."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s10_ep11_e4",
+          "use": "textMention",
+          "note": "Leo confessed; the flag is back with Celeste."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s10_ep12_c1",
+        "evidence": "s10_ep12_e1"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "application",
+        "objective": "셀레스치의 쪽지(the float with the big gold star and blue waves)를 읽고, 세 꽃수레 중 에스트렐라 두 모후의 꽃수레를 고른다.",
+        "skill": "sentenceMeaning",
+        "expressions": [
+          "the float with the big gold star",
+          "blue waves",
+          "by its front wheel"
+        ]
+      },
+      "play": {
+        "title": "Find the Star Float",
+        "location": "BEFORE THE PARADE",
+        "story": [
+          "Carnival Sunday, 10:00 PM. Drums boom everywhere!",
+          "Dona Celeste took the flag home last night.",
+          "She wants to meet us before the parade.",
+          "Kauã runs up with a note."
+        ],
+        "letterIntro": "Dona Celeste's note:",
+        "letter": "Meet me at our float.\nIt has a big gold star on top.\nBlue waves run along its sides.\nBia waits by its front wheel.\nWe parade at 11:00 PM!",
+        "question": "Which float is Estrela do Morro's?",
+        "hints": [
+          "Find Kauã and his note first.",
+          "Look for two things: a gold star AND blue waves."
+        ],
+        "successMessage": "The star float! Bia waves to you!",
+        "transition": [
+          "Bia waves by the front wheel.",
+          "Kauã's drum kids wear one big letter each.",
+          "Two kids stand by the float: S and A."
+        ],
+        "mapX": 0.42,
+        "mapY": 0.3,
+        "clue": {
+          "title": "Ready to Parade",
+          "value": "THE STAR FLOAT · 11:00 PM · S, A",
+          "note": "Our float has a gold star and blue waves. We parade at 11:00 PM. Two drum kids' shirts: S and A.",
+          "symbol": "crown"
+        },
+        "evidence": {
+          "name": "The Star Float",
+          "icon": "crown",
+          "description": "Estrela do Morro's float: a gold star and blue waves.",
+          "inscription": "We parade at 11:00 PM."
+        },
+        "explore": {
+          "picture": {
+            "file": "assets/seasons/season_10_rio/cases/case_12/floats_explore.webp",
+            "pixels": {
+              "width": 1536,
+              "height": 1024
+            }
+          },
+          "place": "Before the parade",
+          "task": "Look around. Find Kauã and his note.",
+          "nextTask": "Now tap the floats.",
+          "missLine": "Nothing here. Find Kauã first.",
+          "guideAt": [
+            760,
+            40
+          ],
+          "spots": [
+            {
+              "id": "kaua",
+              "kind": "document",
+              "title": "KAUÃ'S NOTE",
+              "label": "A boy with a little drum",
+              "areas": [
+                [
+                  560,
+                  700,
+                  890,
+                  990
+                ]
+              ],
+              "mark": [
+                725,
+                840
+              ]
+            },
+            {
+              "id": "baianas",
+              "kind": "note",
+              "title": "THE BAIANAS",
+              "label": "Women in wide white dresses",
+              "areas": [
+                [
+                  60,
+                  470,
+                  400,
+                  920
+                ]
+              ],
+              "mark": [
+                230,
+                690
+              ],
+              "line": "The baianas spin in wide white skirts. So beautiful!"
+            },
+            {
+              "id": "drums",
+              "kind": "note",
+              "title": "THE DRUMMERS",
+              "label": "Drummers in blue and white",
+              "areas": [
+                [
+                  1110,
+                  410,
+                  1470,
+                  940
+                ]
+              ],
+              "mark": [
+                1290,
+                670
+              ],
+              "line": "The bateria tunes the drums. Boom, boom!"
+            },
+            {
+              "id": "floats",
+              "kind": "choice",
+              "title": "THE FLOATS",
+              "label": "Three big covered floats",
+              "areas": [
+                [
+                  470,
+                  90,
+                  1070,
+                  630
+                ]
+              ],
+              "mark": [
+                770,
+                360
+              ],
+              "requires": "kaua",
+              "lockedLine": "Three floats. Which is ours? Read the note first.",
+              "unreadLine": "Read Dona Celeste's note first."
+            }
+          ],
+          "others": [
+            {
+              "label": "Confetti",
+              "areas": [
+                [
+                  900,
+                  950,
+                  1100,
+                  1024
+                ]
+              ],
+              "line": "Confetti everywhere! Find Kauã's note."
+            }
+          ],
+          "choiceTitle": "THREE FLOATS",
+          "choiceHow": "Tap the float the note describes.",
+          "choicePixels": {
+            "width": 1536,
+            "height": 1024
+          },
+          "choices": [
+            {
+              "optionId": "star_waves",
+              "picture": "assets/seasons/season_10_rio/cases/case_12/float_star_waves.webp",
+              "description": "a float with a gold star and blue waves"
+            },
+            {
+              "optionId": "star_leaves",
+              "picture": "assets/seasons/season_10_rio/cases/case_12/float_star_leaves.webp",
+              "description": "a float with a gold star and green leaves"
+            },
+            {
+              "optionId": "moon_waves",
+              "picture": "assets/seasons/season_10_rio/cases/case_12/float_moon_waves.webp",
+              "description": "a float with a silver moon and blue waves"
+            }
+          ],
+          "opening": [
+            20,
+            20,
+            1516,
+            1004
+          ]
+        },
+        "talk": {
+          "speaker": "duda_costa",
+          "portrait": "assets/seasons/season_10_rio/characters/duda_base.webp",
+          "goal": "Find Dona Celeste.",
+          "before": {
+            "lines": [
+              {
+                "by": "speaker",
+                "text": "Nossa! Look at all the floats and costumes!"
+              },
+              {
+                "by": "speaker",
+                "text": "Dona Celeste checked the flag all night."
+              },
+              {
+                "by": "speaker",
+                "text": "She said, \"Meet me at our float.\""
+              },
+              {
+                "by": "detective",
+                "text": "Then let's find our float."
+              }
+            ]
+          }
+        },
+        "discovery": {
+          "type": "newLead",
+          "title": "THE STAR FLOAT",
+          "detail": "Bia and Celeste wait here. Is the flag ready?"
+        }
+      }
+    },
+    {
+      "missionId": "s10_ep12_m2",
+      "slot": "m2",
+      "placeId": "s10_rio.sambadrome_floats",
+      "puzzle": {
+        "paletteId": "picture_choice",
+        "surface": "mission",
+        "engineTable": null,
+        "missionType": "imageChoice",
+        "answerSpec": {
+          "answer": "real",
+          "options": [
+            {
+              "id": "heart_top",
+              "label": "A red heart in the top left corner",
+              "feedback": "A heart, yes. But which corner? Read Celeste's words.",
+              "altText": "a red heart in the top left corner",
+              "picture": "assets/seasons/season_10_rio/cases/case_12/flag_heart_top.webp"
+            },
+            {
+              "id": "no_wave",
+              "label": "No white wave under the star",
+              "feedback": "Celeste says a white wave runs under the star.",
+              "altText": "no wave under the star",
+              "picture": "assets/seasons/season_10_rio/cases/case_12/flag_no_wave.webp"
+            },
+            {
+              "id": "real",
+              "label": "A wave, and a heart bottom right",
+              "altText": "a wave, and a heart bottom right",
+              "picture": "assets/seasons/season_10_rio/objects/golden_star_flag.webp"
+            },
+            {
+              "id": "no_heart",
+              "label": "No red heart at all",
+              "feedback": "Celeste's flag has a little red heart. Read her words.",
+              "altText": "a flag with no red heart",
+              "picture": "assets/seasons/season_10_rio/cases/case_12/flag_no_heart.webp"
+            }
+          ]
+        },
+        "assetNeeds": [
+          "s10_rio.asset.c12_flag_heart_top",
+          "s10_rio.asset.c12_flag_no_wave",
+          "s10_rio.asset.golden_star_flag",
+          "s10_rio.asset.c12_flag_no_heart"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "A picture choice with names hidden. Why here: the kids' drum group made three copies of the flag for the kids' wing, all laid on the float's step with the real one, and Celeste wants to be sure Bia carries the real one. Celeste says the real flag's marks again (the facts of Case 01, re-said here; clue distance <= 1).",
+          "Right picture = the base objects/golden_star_flag.webp. The three kids' copies are drawn from it (references) and differ only by what Celeste's words name: the heart moved to the top left; no wave; no heart.",
+          "One more drum kid arrives with the flags: shirt M."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s10_ep12_c1",
+          "use": "textMention",
+          "note": "At the star float, before the parade."
+        },
+        {
+          "ref": "s10_ep11_e4",
+          "use": "textMention",
+          "note": "The flag came back from Leo's bag."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s10_ep12_c2",
+        "evidence": "s10_ep12_e2"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "application",
+        "objective": "셀레스치의 말(A white wave runs under the star. A little red heart is in the bottom right corner.)을 읽고 네 깃발 중 진짜 황금별 깃발을 고른다.",
+        "skill": "vocabulary",
+        "expressions": [
+          "under the star",
+          "in the bottom right corner",
+          "sewn with gold thread"
+        ]
+      },
+      "play": {
+        "title": "Which Flag Is Real?",
+        "location": "BEFORE THE PARADE",
+        "story": [
+          "Four blue flags lie on the float's step.",
+          "\"The kids made three copies,\" says Tião, proudly.",
+          "Celeste frowns. \"Bia must carry the real one!\""
+        ],
+        "letterIntro": "Dona Celeste's words:",
+        "letter": "My mother sewed our flag in 1958.\nThe gold star is sewn with gold thread.\nA white wave runs under the star.\nA little red heart is in the bottom right corner.\nI sewed that heart on in 1990.",
+        "question": "Which one is the Golden Star flag?",
+        "hints": [
+          "Check under the star. Then check the corners.",
+          "A wave under the star. A heart bottom right."
+        ],
+        "successMessage": "The real Golden Star flag!",
+        "transition": [
+          "Celeste kisses the little red heart.",
+          "Bia lifts the flag onto its pole.",
+          "One more drum kid runs up. His shirt says M."
+        ],
+        "mapX": 0.42,
+        "mapY": 0.3,
+        "clue": {
+          "title": "The Real Flag",
+          "value": "WAVE UNDER THE STAR · HEART BOTTOM RIGHT · M",
+          "note": "The real flag has a sewn star and white wave. A red heart is bottom right. One more shirt: M.",
+          "symbol": "gem"
+        },
+        "evidence": {
+          "name": "The Golden Star, Checked",
+          "icon": "gem",
+          "description": "The real Golden Star flag on its pole, ready for Bia.",
+          "inscription": "Sewn star, white wave, red heart."
+        },
+        "hideOptionNames": true,
+        "talk": {
+          "speaker": "bia_rocha",
+          "portrait": "assets/seasons/season_10_rio/characters/bia_base.webp",
+          "goal": "Check the flag.",
+          "after": {
+            "lines": [
+              {
+                "by": "speaker",
+                "text": "It's heavy. But I love it!"
+              },
+              {
+                "by": "speaker",
+                "text": "I'm proud to carry our star tonight."
+              },
+              {
+                "by": "detective",
+                "text": "It is home again, Bia."
+              }
+            ]
+          }
+        },
+        "discovery": {
+          "type": "clueConfirmed",
+          "title": "THE GOLDEN STAR IS REAL",
+          "detail": "The wave and the heart are right. Bia can carry it."
+        }
+      }
+    },
+    {
+      "missionId": "s10_ep12_m3",
+      "slot": "m3",
+      "placeId": "s10_rio.sambadrome_floats",
+      "puzzle": {
+        "paletteId": "order_sequence",
+        "surface": "mission",
+        "engineTable": null,
+        "missionType": "sequence",
+        "answerSpec": {
+          "answer": "meet,lend,buy,swap,bag",
+          "options": [
+            {
+              "id": "swap",
+              "label": "8 days before the parade · Leo swaps the tubes"
+            },
+            {
+              "id": "bia",
+              "label": "Thursday, 5:00 PM · Bia buys a blue tube"
+            },
+            {
+              "id": "meet",
+              "label": "Wednesday, 7:00 PM · The poster meeting at the hall"
+            },
+            {
+              "id": "bag",
+              "label": "The day before the parade · Bag 18 at Maracanã"
+            },
+            {
+              "id": "lend",
+              "label": "Thursday, 3:00 PM · Tião lends Leo the practice flag"
+            },
+            {
+              "id": "buy",
+              "label": "Thursday, 5:00 PM · Leo buys a blue tube"
+            }
+          ],
+          "codeLength": 5
+        },
+        "assetNeeds": [],
+        "status": "ready",
+        "notes": [
+          "Why here: before the parade, Tião wants to say sorry and asks to hear the whole story once, in order. Leo's sorry letter (given to Celeste last night) tells it; facts re-said from Leo's confession in Case 11 (clue distance <= 1).",
+          "Decoy: 'Bia buys a blue tube' never happened (Bia was at her Ipanema class; Leo's letter says he bought it). The swap Saturday is written 'eight days before the parade' in the letter, and Maracanã 'the day before the parade', so the two Saturdays are never mixed up.",
+          "The last two drum kids arrive after the story: shirts B and A."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s10_ep11_e4",
+          "use": "answerDerivation",
+          "note": "Leo's confession: the meeting, the practice flag, the tube, the swap, the bag."
+        },
+        {
+          "ref": "s10_ep12_c2",
+          "use": "textMention",
+          "note": "The real flag is back."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s10_ep12_c3",
+        "evidence": "s10_ep12_e3"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "comprehension",
+        "objective": "레오의 사과 편지를 읽고 사건 전체를 순서대로 놓는다(수요일 회의 → 목요일 3시 연습 깃발 → 목요일 5시 통 구입 → 토요일 바꿔치기 → 마라카낭 가방). 일어나지 않은 카드는 뺀다.",
+        "skill": "grammarInContext",
+        "expressions": [
+          "eight days before the parade",
+          "the day before the parade",
+          "I am sorry."
+        ]
+      },
+      "play": {
+        "title": "The Whole Story",
+        "location": "BEFORE THE PARADE",
+        "story": [
+          "Mestre Tião takes off his white cap.",
+          "\"Bia, I kept a secret. I'm sorry,\" he says.",
+          "\"Let's hear the whole story once. In order.\""
+        ],
+        "letterIntro": "Leo's sorry letter to the school:",
+        "letter": "Dear Estrela do Morro,\nWednesday, 7:00 PM: I heard the poster plan.\nThursday, 5:00 PM: I bought a blue tube.\nThursday, 3:00 PM: Tião lent me the practice flag.\nEight days before the parade, I swapped the tubes.\nThe day before the parade, my bag sat in Maracanã.\nI am sorry.\nLeo",
+        "question": "Put it in order. One card did not happen. Leave it out.",
+        "hints": [
+          "Find the day and the time on each line.",
+          "Bia was at Ipanema on Thursday. Leave her card out."
+        ],
+        "successMessage": "The whole story, in order!",
+        "transition": [
+          "Bia hugs Tião. \"Bora! It's all fine now.\"",
+          "The last two drum kids arrive: B and A.",
+          "The whistle blows. The parade begins!"
+        ],
+        "orderFeedback": "Not yet. Read the days and times again. One card did not happen.",
+        "mapX": 0.42,
+        "mapY": 0.3,
+        "clue": {
+          "title": "The Whole Story",
+          "value": "MEETING · PRACTICE FLAG · TUBE · SWAP · BAG 18 · B, A",
+          "note": "Leo heard the plan. He got the practice flag and a tube. He swapped them and hid our flag. The last shirts: B and A.",
+          "symbol": "letter"
+        },
+        "evidence": {
+          "name": "Leo's Sorry Letter",
+          "icon": "letter",
+          "description": "Leo's letter to the school. It tells the whole story, day by day.",
+          "inscription": "I am sorry. Leo"
+        },
+        "talk": {
+          "speaker": "tiao_alves",
+          "portrait": "assets/seasons/season_10_rio/characters/tiao_base.webp",
+          "goal": "Hear the whole story.",
+          "after": {
+            "lines": [
+              {
+                "by": "speaker",
+                "text": "Leo asked for a surprise. I said yes."
+              },
+              {
+                "by": "speaker",
+                "text": "Next time, I tell Bia everything."
+              },
+              {
+                "by": "detective",
+                "text": "Everyone makes mistakes, Mestre Tião."
+              }
+            ]
+          }
+        },
+        "discovery": {
+          "type": "deduction",
+          "title": "THE WHOLE STORY",
+          "detail": "A practice flag, a second tube, a long bag."
+        }
+      }
+    }
+  ],
+  "final": {
+    "missionId": "s10_ep12_final",
+    "slot": "final",
+    "placeId": "s10_rio.sambadrome_avenue",
+    "puzzle": {
+      "paletteId": "letter_tile_lock",
+      "surface": "finalMission",
+      "engineTable": null,
+      "missionType": "letterLock",
+      "answerSpec": {
+        "answer": "SAMBA",
+        "options": [
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "a1",
+            "label": "A"
+          },
+          {
+            "id": "m",
+            "label": "M"
+          },
+          {
+            "id": "s",
+            "label": "S"
+          },
+          {
+            "id": "a2",
+            "label": "A"
+          }
+        ]
+      },
+      "assetNeeds": [],
+      "status": "ready",
+      "notes": [
+        "The five tiles are the big letters on the shirts of Kauã's five drum kids, who arrive one by one in this case's missions: S and A (M1, at the float), M (M2, with the flags), B and A (M3, after the story). The kids stand mixed up; lined up in the order they came, they spell the dance of Carnival: SAMBA. Listed so they never spell the answer.",
+        "Why here: the parade begins; the school's drums start when the drum kids show the 'drum word'. The season ends: Bia carries the Golden Star down the Sambadrome."
+      ]
+    },
+    "clueInputs": [
+      {
+        "ref": "s10_ep12_c1",
+        "use": "answerDerivation",
+        "note": "At the float: S and A."
+      },
+      {
+        "ref": "s10_ep12_c2",
+        "use": "answerDerivation",
+        "note": "With the flags: M."
+      },
+      {
+        "ref": "s10_ep12_c3",
+        "use": "answerDerivation",
+        "note": "After the story: B and A."
+      }
+    ],
+    "clueOutputs": {
+      "evidence": "s10_ep12_e4"
+    },
+    "learning": {
+      "dependency": "essential",
+      "level": "recall",
+      "objective": "세 미션에서 차례로 온 드럼 아이들의 셔츠 글자(S, A / M / B, A)를 온 순서대로 세워, 카니발의 춤을 뜻하는 단어(SAMBA)를 만든다.",
+      "skill": "vocabulary",
+      "expressions": [
+        "in the order you came",
+        "the dance of Carnival"
+      ],
+      "recallFrom": "s10_ep12_m1"
+    },
+    "play": {
+      "title": "The Magic Word of Carnival",
+      "location": "THE SAMBADROME AVENUE",
+      "story": [
+        "11:00 PM. The crowd roars in the stands.",
+        "Five drum kids stand in a row, all mixed up.",
+        "\"Kauã! Line them up for our drum word!\" calls Tião."
+      ],
+      "letterIntro": "The five drum kids' shirts:",
+      "letter": "At the float: S and A.\nWith the flags: M.\nAfter the story: B and A.\nKauã says: \"It's the dance of Carnival!\"\n\"Stand in the order you came!\"",
+      "question": "What word do the shirts make? Use the five tiles.",
+      "hints": [
+        "Use every tile one time.",
+        "Start with the two kids from the float."
+      ],
+      "successMessage": "SAMBA! The drums begin!",
+      "transition": [
+        "Boom! The bateria plays. The star float rolls.",
+        "Bia dances down the avenue with the Golden Star.",
+        "Thousands of people sing and clap."
+      ],
+      "orderFeedback": "All letters right. Now use the order you got them.",
+      "mapX": 0.42,
+      "mapY": 0.3,
+      "evidence": {
+        "name": "SAMBA: The Golden Star Parades",
+        "icon": "feather",
+        "description": "Bia carries the Golden Star flag down the Sambadrome. Estrela do Morro dances.",
+        "inscription": "Every beat tells the truth."
+      },
+      "lockTitle": "THE DRUM KIDS' WORD",
+      "ending": [
+        {
+          "by": "speaker",
+          "text": "Look, minha estrela! Home, where it belongs.",
+          "speaker": "celeste_moreira",
+          "portrait": "assets/seasons/season_10_rio/characters/celeste_base.webp"
+        },
+        {
+          "by": "speaker",
+          "text": "The buyer waited. Nobody came with the star.",
+          "speaker": "duda_costa",
+          "portrait": "assets/seasons/season_10_rio/characters/duda_base.webp"
+        },
+        {
+          "by": "detective",
+          "text": "No lucky thief. Just a friend with a plan.",
+          "evidence": "s10_ep12_e4"
+        },
+        {
+          "by": "speaker",
+          "text": "Leo wrote sorry. Maybe one day, a real friend again.",
+          "speaker": "celeste_moreira",
+          "portrait": "assets/seasons/season_10_rio/characters/celeste_base.webp"
+        },
+        {
+          "by": "speaker",
+          "text": "Obrigada, detective! Now dance with us!",
+          "speaker": "bia_rocha",
+          "portrait": "assets/seasons/season_10_rio/characters/bia_base.webp"
+        },
+        {
+          "by": "speaker",
+          "text": "Bora! Every beat tells the truth!",
+          "speaker": "tiao_alves",
+          "portrait": "assets/seasons/season_10_rio/characters/tiao_base.webp"
+        },
+        {
+          "by": "narrator",
+          "text": "Rio dances all night. The Golden Star shines."
+        }
+      ]
+    }
+  },
+  "hook": "The parade, the real flag, and one magic word.",
+  "learningGoal": {
+    "title": "Telling the real one, the story in order",
+    "titleKo": "묘사로 진짜 고르기·이야기 전체를 순서대로"
+  },
+  "play": {
+    "objectives": [
+      "Find the star float.",
+      "Find the real Golden Star flag.",
+      "Put the whole story in order.",
+      "Make Kauã's drum word."
+    ],
+    "intro": [
+      "Carnival Sunday. Tonight Estrela do Morro parades!",
+      "Leo told the truth yesterday at Maracanã.",
+      "Dona Celeste took the flag home to check it.",
+      "Now drums boom all over the Sambadrome.",
+      "\"Meet me at our float,\" Celeste said.",
+      "Duda grabs your hand. \"Bora! The parade is at 11:00!\""
+    ],
+    "caseSummary": "On Carnival Sunday, we met at the star float. Celeste checked the flag. Sewn star, white wave, red heart. It was the real Golden Star. Leo's letter told the whole story. At 11:00 PM, Bia carried the flag down the Sambadrome. SAMBA!",
+    "place": "THE SAMBADROME",
+    "keyWords": [
+      "float",
+      "flag",
+      "parade",
+      "samba",
+      "story"
+    ],
+    "glossary": {
+      "carnival": "카니발, 축제",
+      "sambadrome": "삼바드로무(카니발 행진 경기장)",
+      "samba": "삼바(브라질 춤과 음악)",
+      "parade": "퍼레이드, 행진",
+      "float": "꽃수레(퍼레이드 차)",
+      "floats": "꽃수레들",
+      "costume": "의상",
+      "baiana": "바이아나(흰 드레스를 입은 삼바 학교 할머니들)",
+      "bateria": "바테리아(삼바 학교 타악기 팀)",
+      "drum": "북",
+      "drummer": "북 치는 사람",
+      "tamborim": "탐보링(작은 손북)",
+      "sticker": "스티커",
+      "whistle": "호루라기",
+      "mestre": "명인, 선생님(포르투갈어)",
+      "boom": "쿵 하는 소리",
+      "beat": "박자, 북소리",
+      "crowd": "많은 사람들, 관중",
+      "stands": "관중석",
+      "roars": "함성을 지르다",
+      "confetti": "색종이 조각",
+      "spin": "빙글빙글 돌다",
+      "skirts": "치마들",
+      "wide": "넓은",
+      "white": "흰색의",
+      "tunes": "음을 맞추다",
+      "covered": "덮인",
+      "star": "별",
+      "gold": "금, 금색",
+      "golden": "금빛의",
+      "silver": "은색의",
+      "moon": "달",
+      "wave": "파도, 물결",
+      "waves": "파도들",
+      "leaves": "나뭇잎들",
+      "wheel": "바퀴",
+      "front": "앞쪽",
+      "sides": "옆면들",
+      "flag": "깃발",
+      "pole": "깃대",
+      "heart": "하트; 심장",
+      "corner": "모서리, 구석",
+      "bottom": "아래쪽",
+      "top": "위쪽",
+      "right": "오른쪽",
+      "left": "왼쪽",
+      "copy": "복사본, 따라 만든 것",
+      "copies": "복사본들",
+      "real": "진짜의",
+      "sewn": "바느질된(sew의 과거분사)",
+      "sewed": "바느질했다(sew의 과거)",
+      "thread": "실",
+      "stitch": "바느질 땀",
+      "step": "계단, 발판",
+      "heavy": "무거운",
+      "proud": "자랑스러운",
+      "proudly": "자랑스럽게",
+      "frowns": "얼굴을 찌푸리다",
+      "kisses": "입맞추다",
+      "lifts": "들어 올리다",
+      "grabs": "붙잡다",
+      "grins": "활짝 웃다",
+      "hugs": "껴안다",
+      "carry": "들고 가다",
+      "dance": "춤; 춤추다",
+      "magic": "마법의",
+      "word": "단어",
+      "tile": "글자 판",
+      "secret": "비밀",
+      "mistake": "실수",
+      "mistakes": "실수들",
+      "sorry": "미안한",
+      "letter": "편지; 글자",
+      "story": "이야기",
+      "order": "순서",
+      "poster": "포스터",
+      "meeting": "회의, 모임",
+      "practice": "연습",
+      "tube": "통, 원통",
+      "swap": "바꿔치기하다",
+      "swapped": "바꿔치기했다",
+      "bag": "가방",
+      "room": "방(bag room 가방 보관실)",
+      "buyer": "사는 사람, 구매자",
+      "lucky": "운이 좋은",
+      "thief": "도둑",
+      "friend": "친구",
+      "plan": "계획",
+      "belongs": "제자리에 있다",
+      "thousands": "수천",
+      "shines": "빛나다",
+      "rolls": "굴러가다",
+      "begins": "시작하다",
+      "eight": "여덟",
+      "before": "~전에",
+      "wednesday": "수요일",
+      "thursday": "목요일",
+      "saturday": "토요일",
+      "sunday": "일요일",
+      "yesterday": "어제",
+      "tonight": "오늘 밤",
+      "estrela": "별(포르투갈어; Estrela do Morro 학교 이름)",
+      "morro": "언덕(포르투갈어)",
+      "minha": "나의(포르투갈어 Minha estrela! 나의 별!)",
+      "nossa": "와!(포르투갈어 Nossa!)",
+      "bora": "가자!(포르투갈어 Bora!)",
+      "obrigada": "고마워요(포르투갈어, 여자가 말할 때)",
+      "dona": "~부인(포르투갈어 존칭)",
+      "urca": "우르카(슈가로프로 가는 언덕)",
+      "hill": "언덕",
+      "maracana": "마라카낭(리우의 큰 축구 경기장)",
+      "ipanema": "이파네마(리우의 해변)",
+      "hall": "강당, 홀",
+      "cap": "모자",
+      "took": "가져갔다(take의 과거)",
+      "told": "말했다(tell의 과거)",
+      "said": "말했다(say의 과거)",
+      "heard": "들었다(hear의 과거)",
+      "bought": "샀다(buy의 과거)",
+      "lent": "빌려주었다(lend의 과거)",
+      "kept": "지켰다(keep의 과거)",
+      "went": "갔다(go의 과거)",
+      "made": "만들었다(make의 과거)",
+      "wrote": "썼다(write의 과거)",
+      "got": "받았다(get의 과거)",
+      "met": "만났다(meet의 과거)",
+      "came": "왔다(come의 과거)",
+      "lie": "놓여 있다",
+      "checked": "확인했다",
+      "everyone": "모두",
+      "everything": "모든 것",
+      "everywhere": "어디에나",
+      "detective": "탐정",
+      "evidence": "증거",
+      "photographers": "사진작가들",
+      "avenue": "큰 길, 대로",
+      "beautiful": "아름다운",
+      "carried": "들고 갔다",
+      "dresses": "드레스들",
+      "hid": "숨겼다(hide의 과거)",
+      "mother": "어머니",
+      "put": "두다(과거도 put)",
+      "sat": "앉아 있었다(sit의 과거)",
+      "second": "두 번째의",
+      "surprise": "놀라운 일",
+      "celeste": "셀레스치(학교 회장 이름)",
+      "school": "학교(여기서는 삼바 학교)",
+      "nobody": "아무도 ~않다",
+      "shirt": "셔츠",
+      "shirts": "셔츠들",
+      "row": "줄",
+      "mixed": "섞인(mixed up 뒤죽박죽)",
+      "line": "줄 세우다(line up)"
+    }
+  },
+  "notes": [
+    "Season 10 Case 12 (planned, not generated). Facts from CASE_CONTRACT.md: Carnival Sunday, parade at 11:00 PM at the Sambadrome; the Golden Star flag (gold star sewn with gold thread, white wave under it, red heart patch bottom right, mended 1990); Bia carries it; final word SAMBA from letters collected in the case's missions.",
+    "Takes: s10_ep11_e4 (Leo's confession). Gives: c1 READY TO PARADE (M1), c2 THE REAL FLAG (M2), c3 THE WHOLE STORY (M3); e1 The Star Float, e2 The Golden Star, Checked, e3 Leo's Sorry Letter, e4 SAMBA.",
+    "Why each mission follows: M1 Celeste took the flag home to check it and asked to meet at the float (Case 11's ending) → find the float; M2 the kids' drum group made three copies for the kids' wing, so Celeste must be sure Bia carries the real one; M3 Tião wants to say sorry and hear the whole story in order (Leo's letter); final: the parade begins with Kauã's drum word.",
+    "Rio culture in the play: the Sambadrome, floats, baianas, the bateria and its whistle, the tamborim, the flag bearer (porta-bandeira), 'Obrigada!', 'Bora!', 'Minha estrela!'. Leo is shown sorry and not mocked; nothing frightening."
+  ]
+}

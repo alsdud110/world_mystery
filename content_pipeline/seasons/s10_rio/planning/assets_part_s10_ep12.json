@@ -1,0 +1,227 @@
+[
+  {
+    "assetId": "s10_rio.asset.c12_floats_explore",
+    "type": "scene",
+    "use": "puzzle",
+    "subject": "s10_rio.c12_floats_explore",
+    "caseIds": [
+      "s10_ep12"
+    ],
+    "description": "M1's look round: the baianas, the covered floats, Kauã with Celeste's note, the drummers.",
+    "prompt": "The waiting area before a Carnival parade in Rio at night, bright lights. On the left (4 to 26 percent of the width, 46 to 90 percent of the height), a small group of older women in wide white lace dresses and turbans (baianas). Upper middle (30 to 70 percent of the width, 8 to 62 percent of the height), the backs of three giant floats side by side, all hidden under big dark covers, only their wheels showing. Lower middle (36 to 58 percent of the width, 68 to 96 percent of the height), a boy of ten with a small tamborim drum, holding out a folded paper. Right (72 to 96 percent of the width, 40 to 92 percent of the height), drummers in blue and white tuning big drums. Confetti on the ground. Joyful, faces small. No text.",
+    "stylePreset": "rio_scene",
+    "width": 1536,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_10_rio/cases/case_12/floats_explore.webp",
+    "references": [
+      "s10_rio.asset.sambadrome_floats",
+      "s10_rio.asset.char_kaua_base"
+    ],
+    "status": "planned",
+    "notes": [
+      "UNMEASURED: the areas in the plan are where this prompt puts things; measure them on the made picture. guideAt [760,40] must be on dark sky."
+    ]
+  },
+  {
+    "assetId": "s10_rio.asset.c12_float_star_waves",
+    "type": "scene",
+    "use": "puzzle",
+    "subject": "s10_rio.c12_float_star_waves",
+    "caseIds": [
+      "s10_ep12"
+    ],
+    "description": "M1 choice (right): the float with the gold star and blue waves.",
+    "prompt": "A giant Carnival float at night with a big shining gold five-point star on top and rolling blue and white sea waves along its sides, lights all over it. No people, no text.",
+    "stylePreset": "rio_scene",
+    "width": 1536,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_10_rio/cases/case_12/float_star_waves.webp",
+    "references": [],
+    "status": "planned"
+  },
+  {
+    "assetId": "s10_rio.asset.c12_float_star_leaves",
+    "type": "scene",
+    "use": "puzzle",
+    "subject": "s10_rio.c12_float_star_leaves",
+    "caseIds": [
+      "s10_ep12"
+    ],
+    "description": "M1 choice (wrong): gold star, but green leaves.",
+    "prompt": "A giant Carnival float at night with a big shining gold five-point star on top and big green rainforest leaves along its sides, lights all over it. No people, no text.",
+    "stylePreset": "rio_scene",
+    "width": 1536,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_10_rio/cases/case_12/float_star_leaves.webp",
+    "references": [
+      "s10_rio.asset.c12_float_star_waves"
+    ],
+    "status": "planned"
+  },
+  {
+    "assetId": "s10_rio.asset.c12_float_moon_waves",
+    "type": "scene",
+    "use": "puzzle",
+    "subject": "s10_rio.c12_float_moon_waves",
+    "caseIds": [
+      "s10_ep12"
+    ],
+    "description": "M1 choice (wrong): blue waves, but a silver moon.",
+    "prompt": "A giant Carnival float at night with a big shining silver crescent moon on top and rolling blue and white sea waves along its sides, lights all over it. No people, no text.",
+    "stylePreset": "rio_scene",
+    "width": 1536,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_10_rio/cases/case_12/float_moon_waves.webp",
+    "references": [
+      "s10_rio.asset.c12_float_star_waves"
+    ],
+    "status": "planned"
+  },
+  {
+    "assetId": "s10_rio.asset.c12_flag_heart_top",
+    "type": "object",
+    "use": "puzzle",
+    "subject": "s10_rio.c12_flag_heart_top",
+    "caseIds": [
+      "s10_ep12"
+    ],
+    "description": "M2 choice (wrong): a kids' copy with the heart in the top left corner.",
+    "prompt": "a royal-blue silk flag laid flat and seen from the front, a big gold five-point star sewn with gold thread in its middle, a gold fringe along its edges, a white wavy line under the star, and a small red cloth heart patch in its TOP LEFT corner; the bottom right corner is plain blue. Plain light background. No letters or numbers.",
+    "stylePreset": "object",
+    "width": 1024,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_10_rio/cases/case_12/flag_heart_top.webp",
+    "references": [
+      "s10_rio.asset.golden_star_flag"
+    ],
+    "status": "planned",
+    "notes": [
+      "Same flag as golden_star_flag; only the heart is moved."
+    ]
+  },
+  {
+    "assetId": "s10_rio.asset.c12_flag_no_wave",
+    "type": "object",
+    "use": "puzzle",
+    "subject": "s10_rio.c12_flag_no_wave",
+    "caseIds": [
+      "s10_ep12"
+    ],
+    "description": "M2 choice (wrong): a kids' copy with no white wave.",
+    "prompt": "a royal-blue silk flag laid flat and seen from the front, a big gold five-point star sewn with gold thread in its middle, a gold fringe along its edges, NO wavy line under the star (plain blue there), and a small red cloth heart patch in its bottom right corner. Plain light background. No letters or numbers.",
+    "stylePreset": "object",
+    "width": 1024,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_10_rio/cases/case_12/flag_no_wave.webp",
+    "references": [
+      "s10_rio.asset.golden_star_flag"
+    ],
+    "status": "planned",
+    "notes": [
+      "Same flag as golden_star_flag; only the wave is gone."
+    ]
+  },
+  {
+    "assetId": "s10_rio.asset.c12_flag_no_heart",
+    "type": "object",
+    "use": "puzzle",
+    "subject": "s10_rio.c12_flag_no_heart",
+    "caseIds": [
+      "s10_ep12"
+    ],
+    "description": "M2 choice (wrong): a kids' copy with no red heart.",
+    "prompt": "a royal-blue silk flag laid flat and seen from the front, a big gold five-point star sewn with gold thread in its middle, a gold fringe along its edges, a white wavy line under the star, and NO heart patch: all four corners plain blue. Plain light background. No letters or numbers.",
+    "stylePreset": "object",
+    "width": 1024,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_10_rio/cases/case_12/flag_no_heart.webp",
+    "references": [
+      "s10_rio.asset.golden_star_flag"
+    ],
+    "status": "planned",
+    "notes": [
+      "Same flag as golden_star_flag; only the heart is gone."
+    ]
+  },
+  {
+    "assetId": "s10_rio.asset.ev_star_float",
+    "type": "object",
+    "use": "puzzle",
+    "subject": "s10_ep12_e1",
+    "caseIds": [
+      "s10_ep12"
+    ],
+    "description": "e1's card picture: the star float.",
+    "prompt": "A small model of a Carnival float with a gold five-point star on top and blue and white waves on its sides, glittering. Plain light background. No letters or numbers.",
+    "stylePreset": "object",
+    "width": 1024,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_10_rio/objects/star_float.webp",
+    "references": [],
+    "status": "planned"
+  },
+  {
+    "assetId": "s10_rio.asset.ev_flag_on_pole",
+    "type": "object",
+    "use": "puzzle",
+    "subject": "s10_ep12_e2",
+    "caseIds": [
+      "s10_ep12"
+    ],
+    "description": "e2's card picture: the real flag, checked and on its pole.",
+    "prompt": "The royal-blue Golden Star flag with its gold sewn star, white wavy line and small red heart patch in the bottom right corner, hanging from a carved wooden flag pole with a gold tip, ready to be carried. Plain light background. No letters or numbers.",
+    "stylePreset": "object",
+    "width": 1024,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_10_rio/objects/flag_on_pole.webp",
+    "references": [
+      "s10_rio.asset.golden_star_flag"
+    ],
+    "status": "planned"
+  },
+  {
+    "assetId": "s10_rio.asset.ev_whole_story",
+    "type": "document",
+    "use": "puzzle",
+    "subject": "s10_ep12_e3",
+    "caseIds": [
+      "s10_ep12"
+    ],
+    "description": "e3's card picture: the whole story in order (the game writes the steps).",
+    "prompt": "A detective's notebook open on two pages, five small blank boxes in a row joined by arrows, a little drawing of a blue tube and a little drawing of a long black bag at the sides. Plain light background. No letters or numbers.",
+    "stylePreset": "object",
+    "width": 1024,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_10_rio/objects/whole_story.webp",
+    "references": [],
+    "status": "planned"
+  },
+  {
+    "assetId": "s10_rio.asset.ev_samba",
+    "type": "object",
+    "use": "puzzle",
+    "subject": "s10_ep12_e4",
+    "caseIds": [
+      "s10_ep12"
+    ],
+    "description": "e4's card picture: five drum kids in a row in parade shirts, one big letter each (the game writes S-A-M-B-A).",
+    "prompt": "Five smiling children of a samba school's kids' drum group standing in a row on the lit Sambadrome avenue at night, each in a blue and white parade shirt with one big plain white blank square patch on the chest, holding small tamborim drums; confetti in the air, the star float glowing behind. No text, letters or numbers anywhere.",
+    "stylePreset": "object",
+    "width": 1024,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_10_rio/objects/samba.webp",
+    "references": [],
+    "status": "planned"
+  }
+]

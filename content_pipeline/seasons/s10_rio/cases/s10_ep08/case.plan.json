@@ -1,0 +1,1272 @@
+{
+  "schemaVersion": 1,
+  "caseId": "s10_ep08",
+  "seasonId": "s10_rio",
+  "number": 8,
+  "actId": "act2",
+  "title": "Tião's Secret",
+  "synopsis": [
+    "The yellow tram climbs to Leo's studio.",
+    "Tião has a secret, and Leo has a receipt."
+  ],
+  "goal": "Find out who planned the swap.",
+  "characters": [
+    "duda_costa",
+    "celeste_moreira",
+    "bia_rocha",
+    "tiao_alves",
+    "leo_vidal",
+    "kaua_silva"
+  ],
+  "locations": [
+    "santa_teresa"
+  ],
+  "missions": [
+    {
+      "missionId": "s10_ep08_m1",
+      "slot": "m1",
+      "placeId": "s10_rio.santa_teresa_tram",
+      "puzzle": {
+        "paletteId": "evidence_talk",
+        "surface": "mission",
+        "engineTable": "talks",
+        "missionType": "examine",
+        "answerSpec": {
+          "answer": "tiao_secret"
+        },
+        "assetNeeds": [
+          "s10_rio.asset.santa_teresa_tram",
+          "s10_rio.asset.char_tiao_base"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "A talk in which evidence is shown (TalkScene) on the little yellow tram up to Leo's studio (the place picture as background). Why now: Case 07 ended with the question: how did Leo get Bia's practice flag? Only two keys open her room; Bia's was with her at Ipanema (said again in the opening), so Tião's.",
+          "Tião first doubts the Thursday sighting (show Graça and Beto's words, 07_e2) and then says many men carry long bags (show the man on the steps, 07_e3, or Case 07's e4). Then he tells his secret: on Thursday at 3:00 PM Leo asked for the practice flag \"as a surprise for the poster, don't tell Bia\", and he opened the room with his key. He adds that Leo waved a school card: he saw F and R at its start (letters for the final).",
+          "Every present offers three cards of Case 07 only (clue distance)."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s10_ep07_e2",
+          "use": "talkPresent",
+          "note": "Shown for 'Leo had Bia's flag? Who says so?'"
+        },
+        {
+          "ref": "s10_ep07_e3",
+          "use": "talkPresent",
+          "note": "Shown for 'Many men carry long bags!'"
+        },
+        {
+          "ref": "s10_ep07_e4",
+          "use": "talkPresent",
+          "note": "Also accepted for 'Many men carry long bags!'"
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s10_ep08_c1",
+        "evidence": "s10_ep08_e1"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "comprehension",
+        "objective": "치앙의 말(Many men carry long bags!)에 맞는 증거를 보여 주고, 치앙이 목요일 오후 3시에 레우에게 연습 깃발을 준 비밀(Don't tell Bia.)을 듣는다.",
+        "skill": "sentenceMeaning",
+        "expressions": [
+          "Don't tell Bia.",
+          "a surprise for the poster",
+          "with my key"
+        ]
+      },
+      "play": {
+        "title": "Tião's Secret",
+        "location": "THE YELLOW TRAM",
+        "story": [
+          "The little yellow tram climbs to Santa Teresa.",
+          "Leo's studio is at the top of the hill.",
+          "Tião sits next to you, very quiet."
+        ],
+        "letterIntro": "Your notes say:",
+        "letter": "Only two keys open Bia's costume room.\nBia's key was with her at Ipanema.\nThe other key hangs on Tião's whistle cord.\nLeo had the practice flag on Thursday.\nShow Tião what you know.",
+        "question": "How did Leo get Bia's practice flag?",
+        "hints": [
+          "Listen to Tião. Then open your notebook.",
+          "Who saw the flag? Who was the man?"
+        ],
+        "successMessage": "Tião tells his secret at last.",
+        "transition": [
+          "Tião gave Leo the practice flag on Thursday.",
+          "\"A surprise for the poster,\" Leo told him.",
+          "The tram stops. Leo waves from his door."
+        ],
+        "orderFeedback": "Read what Tião says again. Which card answers it?",
+        "mapX": 0.42,
+        "mapY": 0.43,
+        "clue": {
+          "title": "Tião's Secret",
+          "value": "THURSDAY 3:00 PM · \"DON'T TELL BIA\"",
+          "note": "On Thursday at 3:00 PM, Tião opened the room. He gave Leo the practice flag.",
+          "symbol": "key"
+        },
+        "evidence": {
+          "name": "Tião's Words",
+          "icon": "whistle",
+          "description": "Tião's whistle cord, with the second key of Bia's room.",
+          "inscription": "Thursday, 3:00 PM: \"A surprise for the poster. Don't tell Bia.\""
+        },
+        "interview": {
+          "speaker": "tiao_alves",
+          "portrait": "assets/seasons/season_10_rio/characters/tiao_base.webp",
+          "goal": "Find out how Leo got Bia's practice flag.",
+          "opening": [
+            {
+              "by": "speaker",
+              "text": "Bora. The tram is slow, but it gets there."
+            },
+            {
+              "by": "detective",
+              "text": "Tião, only two keys open Bia's room."
+            },
+            {
+              "by": "speaker",
+              "text": "Yes. Bia's key, and mine. So?"
+            },
+            {
+              "by": "detective",
+              "text": "Bia's key was with her at Ipanema."
+            }
+          ],
+          "questions": [
+            {
+              "id": "key",
+              "text": "Did you open Bia's room on Thursday?",
+              "lines": [
+                {
+                  "by": "speaker",
+                  "text": "Yes. On Thursday at 3:00, Leo came to me."
+                },
+                {
+                  "by": "speaker",
+                  "text": "\"A surprise for the poster,\" he said."
+                },
+                {
+                  "by": "speaker",
+                  "text": "\"Don't tell Bia,\" he said."
+                },
+                {
+                  "by": "speaker",
+                  "text": "So I opened the room with my key."
+                },
+                {
+                  "by": "speaker",
+                  "text": "I gave him the practice flag. I am so sorry."
+                },
+                {
+                  "by": "speaker",
+                  "text": "He waved a school card. I saw F and R."
+                }
+              ],
+              "requires": [
+                "p_seen",
+                "p_man"
+              ]
+            }
+          ],
+          "presents": [
+            {
+              "id": "p_seen",
+              "prompt": "Tião says: \"Leo had Bia's flag? Who says so?\"",
+              "accepted": [
+                "s10_ep07_e2"
+              ],
+              "lines": [
+                {
+                  "by": "detective",
+                  "text": "Graça and Beto saw it. Thursday at 4:00 PM."
+                },
+                {
+                  "by": "speaker",
+                  "text": "On the Selarón Steps? Oh no."
+                }
+              ],
+              "miss": "That card does not say who saw the flag.",
+              "offered": [
+                "s10_ep07_e1",
+                "s10_ep07_e2",
+                "s10_ep07_e3"
+              ],
+              "tell": "Which card has the words of Graça and Beto?",
+              "litAfter": 3
+            },
+            {
+              "id": "p_man",
+              "prompt": "Tião says: \"Many men carry long bags!\"",
+              "accepted": [
+                "s10_ep07_e3",
+                "s10_ep07_e4"
+              ],
+              "lines": [
+                {
+                  "by": "detective",
+                  "text": "Black cap, long black bag, two cameras."
+                },
+                {
+                  "by": "detective",
+                  "text": "It was Leo. He had the practice flag."
+                },
+                {
+                  "by": "speaker",
+                  "text": "Leo. Yes. It was Leo."
+                }
+              ],
+              "miss": "That card is not about the man.",
+              "offered": [
+                "s10_ep07_e2",
+                "s10_ep07_e3",
+                "s10_ep07_e1"
+              ],
+              "tell": "Which card shows the man on the steps?",
+              "litAfter": 3,
+              "requires": [
+                "p_seen"
+              ]
+            }
+          ],
+          "finishWhen": [
+            "p_seen",
+            "p_man",
+            "key"
+          ],
+          "finishLabel": "HEAR TIÃO'S SECRET"
+        },
+        "discovery": {
+          "type": "storyDiscovery",
+          "title": "TIÃO'S SECRET",
+          "detail": "Leo planned it with the practice flag. Two letters of his card: F and R."
+        }
+      }
+    },
+    {
+      "missionId": "s10_ep08_m2",
+      "slot": "m2",
+      "placeId": "s10_rio.leo_studio",
+      "puzzle": {
+        "paletteId": "dark_room_search",
+        "surface": "mission",
+        "engineTable": "investigations",
+        "missionType": "multipleChoice",
+        "answerSpec": {
+          "answer": "receipt",
+          "options": [
+            {
+              "id": "receipt",
+              "label": "The paper on the desk"
+            },
+            {
+              "id": "bag",
+              "label": "The paper bag under the desk",
+              "feedback": "The bag says where he shopped. Which find says when?"
+            },
+            {
+              "id": "print",
+              "label": "The photo print next to the window",
+              "feedback": "That is the Selarón Steps. Which find is from the shop?"
+            },
+            {
+              "id": "map",
+              "label": "The map in the open drawer",
+              "feedback": "That map is of Sugarloaf. Which find is from the shop?"
+            }
+          ]
+        },
+        "assetNeeds": [
+          "s10_rio.asset.c08_studio_search",
+          "s10_rio.asset.c08_find_receipt",
+          "s10_rio.asset.c08_find_folia_bag",
+          "s10_rio.asset.c08_find_steps_print",
+          "s10_rio.asset.c08_find_sugarloaf_map"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "Played as a search (InvestigationScene) of the dim corner of Leo's studio, by what Duda whispers she sees. Leo invited everyone in (\"Look around!\") and went to make coffee, his long black bag still on his back; the team only looks at what lies in view and touches nothing.",
+          "Four finds (cut-outs): the Casa Folia receipt on the desk, a Casa Folia paper bag (a sun mask drawn on it) under the desk, a print of the practice flag on the sun step next to the window, a Sugarloaf map with Urca Hill circled in the open drawer. The question asks which find says WHEN he was at the shop: only the receipt (the bag says where, not when).",
+          "The receipt's card word is under a coffee ring: only I and E show (letters for the final). Duda says again that Casa Folia sold the second tube (Case 03), so no older card is needed.",
+          "Areas are where the scene prompt puts things; measure them on the made picture."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s10_ep08_c1",
+          "use": "textMention",
+          "note": "Leo had the practice flag from Thursday at 3:00 PM."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s10_ep08_c2",
+        "evidence": "s10_ep08_e2"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "application",
+        "objective": "두다가 속삭인 말(A paper is on the desk. A paper bag is under the desk.)대로 네 물건을 찾고, 레우가 가게에 간 때를 알려 주는 물건(영수증)을 고른다.",
+        "skill": "grammarInContext",
+        "expressions": [
+          "on the desk",
+          "under the desk",
+          "next to the window",
+          "in the open drawer"
+        ]
+      },
+      "play": {
+        "title": "Leo's Studio",
+        "location": "LEO'S STUDIO",
+        "story": [
+          "Leo opens his door. \"Welcome! Look at my prints!\"",
+          "\"Look around. I'll make coffee.\"",
+          "He walks to the kitchen. His long bag stays on his back."
+        ],
+        "letterIntro": "Duda whispers what she sees:",
+        "letter": "A paper is on the desk, by the laptop.\nA paper bag is under the desk.\nA photo print is next to the window.\nA map is in the open drawer.\nWe only look. We touch nothing.",
+        "question": "Which find says when Leo was at Casa Folia?",
+        "hints": [
+          "Each line says where a thing is. Find all four.",
+          "The bag says where. Which paper says when?"
+        ],
+        "successMessage": "The receipt: Thursday, 5:00 PM!",
+        "transition": [
+          "A Casa Folia receipt. Thursday, 5:00 PM.",
+          "Rita wrote the card word, for the 10% off.",
+          "A coffee ring hides it. Only I and E show."
+        ],
+        "mapX": 0.42,
+        "mapY": 0.43,
+        "clue": {
+          "title": "The Casa Folia Receipt",
+          "value": "THURSDAY 5:00 PM · ONE LONG BLUE TUBE · CASH",
+          "note": "Leo bought a long blue flag tube at Casa Folia. It was Thursday at 5:00 PM.",
+          "symbol": "ticket"
+        },
+        "evidence": {
+          "name": "The Receipt",
+          "icon": "ticket",
+          "description": "A Casa Folia receipt from Leo's desk.",
+          "inscription": "Thursday, 5:00 PM. One long blue flag tube. Cash. 10% off: school card."
+        },
+        "search": {
+          "picture": {
+            "file": "assets/seasons/season_10_rio/cases/case_08/studio_search.webp",
+            "pixels": {
+              "width": 1536,
+              "height": 1024
+            }
+          },
+          "task": "Find the four things Duda sees.",
+          "documentTitle": "WHAT DUDA SEES",
+          "missLine": "Nothing here. Read what Duda sees again.",
+          "doneLine": "All four things are found!",
+          "arrival": [
+            "The curtains are half closed. The room is dim.",
+            "Big Carnival photos hang on every wall."
+          ],
+          "guideAt": [
+            1400,
+            900
+          ],
+          "finds": [
+            {
+              "id": "receipt",
+              "name": "The paper on the desk",
+              "title": "A RECEIPT",
+              "reportLine": "A paper is on the desk, by the laptop.",
+              "spot": "On the desk",
+              "areas": [
+                [
+                  560,
+                  430,
+                  760,
+                  560
+                ]
+              ],
+              "foundLine": "A receipt from Casa Folia! Thursday, 5:00 PM.",
+              "picture": {
+                "file": "assets/seasons/season_10_rio/cases/case_08/find_receipt.webp",
+                "pixels": {
+                  "width": 1024,
+                  "height": 1024
+                }
+              },
+              "at": [
+                660,
+                495
+              ],
+              "width": 150
+            },
+            {
+              "id": "bag",
+              "name": "The paper bag",
+              "title": "A SHOP BAG",
+              "reportLine": "A paper bag is under the desk.",
+              "spot": "Under the desk",
+              "areas": [
+                [
+                  600,
+                  760,
+                  800,
+                  960
+                ]
+              ],
+              "foundLine": "A paper bag with a sun mask on it. Casa Folia!",
+              "picture": {
+                "file": "assets/seasons/season_10_rio/cases/case_08/find_folia_bag.webp",
+                "pixels": {
+                  "width": 1024,
+                  "height": 1024
+                }
+              },
+              "at": [
+                700,
+                860
+              ],
+              "width": 150
+            },
+            {
+              "id": "print",
+              "name": "The photo print",
+              "title": "A PHOTO PRINT",
+              "reportLine": "A photo print is next to the window.",
+              "spot": "Next to the window",
+              "areas": [
+                [
+                  1000,
+                  200,
+                  1180,
+                  420
+                ]
+              ],
+              "foundLine": "A photo of the practice flag on the sun step.",
+              "picture": {
+                "file": "assets/seasons/season_10_rio/cases/case_08/find_steps_print.webp",
+                "pixels": {
+                  "width": 1024,
+                  "height": 1024
+                }
+              },
+              "at": [
+                1090,
+                310
+              ],
+              "width": 140
+            },
+            {
+              "id": "map",
+              "name": "The map",
+              "title": "A MAP",
+              "reportLine": "A map is in the open drawer.",
+              "spot": "In the open drawer",
+              "areas": [
+                [
+                  250,
+                  620,
+                  450,
+                  780
+                ]
+              ],
+              "foundLine": "A map of Sugarloaf. Urca Hill has a circle!",
+              "picture": {
+                "file": "assets/seasons/season_10_rio/cases/case_08/find_sugarloaf_map.webp",
+                "pixels": {
+                  "width": 1024,
+                  "height": 1024
+                }
+              },
+              "at": [
+                350,
+                700
+              ],
+              "width": 140
+            }
+          ],
+          "spots": [
+            {
+              "label": "The laptop",
+              "areas": [
+                [
+                  780,
+                  380,
+                  980,
+                  560
+                ]
+              ],
+              "line": "Leo's laptop is closed. The paper is BY it."
+            },
+            {
+              "label": "The window",
+              "areas": [
+                [
+                  1200,
+                  60,
+                  1480,
+                  600
+                ]
+              ],
+              "line": "Dark curtains, half closed. The print is NEXT TO the window."
+            },
+            {
+              "label": "The desk top",
+              "areas": [
+                [
+                  480,
+                  570,
+                  1000,
+                  650
+                ]
+              ],
+              "line": "The desk. The bag is UNDER it."
+            },
+            {
+              "label": "The wall photos",
+              "areas": [
+                [
+                  20,
+                  40,
+                  440,
+                  560
+                ]
+              ],
+              "line": "Dancers in sparkling costumes. The map is IN the drawer."
+            }
+          ],
+          "opening": [
+            20,
+            20,
+            1516,
+            1004
+          ],
+          "inside": [
+            10,
+            10,
+            1526,
+            1014
+          ],
+          "startLabel": "LOOK AROUND"
+        },
+        "talk": {
+          "speaker": "kaua_silva",
+          "portrait": "assets/seasons/season_10_rio/characters/kaua_base.webp",
+          "goal": "Think about the receipt.",
+          "after": {
+            "lines": [
+              {
+                "by": "speaker",
+                "text": "Casa Folia! The shop with the sun mask!"
+              },
+              {
+                "by": "speaker",
+                "text": "They sold the second blue tube."
+              },
+              {
+                "by": "speaker",
+                "text": "Leo bought it on Thursday, at 5:00 PM."
+              },
+              {
+                "by": "detective",
+                "text": "One hour after the Selarón Steps."
+              }
+            ]
+          }
+        },
+        "discovery": {
+          "type": "evidenceFound",
+          "title": "THE RECEIPT",
+          "detail": "Leo bought the second tube. Two more letters: I and E.",
+          "showEvidence": true
+        }
+      }
+    },
+    {
+      "missionId": "s10_ep08_m3",
+      "slot": "m3",
+      "placeId": "s10_rio.leo_studio",
+      "puzzle": {
+        "paletteId": "record_mismatch",
+        "surface": "mission",
+        "engineTable": "records",
+        "missionType": "matchPairs",
+        "answerSpec": {
+          "answer": "thu:thu",
+          "options": [
+            {
+              "id": "wed",
+              "label": "Wednesday 7:00 PM"
+            },
+            {
+              "id": "thu",
+              "label": "Thursday"
+            },
+            {
+              "id": "fri",
+              "label": "Friday 9:00 PM"
+            },
+            {
+              "id": "sat",
+              "label": "Saturday morning"
+            }
+          ]
+        },
+        "assetNeeds": [
+          "s10_rio.asset.c08_leo_words",
+          "s10_rio.asset.c08_found_notes"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "Played as two records compared (RecordsScene). Why now: Leo comes back with coffee and tells his week; Duda writes it on her notepad. The detective's notebook page holds what the case found. They agree on Wednesday 7:00 PM (the poster meeting), Friday 9:00 PM (photos at the hall) and Saturday morning (water at Urca Hill: Leo says it himself, and Kauã says it in this mission's story, so nothing from Case 02 is needed), and disagree only on Thursday: HOME ALL DAY vs STEPS, THEN THE SHOP.",
+          "Both papers are blank in their pictures; the game writes every word. The sheet geometry copies Sydney's clipboard layout; measure corners, crops and rows on the made pictures.",
+          "Leo's wallet lies open on the coffee tray: the end of his card shows N and D (letters for the final)."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s10_ep08_c2",
+          "use": "answerDerivation",
+          "note": "The receipt: Casa Folia, Thursday 5:00 PM."
+        },
+        {
+          "ref": "s10_ep08_c1",
+          "use": "answerDerivation",
+          "note": "Tião gave Leo the practice flag on Thursday."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s10_ep08_c3",
+        "evidence": "s10_ep08_e3"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "application",
+        "objective": "레우가 말한 한 주(THURSDAY: HOME ALL DAY)와 우리가 찾은 것(THURSDAY: STEPS, THEN THE SHOP)을 한 줄씩 비교해 맞지 않는 줄을 찾는다.",
+        "skill": "sentenceMeaning",
+        "expressions": [
+          "home all day",
+          "does not match",
+          "line by line"
+        ]
+      },
+      "play": {
+        "title": "Leo's Week",
+        "location": "LEO'S STUDIO",
+        "story": [
+          "Leo comes back with five little coffees.",
+          "\"My week? Easy! Write it down,\" he laughs.",
+          "His wallet lies open on the coffee tray.",
+          "Kauã whispers, \"At Urca, he bought water by our bench!\""
+        ],
+        "letterIntro": "Duda says:",
+        "letter": "I wrote down Leo's words.\nYour notebook has what we found.\nRead both papers, line by line.\nOne line does not match.",
+        "question": "Which line does not match?",
+        "hints": [
+          "Tap each paper and read it.",
+          "Look at the Thursday line on both papers."
+        ],
+        "successMessage": "Leo says home. We found the Steps and the shop!",
+        "transition": [
+          "Leo was not at home on Thursday.",
+          "Steps at 4:00 PM. Casa Folia at 5:00 PM.",
+          "In his open wallet, a card shows N and D."
+        ],
+        "feedback": {
+          "wed:wed": "Both say POSTER MEETING.",
+          "fri:fri": "Both say PHOTOS AT THE HALL.",
+          "sat:sat": "Both say WATER AT THE URCA KIOSK."
+        },
+        "mapX": 0.42,
+        "mapY": 0.43,
+        "clue": {
+          "title": "Leo's Thursday Does Not Match",
+          "value": "HOME ALL DAY? NO: STEPS, THEN THE SHOP",
+          "note": "Leo says he was home all day on Thursday. He was at the Steps and at Casa Folia.",
+          "symbol": "watch"
+        },
+        "evidence": {
+          "name": "Leo's Week, Side by Side",
+          "icon": "letter",
+          "description": "Leo's words next to what we found.",
+          "inscription": "Thursday: home all day? No. The Steps, then Casa Folia."
+        },
+        "records": {
+          "first": {
+            "id": "words",
+            "name": "LEO'S WORDS",
+            "picture": {
+              "file": "assets/seasons/season_10_rio/cases/case_08/leo_words.webp",
+              "pixels": {
+                "width": 1536,
+                "height": 1024
+              }
+            },
+            "crop": [
+              430,
+              30,
+              1110,
+              975
+            ],
+            "sheet": {
+              "corners": [
+                [
+                  498,
+                  150
+                ],
+                [
+                  1050,
+                  150
+                ],
+                [
+                  1050,
+                  912
+                ],
+                [
+                  498,
+                  912
+                ]
+              ],
+              "flat": [
+                340,
+                469
+              ],
+              "title": [
+                24,
+                40,
+                316,
+                88
+              ],
+              "rows": [
+                112,
+                184,
+                256,
+                328
+              ],
+              "rowHeight": 56,
+              "labelLeft": 20,
+              "labelRight": 150,
+              "valueLeft": 158,
+              "valueRight": 322,
+              "noteRow": 404,
+              "noteLeft": 20,
+              "reach": 3,
+              "ink": 0.62
+            },
+            "title": "LEO'S WEEK",
+            "lines": [
+              {
+                "id": "wed",
+                "label": "WED 7:00 PM",
+                "value": "POSTER MEETING"
+              },
+              {
+                "id": "thu",
+                "label": "THURSDAY",
+                "value": "HOME ALL DAY"
+              },
+              {
+                "id": "fri",
+                "label": "FRI 9:00 PM",
+                "value": "PHOTOS AT THE HALL"
+              },
+              {
+                "id": "sat",
+                "label": "SAT MORNING",
+                "value": "WATER AT URCA HILL"
+              }
+            ],
+            "label": "Duda's notepad, Leo's words",
+            "note": "Leo: \"Easy week. Nothing special!\""
+          },
+          "second": {
+            "id": "found",
+            "name": "WHAT WE FOUND",
+            "picture": {
+              "file": "assets/seasons/season_10_rio/cases/case_08/found_notes.webp",
+              "pixels": {
+                "width": 1536,
+                "height": 1024
+              }
+            },
+            "crop": [
+              430,
+              30,
+              1110,
+              975
+            ],
+            "sheet": {
+              "corners": [
+                [
+                  498,
+                  150
+                ],
+                [
+                  1050,
+                  150
+                ],
+                [
+                  1050,
+                  912
+                ],
+                [
+                  498,
+                  912
+                ]
+              ],
+              "flat": [
+                340,
+                469
+              ],
+              "title": [
+                24,
+                40,
+                316,
+                88
+              ],
+              "rows": [
+                112,
+                184,
+                256,
+                328
+              ],
+              "rowHeight": 56,
+              "labelLeft": 20,
+              "labelRight": 150,
+              "valueLeft": 158,
+              "valueRight": 322,
+              "noteRow": 404,
+              "noteLeft": 20,
+              "reach": 3,
+              "ink": 0.62
+            },
+            "title": "WHAT WE FOUND",
+            "lines": [
+              {
+                "id": "wed",
+                "label": "WED 7:00 PM",
+                "value": "POSTER MEETING"
+              },
+              {
+                "id": "thu",
+                "label": "THURSDAY",
+                "value": "STEPS, THEN THE SHOP"
+              },
+              {
+                "id": "fri",
+                "label": "FRI 9:00 PM",
+                "value": "PHOTOS AT THE HALL"
+              },
+              {
+                "id": "sat",
+                "label": "SAT MORNING",
+                "value": "WATER AT URCA HILL"
+              }
+            ],
+            "label": "Your notebook",
+            "note": "From Celeste, Graça, the receipt and Kauã."
+          },
+          "readTask": "Tap each paper to read it.",
+          "compareTask": "Tap the line that does not match.",
+          "checkLabel": "THESE DO NOT MATCH"
+        },
+        "talk": {
+          "speaker": "duda_costa",
+          "portrait": "assets/seasons/season_10_rio/characters/duda_base.webp",
+          "goal": "Hear Leo's week.",
+          "before": {
+            "lines": [
+              {
+                "by": "speaker",
+                "text": "Leo just told us his whole week."
+              },
+              {
+                "by": "speaker",
+                "text": "I wrote it all on my notepad."
+              },
+              {
+                "by": "speaker",
+                "text": "Your notebook has what we found."
+              },
+              {
+                "by": "detective",
+                "text": "Then let us read both, line by line."
+              }
+            ]
+          }
+        },
+        "discovery": {
+          "type": "deduction",
+          "title": "NOT AT HOME",
+          "detail": "Leo said home all day. Two last letters: N and D."
+        }
+      }
+    }
+  ],
+  "final": {
+    "missionId": "s10_ep08_final",
+    "slot": "final",
+    "placeId": "s10_rio.leo_studio",
+    "puzzle": {
+      "paletteId": "letter_tile_lock",
+      "surface": "finalMission",
+      "engineTable": null,
+      "missionType": "letterLock",
+      "answerSpec": {
+        "answer": "FRIEND",
+        "options": [
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "i",
+            "label": "I"
+          },
+          {
+            "id": "f",
+            "label": "F"
+          },
+          {
+            "id": "n",
+            "label": "N"
+          },
+          {
+            "id": "r",
+            "label": "R"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          }
+        ]
+      },
+      "assetNeeds": [],
+      "status": "ready",
+      "notes": [
+        "The six tiles are the letters of the word on Leo's school card, collected in this case's missions: F and R (M1, Tião saw the start when Leo waved it), I and E (M2, the receipt's card word under a coffee ring), N and D (M3, the end of the card in Leo's open wallet). The letter lists them first, middle, last; Celeste says helpers of the school get a special card. Listed so they never spell the answer.",
+        "Act 2 ends: the friend of the school planned it. The ending says the plan again in one place: the practice flag from Tião (Thursday 3:00 PM), the Steps (4:00 PM), the tube from Casa Folia (5:00 PM), water at Urca Hill by the bench on Saturday morning (Leo's own words in M3).",
+        "Its transition is the 08→09 handoff: the flag is not in the studio; the one thing Leo never puts down is his long black bag; he shoots the sunrise at Christ the Redeemer tomorrow; Duda's cousin Ana is a ranger there."
+      ]
+    },
+    "clueInputs": [
+      {
+        "ref": "s10_ep08_c1",
+        "use": "answerDerivation",
+        "note": "Tião saw F and R."
+      },
+      {
+        "ref": "s10_ep08_c2",
+        "use": "answerDerivation",
+        "note": "The receipt shows I and E."
+      },
+      {
+        "ref": "s10_ep08_c3",
+        "use": "answerDerivation",
+        "note": "Leo's wallet shows N and D."
+      }
+    ],
+    "clueOutputs": {
+      "evidence": "s10_ep08_e4"
+    },
+    "learning": {
+      "dependency": "essential",
+      "level": "application",
+      "objective": "세 미션에서 모은 글자(F, R / I, E / N, D)를 처음·가운데·끝 순서로 놓아 레우의 학교 카드에 적힌 낱말(FRIEND)을 만든다.",
+      "skill": "vocabulary",
+      "expressions": [
+        "a special card",
+        "first, then, last"
+      ]
+    },
+    "play": {
+      "title": "The Word on the Card",
+      "location": "LEO'S STUDIO",
+      "story": [
+        "Celeste puts down her coffee.",
+        "\"Our school cards say MEMBER,\" she says.",
+        "\"Helpers of the school get a special card.\""
+      ],
+      "letterIntro": "The letters of Leo's card:",
+      "letter": "Tião saw Leo's card: F and R first.\nRita's receipt shows the middle: I and E.\nThe wallet shows the end: N and D.\nCeleste says: \"Helpers get a special card.\"",
+      "question": "What word is on Leo's card? Use the six tiles.",
+      "hints": [
+        "Every tile is used once.",
+        "Start with F and R. End with N and D."
+      ],
+      "successMessage": "FRIEND! Leo's card says FRIEND!",
+      "transition": [
+        "The flag is not in this studio.",
+        "Leo never puts down one thing: his long black bag.",
+        "\"Tomorrow, the sunrise at Christ the Redeemer,\" he says.",
+        "Duda whispers, \"My cousin Ana is a ranger there.\""
+      ],
+      "orderFeedback": "All letters right. First letters first, last letters last.",
+      "mapX": 0.42,
+      "mapY": 0.43,
+      "evidence": {
+        "name": "The Friend of the School Planned It",
+        "icon": "key",
+        "description": "Leo took the practice flag and bought the second tube. He swapped them at Urca Hill.",
+        "inscription": "Leo's school card says FRIEND."
+      },
+      "lockTitle": "THE WORD ON LEO'S CARD",
+      "ending": [
+        {
+          "by": "speaker",
+          "text": "FRIEND. I gave you that card myself, Leo.",
+          "speaker": "celeste_moreira",
+          "portrait": "assets/seasons/season_10_rio/characters/celeste_base.webp"
+        },
+        {
+          "by": "detective",
+          "text": "On Thursday you took the practice flag.",
+          "evidence": "s10_ep08_e4"
+        },
+        {
+          "by": "detective",
+          "text": "At 5:00 PM you bought the second tube."
+        },
+        {
+          "by": "speaker",
+          "text": "At Urca Hill, you bought water by the bench!",
+          "speaker": "duda_costa",
+          "portrait": "assets/seasons/season_10_rio/characters/duda_base.webp"
+        },
+        {
+          "by": "speaker",
+          "text": "You told me nothing, Tião!",
+          "speaker": "bia_rocha",
+          "portrait": "assets/seasons/season_10_rio/characters/bia_base.webp"
+        },
+        {
+          "by": "speaker",
+          "text": "Forgive me, Bia. I believed him.",
+          "speaker": "tiao_alves",
+          "portrait": "assets/seasons/season_10_rio/characters/tiao_base.webp"
+        },
+        {
+          "by": "speaker",
+          "text": "Nice story! But where is the flag? Smile!",
+          "speaker": "leo_vidal",
+          "portrait": "assets/seasons/season_10_rio/characters/leo_base.webp"
+        },
+        {
+          "by": "narrator",
+          "text": "His long black bag stays on his back. Always."
+        }
+      ]
+    }
+  },
+  "hook": "A drum master's secret, and a word on a card.",
+  "learningGoal": {
+    "title": "Where things are, a wrong line, a word from letters",
+    "titleKo": "물건의 위치·맞지 않는 기록 찾기·글자로 낱말 만들기"
+  },
+  "play": {
+    "objectives": [
+      "Find out how Leo got the practice flag.",
+      "Find the paper that says when Leo shopped.",
+      "Find the line of Leo's week that does not match.",
+      "Find the word on Leo's card."
+    ],
+    "intro": [
+      "Thursday afternoon in Santa Teresa.",
+      "Old houses, artists and a little yellow tram.",
+      "Leo invited everyone to see the new poster.",
+      "But Leo had Bia's practice flag last Thursday.",
+      "How did he get it?",
+      "Duda jumps on the tram. \"Bora! Hold on tight!\""
+    ],
+    "caseSummary": "On Thursday at 3:00 PM, Tião gave Leo the practice flag. Leo said it was a surprise. At 4:00 PM Leo was on the Selarón Steps. At 5:00 PM he bought the second tube at Casa Folia. His receipt was on his desk. Leo says he was home all day. His school card says FRIEND. The flag is still missing.",
+    "place": "SANTA TERESA",
+    "keyWords": [
+      "tram",
+      "secret",
+      "receipt",
+      "card",
+      "friend"
+    ],
+    "glossary": {
+      "tram": "전차(트램)",
+      "yellow": "노란색",
+      "climbs": "올라가다",
+      "hill": "언덕",
+      "top": "꼭대기",
+      "slow": "느린",
+      "stops": "멈추다",
+      "santa": "산타(Santa Teresa 산타 테레자 동네)",
+      "teresa": "테레자(Santa Teresa 동네)",
+      "studio": "작업실",
+      "print": "사진 인화본",
+      "prints": "사진 인화본들",
+      "photo": "사진",
+      "photos": "사진들",
+      "poster": "포스터",
+      "secret": "비밀",
+      "surprise": "깜짝 선물",
+      "sorry": "미안한",
+      "forgive": "용서하다",
+      "believed": "믿었다",
+      "key": "열쇠",
+      "keys": "열쇠들",
+      "whistle": "호루라기",
+      "cord": "끈",
+      "hangs": "걸려 있다",
+      "opened": "열었다",
+      "room": "방",
+      "costume": "의상",
+      "practice": "연습",
+      "flag": "깃발",
+      "quiet": "조용한",
+      "waved": "흔들었다",
+      "waves": "손을 흔들다",
+      "card": "카드",
+      "cards": "카드들",
+      "member": "회원",
+      "helper": "돕는 사람",
+      "helpers": "돕는 사람들",
+      "special": "특별한",
+      "friend": "친구",
+      "word": "낱말",
+      "letter": "글자; 편지",
+      "letters": "글자들",
+      "tile": "타일, 글자 판",
+      "tiles": "타일들",
+      "receipt": "영수증",
+      "paid": "냈다(pay의 과거)",
+      "cash": "현금",
+      "off": "할인(10% off 10% 할인)",
+      "school": "학교(samba school 삼바 학교)",
+      "tube": "긴 통",
+      "shop": "가게",
+      "shopped": "물건을 샀다",
+      "bought": "샀다(buy의 과거)",
+      "sold": "팔았다(sell의 과거)",
+      "second": "두 번째의",
+      "coffee": "커피",
+      "coffees": "커피들",
+      "ring": "동그란 자국",
+      "covers": "덮다",
+      "show": "보이다",
+      "shows": "보여 주다",
+      "wallet": "지갑",
+      "tray": "쟁반",
+      "desk": "책상",
+      "laptop": "노트북 컴퓨터",
+      "drawer": "서랍",
+      "window": "창문",
+      "curtains": "커튼",
+      "closed": "닫힌",
+      "dim": "어둑한",
+      "map": "지도",
+      "circle": "동그라미",
+      "mask": "가면",
+      "paper": "종이",
+      "bag": "가방",
+      "long": "긴",
+      "whispers": "속삭이다",
+      "touch": "만지다",
+      "nothing": "아무것도 ~않다",
+      "find": "찾은 것; 찾다",
+      "finds": "찾은 것들",
+      "notepad": "메모장",
+      "notebook": "수첩",
+      "wrote": "썼다(write의 과거)",
+      "match": "맞다, 일치하다",
+      "line": "줄",
+      "week": "한 주",
+      "meeting": "회의",
+      "hall": "회관",
+      "kiosk": "매점",
+      "water": "물",
+      "bench": "긴 의자",
+      "swapped": "바꿔치기했다",
+      "swap": "바꿔치기",
+      "sunrise": "해돋이",
+      "christ": "그리스도(Christ the Redeemer 예수상)",
+      "redeemer": "구원자(Christ the Redeemer 예수상)",
+      "ranger": "공원 관리인",
+      "cousin": "사촌",
+      "always": "항상",
+      "never": "한 번도 ~않다",
+      "back": "등",
+      "gave": "주었다(give의 과거)",
+      "came": "왔다(come의 과거)",
+      "told": "말했다(tell의 과거)",
+      "said": "말했다(say의 과거)",
+      "saw": "보았다(see의 과거)",
+      "took": "가져갔다(take의 과거)",
+      "had": "가지고 있었다(have의 과거)",
+      "was": "~였다",
+      "got": "얻었다(get의 과거)",
+      "lies": "놓여 있다; 거짓말하다",
+      "invited": "초대했다",
+      "welcome": "환영해요",
+      "easy": "쉬운",
+      "laughs": "웃다",
+      "smile": "웃다",
+      "artists": "예술가들",
+      "dancers": "무용수들",
+      "sparkling": "반짝이는",
+      "drum": "북",
+      "master": "스승, 대장",
+      "bora": "가자!(포르투갈어)",
+      "tight": "꽉",
+      "hold": "잡다",
+      "thursday": "목요일",
+      "wednesday": "수요일",
+      "friday": "금요일",
+      "saturday": "토요일",
+      "tomorrow": "내일",
+      "afternoon": "오후",
+      "planned": "계획했다",
+      "plan": "계획",
+      "proof": "증거",
+      "story": "이야기",
+      "middle": "가운데",
+      "first": "첫 번째의",
+      "last": "마지막의",
+      "start": "시작",
+      "end": "끝",
+      "hour": "시간",
+      "answers": "대답하다",
+      "detective": "탐정",
+      "urca": "우르카(언덕)",
+      "steps": "계단",
+      "celeste": "셀레스치(이름)",
+      "leo": "레우(이름)",
+      "bia": "비아(이름)",
+      "duda": "두다(이름)",
+      "kaua": "카우아(이름)",
+      "ipanema": "이파네마(해변)",
+      "casa": "집(Casa Folia 가게 이름)",
+      "folia": "축제 소동(Casa Folia 가게 이름)",
+      "home": "집",
+      "carnival": "카니발(축제)",
+      "kitchen": "부엌",
+      "missing": "없어진",
+      "listen": "듣다",
+      "half": "반쯤",
+      "jumps": "뛰어오르다",
+      "sugarloaf": "슈거로프(빵산)",
+      "carry": "들고 다니다",
+      "found": "찾았다(find의 과거)",
+      "myself": "내가 직접",
+      "nice": "멋진",
+      "whole": "전체의",
+      "wrong": "틀린",
+      "walks": "걷다",
+      "stays": "머물다",
+      "side": "옆"
+    }
+  },
+  "notes": [
+    "Season 10 Case 08 (planned, not generated). Facts from CASE_CONTRACT.md: Thursday 3:00 PM Tião lent Leo the practice flag (\"a surprise for the poster, don't tell Bia\"); Thursday 5:00 PM Casa Folia receipt (one long blue flag tube, cash, 10% off with a school card); Leo's card says FRIEND; the long black bag never leaves his back.",
+    "Gives: c1 TIÃO'S SECRET (M1), c2 THE CASA FOLIA RECEIPT (M2), c3 LEO'S THURSDAY DOES NOT MATCH (M3); e1 Tião's Words (objects/ev_tiao_key.webp), e2 The Receipt (cases/case_08/find_receipt.webp), e3 Leo's Week, Side by Side (objects/ev_two_papers.webp), e4 The Friend of the School Planned It (objects/ev_friend_card.webp).",
+    "Contract deviation: e3 is \"Leo's Week, Side by Side\", not \"Leo's FRIEND Card\": the card's word is the final's answer, so the card itself must not be a card the player already holds. The FRIEND card is e4's picture.",
+    "Takes from Case 07 only: e2, e3, e4 (shown to Tião). Bia's key at Ipanema (Case 06) and Casa Folia (Case 03) are said again in this case's own words.",
+    "Previous → why here → next: Leo had the practice flag on Thursday, and only Tião's key could open Bia's room → on the tram up to Leo's studio (he invited everyone) we ask Tião, then look at what lies in view in the studio → Leo planned it, but the flag is not here; his long black bag never leaves his back, and he shoots the sunrise at Christ the Redeemer tomorrow (Case 09).",
+    "Rio culture in the play: the Santa Teresa yellow tram (bondinho), artists' studios, Carnival photos, cafezinho (little coffees), \"Bora!\"."
+  ]
+}

@@ -1,0 +1,1082 @@
+{
+  "schemaVersion": 1,
+  "caseId": "s9_ep02",
+  "seasonId": "s9_beijing",
+  "number": 2,
+  "actId": "act1",
+  "title": "The Lion's Secret",
+  "synopsis": [
+    "Footprints in the snow lead to a shed.",
+    "A seal hides in a lion's mouth. But is it real?"
+  ],
+  "goal": "Find the seal, and find out if it is real.",
+  "characters": [
+    "li_mei",
+    "wang_nainai",
+    "wang_tao"
+  ],
+  "locations": [
+    "red_lantern_teahouse"
+  ],
+  "missions": [
+    {
+      "missionId": "s9_ep02_m1",
+      "slot": "m1",
+      "placeId": "s9_beijing.teahouse_courtyard",
+      "puzzle": {
+        "paletteId": "trace_deduction",
+        "surface": "mission",
+        "engineTable": "deductions",
+        "missionType": "multipleChoice",
+        "answerSpec": {
+          "answer": "shed",
+          "options": [
+            {
+              "id": "kitchen",
+              "label": "The kitchen door",
+              "feedback": "The snow there is smooth. Look at the pushed snow."
+            },
+            {
+              "id": "shed",
+              "label": "The costume shed"
+            },
+            {
+              "id": "gate",
+              "label": "The front gate",
+              "feedback": "No prints go to the gate. Follow them."
+            }
+          ]
+        },
+        "assetNeeds": [
+          "s9_beijing.asset.c02_yard_traces"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "Traces read (DeductionScene) in the snowy courtyard. Snow began at 9 PM (Case 01's transition, said again in the notes), so the marks were made after nine. Footprints start at the hall's back door; a red silk thread (like the seal's cord) hangs on the plum tree; snow is pushed back at the shed door. All three point to the costume shed.",
+          "The prints start at the hall: the walker came from inside the tea house, not from the lane. Nobody can tell whose shoes they are (soft snow)."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s9_ep01_e4",
+          "use": "textMention",
+          "note": "The seal vanished at 7:30; snow began at nine."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s9_ep02_c1",
+        "evidence": "s9_ep02_e1"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "application",
+        "objective": "메이의 메모(Snow is pushed back at one door.)를 읽고 발자국·붉은 실·밀린 눈을 모두 확인한 뒤, 밤에 누가 간 곳(소품 창고)을 고른다.",
+        "skill": "sentenceMeaning",
+        "expressions": [
+          "after nine",
+          "start at the back door",
+          "pushed back"
+        ]
+      },
+      "play": {
+        "title": "Footprints in the Snow",
+        "location": "THE COURTYARD",
+        "story": [
+          "Fresh snow covers the courtyard.",
+          "Nobody has swept it yet.",
+          "A line of footprints crosses the white snow."
+        ],
+        "letterIntro": "Mei's notes:",
+        "letter": "It snowed from 9 PM last night.\nSo these marks were made after nine.\nFootprints start at the back door of the hall.\nA red silk thread hangs on the plum tree.\nThe seal has a red silk cord.\nSnow is pushed back at one door.\nSomeone opened that door in the night.",
+        "question": "Where did the night walker go?",
+        "hints": [
+          "Tap the footprints, the red thread and the pushed snow.",
+          "Which door has the pushed snow in front of it?"
+        ],
+        "successMessage": "To the costume shed!",
+        "transition": [
+          "The prints end at the costume shed.",
+          "Its door has no lock.",
+          "Tao keeps his lion in there."
+        ],
+        "mapX": 0.42,
+        "mapY": 0.3,
+        "clue": {
+          "title": "A Walk After Nine",
+          "value": "FROM THE HALL · TO THE SHED · AFTER 9 PM",
+          "note": "After the snow began, someone walked to the costume shed. The prints start at the hall's back door.",
+          "symbol": "footprint"
+        },
+        "evidence": {
+          "name": "A Red Silk Thread",
+          "icon": "cloth",
+          "description": "A red silk thread from the plum tree. It looks like the seal's cord.",
+          "inscription": "Found on the path to the shed."
+        },
+        "traces": {
+          "picture": {
+            "file": "assets/seasons/season_09_beijing/cases/case_02/yard_traces.webp",
+            "pixels": {
+              "width": 1536,
+              "height": 1024
+            }
+          },
+          "place": "The courtyard on a snowy morning",
+          "task": "Find the three things in Mei's notes.",
+          "chooseTask": "Where did the walker go? Tap the door.",
+          "missLine": "Nothing here. Look at the snow.",
+          "notPlaceLine": "Where did the walker go? Tap a door.",
+          "guideAt": [
+            876,
+            963
+          ],
+          "clues": [
+            {
+              "id": "prints",
+              "label": "Footprints",
+              "areas": [
+                [
+                  184,
+                  717,
+                  538,
+                  922
+                ]
+              ],
+              "mark": [
+                353,
+                819
+              ],
+              "line": "Footprints start at the back door of the hall."
+            },
+            {
+              "id": "thread",
+              "label": "A red thread",
+              "areas": [
+                [
+                  676,
+                  358,
+                  829,
+                  512
+                ]
+              ],
+              "mark": [
+                753,
+                430
+              ],
+              "line": "A red silk thread hangs on the plum tree."
+            },
+            {
+              "id": "snow",
+              "label": "Pushed snow",
+              "areas": [
+                [
+                  1137,
+                  768,
+                  1382,
+                  942
+                ]
+              ],
+              "mark": [
+                1260,
+                850
+              ],
+              "line": "Snow is pushed back at one door."
+            }
+          ],
+          "places": [
+            {
+              "optionId": "kitchen",
+              "areas": [
+                [
+                  891,
+                  205,
+                  1106,
+                  563
+                ]
+              ],
+              "mark": [
+                998,
+                379
+              ]
+            },
+            {
+              "optionId": "shed",
+              "areas": [
+                [
+                  1167,
+                  256,
+                  1505,
+                  737
+                ]
+              ],
+              "mark": [
+                1336,
+                492
+              ]
+            },
+            {
+              "optionId": "gate",
+              "areas": [
+                [
+                  307,
+                  154,
+                  522,
+                  512
+                ]
+              ],
+              "mark": [
+                415,
+                328
+              ]
+            }
+          ],
+          "others": [
+            {
+              "label": "The hall's back door",
+              "areas": [
+                [
+                  31,
+                  256,
+                  246,
+                  676
+                ]
+              ],
+              "line": "The back door of the hall. Look at the snow in front of it."
+            }
+          ],
+          "inside": [
+            10,
+            10,
+            1526,
+            1014
+          ],
+          "opening": [
+            10,
+            10,
+            1526,
+            1014
+          ],
+          "rereadLetter": true
+        },
+        "talk": {
+          "speaker": "li_mei",
+          "portrait": "assets/seasons/season_09_beijing/characters/mei_base.webp",
+          "goal": "Follow the footprints.",
+          "before": {
+            "lines": [
+              {
+                "by": "speaker",
+                "text": "Look! Nobody has swept the yard yet."
+              },
+              {
+                "by": "speaker",
+                "text": "It snowed at nine. These prints are new."
+              },
+              {
+                "by": "detective",
+                "text": "Then I can follow them."
+              }
+            ]
+          }
+        },
+        "discovery": {
+          "type": "deduction",
+          "title": "TO THE COSTUME SHED",
+          "detail": "Someone from the hall went to the shed. Why?"
+        }
+      }
+    },
+    {
+      "missionId": "s9_ep02_m2",
+      "slot": "m2",
+      "placeId": "s9_beijing.costume_shed",
+      "puzzle": {
+        "paletteId": "dark_room_search",
+        "surface": "mission",
+        "engineTable": "investigations",
+        "missionType": "multipleChoice",
+        "answerSpec": {
+          "answer": "head",
+          "options": [
+            {
+              "id": "head",
+              "label": "The lion's head on the top shelf"
+            },
+            {
+              "id": "drum",
+              "label": "The drum under the bench",
+              "feedback": "Nothing is inside the drum. Look for the red cord."
+            },
+            {
+              "id": "cymbals",
+              "label": "The cymbals next to the door",
+              "feedback": "Just two cymbals. Where does a cord hang out?"
+            },
+            {
+              "id": "tail",
+              "label": "The tail in the red trunk",
+              "feedback": "Only fur and cloth. Which find has a red cord?"
+            }
+          ]
+        },
+        "assetNeeds": [
+          "s9_beijing.asset.c02_shed_search",
+          "s9_beijing.asset.c02_find_head",
+          "s9_beijing.asset.c02_find_drum",
+          "s9_beijing.asset.c02_find_cymbals",
+          "s9_beijing.asset.c02_find_tail"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "A search (InvestigationScene) of the dim costume shed by Tao's list on its door (on, under, next to, in). The four finds are cut-outs laid by the app. Only the lion head has a red silk cord hanging from its mouth: the seal's cord (M1's thread).",
+          "Find pixels and positions are planned (1024 square before trimming): measure after the cut-outs are made."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s9_ep02_c1",
+          "use": "answerDerivation",
+          "note": "Someone walked to the shed; a red silk thread like the seal's cord."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s9_ep02_c2",
+        "evidence": "s9_ep02_e2"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "application",
+        "objective": "타오의 목록(The drum is under the bench.)을 읽고 네 물건을 위치(on, under, next to, in)대로 찾은 뒤, 붉은 끈이 나온 사자 머리를 고른다.",
+        "skill": "grammarInContext",
+        "expressions": [
+          "on the top shelf",
+          "under the bench",
+          "next to the door",
+          "in the red trunk"
+        ]
+      },
+      "play": {
+        "title": "Tao's Shed",
+        "location": "THE COSTUME SHED",
+        "story": [
+          "The shed is cold and dim.",
+          "It smells of dust and old paint.",
+          "A list hangs on the inside of the door."
+        ],
+        "letterIntro": "Tao's list on the door:",
+        "letter": "TAO'S SHED LIST\nThe lion's head is on the top shelf.\nThe drum is under the bench.\nThe cymbals are next to the door.\nThe lion's tail is in the red trunk.",
+        "question": "Which thing hides the seal?",
+        "hints": [
+          "Find all four things on Tao's list.",
+          "The seal has a red silk cord. Which find has one?"
+        ],
+        "successMessage": "The seal is in the lion's mouth!",
+        "transition": [
+          "A green seal sits in the lion's mouth.",
+          "Its red cord hangs out like a tongue.",
+          "\"Grandma!\" Mei shouts. \"We found it!\""
+        ],
+        "mapX": 0.44,
+        "mapY": 0.31,
+        "clue": {
+          "title": "In the Lion's Mouth",
+          "value": "THE SEAL · IN THE LION'S HEAD",
+          "note": "A seal with a red cord was in Tao's lion.",
+          "symbol": "mask"
+        },
+        "evidence": {
+          "name": "The Seal from the Lion",
+          "icon": "seal",
+          "description": "A green seal with a little dragon. It was in the lion's mouth.",
+          "inscription": "A tiny plum blossom is on its side."
+        },
+        "search": {
+          "picture": {
+            "file": "assets/seasons/season_09_beijing/cases/case_02/shed_search.webp",
+            "pixels": {
+              "width": 1536,
+              "height": 1024
+            }
+          },
+          "task": "Find the four things on Tao's list.",
+          "documentTitle": "TAO'S SHED LIST",
+          "missLine": "Nothing here. Read Tao's list again.",
+          "doneLine": "All four things are found!",
+          "arrival": [
+            "The door creaks open.",
+            "Mei's phone light moves over the shelves."
+          ],
+          "guideAt": [
+            1075,
+            942
+          ],
+          "finds": [
+            {
+              "id": "head",
+              "name": "The lion's head",
+              "title": "THE LION'S HEAD",
+              "reportLine": "The lion's head is on the top shelf.",
+              "spot": "On the top shelf",
+              "areas": [
+                [
+                  307,
+                  82,
+                  614,
+                  307
+                ]
+              ],
+              "foundLine": "The lion's head. A red silk cord hangs from its mouth!",
+              "picture": {
+                "file": "assets/seasons/season_09_beijing/cases/case_02/find_head.webp",
+                "pixels": {
+                  "width": 1024,
+                  "height": 1024
+                }
+              },
+              "at": [
+                461,
+                195
+              ],
+              "width": 260
+            },
+            {
+              "id": "drum",
+              "name": "The drum",
+              "title": "THE DRUM",
+              "reportLine": "The drum is under the bench.",
+              "spot": "Under the bench",
+              "areas": [
+                [
+                  645,
+                  717,
+                  891,
+                  942
+                ]
+              ],
+              "foundLine": "The lion dance drum. Nothing inside it.",
+              "picture": {
+                "file": "assets/seasons/season_09_beijing/cases/case_02/find_drum.webp",
+                "pixels": {
+                  "width": 1024,
+                  "height": 1024
+                }
+              },
+              "at": [
+                768,
+                829
+              ],
+              "width": 220
+            },
+            {
+              "id": "cymbals",
+              "name": "The cymbals",
+              "title": "THE CYMBALS",
+              "reportLine": "The cymbals are next to the door.",
+              "spot": "Next to the door",
+              "areas": [
+                [
+                  1198,
+                  461,
+                  1382,
+                  666
+                ]
+              ],
+              "foundLine": "Two brass cymbals. Cold and shiny.",
+              "picture": {
+                "file": "assets/seasons/season_09_beijing/cases/case_02/find_cymbals.webp",
+                "pixels": {
+                  "width": 1024,
+                  "height": 1024
+                }
+              },
+              "at": [
+                1290,
+                563
+              ],
+              "width": 170
+            },
+            {
+              "id": "tail",
+              "name": "The lion's tail",
+              "title": "THE LION'S TAIL",
+              "reportLine": "The lion's tail is in the red trunk.",
+              "spot": "In the red trunk",
+              "areas": [
+                [
+                  108,
+                  635,
+                  353,
+                  881
+                ]
+              ],
+              "foundLine": "The lion's furry tail, folded up.",
+              "picture": {
+                "file": "assets/seasons/season_09_beijing/cases/case_02/find_tail.webp",
+                "pixels": {
+                  "width": 1024,
+                  "height": 1024
+                }
+              },
+              "at": [
+                230,
+                758
+              ],
+              "width": 210
+            }
+          ],
+          "spots": [
+            {
+              "label": "The bench",
+              "areas": [
+                [
+                  584,
+                  532,
+                  952,
+                  676
+                ]
+              ],
+              "line": "The bench. The drum is UNDER it."
+            },
+            {
+              "label": "The lower shelf",
+              "areas": [
+                [
+                  230,
+                  358,
+                  691,
+                  512
+                ]
+              ],
+              "line": "Paint pots. The head is on the TOP shelf."
+            },
+            {
+              "label": "The door",
+              "areas": [
+                [
+                  1229,
+                  102,
+                  1505,
+                  410
+                ]
+              ],
+              "line": "The door. The cymbals are NEXT TO it."
+            },
+            {
+              "label": "The trunk's lid",
+              "areas": [
+                [
+                  77,
+                  461,
+                  384,
+                  594
+                ]
+              ],
+              "line": "The trunk's lid. The tail is IN the trunk."
+            }
+          ],
+          "opening": [
+            20,
+            20,
+            1516,
+            1004
+          ],
+          "inside": [
+            10,
+            10,
+            1526,
+            1014
+          ],
+          "startLabel": "SEARCH THE SHED"
+        },
+        "talk": {
+          "speaker": "li_mei",
+          "portrait": "assets/seasons/season_09_beijing/characters/mei_base.webp",
+          "goal": "Think about the seal.",
+          "after": {
+            "lines": [
+              {
+                "by": "speaker",
+                "text": "It looks just like Grandma's seal!"
+              },
+              {
+                "by": "speaker",
+                "text": "But why is it in Tao's lion?"
+              },
+              {
+                "by": "detective",
+                "text": "Let's show Grandma."
+              }
+            ]
+          }
+        },
+        "discovery": {
+          "type": "evidenceFound",
+          "title": "THE SEAL IN THE LION",
+          "detail": "Is it really Grandma's seal? And who put it there?",
+          "showEvidence": true
+        }
+      }
+    },
+    {
+      "missionId": "s9_ep02_m3",
+      "slot": "m3",
+      "placeId": "s9_beijing.teahouse_courtyard",
+      "puzzle": {
+        "paletteId": "evidence_talk",
+        "surface": "mission",
+        "engineTable": "talks",
+        "missionType": "examine",
+        "answerSpec": {
+          "answer": "tao_blamed"
+        },
+        "assetNeeds": [
+          "s9_beijing.asset.teahouse_courtyard",
+          "s9_beijing.asset.char_nainai_base"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "A talk with evidence shown (TalkScene) in the courtyard: Grandma asks where the seal was (show e2) and where the lion was after the bang (show Case 01's e3, Lin's Note). She decides Tao took it. The detective says it is not proved yet.",
+          "Grandma blames Tao (the red herring) until Case 05."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s9_ep02_e2",
+          "use": "talkPresent",
+          "note": "Shown for 'Where was it?'"
+        },
+        {
+          "ref": "s9_ep01_e3",
+          "use": "talkPresent",
+          "note": "Shown for 'What happened at 7:30?': the lion at the front table."
+        },
+        {
+          "ref": "s9_ep02_c2",
+          "use": "textMention",
+          "note": "The seal was in the lion's mouth."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s9_ep02_c3",
+        "evidence": "s9_ep02_e3"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "comprehension",
+        "objective": "할머니의 질문(Where was it? Where was the lion after the bang?)에 맞는 증거를 보여 주고, 할머니가 타오를 의심하는 이유를 듣는다.",
+        "skill": "sentenceMeaning",
+        "expressions": [
+          "where was it",
+          "after the bang",
+          "inside the lion"
+        ]
+      },
+      "play": {
+        "title": "Grandma Is Sure",
+        "location": "THE COURTYARD",
+        "story": [
+          "Grandma holds the seal close to her heart.",
+          "Tao comes out, rubbing his sleepy eyes.",
+          "He stops when he sees the seal."
+        ],
+        "letterIntro": "Grandma Wang says:",
+        "letter": "Show me where you found my seal.\nThen tell me about the lion after the bang.\nI want to know everything.",
+        "question": "Why does Grandma think Tao took it?",
+        "hints": [
+          "Show the card of the seal from the lion first.",
+          "Then show Lin's note about the lion."
+        ],
+        "successMessage": "Grandma thinks Tao took it!",
+        "transition": [
+          "\"Grandma, it wasn't me!\" Tao shouts.",
+          "He runs back to the shed, very hurt.",
+          "Grandma sighs. \"Well, at least my seal is back.\""
+        ],
+        "orderFeedback": "Grandma wants to see where the seal was first.",
+        "mapX": 0.42,
+        "mapY": 0.3,
+        "clue": {
+          "title": "Grandma Blames Tao",
+          "value": "THE LION AT THE BOX · THE SEAL IN THE LION",
+          "note": "Grandma thinks Tao took the seal. His lion was at the box. The seal was in his lion.",
+          "symbol": "mask"
+        },
+        "evidence": {
+          "name": "Tao's Lion Head",
+          "icon": "mask",
+          "description": "Tao dances inside this head. His hands hold it up all the time.",
+          "inscription": "\"It wasn't me!\""
+        },
+        "interview": {
+          "speaker": "wang_nainai",
+          "portrait": "assets/seasons/season_09_beijing/characters/nainai_base.webp",
+          "goal": "Show Grandma what you found.",
+          "opening": [
+            {
+              "by": "speaker",
+              "text": "My seal! Where did you find it?"
+            },
+            {
+              "by": "detective",
+              "text": "Let me show you, Grandma."
+            }
+          ],
+          "questions": [
+            {
+              "id": "tao",
+              "text": "Do you think Tao took it?",
+              "lines": [
+                {
+                  "by": "speaker",
+                  "text": "His lion was at my box."
+                },
+                {
+                  "by": "speaker",
+                  "text": "And my seal was in his lion."
+                },
+                {
+                  "by": "speaker",
+                  "text": "Oh, Tao! Why?"
+                },
+                {
+                  "by": "detective",
+                  "text": "Wait. We don't know that yet."
+                }
+              ],
+              "requires": [
+                "p_where",
+                "p_lion"
+              ]
+            }
+          ],
+          "presents": [
+            {
+              "id": "p_where",
+              "prompt": "Grandma asks: \"Where was it?\"",
+              "accepted": [
+                "s9_ep02_e2"
+              ],
+              "lines": [
+                {
+                  "by": "detective",
+                  "text": "It was in the mouth of Tao's lion head."
+                },
+                {
+                  "by": "speaker",
+                  "text": "Tao's lion? In the shed?"
+                }
+              ],
+              "miss": "That card does not show where the seal was.",
+              "offered": [
+                "s9_ep02_e1",
+                "s9_ep02_e2",
+                "s9_ep01_e4"
+              ],
+              "tell": "Which card shows the seal in the lion?",
+              "litAfter": 3
+            },
+            {
+              "id": "p_lion",
+              "prompt": "Grandma asks: \"Where was the lion after the bang?\"",
+              "accepted": [
+                "s9_ep01_e3"
+              ],
+              "lines": [
+                {
+                  "by": "detective",
+                  "text": "Lin saw it at your table, over the box."
+                },
+                {
+                  "by": "speaker",
+                  "text": "And Tao was inside that lion!"
+                }
+              ],
+              "miss": "That card does not say where the lion was.",
+              "offered": [
+                "s9_ep01_e1",
+                "s9_ep01_e3",
+                "s9_ep02_e1"
+              ],
+              "tell": "Which card is Lin's note about the lion?",
+              "litAfter": 3,
+              "requires": [
+                "p_where"
+              ]
+            }
+          ],
+          "finishWhen": [
+            "p_where",
+            "p_lion",
+            "tao"
+          ],
+          "finishLabel": "TAKE GRANDMA'S WORDS"
+        },
+        "discovery": {
+          "type": "storyDiscovery",
+          "title": "TAO IS BLAMED",
+          "detail": "His lion was at the box. The seal was in his lion. But is that enough?"
+        }
+      }
+    }
+  ],
+  "final": {
+    "missionId": "s9_ep02_final",
+    "slot": "final",
+    "placeId": "s9_beijing.teahouse_courtyard",
+    "puzzle": {
+      "paletteId": "text_choice",
+      "surface": "finalMission",
+      "engineTable": null,
+      "missionType": "multipleChoice",
+      "answerSpec": {
+        "answer": "copy",
+        "options": [
+          {
+            "id": "real",
+            "label": "Yes, it is her real seal",
+            "feedback": "Look at the corners of the print. Where is the bite?"
+          },
+          {
+            "id": "copy",
+            "label": "No. Its print has no bite, so it is a copy"
+          },
+          {
+            "id": "better",
+            "label": "Yes, and now it makes a better print",
+            "feedback": "A broken corner cannot grow back. Read your notebook."
+          }
+        ]
+      },
+      "assetNeeds": [],
+      "status": "ready",
+      "notes": [
+        "Grandma stamps her New Year paper, as every year. The print has four sharp corners; Case 01's c2 says the real print has a tiny bite at the top left. So the seal from the lion is a copy. Its side has a tiny plum blossom (the 02→03 lead: seal carvers sign their seals).",
+        "Wrong options point back to the corners and the notebook line."
+      ]
+    },
+    "clueInputs": [
+      {
+        "ref": "s9_ep01_c2",
+        "use": "answerDerivation",
+        "note": "The real print has a tiny bite at the top left."
+      },
+      {
+        "ref": "s9_ep02_e2",
+        "use": "textMention",
+        "note": "The seal from the lion."
+      }
+    ],
+    "clueOutputs": {
+      "evidence": "s9_ep02_e4"
+    },
+    "learning": {
+      "dependency": "essential",
+      "level": "application",
+      "objective": "새 도장 자국(All four corners are sharp.)과 수첩 메모(The real print has a tiny bite.)를 비교해, 사자 속 도장이 가짜임을 고른다.",
+      "skill": "sentenceMeaning",
+      "expressions": [
+        "all four corners are sharp",
+        "no bite anywhere"
+      ]
+    },
+    "play": {
+      "title": "A Print with No Bite",
+      "location": "THE COURTYARD",
+      "story": [
+        "Every New Year, Grandma stamps a red paper.",
+        "She hangs it on the gate for good luck.",
+        "She presses the seal in red ink, and stops."
+      ],
+      "letterIntro": "What you see, and your notebook:",
+      "letter": "Grandma presses the seal on the red paper.\nShe lifts it up.\nThe print is a red square with a dragon inside.\nAll four corners are sharp.\nThere is no bite anywhere.\n\nYOUR NOTEBOOK\nThe real print has a bite at the top left.",
+      "question": "Is this Grandma's real seal?",
+      "hints": [
+        "Read your notebook about the real print.",
+        "Does the new print have the bite?"
+      ],
+      "successMessage": "It's a copy! The real seal is still missing!",
+      "transition": [
+        "A copy, with a plum blossom on its side.",
+        "\"The seal carvers' street is Liulichang,\" says Grandma.",
+        "Mei grabs her coat. \"Let's go this afternoon!\""
+      ],
+      "mapX": 0.42,
+      "mapY": 0.3,
+      "evidence": {
+        "name": "The Print with No Bite",
+        "icon": "seal",
+        "description": "The seal from the lion makes a print with four sharp corners. It is a copy.",
+        "inscription": "A tiny plum blossom on its side."
+      },
+      "ending": [
+        {
+          "by": "speaker",
+          "text": "A copy? Then where is my real seal?",
+          "speaker": "wang_nainai",
+          "portrait": "assets/seasons/season_09_beijing/characters/nainai_base.webp"
+        },
+        {
+          "by": "detective",
+          "text": "The real one has the bite. This one does not.",
+          "evidence": "s9_ep02_e4"
+        },
+        {
+          "by": "speaker",
+          "text": "Look, a tiny plum blossom on its side!",
+          "speaker": "li_mei",
+          "portrait": "assets/seasons/season_09_beijing/characters/mei_base.webp"
+        },
+        {
+          "by": "speaker",
+          "text": "Seal carvers sign each seal with a little picture.",
+          "speaker": "wang_nainai",
+          "portrait": "assets/seasons/season_09_beijing/characters/nainai_base.webp"
+        },
+        {
+          "by": "narrator",
+          "text": "Who carved this copy, and why?"
+        }
+      ]
+    }
+  },
+  "hook": "Footprints in the snow, and a seal in a lion!",
+  "learningGoal": {
+    "title": "Clues in the snow, where things are, checking a print",
+    "titleKo": "눈 위 흔적 읽기·위치 표현·도장 자국 비교"
+  },
+  "play": {
+    "objectives": [
+      "Follow the footprints in the snow.",
+      "Search Tao's shed.",
+      "Show Grandma what you found.",
+      "Find out if the seal is real."
+    ],
+    "intro": [
+      "The second day of the New Year.",
+      "Soft snow covers the courtyard.",
+      "Mei knocks on your door early.",
+      "\"Come quick! There are footprints in the snow!\""
+    ],
+    "caseSummary": "After 9 PM, someone walked to the costume shed. A seal with a red cord was in Tao's lion. Grandma thinks Tao took it. But its print has four sharp corners and no bite. It is a copy. A plum blossom is on its side.",
+    "place": "THE RED LANTERN TEA HOUSE",
+    "keyWords": [
+      "footprints",
+      "shed",
+      "lion",
+      "copy",
+      "bite"
+    ],
+    "glossary": {
+      "anywhere": "어디에도",
+      "bang": "쾅(하는 소리); 쾅 하다",
+      "began": "시작했다(begin의 과거)",
+      "bench": "긴 의자",
+      "bite": "물어뜯은 자국(여기서는 깨진 자국)",
+      "blame": "탓하다, 의심하다",
+      "blossom": "꽃",
+      "brass": "놋쇠",
+      "broken": "깨진",
+      "card": "카드",
+      "carve": "새기다, 조각하다",
+      "carvers": "도장 새기는 사람들",
+      "check": "확인하다",
+      "cloth": "천",
+      "clue": "단서",
+      "coat": "외투",
+      "copy": "복제품, 가짜; 베끼다",
+      "cord": "끈",
+      "corner": "모서리",
+      "costume": "의상",
+      "courtyard": "안뜰",
+      "cover": "덮다",
+      "creak": "삐걱거리다",
+      "cross": "건너다",
+      "cymbals": "심벌즈",
+      "dance": "춤; 춤추다",
+      "dim": "어둑한",
+      "dragon": "용",
+      "drum": "북",
+      "dust": "먼지",
+      "enough": "충분한",
+      "folded": "접힌",
+      "follow": "따라가다",
+      "footprints": "발자국들",
+      "fresh": "새로운, 갓 생긴",
+      "fur": "털",
+      "furry": "털이 많은",
+      "gate": "대문",
+      "grab": "움켜잡다",
+      "grow": "자라다",
+      "hall": "홀, 큰 방",
+      "hang": "걸다",
+      "heart": "마음, 심장",
+      "hide": "숨기다, 숨다",
+      "hurt": "상처받은",
+      "ink": "먹, 잉크",
+      "kitchen": "부엌",
+      "knock": "두드리다",
+      "lantern": "등, 등롱",
+      "lead": "이끌다",
+      "least": "최소",
+      "lid": "뚜껑",
+      "lift": "들어 올리다",
+      "lion": "사자(사자춤의 사자)",
+      "list": "목록",
+      "liulichang": "류리창(붓·먹·도장 가게 거리)",
+      "lock": "자물쇠",
+      "luck": "행운",
+      "mark": "표시",
+      "missing": "사라진",
+      "mouth": "입",
+      "note": "쪽지, 메모",
+      "notebook": "공책, 수첩",
+      "paint": "물감, 페인트; 분장",
+      "picture": "그림",
+      "plum": "매화(plum blossom 매화꽃)",
+      "pot": "통, 냄비",
+      "press": "누르다",
+      "print": "찍힌 자국; 찍다",
+      "pushed": "밀린",
+      "real": "진짜의",
+      "rubbing": "비비는",
+      "saw": "보았다(see의 과거)",
+      "seal": "도장",
+      "search": "찾다, 수색하다",
+      "second": "두 번째의; 초",
+      "secret": "비밀",
+      "sharp": "날카로운, 뾰족한",
+      "shed": "창고, 헛간",
+      "shelf": "선반",
+      "shelves": "선반들",
+      "shiny": "반짝이는",
+      "shout": "소리치다",
+      "show": "공연; 보여 주다",
+      "sigh": "한숨 쉬다",
+      "sign": "간판, 표지판",
+      "silk": "비단",
+      "sleepy": "졸린",
+      "smell": "냄새가 나다",
+      "smooth": "매끄러운",
+      "snowed": "눈이 왔다",
+      "snowy": "눈 덮인",
+      "square": "네모난; 정사각형",
+      "stamp": "도장을 찍다",
+      "street": "거리",
+      "swept": "쓸었다(sweep의 과거)",
+      "tail": "꼬리",
+      "tea": "차",
+      "thread": "실",
+      "tiny": "아주 작은",
+      "tongue": "혀",
+      "trunk": "큰 상자, 트렁크",
+      "walker": "걷는 사람",
+      "yard": "마당"
+    }
+  },
+  "notes": [
+    "Season 9 Case 02 (planned, not generated). Facts: snow from 9 PM; the walker came from the hall; the copy (green stone, plum blossom mark, the real seal's red cord) in the lion's mouth; Grandma blames Tao.",
+    "Gives c1 A WALK AFTER NINE, c2 IN THE LION'S MOUTH, c3 GRANDMA BLAMES TAO; e1 A Red Silk Thread, e2 The Seal from the Lion, e3 Tao's Lion Head, e4 The Print with No Bite.",
+    "Chinese culture: the New Year red paper stamped and hung on the gate for luck, the lion dance costume, drum and cymbals, a courtyard house with a plum tree.",
+    "02→03: seal carvers sign with a little picture; the carvers' street is Liulichang."
+  ]
+}

@@ -221,7 +221,7 @@ void main() {
       expect(SeasonCatalog.dialogue(paris), isNull);
       expect(SeasonCatalog.learning(paris), isNull);
       expect(SeasonCatalog.discovery(paris).type, Discovery.fallback(paris).type);
-      expect(SeasonCatalog.byId('s9_nowhere'), isNull);
+      expect(SeasonCatalog.byId('s99_nowhere'), isNull);
       expect(SeasonCatalog.languageTopic('s2_ep13'), isNull);
     });
   });
@@ -335,7 +335,7 @@ void main() {
 
     test('a saved season that cannot be entered (gone, locked, not released) reopens on Season 1', () async {
       ctrl().createDetective('Kim', DetectiveAvatar.boy);
-      for (final saved in ['s9_nowhere', SeasonIds.paris]) {
+      for (final saved in ['s99_nowhere', SeasonIds.paris]) {
         prefs.setString(savedKey(prefs, AppConstants.selectedSeasonKey), jsonEncode({'seasonId': saved}));
         container.dispose();
         container = await open(); // the game as it ships: Paris not released
@@ -520,8 +520,8 @@ void main() {
     });
 
     test('a season the game does not have is neither available nor entered', () {
-      expect(container.read(seasonAvailabilityProvider('s9_nowhere')), isNull);
-      expect(ctrl().openSeason('s9_nowhere'), isFalse);
+      expect(container.read(seasonAvailabilityProvider('s99_nowhere')), isNull);
+      expect(ctrl().openSeason('s99_nowhere'), isFalse);
       expect(container.read(selectedSeasonIdProvider), SeasonIds.london);
     });
   });
