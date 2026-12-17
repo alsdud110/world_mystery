@@ -31,15 +31,15 @@
         "engineTable": "compares",
         "missionType": "spotDifferences",
         "answerSpec": {
-          "answer": "sticker,strap,paper",
+          "answer": "lid,scratch,paper",
           "options": [
             {
-              "id": "sticker",
-              "label": "The star sticker on the lid is gone"
+              "id": "lid",
+              "label": "The lid is lighter now, with no star sticker"
             },
             {
-              "id": "strap",
-              "label": "The strap hangs down now"
+              "id": "scratch",
+              "label": "The white scratch on the tube is gone"
             },
             {
               "id": "paper",
@@ -48,14 +48,15 @@
           ]
         },
         "assetNeeds": [
-          "s10_rio.asset.c02_photo_0936",
-          "s10_rio.asset.c02_photo_0946"
+          "s10_rio.asset.c02_photo_0940",
+          "s10_rio.asset.c02_photo_0945"
         ],
         "status": "awaitingAssets",
         "notes": [
-          "Spot the difference (CompareScene): two of Kauã's phone photos of the marmosets, the bench behind them. 9:40: our tube, a gold star sticker on its lid, the strap on top, nothing under the bench. 9:45: a lighter plain lid, the strap hanging down, a little white paper on the leaf under the bench. The marmosets stay the same (a tap on them is never wrong).",
+          "Spot the difference (CompareScene): two of Kauã's phone photos of the marmosets, the bench behind them. 9:40: our tube, a gold star sticker on its dark blue lid, a long white scratch on its side, nothing under the bench. 9:45: a lighter blue lid with no sticker, no scratch, a little white paper on the leaf under the bench. The marmosets and the kiosk window stay the same (a tap on them is never wrong).",
           "Why here: Case 01 ended with the tube alone on this bench 9:35–9:50, and Kauã said his marmoset photos show the bench.",
-          "The white paper (the price sticker) is what M2 goes to look for."
+          "The white paper (the price sticker) is what M2 goes to look for.",
+          "The three areas were read off the two made pictures (the same view, 1536x1024) on their 50-pixel grid sheets (grid_case_02_photo_0940/0945.webp) on 2026-12-17: the lid with its star (9:40) and the lighter lid (9:45), the white scratch along the tube's side, the leaf under the bench with the little paper; no two overlap. The 9:45 lid also has a small padlock on its clasp (inside the lid area)."
         ]
       },
       "clueInputs": [
@@ -77,12 +78,12 @@
       "learning": {
         "dependency": "essential",
         "level": "comprehension",
-        "objective": "9시 36분과 9시 46분 사진을 비교해 바뀐 세 곳(사라진 금별 스티커, 늘어진 끈, 벤치 밑 흰 종이)을 찾는다.",
+        "objective": "9시 40분과 9시 45분 사진을 비교해 바뀐 세 곳(더 밝은 뚜껑과 사라진 금별 스티커, 사라진 흰 긁힌 자국, 벤치 밑 흰 종이)을 찾는다.",
         "skill": "vocabulary",
         "expressions": [
           "five minutes later",
           "is gone",
-          "hangs down",
+          "lighter",
           "under the bench"
         ]
       },
@@ -95,24 +96,25 @@
           "\"Look! The bench is behind the monkeys!\""
         ],
         "letterIntro": "Kauã says:",
-        "letter": "Here are two of my photos.\nThe first is at 9:40 AM.\nThe second is at 9:45 AM.\nThe marmosets did not move much.\nLook at the tube and the bench.\nFind every change.",
-        "question": "What changed in five minutes?",
+        "letter": "Here are two of my photos.\nThe first is at 9:40 AM.\nThe second is at 9:45 AM.\nOur tube has a white scratch on its side.\nLook at the tube and the bench.\nFind every change.",
+        "question": "Five minutes later, what changed?",
         "hints": [
-          "Look at the lid. Then the strap. Then under the bench.",
+          "Look at the lid. Then the side of the tube. Then under the bench.",
           "Check one part at a time. Is it the same in the first photo?"
         ],
         "successMessage": "You found all three changes!",
         "transition": [
-          "At 9:40 the star sticker was there. At 9:45, gone.",
-          "And a little white paper lay under the bench.",
-          "\"Our tube changed right here,\" Duda whispers."
+          "At 9:45 the lid was lighter, with no sticker.",
+          "And the white scratch was gone. A scratch can't fall off!",
+          "A little white paper lay under the bench, too.",
+          "\"This is a different tube!\" Duda whispers."
         ],
         "mapX": 0.81,
         "mapY": 0.62,
         "clue": {
           "title": "Changed Between 9:40 and 9:45",
-          "value": "9:40 GOLD STAR · 9:45 NO STAR",
-          "note": "At 9:40 our tube had Bia's star sticker. At 9:45 the tube on the bench did not.",
+          "value": "9:40 STICKER, SCRATCH · 9:45 NEITHER",
+          "note": "At 9:40 our tube had the sticker and scratch. At 9:45 the tube on the bench had neither.",
           "symbol": "frame"
         },
         "evidence": {
@@ -123,10 +125,12 @@
         },
         "compare": {
           "before": {
-            "file": "assets/seasons/season_10_rio/cases/case_02/photo_0936.webp"
+            "file": "assets/seasons/season_10_rio/cases/case_02/photo_0940.webp",
+            "measuredOn": "sha256:cc049c442ce81d48c628970aa5e44abae3f9b185aef65997b68ea34294246774"
           },
           "after": {
-            "file": "assets/seasons/season_10_rio/cases/case_02/photo_0946.webp"
+            "file": "assets/seasons/season_10_rio/cases/case_02/photo_0945.webp",
+            "measuredOn": "sha256:7a27b1188d44dbfe638e50ba1952b1c53438c49349ab3e8371b773c232092dd8"
           },
           "pixels": {
             "width": 1536,
@@ -138,34 +142,34 @@
           "missLine": "This is the same as the first photo. Look again.",
           "changes": [
             {
-              "optionId": "sticker",
+              "optionId": "lid",
               "area": [
-                320,
-                540,
-                480,
-                680
+                270,
+                600,
+                410,
+                790
               ],
-              "found": "The star sticker on the lid is gone!",
-              "checklist": "The sticker is gone."
+              "found": "A lighter lid, and no star sticker!",
+              "checklist": "A lighter lid, no sticker."
             },
             {
-              "optionId": "strap",
+              "optionId": "scratch",
               "area": [
-                610,
-                610,
-                900,
-                800
+                590,
+                630,
+                890,
+                710
               ],
-              "found": "The strap hangs down now!",
-              "checklist": "The strap hangs down."
+              "found": "The white scratch is gone!",
+              "checklist": "No white scratch."
             },
             {
               "optionId": "paper",
               "area": [
-                990,
-                810,
-                1160,
-                930
+                1000,
+                895,
+                1125,
+                985
               ],
               "found": "A little white paper under the bench!",
               "checklist": "A paper under the bench."
@@ -208,7 +212,7 @@
         "discovery": {
           "type": "deduction",
           "title": "OUR TUBE CHANGED",
-          "detail": "Between 9:40 and 9:45, our tube changed. How?"
+          "detail": "Between 9:40 and 9:45, the tube on the bench changed."
         }
       }
     },
@@ -251,7 +255,8 @@
           "Played as a look round (ExploreScene) at the Urca Hill terrace: the little white paper under the bench (Kauã's 9:45 photo) is the document, a Casa Folia price sticker. Once read, the big map board opens the choice: three Carnival shop fronts; the sticker says \"under the big gold sun mask\".",
           "The three shop fronts are the same view; they differ only by the thing over the door (gold sun mask, silver moon mask, gold feather fan). Told apart by the sticker's words, never by colour alone.",
           "Note spots: the bench, the kiosk (Seu Zé), the railing with the \"Please do not feed the marmosets\" sign, the bathroom door.",
-          "Why here: M1 showed a little white paper under the bench at 9:45. The swapper peeled it off the new tube."
+          "Why here: M1 showed a little white paper under the bench at 9:45. The swapper peeled it off the new tube.",
+          "Areas, marks and guideAt read off the made terrace_explore.webp on its 50-pixel grid sheet (grid_case_02_terrace_explore.webp) on 2026-12-17: the leaf with the little paper on the paving left of the bench's right leg, the long bench, Seu Zé's kiosk right, the blank sign with a marmoset and two marmosets on the railing, the green bathroom door left, the big map board in the middle; the sky is the 'others' area and holds guideAt; no two areas overlap."
         ]
       },
       "clueInputs": [
@@ -284,8 +289,8 @@
           "Is it still here? You look around the terrace.",
           "A marmoset watches you from the railing."
         ],
-        "letterIntro": "The little paper says:",
-        "letter": "CASA FOLIA\nSaara Market, downtown Rio\nLong blue flag tube\nFind us under the big gold sun mask!",
+        "letterIntro": "The little paper is a price sticker. It says:",
+        "letter": "CASA FOLIA\nSaara Market, downtown Rio\nLong blue flag tube: 80 reais\nFind us under the big gold sun mask!",
         "question": "Which shop is Casa Folia?",
         "hints": [
           "Find the little paper by the bench first. Then tap the map board.",
@@ -293,9 +298,9 @@
         ],
         "successMessage": "The shop with the gold sun mask!",
         "transition": [
-          "It is a price sticker from a new tube.",
-          "Someone peeled it off and dropped it.",
-          "\"So someone brought that new tube here,\" says Duda."
+          "Celeste holds the sticker to the wrong tube.",
+          "The torn corner fits like a puzzle piece.",
+          "\"Someone peeled it off here,\" says Duda."
         ],
         "mapX": 0.81,
         "mapY": 0.62,
@@ -308,8 +313,8 @@
         "evidence": {
           "name": "The Price Sticker",
           "icon": "ticket",
-          "description": "A price sticker from under the bench. Someone peeled it off a new tube.",
-          "inscription": "Casa Folia, Saara Market. Long blue flag tube."
+          "description": "A price sticker from under the bench. Its torn corner fits the wrong tube.",
+          "inscription": "Casa Folia, Saara Market. Long blue flag tube: 80 reais."
         },
         "explore": {
           "picture": {
@@ -317,15 +322,16 @@
             "pixels": {
               "width": 1536,
               "height": 1024
-            }
+            },
+            "measuredOn": "sha256:89fd8e1c3ebcdbdcce810e5682cc40a3cedcb92c24106fde0d0aa5163261ac56"
           },
           "place": "Urca Hill terrace",
           "task": "Look around the bench. Find the little paper.",
           "nextTask": "Now tap the map board.",
           "missLine": "Nothing here. Find the little paper first.",
           "guideAt": [
-            770,
-            60
+            600,
+            120
           ],
           "spots": [
             {
@@ -336,14 +342,14 @@
               "areas": [
                 [
                   650,
-                  790,
-                  810,
-                  910
+                  840,
+                  780,
+                  920
                 ]
               ],
               "mark": [
-                730,
-                850
+                712,
+                880
               ]
             },
             {
@@ -353,21 +359,21 @@
               "label": "The long bench",
               "areas": [
                 [
-                  440,
-                  600,
-                  640,
-                  780
+                  460,
+                  605,
+                  950,
+                  830
                 ],
                 [
-                  820,
-                  600,
-                  990,
-                  780
+                  790,
+                  830,
+                  910,
+                  915
                 ]
               ],
               "mark": [
-                540,
-                680
+                700,
+                720
               ],
               "line": "Our tube lay here, alone, from 9:35 to 9:50."
             },
@@ -378,15 +384,15 @@
               "label": "A fruit kiosk",
               "areas": [
                 [
-                  1040,
-                  260,
-                  1510,
-                  800
+                  1080,
+                  230,
+                  1536,
+                  1024
                 ]
               ],
               "mark": [
-                1270,
-                520
+                1300,
+                650
               ],
               "line": "Seu Zé's kiosk. Açaí and coconut water!"
             },
@@ -397,15 +403,15 @@
               "label": "Marmosets on the railing",
               "areas": [
                 [
-                  40,
-                  120,
-                  620,
-                  480
+                  300,
+                  380,
+                  575,
+                  600
                 ]
               ],
               "mark": [
-                330,
-                300
+                480,
+                520
               ],
               "line": "A sign says: Please do not feed the marmosets."
             },
@@ -417,14 +423,14 @@
               "areas": [
                 [
                   30,
-                  520,
-                  260,
-                  940
+                  280,
+                  240,
+                  790
                 ]
               ],
               "mark": [
-                145,
-                730
+                130,
+                540
               ],
               "line": "The bathroom. People wait in a line here."
             },
@@ -435,15 +441,15 @@
               "label": "A big map of the city",
               "areas": [
                 [
-                  700,
-                  200,
-                  900,
-                  510
+                  580,
+                  265,
+                  1000,
+                  600
                 ]
               ],
               "mark": [
-                800,
-                350
+                790,
+                420
               ],
               "requires": "sticker",
               "lockedLine": "A map of downtown shops. Find a clue first.",
@@ -458,7 +464,7 @@
                   0,
                   0,
                   1536,
-                  110
+                  220
                 ]
               ],
               "line": "Sugarloaf and the sky. Look down by the bench."
@@ -502,19 +508,19 @@
             "lines": [
               {
                 "by": "speaker",
-                "text": "Nossa! A new tube has a price sticker."
+                "text": "Look! Its back is sticky. One corner is torn off."
               },
               {
                 "by": "speaker",
-                "text": "Someone peeled it off here."
+                "text": "And the tube from the top has a torn corner!"
               },
               {
                 "by": "speaker",
-                "text": "Casa Folia is in the Saara market."
+                "text": "It fits. This sticker came off that new tube."
               },
               {
                 "by": "detective",
-                "text": "So the new tube came from there."
+                "text": "And that new tube came from Casa Folia."
               }
             ]
           }
@@ -602,7 +608,8 @@
         "story": [
           "Our tube changed between 9:40 and 9:45.",
           "Someone stood right here, by this bench.",
-          "Seu Zé and Paulo work here every day."
+          "Seu Zé and Paulo work here every day.",
+          "Ask about people, bags and headscarves (scarves for your head)."
         ],
         "letterIntro": "Your notes say:",
         "letter": "Ask each person the same questions.\nFind two answers that agree about the bench.",
@@ -661,7 +668,7 @@
               "greeting": "Bom dia! Açaí? No? Then ask!",
               "answers": {
                 "near": {
-                  "line": "A young woman in a blue headscarf. She walked past it.",
+                  "line": "A young woman in a blue headscarf. She walked past the bench.",
                   "thing": "a young woman in a blue headscarf"
                 },
                 "tube": {
@@ -768,27 +775,27 @@
             "id": "monkey",
             "label": "A marmoset ran off with our tube",
             "feedback": "A marmoset is tiny. And at 9:45 a tube still lay on the bench.",
-            "altText": "a little marmoset pulling a long blue tube off a bench",
+            "altText": "A little marmoset pulls a blue tube off a bench.",
             "picture": "assets/seasons/season_10_rio/cases/case_02/what_marmoset.webp"
           },
           {
             "id": "open",
             "label": "Someone opened our tube and changed the flag",
-            "feedback": "Then our lid would still have the star sticker. Read your notes.",
-            "altText": "hands opening a blue tube on a bench and pulling out a flag",
+            "feedback": "Opening it can't take away the scratch. Read your notes.",
+            "altText": "Hands open a blue tube on a bench. They pull out a flag.",
             "picture": "assets/seasons/season_10_rio/cases/case_02/what_open.webp"
           },
           {
             "id": "swap",
             "label": "Someone put down a new tube and took ours",
-            "altText": "two long blue tubes, one with a star sticker, one new",
-            "picture": "assets/seasons/season_10_rio/objects/swap.webp"
+            "altText": "Hands put a new blue tube on the bench. They lift the tube with the star sticker.",
+            "picture": "assets/seasons/season_10_rio/cases/case_02/what_swap.webp"
           },
           {
             "id": "wind",
             "label": "The wind blew the sticker off our lid",
             "feedback": "Wind can't bring a price sticker from a new tube!",
-            "altText": "a gold star sticker blowing away from a blue tube in the wind",
+            "altText": "The wind blows a star sticker off a blue tube.",
             "picture": "assets/seasons/season_10_rio/cases/case_02/what_wind.webp"
           }
         ]
@@ -796,7 +803,7 @@
       "assetNeeds": [
         "s10_rio.asset.c02_what_marmoset",
         "s10_rio.asset.c02_what_open",
-        "s10_rio.asset.ev_swap",
+        "s10_rio.asset.c02_what_swap",
         "s10_rio.asset.c02_what_wind"
       ],
       "status": "awaitingAssets",
@@ -851,7 +858,7 @@
         "\"Our tube changed here. But how?\" Duda asks."
       ],
       "letterIntro": "Your notes:",
-      "letter": "9:40 AM: our lid had Bia's star sticker.\n9:45 AM: a lighter lid, and no sticker.\nUnder the bench: a price sticker from a NEW tube.\nInside the tube on top: the practice flag.",
+      "letter": "9:40 AM: our lid had Bia's star sticker.\n9:45 AM: a lighter lid, no sticker, no scratch.\nUnder the bench: a price sticker from a NEW tube.\nIts torn corner fits the tube from the top.\nInside the tube on top: the practice flag.",
       "question": "What happened on the bench?",
       "hints": [
         "Read each line. Which picture fits all four?",
@@ -860,7 +867,7 @@
       "successMessage": "A swap! A new tube for our tube!",
       "transition": [
         "The new tube came from Casa Folia.",
-        "Duda checks her phone. \"The Saara opens tomorrow morning.\"",
+        "Duda calls Casa Folia. Rita says, \"Before Carnival, we open on Sundays!\"",
         "\"Bora!\" says Tião. \"Sunday at ten!\""
       ],
       "mapX": 0.81,
@@ -928,7 +935,7 @@
       "Kauã took marmoset photos the whole time.",
       "The bench is in them!"
     ],
-    "caseSummary": "Kauã's photos show the bench at 9:40 and 9:45. In five minutes, the tube changed. The star sticker was gone. A paper lay under the bench. It was a price sticker from Casa Folia. Two people saw a woman in a blue headscarf. Someone put down a new tube and took ours. It was a swap.",
+    "caseSummary": "Kauã's photos show the bench at 9:40 and 9:45. In five minutes, the tube changed. The sticker and the white scratch were gone. A paper lay under the bench. It was a price sticker from Casa Folia. Its corner fits the wrong tube. Two people saw a woman in a blue headscarf. Someone put down a new tube and took ours. It was a swap.",
     "place": "URCA HILL",
     "keyWords": [
       "swap",
@@ -1102,9 +1109,16 @@
       "acai": "아사이(브라질 열매로 만든 보랏빛 디저트)",
       "wind": "바람",
       "blew": "불었다(blow의 과거)",
-      "lighter": "더 밝은, 더 연한",
+      "lighter": "더 밝은; 더 가벼운",
       "ran": "달렸다(run의 과거)",
-      "brought": "가져왔다(bring의 과거)"
+      "brought": "가져왔다(bring의 과거)",
+      "scratch": "긁힌 자국",
+      "reais": "헤알(브라질 돈, real의 복수)",
+      "sticky": "끈적끈적한",
+      "torn": "찢어진(tear의 과거분사)",
+      "fits": "꼭 맞는다",
+      "headscarves": "머릿수건들(headscarf의 복수)",
+      "scarves": "스카프들(scarf의 복수)"
     }
   },
   "notes": [

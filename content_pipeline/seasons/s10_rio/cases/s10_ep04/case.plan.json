@@ -68,7 +68,7 @@
           "Why here: Celeste brought back the practice flag that was in the wrong tube (Case 01), and Case 03 says someone of the school planned the swap. The practice flag lives in this room, so the team checks its box.",
           "The answer: the box is empty, so the practice flag in the wrong tube came from here. Bia: 'It was here on Wednesday!' (true: Tião gave it to Leo on Thursday).",
           "The find c04_find_box is also e1's card picture (cases/case_04/empty_box.webp, an opening piece); c04_find_headscarf is also e4's card picture.",
-          "UNMEASURED: finds, spots and guideAt are where c04_costume_search's prompt puts things; the find pictures' pixels are guesses until trimmed. Measure them on the made pictures."
+          "Areas, at and guideAt read off the made costume_search.webp on its 50-pixel grid sheet (grid_case_04_costume_search.webp) on 2026-12-17: the box goes on the empty top shelf of the metal shelves, the headscarf under the wall hook, the shoes under the wooden bench, the skirt in the top of the open wicker basket; the folded costumes on the lower shelves, the bench top, the four feather headdresses and the basket's side are the wrong spots; no two areas overlap. The basket has no lid in the picture, so that wrong spot is its side. The find pictures are still uncut squares: their pixels and width are set when they are cut out."
         ]
       },
       "clueInputs": [
@@ -136,7 +136,8 @@
             "pixels": {
               "width": 1536,
               "height": 1024
-            }
+            },
+            "measuredOn": "sha256:7f0257441ee3f2c3811b88dbaa8e3aeb0ccaf0c56471751478b1fec3671e6b28"
           },
           "task": "Find the four things in Bia's note.",
           "documentTitle": "BIA'S THINGS",
@@ -147,8 +148,8 @@
             "Sequins shine in the light of one lamp."
           ],
           "guideAt": [
-            760,
-            80
+            1050,
+            945
           ],
           "finds": [
             {
@@ -159,25 +160,25 @@
               "spot": "On the top shelf",
               "areas": [
                 [
-                  120,
-                  110,
-                  560,
-                  250
+                  55,
+                  40,
+                  500,
+                  245
                 ]
               ],
               "foundLine": "The lid is open. The box is empty!",
               "picture": {
                 "file": "assets/seasons/season_10_rio/cases/case_04/empty_box.webp",
                 "pixels": {
-                  "width": 900,
-                  "height": 400
+                  "width": 887,
+                  "height": 463
                 }
               },
               "at": [
-                340,
-                180
+                277,
+                142
               ],
-              "width": 400
+              "width": 373
             },
             {
               "id": "scarf",
@@ -187,25 +188,25 @@
               "spot": "On the hook",
               "areas": [
                 [
-                  1180,
-                  200,
-                  1360,
-                  460
+                  1290,
+                  140,
+                  1460,
+                  470
                 ]
               ],
               "foundLine": "Bia's blue headscarf, with little white dots.",
               "picture": {
                 "file": "assets/seasons/season_10_rio/cases/case_04/find_headscarf.webp",
                 "pixels": {
-                  "width": 600,
-                  "height": 800
+                  "width": 355,
+                  "height": 966
                 }
               },
               "at": [
-                1270,
-                330
+                1375,
+                305
               ],
-              "width": 160
+              "width": 115
             },
             {
               "id": "shoes",
@@ -215,25 +216,25 @@
               "spot": "Under the bench",
               "areas": [
                 [
-                  700,
-                  830,
-                  940,
-                  960
+                  610,
+                  740,
+                  990,
+                  880
                 ]
               ],
               "foundLine": "Silver dance shoes, ready for the parade.",
               "picture": {
                 "file": "assets/seasons/season_10_rio/cases/case_04/find_shoes.webp",
                 "pixels": {
-                  "width": 800,
-                  "height": 500
+                  "width": 648,
+                  "height": 684
                 }
               },
               "at": [
-                820,
-                895
+                800,
+                810
               ],
-              "width": 220
+              "width": 126
             },
             {
               "id": "skirt",
@@ -243,25 +244,25 @@
               "spot": "In the big basket",
               "areas": [
                 [
-                  1100,
-                  640,
-                  1420,
-                  900
+                  1150,
+                  630,
+                  1485,
+                  770
                 ]
               ],
               "foundLine": "Bia's big blue dance skirt, with white waves.",
               "picture": {
                 "file": "assets/seasons/season_10_rio/cases/case_04/find_skirt.webp",
                 "pixels": {
-                  "width": 800,
-                  "height": 700
+                  "width": 974,
+                  "height": 755
                 }
               },
               "at": [
-                1260,
-                750
+                1317,
+                700
               ],
-              "width": 260
+              "width": 171
             }
           ],
           "spots": [
@@ -269,10 +270,10 @@
               "label": "The lower shelves",
               "areas": [
                 [
-                  120,
-                  280,
-                  560,
-                  760
+                  50,
+                  250,
+                  500,
+                  1000
                 ]
               ],
               "line": "Folded costumes. The box is ON the top shelf."
@@ -281,10 +282,10 @@
               "label": "The bench top",
               "areas": [
                 [
-                  640,
-                  640,
-                  1000,
-                  800
+                  540,
+                  615,
+                  1085,
+                  735
                 ]
               ],
               "line": "A plain wooden bench. The shoes are UNDER it."
@@ -293,22 +294,22 @@
               "label": "The feather headdresses",
               "areas": [
                 [
-                  640,
-                  220,
-                  1000,
-                  560
+                  520,
+                  150,
+                  1290,
+                  610
                 ]
               ],
               "line": "Feathers for the parade. Bia's things are elsewhere."
             },
             {
-              "label": "The basket lid",
+              "label": "The basket side",
               "areas": [
                 [
-                  1100,
-                  540,
-                  1420,
-                  630
+                  1150,
+                  775,
+                  1485,
+                  970
                 ]
               ],
               "line": "The basket is open. The skirt is IN it."
@@ -434,12 +435,12 @@
         "title": "Who Knew?",
         "location": "THE SAMBA SCHOOL HALL",
         "story": [
-          "The buyer had our school card. So it is someone of ours.",
-          "But that person knew about the photo before Saturday.",
+          "The buyer had our school card. Someone from our school.",
+          "\"I need it by Saturday,\" the buyer said.",
           "Tião blows his whistle. All the drums stop at once!"
         ],
         "letterIntro": "Your notes say:",
-        "letter": "The tube was bought on Thursday.\nSo the buyer knew about Saturday's photo early.\nAsk each person the same questions.\nFind two answers that agree.",
+        "letter": "The tube was bought on Thursday.\nThe buyer said: \"I need it by Saturday!\"\nSo the buyer knew about Saturday's photo early.\nAsk each person the same questions.\nFind two answers that agree.",
         "question": "Who knew about the photo before Saturday?",
         "hints": [
           "Ask all three people who knew about the photo.",
@@ -464,7 +465,7 @@
           "name": "Wednesday's Poster Plan",
           "icon": "letter",
           "description": "Celeste's notebook page from the Wednesday meeting.",
-          "inscription": "Saturday, 9:00 AM: the poster photo, on Sugarloaf. Celeste, Bia, Tião, Leo."
+          "inscription": "Saturday, 10:00 AM: the poster photo, on Sugarloaf. Celeste, Bia, Tião, Leo."
         },
         "dialogue": {
           "place": "THE SAMBA SCHOOL HALL",
@@ -652,11 +653,11 @@
       "learning": {
         "dependency": "essential",
         "level": "comprehension",
-        "objective": "메모의 순서 표현(the next day, on Friday night, five minutes later)을 읽고 일어난 일을 시간순으로 놓는다. 아직 일어나지 않은 퍼레이드 카드는 뺀다.",
+        "objective": "메모의 순서 표현(Thursday, Friday night, Saturday, five minutes later)을 읽고 일어난 일을 시간순으로 놓는다. 아직 일어나지 않은 퍼레이드 카드는 뺀다.",
         "skill": "grammarInContext",
         "expressions": [
           "the next day",
-          "on Friday night",
+          "Friday night",
           "five minutes later"
         ]
       },
@@ -669,26 +670,26 @@
           "\"When did this plan begin?\" she asks."
         ],
         "letterIntro": "Your notes:",
-        "letter": "Wednesday, 7:00 PM: the poster meeting.\nThe second tube was bought the next day, at 5:00 PM.\nFriday night: Bia put a gold star on our tube.\nOn Saturday at 9:40 AM, our tube was on the bench.\nFive minutes later, a tube with no sticker was there.\nThe parade is on Carnival Sunday night.",
+        "letter": "Wednesday, 7:00 PM: the poster meeting.\nThursday, 5:00 PM: Someone bought the second tube.\nFriday night: Bia put a gold star on our tube.\nSaturday, 9:40 AM: Our tube was on the bench.\nFive minutes later, a tube with no sticker was there.\nThe parade is on Carnival Sunday night.",
         "question": "Put what happened in order. One card has not happened yet.",
         "hints": [
-          "The meeting is first. The swap is last.",
+          "Meeting first, the tube the next day, swap last.",
           "The parade has not happened yet. Set it aside."
         ],
         "successMessage": "The plan is in order!",
         "transition": [
           "The meeting was on Wednesday.",
           "The tube was bought the very next day.",
-          "So the plan started at that meeting.",
+          "\"By Saturday,\" the buyer said. A plan!",
           "Celeste sits down slowly. \"One of my four...\""
         ],
-        "orderFeedback": "Not yet. Look for: the next day, Friday night, five minutes later.",
+        "orderFeedback": "Not yet. Read the day and the time on each line.",
         "mapX": 0.62,
         "mapY": 0.55,
         "clue": {
           "title": "The Plan Started on Wednesday",
           "value": "WEDNESDAY MEETING → THURSDAY TUBE",
-          "note": "The second tube was bought the day after the meeting. The plan started at the Wednesday meeting.",
+          "note": "The tube was bought the next day, for Saturday. The plan began after that meeting.",
           "symbol": "clock"
         },
         "evidence": {
@@ -737,7 +738,7 @@
             {
               "earlier": "meet",
               "later": "buy",
-              "line": "The second tube was bought the next day, at 5:00 PM."
+              "line": "Thursday, 5:00 PM: Someone bought the second tube."
             },
             {
               "earlier": "buy",
@@ -747,7 +748,7 @@
             {
               "earlier": "sticker",
               "later": "bench",
-              "line": "On Saturday at 9:40 AM, our tube was on the bench."
+              "line": "Saturday, 9:40 AM: Our tube was on the bench."
             },
             {
               "earlier": "bench",
@@ -813,7 +814,7 @@
       ],
       "status": "awaitingAssets",
       "notes": [
-        "A picture choice with names hidden: the four who knew (their base portraits, one size). The clues say again what Case 02 showed (Seu Zé saw a blue headscarf by the bench), so no card from two cases back is needed. Only Bia wears a headscarf; the box (m1) and the wish (m2) are hers too.",
+        "A picture choice with names hidden: Celeste's phone photos of the four who knew, taken at Wednesday's meeting (their base portraits, one size), so Bia wears her blue headscarf in her photo although it hangs on the hook tonight. The clues say again what Case 02 showed (Seu Zé saw a blue headscarf by the bench), so no card from two cases back is needed.",
         "Act 1's turn (e4): pointing is not proof. The ending says so, and the transition sends the team to Bia's aunt's kiosk because Bia ran out of the hall.",
         "e4's picture is the find c04_find_headscarf: Bia left her headscarf on the hook when she ran."
       ]
@@ -854,12 +855,12 @@
       "location": "THE SAMBA SCHOOL HALL",
       "story": [
         "The drums are quiet now.",
-        "Bia's headscarf still hangs on the costume room hook.",
-        "Duda reads her notes out loud."
+        "Celeste shows her photos from Wednesday's meeting.",
+        "Duda reads her notes. \"A clue is not proof.\""
       ],
       "letterIntro": "Three clues from your notes:",
       "letter": "1. Seu Zé saw a blue headscarf by the bench.\n2. The practice flag came from one dancer's box.\n3. Kauã heard: \"I wish this heavy flag would disappear!\"\nAll three clues point to one of the four.",
-      "question": "Which person do all three clues point to?",
+      "question": "Which photo shows the person all three clues point to?",
       "hints": [
         "Look for the blue headscarf first.",
         "Whose box was empty? Whose wish did Kauã hear?"

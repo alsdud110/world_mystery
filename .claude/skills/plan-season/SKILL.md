@@ -13,7 +13,7 @@ every form on screen, the city's real culture in the story, and every
 evidence card drawn as its own real picture (never an icon), and a
 different place picture for every different mission place. About 60–70% of missions are
 observation/manipulation, 30–40% reading/deduction (rule 8).
-A typed answer's blank has one _ per letter, and a lens card gets a
+A typed answer's blank has one _ per letter — in the prompt and in every hint, letter or wrong-answer line, at every level — and a lens card gets a
 close-up picture (rule 9). Each mission and each case follows from
 the one before in a way a child can follow (rule 10). Check all ten before reporting.
 

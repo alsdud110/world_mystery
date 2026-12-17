@@ -7,9 +7,9 @@
   "title": "The Empty Red Box",
   "synopsis": [
     "A jade seal vanishes at a New Year show.",
-    "It was gone in just one minute."
+    "Everyone looked away for one minute."
   ],
-  "goal": "Find out when the seal vanished from the red box.",
+  "goal": "Find the minute when nobody watched the red box.",
   "characters": [
     "li_mei",
     "wang_nainai",
@@ -58,7 +58,7 @@
         "status": "awaitingAssets",
         "notes": [
           "A talk on the tea house hall (its place picture as background): Grandma, Lin Fang and Tao. Only Grandma and Lin agree that the seal was in the box at 7:25. Tao was putting on the lion head and does not know.",
-          "Heard after the deduction (then): Lin says the firecrackers banged at the front door and everyone looked at the door (the final uses it)."
+          "Heard after the deduction (then): Lin says a speaker by the front door played firecracker sounds and a cymbal crashed, and everyone looked at the door (the final uses it)."
         ]
       },
       "clueInputs": [],
@@ -69,7 +69,7 @@
       "learning": {
         "dependency": "essential",
         "level": "comprehension",
-        "objective": "세 사람에게 같은 질문(When did you last see the seal?)을 하고 같은 시각(7:25)을 말한 두 진술을 찾는다. 이어서 린 팡에게 7시 30분에 들린 소리(firecrackers)를 듣는다.",
+        "objective": "세 사람에게 같은 질문(When did you last see the seal?)을 하고 같은 시각(7:25)을 말한 두 진술을 찾는다. 이어서 린 팡에게 7시 30분에 들린 소리(스피커의 폭죽 소리)를 듣는다.",
         "skill": "sentenceMeaning",
         "expressions": [
           "in the box at 7:25",
@@ -103,7 +103,7 @@
         "clue": {
           "title": "In the Box at 7:25",
           "value": "7:25 IN THE BOX · 7:35 EMPTY",
-          "note": "At 7:25 the seal was in the box. At 7:35 the box was empty.",
+          "note": "The seal was in the box at 7:25. At 7:35 the box was empty.",
           "symbol": "seal"
         },
         "evidence": {
@@ -150,8 +150,8 @@
                   "thing": "in the box at 7:25"
                 },
                 "bang": {
-                  "line": "Drums and firecrackers. So loud!",
-                  "thing": "drums and firecrackers"
+                  "line": "Drums, a cymbal and firecracker sounds. So loud!",
+                  "thing": "drums and firecracker sounds"
                 }
               }
             },
@@ -168,11 +168,11 @@
                   "thing": "it goes to the museum"
                 },
                 "seal": {
-                  "line": "At 7:25 it was in the box. Then the drums began.",
+                  "line": "It was in the box at 7:25. Then the drums began.",
                   "thing": "in the box at 7:25"
                 },
                 "bang": {
-                  "line": "Firecrackers at the front door. We all looked at the door.",
+                  "line": "Firecracker sounds came from a speaker by the door. A cymbal crashed. We all looked at the door.",
                   "thing": "everyone looked at the door"
                 }
               }
@@ -273,20 +273,20 @@
               "id": "perfect",
               "label": "A red square with four sharp corners",
               "feedback": "Grandma's print has a bite now. Look at the corners.",
-              "altText": "a square red print with a dragon and four sharp corners",
+              "altText": "a square print with four sharp corners",
               "picture": "assets/seasons/season_09_beijing/cases/case_01/print_perfect.webp"
             },
             {
               "id": "bite",
               "label": "A red square with a bite at the top left",
-              "altText": "a square red print with a dragon and a tiny bite at the top left corner",
+              "altText": "a square print with a bite at the top left",
               "picture": "assets/seasons/season_09_beijing/objects/real_print.webp"
             },
             {
               "id": "bottom",
               "label": "A red square with a bite at the bottom right",
               "feedback": "There is a bite, yes. But which corner? Read again.",
-              "altText": "a square red print with a bite at the bottom right corner",
+              "altText": "a square print with a bite at the bottom right",
               "picture": "assets/seasons/season_09_beijing/cases/case_01/print_bottom.webp"
             },
             {
@@ -351,7 +351,7 @@
         "transition": [
           "A red square with a tiny bite.",
           "Lin Fang comes over with her notebook.",
-          "\"I saw something after the firecrackers.\""
+          "\"I saw something after the bang.\""
         ],
         "mapX": 0.42,
         "mapY": 0.3,
@@ -437,7 +437,8 @@
         "status": "awaitingAssets",
         "notes": [
           "A look round (ExploreScene) of the hall. The programme on the wall is the document; Lin says (talk before) that when she turned back, the lion was eating the lucky red envelope. The front table note says the envelope lay next to the red box. So the lion was at the front table.",
-          "Lin's seat opens the choice. The three choice pictures are the same lion in three places (door, table, drum): told apart by place words. The lion at the box is true, and it leads Grandma to blame Tao in Case 02."
+          "Lin's seat opens the choice. The three choice pictures are the same lion in three places (door, table, drum): told apart by place words. The lion at the box is true, and it leads Grandma to blame Tao in Case 02.",
+          "Measured: read off grid sheet content_pipeline/asset_work/s9_beijing/review/grid_case_01_hall_explore.webp on 2026-12-17."
         ]
       },
       "clueInputs": [
@@ -467,7 +468,7 @@
         "location": "THE TEA HOUSE HALL",
         "story": [
           "Red lanterns sway over the empty tables.",
-          "Red paper from the firecrackers lies by the door.",
+          "The front door is still open.",
           "Lin Fang points at her chair."
         ],
         "letterIntro": "The show programme says:",
@@ -488,13 +489,13 @@
         "clue": {
           "title": "The Lion at the Table",
           "value": "AFTER THE BANG · THE LION AT THE BOX",
-          "note": "After the firecrackers, the lion was at the front table. Its big head was over the red box.",
+          "note": "After the bang, the lion was at the front table. Its big head was over the red box.",
           "symbol": "mask"
         },
         "evidence": {
           "name": "Lin's Note",
           "icon": "letter",
-          "description": "Lin Fang drew what she saw after the firecrackers.",
+          "description": "Lin Fang drew what she saw after the bang.",
           "inscription": "The lion was at the front table."
         },
         "explore": {
@@ -503,15 +504,16 @@
             "pixels": {
               "width": 1536,
               "height": 1024
-            }
+            },
+            "measuredOn": "sha256:0d7ebd6c112f4a620725107e961d6ed3cb90f26ae57557d5e924c8eeb9c3a037"
           },
           "place": "The tea house hall after the show",
           "task": "Look around the hall. Find the show programme.",
           "nextTask": "Now tap Lin's seat.",
           "missLine": "Nothing here. Find the programme on the wall first.",
           "guideAt": [
-            476,
-            942
+            700,
+            660
           ],
           "spots": [
             {
@@ -521,15 +523,15 @@
               "label": "A red poster on the wall",
               "areas": [
                 [
-                  46,
-                  205,
-                  230,
-                  563
+                  15,
+                  115,
+                  160,
+                  460
                 ]
               ],
               "mark": [
-                138,
-                379
+                85,
+                300
               ]
             },
             {
@@ -539,15 +541,15 @@
               "label": "A small stage with a red curtain",
               "areas": [
                 [
-                  276,
-                  102,
-                  691,
-                  461
+                  360,
+                  215,
+                  760,
+                  560
                 ]
               ],
               "mark": [
-                476,
-                287
+                530,
+                380
               ],
               "line": "The Monkey King sang here at 7:00."
             },
@@ -558,15 +560,15 @@
               "label": "A table with the red box",
               "areas": [
                 [
-                  614,
-                  563,
-                  952,
-                  870
+                  415,
+                  720,
+                  995,
+                  1000
                 ]
               ],
               "mark": [
-                783,
-                717
+                790,
+                800
               ],
               "line": "The red box is empty. The red envelope was next to the box."
             },
@@ -577,17 +579,17 @@
               "label": "The open red door",
               "areas": [
                 [
-                  1290,
-                  154,
-                  1521,
-                  819
+                  1035,
+                  150,
+                  1530,
+                  625
                 ]
               ],
               "mark": [
-                1398,
-                481
+                1300,
+                420
               ],
-              "line": "Firecracker paper. The bang came from here."
+              "line": "The front door. The bang came from here."
             },
             {
               "id": "drum",
@@ -596,15 +598,15 @@
               "label": "A big red drum",
               "areas": [
                 [
-                  46,
-                  635,
-                  338,
-                  973
+                  90,
+                  465,
+                  355,
+                  860
                 ]
               ],
               "mark": [
-                184,
-                799
+                220,
+                590
               ],
               "line": "The lion dance drum. It is far from the front table."
             },
@@ -615,15 +617,15 @@
               "label": "A chair with a grey bag",
               "areas": [
                 [
-                  1014,
-                  512,
-                  1229,
-                  870
+                  1000,
+                  630,
+                  1275,
+                  1000
                 ]
               ],
               "mark": [
-                1121,
-                686
+                1110,
+                840
               ],
               "requires": "poster",
               "lockedLine": "Lin sat here. Read the programme first.",
@@ -635,10 +637,10 @@
               "label": "The lanterns",
               "areas": [
                 [
-                  737,
-                  20,
-                  1229,
-                  307
+                  520,
+                  0,
+                  1030,
+                  210
                 ]
               ],
               "line": "Red lanterns for the New Year. Look lower."
@@ -724,7 +726,7 @@
       "assetNeeds": [],
       "status": "ready",
       "notes": [
-        "A time read in words: the seal was in the box at 7:25 (c1) and gone at 7:35; Lin says the firecrackers banged at the start of the lion dance and everyone looked at the door; the programme puts the lion dance at 7:30. 0730.",
+        "A time read in words: the seal was in the box at 7:25 (c1) and gone at 7:35; Lin says the bang came at the start of the lion dance and everyone looked at the door; the programme puts the lion dance at 7:30. 0730.",
         "Its transition is the 01→02 handoff: snow begins at 9 PM; Grandma will search the house in the morning light."
       ]
     },
@@ -751,7 +753,7 @@
     "learning": {
       "dependency": "essential",
       "level": "application",
-      "objective": "메모(The firecrackers banged at the start of the lion dance.)와 공연 안내문(7:30 PM: The lion dance.)을 읽고 모두가 상자에서 눈을 뗀 시각(7:30)을 네 자리 숫자로 넣는다.",
+      "objective": "메모(The bang came at the start of the lion dance.)와 공연 안내문(7:30 PM: The lion dance.)을 읽고 모두가 상자에서 눈을 뗀 시각(7:30)을 네 자리 숫자로 넣는다.",
       "skill": "sentenceMeaning",
       "expressions": [
         "at the start of",
@@ -764,18 +766,18 @@
       "story": [
         "The guests go home one by one.",
         "Grandma sits by the empty box.",
-        "\"Just one minute,\" says Mei. \"But which minute?\""
+        "\"When did everyone look away?\" asks Mei."
       ],
       "letterIntro": "Your notebook:",
-      "letter": "YOUR NOTEBOOK\n7:25 PM: The seal is in the box.\n7:35 PM: The box is empty.\nLin: The firecrackers banged as the lion dance began.\nLin: For one minute, we all looked at the door.\nThe programme: The lion dance is at 7:30 PM.",
+      "letter": "YOUR NOTEBOOK\n7:25 PM: The seal is in the box.\n7:35 PM: The box is empty.\nLin: It banged at the start of the lion dance.\nLin: For one minute, we all looked at the door.\nThe programme: The lion dance is at 7:30 PM.",
       "question": "When did everyone look away from the box? Type four numbers. 7:25 is 0725.",
       "hints": [
         "Find when the lion dance began.",
-        "The firecrackers banged then. Everyone looked away."
+        "The bang came then. Everyone looked away."
       ],
       "successMessage": "At 7:30, nobody looked at the box!",
       "transition": [
-        "7:30. One minute, and the seal was gone.",
+        "7:30. One minute when nobody watched the box.",
         "At nine, soft snow begins to fall.",
         "Grandma looks at the dark yard.",
         "\"We will search the whole house in the morning.\""
@@ -793,13 +795,13 @@
       "evidence": {
         "name": "7:30: The Minute Nobody Looked",
         "icon": "clock",
-        "description": "At 7:30 the firecrackers banged. For one minute, everyone looked at the door.",
+        "description": "At 7:30 a speaker played firecracker sounds. For one minute, everyone looked at the door.",
         "inscription": "In the box at 7:25. Empty at 7:35."
       },
       "ending": [
         {
           "by": "speaker",
-          "text": "One minute! That was all the thief needed.",
+          "text": "One minute! Was that when the thief came?",
           "speaker": "wang_nainai",
           "portrait": "assets/seasons/season_09_beijing/characters/nainai_base.webp"
         },
@@ -822,7 +824,7 @@
         },
         {
           "by": "narrator",
-          "text": "Where did the seal go in that one minute?"
+          "text": "What happened in that one minute?"
         }
       ]
     }
@@ -837,7 +839,7 @@
       "Find out when the seal was last seen.",
       "Learn what the seal looks like.",
       "Find where the lion was after the bang.",
-      "Find the minute the seal vanished."
+      "Find the minute nobody watched the box."
     ],
     "intro": [
       "New Year's Day in Beijing.",
@@ -848,14 +850,14 @@
       "Then her red box is empty!",
       "Mei grabs your arm. \"Come on! We must find it!\""
     ],
-    "caseSummary": "On New Year's Day, Grandma showed her seal at 7:20. At 7:25 it was in the box. At 7:30 firecrackers banged, and everyone looked at the door. After that, the lion was at the front table. At 7:35 the box was empty. The real print has a bite at the top left.",
+    "caseSummary": "On New Year's Day, Grandma showed her seal at 7:20. At 7:25 it was in the box. At 7:30 a speaker played firecracker sounds. Everyone looked at the door for one minute. After that, the lion was at the front table. At 7:35 the box was empty. The real print has a bite at the top left.",
     "place": "THE RED LANTERN TEA HOUSE",
     "keyWords": [
       "seal",
       "jade",
       "print",
       "lion",
-      "firecrackers"
+      "speaker"
     ],
     "glossary": {
       "agree": "의견이 같다",
@@ -872,9 +874,11 @@
       "coat": "외투",
       "compare": "비교하다",
       "corner": "모서리",
+      "crash": "쾅 하고 울리다",
       "cup": "컵, 찻잔",
       "curl": "몸을 말다",
       "curtain": "커튼, 막",
+      "cymbal": "심벌즈",
       "dance": "춤; 춤추다",
       "dancer": "춤추는 사람",
       "different": "다른",
@@ -944,6 +948,8 @@
       "show": "공연; 보여 주다",
       "sigh": "한숨 쉬다",
       "sing": "노래하다",
+      "sound": "소리",
+      "speaker": "스피커",
       "special": "특별한",
       "spring": "봄",
       "square": "네모난; 정사각형",
@@ -965,9 +971,9 @@
     }
   },
   "notes": [
-    "Season 9 Case 01 (planned, not generated). The detective is at the show with Mei; the case starts at 7:40 PM.",
+    "Season 9 Case 01 (planned, not generated). The detective is at the show with Mei; the case starts at 7:40 PM. 7:30 is the minute nobody watched the box (the thief's chance), not yet proof of when the seal went: Case 08's video shows that.",
     "Gives c1 IN THE BOX AT 7:25, c2 THE BITE IN THE CORNER, c3 THE LION AT THE TABLE; e1 The Show Programme, e2 Grandma's Seal Card, e3 Lin's Note, e4 7:30.",
     "Song Wen (the culprit, secret until Case 11) appears only in the ending, still in his Monkey King paint. The Monkey King at the table is not shown or said: the lion is the true but misleading lead.",
-    "Chinese culture: New Year in a hutong tea house, red lanterns, firecrackers, the lion dance eating the lucky red envelope, dumplings, a carved jade seal and red ink."
+    "Chinese culture: New Year in a hutong tea house, red lanterns, recorded firecracker sounds and a cymbal (real firecrackers are banned in central Beijing), the lion dance eating the lucky red envelope, dumplings, a carved jade seal and red ink."
   ]
 }

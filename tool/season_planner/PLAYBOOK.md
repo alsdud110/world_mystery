@@ -62,8 +62,10 @@ These hold for every season from now on and override anything below.
    The English still decides every answer.
 9. **A blank as long as its answer; a lens answer the child can see.**
    A typed answer's blank (`play.prompt`) has one `_` per letter
-   (EIGHTEEN: `________`); `plan_season.dart check` reports
-   `blank_length` from Season 8. A lens mission (`play.inspect`) whose
+   (EIGHTEEN: `________`), and so does every other blank for it — in the
+   question, letter, hints and wrong-answer lines, at every level (BUILDER:
+   "A _______ builds houses", never `____`). `plan_season.dart check`
+   reports `blank_length` for every season. A lens mission (`play.inspect`) whose
    label card asks about something too small in the room gives the card
    its close-up picture (`labelPicture`, an existing evidence picture
    when one shows it), so the child reads the answer off a picture, not

@@ -82,72 +82,96 @@
     "status": "planned"
   },
   {
-    "assetId": "s10_rio.asset.c12_flag_heart_top",
-    "type": "object",
+    "assetId": "s10_rio.asset.c12_hold_right",
+    "type": "scene",
     "use": "puzzle",
-    "subject": "s10_rio.c12_flag_heart_top",
+    "subject": "s10_ep12_e2",
     "caseIds": [
       "s10_ep12"
     ],
-    "description": "M2 choice (wrong): a kids' copy with the heart in the top left corner.",
-    "prompt": "a royal-blue silk flag laid flat and seen from the front, a big gold five-point star sewn with gold thread in its middle, a gold fringe along its edges, a white wavy line under the star, and a small red cloth heart patch in its TOP LEFT corner; the bottom right corner is plain blue. Plain light background. No letters or numbers.",
-    "stylePreset": "object",
-    "width": 1024,
+    "description": "M2's right picture: the flag the right way up (star on top, wave under it, heart bottom right).",
+    "prompt": "By the star float before a night Carnival parade, a young Brazilian flag bearer in a blue and white gown (Bia) holds a royal-blue silk flag on a tall pole, the flag spread wide beside her, seen from the front, the same framing, light and pose in all four pictures; the flag has a big gold five-point star sewn in gold thread, a white wavy line and a small red heart patch. The flag the right way up: the star on top, the white wave under the star, the red heart in the bottom right corner. No text, letters or numbers anywhere.",
+    "stylePreset": "rio_scene",
+    "width": 1536,
     "height": 1024,
     "transparent": false,
-    "outputPath": "assets/seasons/season_10_rio/cases/case_12/flag_heart_top.webp",
+    "outputPath": "assets/seasons/season_10_rio/cases/case_12/hold_right.webp",
     "references": [
+      "s10_rio.asset.char_bia_base",
       "s10_rio.asset.golden_star_flag"
     ],
     "status": "planned",
     "notes": [
-      "Same flag as golden_star_flag; only the heart is moved."
+      "Drawn first; the three wrong ones turn or mirror only the flag area of it (masked edit), so nothing else differs."
     ]
   },
   {
-    "assetId": "s10_rio.asset.c12_flag_no_wave",
-    "type": "object",
+    "assetId": "s10_rio.asset.c12_hold_upside",
+    "type": "scene",
     "use": "puzzle",
-    "subject": "s10_rio.c12_flag_no_wave",
+    "subject": "s10_rio.c12_hold_upside",
     "caseIds": [
       "s10_ep12"
     ],
-    "description": "M2 choice (wrong): a kids' copy with no white wave.",
-    "prompt": "a royal-blue silk flag laid flat and seen from the front, a big gold five-point star sewn with gold thread in its middle, a gold fringe along its edges, NO wavy line under the star (plain blue there), and a small red cloth heart patch in its bottom right corner. Plain light background. No letters or numbers.",
-    "stylePreset": "object",
-    "width": 1024,
+    "description": "M2's wrong picture: the flag upside down.",
+    "prompt": "By the star float before a night Carnival parade, a young Brazilian flag bearer in a blue and white gown (Bia) holds a royal-blue silk flag on a tall pole, the flag spread wide beside her, seen from the front, the same framing, light and pose in all four pictures; the flag has a big gold five-point star sewn in gold thread, a white wavy line and a small red heart patch. The flag UPSIDE DOWN: the white wave above the star, the red heart in the TOP LEFT corner. No text, letters or numbers anywhere.",
+    "stylePreset": "rio_scene",
+    "width": 1536,
     "height": 1024,
     "transparent": false,
-    "outputPath": "assets/seasons/season_10_rio/cases/case_12/flag_no_wave.webp",
+    "outputPath": "assets/seasons/season_10_rio/cases/case_12/hold_upside.webp",
     "references": [
-      "s10_rio.asset.golden_star_flag"
+      "s10_rio.asset.c12_hold_right"
     ],
     "status": "planned",
     "notes": [
-      "Same flag as golden_star_flag; only the wave is gone."
+      "Masked edit of hold_right.webp: only the flag is turned or mirrored. Check the heart corner before accepting."
     ]
   },
   {
-    "assetId": "s10_rio.asset.c12_flag_no_heart",
-    "type": "object",
+    "assetId": "s10_rio.asset.c12_hold_back",
+    "type": "scene",
     "use": "puzzle",
-    "subject": "s10_rio.c12_flag_no_heart",
+    "subject": "s10_rio.c12_hold_back",
     "caseIds": [
       "s10_ep12"
     ],
-    "description": "M2 choice (wrong): a kids' copy with no red heart.",
-    "prompt": "a royal-blue silk flag laid flat and seen from the front, a big gold five-point star sewn with gold thread in its middle, a gold fringe along its edges, a white wavy line under the star, and NO heart patch: all four corners plain blue. Plain light background. No letters or numbers.",
-    "stylePreset": "object",
-    "width": 1024,
+    "description": "M2's wrong picture: the flag mirrored (heart bottom left).",
+    "prompt": "By the star float before a night Carnival parade, a young Brazilian flag bearer in a blue and white gown (Bia) holds a royal-blue silk flag on a tall pole, the flag spread wide beside her, seen from the front, the same framing, light and pose in all four pictures; the flag has a big gold five-point star sewn in gold thread, a white wavy line and a small red heart patch. The flag MIRRORED left to right: the star on top, the wave under it, the red heart in the BOTTOM LEFT corner. No text, letters or numbers anywhere.",
+    "stylePreset": "rio_scene",
+    "width": 1536,
     "height": 1024,
     "transparent": false,
-    "outputPath": "assets/seasons/season_10_rio/cases/case_12/flag_no_heart.webp",
+    "outputPath": "assets/seasons/season_10_rio/cases/case_12/hold_back.webp",
     "references": [
-      "s10_rio.asset.golden_star_flag"
+      "s10_rio.asset.c12_hold_right"
     ],
     "status": "planned",
     "notes": [
-      "Same flag as golden_star_flag; only the heart is gone."
+      "Masked edit of hold_right.webp: only the flag is turned or mirrored. Check the heart corner before accepting."
+    ]
+  },
+  {
+    "assetId": "s10_rio.asset.c12_hold_side",
+    "type": "scene",
+    "use": "puzzle",
+    "subject": "s10_rio.c12_hold_side",
+    "caseIds": [
+      "s10_ep12"
+    ],
+    "description": "M2's wrong picture: the flag turned on its side.",
+    "prompt": "By the star float before a night Carnival parade, a young Brazilian flag bearer in a blue and white gown (Bia) holds a royal-blue silk flag on a tall pole, the flag spread wide beside her, seen from the front, the same framing, light and pose in all four pictures; the flag has a big gold five-point star sewn in gold thread, a white wavy line and a small red heart patch. The flag turned ON ITS SIDE: the star points sideways, the wave runs up and down at one side. No text, letters or numbers anywhere.",
+    "stylePreset": "rio_scene",
+    "width": 1536,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_10_rio/cases/case_12/hold_side.webp",
+    "references": [
+      "s10_rio.asset.c12_hold_right"
+    ],
+    "status": "planned",
+    "notes": [
+      "Masked edit of hold_right.webp: only the flag is turned or mirrored. Check the heart corner before accepting."
     ]
   },
   {
@@ -166,26 +190,6 @@
     "transparent": false,
     "outputPath": "assets/seasons/season_10_rio/objects/star_float.webp",
     "references": [],
-    "status": "planned"
-  },
-  {
-    "assetId": "s10_rio.asset.ev_flag_on_pole",
-    "type": "object",
-    "use": "puzzle",
-    "subject": "s10_ep12_e2",
-    "caseIds": [
-      "s10_ep12"
-    ],
-    "description": "e2's card picture: the real flag, checked and on its pole.",
-    "prompt": "The royal-blue Golden Star flag with its gold sewn star, white wavy line and small red heart patch in the bottom right corner, hanging from a carved wooden flag pole with a gold tip, ready to be carried. Plain light background. No letters or numbers.",
-    "stylePreset": "object",
-    "width": 1024,
-    "height": 1024,
-    "transparent": false,
-    "outputPath": "assets/seasons/season_10_rio/objects/flag_on_pole.webp",
-    "references": [
-      "s10_rio.asset.golden_star_flag"
-    ],
     "status": "planned"
   },
   {
@@ -214,8 +218,8 @@
     "caseIds": [
       "s10_ep12"
     ],
-    "description": "e4's card picture: five drum kids in a row in parade shirts, one big letter each (the game writes S-A-M-B-A).",
-    "prompt": "Five smiling children of a samba school's kids' drum group standing in a row on the lit Sambadrome avenue at night, each in a blue and white parade shirt with one big plain white blank square patch on the chest, holding small tamborim drums; confetti in the air, the star float glowing behind. No text, letters or numbers anywhere.",
+    "description": "e4's card picture: the five drum kids' parade shirts in a row, one big patch each (the game writes S-A-M-B-A).",
+    "prompt": "Five small blue and white children's samba parade shirts hanging side by side in one row on a wooden clothes rail with five little tamborim drums on the floor under them; each shirt has one big plain white blank square patch on its chest. The five shirts fill the width of the picture. No magnifying glass. No text, letters or numbers anywhere.",
     "stylePreset": "object",
     "width": 1024,
     "height": 1024,

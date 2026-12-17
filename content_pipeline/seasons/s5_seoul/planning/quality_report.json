@@ -3,46 +3,46 @@
   "seasonId": "s5_seoul",
   "tool": "tool/season_planner/plan_season.dart check",
   "counts": {
-    "ERROR": 3,
-    "WARNING": 67,
-    "INFO": 41
+    "ERROR": 9,
+    "WARNING": 105,
+    "INFO": 32
   },
   "summary": {
     "bible": {
       "characters": 34,
       "locations": 13,
-      "mysteryQuestions": 5,
-      "clueThreads": 39,
-      "longRangeThreads": 7,
+      "mysteryQuestions": 1,
+      "clueThreads": 20,
+      "longRangeThreads": 0,
       "englishReviews": 12
     },
     "assets": {
-      "total": 100,
+      "total": 113,
       "byType": {
         "map": 13,
         "prologue": 1,
-        "place": 31,
-        "scene": 1,
+        "place": 37,
+        "scene": 2,
         "character": 32,
-        "object": 18,
-        "document": 4
+        "object": 23,
+        "document": 5
       },
-      "backgrounds": 46,
+      "backgrounds": 53,
       "characters": 32,
-      "objects": 22,
+      "objects": 28,
       "reusedAcrossCases": 2,
       "planned": 4,
-      "generated": 96,
-      "shownBySeasonPlaces": 31,
+      "generated": 109,
+      "shownBySeasonPlaces": 37,
       "model": "gpt-image-2",
       "quality": "medium",
-      "estimatedUsd": 4.874145,
+      "estimatedUsd": 6.035585,
       "estimateNote": "List prices of 2026-10-29 (image_pricing.dart), an estimate before any call, each reference picture priced as 8000 image input tokens; nothing was sent."
     },
     "history": {
-      "facts": 80,
+      "facts": 97,
       "draft": 5,
-      "source_checked": 75,
+      "source_checked": 92,
       "rejected": 0,
       "puzzles": 48,
       "reveals": 12,
@@ -58,54 +58,54 @@
     "missions": 36,
     "finals": 12,
     "puzzlesByKind": {
-      "trace_deduction": 2,
-      "order_sequence": 6,
+      "trace_deduction": 3,
+      "shape_match": 1,
       "syllable_compose": 2,
-      "dark_room_search": 2,
+      "order_sequence": 5,
+      "dark_room_search": 1,
       "number_entry": 8,
-      "letter_tile_lock": 4,
-      "timeline_board": 5,
-      "picture_choice": 2,
-      "combo_dial_lock": 2,
+      "text_choice": 4,
+      "timeline_board": 4,
+      "picture_choice": 3,
       "lens_inspect_word": 2,
-      "evidence_talk": 3,
+      "evidence_talk": 5,
       "scene_explore_choose": 2,
-      "word_entry": 5,
       "record_mismatch": 2,
-      "witness_compare": 1
+      "word_entry": 4,
+      "witness_compare": 1,
+      "letter_tile_lock": 1
     },
-    "puzzlesOnPictures": 16,
+    "puzzlesOnPictures": 20,
     "finalsByKind": {
       "order_sequence": 1,
-      "letter_tile_lock": 3,
-      "combo_dial_lock": 2,
-      "evidence_talk": 3,
-      "word_entry": 2,
-      "number_entry": 1
+      "text_choice": 3,
+      "evidence_talk": 5,
+      "number_entry": 2,
+      "letter_tile_lock": 1
     },
-    "crossCaseClueInputs": 22,
-    "recallSteps": 11,
-    "evidenceLinks": 1,
+    "crossCaseClueInputs": 0,
+    "recallSteps": 3,
+    "evidenceLinks": 0,
     "characters": 34,
     "locations": 13,
-    "places": 31,
+    "places": 37,
     "picturesPending": 0,
     "apiCalls": 0
   },
   "findings": [
     {
       "level": "WARNING",
-      "code": "repeated_in_case",
-      "where": "cases/s5_ep01",
+      "code": "clue_never_used",
+      "where": "cases/s5_ep01 $.missions[1].clueOutputs.evidence",
       "source": "plan",
-      "message": "puzzles [repeated_in_case] $.final.puzzle.paletteId: order_sequence again (also at $.missions[1].puzzle)"
+      "message": "s5_ep01_e2 is left, but no mission is given it"
     },
     {
       "level": "WARNING",
       "code": "clue_never_used",
-      "where": "cases/s5_ep01 $.missions[0].clueOutputs.evidence",
+      "where": "cases/s5_ep01 $.missions[2].clueOutputs.clue",
       "source": "plan",
-      "message": "s5_ep01_e1 is left, but no mission is given it"
+      "message": "s5_ep01_c3 is left, but no mission is given it"
     },
     {
       "level": "WARNING",
@@ -124,16 +124,9 @@
     {
       "level": "WARNING",
       "code": "clue_never_used",
-      "where": "cases/s5_ep02 $.missions[1].clueOutputs.evidence",
+      "where": "cases/s5_ep02 $.missions[2].clueOutputs.clue",
       "source": "plan",
-      "message": "s5_ep02_e2 is left, but no mission is given it"
-    },
-    {
-      "level": "WARNING",
-      "code": "clue_never_used",
-      "where": "cases/s5_ep02 $.missions[2].clueOutputs.evidence",
-      "source": "plan",
-      "message": "s5_ep02_e3 is left, but no mission is given it"
+      "message": "s5_ep02_c3 is left, but no mission is given it"
     },
     {
       "level": "WARNING",
@@ -141,6 +134,13 @@
       "where": "cases/s5_ep02 $.final.clueOutputs.evidence",
       "source": "plan",
       "message": "s5_ep02_e4 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s5_ep03 $.missions[0].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s5_ep03_e1 is left, but no mission is given it"
     },
     {
       "level": "WARNING",
@@ -162,6 +162,13 @@
       "where": "cases/s5_ep03 $.final.clueOutputs.evidence",
       "source": "plan",
       "message": "s5_ep03_e4 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s5_ep04 $.missions[0].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s5_ep04_e1 is left, but no mission is given it"
     },
     {
       "level": "WARNING",
@@ -201,6 +208,20 @@
     {
       "level": "WARNING",
       "code": "clue_never_used",
+      "where": "cases/s5_ep05 $.final.clueOutputs.evidence",
+      "source": "plan",
+      "message": "s5_ep05_e4 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s5_ep06 $.missions[0].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s5_ep06_e1 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
       "where": "cases/s5_ep06 $.missions[1].clueOutputs.evidence",
       "source": "plan",
       "message": "s5_ep06_e2 is left, but no mission is given it"
@@ -211,6 +232,13 @@
       "where": "cases/s5_ep06 $.missions[2].clueOutputs.evidence",
       "source": "plan",
       "message": "s5_ep06_e3 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s5_ep06 $.final.clueOutputs.evidence",
+      "source": "plan",
+      "message": "s5_ep06_e4 is left, but no mission is given it"
     },
     {
       "level": "WARNING",
@@ -236,13 +264,6 @@
     {
       "level": "WARNING",
       "code": "clue_never_used",
-      "where": "cases/s5_ep08 $.missions[0].clueOutputs.evidence",
-      "source": "plan",
-      "message": "s5_ep08_e1 is left, but no mission is given it"
-    },
-    {
-      "level": "WARNING",
-      "code": "clue_never_used",
       "where": "cases/s5_ep08 $.missions[1].clueOutputs.evidence",
       "source": "plan",
       "message": "s5_ep08_e2 is left, but no mission is given it"
@@ -264,6 +285,13 @@
     {
       "level": "WARNING",
       "code": "clue_never_used",
+      "where": "cases/s5_ep08 $.final.clueOutputs.evidence",
+      "source": "plan",
+      "message": "s5_ep08_e4 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
       "where": "cases/s5_ep09 $.missions[0].clueOutputs.evidence",
       "source": "plan",
       "message": "s5_ep09_e1 is left, but no mission is given it"
@@ -281,6 +309,20 @@
       "where": "cases/s5_ep09 $.missions[2].clueOutputs.evidence",
       "source": "plan",
       "message": "s5_ep09_e3 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s5_ep09 $.final.clueOutputs.evidence",
+      "source": "plan",
+      "message": "s5_ep09_e4 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s5_ep10 $.missions[0].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s5_ep10_e1 is left, but no mission is given it"
     },
     {
       "level": "WARNING",
@@ -320,23 +362,23 @@
     {
       "level": "WARNING",
       "code": "clue_never_used",
+      "where": "cases/s5_ep11 $.final.clueOutputs.evidence",
+      "source": "plan",
+      "message": "s5_ep11_e4 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
       "where": "cases/s5_ep12 $.missions[0].clueOutputs.evidence",
       "source": "plan",
       "message": "s5_ep12_e1 is left, but no mission is given it"
     },
     {
       "level": "WARNING",
-      "code": "clue_never_used",
-      "where": "cases/s5_ep12 $.missions[1].clueOutputs.evidence",
+      "code": "late_diversity_drop",
+      "where": "act2",
       "source": "plan",
-      "message": "s5_ep12_e2 is left, but no mission is given it"
-    },
-    {
-      "level": "WARNING",
-      "code": "clue_never_used",
-      "where": "cases/s5_ep12 $.missions[2].clueOutputs.evidence",
-      "source": "plan",
-      "message": "s5_ep12_e3 is left, but no mission is given it"
+      "message": "10 kinds of palette puzzle, fewer than act1's 11"
     },
     {
       "level": "WARNING",
@@ -353,16 +395,16 @@
       "message": "\"Mr. Seo\" is no character of season.plan.json"
     },
     {
-      "level": "INFO",
-      "code": "timeline_reasoning_review",
-      "where": "cases/s5_ep03 s5_ep03_m1",
+      "level": "WARNING",
+      "code": "feedback_missing",
+      "where": "cases/s5_ep10 $.final.play",
       "source": "puzzle",
-      "message": "its one order is checked; whether its words lead a player there is a person's reading (englishReview)"
+      "message": "no wrong-answer line (feedback, orderFeedback): only the game's own"
     },
     {
       "level": "INFO",
       "code": "timeline_reasoning_review",
-      "where": "cases/s5_ep04 s5_ep04_m3",
+      "where": "cases/s5_ep03 s5_ep03_m1",
       "source": "puzzle",
       "message": "its one order is checked; whether its words lead a player there is a person's reading (englishReview)"
     },
@@ -389,45 +431,108 @@
     },
     {
       "level": "WARNING",
+      "code": "en_long_sentence",
+      "where": "cases/s5_ep01 $.play.caseSummary",
+      "source": "englishHeuristic",
+      "message": "16 words: \"You found her message, learned how the King's letters cop...\" (at most 15 for ages 8-12)"
+    },
+    {
+      "level": "WARNING",
+      "code": "en_hard_word",
+      "where": "cases/s5_ep02 $.synopsis[1]",
+      "source": "englishHeuristic",
+      "message": "\"water-drop\" may be hard for ages 8-12: in the glossary, or a simpler word"
+    },
+    {
+      "level": "WARNING",
+      "code": "en_hard_word",
+      "where": "cases/s5_ep03 $.missions[0].play.story[1]",
+      "source": "englishHeuristic",
+      "message": "\"water-drop\" may be hard for ages 8-12: in the glossary, or a simpler word"
+    },
+    {
+      "level": "WARNING",
+      "code": "en_long_sentence",
+      "where": "cases/s5_ep04 $.missions[1].play.evidence.description",
+      "source": "englishHeuristic",
+      "message": "17 words: \"Last night Duri counted twelve II logs and six III logs, ...\" (at most 15 for ages 8-12)"
+    },
+    {
+      "level": "WARNING",
+      "code": "en_hard_word",
+      "where": "cases/s5_ep04 $.missions[2].play.story[0]",
+      "source": "englishHeuristic",
+      "message": "\"half-built\" may be hard for ages 8-12: in the glossary, or a simpler word"
+    },
+    {
+      "level": "WARNING",
+      "code": "en_hard_word",
+      "where": "cases/s5_ep08 $.missions[2].play.story[1]",
+      "source": "englishHeuristic",
+      "message": "\"flame-note\" may be hard for ages 8-12: in the glossary, or a simpler word"
+    },
+    {
+      "level": "WARNING",
+      "code": "en_long_sentence",
+      "where": "cases/s5_ep12 $.final.play.letter",
+      "source": "englishHeuristic",
+      "message": "16 words: \"\"It comes back on the day the war is over.\" In Korean, th...\" (at most 15 for ages 8-12)"
+    },
+    {
+      "level": "WARNING",
       "code": "en_repeated",
       "where": "cases/s5_ep02 $.missions[2].play.orderFeedback",
       "source": "englishHeuristic",
-      "message": "\"the right digits, in the wrong order.\" 3 times in the season (cases/s5_ep04 $.missions[1].play.orderFeedback; cases/s5_ep10 $.final.play.orderFeedback…)"
+      "message": "\"right numbers, wrong order.\" 5 times in the season (cases/s5_ep04 $.missions[1].play.orderFeedback; cases/s5_ep05 $.missions[2].play.orderFeedback; cases/s5_ep06 $.missions[2].play.orderFeedback…)"
     },
     {
       "level": "WARNING",
       "code": "en_repeated",
-      "where": "cases/s5_ep03 $.missions[2].play.orderFeedback",
+      "where": "cases/s5_ep11 $.missions[2].play.feedback.KEYS",
       "source": "englishHeuristic",
-      "message": "\"those are the right steps.\" 3 times in the season (cases/s5_ep08 $.missions[1].play.orderFeedback; cases/s5_ep10 $.missions[0].play.orderFeedback…)"
+      "message": "\"door keys are keys, but they are all black.\" 4 times in the season (cases/s5_ep11 $.missions[2].play.feedback.KEY; cases/s5_ep11 $.missions[2].play.feedback.DOORKEYS; cases/s5_ep11 $.missions[2].play.feedback.DOORKEY…)"
     },
     {
       "level": "WARNING",
       "code": "en_repeated",
-      "where": "cases/s5_ep05 $.missions[2].play.orderFeedback",
+      "where": "cases/s5_ep11 $.missions[2].play.feedback.JACKET",
       "source": "englishHeuristic",
-      "message": "\"the right numbers, in the wrong order.\" 5 times in the season (cases/s5_ep06 $.missions[2].play.orderFeedback; cases/s5_ep09 $.missions[0].play.orderFeedback; cases/s5_ep11 $.missions[2].play.orderFeedback…)"
+      "message": "\"clothes have no keys.\" 6 times in the season (cases/s5_ep11 $.missions[2].play.feedback.JACKETS; cases/s5_ep11 $.missions[2].play.feedback.SHIRT; cases/s5_ep11 $.missions[2].play.feedback.SHIRTS…)"
     },
     {
       "level": "WARNING",
       "code": "en_repeated",
-      "where": "cases/s5_ep08 $.missions[0].play.letterIntro",
+      "where": "cases/s5_ep11 $.missions[2].play.feedback.LANTERN",
       "source": "englishHeuristic",
-      "message": "\"the water-drop note says:\" 4 times in the season (cases/s5_ep09 $.missions[0].play.letterIntro; cases/s5_ep10 $.missions[0].play.letterIntro; cases/s5_ep12 $.missions[0].play.letterIntro…)"
+      "message": "\"that has no keys.\" 5 times in the season (cases/s5_ep11 $.missions[2].play.feedback.BENCH; cases/s5_ep11 $.missions[2].play.feedback.BENCHES; cases/s5_ep11 $.missions[2].play.feedback.STAGE…)"
     },
     {
       "level": "WARNING",
       "code": "en_repeated",
-      "where": "cases/s5_ep08 $.missions[0].play.letter",
+      "where": "cases/s5_ep12 $.play.caseSummary",
       "source": "englishHeuristic",
-      "message": "\"— a small water drop\" 3 times in the season (cases/s5_ep09 $.missions[0].play.letter; cases/s5_ep10 $.missions[0].play.letter…)"
+      "message": "\"'may' is not enough.\" 3 times in the season (cases/s5_ep12 $.missions[1].play.evidence.description; cases/s5_ep12 $.missions[2].play.hints[0]…)"
     },
     {
       "level": "WARNING",
-      "code": "mystery_early",
-      "where": "planning/story_bible.json $.coreMystery.revealCase",
+      "code": "bible_character_cases",
+      "where": "planning/story_bible.json $.characters[1].cases",
       "source": "bible",
-      "message": "s5_ep08: the culprit is shown before Act 3"
+      "message": "s5_ep01 do not name taek in their case plans"
+    },
+    {
+      "level": "ERROR",
+      "code": "bible_thread_unlinked",
+      "where": "planning/story_bible.json $.clueThreads[0].to",
+      "source": "bible",
+      "message": "s5_ep01_final does not use s5_ep01_c1 (its clueInputs do not name it)"
+    },
+    {
+      "level": "ERROR",
+      "code": "bible_thread_unlinked",
+      "where": "planning/story_bible.json $.clueThreads[2].to",
+      "source": "bible",
+      "message": "s5_ep01_final does not use s5_ep01_c3 (its clueInputs do not name it)"
     },
     {
       "level": "INFO",
@@ -514,6 +619,27 @@
       "message": "A1-A2 (ages 8-11): Fits."
     },
     {
+      "level": "ERROR",
+      "code": "asset_path_mismatch",
+      "where": "assets.manifest.json $.assets[0].outputPath",
+      "source": "assets",
+      "message": "assets/seasons/season_05_seoul/locations/copy_room.webp, but season.plan.json shows s5_seoul.writing_room from assets/seasons/season_05_seoul/cases/case_01/m3_writing_desk.webp"
+    },
+    {
+      "level": "ERROR",
+      "code": "asset_path_mismatch",
+      "where": "assets.manifest.json $.assets[7].outputPath",
+      "source": "assets",
+      "message": "assets/seasons/season_05_seoul/locations/gate_courtyard.webp, but season.plan.json shows s5_seoul.inner_gate from assets/seasons/season_05_seoul/cases/case_01/intro_side_gate.webp"
+    },
+    {
+      "level": "ERROR",
+      "code": "asset_path_mismatch",
+      "where": "assets.manifest.json $.assets[9].outputPath",
+      "source": "assets",
+      "message": "assets/seasons/season_05_seoul/locations/book_hall_rain.webp, but season.plan.json shows s5_seoul.book_hall from assets/seasons/season_05_seoul/cases/case_01/final_kings_study.webp"
+    },
+    {
       "level": "WARNING",
       "code": "asset_size_unusual",
       "where": "assets.manifest.json $.assets[10].width",
@@ -571,6 +697,34 @@
     },
     {
       "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json $.assets[56].subject",
+      "source": "assets",
+      "message": "no mission is played at s5_seoul.king_hall"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_size_unusual",
+      "where": "assets.manifest.json $.assets[110].width",
+      "source": "assets",
+      "message": "1024x1024, joseon_object is made at 1536x1024"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_size_unusual",
+      "where": "assets.manifest.json $.assets[111].width",
+      "source": "assets",
+      "message": "1024x1024, joseon_object is made at 1536x1024"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_size_unusual",
+      "where": "assets.manifest.json $.assets[112].width",
+      "source": "assets",
+      "message": "1024x1024, joseon_object is made at 1536x1024"
+    },
+    {
+      "level": "WARNING",
       "code": "asset_portrait_missing",
       "where": "assets.manifest.json an_junggeun",
       "source": "assets",
@@ -591,11 +745,67 @@
       "message": "no season cover planned"
     },
     {
+      "level": "WARNING",
+      "code": "asset_need_missing",
+      "where": "cases/s5_ep04 $.missions[2].puzzle.assetNeeds",
+      "source": "assets",
+      "message": "s5_seoul.asset.c04_palace_site_traces is shown (assets/seasons/season_05_seoul/cases/case_04/palace_site_traces.webp) but not asked for"
+    },
+    {
+      "level": "ERROR",
+      "code": "asset_scene_unplanned",
+      "where": "cases/s5_ep11 $.missions[0].play.inspect.labelPicture",
+      "source": "assets",
+      "message": "assets/seasons/season_05_seoul/cases/case_11/miri_card.webp is no outputPath of assets.manifest.json: a puzzle's picture is planned with the others"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s5_seoul.asset.taek",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s5_seoul.asset.c09_haesu_note",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s5_seoul.asset.c09_signout_book",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s5_seoul.asset.c01_mouth_lips",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s5_seoul.asset.c01_mouth_tongue",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s5_seoul.asset.c01_mouth_throat",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
       "level": "INFO",
       "code": "asset_pending",
       "where": "assets.manifest.json $.assets",
       "source": "assets",
-      "message": "4 of 100 pictures planned, not made yet (no API was called)"
+      "message": "4 of 113 pictures planned, not made yet (no API was called)"
     },
     {
       "level": "INFO",
@@ -637,35 +847,35 @@
       "code": "puzzle_selection_unmatched",
       "where": "cases/s5_ep01 $.missions[0]",
       "source": "puzzle",
-      "message": "s5_ep01_m1 is planned as trace_deduction, which its words do not call for (number_entry, lens_inspect_word, witness_compare, word_entry, evidence_talk; chosen: number_entry)"
+      "message": "s5_ep01_m1 is planned as trace_deduction, which its words do not call for (number_entry, witness_compare, evidence_talk; chosen: number_entry)"
     },
     {
       "level": "WARNING",
       "code": "puzzle_selection_unmatched",
       "where": "cases/s5_ep01 $.missions[1]",
       "source": "puzzle",
-      "message": "s5_ep01_m2 is planned as order_sequence, which its words do not call for (witness_compare, evidence_talk; chosen: witness_compare)"
+      "message": "s5_ep01_m2 is planned as shape_match, which its words do not call for (record_mismatch, text_choice; chosen: record_mismatch)"
     },
     {
       "level": "WARNING",
-      "code": "puzzle_selection_none",
+      "code": "puzzle_selection_unmatched",
       "where": "cases/s5_ep01 $.missions[2]",
       "source": "puzzle",
-      "message": "s5_ep01_m3: no trait its words show: write the clue into the case, or choose by hand and say why"
+      "message": "s5_ep01_m3 is planned as syllable_compose, which its words do not call for (timeline_board, order_sequence; chosen: timeline_board)"
     },
     {
       "level": "WARNING",
       "code": "puzzle_selection_none",
       "where": "cases/s5_ep01 $.final",
       "source": "puzzle",
-      "message": "s5_ep01_final: no trait its words show (the facts alone say relations: never chosen on what the player is not told): write the clue into the case, or choose by hand and say why"
+      "message": "s5_ep01_final: no trait its words show: write the clue into the case, or choose by hand and say why"
     },
     {
       "level": "WARNING",
-      "code": "puzzle_selection_unmatched",
+      "code": "puzzle_selection_none",
       "where": "cases/s5_ep02 $.missions[0]",
       "source": "puzzle",
-      "message": "s5_ep02_m1 is planned as dark_room_search, which its words do not call for (timeline_board, order_sequence; chosen: timeline_board)"
+      "message": "s5_ep02_m1: no trait its words show: write the clue into the case, or choose by hand and say why"
     },
     {
       "level": "WARNING",
@@ -679,7 +889,7 @@
       "code": "puzzle_selection_none",
       "where": "cases/s5_ep02 $.final",
       "source": "puzzle",
-      "message": "s5_ep02_final: no trait its words show (the facts alone say chronology: never chosen on what the player is not told): write the clue into the case, or choose by hand and say why"
+      "message": "s5_ep02_final: no trait its words show: write the clue into the case, or choose by hand and say why"
     },
     {
       "level": "INFO",
@@ -690,10 +900,10 @@
     },
     {
       "level": "WARNING",
-      "code": "puzzle_selection_none",
+      "code": "puzzle_selection_unmatched",
       "where": "cases/s5_ep03 $.missions[1]",
       "source": "puzzle",
-      "message": "s5_ep03_m2: no trait its words show: write the clue into the case, or choose by hand and say why"
+      "message": "s5_ep03_m2 is planned as picture_choice, which its words do not call for (evidence_talk, witness_compare; chosen: evidence_talk)"
     },
     {
       "level": "INFO",
@@ -703,18 +913,25 @@
       "message": "s5_ep03_m3: planned order_sequence, the rules chose timeline_board (chronology)"
     },
     {
-      "level": "INFO",
-      "code": "puzzle_selection_alternative",
+      "level": "WARNING",
+      "code": "puzzle_selection_unmatched",
       "where": "cases/s5_ep03 $.final",
       "source": "puzzle",
-      "message": "s5_ep03_final: planned combo_dial_lock, the rules chose number_entry (number (not chosen on the facts alone: documents, relations))"
+      "message": "s5_ep03_final is planned as text_choice, which its words do not call for (evidence_talk; chosen: evidence_talk)"
     },
     {
-      "level": "INFO",
-      "code": "puzzle_selection_alternative",
+      "level": "WARNING",
+      "code": "puzzle_selection_unmatched",
+      "where": "cases/s5_ep04 $.missions[0]",
+      "source": "puzzle",
+      "message": "s5_ep04_m1 is planned as lens_inspect_word, which its words do not call for (record_mismatch, text_choice; chosen: record_mismatch)"
+    },
+    {
+      "level": "WARNING",
+      "code": "puzzle_selection_unmatched",
       "where": "cases/s5_ep04 $.missions[2]",
       "source": "puzzle",
-      "message": "s5_ep04_m3: planned timeline_board, the rules chose order_sequence (chronology (second choice))"
+      "message": "s5_ep04_m3 is planned as trace_deduction, which its words do not call for (text_choice, record_mismatch; chosen: text_choice)"
     },
     {
       "level": "INFO",
@@ -738,11 +955,11 @@
       "message": "s5_ep05_final: no trait its words show: write the clue into the case, or choose by hand and say why"
     },
     {
-      "level": "INFO",
-      "code": "puzzle_selection_alternative",
+      "level": "WARNING",
+      "code": "puzzle_selection_none",
       "where": "cases/s5_ep06 $.missions[0]",
       "source": "puzzle",
-      "message": "s5_ep06_m1: planned trace_deduction, the rules chose dark_room_search (scene (second choice))"
+      "message": "s5_ep06_m1: no trait its words show: write the clue into the case, or choose by hand and say why"
     },
     {
       "level": "INFO",
@@ -752,18 +969,11 @@
       "message": "s5_ep06_m2: planned order_sequence, the rules chose timeline_board (chronology)"
     },
     {
-      "level": "INFO",
-      "code": "puzzle_selection_alternative",
-      "where": "cases/s5_ep06 $.missions[2]",
-      "source": "puzzle",
-      "message": "s5_ep06_m3: planned number_entry, the rules chose order_sequence (chronology (second choice))"
-    },
-    {
       "level": "WARNING",
-      "code": "puzzle_selection_unmatched",
-      "where": "cases/s5_ep06 $.final",
+      "code": "puzzle_selection_none",
+      "where": "cases/s5_ep07 $.missions[0]",
       "source": "puzzle",
-      "message": "s5_ep06_final is planned as letter_tile_lock, which its words do not call for (word_entry; chosen: word_entry)"
+      "message": "s5_ep07_m1: no trait its words show (the facts alone say chronology: never chosen on what the player is not told): write the clue into the case, or choose by hand and say why"
     },
     {
       "level": "INFO",
@@ -773,39 +983,53 @@
       "message": "s5_ep07_m2: planned timeline_board, the rules chose witness_compare (testimony)"
     },
     {
-      "level": "INFO",
-      "code": "puzzle_selection_alternative",
+      "level": "WARNING",
+      "code": "puzzle_selection_unmatched",
       "where": "cases/s5_ep07 $.missions[2]",
       "source": "puzzle",
-      "message": "s5_ep07_m3: planned word_entry, the rules chose lens_inspect_word (inscription)"
+      "message": "s5_ep07_m3 is planned as word_entry, which its words do not call for (evidence_talk, witness_compare; chosen: evidence_talk)"
     },
     {
-      "level": "INFO",
-      "code": "puzzle_selection_alternative",
+      "level": "WARNING",
+      "code": "puzzle_selection_none",
+      "where": "cases/s5_ep07 $.final",
+      "source": "puzzle",
+      "message": "s5_ep07_final: the puzzles its words call for (testimony) are none the generator makes on this page, or all are used up"
+    },
+    {
+      "level": "WARNING",
+      "code": "puzzle_selection_unmatched",
       "where": "cases/s5_ep08 $.missions[1]",
       "source": "puzzle",
-      "message": "s5_ep08_m2: planned order_sequence, the rules chose lens_inspect_word (inscription)"
+      "message": "s5_ep08_m2 is planned as order_sequence, which its words do not call for (lens_inspect_word, word_entry; chosen: lens_inspect_word)"
     },
     {
-      "level": "INFO",
-      "code": "puzzle_selection_alternative",
+      "level": "WARNING",
+      "code": "puzzle_selection_unmatched",
       "where": "cases/s5_ep08 $.missions[2]",
       "source": "puzzle",
-      "message": "s5_ep08_m3: planned word_entry, the rules chose evidence_talk (relations)"
+      "message": "s5_ep08_m3 is planned as text_choice, which its words do not call for (evidence_talk, witness_compare; chosen: evidence_talk)"
     },
     {
       "level": "INFO",
       "code": "puzzle_selection_alternative",
       "where": "cases/s5_ep08 $.final",
       "source": "puzzle",
-      "message": "s5_ep08_final: planned combo_dial_lock, the rules chose word_entry (inscription)"
+      "message": "s5_ep08_final: planned number_entry, the rules chose word_entry (inscription)"
+    },
+    {
+      "level": "WARNING",
+      "code": "puzzle_selection_unmatched",
+      "where": "cases/s5_ep09 $.missions[0]",
+      "source": "puzzle",
+      "message": "s5_ep09_m1 is planned as number_entry, which its words do not call for (evidence_talk, witness_compare; chosen: evidence_talk)"
     },
     {
       "level": "WARNING",
       "code": "puzzle_selection_unmatched",
       "where": "cases/s5_ep09 $.missions[1]",
       "source": "puzzle",
-      "message": "s5_ep09_m2 is planned as dark_room_search, which its words do not call for (record_mismatch, text_choice; chosen: record_mismatch)"
+      "message": "s5_ep09_m2 is planned as picture_choice, which its words do not call for (record_mismatch, text_choice; chosen: record_mismatch)"
     },
     {
       "level": "INFO",
@@ -813,6 +1037,13 @@
       "where": "cases/s5_ep09 $.missions[2]",
       "source": "puzzle",
       "message": "s5_ep09_m3: planned word_entry, the rules chose lens_inspect_word (inscription)"
+    },
+    {
+      "level": "WARNING",
+      "code": "puzzle_selection_none",
+      "where": "cases/s5_ep09 $.final",
+      "source": "puzzle",
+      "message": "s5_ep09_final: no trait its words show (the facts alone say chronology: never chosen on what the player is not told): write the clue into the case, or choose by hand and say why"
     },
     {
       "level": "INFO",
@@ -833,14 +1064,28 @@
       "code": "puzzle_selection_unmatched",
       "where": "cases/s5_ep10 $.missions[2]",
       "source": "puzzle",
-      "message": "s5_ep10_m3 is planned as letter_tile_lock, which its words do not call for (evidence_talk, witness_compare; chosen: evidence_talk)"
+      "message": "s5_ep10_m3 is planned as word_entry, which its words do not call for (evidence_talk, witness_compare; chosen: evidence_talk)"
+    },
+    {
+      "level": "WARNING",
+      "code": "puzzle_selection_unmatched",
+      "where": "cases/s5_ep10 $.final",
+      "source": "puzzle",
+      "message": "s5_ep10_final is planned as evidence_talk, which its words do not call for (word_entry, order_sequence; chosen: word_entry)"
     },
     {
       "level": "WARNING",
       "code": "puzzle_selection_none",
-      "where": "cases/s5_ep11 $.final",
+      "where": "cases/s5_ep11 $.missions[0]",
       "source": "puzzle",
-      "message": "s5_ep11_final: no trait its words show: write the clue into the case, or choose by hand and say why"
+      "message": "s5_ep11_m1: no trait its words show: write the clue into the case, or choose by hand and say why"
+    },
+    {
+      "level": "WARNING",
+      "code": "puzzle_selection_none",
+      "where": "cases/s5_ep11 $.missions[2]",
+      "source": "puzzle",
+      "message": "s5_ep11_m3: no trait its words show: write the clue into the case, or choose by hand and say why"
     },
     {
       "level": "WARNING",
@@ -850,18 +1095,18 @@
       "message": "s5_ep12_m1: no trait its words show: write the clue into the case, or choose by hand and say why"
     },
     {
-      "level": "INFO",
-      "code": "puzzle_selection_alternative",
+      "level": "WARNING",
+      "code": "puzzle_selection_unmatched",
       "where": "cases/s5_ep12 $.missions[2]",
       "source": "puzzle",
-      "message": "s5_ep12_m3: planned number_entry, the rules chose order_sequence (chronology (second choice))"
+      "message": "s5_ep12_m3 is planned as number_entry, which its words do not call for (order_sequence, timeline_board; chosen: order_sequence)"
     },
     {
       "level": "WARNING",
       "code": "puzzle_selection_none",
       "where": "cases/s5_ep12 $.final",
       "source": "puzzle",
-      "message": "s5_ep12_final: no trait its words show (the facts alone say chronology: never chosen on what the player is not told): write the clue into the case, or choose by hand and say why"
+      "message": "s5_ep12_final: no trait its words show: write the clue into the case, or choose by hand and say why"
     },
     {
       "level": "INFO",

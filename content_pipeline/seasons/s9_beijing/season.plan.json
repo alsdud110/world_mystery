@@ -7,9 +7,9 @@
   "tagline": "EVERY MASK HIDES A FACE",
   "plannedCases": 12,
   "mainMystery": {
-    "truth": "Opera actor Song Wen, the Monkey King of the tea house's New Year show, took Grandma Wang's Jade Dragon Seal at 7:30 PM on New Year's Day, while firecrackers made everyone look at the door. He hid it in his wide yellow sleeve, then in the hollow gold cap of his golden staff. That night, after the snow began, he put a green stone copy (ordered at Master Zhou's shop in Tao's name and picked up on New Year's Eve) into Tao's lion head. He planned to take the seal away on the 10 PM train after his Lantern Festival show.",
+    "truth": "Opera actor Song Wen, the Monkey King of the tea house's New Year show, took Grandma Wang's Jade Dragon Seal at 7:30 PM on New Year's Day, while recorded firecracker sounds from a speaker and a cymbal crash made everyone look at the door. He hid it in his wide yellow sleeve, then in the hollow gold cap of his golden staff. That night, after the snow began, he put a green stone copy (ordered at Master Zhou's shop in Tao's name and picked up on New Year's Eve) into Tao's lion head. He planned to take the seal away on the 10 PM train after his Lantern Festival show.",
     "culprit": "Song Wen, Beijing opera actor who plays the Monkey King.",
-    "motive": "A hundred-year-old museum photo shows his great-grandfather carving the seal with Grandma Wang's great-grandfather. Song decided the seal was his family's and took it.",
+    "motive": "A hundred-year-old museum photo shows his great-grandfather carving the seal with Grandma Wang's great-grandfather. Lin showed Song a torn copy with only his great-grandfather in it, and his family notebook names only Song He; Song decided the seal was his family's and took it.",
     "revealCase": "s9_ep11"
   },
   "characters": [
@@ -164,6 +164,13 @@
       "picture": "assets/seasons/season_09_beijing/objects/jade_seal.webp",
       "line": "Your first case starts\nat a tea house."
     },
+    "hero": {
+      "file": "assets/seasons/season_09_beijing/cover/season9_prologue_night.webp",
+      "pixels": {
+        "width": 1024,
+        "height": 1536
+      }
+    },
     "pieces": [
       "assets/seasons/season_09_beijing/objects/firecracker_clock.webp",
       "assets/seasons/season_09_beijing/objects/lion_head_copy.webp",
@@ -176,7 +183,7 @@
     "It was never one family's. Two friends made it together."
   ],
   "finale": [
-    "Beijing shines at the Lantern Festival, from the hutongs to the palace.",
+    "Beijing shines with lanterns, from the hutongs to the palace.",
     "This time, you looked past the mask. You found the face."
   ],
   "languageArc": [
@@ -348,6 +355,98 @@
       "locId": "forbidden_city"
     }
   ],
+  "art": {
+    "cover": {
+      "file": "assets/seasons/season_09_beijing/cover/season9_cover_beijing.webp",
+      "pixels": {
+        "width": 1024,
+        "height": 1536
+      },
+      "archiveLook": [
+        0,
+        -0.1
+      ],
+      "crop": [
+        0,
+        0
+      ],
+      "push": [
+        0,
+        -0.1
+      ]
+    },
+    "map": {
+      "file": "assets/seasons/season_09_beijing/locations/map/beijing_map.webp",
+      "pixels": {
+        "width": 1536,
+        "height": 1024
+      },
+      "measuredOn": "sha256:c373439e328a1a9f5f3ea1b39763900ec534011c589617e1bdeeb9f688f30574",
+      "landmarks": [
+        {
+          "locId": "red_lantern_teahouse",
+          "at": [
+            620,
+            290
+          ]
+        },
+        {
+          "locId": "liulichang",
+          "at": [
+            300,
+            820
+          ]
+        },
+        {
+          "locId": "great_wall",
+          "at": [
+            1000,
+            80
+          ]
+        },
+        {
+          "locId": "summer_palace",
+          "at": [
+            250,
+            130
+          ]
+        },
+        {
+          "locId": "beijing_zoo",
+          "at": [
+            160,
+            550
+          ]
+        },
+        {
+          "locId": "temple_of_heaven",
+          "at": [
+            1180,
+            790
+          ]
+        },
+        {
+          "locId": "houhai",
+          "at": [
+            450,
+            450
+          ]
+        },
+        {
+          "locId": "forbidden_city",
+          "at": [
+            810,
+            530
+          ]
+        }
+      ]
+    },
+    "worldCity": {
+      "cityId": "beijing",
+      "latitude": 39.9,
+      "longitude": 116.4
+    }
+  },
   "notes": [
     "Season 9, planned by Claude Code with tool/season_planner (PLAYBOOK.md) from the input 'Season 9, Beijing'. Not released: not in SeasonCatalog.",
     "Every place's picture is planned in assets.manifest.json and not made yet.",

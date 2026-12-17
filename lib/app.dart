@@ -11,6 +11,7 @@ import 'core/theme/app_tokens.dart';
 import 'core/utils/audio_service.dart';
 import 'features/game/audio_scenes.dart';
 import 'features/game/game_controller.dart';
+import 'features/game/season_purchases.dart';
 import 'features/game/game_providers.dart';
 import 'features/season/season_overview.dart';
 import 'widgets/edge_swipe_back.dart';
@@ -42,6 +43,9 @@ class _WorldMysteryAppState extends ConsumerState<WorldMysteryApp> {
     // A page whose sound depends on the case (the final, once solved: Big
     // Ben's clock runs again) follows it too. The same scene changes nothing.
     ref.listenManual(gameControllerProvider, (_, _) => _followPage());
+    // Season purchases left unfinished (the app closed mid-purchase, one
+    // approved later) are kept and finished from launch.
+    ref.read(seasonPurchasesProvider);
   }
 
   late final GoRouter _router;

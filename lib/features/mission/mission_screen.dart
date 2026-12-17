@@ -1861,9 +1861,13 @@ class _MissionScreenState extends ConsumerState<MissionScreen> {
               : talking
               ? MediaQuery.withClampedTextScaling(
                   maxScaleFactor: 1.1,
-                  child: Text.rich(
-                    AppText.liningDigits(talk.place, AppText.mark(color: AppColors.goldLight, size: 17)),
-                    maxLines: 1,
+                  // A long place at large text is set a little smaller, never cut.
+                  child: FittedBox(
+                    fit: BoxFit.scaleDown,
+                    child: Text.rich(
+                      AppText.liningDigits(talk.place, AppText.mark(color: AppColors.goldLight, size: 17)),
+                      maxLines: 1,
+                    ),
                   ),
                 )
               : null,

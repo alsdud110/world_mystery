@@ -143,7 +143,7 @@ void main() {
 
   group('the cities', () {
     test('London, Paris, Seoul, Tokyo, Rome, New York, Cairo and Sydney have their seasons, in play order', () {
-      expect([for (final c in WorldCities.all) c.name], ['London', 'Paris', 'Seoul', 'Tokyo', 'Rome', 'New York', 'Cairo', 'Sydney']);
+      expect([for (final c in WorldCities.all) c.name], ['London', 'Paris', 'Seoul', 'Tokyo', 'Rome', 'New York', 'Cairo', 'Sydney', 'Beijing', 'Rio de Janeiro']);
       expect(WorldCities.london.seasonId, SeasonIds.london);
       expect(WorldCities.paris.seasonId, SeasonIds.paris);
       expect(WorldCities.ofSeason(SeasonIds.rome)!.id, 'rome', reason: "Rome's pin takes its season (generatedWorldCities)");
@@ -213,6 +213,8 @@ void main() {
         'newyork': WorldCityStatus.locked, // Season 6: sealed by Rome
         'cairo': WorldCityStatus.locked, // Season 7: sealed by New York
         'sydney': WorldCityStatus.locked, // Season 8: sealed by Cairo
+        'beijing': WorldCityStatus.locked, // Season 9: sealed by Sydney
+        'rio': WorldCityStatus.locked, // Season 10: sealed by Beijing
       });
       // London at the middle of the map, Paris beside it, named.
       final viewer = t.getRect(find.byKey(const ValueKey('world-map-viewer')));

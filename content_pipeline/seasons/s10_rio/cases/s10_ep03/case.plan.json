@@ -7,7 +7,7 @@
   "title": "Under the Sun Mask",
   "synopsis": [
     "A price sticker leads to a Carnival shop.",
-    "The buyer had a samba school card."
+    "Can the seller remember the buyer?"
   ],
   "goal": "Find out who bought the second blue tube.",
   "characters": [
@@ -57,7 +57,8 @@
         "notes": [
           "Played as a search (InvestigationScene) of Casa Folia's dim back room by Rita's note (on, in, under). Finds: a new blue tube on the top shelf (lighter lid, no star, a price sticker on its side), the red tin of the same price stickers, the sales book under the desk. Nothing is taken without Rita.",
           "The question asks which find is the same as the tube from the bench (the wrong tube, Case 01 e3, said again in the letter: a lighter lid, no gold star). The sales book leads to M2.",
-          "Why here: the price sticker under the bench (Case 02) says Casa Folia; does it sell the same tube?"
+          "Why here: the price sticker under the bench (Case 02) says Casa Folia; does it sell the same tube?",
+          "Areas, at and guideAt read off the made storeroom.webp on its 50-pixel grid sheet (grid_case_03_storeroom.webp) on 2026-12-17: the tube goes on the empty top shelf of the back shelves, the red tin on the empty middle shelf under the masks, the sales book on the low shelf under the desk; the masks (wall and shelf), the desk top and the feather boas by the door are the wrong spots; no two areas overlap. The find pictures are still uncut squares: their pixels and width are set when they are cut out."
         ]
       },
       "clueInputs": [
@@ -128,7 +129,8 @@
             "pixels": {
               "width": 1536,
               "height": 1024
-            }
+            },
+            "measuredOn": "sha256:1485c9c6db6d2b364844b5b72dc1140c67e25668d9bbfbc46e3995bb01dd7ab5"
           },
           "task": "Find the three things in Rita's note.",
           "documentTitle": "RITA'S NOTE",
@@ -139,8 +141,8 @@
             "Duda turns on her phone light."
           ],
           "guideAt": [
-            1100,
-            960
+            1060,
+            965
           ],
           "finds": [
             {
@@ -151,9 +153,9 @@
               "spot": "On the top shelf",
               "areas": [
                 [
-                  200,
-                  60,
-                  900,
+                  340,
+                  100,
+                  880,
                   260
                 ]
               ],
@@ -161,15 +163,15 @@
               "picture": {
                 "file": "assets/seasons/season_10_rio/cases/case_03/find_tube.webp",
                 "pixels": {
-                  "width": 1024,
-                  "height": 1024
+                  "width": 958,
+                  "height": 436
                 }
               },
               "at": [
-                550,
-                160
+                610,
+                180
               ],
-              "width": 420
+              "width": 333
             },
             {
               "id": "tin",
@@ -179,25 +181,25 @@
               "spot": "In the red tin",
               "areas": [
                 [
-                  1045,
-                  420,
-                  1260,
-                  585
+                  520,
+                  465,
+                  700,
+                  600
                 ]
               ],
               "foundLine": "The same price stickers! A tiny gold sun on each.",
               "picture": {
                 "file": "assets/seasons/season_10_rio/cases/case_03/find_tin.webp",
                 "pixels": {
-                  "width": 1024,
-                  "height": 1024
+                  "width": 576,
+                  "height": 476
                 }
               },
               "at": [
-                1150,
-                500
+                610,
+                532
               ],
-              "width": 170
+              "width": 155
             },
             {
               "id": "book",
@@ -207,25 +209,25 @@
               "spot": "Under the desk",
               "areas": [
                 [
-                  600,
-                  760,
-                  900,
-                  920
+                  560,
+                  800,
+                  830,
+                  930
                 ]
               ],
               "foundLine": "Rita's red sales book. Every sale is in it.",
               "picture": {
                 "file": "assets/seasons/season_10_rio/cases/case_03/find_book.webp",
                 "pixels": {
-                  "width": 1024,
-                  "height": 1024
+                  "width": 826,
+                  "height": 552
                 }
               },
               "at": [
-                750,
-                840
+                695,
+                865
               ],
-              "width": 220
+              "width": 184
             }
           ],
           "spots": [
@@ -233,10 +235,16 @@
               "label": "The masks",
               "areas": [
                 [
-                  60,
+                  140,
+                  10,
                   330,
-                  490,
-                  610
+                  890
+                ],
+                [
+                  340,
+                  300,
+                  880,
+                  450
                 ]
               ],
               "line": "Carnival masks. The tin is on the middle shelf."
@@ -245,10 +253,10 @@
               "label": "The desk top",
               "areas": [
                 [
-                  560,
-                  565,
-                  960,
-                  740
+                  385,
+                  650,
+                  950,
+                  795
                 ]
               ],
               "line": "The top of the desk. The book is UNDER it."
@@ -257,10 +265,10 @@
               "label": "The feather boas",
               "areas": [
                 [
-                  1250,
-                  145,
-                  1505,
-                  715
+                  1150,
+                  20,
+                  1400,
+                  1010
                 ]
               ],
               "line": "Feather boas by the door. The tubes are ON the top shelf."
@@ -390,21 +398,22 @@
         "transition": [
           "Cash, and a school card for 10% off.",
           "On Thursday at 5:00 PM.",
+          "\"I need it by Saturday,\" the buyer said.",
           "Davi: \"Blue, with a gold star and a little drum.\""
         ],
         "mapX": 0.42,
         "mapY": 0.32,
         "clue": {
           "title": "Thursday, 5:00 PM, a School Card",
-          "value": "THURSDAY 5:00 PM · CASH · SCHOOL CARD",
-          "note": "The tube was sold on Thursday at 5:00 PM. The buyer paid cash and showed a school card.",
+          "value": "THURSDAY 5:00 PM · SCHOOL CARD · \"BY SATURDAY\"",
+          "note": "The tube was sold on Thursday at 5:00 PM. The buyer showed a school card. It was for Saturday.",
           "symbol": "ticket"
         },
         "evidence": {
           "name": "Dona Rita's Sales Book",
           "icon": "letter",
           "description": "The red sales book of Casa Folia.",
-          "inscription": "Thursday, 5:00 PM: one long blue tube. Cash. 10% off."
+          "inscription": "Thursday, 5:00 PM: one long blue tube. Cash. 10% off. \"By Saturday!\""
         },
         "dialogue": {
           "place": "CASA FOLIA",
@@ -436,15 +445,15 @@
               "greeting": "Welcome to Casa Folia! Ask me!",
               "answers": {
                 "pay": {
-                  "line": "Cash. And a school card, for 10% off.",
+                  "line": "They paid cash, with a school card. 10% off.",
                   "thing": "cash and a school card"
                 },
                 "when": {
-                  "line": "Thursday at 5:00 PM. I close at six.",
-                  "thing": "Thursday, 5:00 PM"
+                  "line": "On Thursday at 5:00 PM. \"I need it by Saturday!\"",
+                  "thing": "Thursday, 5:00 PM, \"by Saturday\""
                 },
                 "card": {
-                  "line": "I didn't look closely. Sorry!",
+                  "line": "I didn't look. We close at six. So busy!",
                   "thing": "she did not look"
                 }
               }
@@ -561,9 +570,9 @@
             },
             {
               "id": "shell",
-              "label": "White card, gold shell, little drum",
-              "feedback": "Davi said blue, with a star.",
-              "altText": "a white card with a gold shell and a drum",
+              "label": "Blue card, gold shell, little drum",
+              "feedback": "Blue, yes. But Davi said a gold star.",
+              "altText": "A blue card. A gold shell and a drum.",
               "picture": "assets/seasons/season_10_rio/cases/case_03/card_shell.webp"
             }
           ]
@@ -622,21 +631,21 @@
         "transition": [
           "Duda pulls out her own card. The same one!",
           "\"That is our card. Estrela do Morro!\"",
-          "\"Only people of our school have one.\""
+          "\"Members and helpers of our school have one.\""
         ],
         "mapX": 0.4,
         "mapY": 0.3,
         "clue": {
           "title": "An Estrela do Morro Card",
           "value": "BLUE · GOLD STAR · LITTLE DRUM",
-          "note": "The buyer showed an Estrela do Morro card. Only people of the school have one.",
+          "note": "The buyer showed an Estrela do Morro card. Members and helpers of the school have one.",
           "symbol": "ticket"
         },
         "evidence": {
           "name": "The School Card",
           "icon": "ticket",
           "description": "A blue card with a gold star and a drum.",
-          "inscription": "Estrela do Morro. Only for people of the school."
+          "inscription": "Estrela do Morro. For members and helpers."
         },
         "hideOptionNames": true,
         "talk": {
@@ -651,15 +660,15 @@
               },
               {
                 "by": "speaker",
-                "text": "I have one too. Look!"
+                "text": "It's a member card. I have one too. Look!"
               },
               {
                 "by": "speaker",
-                "text": "Tourists don't have them. Only school people."
+                "text": "Helpers of our school get a special one."
               },
               {
                 "by": "detective",
-                "text": "So the buyer is someone of your school."
+                "text": "So the buyer is a member or a helper."
               }
             ]
           }
@@ -691,7 +700,7 @@
           },
           {
             "id": "school",
-            "label": "Someone of Estrela do Morro, on Thursday"
+            "label": "A member or helper of Estrela do Morro"
           },
           {
             "id": "marmoset",
@@ -752,23 +761,24 @@
         "\"Who bought that tube?\" she whispers."
       ],
       "letterIntro": "Your notes:",
-      "letter": "Casa Folia sells the same blue tube.\nOne was sold on Thursday at 5:00 PM.\nThe buyer showed an Estrela do Morro card.\nOnly school people have that card.\nThe swap at Urca Hill was on Saturday.\nThat is two days later.",
+      "letter": "Casa Folia sells the same blue tube.\nOne was sold on Thursday at 5:00 PM.\n\"I need it by Saturday!\"\nThe buyer showed an Estrela do Morro card.\nOnly school people have that card: members and helpers.\nThursday was two days before the swap at Urca Hill.",
       "question": "Who bought the second tube?",
       "hints": [
         "Who has an Estrela do Morro card?",
-        "Thursday, then the swap on Saturday. By chance, or planned?"
+        "\"By Saturday,\" then the swap on Saturday. By chance?"
       ],
       "successMessage": "Someone of Estrela do Morro planned it!",
       "transition": [
-        "Someone of the school planned the swap.",
+        "Someone close to the school planned the swap.",
         "They bought the tube two days before.",
         "And they had Bia's practice flag.",
-        "Dona Celeste: \"It lives at our hall. Rehearsal is tonight at seven!\""
+        "Celeste: \"It lives at our hall. Rehearsal is tonight!\"",
+        "\"Rehearsal is our practice for the parade.\""
       ],
       "mapX": 0.4,
       "mapY": 0.3,
       "evidence": {
-        "name": "Planned by Someone of the School",
+        "name": "Planned by Someone Close to the School",
         "icon": "key",
         "description": "Someone with our school card bought it on Thursday. The swap came two days later.",
         "inscription": "Not a tourist. Not by chance."
@@ -776,7 +786,7 @@
       "ending": [
         {
           "by": "speaker",
-          "text": "Someone of my own school? No!",
+          "text": "Someone close to my own school? No!",
           "speaker": "celeste_moreira",
           "portrait": "assets/seasons/season_10_rio/characters/celeste_base.webp"
         },
@@ -824,13 +834,13 @@
     ],
     "intro": [
       "Sunday morning. The parade is in seven days.",
-      "The Saara market is busy before Carnival.",
+      "Some Saara shops open this Sunday, before Carnival.",
       "Masks, feathers and sequins shine everywhere.",
       "The price sticker came from Casa Folia.",
       "Over one door hangs a big gold sun mask.",
       "Dona Rita waves you in. \"Bom dia!\""
     ],
-    "caseSummary": "Casa Folia sells the same blue tube. One was sold on Thursday at 5:00 PM. The buyer paid cash and showed a school card. It was blue, with a gold star and a drum. That is the Estrela do Morro card. Someone of the school planned the swap.",
+    "caseSummary": "Casa Folia sells the same blue tube. One was sold on Thursday at 5:00 PM. The buyer paid cash and showed a school card. It was for Saturday. It was blue, with a gold star and a drum. That is the Estrela do Morro card. Someone close to the school planned the swap.",
     "place": "THE SAARA MARKET",
     "keyWords": [
       "shop",
@@ -911,7 +921,7 @@
       "light": "불빛; 가벼운",
       "thursday": "목요일",
       "closed": "닫았다",
-      "close": "닫다",
+      "close": "가까운",
       "closing": "닫는",
       "cash": "현금",
       "card": "카드",
@@ -1010,12 +1020,15 @@
       "phone": "휴대폰",
       "apron": "앞치마",
       "grin": "활짝 웃음",
-      "help": "돕다"
+      "help": "돕다",
+      "helper": "돕는 사람",
+      "need": "필요하다",
+      "by": "~까지; ~ 옆에"
     }
   },
   "notes": [
     "Season 10 Case 03 (planned, not generated). Facts from CASE_CONTRACT.md: Casa Folia (gold sun mask over the door, Dona Rita) sold one long blue flag tube on Thursday at 5:00 PM, cash, 10% off with a blue school card with a gold star and a little drum (Estrela do Morro); Rita closes at 6:00 PM.",
-    "Gives: c1 THE SAME TUBE (M1), c2 THURSDAY 5:00 PM, A SCHOOL CARD (M2), c3 AN ESTRELA DO MORRO CARD (M3); e1 A New Blue Tube, e2 Rita's Sales Book, e3 The School Card (objects/school_card.webp), e4 Planned by Someone of the School.",
+    "Gives: c1 THE SAME TUBE (M1), c2 THURSDAY 5:00 PM, A SCHOOL CARD (M2), c3 AN ESTRELA DO MORRO CARD (M3); e1 A New Blue Tube, e2 Rita's Sales Book, e3 The School Card (objects/school_card.webp), e4 Planned by Someone Close to the School.",
     "Takes from Case 02: c2 and e2 (the price sticker), e4 (the swap). Nothing from further back: the wrong tube's look is said again in Rita's note.",
     "Rita did not read the card's word (FRIEND); Case 08 finds it on the receipt. Culture in the play: the Saara market before Carnival, masks, sequins, feather boas, Bom dia, Oi.",
     "Causal links: Case 02 (the sticker says Casa Folia) → M1 (search the back room: the same tube; the sales book) → M2 (the book shows one sale: who bought it? cash + school card) → M3 (which school card: Estrela do Morro) → final (someone of the school planned it) → Case 04 (the practice flag lives at the hall; rehearsal tonight)."

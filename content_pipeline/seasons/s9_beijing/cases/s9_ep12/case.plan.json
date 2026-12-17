@@ -51,14 +51,14 @@
             {
               "id": "bite",
               "label": "A bite at the top left",
-              "altText": "a square red print with a bite at the top left",
+              "altText": "a square print with a bite at the top left",
               "picture": "assets/seasons/season_09_beijing/objects/real_print.webp"
             },
             {
               "id": "bottom",
               "label": "A bite at the bottom right",
               "feedback": "A bite, yes. But which corner?",
-              "altText": "a square red print with a bite at the bottom right",
+              "altText": "a square print with a bite at the bottom right",
               "picture": "assets/seasons/season_09_beijing/cases/case_01/print_bottom.webp"
             }
           ]
@@ -276,36 +276,37 @@
               "pixels": {
                 "width": 1536,
                 "height": 1024
-              }
+              },
+              "measuredOn": "sha256:dec6a29435fd49864c01074387c03da9d12ff9d178dec7bcfe02cd73c881ce9a"
             },
             "crop": [
-              430,
-              30,
-              1110,
+              440,
+              210,
+              1210,
               975
             ],
             "sheet": {
               "corners": [
                 [
-                  498,
-                  150
+                  475,
+                  340
                 ],
                 [
-                  1050,
-                  150
+                  890,
+                  340
                 ],
                 [
-                  1050,
-                  912
+                  890,
+                  930
                 ],
                 [
-                  498,
-                  912
+                  465,
+                  930
                 ]
               ],
               "flat": [
                 340,
-                469
+                478
               ],
               "title": [
                 24,
@@ -363,36 +364,37 @@
               "pixels": {
                 "width": 1536,
                 "height": 1024
-              }
+              },
+              "measuredOn": "sha256:870ab8fcf9dd7afa64258e0300cadcb3b1e157e93251dba2985769eda5d322b3"
             },
             "crop": [
-              430,
-              30,
-              1110,
-              975
+              440,
+              240,
+              1140,
+              740
             ],
             "sheet": {
               "corners": [
                 [
-                  498,
-                  150
+                  510,
+                  270
                 ],
                 [
-                  1050,
-                  150
+                  780,
+                  272
                 ],
                 [
-                  1050,
-                  912
+                  778,
+                  695
                 ],
                 [
-                  498,
-                  912
+                  502,
+                  690
                 ]
               ],
               "flat": [
                 340,
-                469
+                529
               ],
               "title": [
                 24,
@@ -466,7 +468,7 @@
               },
               {
                 "by": "detective",
-                "text": "The seal was made by two friends."
+                "text": "Two friends made the seal together."
               }
             ]
           }
@@ -476,7 +478,10 @@
           "title": "TWO FRIENDS",
           "detail": "Wang Shan and Song He carved it together, long ago."
         }
-      }
+      },
+      "notes": [
+        "read off grid sheet grid_case_12_archive_card.webp and grid_case_12_family_notebook.webp (card: left part of the paper, clear of the pinned photo; notebook: the left page) on 2026-12-17"
+      ]
     },
     {
       "missionId": "s9_ep12_m3",
@@ -570,7 +575,7 @@
         "evidence": {
           "name": "The New Glass Case",
           "icon": "palace",
-          "description": "A small glass case for the seal, with the photo of two friends.",
+          "description": "The seal's glass case, with the photo of two friends.",
           "inscription": "Dragons of the Palace."
         },
         "explore": {
@@ -579,15 +584,16 @@
             "pixels": {
               "width": 1536,
               "height": 1024
-            }
+            },
+            "measuredOn": "sha256:095d28a290e75054f936c3846f151827ae9500af88c508732c2553e1d9417db6"
           },
           "place": "A hall of the Palace Museum",
           "task": "Look around. Find Lin's exhibition plan.",
           "nextTask": "Now tap the glass cases.",
           "missLine": "Nothing here. Find Lin's plan first.",
           "guideAt": [
-            154,
-            922
+            400,
+            960
           ],
           "spots": [
             {
@@ -597,15 +603,15 @@
               "label": "A plan on a stand",
               "areas": [
                 [
-                  61,
-                  410,
-                  276,
-                  768
+                  15,
+                  375,
+                  300,
+                  940
                 ]
               ],
               "mark": [
-                169,
-                584
+                155,
+                570
               ]
             },
             {
@@ -615,15 +621,15 @@
               "label": "An old red wall",
               "areas": [
                 [
-                  307,
-                  307,
-                  538,
-                  717
+                  305,
+                  215,
+                  650,
+                  440
                 ]
               ],
               "mark": [
-                415,
-                512
+                455,
+                330
               ],
               "line": "Palace walls, hundreds of years old."
             },
@@ -634,15 +640,15 @@
               "label": "Painted roof beams",
               "areas": [
                 [
-                  307,
+                  190,
                   0,
-                  1229,
-                  205
+                  1400,
+                  195
                 ]
               ],
               "mark": [
-                768,
-                102
+                760,
+                100
               ],
               "line": "Golden beams, painted blue and green."
             },
@@ -653,15 +659,15 @@
               "label": "Open doors to the snow",
               "areas": [
                 [
-                  1260,
-                  205,
-                  1521,
-                  717
+                  1020,
+                  195,
+                  1445,
+                  745
                 ]
               ],
               "mark": [
-                1382,
-                461
+                1230,
+                470
               ],
               "line": "Snow on the golden roofs outside."
             },
@@ -672,15 +678,15 @@
               "label": "Three cases on red stands",
               "areas": [
                 [
-                  614,
-                  358,
-                  1229,
-                  819
+                  305,
+                  445,
+                  925,
+                  905
                 ]
               ],
               "mark": [
-                922,
-                584
+                610,
+                620
               ],
               "requires": "plan",
               "lockedLine": "Three cases. Read Lin's plan first.",
@@ -692,9 +698,9 @@
               "label": "The floor",
               "areas": [
                 [
-                  384,
-                  870,
-                  1229,
+                  560,
+                  910,
+                  1500,
                   1024
                 ]
               ],
@@ -757,7 +763,10 @@
           "title": "A HOME FOR THE SEAL",
           "detail": "The seal sits by the photo of the two friends."
         }
-      }
+      },
+      "notes": [
+        "read off grid sheet grid_case_12_hall_explore.webp on 2026-12-17"
+      ]
     }
   ],
   "final": {
@@ -805,7 +814,7 @@
       "assetNeeds": [],
       "status": "ready",
       "notes": [
-        "The seven tiles are Dou Dou's banner letters, given in this case's missions: F and R (M1), I and E (M2), N, D and S (M3). The letter lists them by mission; the word is what Wang Shan and Song He were, and what the two families become: FRIENDS. Listed so they never spell the answer.",
+        "The seven tiles are Dou Dou's banner letters, given in this case's missions: F and R (M1), I and E (M2), N, D and S (M3). The letter lists the groups out of mission order (M3, M1, M2), with which mission gave each; the child puts them in the order given (M1, M2, M3). The word is what Wang Shan and Song He were, and what the two families become: FRIENDS.",
         "The season ends here."
       ]
     },
@@ -837,7 +846,8 @@
       "expressions": [
         "friends",
         "in the order"
-      ]
+      ],
+      "recallFrom": "s9_ep12_m3"
     },
     "play": {
       "title": "One Seal, Two Families",
@@ -848,7 +858,7 @@
         "\"Put my letters on it!\" she says."
       ],
       "letterIntro": "Dou Dou's banner letters:",
-      "letter": "After the prints: F and R.\nAfter the two papers: I and E.\nAfter the glass case: N, D and S.\nPut them in the order I gave them.\nIt is what Wang Shan and Song He were.",
+      "letter": "After the glass case: N, D and S.\nAfter the prints: F and R.\nAfter the two papers: I and E.\nPut them in the order I gave them.\nIt is what Wang Shan and Song He were.",
       "question": "What word goes on Dou Dou's banner? Use the seven tiles.",
       "hints": [
         "Every tile is used once.",

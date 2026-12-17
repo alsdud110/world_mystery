@@ -132,8 +132,8 @@
     "caseIds": [
       "s10_ep11"
     ],
-    "description": "Sérgio, stadium guard and Ana's brother (not a season character): M2 witness.",
-    "prompt": "Sérgio, a Brazilian man of about thirty-eight, tan skin, short black hair, Ana the ranger's brother, a friendly calm face, a yellow stadium guard vest over a white shirt, a small radio on his belt.",
+    "description": "Sérgio, a stadium guard (not a season character): M2 witness; Celeste called the stadium and he helps.",
+    "prompt": "Sérgio, a Brazilian man of about thirty-eight, tan skin, short black hair, a friendly calm face, a yellow stadium guard vest over a white shirt, a small radio on his belt.",
     "stylePreset": "character",
     "width": 1024,
     "height": 1536,
@@ -155,7 +155,7 @@
       "s10_ep11"
     ],
     "description": "M3's search: Marta's bag room with four empty places for the four bags.",
-    "prompt": "A long dim bag room under the concrete stands of a football stadium, seen from the counter. Upper left (8 to 40 percent of the width, 10 to 40 percent of the height), a top shelf with an empty space in the middle and a round wall clock with no numbers above it. Lower left (6 to 40 percent of the width, 62 to 92 percent of the height), a bottom shelf with an empty space. Middle front (44 to 70 percent of the width, 60 to 96 percent of the height), a wooden counter with a bell on it and an empty dark space under it. Right (76 to 96 percent of the width, 20 to 92 percent of the height), the inside of a door, with an empty floor space next to it. Other shelves have a few plain boxes. One dim lamp, quiet, never scary. No text, numbers or labels.",
+    "prompt": "A long dim bag room under the concrete stands of a football stadium, seen from the room's middle. Upper left (8 to 40 percent of the width, 10 to 40 percent of the height), a bare metal top shelf, empty, with a round wall clock with no numbers above it. Lower left (6 to 40 percent of the width, 62 to 92 percent of the height), a bare bottom shelf, empty. Middle front (44 to 70 percent of the width, 55 to 75 percent of the height), a wooden counter on four legs with a bell on its top, and an OPEN empty floor space under it between the legs (44 to 70 percent of the width, 76 to 96 percent of the height). Right (76 to 92 percent of the width, 15 to 80 percent of the height), a closed BLUE metal door, and to its left an empty patch of floor (70 to 78 percent of the width, 70 to 95 percent of the height). Middle shelves with a few plain closed cardboard boxes. One dim lamp, quiet, never scary. No text, numbers or labels. No bags, cases, trunks or drums anywhere (the game places the four bags itself).",
     "stylePreset": "rio_scene",
     "width": 1536,
     "height": 1024,
@@ -299,17 +299,21 @@
     "caseIds": [
       "s10_ep11"
     ],
-    "description": "e3's card picture: bag 18 on the top shelf.",
-    "prompt": "A long black zipped tripod bag lying on a metal shelf under a round wall clock with no numbers, a small plain white ticket tied to its handle. Plain light background. No letters or numbers.",
+    "description": "e3 Bag 18 (the discovery picture): a close-up of Leo's long black bag on the top shelf, its zip partly open, our blue lid with the gold star sticker showing.",
+    "prompt": "A close-up of a long black tripod bag lying on a high metal shelf in a dim room, lit by a torch beam; its zip is partly open and through it shows the round dark blue lid of a long royal-blue tube with one small shiny gold star sticker; a blank paper ticket tied to the strap. Plain dark background. No letters or numbers.",
     "stylePreset": "object",
     "width": 1024,
     "height": 1024,
     "transparent": false,
     "outputPath": "assets/seasons/season_10_rio/objects/bag_18.webp",
     "references": [
-      "s10_rio.asset.tripod_bag"
+      "s10_rio.asset.tripod_bag",
+      "s10_rio.asset.tube_with_sticker"
     ],
-    "status": "planned"
+    "status": "planned",
+    "notes": [
+      "e3's card and the M3 Discovery Moment picture (play.discovery.showEvidence): the child sees the lid and sticker, not only the narration (#38)."
+    ]
   },
   {
     "assetId": "s10_rio.asset.ev_confession",
