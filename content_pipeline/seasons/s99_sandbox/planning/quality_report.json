@@ -1,0 +1,210 @@
+{
+  "schemaVersion": 1,
+  "seasonId": "s99_sandbox",
+  "tool": "tool/season_planner/plan_season.dart check",
+  "counts": {
+    "ERROR": 12,
+    "WARNING": 10,
+    "INFO": 1
+  },
+  "summary": {
+    "bible": null,
+    "assets": null,
+    "generator": {
+      "run": false
+    },
+    "cases": 3,
+    "plannedCases": 12,
+    "acts": 3,
+    "missions": 10,
+    "finals": 3,
+    "puzzlesByKind": {
+      "text_choice": 3,
+      "order_sequence": 2,
+      "word_entry": 2,
+      "letter_tile_lock": 1,
+      "combo_dial_lock": 1,
+      "scene_explore_choose": 1,
+      "dark_room_search": 1,
+      "witness_compare": 1,
+      "picture_choice": 1
+    },
+    "puzzlesOnPictures": 4,
+    "finalsByKind": {
+      "letter_tile_lock": 1,
+      "combo_dial_lock": 1,
+      "text_choice": 1
+    },
+    "crossCaseClueInputs": 3,
+    "recallSteps": 0,
+    "evidenceLinks": 1,
+    "characters": 2,
+    "locations": 4,
+    "places": 7,
+    "picturesPending": 0,
+    "apiCalls": 0
+  },
+  "findings": [
+    {
+      "level": "ERROR",
+      "code": "case_missing",
+      "where": "cases/s99_ep04",
+      "source": "season",
+      "message": "no case.plan.json: the season has 12 cases"
+    },
+    {
+      "level": "ERROR",
+      "code": "case_missing",
+      "where": "cases/s99_ep05",
+      "source": "season",
+      "message": "no case.plan.json: the season has 12 cases"
+    },
+    {
+      "level": "ERROR",
+      "code": "case_missing",
+      "where": "cases/s99_ep06",
+      "source": "season",
+      "message": "no case.plan.json: the season has 12 cases"
+    },
+    {
+      "level": "ERROR",
+      "code": "case_missing",
+      "where": "cases/s99_ep07",
+      "source": "season",
+      "message": "no case.plan.json: the season has 12 cases"
+    },
+    {
+      "level": "ERROR",
+      "code": "case_missing",
+      "where": "cases/s99_ep08",
+      "source": "season",
+      "message": "no case.plan.json: the season has 12 cases"
+    },
+    {
+      "level": "ERROR",
+      "code": "case_missing",
+      "where": "cases/s99_ep09",
+      "source": "season",
+      "message": "no case.plan.json: the season has 12 cases"
+    },
+    {
+      "level": "ERROR",
+      "code": "case_missing",
+      "where": "cases/s99_ep10",
+      "source": "season",
+      "message": "no case.plan.json: the season has 12 cases"
+    },
+    {
+      "level": "ERROR",
+      "code": "case_missing",
+      "where": "cases/s99_ep11",
+      "source": "season",
+      "message": "no case.plan.json: the season has 12 cases"
+    },
+    {
+      "level": "ERROR",
+      "code": "case_missing",
+      "where": "cases/s99_ep12",
+      "source": "season",
+      "message": "no case.plan.json: the season has 12 cases"
+    },
+    {
+      "level": "WARNING",
+      "code": "story_unknown_name",
+      "where": "cases/s99_ep01 $.missions[1].puzzle.answerSpec.options[0].label",
+      "source": "season",
+      "message": "\"Mrs. Lee\" is no character of season.plan.json"
+    },
+    {
+      "level": "WARNING",
+      "code": "story_unknown_name",
+      "where": "cases/s99_ep02 $.missions[1].puzzle.answerSpec.options[2].feedback",
+      "source": "season",
+      "message": "\"Mrs. Lee\" is no character of season.plan.json"
+    },
+    {
+      "level": "ERROR",
+      "code": "prologue_missing",
+      "where": "season.plan.json $.prologue",
+      "source": "season",
+      "message": "the season opens with its opening: city, four cases, separate, question, bigger, promise, firstCase {picture, line} and four pieces (pictures of the manifest)"
+    },
+    {
+      "level": "WARNING",
+      "code": "en_long_sentence",
+      "where": "cases/s99_ep02 $.play.caseSummary",
+      "source": "englishHeuristic",
+      "message": "18 words: \"You followed his morning, the visitor book, the blue shel...\" (at most 15 for ages 8-12)"
+    },
+    {
+      "level": "WARNING",
+      "code": "en_long_sentence",
+      "where": "cases/s99_ep02 $.missions[0].play.clue.note",
+      "source": "englishHeuristic",
+      "message": "16 words: \"One number in each place: first the visitor book, then th...\" (at most 15 for ages 8-12)"
+    },
+    {
+      "level": "WARNING",
+      "code": "en_long_sentence",
+      "where": "cases/s99_ep03 $.play.caseSummary",
+      "source": "englishHeuristic",
+      "message": "20 words: \"You found it at lost property, with the Book of Maps insi...\" (at most 15 for ages 8-12)"
+    },
+    {
+      "level": "WARNING",
+      "code": "en_long_sentence",
+      "where": "cases/s99_ep03 $.missions[0].play.clue.note",
+      "source": "englishHeuristic",
+      "message": "18 words: \"The courier was taking the Book of Maps to the museum wit...\" (at most 15 for ages 8-12)"
+    },
+    {
+      "level": "WARNING",
+      "code": "en_hard_word",
+      "where": "cases/s99_ep03 $.missions[2].play.dialogue.deduction.readyLine",
+      "source": "englishHeuristic",
+      "message": "\"statements\" may be hard for ages 8-12: in the glossary, or a simpler word"
+    },
+    {
+      "level": "WARNING",
+      "code": "en_repeated",
+      "where": "cases/s99_ep01 $.synopsis[1]",
+      "source": "englishHeuristic",
+      "message": "\"but the reading room is locked.\" 3 times in the season (cases/s99_ep01 $.play.intro[1]; cases/s99_ep01 $.missions[2].play.transition[1]…)"
+    },
+    {
+      "level": "WARNING",
+      "code": "en_repeated",
+      "where": "cases/s99_ep01 $.missions[0].puzzle.answerSpec.options[0].feedback",
+      "source": "englishHeuristic",
+      "message": "\"read the note again.\" 4 times in the season (cases/s99_ep01 $.missions[0].play.hints[0]; cases/s99_ep02 $.missions[0].play.orderFeedback; cases/s99_ep03 $.missions[3].puzzle.answerSpec.options[2].feedback…)"
+    },
+    {
+      "level": "WARNING",
+      "code": "en_repeated",
+      "where": "cases/s99_ep01 $.missions[1].play.letter",
+      "source": "englishHeuristic",
+      "message": "\"he had a ladder.\" 3 times in the season (cases/s99_ep01 $.missions[1].play.transition[0]; cases/s99_ep01 $.missions[1].play.clue.note…)"
+    },
+    {
+      "level": "ERROR",
+      "code": "bible_missing",
+      "where": "planning/story_bible.json",
+      "source": "bible",
+      "message": "no story bible"
+    },
+    {
+      "level": "ERROR",
+      "code": "asset_manifest_missing",
+      "where": "assets.manifest.json",
+      "source": "assets",
+      "message": "no asset manifest"
+    },
+    {
+      "level": "INFO",
+      "code": "generator_skipped",
+      "where": "generate_season",
+      "source": "generator",
+      "message": "not run: the plans have errors to fix first"
+    }
+  ]
+}

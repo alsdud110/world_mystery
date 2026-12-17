@@ -12,6 +12,35 @@
 > Case 10 final is a number entry: bags go in 30 minutes before 4:00 PM →
 > 0330; Case 11 opens at 3:30 PM. Case 12 SAMBA letters are the shirts of
 > five drum kids who arrive one by one (no stickers).
+> **Codex review fixes (2026-12-17, second pass; the case plans win):**
+> Poster photo **Saturday 10:00 AM** on top (the van leaves at 9:00). Our real
+> tube has a **long white scratch** on its side (the new tube has none), so the
+> swap is proved by more than a sticker (Case 01 M3, Case 02 M1: changes =
+> lighter lid without sticker / scratch gone / paper under the bench; photos
+> `photo_0940` / `photo_0945`, masked edits). The price sticker says **80
+> reais**, its back is sticky and its **torn corner fits the wrong tube**.
+> Rita: the buyer said **"I need it by Saturday!"**. School cards: **members
+> AND helpers** have one (Case 03), printed **in Portuguese and English** for
+> visitors (Case 08). Case 04 final pictures are Celeste's photos from
+> Wednesday. Case 06 says only **"Bia did not buy the tube"** (e4 "Bia Did Not
+> Buy It — Two Keys"; the two witnesses are offered and accepted). Case 07
+> final: **Kauã saw the flag box full at 3:00 PM** when Tião got his drum; Tia Lu drove Bia
+> from the kiosk at 3:00 PM to Ipanema, where Bruno saw her from 3:20 PM (Tião lends the flag at 3:15 PM). Case 08: Rita recognises Leo from Kauã's photo;
+> Celeste saw Leo photograph at the hall on Friday; Kauã's next photo (9:41, not the Case 02 9:40 picture)
+> shows Leo in the kiosk window; "We found no flag here. What about his bag?".
+> Case 09: **first Corcovado train 8:00 AM** (no sunrise); Ana is only the
+> **Tijuca forest ranger** (no cousin, not at the Botanical Garden, no
+> brother); the tripod is explained; c1 NO BAG IN THE MUD; M3 = Sofia's
+> enlarged train photos (Lúcio saw the zip open a little) showing our lid on a
+> long blue tube; e3 Sofia's Photo; e4 Our Tube Is in the Long Black Bag (the
+> flag inside stays a question). Case 10: Leo's **job sheet** pinned to his
+> permit; **Kauã** hears "Tomorrow, 11:00 PM, at the parade. **Bring the money.
+> I will bring the old flag.**"; the bag rule is the **match organiser's rules on the back of Leo's job sheet** (Kauã's photo);
+> e2 What Kauã Heard. Case 11: Celeste calls the stadium, guard Sérgio helps;
+> "cameras only by the field"; ticket 18 or bag 18 both answer "not mine"; the
+> bag 18 card is the zip close-up shown at the discovery. Case 12 M2: **hold the
+> flag the right way up** (no copies); c2 THE RIGHT WAY UP; floats covered in
+> the place picture; ending "The buyer will never get our star."
 The people, places and acts are in `season.plan.json`; the base pictures in
 `planning/assets_base.json`. This file fixes what each case **gives** (clues
 `<caseId>_c1..c3`, one per mission m1..m3 in that order, and evidence
@@ -62,7 +91,7 @@ kinds may not change. If a fact must change, stop and report it to the lead.
     never "last week" / "next Sunday"); times always as 9:40 AM / 5:00 PM in
     text; a number_entry time is HHMM of the 12-hour time written in the text
     (5:00 PM → 0500) and the question says so ("Type four numbers. 9:40 is
-    0936."). Avoid number answers that are times when you can.
+    0940."). Avoid number answers that are times when you can.
 11. **CEO, new**: the causal link between missions and between cases must be
     clear to a child: every mission's `story` (or its `talk.before`) says
     **why we are here now** — what the previous mission found that leads
@@ -100,9 +129,9 @@ kinds may not change. If a fact must change, stop and report it to the lead.
   the same kind, new, **lid a lighter blue, no sticker**; it came from **Casa
   Folia**, whose **price sticker** Leo peeled off and dropped under the bench.
 - **Wednesday 7:00 PM** poster meeting at the hall: Celeste, Bia, Tião, Leo
-  plan "**Saturday 9:00 AM: the poster photo with the real flag on top of
+  plan "**Saturday 10:00 AM: the poster photo with the real flag on top of
   Sugarloaf**". Only these four knew.
-- **Thursday 3:00 PM**: Leo asks Tião for the practice flag "to test the light
+- **Thursday 3:15 PM** (Kauã saw the box full at 3:00): Leo asks Tião for the practice flag "to test the light
   for the poster. A surprise! Don't tell Bia." Tião opens the costume room with
   his key and gives it (Tião's secret, told in Case 08).
 - **Thursday 4:00 PM**: Leo photographs the practice flag on the **Selarón
@@ -113,7 +142,7 @@ kinds may not change. If a fact must change, stop and report it to the lead.
   (Saara market; **a big gold sun mask over the door**; owner **Dona
   Rita**), **cash**, and shows a **blue school card with a gold star and a
   little drum** (Estrela do Morro's card) for **10% off**. His card says
-  **FRIEND** (members' cards say MEMBER); Rita did not read it. Casa Folia
+  **FRIEND** (members' cards say MEMBER; helpers' cards FRIEND; all printed in Portuguese and English for visitors); Rita did not read it. Casa Folia
   closes at **6:00 PM**.
 - **Thursday 4:00–6:00 PM**: Bia teaches the free **kids' samba class on
   Ipanema beach by lifeguard post 9** (also on **Tuesdays**); Kauã is in it;
@@ -138,9 +167,9 @@ kinds may not change. If a fact must change, stop and report it to the lead.
   **Saturday (the day before the parade)**: 9:00 AM a photo job in the
   **Botanical Garden** (his photo permit at the garden office lists his day:
   "9:00 AM Botanical Garden; 4:00 PM Maracanã, photos of the big match"); at
-  4:00 PM he shoots the **big match at Maracanã** from the pitch side.
+  4:00 PM he shoots the **big match at Maracanã** from beside the field.
   **Maracanã press rule**: photographers take **cameras only** onto the
-  pitch side; **every big bag goes to the bag room** with a numbered ticket.
+  field; **every big bag goes to the bag room** with a numbered ticket.
   Leo's ticket: **number 18**.
 - **Leo's FRIEND card**: Celeste gave it to him as the poster photographer.
 - Final words (letters collected in the case's missions): Case 02 =
@@ -156,7 +185,7 @@ Saturday (8 days before the parade): Case 01 10:15 AM (top), Case 02 1:00 PM
 Carnival), 04 7:00 PM (rehearsal) · Monday: 05 9:00 AM (Copacabana) ·
 Tuesday: 06 4:00 PM (Ipanema, Bia's Tuesday class), sunset at Arpoador ·
 Wednesday: 07 10:00 AM (Selarón Steps, new poster shoot) · Thursday: 08 3:00
-PM (Santa Teresa) · Friday: 09 6:00 AM (Corcovado train, sunrise) ·
+PM (Santa Teresa) · Friday: 09 8:00 AM (Corcovado train, first train) ·
 Saturday (the day before the parade): 10 9:00 AM (Botanical Garden), 11 4:00
 PM (Maracanã) · Carnival Sunday: 12 10:00 PM (Sambadrome, parade 11:00 PM).
 February is summer in Rio: hot sun, beaches, Carnival everywhere.
@@ -377,7 +406,7 @@ Takes: 07_e4, 07_c2.
 - m1 **ET** speaker tiao_alves (santa_teresa_tram, on the yellow tram up to
   Leo's studio) — why: only Tião's key could open the room for Leo. Present
   07_e4 (Leo had it Thursday) and the key (re-said: "two keys"). `offered`
-  cards. Tião: "I gave it to Leo on Thursday at 3:00. He said: a surprise for
+  cards. Tião: "I gave it to Leo on Thursday at 3:15. He said: a surprise for
   the poster. Don't tell Bia." → c1 TIÃO'S SECRET; e1 Tião's Words.
 - m2 **S** (leo_studio; a dim corner of the studio is the search picture) —
   why: Leo shows the prints and goes to make coffee: "Make yourselves at
@@ -397,65 +426,63 @@ Takes: 07_e4, 07_c2.
   9:40, Kauã/Celeste say it again here).
 Act 2 ends: Leo did it. But the flag is not in his studio; Leo laughs: "No
 proof! Smile!" Where is it? The one thing he never puts down: his long black
-bag. He shoots the sunrise at Christ the Redeemer tomorrow.
+bag. He takes the first train to Christ the Redeemer tomorrow.
 Culture: the yellow tram (bondinho), Santa Teresa's artists.
 
 ### Case 09 "Above the Clouds" — Friday 6:00 AM, tijuca_train + redeemer_terrace
-Takes: 08_e4, 08_c2. New: Ana Lima (Duda's cousin, park ranger) rides the
+Takes: 08_e4, 08_c2. New: Ana Lima (Tijuca forest ranger, no relative) meets the
 train with the team to help watch Leo.
 - m1 **T** (tijuca_train) — why: Leo took the early train through the forest;
   did he open his bag on the way? At the forest stop, traces (his pocket
   tripod's three marks in the mud, a lens cap, toucan feather near ... ) →
   the one place they all point to: where he stood with the bag ON his back
   (never set down). Writer designs so the answer place is clear. → c1 HE
-  NEVER PUT THE BAG DOWN.
+  NO BAG IN THE MUD (only this mud).
 - m2 **W** (redeemer_terrace) — why: at the top, did anyone see inside the
   bag? Ana, the train guard Seu Lúcio, a tourist. Pair: "He never opened the
   long bag. He used a little tripod from his pocket." then: Ana: "The bag is
   longer than any tripod." → c2 THE BAG NEVER OPENS.
-- m3 **P** (redeemer_terrace) — why: the bag's side pocket slipped open in
-  the wind for a second; Kauã's... no: Ana's binoculars saw a round blue lid
-  with a small gold star sticker. Which lid did she see? (lid with gold star
-  sticker ✓ / lighter lid, no sticker / a black tripod leg end / a camera
-  lens cap). → c3 OUR LID IS IN HIS BAG; e3 its picture.
-- final **word_entry**-free: final **TC** — "Where is the Golden Star flag?"
-  ✓ in Leo's long black bag, in our own tube / ✗ in his studio (we looked) /
-  ✗ at Casa Folia / ✗ still at Urca Hill. Ana: "Nobody can open a private
-  bag without him. We must wait for the bag to leave his hands." → e4 THE
-  FLAG IS IN THE LONG BLACK BAG.
-To next: Leo, leaving: "Tomorrow: palms in the Botanical Garden!" Ana works
-there on Saturdays and will watch him. Culture: the red Corcovado train,
-Tijuca rainforest (toucans, marmosets), Christ the Redeemer (respectfully,
-the open arms over the city).
+- m3 **P** (redeemer_terrace) — why: Lúcio (M2 then) saw Leo's zip open a
+  little, something blue inside; Sofia rode that train and took photos. Four
+  of her photos, enlarged on one bag each (same framing): long black bag +
+  blue lid with gold star on a long blue tube ✓ / long black bag + black
+  tripod legs / long black bag + blue umbrella / red backpack + blue bottle
+  with a gold star. → c3 OUR TUBE IS IN HIS BAG; e3 Sofia's Photo (zip_star).
+- final **P** — "What is inside Leo's long black bag?" ✓ our old tube with the
+  star sticker / ✗ the new tube (Celeste has it) / ✗ the practice flag
+  (Celeste has it). → e4 OUR TUBE IS IN THE LONG BLACK BAG (is the flag inside?
+  a question until Case 11). Nobody may open a private bag without its owner.
+To next: Leo, leaving: "Tomorrow, the Botanical Garden!" The team goes too.
+Culture: the red Corcovado train (opens 8:00 AM), Tijuca rainforest (toucans,
+marmosets), Christ the Redeemer (respectfully, the open arms over the city).
 
 ### Case 10 "Palms and Giant Lilies" — Saturday 9:00 AM, royal_palms + lily_pond
 Takes: 09_e4, 09_c2.
-- m1 **E** (royal_palms) — why: find Leo's photo permit at the garden office
-  kiosk (Ana shows the way); look round the palm avenue; document = Leo's
-  permit ("Saturday: 9:00 AM Botanical Garden. 4:00 PM Maracanã, photos of
-  the big match."); choice: which gate/way he will leave by, or which
-  picture shows the place of his next job — keep it meaningful (e.g. choose
-  the stadium picture by the permit's words). → c1 LEO'S DAY; e1 Leo's
-  Photo Permit.
-- m2 **ET** speaker ana_lima (lily_pond) — why: Ana watched Leo at the lily
-  pond. `offered` cards. She heard him on the phone: "Tomorrow at 11:00 PM,
-  at the parade. I will bring the star." And her brother works at Maracanã:
-  "Photographers take cameras only to the pitch. Every big bag goes to the
-  bag room." → c2 THE CALL AND THE BAG RULE; e2 Ana's Notes.
-- m3 **O** (lily_pond) — why: put Leo's plan in order: 9:00 AM garden; 4:00
-  PM Maracanã, bag in the bag room; Sunday 11:00 PM parade, the buyer.
+- m1 **E** (royal_palms) — why: Leo said he shoots the garden today. The
+  garden office pins every photo permit on its board; Leo pinned his **job
+  sheet** to his ("9:00 AM Botanical Garden; 4:00 PM Maracanã, photos of the
+  big match"); Duda: Maracanã is the big round football stadium; choose the
+  stadium picture. → c1 LEO'S DAY; e1 Leo's Job Sheet.
+- m2 **ET** speaker kaua_silva (lily_pond) — why: Kauã followed Leo to the
+  pond (kids are not noticed). `offered` cards. He heard Leo on the phone:
+  "Tomorrow at 11:00 PM, at the parade. Bring the money. I will bring the old
+  flag." The bag rule is the match organiser's, on the back of Leo's job sheet ("Photographers go in
+  with cameras only. Every big bag goes to the bag room."). → c2 THE CALL AND
+  THE BAG RULE; e2 What Kauã Heard.
+- m3 **O** (lily_pond) — Leo's plan in order: Friday 9:30 AM Christ the
+  Redeemer; 9:00 AM garden; 4:00 PM Maracanã, photos of the match; Sunday 11:00 PM
+  parade, the buyer brings money (✗ "Leo opens his bag at the pond").
   → c3 ONE TIME WITHOUT THE BAG.
-- final **TC** — "When will the bag leave Leo's hands?" ✓ at Maracanã this
-  afternoon, in the bag room / ✗ at the parade / ✗ never / ✗ at the lily
-  pond. → e4 TODAY AT MARACANÃ.
-To next: go to Maracanã with Celeste and a stadium guard this afternoon.
-Culture: royal palms, giant water lilies, football in Rio.
+- final **N** — the match rules on the job sheet: big bags go in 30 minutes before work; job sheet
+  4:00 PM → **0330**. → e4 TODAY AT MARACANÃ.
+To next: Duda calls Celeste; Celeste calls the stadium and a guard (Sérgio)
+will help. Culture: royal palms, giant water lilies, football in Rio.
 
 ### Case 11 "The Big Match" — Saturday 4:00 PM, maracana_gate + maracana_bag_room
 Takes: 10_e4, 10_e2.
 - m1 **E** (maracana_gate) — why: find the bag room by the rules board at the
   press gate; look round the gate (fans, flags, the board); document = the
-  press rules ("Cameras only on the pitch side. All big bags: bag room, under
+  press rules ("Cameras only by the field. All big bags: bag room, under
   stand B, the blue door."); choose the door (blue door with bag sign ✓ ...,
   told apart by the words). → c1 THE BAG ROOM RULE; e1 The Press Rules.
 - m2 **W** (maracana_bag_room) — why: which bag is Leo's? Marta (bag room
@@ -466,7 +493,7 @@ Takes: 10_e4, 10_e2.
   why: find bag 18 by Marta's lines (ON the top shelf, NEXT TO the red
   drum case, UNDER the clock ...). → c3 BAG 18 FOUND; e3 Bag 18.
 - final **ET** speaker leo_vidal (maracana_bag_room, after the match, with
-  the guard and Celeste) — `offered` cards: show bag 18 / Ana's notes (the
+  the guard and Celeste) — `offered` cards: show bag 18 or ticket 18 / What Kauã Heard (the
   call) / the press rule → Leo opens it: our tube with the gold star sticker;
   he confesses (the buyer, the gallery, the swap at Urca at 9:40 by the kiosk).
   → e4 Leo's Confession.
@@ -504,24 +531,24 @@ the Sambadrome, floats, baianas, the flag bearer, the drums.
 | 02_c1..c3 | CHANGED BETWEEN 9:40 AND 9:45 · CASA FOLIA, SAARA MARKET · A BLUE HEADSCARF BY THE BENCH |
 | 02_e1..e4 | Kauã's Bench Photos · The Price Sticker · The Kiosk Man's Words · It Was a Swap |
 | 03_c1..c3 | THE SAME TUBE · THURSDAY 5:00 PM, A SCHOOL CARD · AN ESTRELA DO MORRO CARD |
-| 03_e1..e4 | A New Blue Tube · Rita's Sales Book · The School Card · Planned by Someone of the School |
+| 03_e1..e4 | A New Blue Tube · Rita's Sales Book · The School Card · Planned by Someone Close to the School |
 | 04_c1..c3 | THE BOX IS EMPTY · ONLY FOUR KNEW · THE PLAN STARTED ON WEDNESDAY |
 | 04_e1..e4 | The Empty Blue Box · Wednesday's Poster Plan · (writer) · Bia Must Answer Questions |
 | 05_c1..c3 | TIA LU'S KIOSK · BIA'S STORY · THE SALE WAS IN HER CLASS |
 | 05_e1..e4 | Tia Lu's Flyer · Bia's Story · (writer) · Check the Ipanema Class |
 | 06_c1..c3 | LIFEGUARD POST 9 · BIA WAS HERE AT 5:00 PM · SHE COULD NOT BE AT THE SHOP |
-| 06_e1..e4 | The Class Sheet · Two Witnesses · The Metro Map · Bia Is Cleared — Two Keys |
+| 06_e1..e4 | The Class Sheet · Two Witnesses · The Metro Map · Bia Did Not Buy It — Two Keys |
 | 07_c1..c3 | THE SHOOT ON THE STEPS · THE PRACTICE FLAG WAS HERE ON THURSDAY · THE MAN WITH THE LONG BLACK BAG |
 | 07_e4 | Leo Had the Practice Flag on Thursday |
 | 08_c1..c3 | TIÃO'S SECRET · THE CASA FOLIA RECEIPT · LEO'S THURSDAY DOES NOT MATCH |
 | 08_e4 | The Friend of the School Planned It |
-| 09_c1..c3 | HE NEVER PUT THE BAG DOWN · THE BAG NEVER OPENS · OUR LID IS IN HIS BAG |
-| 09_e4 | The Flag Is in the Long Black Bag |
+| 09_c1..c3 | NO BAG IN THE MUD · THE BAG NEVER OPENS · OUR TUBE IS IN HIS BAG |
+| 09_e4 | Our Tube Is in the Long Black Bag |
 | 10_c1..c3 | LEO'S DAY · THE CALL AND THE BAG RULE · ONE TIME WITHOUT THE BAG |
 | 10_e4 | Today at Maracanã |
 | 11_c1..c3 | THE BAG ROOM RULE · TICKET 18 · BAG 18 FOUND |
 | 11_e4 | Leo's Confession |
-| 12_c1..c3 | READY TO PARADE · THE REAL FLAG · THE WHOLE STORY |
+| 12_c1..c3 | READY TO PARADE · THE RIGHT WAY UP · THE WHOLE STORY |
 | 12_e4 | SAMBA |
 
 Unlisted e1–e3 are the case's choice (a thing seen in the case). **Every

@@ -54,7 +54,7 @@
     {
       "charId": "ana_lima",
       "name": "Ana Lima",
-      "role": "Park ranger of the Tijuca forest and the Botanical Garden",
+      "role": "Park ranger of the Tijuca forest",
       "firstCase": "s10_ep09"
     }
   ],
@@ -167,8 +167,15 @@
       "Every beat tells the truth."
     ],
     "firstCase": {
-      "picture": "assets/seasons/season_10_rio/objects/golden_star_flag.webp",
+      "picture": "assets/seasons/season_10_rio/objects/tube_with_sticker.webp",
       "line": "Your first case starts\non top of Sugarloaf."
+    },
+    "hero": {
+      "file": "assets/seasons/season_10_rio/cover/season10_prologue_night.webp",
+      "pixels": {
+        "width": 1024,
+        "height": 1536
+      }
     },
     "pieces": [
       "assets/seasons/season_10_rio/objects/practice_flag.webp",
@@ -381,10 +388,123 @@
       "locId": "sambadrome"
     }
   ],
+  "art": {
+    "cover": {
+      "file": "assets/seasons/season_10_rio/cover/season10_cover_rio.webp",
+      "pixels": {
+        "width": 1024,
+        "height": 1536
+      },
+      "archiveLook": [
+        0,
+        -0.1
+      ],
+      "crop": [
+        0,
+        0
+      ],
+      "push": [
+        0,
+        -0.1
+      ]
+    },
+    "map": {
+      "file": "assets/seasons/season_10_rio/locations/map/rio_map.webp",
+      "pixels": {
+        "width": 1536,
+        "height": 1024
+      },
+      "measuredOn": "sha256:7efd466d8e0137ff1176019ee3330d4c88a3fdc61e4765b5c577840ad999882b",
+      "landmarks": [
+        {
+          "locId": "sugarloaf",
+          "at": [
+            1300,
+            260
+          ]
+        },
+        {
+          "locId": "saara_market",
+          "at": [
+            430,
+            330
+          ]
+        },
+        {
+          "locId": "morro_estrela",
+          "at": [
+            990,
+            480
+          ]
+        },
+        {
+          "locId": "copacabana",
+          "at": [
+            1040,
+            790
+          ]
+        },
+        {
+          "locId": "ipanema",
+          "at": [
+            280,
+            860
+          ]
+        },
+        {
+          "locId": "selaron_steps",
+          "at": [
+            140,
+            650
+          ]
+        },
+        {
+          "locId": "santa_teresa",
+          "at": [
+            280,
+            520
+          ]
+        },
+        {
+          "locId": "corcovado",
+          "at": [
+            720,
+            300
+          ]
+        },
+        {
+          "locId": "botanical_garden",
+          "at": [
+            500,
+            690
+          ]
+        },
+        {
+          "locId": "maracana",
+          "at": [
+            700,
+            120
+          ]
+        },
+        {
+          "locId": "sambadrome",
+          "at": [
+            180,
+            230
+          ]
+        }
+      ]
+    },
+    "worldCity": {
+      "cityId": "rio",
+      "latitude": -22.91,
+      "longitude": -43.17
+    }
+  },
   "notes": [
     "Season 10, planned by Claude Code with tool/season_planner (PLAYBOOK.md) from the input 'Season 10, Rio de Janeiro'. Not released: not in SeasonCatalog.",
     "Every place's picture is planned in assets.manifest.json and not made yet.",
     "Every location is a real place in Rio except Morro da Estrela and its samba school Estrela do Morro (made up); Casa Folia, Tia Lu's kiosk, the buyer and every person are made up.",
-    "art (cover framing, map landmarks) is written by the season factory once the pictures are made."
+    "art.map landmarks read off the made rio_map.webp on its 50-pixel grid sheet (grid_map_rio_map.webp) on 2026-12-17: each location's drawing centre; the cover framing is still the factory's."
   ]
 }

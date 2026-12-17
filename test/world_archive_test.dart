@@ -432,7 +432,7 @@ void main() {
     final c = ProviderContainer(overrides: await testOverridesFor(await SharedPreferences.getInstance()));
     addTearDown(c.dispose);
     final files = c.read(seasonFilesProvider);
-    expect([for (final f in files) f.season.id], [SeasonIds.london, SeasonIds.paris, SeasonIds.seoul, SeasonIds.tokyo, SeasonIds.rome, SeasonIds.newyork, SeasonIds.cairo, SeasonIds.sydney]);
+    expect([for (final f in files) f.season.id], [SeasonIds.london, SeasonIds.paris, SeasonIds.seoul, SeasonIds.tokyo, SeasonIds.rome, SeasonIds.newyork, SeasonIds.cairo, SeasonIds.sydney, SeasonIds.beijing, SeasonIds.rio]);
     // Seoul, two files on, never names Paris while London is under way;
     // Tokyo, three on, never names Seoul; Rome, New York and Cairo neither.
     expect(files[2].unsealNote, 'Solve the season before it to unseal this file.');
@@ -448,7 +448,7 @@ void main() {
     expect(files[1].before!.id, SeasonIds.london);
     expect(files[2].before!.id, SeasonIds.paris);
     expect(files[3].before!.id, SeasonIds.seoul);
-    expect(files.last.before!.id, SeasonIds.cairo);
+    expect(files.last.before!.id, SeasonIds.beijing);
   });
 }
 

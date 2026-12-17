@@ -120,7 +120,7 @@
         "evidence": {
           "name": "Ling's Drawing",
           "icon": "frame",
-          "description": "Ling drew the man: a long grey coat and a black wool hat.",
+          "description": "Ling drew the man: a grey coat, a black hat.",
           "inscription": "New Year's Eve, 11 AM. He hummed opera."
         },
         "dialogue": {
@@ -233,7 +233,7 @@
             "retryLine": "Try another pair.",
             "thenGoal": "What else did they notice? Find out.",
             "thenHow": "Ask Old Fu and Ling.",
-            "doneLine": "A grey coat, a black hat, an opera song, 11 o'clock.",
+            "doneLine": "Grey coat, black hat, opera song, 11 o'clock.",
             "notesLine": "Your notes are full."
           }
         },
@@ -302,7 +302,8 @@
         "status": "awaitingAssets",
         "notes": [
           "A look round (ExploreScene) of Tao's room: Tao has gone. His note on the desk is the document: he went where Grandpa took him when he was sad, a long wall on the mountains with watchtowers and a cable car. The photo wall opens the choice of three of Grandpa's photos.",
-          "The wardrobe note says it plainly: no grey coat. Grandma (talk) says Tao cannot sing a note. Both go to the final."
+          "The wardrobe note says it plainly: no grey coat. Grandma (talk) says Tao cannot sing a note. Both go to the final.",
+          "Measured: read off grid sheet content_pipeline/asset_work/s9_beijing/review/grid_case_04_room_explore.webp on 2026-12-17."
         ]
       },
       "clueInputs": [
@@ -336,11 +337,11 @@
           "A folded note lies on his desk."
         ],
         "letterIntro": "Tao's note:",
-        "letter": "Grandma,\nI did not take your seal.\nI am going to Grandpa's place for sad days.\nA long wall on the mountains, with towers.\nWe rode the cable car up.\nGrandpa's tower is six towers past the cable car.\nI will come back soon.\nTao",
+        "letter": "Grandma,\nI did not take your seal.\nI am going to Grandpa's place for sad days.\nA long wall on the mountains, with towers.\nWe rode the cable car up.\nGrandpa's tower is six towers past the cable car.\nI will stay with my friend Kai near the wall.\nEvery morning I will sit by Grandpa's tower.\nI will come back soon.\nTao",
         "question": "Where did Tao go?",
         "hints": [
           "Read Tao's note on the desk. Then tap the photos.",
-          "Which photo shows a long wall with towers?"
+          "Which photo shows a long wall with watchtowers?"
         ],
         "successMessage": "The Great Wall!",
         "transition": [
@@ -368,15 +369,16 @@
             "pixels": {
               "width": 1536,
               "height": 1024
-            }
+            },
+            "measuredOn": "sha256:b4bc32a857306e241841ac5af518002d8bfae2aa779c89af08f17e37adedbf1f"
           },
           "place": "Tao's room",
           "task": "Look around the room. Find Tao's note.",
           "nextTask": "Now tap Grandpa's photos.",
           "missLine": "Nothing here. Find Tao's note first.",
           "guideAt": [
-            691,
-            922
+            700,
+            920
           ],
           "spots": [
             {
@@ -386,15 +388,15 @@
               "label": "A folded note on the desk",
               "areas": [
                 [
-                  77,
-                  461,
-                  461,
-                  768
+                  110,
+                  600,
+                  400,
+                  700
                 ]
               ],
               "mark": [
-                261,
-                614
+                195,
+                655
               ]
             },
             {
@@ -404,15 +406,15 @@
               "label": "An open wardrobe",
               "areas": [
                 [
-                  538,
-                  154,
-                  845,
-                  768
+                  570,
+                  30,
+                  865,
+                  760
                 ]
               ],
               "mark": [
-                691,
-                461
+                730,
+                400
               ],
               "line": "Red, green and blue clothes. No grey coat at all."
             },
@@ -423,15 +425,15 @@
               "label": "Shoes with red pompoms",
               "areas": [
                 [
-                  922,
-                  819,
-                  1152,
-                  983
+                  1060,
+                  740,
+                  1435,
+                  1005
                 ]
               ],
               "mark": [
-                1029,
-                901
+                1250,
+                880
               ],
               "line": "His lion dance shoes. He left them behind."
             },
@@ -442,15 +444,15 @@
               "label": "Old photos on the wall",
               "areas": [
                 [
-                  952,
-                  102,
-                  1475,
-                  461
+                  930,
+                  105,
+                  1360,
+                  400
                 ]
               ],
               "mark": [
-                1213,
-                276
+                1100,
+                260
               ],
               "requires": "note",
               "lockedLine": "Grandpa's old photos. Read Tao's note first.",
@@ -462,10 +464,10 @@
               "label": "The bed",
               "areas": [
                 [
-                  1198,
-                  563,
-                  1505,
-                  799
+                  870,
+                  465,
+                  1400,
+                  735
                 ]
               ],
               "line": "The bed is made. He left very early."
@@ -549,7 +551,7 @@
         "assetNeeds": [],
         "status": "ready",
         "notes": [
-          "A number read in words: the leaflet says the cable car goes up to Tower 14; Tao's note says Grandpa's tower is six towers past the cable car. 14 + 6 = 20.",
+          "A number read in words: the leaflet says the cable car goes up to Tower 14 and to walk towards the higher numbers; Tao's note says Grandpa's tower is six towers past the cable car. 14 + 6 = 20.",
           "Traps: 14 (the cable car), 08 (six before it), 16."
         ]
       },
@@ -583,7 +585,7 @@
           "Mei reads it out loud."
         ],
         "letterIntro": "The leaflet, and Tao's note:",
-        "letter": "MUTIANYU GREAT WALL\nThe cable car goes up to Tower 14.\nEvery tower on the wall has a number.\n\nTao's note says:\nGrandpa's tower is six towers past the cable car.\nWe always sat by its little pine tree.",
+        "letter": "MUTIANYU GREAT WALL\nThe cable car goes up to Tower 14.\nEvery tower on the wall has a number.\nFrom the cable car, walk towards the higher numbers.\n\nTao's note says:\nGrandpa's tower is six towers past the cable car.\nWe always sat by its little pine tree.",
         "question": "Which tower is Grandpa's tower? Type the number.",
         "hints": [
           "Find the cable car's tower on the leaflet.",
@@ -606,7 +608,7 @@
         "clue": {
           "title": "Tower Twenty",
           "value": "14 + 6 = TOWER 20",
-          "note": "Grandpa's tower is Tower 20, six towers past the cable car. A little pine grows by it.",
+          "note": "Grandpa's tower is Tower 20. It is six towers past the cable car. A little pine grows by it.",
           "symbol": "map"
         },
         "evidence": {
@@ -658,12 +660,12 @@
         "options": [
           {
             "id": "tao",
-            "label": "Tao bought the copy",
-            "feedback": "Tao has no grey coat, and he can't sing."
+            "label": "Yes, Tao surely bought the copy",
+            "feedback": "Not so sure. Tao has no grey coat, and he can't sing."
           },
           {
             "id": "borrowed",
-            "label": "Someone else bought it and used Tao's name"
+            "label": "Maybe not. Someone could use Tao's name"
           },
           {
             "id": "zhou",
@@ -675,8 +677,8 @@
       "assetNeeds": [],
       "status": "ready",
       "notes": [
-        "The turning point of Act 1: the buyer wore a long grey coat and hummed opera (c1); Tao has no grey coat (M2's wardrobe) and cannot sing (Grandma). So someone else bought the copy and gave Tao's name: a plan to blame Tao.",
-        "04→05: Tao is at Tower 20 of the Great Wall; the team goes tomorrow."
+        "The turning point of Act 1: the buyer wore a long grey coat and hummed opera (c1); Tao has no grey coat (M2's wardrobe) and cannot sing (Grandma). So the buyer may not be Tao: someone could have given Tao's name to blame him. The case only raises the doubt; Case 05's photo (Tao at Tower 20 at 11 AM) proves it.",
+        "04→05: Tao is at Tower 20 of the Great Wall (his note: he stays with Kai near the wall and sits by Grandpa's tower every morning); the team goes tomorrow to ask where he was at 11 AM."
       ]
     },
     "clueInputs": [
@@ -702,7 +704,7 @@
     "learning": {
       "dependency": "essential",
       "level": "application",
-      "objective": "메모(The buyer wore a long grey coat. Tao has no grey coat. Tao can't sing a note!)를 읽고, 다른 사람이 타오의 이름을 빌렸다는 결론을 고른다.",
+      "objective": "메모(The buyer wore a long grey coat. Tao has no grey coat. Tao can't sing a note!)를 읽고, 구매자가 타오가 아닐 수도 있다(누군가 이름을 빌렸을 수 있다)는 판단을 고른다.",
       "skill": "sentenceMeaning",
       "expressions": [
         "can't sing a note",
@@ -719,15 +721,15 @@
       ],
       "letterIntro": "Your notebook:",
       "letter": "The slip says the name Wang Tao.\nThe buyer wore a grey coat and a black hat.\nHe hummed an opera song.\nTao has no grey coat.\nGrandma: Tao can't sing a note!",
-      "question": "Who really bought the copy?",
+      "question": "Was the buyer really Tao?",
       "hints": [
-        "Compare the buyer with Tao.",
+        "The buyer used his name. Compare him with Tao.",
         "Clothes and singing. Do they match Tao?"
       ],
-      "successMessage": "Someone used Tao's name!",
+      "successMessage": "Maybe it was not Tao!",
       "transition": [
-        "Someone borrowed Tao's name.",
-        "But first, Tao must come home.",
+        "Maybe someone borrowed Tao's name.",
+        "Where was Tao at 11 AM? Only he can tell us.",
         "Tomorrow: Tower 20 on the Great Wall."
       ],
       "mapX": 0.44,
@@ -735,19 +737,19 @@
       "evidence": {
         "name": "A Borrowed Name",
         "icon": "key",
-        "description": "The buyer was not Tao. He used Tao's name.",
+        "description": "The buyer did not look like Tao. Maybe he used Tao's name.",
         "inscription": "Grey coat. Black hat. Hums opera."
       },
       "ending": [
         {
           "by": "speaker",
-          "text": "Not Tao? Oh, my poor boy!",
+          "text": "Maybe not Tao? Oh, my poor boy!",
           "speaker": "wang_nainai",
           "portrait": "assets/seasons/season_09_beijing/characters/nainai_base.webp"
         },
         {
           "by": "detective",
-          "text": "Someone borrowed his name. And planned it all.",
+          "text": "Maybe someone borrowed his name. We need proof.",
           "evidence": "s9_ep04_e4"
         },
         {
@@ -773,7 +775,7 @@
       "Find out what the buyer wore.",
       "Find where Tao went.",
       "Find Grandpa's tower.",
-      "Find out who really bought the copy."
+      "Find out if the buyer was really Tao."
     ],
     "intro": [
       "The third day of the New Year.",
@@ -781,7 +783,7 @@
       "Ling, Master Zhou's helper, sweeps the snow.",
       "She saw the man who picked up the copy."
     ],
-    "caseSummary": "At 11 AM on New Year's Eve, a man came. He wore a grey coat and a black hat. He hummed opera. Tao has no grey coat and can't sing. Someone borrowed his name. Tao has gone to Tower 20 on the Great Wall.",
+    "caseSummary": "At 11 AM on New Year's Eve, a man came. He wore a grey coat and a black hat. He hummed opera. Tao has no grey coat and can't sing. Maybe someone borrowed his name. Tao has gone to Tower 20 on the Great Wall.",
     "place": "LIULICHANG AND THE TEA HOUSE",
     "keyWords": [
       "coat",
@@ -826,6 +828,7 @@
       "hat": "모자",
       "heart": "마음, 심장",
       "helper": "도우미",
+      "higher": "더 높은",
       "hill": "언덕",
       "hook": "옷걸이 고리",
       "hum": "콧노래를 부르다",
@@ -857,6 +860,7 @@
       "planned": "계획했다",
       "pompom": "방울 술",
       "poor": "불쌍한",
+      "proof": "증거",
       "puffer": "패딩(puffer jacket 패딩 점퍼)",
       "pull": "당기다",
       "real": "진짜의",
@@ -873,12 +877,15 @@
       "show": "공연; 보여 주다",
       "sing": "노래하다",
       "slip": "쪽지, 전표(order slip 주문서)",
+      "stay": "머물다",
       "step": "계단",
       "stone": "돌",
       "street": "거리",
+      "surely": "분명히",
       "sweep": "쓸다",
       "tea": "차",
       "third": "세 번째의",
+      "towards": "~쪽으로",
       "tower": "망루, 탑",
       "trip": "여행",
       "truth": "진실",
@@ -886,6 +893,7 @@
       "voice": "목소리",
       "wall": "벽, 성벽(Great Wall 만리장성)",
       "wardrobe": "옷장",
+      "watchtowers": "망루(성벽 위 감시탑)",
       "wear": "입다",
       "wool": "털실, 양모",
       "wore": "입었다(wear의 과거)",

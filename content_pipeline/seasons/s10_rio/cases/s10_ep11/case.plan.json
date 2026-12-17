@@ -56,9 +56,10 @@
         ],
         "status": "awaitingAssets",
         "notes": [
-          "Played as a look round (ExploreScene) at the press gate. Why here: Case 10 found the one time Leo's bag leaves him: today at 3:30 PM at Maracanã. Sérgio, Ana's brother and a stadium guard, meets the team at the press gate (he is there because he works there; Ana asked him to help).",
+          "Played as a look round (ExploreScene) at the press gate. Why here: Case 10 found the one time Leo's bag leaves him: today at 3:30 PM at Maracanã. Sérgio, a stadium guard Celeste called, meets the team at the press gate (he is there because he works there; Ana asked him to help).",
           "The rules board (document) gives the rule again in this case's own words and the way to the bag room: under the stands, the blue door with a white bag sign. Choice pictures are door close-ups, not this place's picture: blue door + bag sign (right), blue door + ball sign, red door + bag sign. Told apart by colour AND sign together, never by colour alone.",
-          "Note spots: the stadium wall, a snack cart with biscoito, the fans with flags. Areas are where the prompt puts things; measure them on the made picture."
+          "Note spots: the stadium wall, a snack cart with biscoito, the fans with flags.",
+          "Areas, marks and guideAt read off grid sheet grid_case_11_gate_explore.webp on 2026-12-17: the blank rules board on its stand left, the round stadium wall behind, the blue snack cart with biscuit bags middle, the blue press door (the way in) right of the cart, the fans with flags right, the sky top right; guideAt on the paving bottom right; no two areas overlap."
         ]
       },
       "clueInputs": [
@@ -70,7 +71,7 @@
         {
           "ref": "s10_ep10_c2",
           "use": "textMention",
-          "note": "Every big bag goes to the bag room (Ana's brother)."
+          "note": "Every big bag goes to the bag room (the match rules on the back of Leo's job sheet)."
         }
       ],
       "clueOutputs": {
@@ -97,7 +98,7 @@
           "So where did his long bag go?"
         ],
         "letterIntro": "The board by the press gate says:",
-        "letter": "PRESS RULES\nPhotographers: cameras only on the pitch side.\nAll big bags go to the bag room.\nThe bag room is under the stands.\nLook for the blue door with a white bag sign.\nYou get a ticket with a number.",
+        "letter": "PRESS RULES\nPhotographers: cameras only by the field.\nAll big bags go to the bag room.\nThe bag room is under the stands.\nLook for the blue door with a white bag sign.\nYou get a ticket with a number.",
         "question": "Which door is the bag room?",
         "hints": [
           "Find the board by the gate first.",
@@ -129,15 +130,16 @@
             "pixels": {
               "width": 1536,
               "height": 1024
-            }
+            },
+            "measuredOn": "sha256:591410a97e36481c631ee9973316da8f605a6d882970814028646553d788eaca"
           },
           "place": "The press gate at Maracanã",
           "task": "Look around. Find the rules board.",
           "nextTask": "Now tap the way into the stadium.",
           "missLine": "Nothing here. Find the board by the gate.",
           "guideAt": [
-            760,
-            560
+            1100,
+            930
           ],
           "spots": [
             {
@@ -147,15 +149,15 @@
               "label": "A board on a stand by the gate",
               "areas": [
                 [
-                  90,
-                  410,
-                  370,
-                  880
+                  10,
+                  330,
+                  350,
+                  815
                 ]
               ],
               "mark": [
-                230,
-                640
+                190,
+                540
               ]
             },
             {
@@ -165,15 +167,15 @@
               "label": "The big round wall",
               "areas": [
                 [
-                  520,
-                  120,
-                  1010,
-                  510
+                  360,
+                  235,
+                  1050,
+                  410
                 ]
               ],
               "mark": [
-                760,
-                320
+                680,
+                330
               ],
               "line": "Maracanã is huge and round. The match starts soon."
             },
@@ -184,15 +186,15 @@
               "label": "A cart with bags of biscuits",
               "areas": [
                 [
-                  550,
-                  600,
-                  920,
-                  940
+                  555,
+                  615,
+                  900,
+                  900
                 ]
               ],
               "mark": [
-                735,
-                770
+                730,
+                740
               ],
               "line": "Biscoito! Round, crunchy biscuits. Rio loves them."
             },
@@ -203,15 +205,15 @@
               "label": "Fans waving flags",
               "areas": [
                 [
-                  1070,
-                  470,
-                  1330,
-                  920
+                  1205,
+                  460,
+                  1530,
+                  755
                 ]
               ],
               "mark": [
-                1200,
-                690
+                1360,
+                640
               ],
               "line": "Fans sing and wave flags. Nobody has a big bag."
             },
@@ -222,15 +224,15 @@
               "label": "The path to the stadium doors",
               "areas": [
                 [
-                  1350,
-                  200,
-                  1520,
-                  560
+                  925,
+                  415,
+                  1070,
+                  800
                 ]
               ],
               "mark": [
-                1435,
-                380
+                995,
+                620
               ],
               "requires": "board",
               "lockedLine": "Many doors inside. Which one? Read the board first.",
@@ -242,10 +244,10 @@
               "label": "The sky",
               "areas": [
                 [
+                  820,
                   0,
-                  0,
-                  500,
-                  300
+                  1530,
+                  220
                 ]
               ],
               "line": "Blue sky over the stadium. Find the board."
@@ -289,7 +291,7 @@
             "lines": [
               {
                 "by": "speaker",
-                "text": "Ana's brother Sérgio is a guard here."
+                "text": "I called the stadium. Sérgio, a guard, will help."
               },
               {
                 "by": "speaker",
@@ -350,7 +352,7 @@
         "status": "awaitingAssets",
         "notes": [
           "Played as a talk (DialogueScene) in the bag room (its place picture as background). Why here: M1 led through the blue door; many bags are here, so which one is Leo's?",
-          "Marta (bag room keeper), Lia (a TV camerawoman), Sérgio (guard, Ana's brother). Only Marta and Lia agree on the ticket: 18 (Marta wrote it; Lia had 17 and he came just after her). Sérgio did not see the ticket.",
+          "Marta (bag room keeper), Lia (a TV camerawoman), Sérgio (stadium guard). Only Marta and Lia agree on the ticket: 18 (Marta wrote it; Lia had 17 and he came just after her). Sérgio did not see the ticket.",
           "Heard after the deduction (then): Sérgio says bags stay until the match ends at 6:00 PM, and owners must show their ticket. Used in the final: Leo comes back after the match."
         ]
       },
@@ -482,7 +484,7 @@
               "title": "THE GUARD",
               "portrait": "assets/seasons/season_10_rio/characters/sergio_base.webp",
               "description": "a guard in a yellow vest",
-              "greeting": "Hi! Ana told me everything.",
+              "greeting": "Hi! Dona Celeste told me everything.",
               "answers": {
                 "bag": {
                   "line": "Many photographers left bags today.",
@@ -574,7 +576,9 @@
         "status": "awaitingAssets",
         "notes": [
           "Played as a search (InvestigationScene) of the dim bag room by Marta's shelf list (on, under, next to). Why here: M2 gave ticket 18; Marta's list says where each numbered bag sits. The four bags are cut-outs laid by the app. Nothing is opened: Sérgio says a bag is opened only with its owner (kid-safe, fair).",
-          "Two long bags (black, ticket 18; green, ticket 19) so the child reads 'black', not only 'long'. Lia's camera case (17) ties back to M2."
+          "Two long bags (black, ticket 18; green, ticket 19) so the child reads 'black', not only 'long'. Lia's camera case (17) ties back to M2.",
+          "Partly measured on grid sheet grid_case_11_bag_search.webp on 2026-12-17 (scene picture only; the find_*.webp cut-outs are not made yet, their pixels and width come later): the top shelf, bottom shelf, middle shelves, clock and counter top are measured. NOT measured, the picture cannot hold them: the counter is solid to the floor (no room UNDER it for the silver case), and the door on the right is green wood with no floor beside it (no blue door, no room NEXT TO it for the green bag). picture.measuredOn left unset until the picture is remade.",
+          "Measured on the remade bag room (open space under the counter, blue door with floor beside it): read off grid sheet content_pipeline/asset_work/s10_rio/review/grid_bag_v2.webp on 2026-12-18 by Claude."
         ]
       },
       "clueInputs": [
@@ -618,7 +622,7 @@
         "successMessage": "Bag 18: the long black bag!",
         "transition": [
           "Bag 18 sits on the top shelf.",
-          "Through the zip, a round blue lid shows.",
+          "Its zip is open a little. A round blue lid shows!",
           "A small gold star sticker shines on it!"
         ],
         "mapX": 0.5,
@@ -641,7 +645,8 @@
             "pixels": {
               "width": 1536,
               "height": 1024
-            }
+            },
+            "measuredOn": "sha256:8e3c5668f9ad4e71b9ca1d46304e7f6b55aaa9189381e804035cd2a2a46ed5ce"
           },
           "task": "Find the four bags on Marta's list.",
           "documentTitle": "MARTA'S SHELF LIST",
@@ -652,8 +657,8 @@
             "Sérgio turns on his torch."
           ],
           "guideAt": [
-            1100,
-            60
+            1000,
+            420
           ],
           "finds": [
             {
@@ -664,25 +669,25 @@
               "spot": "On the top shelf",
               "areas": [
                 [
-                  160,
-                  170,
-                  560,
-                  380
+                  20,
+                  150,
+                  440,
+                  300
                 ]
               ],
               "foundLine": "A long black bag. Its ticket says 18!",
               "picture": {
                 "file": "assets/seasons/season_10_rio/cases/case_11/find_black_bag.webp",
                 "pixels": {
-                  "width": 1024,
-                  "height": 1024
+                  "width": 902,
+                  "height": 386
                 }
               },
               "at": [
-                360,
-                290
+                230,
+                225
               ],
-              "width": 380
+              "width": 332
             },
             {
               "id": "drum_case",
@@ -692,25 +697,25 @@
               "spot": "On the bottom shelf",
               "areas": [
                 [
-                  160,
-                  650,
-                  500,
-                  930
+                  20,
+                  720,
+                  430,
+                  890
                 ]
               ],
               "foundLine": "A round red drum case. Ticket 16.",
               "picture": {
                 "file": "assets/seasons/season_10_rio/cases/case_11/find_drum_case.webp",
                 "pixels": {
-                  "width": 1024,
-                  "height": 1024
+                  "width": 716,
+                  "height": 714
                 }
               },
               "at": [
-                330,
-                800
+                225,
+                805
               ],
-              "width": 230
+              "width": 161
             },
             {
               "id": "camera_case",
@@ -720,25 +725,25 @@
               "spot": "Under the counter",
               "areas": [
                 [
-                  720,
-                  780,
-                  1030,
-                  970
+                  740,
+                  800,
+                  1100,
+                  990
                 ]
               ],
               "foundLine": "Lia's silver camera case. Ticket 17.",
               "picture": {
                 "file": "assets/seasons/season_10_rio/cases/case_11/find_camera_case.webp",
                 "pixels": {
-                  "width": 1024,
-                  "height": 1024
+                  "width": 696,
+                  "height": 578
                 }
               },
               "at": [
-                875,
-                880
+                920,
+                895
               ],
-              "width": 230
+              "width": 217
             },
             {
               "id": "green_bag",
@@ -748,25 +753,25 @@
               "spot": "Next to the door",
               "areas": [
                 [
-                  1160,
-                  600,
-                  1470,
-                  950
+                  1170,
+                  760,
+                  1325,
+                  1010
                 ]
               ],
               "foundLine": "A long bag, but green. Ticket 19.",
               "picture": {
                 "file": "assets/seasons/season_10_rio/cases/case_11/find_green_bag.webp",
                 "pixels": {
-                  "width": 1024,
-                  "height": 1024
+                  "width": 926,
+                  "height": 510
                 }
               },
               "at": [
-                1310,
-                800
+                1247,
+                885
               ],
-              "width": 300
+              "width": 147
             }
           ],
           "spots": [
@@ -774,10 +779,10 @@
               "label": "The clock",
               "areas": [
                 [
-                  260,
-                  20,
-                  460,
-                  150
+                  140,
+                  10,
+                  250,
+                  160
                 ]
               ],
               "line": "A round clock. The top shelf is just below it."
@@ -786,10 +791,10 @@
               "label": "The counter top",
               "areas": [
                 [
-                  680,
+                  700,
                   600,
-                  1075,
-                  760
+                  1160,
+                  750
                 ]
               ],
               "line": "A bell on the counter. The case is UNDER it."
@@ -798,10 +803,10 @@
               "label": "The door",
               "areas": [
                 [
-                  1180,
-                  200,
-                  1470,
-                  580
+                  1330,
+                  180,
+                  1480,
+                  770
                 ]
               ],
               "line": "The blue door. The green bag is NEXT TO it."
@@ -810,10 +815,10 @@
               "label": "The middle shelves",
               "areas": [
                 [
-                  100,
-                  420,
-                  600,
-                  600
+                  550,
+                  290,
+                  800,
+                  700
                 ]
               ],
               "line": "Plain boxes. Look at the top and the bottom shelf."
@@ -890,7 +895,7 @@
       {
         "ref": "s10_ep10_e2",
         "use": "talkPresent",
-        "note": "Shown for 'I only came for the match!': 'I will bring the star.'"
+        "note": "Shown for 'I only came for the match!': 'Bring the money. I will bring the old flag.'"
       },
       {
         "ref": "s10_ep11_e1",
@@ -906,6 +911,11 @@
         "ref": "s10_ep11_c3",
         "use": "answerDerivation",
         "note": "Bag 18: our blue lid with the gold star sticker."
+      },
+      {
+        "ref": "s10_ep11_e2",
+        "use": "talkPresent",
+        "note": "Shown for 'That one isn't mine!': ticket 18 (Bag 18 is also accepted)."
       }
     ],
     "clueOutputs": {
@@ -914,10 +924,10 @@
     "learning": {
       "dependency": "essential",
       "level": "application",
-      "objective": "레오의 변명(I only came for the match. My bag never left me. That is not my bag.)마다 맞는 증거(아나의 메모, 규칙판, 18번 가방)를 보여 주고, 그의 자백을 듣는다.",
+      "objective": "레오의 변명(I only came for the match. My bag never left me. That is not my bag.)마다 맞는 증거(카우아가 들은 전화 메모, 규칙판, 18번 가방)를 보여 주고, 그의 자백을 듣는다.",
       "skill": "sentenceMeaning",
       "expressions": [
-        "I will bring the star.",
+        "I will bring the old flag.",
         "All big bags go to the bag room.",
         "I am sorry."
       ]
@@ -931,11 +941,11 @@
         "He sees Dona Celeste. He stops smiling."
       ],
       "letterIntro": "Your notebook says:",
-      "letter": "Leo said: \"Tomorrow at 11:00 PM, at the parade.\"\n\"I will bring the star.\"\nAll big bags go to the bag room.\nBag 18: a long black bag, on the top shelf.\nThrough its zip: a blue lid with a gold star.",
+      "letter": "Leo said: \"Tomorrow at 11:00 PM, at the parade.\"\n\"Bring the money. I will bring the old flag.\"\nAll big bags go to the bag room.\nBag 18: a long black bag, on the top shelf.\nThrough its zip: a blue lid with a gold star.",
       "question": "Show Leo the proof.",
       "hints": [
         "Listen to each thing Leo says. Then open your notebook.",
-        "The call: Ana's notes. The rule: the board. The bag: 18."
+        "The call: what Kauã heard. The rule: the board. The bag: 18."
       ],
       "successMessage": "Leo tells the truth at last.",
       "transition": [
@@ -1030,11 +1040,11 @@
             "lines": [
               {
                 "by": "detective",
-                "text": "Ana heard your call: \"I will bring the star.\""
+                "text": "Kauã heard you: \"I will bring the old flag.\""
               },
               {
                 "by": "speaker",
-                "text": "The star? Er... a star player! For a photo!"
+                "text": "The old flag? Er... an old flag photo!"
               }
             ],
             "miss": "That card is not about Leo's phone call.",
@@ -1055,7 +1065,7 @@
             "lines": [
               {
                 "by": "detective",
-                "text": "Cameras only on the pitch side. Big bags come here."
+                "text": "Cameras only by the field. Big bags come here."
               },
               {
                 "by": "speaker",
@@ -1078,6 +1088,7 @@
             "id": "p_bag",
             "prompt": "Leo says: \"Many black bags are here. That one isn't mine!\"",
             "accepted": [
+              "s10_ep11_e2",
               "s10_ep11_e3"
             ],
             "lines": [
@@ -1100,7 +1111,7 @@
               "s10_ep11_e3",
               "s10_ep11_e1"
             ],
-            "tell": "Which card shows the bag on the top shelf?",
+            "tell": "Which card shows bag 18 is his?",
             "litAfter": 3,
             "requires": [
               "p_rule"
@@ -1186,15 +1197,15 @@
     "objectives": [
       "Find the bag room door.",
       "Find Leo's bag ticket.",
-      "Find bag 18 on the shelves.",
+      "Find Leo's bag on the shelves.",
       "Show Leo the proof."
     ],
     "intro": [
       "Saturday, 3:30 PM. One day before the parade.",
       "Maracanã is full of happy football fans.",
-      "Leo works on the pitch side today. Cameras only!",
+      "Leo works by the football field today. Cameras only!",
       "So his long bag must go to the bag room.",
-      "Ana's brother Sérgio, a guard, meets you at the gate.",
+      "Sérgio, a stadium guard, meets you at the gate.",
       "Dona Celeste and Kauã come too."
     ],
     "caseSummary": "At Maracanã, big bags go to the bag room. Marta and Lia agreed: Leo's bag had ticket 18. Bag 18 was on the top shelf. In its zip was our blue lid. At 6:00 PM, Leo came back. He opened the bag. Inside was the Golden Star flag. Leo told the truth.",
@@ -1219,7 +1230,6 @@
       "photographer": "사진작가",
       "camera": "카메라",
       "camerawoman": "여자 카메라 기사",
-      "pitch": "축구장 그라운드",
       "side": "옆, 쪽",
       "bag": "가방",
       "room": "방(bag room 가방 보관실)",
@@ -1331,7 +1341,6 @@
       "evidence": "증거",
       "card": "카드",
       "photographers": "사진작가들",
-      "brother": "남동생, 오빠",
       "behind": "~뒤에",
       "colour": "색깔",
       "found": "찾았다(find의 과거)",
@@ -1354,11 +1363,13 @@
       "nobody": "아무도 ~않다",
       "listen": "듣다",
       "school": "학교(여기서는 삼바 학교)",
-      "carnival": "카니발, 축제"
+      "carnival": "카니발, 축제",
+      "field": "경기장, 필드",
+      "old": "오래된"
     }
   },
   "notes": [
-    "Season 10 Case 11 (planned, not generated). Facts from CASE_CONTRACT.md: Saturday, the day before the parade, 4:00 PM, the big match at Maracanã; press rule: cameras only on the pitch side, every big bag goes to the bag room; Leo's ticket is number 18; inside bag 18 the school's tube with Bia's gold star sticker and the Golden Star flag; Leo confesses (the buyer, his gallery, the swap at Urca by the kiosk).",
+    "Season 10 Case 11 (planned, not generated). Facts from CASE_CONTRACT.md: Saturday, the day before the parade, 4:00 PM, the big match at Maracanã; press rule: cameras only by the field, every big bag goes to the bag room; Leo's ticket is number 18; inside bag 18 the school's tube with Bia's gold star sticker and the Golden Star flag; Leo confesses (the buyer, his gallery, the swap at Urca by the kiosk).",
     "Takes: s10_ep10_e4 (today at Maracanã), s10_ep10_c2 and s10_ep10_e2 (the call and the bag rule). Gives: c1 THE BAG ROOM RULE (M1), c2 TICKET 18 (M2), c3 BAG 18 FOUND (M3); e1 The Press Rules, e2 Ticket 18, e3 Bag 18, e4 Leo's Confession.",
     "Why each mission follows: M1 Leo went in with cameras only, so where is his bag? The board shows the bag room door; M2 many bags in the room: which ticket is Leo's?; M3 Marta's shelf list finds ticket 18; final at 6:00 PM (Sérgio's 'then') Leo comes back for his bag and is shown the proof. Transition: Celeste will check the flag before the parade (Case 12).",
     "Rio culture in the play: Maracanã on a big match day, fans' flags and songs, biscoito, 'Minha estrela!', 'Smile!'. The swap facts are re-said by Leo himself (clue distance <= 1)."

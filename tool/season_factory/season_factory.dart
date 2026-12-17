@@ -597,7 +597,9 @@ abstract final class SeasonFactory {
     final measure = unmeasured(dir);
     if (measure.isNotEmpty) {
       for (final (what, file) in measure) {
-        final sheet = '$work/review/grid_${file.split('/').last}';
+        // Its folder too: two cases may each have a hall_explore.webp.
+        final parts = file.split('/');
+        final sheet = '$work/review/grid_${parts[parts.length - 2]}_${parts.last}';
         Sheets.grid(file, sheet);
         say('measure', '$what\n           on $file: grid sheet $sheet (sha256 ${ContentHash.ofBytes(File(file).readAsBytesSync())})');
       }

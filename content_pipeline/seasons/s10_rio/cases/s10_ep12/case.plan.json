@@ -7,7 +7,7 @@
   "title": "The Golden Star Parades",
   "synopsis": [
     "Carnival Sunday at the Sambadrome.",
-    "Is the flag real, and can the school parade?"
+    "Can Bia carry the flag the right way?"
   ],
   "goal": "Check the flag and help Estrela do Morro parade.",
   "characters": [
@@ -60,7 +60,8 @@
         "notes": [
           "Played as a look round (ExploreScene) in the waiting area before the parade. Why here: at the end of Case 11 Celeste took the flag home to check it and asked everyone to meet her before the parade. Kauã runs up with her note (the document).",
           "The floats are under covers in the look round (a surprise for the crowd); the choice pictures show their fronts: gold star + blue waves (right), gold star + green leaves, silver moon + blue waves. Told apart by star/moon AND waves/leaves, never by colour alone.",
-          "The drum kids of Kauã's group wear one big letter each on their parade shirts (they spell the school's drum word when they stand in a row): the first two arrive at the float here, S and A (for the final). Areas are where the prompt puts things; measure them on the made picture."
+          "The drum kids of Kauã's group wear one big letter each on their parade shirts (they spell the school's drum word when they stand in a row): the first two arrive at the float here, S and A (for the final).",
+          "Areas, marks and guideAt read off grid sheet grid_case_12_floats_explore.webp on 2026-12-17: the baianas in white left, Kauã holding out the note in the middle, the drummers (one kneeling by his drum) right, the three covered floats at the back, confetti on the ground below the kneeling drummer; guideAt in the night sky; no two areas overlap."
         ]
       },
       "clueInputs": [
@@ -82,7 +83,7 @@
         "expressions": [
           "the float with the big gold star",
           "blue waves",
-          "by its front wheel"
+          "along its sides"
         ]
       },
       "play": {
@@ -95,15 +96,15 @@
           "Kauã runs up with a note."
         ],
         "letterIntro": "Dona Celeste's note:",
-        "letter": "Meet me at our float.\nIt has a big gold star on top.\nBlue waves run along its sides.\nBia waits by its front wheel.\nWe parade at 11:00 PM!",
+        "letter": "Meet me at our float.\nIt has a big gold star on top.\nBlue waves run along its sides.\nWe parade at 11:00 PM!",
         "question": "Which float is Estrela do Morro's?",
         "hints": [
           "Find Kauã and his note first.",
           "Look for two things: a gold star AND blue waves."
         ],
-        "successMessage": "The star float! Bia waves to you!",
+        "successMessage": "The star float! Bia waves by the front wheel!",
         "transition": [
-          "Bia waves by the front wheel.",
+          "Bia runs over to meet you.",
           "Kauã's drum kids wear one big letter each.",
           "Two kids stand by the float: S and A."
         ],
@@ -127,7 +128,8 @@
             "pixels": {
               "width": 1536,
               "height": 1024
-            }
+            },
+            "measuredOn": "sha256:f85b6b21b85f88ac816fb25f7eafc8297f21831464157409ad1106bb85c06fda"
           },
           "place": "Before the parade",
           "task": "Look around. Find Kauã and his note.",
@@ -145,15 +147,15 @@
               "label": "A boy with a little drum",
               "areas": [
                 [
-                  560,
-                  700,
-                  890,
-                  990
+                  575,
+                  465,
+                  875,
+                  995
                 ]
               ],
               "mark": [
-                725,
-                840
+                680,
+                700
               ]
             },
             {
@@ -163,15 +165,15 @@
               "label": "Women in wide white dresses",
               "areas": [
                 [
-                  60,
+                  0,
+                  355,
                   470,
-                  400,
-                  920
+                  1010
                 ]
               ],
               "mark": [
-                230,
-                690
+                220,
+                700
               ],
               "line": "The baianas spin in wide white skirts. So beautiful!"
             },
@@ -182,15 +184,21 @@
               "label": "Drummers in blue and white",
               "areas": [
                 [
-                  1110,
-                  410,
-                  1470,
-                  940
+                  1095,
+                  370,
+                  1536,
+                  1010
+                ],
+                [
+                  880,
+                  565,
+                  1095,
+                  870
                 ]
               ],
               "mark": [
-                1290,
-                670
+                1250,
+                700
               ],
               "line": "The bateria tunes the drums. Boom, boom!"
             },
@@ -201,15 +209,21 @@
               "label": "Three big covered floats",
               "areas": [
                 [
-                  470,
-                  90,
-                  1070,
-                  630
+                  480,
+                  100,
+                  1090,
+                  460
+                ],
+                [
+                  1090,
+                  100,
+                  1400,
+                  365
                 ]
               ],
               "mark": [
-                770,
-                360
+                790,
+                300
               ],
               "requires": "kaua",
               "lockedLine": "Three floats. Which is ours? Read the note first.",
@@ -221,10 +235,10 @@
               "label": "Confetti",
               "areas": [
                 [
-                  900,
-                  950,
-                  1100,
-                  1024
+                  880,
+                  880,
+                  1090,
+                  1020
                 ]
               ],
               "line": "Confetti everywhere! Find Kauã's note."
@@ -280,7 +294,7 @@
               },
               {
                 "by": "detective",
-                "text": "Then let's find our float."
+                "text": "Let's find the float with the big gold star."
               }
             ]
           }
@@ -302,48 +316,48 @@
         "engineTable": null,
         "missionType": "imageChoice",
         "answerSpec": {
-          "answer": "real",
+          "answer": "right",
           "options": [
             {
-              "id": "heart_top",
-              "label": "A red heart in the top left corner",
-              "feedback": "A heart, yes. But which corner? Read Celeste's words.",
-              "altText": "a red heart in the top left corner",
-              "picture": "assets/seasons/season_10_rio/cases/case_12/flag_heart_top.webp"
+              "id": "upside",
+              "label": "Wave on top, heart top left",
+              "feedback": "Upside down! The star must be on top.",
+              "altText": "Bia holds the flag upside down. The wave is above the star. The heart is top left.",
+              "picture": "assets/seasons/season_10_rio/cases/case_12/hold_upside.webp"
             },
             {
-              "id": "no_wave",
-              "label": "No white wave under the star",
-              "feedback": "Celeste says a white wave runs under the star.",
-              "altText": "no wave under the star",
-              "picture": "assets/seasons/season_10_rio/cases/case_12/flag_no_wave.webp"
+              "id": "back",
+              "label": "Star on top, heart bottom left",
+              "feedback": "The heart is on the wrong side. Read again.",
+              "altText": "Bia holds the flag. The star is on top. The heart is bottom left.",
+              "picture": "assets/seasons/season_10_rio/cases/case_12/hold_back.webp"
             },
             {
-              "id": "real",
-              "label": "A wave, and a heart bottom right",
-              "altText": "a wave, and a heart bottom right",
-              "picture": "assets/seasons/season_10_rio/objects/golden_star_flag.webp"
+              "id": "right",
+              "label": "Star on top, heart bottom right",
+              "altText": "Bia holds the flag. Star on top, wave under it. Heart bottom right.",
+              "picture": "assets/seasons/season_10_rio/cases/case_12/hold_right.webp"
             },
             {
-              "id": "no_heart",
-              "label": "No red heart at all",
-              "feedback": "Celeste's flag has a little red heart. Read her words.",
-              "altText": "a flag with no red heart",
-              "picture": "assets/seasons/season_10_rio/cases/case_12/flag_no_heart.webp"
+              "id": "side",
+              "label": "The flag on its side",
+              "feedback": "The star must be on top, the wave under it.",
+              "altText": "Bia holding the flag turned on its side",
+              "picture": "assets/seasons/season_10_rio/cases/case_12/hold_side.webp"
             }
           ]
         },
         "assetNeeds": [
-          "s10_rio.asset.c12_flag_heart_top",
-          "s10_rio.asset.c12_flag_no_wave",
-          "s10_rio.asset.golden_star_flag",
-          "s10_rio.asset.c12_flag_no_heart"
+          "s10_rio.asset.c12_hold_upside",
+          "s10_rio.asset.c12_hold_back",
+          "s10_rio.asset.c12_hold_right",
+          "s10_rio.asset.c12_hold_side"
         ],
         "status": "awaitingAssets",
         "notes": [
-          "A picture choice with names hidden. Why here: the kids' drum group made three copies of the flag for the kids' wing, all laid on the float's step with the real one, and Celeste wants to be sure Bia carries the real one. Celeste says the real flag's marks again (the facts of Case 01, re-said here; clue distance <= 1).",
-          "Right picture = the base objects/golden_star_flag.webp. The three kids' copies are drawn from it (references) and differ only by what Celeste's words name: the heart moved to the top left; no wave; no heart.",
-          "One more drum kid arrives with the flags: shirt M."
+          "A picture choice with names hidden. Why here: Celeste checked the recovered flag all night (Case 11's promise); now Bia must carry it the right way up. The heirloom is never mixed with copies.",
+          "Four pictures of Bia holding the same flag on its pole by the float, the same framing; only the flag's turn differs (upside down; mirrored, heart bottom left; right; on its side). Told apart by Celeste's words (star on top, wave under it, heart bottom right), never by colour alone.",
+          "One more drum kid arrives: shirt M."
         ]
       },
       "clueInputs": [
@@ -365,47 +379,48 @@
       "learning": {
         "dependency": "essential",
         "level": "application",
-        "objective": "셀레스치의 말(A white wave runs under the star. A little red heart is in the bottom right corner.)을 읽고 네 깃발 중 진짜 황금별 깃발을 고른다.",
+        "objective": "셀레스치의 말(The gold star must be on top. The little red heart is in the bottom right corner.)을 읽고, 비아가 깃발을 바르게 든 그림을 고른다.",
         "skill": "vocabulary",
         "expressions": [
+          "on top",
           "under the star",
-          "in the bottom right corner",
-          "sewn with gold thread"
+          "the bottom right corner",
+          "the right way up"
         ]
       },
       "play": {
-        "title": "Which Flag Is Real?",
+        "title": "The Right Way Up",
         "location": "BEFORE THE PARADE",
         "story": [
-          "Four blue flags lie on the float's step.",
-          "\"The kids made three copies,\" says Tião, proudly.",
-          "Celeste frowns. \"Bia must carry the real one!\""
+          "Celeste opens our tube by the float.",
+          "She checked the flag all night. It is ours.",
+          "\"Bia, hold it the right way up!\""
         ],
         "letterIntro": "Dona Celeste's words:",
-        "letter": "My mother sewed our flag in 1958.\nThe gold star is sewn with gold thread.\nA white wave runs under the star.\nA little red heart is in the bottom right corner.\nI sewed that heart on in 1990.",
-        "question": "Which one is the Golden Star flag?",
+        "letter": "Bia holds the flag up on its pole.\nThe gold star must be on top.\nThe white wave runs under the star.\nThe little red heart is in the bottom right corner.\nI sewed that heart on in 1990.",
+        "question": "Which way must Bia hold the flag?",
         "hints": [
-          "Check under the star. Then check the corners.",
-          "A wave under the star. A heart bottom right."
+          "Find the star first. It must be on top.",
+          "Then find the heart: bottom right."
         ],
         "successMessage": "The real Golden Star flag!",
         "transition": [
           "Celeste kisses the little red heart.",
-          "Bia lifts the flag onto its pole.",
+          "Bia lifts the flag high. The right way up!",
           "One more drum kid runs up. His shirt says M."
         ],
         "mapX": 0.42,
         "mapY": 0.3,
         "clue": {
-          "title": "The Real Flag",
-          "value": "WAVE UNDER THE STAR · HEART BOTTOM RIGHT · M",
-          "note": "The real flag has a sewn star and white wave. A red heart is bottom right. One more shirt: M.",
+          "title": "The Right Way Up",
+          "value": "STAR ON TOP · HEART BOTTOM RIGHT · M",
+          "note": "Bia holds the flag with the star on top. The heart is bottom right. One more shirt: M.",
           "symbol": "gem"
         },
         "evidence": {
-          "name": "The Golden Star, Checked",
+          "name": "The Golden Star, on Its Pole",
           "icon": "gem",
-          "description": "The real Golden Star flag on its pole, ready for Bia.",
+          "description": "Our Golden Star on its pole, the right way up.",
           "inscription": "Sewn star, white wave, red heart."
         },
         "hideOptionNames": true,
@@ -432,8 +447,8 @@
         },
         "discovery": {
           "type": "clueConfirmed",
-          "title": "THE GOLDEN STAR IS REAL",
-          "detail": "The wave and the heart are right. Bia can carry it."
+          "title": "THE RIGHT WAY UP",
+          "detail": "Star on top, heart bottom right. Bia can carry it."
         }
       }
     },
@@ -467,7 +482,7 @@
             },
             {
               "id": "lend",
-              "label": "Thursday, 3:00 PM · Tião lends Leo the practice flag"
+              "label": "Thursday, 3:15 PM · Tião lends Leo the practice flag"
             },
             {
               "id": "buy",
@@ -520,7 +535,7 @@
           "\"Let's hear the whole story once. In order.\""
         ],
         "letterIntro": "Leo's sorry letter to the school:",
-        "letter": "Dear Estrela do Morro,\nWednesday, 7:00 PM: I heard the poster plan.\nThursday, 5:00 PM: I bought a blue tube.\nThursday, 3:00 PM: Tião lent me the practice flag.\nEight days before the parade, I swapped the tubes.\nThe day before the parade, my bag sat in Maracanã.\nI am sorry.\nLeo",
+        "letter": "Dear Estrela do Morro,\nWednesday, 7:00 PM: I heard the poster plan.\nThursday, 5:00 PM: I bought a blue tube.\nThursday, 3:15 PM: Tião lent me the practice flag.\nEight days before the parade, I swapped the tubes.\nThe day before the parade, my bag sat in Maracanã.\nI am sorry.\nLeo",
         "question": "Put it in order. One card did not happen. Leave it out.",
         "hints": [
           "Find the day and the time on each line.",
@@ -657,7 +672,7 @@
         "\"Kauã! Line them up for our drum word!\" calls Tião."
       ],
       "letterIntro": "The five drum kids' shirts:",
-      "letter": "At the float: S and A.\nWith the flags: M.\nAfter the story: B and A.\nKauã says: \"It's the dance of Carnival!\"\n\"Stand in the order you came!\"",
+      "letter": "At the float: S and A.\nWith the flag: M.\nAfter the story: B and A.\nKauã says: \"It's the dance of Carnival!\"\n\"Stand in the order you came!\"",
       "question": "What word do the shirts make? Use the five tiles.",
       "hints": [
         "Use every tile one time.",
@@ -688,7 +703,7 @@
         },
         {
           "by": "speaker",
-          "text": "The buyer waited. Nobody came with the star.",
+          "text": "The buyer will never get our star.",
           "speaker": "duda_costa",
           "portrait": "assets/seasons/season_10_rio/characters/duda_base.webp"
         },
@@ -730,7 +745,7 @@
   "play": {
     "objectives": [
       "Find the star float.",
-      "Find the real Golden Star flag.",
+      "Help Bia hold the flag correctly.",
       "Put the whole story in order.",
       "Make Kauã's drum word."
     ],
@@ -742,7 +757,7 @@
       "\"Meet me at our float,\" Celeste said.",
       "Duda grabs your hand. \"Bora! The parade is at 11:00!\""
     ],
-    "caseSummary": "On Carnival Sunday, we met at the star float. Celeste checked the flag. Sewn star, white wave, red heart. It was the real Golden Star. Leo's letter told the whole story. At 11:00 PM, Bia carried the flag down the Sambadrome. SAMBA!",
+    "caseSummary": "On Carnival Sunday, we met at the star float. Celeste checked the flag all night. Bia held it the right way up. It was the real Golden Star. Leo's letter told the whole story. At 11:00 PM, Bia carried the flag down the Sambadrome. SAMBA!",
     "place": "THE SAMBADROME",
     "keyWords": [
       "float",
@@ -795,7 +810,7 @@
       "heart": "하트; 심장",
       "corner": "모서리, 구석",
       "bottom": "아래쪽",
-      "top": "위쪽",
+      "top": "위, 꼭대기",
       "right": "오른쪽",
       "left": "왼쪽",
       "copy": "복사본, 따라 만든 것",
@@ -904,7 +919,9 @@
       "shirts": "셔츠들",
       "row": "줄",
       "mixed": "섞인(mixed up 뒤죽박죽)",
-      "line": "줄 세우다(line up)"
+      "line": "줄 세우다(line up)",
+      "upside": "위쪽 면(upside down 거꾸로)",
+      "way": "방향, 방법"
     }
   },
   "notes": [

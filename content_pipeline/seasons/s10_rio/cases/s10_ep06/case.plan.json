@@ -59,7 +59,7 @@
           "The three choice pictures are the same tower view; each differs by what the sign names: a surfboard but no flag; a surfboard and a flag (the answer); a flag and a rescue ring but no surfboard. Never by colour.",
           "Why here: Case 05's final: Bia's story must be checked at Ipanema; the lifeguard who signs her class sheet is the first to ask.",
           "Gives e1 The Class Sheet: Bruno shows it after the tower is found (transition).",
-          "UNMEASURED: areas, marks and guideAt are where c06_beach_explore's prompt puts things; measure them on the made picture."
+          "Measured: read off grid sheet content_pipeline/asset_work/s10_rio/review/grid_case_06_beach_explore.webp on 2026-12-17."
         ]
       },
       "clueInputs": [
@@ -125,7 +125,8 @@
             "pixels": {
               "width": 1536,
               "height": 1024
-            }
+            },
+            "measuredOn": "sha256:16fcf70be0e7b10329ebec62763619a6130a92be4e19e6602d1ece3d842fd14b"
           },
           "place": "Ipanema beach",
           "task": "Look around the beach. Find the class sign.",
@@ -143,15 +144,15 @@
               "label": "A small chalkboard in the sand",
               "areas": [
                 [
-                  140,
-                  620,
-                  360,
-                  900
+                  195,
+                  710,
+                  395,
+                  895
                 ]
               ],
               "mark": [
-                250,
-                760
+                300,
+                740
               ]
             },
             {
@@ -161,17 +162,17 @@
               "label": "Kids dancing on the sand",
               "areas": [
                 [
-                  420,
-                  560,
-                  860,
-                  900
+                  400,
+                  455,
+                  740,
+                  705
                 ]
               ],
               "mark": [
-                640,
-                730
+                570,
+                580
               ],
-              "line": "Bia's kids dance samba. Kauã waves his drum!"
+              "line": "Bia's kids dance samba on the sand!"
             },
             {
               "id": "chico",
@@ -180,15 +181,15 @@
               "label": "A man with two metal drums",
               "areas": [
                 [
-                  1220,
+                  965,
                   480,
-                  1420,
-                  860
+                  1260,
+                  890
                 ]
               ],
               "mark": [
-                1320,
-                670
+                1110,
+                650
               ],
               "line": "\"Mate! Limão!\" He sells cold tea here every day."
             },
@@ -199,15 +200,15 @@
               "label": "Two hills at the end of the beach",
               "areas": [
                 [
-                  60,
-                  120,
-                  420,
-                  380
+                  90,
+                  50,
+                  580,
+                  350
                 ]
               ],
               "mark": [
-                240,
-                250
+                320,
+                180
               ],
               "line": "The Two Brothers hills. The towers are on the sand."
             },
@@ -218,15 +219,15 @@
               "label": "Lifeguard towers along the beach",
               "areas": [
                 [
-                  880,
-                  220,
-                  1200,
-                  560
+                  930,
+                  335,
+                  1195,
+                  475
                 ]
               ],
               "mark": [
-                1040,
-                390
+                1060,
+                410
               ],
               "requires": "sign",
               "lockedLine": "Three towers. Which one? Read the class sign first.",
@@ -238,10 +239,10 @@
               "label": "The sea",
               "areas": [
                 [
-                  460,
-                  0,
-                  1536,
-                  200
+                  600,
+                  360,
+                  920,
+                  450
                 ]
               ],
               "line": "Big blue waves. Look on the sand."
@@ -304,7 +305,10 @@
           "detail": "Bruno signed it: Thursday, 4:00 to 6:00 PM. But was Bia really there?",
           "showEvidence": true
         }
-      }
+      },
+      "notes": [
+        "Areas, marks and guideAt read off grid sheet grid_case_06_beach_explore.webp on 2026-12-17: the blank chalkboard bottom left, the four dancing kids, the tea seller with his two metal drums, the Two Brothers hills top left, the three lifeguard towers at the water; the sea is the 'others' area; guideAt in the sky; no two areas overlap."
+      ]
     },
     {
       "missionId": "s10_ep06_m2",
@@ -584,11 +588,11 @@
         "story": [
           "Bia was here at 5:00. Her class ended at 6:00.",
           "Duda frowns. \"What if Rita wrote the wrong time?\"",
-          "\"Could Bia get to the shop after class?\""
+          "\"Could Bia get there after class? Or too late?\""
         ],
         "letterIntro": "Your notes, and the metro times:",
         "letter": "Bia's class ended at 6:00 PM.\nThe metro from Ipanema to the Saara takes 40 minutes.\nCasa Folia closes at 6:00 PM.",
-        "question": "What time could Bia get to Casa Folia? Type four numbers. 6:00 is 0600.",
+        "question": "What is the earliest Bia could get to Casa Folia? Type four numbers. 6:00 is 0600.",
         "hints": [
           "Start at 6:00 PM, when the class ended.",
           "Add 40 minutes to 6:00."
@@ -597,7 +601,7 @@
         "transition": [
           "At 6:40 PM, Casa Folia was closed.",
           "The tube was sold at 5:00 PM.",
-          "Bia could not buy it. She did not plan the swap."
+          "So Bia did not buy the tube."
         ],
         "feedback": {
           "0600": "At 6:00 the class ended. Now add the metro.",
@@ -612,7 +616,7 @@
         "clue": {
           "title": "She Could Not Be at the Shop",
           "value": "CLASS ENDS 6:00 + METRO 40 MIN = 6:40",
-          "note": "Bia could reach the shop at 6:40 PM at the earliest. It closed at 6:00.",
+          "note": "After class, Bia could reach the shop at 6:40. It closed at 6:00.",
           "symbol": "train"
         },
         "evidence": {
@@ -649,7 +653,7 @@
       "notes": [
         "A talk in which evidence is shown (TalkScene) on Arpoador rock at sunset (the place picture as background), after the class. Bia asks if Bruno signed her sheet (show e1) and if they still think it was her (show e3, or e2). Every present has offered cards (2–3).",
         "Then she tells what clears the way forward: only two keys open her costume room, hers (it never leaves her neck) and Mestre Tião's (on his whistle cord). Tomorrow Tião's drum kids play at the Selarón Steps for the new poster, with Leo.",
-        "Gives e4 BIA IS CLEARED — TWO KEYS (red herring cleared). Why here: m3 showed she could not buy the tube; the practice flag still left her locked room, so who else had a key?",
+        "Gives e4 BIA DID NOT BUY IT — TWO KEYS (the buying is cleared; her Saturday is explained by Leo in Case 08). Why here: m3 showed she could not buy the tube; the practice flag still left her locked room, so who else had a key?",
         "Rio culture: people clap the sunset on Arpoador rock."
       ]
     },
@@ -707,7 +711,7 @@
       "question": "Who else could open Bia's costume room?",
       "hints": [
         "Show Bia the class sheet first.",
-        "Then show the card about 6:40 PM."
+        "Then show the card with the two witnesses."
       ],
       "successMessage": "Only two keys: Bia's and Tião's!",
       "transition": [
@@ -720,7 +724,7 @@
       "mapX": 0.33,
       "mapY": 0.86,
       "evidence": {
-        "name": "Bia Is Cleared — Two Keys",
+        "name": "Bia Did Not Buy It — Two Keys",
         "icon": "key",
         "description": "Bia could not buy the tube. Only two keys open her costume room.",
         "inscription": "Bia's key: on her neck. Tião's key: on his whistle cord."
@@ -754,7 +758,7 @@
               },
               {
                 "by": "speaker",
-                "text": "Mine never leaves my neck. Look!"
+                "text": "Mine is on my neck. It never leaves me!"
               },
               {
                 "by": "speaker",
@@ -815,32 +819,32 @@
           },
           {
             "id": "p_clear",
-            "prompt": "Bia asks: \"Do you still think it was me?\"",
+            "prompt": "Bia asks: \"Do you still think I bought the tube?\"",
             "accepted": [
-              "s10_ep06_e3",
-              "s10_ep06_e2"
+              "s10_ep06_e2",
+              "s10_ep06_e3"
             ],
             "lines": [
               {
                 "by": "detective",
-                "text": "At 5:00 PM you were dancing here."
+                "text": "At 5:00 PM, Bruno and Chico saw you here."
               },
               {
                 "by": "detective",
-                "text": "At 6:40 the shop was closed. It was not you."
+                "text": "So you did not buy the tube."
               },
               {
                 "by": "speaker",
                 "text": "Obrigada! I was so scared."
               }
             ],
-            "miss": "That card does not show where Bia was.",
+            "miss": "That card does not show where Bia was at 5:00.",
             "offered": [
-              "s10_ep06_e3",
+              "s10_ep06_e2",
               "s10_ep05_e4",
               "s10_ep06_e1"
             ],
-            "tell": "Show the card that says 6:40 PM.",
+            "tell": "Show the card with the two witnesses.",
             "requires": [
               "p_class"
             ]
@@ -863,7 +867,7 @@
         },
         {
           "by": "detective",
-          "text": "Bia is cleared. Only one other key is left.",
+          "text": "Bia did not buy the tube. One other key is left.",
           "evidence": "s10_ep06_e4"
         },
         {
@@ -905,7 +909,7 @@
       "Bia said she was here on Thursday at 5:00 PM.",
       "Duda nods. \"Let's check it, step by step.\""
     ],
-    "caseSummary": "Bruno at post 9 signed Bia's class sheet. Bruno and Seu Chico saw Bia here at 5:00 PM. The class ended at 6:00 PM. The metro to the Saara takes 40 minutes. Bia could reach the shop at 6:40 at the earliest. It was closed. Bia is cleared. Only two keys open her room: hers and Tião's.",
+    "caseSummary": "Bruno at post 9 signed Bia's class sheet. Bruno and Seu Chico saw Bia here at 5:00 PM. The class ended at 6:00 PM. The metro to the Saara takes 40 minutes. Bia could reach the shop at 6:40 at the earliest. It was closed. She did not buy it. Only two keys open her room: hers and Tião's.",
     "place": "IPANEMA BEACH",
     "keyWords": [
       "lifeguard",
@@ -1101,7 +1105,7 @@
   "notes": [
     "Season 10 Case 06 (planned, not generated). Facts from CASE_CONTRACT.md: Bia's free kids' samba class on Ipanema beach by lifeguard post 9, Tuesdays and Thursdays 4:00 to 6:00 PM; lifeguard Bruno signs the class sheet; Seu Chico the mate seller; Kauã is in the class; Ipanema to the Saara by metro takes 40 minutes; Casa Folia sold the tube on Thursday at 5:00 PM and closes at 6:00 PM; two keys open the costume room (Bia's, Tião's on his whistle cord); tomorrow (Wednesday) the drum kids play at the Selarón Steps for Leo's new poster.",
     "Takes: s10_ep05_e4 (m1), s10_ep05_c3 (m2, m3), s10_ep05_e2 (final; offered). Gives: c1 LIFEGUARD POST 9, c2 BIA WAS HERE AT 5:00 PM, c3 SHE COULD NOT BE AT THE SHOP; e1 The Class Sheet, e2 Two Witnesses, e3 The Metro Map, e4 Bia Is Cleared — Two Keys.",
-    "The red herring is cleared here (Act 2). Tião is named only as the other key holder; nothing says he took the flag (his secret is Case 08's).",
+    "The red herring did not buy the tube (Act 2); she is fully cleared in Case 08, when Kauã's photo puts Leo at the kiosk. Tião is named only as the other key holder; nothing says he took the flag (his secret is Case 08's).",
     "Rio culture in the play: Ipanema's lifeguard posts, mate sellers ('Mate! Limão!'), corn on the beach, the Two Brothers hills, kids' samba, clapping the sunset on Arpoador rock, the metro, 'Obrigada'.",
     "06→07 handoff: Bia's words in the final: Tião's drum kids play at the Selarón Steps tomorrow, where Leo shoots the new poster with the practice flag."
   ]

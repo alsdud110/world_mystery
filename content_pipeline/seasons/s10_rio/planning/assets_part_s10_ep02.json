@@ -1,51 +1,52 @@
 [
   {
-    "assetId": "s10_rio.asset.c02_photo_0936",
+    "assetId": "s10_rio.asset.c02_photo_0940",
     "type": "scene",
     "use": "puzzle",
-    "subject": "s10_rio.c02_photo_0936",
+    "subject": "s10_rio.c02_photo_0940",
     "caseIds": [
       "s10_ep02"
     ],
-    "description": "M1's 'before': Kauã's 9:40 AM photo: marmosets on the railing, the bench behind with our tube (gold star on the lid).",
-    "prompt": "A child's phone photo at Urca Hill terrace on a sunny morning, seen straight on: in the upper part, three small grey marmoset monkeys with white ear tufts sitting on a wooden railing over green trees, the round Sugarloaf peak far behind. In the lower middle, a long wooden bench. On the bench lies a long royal-blue tube with its round lid at the left end (21 to 31 percent of the width, 53 to 66 percent of the height): on the flat face of the lid, one small shiny gold star sticker. A black carrying strap lies flat ON TOP of the tube along the bench (40 to 58 percent of the width, 60 to 70 percent of the height). Under the bench on the right, plain stone ground with one green leaf and nothing on it (65 to 75 percent of the width, 80 to 90 percent of the height). No people. No text, letters or numbers anywhere.",
+    "description": "M1's 'before': Kauã's 9:40 AM photo: marmosets on the railing, the bench behind with our tube (gold star sticker on its dark blue lid, a white scratch on its side).",
+    "prompt": "A child's phone photo at Urca Hill terrace on a sunny morning, seen straight on: in the upper part, three small grey marmoset monkeys with white ear tufts sitting on a wooden railing over green trees, the round Sugarloaf peak far behind. In the lower middle, a long wooden bench. On the bench lies a long royal-blue tube with its round lid at the left end (21 to 31 percent of the width, 53 to 66 percent of the height): on the flat face of the lid, one small shiny gold star sticker. A black carrying strap lies flat on top of the tube. On the side of the tube, one long thin WHITE SCRATCH, clearly visible (37 to 53 percent of the width, 59 to 68 percent of the height). Under the bench on the right, plain stone ground with one green leaf and nothing on it (65 to 75 percent of the width, 80 to 90 percent of the height). At the far right edge, part of the kiosk's glass window; in it, a tiny dark reflection of a man in a black cap with a long black bag on his back, too small to know at this size. No other people. No text, letters or numbers anywhere.",
     "stylePreset": "rio_scene",
     "width": 1536,
     "height": 1024,
     "transparent": false,
-    "outputPath": "assets/seasons/season_10_rio/cases/case_02/photo_0936.webp",
+    "outputPath": "assets/seasons/season_10_rio/cases/case_02/photo_0940.webp",
     "references": [
       "s10_rio.asset.urca_terrace",
       "s10_rio.asset.tube_with_sticker"
     ],
     "status": "planned",
     "notes": [
-      "Drawn first; photo_0946.webp is drawn from it.",
+      "Drawn first; photo_0945.webp is a masked edit of it.",
+      "Keep the man in the kiosk window tiny: Case 08 enlarges this photo to show it is Leo.",
       "UNMEASURED: the areas in the plan are where this prompt puts things; measure them on the made picture before generation."
     ]
   },
   {
-    "assetId": "s10_rio.asset.c02_photo_0946",
+    "assetId": "s10_rio.asset.c02_photo_0945",
     "type": "scene",
     "use": "puzzle",
-    "subject": "s10_rio.c02_photo_0946",
+    "subject": "s10_rio.c02_photo_0945",
     "caseIds": [
       "s10_ep02"
     ],
-    "description": "M1's 'after': Kauã's 9:45 AM photo: the same view, the tube now with a lighter plain lid, the strap hanging down, a little white paper under the bench.",
-    "prompt": "The same picture exactly, the same view, size, light, colours, marmosets and positions, with only these three changes and nothing else different: (1) the tube's lid at the left end is a lighter, brand-new blue and has NO gold star sticker; (2) the black strap now hangs down off the front of the bench toward the ground instead of lying on top; (3) under the bench on the right, a small white paper sticker lies on the green leaf. No text, letters or numbers anywhere.",
+    "description": "M1's 'after': Kauã's 9:45 AM photo: the same view; the tube now has a lighter plain lid, no scratch, and a little white paper lies under the bench.",
+    "prompt": "A masked edit of the 9:40 photo: the same picture exactly, the same view, size, light, colours, marmosets, kiosk window and positions, with only these three changes and nothing else different: (1) the tube's lid at the left end is a lighter, brand-new blue and has NO gold star sticker; (2) the long white scratch on the side of the tube is gone (plain blue there); (3) under the bench on the right, a small white paper sticker lies on the green leaf. No text, letters or numbers anywhere.",
     "stylePreset": "rio_scene",
     "width": 1536,
     "height": 1024,
     "transparent": false,
-    "outputPath": "assets/seasons/season_10_rio/cases/case_02/photo_0946.webp",
+    "outputPath": "assets/seasons/season_10_rio/cases/case_02/photo_0945.webp",
     "references": [
-      "s10_rio.asset.c02_photo_0936",
+      "s10_rio.asset.c02_photo_0940",
       "s10_rio.asset.tube_no_sticker"
     ],
     "status": "planned",
     "notes": [
-      "An edit of photo_0936.webp: only the three changes, each at least 130 px wide and apart. Check the two pictures line up before measuring.",
+      "Make it by masked edits of photo_0940.webp (three masks: lid, scratch, the leaf under the bench), never by a new drawing. Then diff the two files: every changed pixel must lie inside one of the three change areas; redo it otherwise.",
       "UNMEASURED: the areas in the plan are where this prompt puts things; measure them on the made picture before generation."
     ]
   },
@@ -59,15 +60,15 @@
       "s10_ep03"
     ],
     "description": "e1 Kauã's Bench Photos (the opening's piece): two printed phone photos of the marmosets and the bench.",
-    "prompt": "Two small printed phone photos lying side by side on a stone wall, a little curled: both show small grey marmoset monkeys on a railing and a long bench behind with a long blue tube on it; in the left photo the tube's lid has a tiny gold star sticker, in the right photo the lid is plain light blue. Plain light background. No letters or numbers.",
+    "prompt": "Two small printed phone photos lying side by side on a stone wall, a little curled: both show small grey marmoset monkeys on a railing and a long bench behind with a long blue tube on it; in the left photo the tube's dark blue lid has a tiny gold star sticker and the tube has a thin white scratch on its side; in the right photo the lid is plain light blue and there is no scratch. Plain light background. No letters or numbers.",
     "stylePreset": "object",
     "width": 1024,
     "height": 1024,
     "transparent": false,
     "outputPath": "assets/seasons/season_10_rio/cases/case_02/bench_photos.webp",
     "references": [
-      "s10_rio.asset.c02_photo_0936",
-      "s10_rio.asset.c02_photo_0946"
+      "s10_rio.asset.c02_photo_0940",
+      "s10_rio.asset.c02_photo_0945"
     ],
     "status": "planned",
     "notes": [
@@ -170,8 +171,8 @@
       "s10_ep02",
       "s10_ep03"
     ],
-    "description": "e2 The Price Sticker: a small white price sticker, peeled, on a green leaf.",
-    "prompt": "A small white rectangular paper price sticker, a little curled from being peeled, lying on a green leaf, with a tiny gold sun drawing in one corner and blank lines (no writing). Plain light background, dark outline round the sticker. No letters or numbers.",
+    "description": "e2 The Price Sticker: a small white price sticker, its sticky back up and one corner torn off, beside the wrong tube with that torn corner still stuck on it.",
+    "prompt": "A small white rectangular paper price sticker lying on a green leaf, curled so its shiny sticky back shows, one corner torn off, a tiny gold sun drawing on its front and blank lines (no writing); beside it, the end of a long blue tube where a tiny torn white paper corner is still stuck, the same shape as the missing corner. Plain light background, dark outline round the sticker. No letters or numbers.",
     "stylePreset": "object",
     "width": 1024,
     "height": 1024,
@@ -180,7 +181,7 @@
     "references": [],
     "status": "planned",
     "notes": [
-      "e2's card picture; the game writes 'Casa Folia, Saara Market'."
+      "e2's card picture; the game writes 'Casa Folia, Saara Market, 80 reais'."
     ]
   },
   {
@@ -288,11 +289,14 @@
       "s10_rio.asset.tube_with_sticker"
     ],
     "status": "planned",
-    "assetId": "s10_rio.asset.c02_what_marmoset",
-    "subject": "s10_rio.c02_what_marmoset",
-    "description": "Final wrong choice: a marmoset running off with the long blue tube.",
-    "prompt": "The Urca Hill terrace bench in morning light, the same bench as the terrace scene. A tiny grey marmoset with white ear tufts tugs one end of a long royal-blue cardboard tube with a black strap, pulling it off the bench, comically too big for it. Soft and funny, not scary. No people. No text, letters or numbers anywhere.",
-    "outputPath": "assets/seasons/season_10_rio/cases/case_02/what_marmoset.webp"
+    "assetId": "s10_rio.asset.c02_what_swap",
+    "subject": "s10_rio.c02_what_swap",
+    "description": "Final right choice: on the bench, hands put down a new tube and lift ours.",
+    "prompt": "The Urca Hill terrace bench in morning light, the same bench, framing, colours and light as the other three choices. Two adult hands (no face shown): one lays a new long royal-blue tube with a lighter plain lid on the bench, the other lifts away a long blue tube whose dark blue lid has a small gold star sticker. Calm, no other people. No text, letters or numbers anywhere.",
+    "outputPath": "assets/seasons/season_10_rio/cases/case_02/what_swap.webp",
+    "notes": [
+      "The four final choices are one bench scene with the same framing; draw the other three from the same view."
+    ]
   },
   {
     "type": "scene",
@@ -305,15 +309,42 @@
     "height": 1024,
     "transparent": false,
     "references": [
-      "s10_rio.asset.urca_terrace",
+      "s10_rio.asset.c02_what_swap",
+      "s10_rio.asset.tube_with_sticker"
+    ],
+    "status": "planned",
+    "assetId": "s10_rio.asset.c02_what_marmoset",
+    "subject": "s10_rio.c02_what_marmoset",
+    "description": "Final wrong choice: a marmoset running off with the long blue tube.",
+    "prompt": "The Urca Hill terrace bench in morning light, the same bench, framing, colours and light as what_swap.webp. A tiny grey marmoset with white ear tufts tugs one end of a long royal-blue cardboard tube with a black strap, pulling it off the bench, comically too big for it. Soft and funny, not scary. No people. No text, letters or numbers anywhere.",
+    "outputPath": "assets/seasons/season_10_rio/cases/case_02/what_marmoset.webp",
+    "notes": [
+      "Same framing as what_swap.webp; only the event on the bench differs."
+    ]
+  },
+  {
+    "type": "scene",
+    "use": "puzzle",
+    "caseIds": [
+      "s10_ep02"
+    ],
+    "stylePreset": "rio_scene",
+    "width": 1536,
+    "height": 1024,
+    "transparent": false,
+    "references": [
+      "s10_rio.asset.c02_what_swap",
       "s10_rio.asset.tube_with_sticker"
     ],
     "status": "planned",
     "assetId": "s10_rio.asset.c02_what_open",
     "subject": "s10_rio.c02_what_open",
     "description": "Final wrong choice: hands opening the tube on the bench and pulling a flag out.",
-    "prompt": "The Urca Hill terrace bench in morning light. Two adult hands (no face shown) hold a long royal-blue cardboard tube on the bench; its round lid with a small gold star sticker is off, and a folded blue cloth is half pulled out of the tube. Calm, no other people. No text, letters or numbers anywhere.",
-    "outputPath": "assets/seasons/season_10_rio/cases/case_02/what_open.webp"
+    "prompt": "The Urca Hill terrace bench in morning light, the same bench, framing, colours and light as what_swap.webp. Two adult hands (no face shown) hold a long royal-blue cardboard tube on the bench; its round lid with a small gold star sticker is off, and a folded blue cloth is half pulled out of the tube. Calm, no other people. No text, letters or numbers anywhere.",
+    "outputPath": "assets/seasons/season_10_rio/cases/case_02/what_open.webp",
+    "notes": [
+      "Same framing as what_swap.webp; only the event on the bench differs."
+    ]
   },
   {
     "type": "scene",
@@ -326,14 +357,17 @@
     "height": 1024,
     "transparent": false,
     "references": [
-      "s10_rio.asset.urca_terrace",
+      "s10_rio.asset.c02_what_swap",
       "s10_rio.asset.tube_with_sticker"
     ],
     "status": "planned",
     "assetId": "s10_rio.asset.c02_what_wind",
     "subject": "s10_rio.c02_what_wind",
     "description": "Final wrong choice: the wind blowing the gold star sticker off the lid.",
-    "prompt": "The Urca Hill terrace bench in morning light. A long royal-blue cardboard tube lies on the bench; a strong gust bends the palm leaves, and a small gold star sticker flies off the tube's round lid into the air, with a few leaves. No people. No text, letters or numbers anywhere.",
-    "outputPath": "assets/seasons/season_10_rio/cases/case_02/what_wind.webp"
+    "prompt": "The Urca Hill terrace bench in morning light, the same bench, framing, colours and light as what_swap.webp. A long royal-blue cardboard tube lies on the bench; a strong gust bends the palm leaves, and a small gold star sticker flies off the tube's round lid into the air, with a few leaves. No people. No text, letters or numbers anywhere.",
+    "outputPath": "assets/seasons/season_10_rio/cases/case_02/what_wind.webp",
+    "notes": [
+      "Same framing as what_swap.webp; only the event on the bench differs."
+    ]
   }
 ]

@@ -100,7 +100,7 @@
         "evidence": {
           "name": "Through the Lion's Mouth",
           "icon": "feather",
-          "description": "What Tao saw through the lion's mouth: two long feathers over the box.",
+          "description": "Through the lion's mouth: two long feathers over the box.",
           "inscription": "Gone before the lion got there."
         },
         "interview": {
@@ -128,7 +128,7 @@
                 },
                 {
                   "by": "speaker",
-                  "text": "Over the red box, two long feathers bobbed."
+                  "text": "Two long feathers bobbed over the box."
                 },
                 {
                   "by": "speaker",
@@ -320,7 +320,7 @@
         "evidence": {
           "name": "The Monkey King Costume",
           "icon": "mask",
-          "description": "Gold face paint, a hat with two long feathers, and yellow sleeves.",
+          "description": "Gold face paint, two long feathers and yellow sleeves.",
           "inscription": "The Monkey King steals peaches at 7:30."
         },
         "hideOptionNames": true,
@@ -443,7 +443,7 @@
         "evidence": {
           "name": "A Feather Tip",
           "icon": "feather",
-          "description": "The tip of a long striped feather, from under the side curtain.",
+          "description": "A striped feather tip from under the side curtain.",
           "inscription": "From the Monkey King's hat."
         },
         "traces": {
@@ -452,7 +452,8 @@
             "pixels": {
               "width": 1536,
               "height": 1024
-            }
+            },
+            "measuredOn": "sha256:484e3d3036687833010387ad394ef6899e559c95c711bf737a8f137749b71f53"
           },
           "place": "The tea house hall by day",
           "task": "Find the three things in Mei's notes.",
@@ -460,8 +461,8 @@
           "missLine": "Nothing here. Look near the stage.",
           "notPlaceLine": "Where did he go? Tap a door or curtain.",
           "guideAt": [
-            922,
-            942
+            1300,
+            900
           ],
           "clues": [
             {
@@ -469,15 +470,15 @@
               "label": "A peach",
               "areas": [
                 [
-                  614,
-                  563,
-                  799,
-                  696
+                  585,
+                  605,
+                  680,
+                  690
                 ]
               ],
               "mark": [
-                707,
-                625
+                631,
+                645
               ],
               "line": "A peach lies by the stage steps."
             },
@@ -486,15 +487,15 @@
               "label": "A yellow thread",
               "areas": [
                 [
-                  1075,
-                  635,
-                  1229,
-                  737
+                  1110,
+                  475,
+                  1185,
+                  575
                 ]
               ],
               "mark": [
-                1152,
-                686
+                1145,
+                520
               ],
               "line": "A yellow thread is caught on the side curtain."
             },
@@ -503,15 +504,15 @@
               "label": "A feather tip",
               "areas": [
                 [
-                  1106,
-                  768,
-                  1290,
-                  901
+                  1040,
+                  600,
+                  1195,
+                  705
                 ]
               ],
               "mark": [
-                1198,
-                829
+                1125,
+                668
               ],
               "line": "A long feather tip lies under the side curtain."
             }
@@ -521,14 +522,14 @@
               "optionId": "door",
               "areas": [
                 [
-                  1306,
-                  154,
-                  1521,
-                  717
+                  1320,
+                  120,
+                  1530,
+                  760
                 ]
               ],
               "mark": [
-                1413,
+                1420,
                 430
               ]
             },
@@ -536,30 +537,30 @@
               "optionId": "kitchen",
               "areas": [
                 [
-                  61,
-                  205,
-                  276,
-                  666
+                  0,
+                  140,
+                  180,
+                  690
                 ]
               ],
               "mark": [
-                169,
-                430
+                90,
+                420
               ]
             },
             {
               "optionId": "curtain",
               "areas": [
                 [
-                  1075,
-                  102,
-                  1260,
-                  594
+                  1060,
+                  220,
+                  1190,
+                  470
                 ]
               ],
               "mark": [
-                1167,
-                348
+                1120,
+                350
               ]
             }
           ],
@@ -568,10 +569,10 @@
               "label": "The front table",
               "areas": [
                 [
-                  307,
-                  717,
-                  584,
-                  973
+                  10,
+                  760,
+                  800,
+                  1014
                 ]
               ],
               "line": "The front table. Where did he go from here?"
@@ -642,7 +643,7 @@
           },
           {
             "id": "bang",
-            "label": "The firecrackers bang. Everyone looks at the door"
+            "label": "Firecracker sounds bang. Everyone looks at the door"
           },
           {
             "id": "backstage",
@@ -658,7 +659,7 @@
       "assetNeeds": [],
       "status": "ready",
       "notes": [
-        "The 7:30 minute in order, from the words of this case; every line carries its time word: at the bang (everyone looks at the door), after the bang the Monkey King leaps to the box (his two feathers over it), then he runs behind the curtain before the lion comes, and the lion comes last and eats the envelope. 'Tao opens the box' never happened: both his hands hold up the lion's head. (Review 2026-12-17: 'leaps to the table' and 'feathers over the box' were one moment on two cards; merged, four steps.)",
+        "The 7:30 minute in order, from the words of this case; every line carries its time word: at the bang (everyone looks at the door), after the bang the Monkey King leaps to the box (Tao saw it through the lion's mouth; Grandma was looking at the door) (his two feathers over it), then he runs behind the curtain before the lion comes, and the lion comes last and eats the envelope. 'Tao opens the box' never happened: both his hands hold up the lion's head. (Review 2026-12-17: 'leaps to the table' and 'feathers over the box' were one moment on two cards; merged, four steps.)",
         "06→07: Grandma says Song Wen's troupe plays the Monkey King; they play at the Summer Palace tomorrow."
       ]
     },
@@ -702,7 +703,7 @@
         "\"Now, what came first?\" asks Mei."
       ],
       "letterIntro": "What everyone says:",
-      "letter": "Grandma: At the bang, we all looked at the door.\nGrandma: After the bang, the Monkey King leapt to the box.\nTao: His two long feathers bobbed over it.\nTao: Then he ran behind the curtain, before my lion came.\nTao: My lion came last. It ate the red envelope.\nTao: My hands always hold up the lion's head.",
+      "letter": "Grandma: At the bang, we all looked at the door.\nTao: After the bang, the Monkey King reached the box.\nTao: His two long feathers bobbed over it.\nTao: He ran behind the curtain before my lion came.\nTao: My lion came last. It ate the red envelope.\nTao: My hands always hold up the lion's head.",
       "question": "Put the minute at 7:30 in order. One card never happened. Leave it out.",
       "hints": [
         "The bang comes first. The lion comes last.",
@@ -720,7 +721,7 @@
       "evidence": {
         "name": "The Monkey King Came First",
         "icon": "clock",
-        "description": "At 7:30 the Monkey King was at the box before the lion. Then he ran backstage.",
+        "description": "At 7:30 the Monkey King reached the box first. Then he ran backstage.",
         "inscription": "Face paint hides a face."
       },
       "ending": [

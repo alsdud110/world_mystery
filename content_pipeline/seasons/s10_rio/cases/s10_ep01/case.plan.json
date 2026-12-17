@@ -38,27 +38,27 @@
               "id": "top",
               "label": "A red heart in the top left corner",
               "feedback": "Read again. Which corner has the heart?",
-              "altText": "a blue flag with a gold star, a wave, and a red heart top left",
+              "altText": "A blue flag. A gold star and a wave. A red heart top left.",
               "picture": "assets/seasons/season_10_rio/cases/case_01/flag_heart_top.webp"
             },
             {
               "id": "nowave",
               "label": "A star and a heart, but no wave",
               "feedback": "Look under the star. Dona Celeste says a white wave.",
-              "altText": "a blue flag with a gold star and a red heart, no wave",
+              "altText": "A blue flag. A gold star and a red heart. No wave.",
               "picture": "assets/seasons/season_10_rio/cases/case_01/flag_no_wave.webp"
             },
             {
               "id": "real",
               "label": "A star, a white wave, and a heart bottom right",
-              "altText": "a blue flag: gold star, white wave, red heart bottom right",
-              "picture": "assets/seasons/season_10_rio/objects/golden_star_flag.webp"
+              "altText": "A blue flag. Gold star, white wave. Red heart bottom right.",
+              "picture": "assets/seasons/season_10_rio/cases/case_01/flag_real.webp"
             },
             {
               "id": "noheart",
               "label": "A star and a wave, but no heart",
               "feedback": "Check all four corners. Dona Celeste says a little red heart.",
-              "altText": "a blue flag with a gold star and a wave, no heart",
+              "altText": "A blue flag. A gold star and a wave. No heart.",
               "picture": "assets/seasons/season_10_rio/cases/case_01/flag_no_heart.webp"
             }
           ]
@@ -66,13 +66,13 @@
         "assetNeeds": [
           "s10_rio.asset.c01_flag_heart_top",
           "s10_rio.asset.c01_flag_no_wave",
-          "s10_rio.asset.golden_star_flag",
+          "s10_rio.asset.c01_flag_real",
           "s10_rio.asset.c01_flag_no_heart"
         ],
         "status": "awaitingAssets",
         "notes": [
           "A picture choice with the names hidden: Celeste's photo album of the school flag. All four are blue flags with the same sewn gold star; they differ only by the white wave and the red heart patch (top left; no wave; right; no heart). Told apart by place words in Celeste's description (under the star, bottom right corner), never by colour alone.",
-          "The right picture is the base objects/golden_star_flag.webp (e1's picture); the three wrong ones are drawn from it.",
+          "All four are one framed old photo (cases/case_01/flag_real.webp drawn first, the three wrong ones masked edits of it): the same frame, fringe, star, light and angle; only the wave or the heart differs. e1's card keeps the base objects/golden_star_flag.webp.",
           "Why here: Celeste just opened the tube and cried \"This is not my flag!\" The team must first learn the real one."
         ]
       },
@@ -201,7 +201,8 @@
         "notes": [
           "Played under the glass (InspectScene) on the folding table at the top: the open tube and its plain lid (exhibit), the flag's bottom right corner with no heart (exhibit), the flat star (match), Duda's magnifying glass (label, locked until the star is found). The label card shows star_zoom.webp: tiny dots of paint, no stitches. The word typed answers letter line 4.",
           "SEWN and PAINTED have their own lines (PAINTED is close, but the note's word is printed).",
-          "Why here: the real flag was just learned (M1); now the team looks closely at the flag that was in the tube."
+          "Why here: the real flag was just learned (M1); now the team looks closely at the flag that was in the tube.",
+          "Measured: read off grid sheet content_pipeline/asset_work/s10_rio/review/grid_summit_table.webp on 2026-12-18 by Claude."
         ]
       },
       "clueInputs": [
@@ -235,12 +236,12 @@
           "\"Look closely,\" she says. \"Something is wrong.\""
         ],
         "letterIntro": "Bia says:",
-        "letter": "Friday night: I put a star sticker on the lid.\nOur real flag has a red heart in the corner.\nIts gold star is sewn with gold thread.\nUp close, you can see every stitch.\nIs this star sewn, or is it printed?",
+        "letter": "Friday night: I put a star sticker on the lid.\nOur real flag has a red heart in the corner.\nIts star is sewn with gold thread and a needle.\nUp close, you can see every stitch.\nIs this star sewn, or is it printed?",
         "question": "Look at the star up close. Is it sewn or printed?",
         "prompt": "THE STAR IS: _______",
         "hints": [
           "Find the star. Then use the magnifying glass.",
-          "Stitches mean sewn. Tiny dots of paint mean...?"
+          "Gold thread on top means sewn. Flat colour means...?"
         ],
         "successMessage": "Printed! Not one stitch of gold thread.",
         "transition": [
@@ -249,7 +250,7 @@
           "Bia gasps. \"I know this flag!\""
         ],
         "feedback": {
-          "SEWN": "Look under the glass again. Do you see stitches?",
+          "SEWN": "Look under the glass again. Do you see gold thread on top?",
           "PAINTED": "Close! Use the word in Bia's note.",
           "GOLD": "It looks gold. But is it sewn or printed?",
           "THREAD": "No thread at all. So the star is...?"
@@ -275,7 +276,8 @@
             "pixels": {
               "width": 1536,
               "height": 1024
-            }
+            },
+            "measuredOn": "sha256:e508c0b0f7da3ee820bebb614b48913c1f85da1ecc5f9a7117f0ecdce023ac7a"
           },
           "place": "The table on top",
           "task": "Find the star on the flag.",
@@ -291,10 +293,10 @@
               "label": "The lid of the tube",
               "areas": [
                 [
-                  120,
-                  560,
-                  370,
-                  820
+                  200,
+                  730,
+                  340,
+                  850
                 ]
               ],
               "line": "A plain light blue lid. No star sticker!",
@@ -309,9 +311,9 @@
               "label": "The bottom right corner",
               "areas": [
                 [
-                  1000,
-                  640,
-                  1240,
+                  1050,
+                  720,
+                  1260,
                   860
                 ]
               ],
@@ -327,10 +329,10 @@
               "label": "A big gold star",
               "areas": [
                 [
-                  560,
-                  250,
-                  980,
-                  620
+                  640,
+                  470,
+                  960,
+                  690
                 ]
               ],
               "line": "A big gold star. It looks very flat.",
@@ -345,13 +347,13 @@
               "label": "A magnifying glass",
               "areas": [
                 [
-                  1280,
-                  410,
+                  1190,
+                  490,
                   1500,
-                  720
+                  800
                 ]
               ],
-              "line": "Tiny dots of paint. No stitches at all!",
+              "line": "Flat colour in the cloth. No gold thread on top!",
               "checks": [
                 3
               ],
@@ -361,11 +363,11 @@
           ],
           "labelTitle": "THE STAR UP CLOSE",
           "labelRoom": "THE TOP OF SUGARLOAF",
-          "labelWorn": "Tiny dots of paint. No thread, no stitches.",
+          "labelWorn": "Gold and blue: the same flat cloth. No gold thread.",
           "taskLine": 4,
           "lensAt": [
-            200,
-            120
+            230,
+            130
           ],
           "inside": [
             20,
@@ -450,7 +452,7 @@
         "notes": [
           "Played as a talk (DialogueScene) on top of Sugarloaf (its place picture as background). Celeste and Tião agree: the tube lay on the long bench at Urca Hill while they watched the marmosets. Leo says \"always with us\" (vague, a showman, not a clue against him yet). Bia stays with the flag.",
           "Heard after the deduction (then): Tião checked his watch: 9:35 to 9:50. Used by the final.",
-          "Why here: Bia put a gold star on the real lid on Friday night; this lid has none (M2). So the tube itself was changed on the way up: when was it out of our hands?"
+          "Why here: Bia put a gold star on the real lid on Friday night; this lid has none (M2). A sticker can fall off, so Celeste checks a mark that cannot: our tube's long white scratch on its side is not on this tube. So the tube itself was changed on the way up: when was it out of our hands?"
         ]
       },
       "clueInputs": [
@@ -479,13 +481,14 @@
         "title": "When Was It Alone?",
         "location": "THE TOP OF SUGARLOAF",
         "story": [
-          "Our lid had a star sticker. This lid does not.",
-          "So this is not even our tube!",
-          "When did someone change it?"
+          "Our lid had a star sticker. This lid has none.",
+          "Did it fall off? Celeste turns the tube round.",
+          "\"Our tube has a white scratch on its side. This one has none!\"",
+          "So this is not our tube. When was it changed?"
         ],
         "letterIntro": "Your notes say:",
         "letter": "Ask each person the same questions.\nFind two answers that agree about the tube.",
-        "question": "Where was the tube out of everyone's hands?",
+        "question": "Where did everyone leave the tube alone?",
         "hints": [
           "Ask all three people when they put the tube down.",
           "Two people say the same place. Which place?"
@@ -507,7 +510,7 @@
         "evidence": {
           "name": "The Wrong Tube",
           "icon": "bag",
-          "description": "The tube Dona Celeste opened on top. Its lid has no star sticker.",
+          "description": "The tube Dona Celeste opened on top. No star sticker. No white scratch.",
           "inscription": "Not our tube."
         },
         "dialogue": {
@@ -704,11 +707,11 @@
         "\"Where was our tube at every moment?\""
       ],
       "letterIntro": "Tião's trip notes, all mixed up:",
-      "letter": "10:00 AM: Celeste opened it on top.\nFriday, 9:00 PM: Bia put a star sticker on the lid.\n9:35 AM: We left it on the bench. Marmosets!\nSaturday, 9:00 AM: The tube rode in my van.",
+      "letter": "10:00 AM: Celeste opened it on top.\nFriday, 9:00 PM: Bia added the star sticker.\n9:35 AM: We left it on the bench. Marmosets!\nSaturday, 9:00 AM: The tube rode in my van.",
       "question": "Put the trip in order, from Friday night.",
       "hints": [
         "Start on Friday night. Then follow the clock.",
-        "Friday 9:00 PM, then Saturday 9:00 AM, 9:35, 10:00."
+        "Friday 9:00 PM, then Saturday morning: 9:00, 9:35, 10:00."
       ],
       "successMessage": "The trip is in order!",
       "transition": [
@@ -780,10 +783,12 @@
       "It is summer in Rio, and very hot.",
       "Estrela do Morro is a samba school.",
       "Today they take a poster photo on top of Sugarloaf.",
-      "Dona Celeste opens the long blue tube. She cries out!",
+      "Dona Celeste takes out her little key.",
+      "But the tube is not even locked!",
+      "She opens it. She cries out!",
       "Duda runs to you. \"Nossa! Come quick!\""
     ],
-    "caseSummary": "On Saturday, the samba school went up Sugarloaf. Their Golden Star flag rode in a blue tube. At the top, the tube held the practice flag! Its star is printed, and it has no heart. The lid had no gold star sticker. It lay alone at Urca Hill, 9:35 to 9:50.",
+    "caseSummary": "On Saturday, the samba school went up Sugarloaf. Their Golden Star flag rode in a blue tube. At the top, the tube held the practice flag! Its star is printed, and it has no heart. The lid had no sticker. The tube had no white scratch. It lay alone at Urca Hill, 9:35 to 9:50.",
     "place": "SUGARLOAF MOUNTAIN",
     "keyWords": [
       "flag",
@@ -959,7 +964,10 @@
       "fall": "떨어지다, 늘어지다",
       "box": "상자",
       "change": "바꾸다",
-      "summer": "여름"
+      "summer": "여름",
+      "needle": "바늘",
+      "scratch": "긁힌 자국",
+      "side": "옆면"
     }
   },
   "notes": [

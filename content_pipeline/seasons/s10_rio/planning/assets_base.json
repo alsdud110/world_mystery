@@ -20,15 +20,18 @@
       "use": "notWired",
       "subject": "s10_rio.cover",
       "caseIds": [],
-      "description": "Season cover (portrait): Sugarloaf and the bay at golden dusk, Christ the Redeemer far away, the Golden Star flag in front.",
-      "prompt": "A tall portrait view of Rio de Janeiro at golden summer dusk: in the middle, the round Sugarloaf Mountain over the blue bay with a small cable car on its wire; far away on the left mountain, the small white statue of Christ the Redeemer with open arms; a toucan flying in the peach and violet sky. In front, a royal-blue silk flag waving softly, with a big gold five-point star sewn in gold thread in its middle, a white wavy line under the star and a small red heart patch in its bottom right corner. Calm, bright, a little mysterious, inviting. Composition for a phone screen: the upper third is open evening sky with only the small toucan; the mountains and bay fill the middle; the flag sits in the lower middle, above a plain strip of dark blue water along the bottom edge; keep everything important within the central two-thirds of the width.",
+      "description": "Season cover (portrait): Sugarloaf and the bay at golden dusk, Christ the Redeemer far away, the closed flag tube in front.",
+      "prompt": "A tall portrait view of Rio de Janeiro at golden summer dusk: in the middle, the round Sugarloaf Mountain over the blue bay with a small cable car on its wire; far away on the left mountain, the small white statue of Christ the Redeemer with open arms; a toucan flying in the peach and violet sky. In front, a long closed royal-blue flag tube with a black strap lying on a stone wall, a small gold star sticker on its round lid, and the gold-fringed corner of a blue silk flag just peeking out beside it (no star, wave or heart of the flag visible). Calm, bright, a little mysterious, inviting. Composition for a phone screen: the upper third is open evening sky with only the small toucan; the mountains and bay fill the middle; the tube sits in the lower middle, above a plain strip of dark blue water along the bottom edge; keep everything important within the central two-thirds of the width.",
       "stylePreset": "rio_scene",
       "width": 1024,
       "height": 1536,
       "outputPath": "assets/seasons/season_10_rio/cover/season10_cover_rio.webp",
       "references": [],
       "status": "planned",
-      "transparent": false
+      "transparent": false,
+      "notes": [
+        "The cover never shows the real flag's wave or heart: Case 01 M1 asks the child to find them (#24)."
+      ]
     },
     {
       "assetId": "s10_rio.asset.city_map",
@@ -416,14 +419,17 @@
         "s10_ep12"
       ],
       "description": "The floats waiting before the parade",
-      "prompt": "The waiting area before a Carnival parade at night: giant colourful floats with a big gold star and blue waves, dancers in sparkling blue and white costumes, drummers tuning drums, bright lights. Exciting and joyful, faces small and far.",
+      "prompt": "The waiting area before a Carnival parade at night: giant floats hidden under big plain grey cloth covers (only their tall round shapes show), dancers in sparkling blue and white costumes, drummers tuning drums, bright lights. Exciting and joyful, faces small and far.",
       "stylePreset": "rio_scene",
       "width": 1536,
       "height": 1024,
       "outputPath": "assets/seasons/season_10_rio/locations/sambadrome_floats.webp",
       "references": [],
       "status": "planned",
-      "transparent": false
+      "transparent": false,
+      "notes": [
+        "Floats stay covered: Case 12 M1 asks the child to find the star-and-waves float (#25)."
+      ]
     },
     {
       "assetId": "s10_rio.asset.sambadrome_avenue",
@@ -578,7 +584,7 @@
         "s10_ep12"
       ],
       "description": "Leo Vidal, Photographer of the school's Carnival poster, secretly the one who took the flag.",
-      "prompt": "A Brazilian man of about forty, slim, neat black beard, black cap, round sunglasses pushed up, a grey shirt with many pockets, two cameras round his neck, a long black tripod bag on his back.",
+      "prompt": "A Brazilian man of about forty, slim, neat black beard, black cap, round sunglasses pushed up, a grey shirt with many pockets, two cameras round his neck, both clearly visible, one on each side of his chest, a long black tripod bag on his back.",
       "stylePreset": "character",
       "width": 1024,
       "height": 1536,
@@ -604,6 +610,7 @@
         "s10_ep06",
         "s10_ep07",
         "s10_ep08",
+        "s10_ep10",
         "s10_ep11",
         "s10_ep12"
       ],
@@ -627,10 +634,9 @@
       "use": "puzzle",
       "subject": "ana_lima",
       "caseIds": [
-        "s10_ep09",
-        "s10_ep10"
+        "s10_ep09"
       ],
-      "description": "Ana Lima, Park ranger of the Tijuca forest and the Botanical Garden.",
+      "description": "Ana Lima, Park ranger of the Tijuca forest.",
       "prompt": "A Brazilian woman of thirty-five, tan skin, short black hair, a green ranger shirt and cap, binoculars round her neck, a small notebook in her shirt pocket.",
       "stylePreset": "character",
       "width": 1024,
@@ -650,8 +656,7 @@
       "use": "puzzle",
       "subject": "s10_ep01_e1",
       "caseIds": [
-        "s10_ep01",
-        "s10_ep12"
+        "s10_ep01"
       ],
       "description": "The real Golden Star flag of 1958 (Celeste's photo card; the parade).",
       "prompt": "An old, beautiful a royal-blue silk flag with a big gold five-point star sewn with shining gold thread in its middle, a white wavy line sewn under the star like a sea wave, and a small red cloth heart patch sewn in its bottom right corner, laid flat and seen from the front, the gold thread stitches clearly visible on the star, a gold fringe along the edges. Plain light background. No letters or numbers.",
@@ -660,7 +665,7 @@
       "height": 1024,
       "outputPath": "assets/seasons/season_10_rio/objects/golden_star_flag.webp",
       "notes": [
-        "e1's card picture (Celeste's Flag Photo); the opening's first-case picture; reused in Case 12."
+        "e1's card picture (Celeste's Flag Photo). Not the opening picture and not a choice option (Case 01 M1 and Case 12 M2 use their own same-framed pictures)."
       ],
       "references": [],
       "status": "planned",
@@ -703,7 +708,7 @@
         "s10_ep09"
       ],
       "description": "The tube opened at the top: a new tube, lighter blue lid, no gold star sticker.",
-      "prompt": "a long royal-blue cardboard flag tube with a black carrying strap and a round blue lid with a tiny silver lock, lying on its side, seen from the side and a little above; its lid a slightly lighter, brand-new blue, plain, with no sticker on it. Plain light background, dark outline around the tube. No letters or numbers.",
+      "prompt": "a long royal-blue cardboard flag tube with a black carrying strap and a round blue lid with a tiny silver lock, lying on its side, seen from the side and a little above; its lid a slightly lighter, brand-new blue, plain, with no sticker on it; its side smooth, with no scratch. Plain light background, dark outline around the tube. No letters or numbers.",
       "stylePreset": "object",
       "width": 1024,
       "height": 1024,
@@ -726,14 +731,14 @@
         "s10_ep09",
         "s10_ep11"
       ],
-      "description": "The school's real tube: an older blue tube with a small gold star sticker on its lid.",
-      "prompt": "a long royal-blue cardboard flag tube with a black carrying strap and a round blue lid with a tiny silver lock, a little worn, lying on its side, seen from the side and a little above; on its round lid one small shiny gold star sticker. Plain light background, dark outline around the tube. No letters or numbers.",
+      "description": "The school's real tube: an older blue tube with a small gold star sticker on its lid and a long white scratch on its side.",
+      "prompt": "a long royal-blue cardboard flag tube with a black carrying strap and a round blue lid with a tiny silver lock, a little worn, lying on its side, seen from the side and a little above; on its round lid one small shiny gold star sticker; along its side one long thin white scratch, clearly visible. Plain light background, dark outline around the tube. No letters or numbers.",
       "stylePreset": "object",
       "width": 1024,
       "height": 1024,
       "outputPath": "assets/seasons/season_10_rio/objects/tube_with_sticker.webp",
       "notes": [
-        "Reference for every picture that shows the real tube (Kauã's 9:40 photo, the bag room)."
+        "Reference for every picture that shows the real tube (Kauã's 9:40 photo, the bag room); the opening's first-case picture."
       ],
       "references": [
         "s10_rio.asset.tube_no_sticker"

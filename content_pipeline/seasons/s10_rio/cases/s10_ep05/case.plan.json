@@ -58,7 +58,7 @@
           "The three choice pictures are the same kiosk view (all green roofs, so colour never decides): a big coconut on the roof with two stools; a big wooden spoon with two stools (the answer); a big wooden spoon with a low bench instead of stools. Told apart by the flyer's words: spoon, and two tall stools.",
           "Why here: Case 04's final transition: Bia ran out of the rehearsal, and Celeste said Bia works mornings at her aunt's kiosk in Copacabana.",
           "Note spots: the black and white wave sidewalk (culture), a volleyball net, a lifeguard post.",
-          "UNMEASURED: areas, marks and guideAt are where c05_promenade_explore's prompt puts things; measure them on the made picture."
+          "Measured: read off grid sheet content_pipeline/asset_work/s10_rio/review/grid_case_05_promenade_explore.webp on 2026-12-17."
         ]
       },
       "clueInputs": [
@@ -124,7 +124,8 @@
             "pixels": {
               "width": 1536,
               "height": 1024
-            }
+            },
+            "measuredOn": "sha256:29d9b98dd494dd995fa25db43fca35c36809ba60e5b46e8b69c85f3c84267803"
           },
           "place": "The Copacabana promenade",
           "task": "Look around the beach. Find Tia Lu's flyer.",
@@ -143,14 +144,14 @@
               "areas": [
                 [
                   80,
-                  300,
-                  300,
-                  700
+                  430,
+                  230,
+                  620
                 ]
               ],
               "mark": [
-                190,
-                480
+                152,
+                525
               ]
             },
             {
@@ -160,14 +161,14 @@
               "label": "Black and white stones",
               "areas": [
                 [
-                  330,
-                  800,
-                  1250,
-                  1000
+                  240,
+                  780,
+                  1100,
+                  1010
                 ]
               ],
               "mark": [
-                790,
+                670,
                 900
               ],
               "line": "Little black and white stones make waves, like the sea."
@@ -179,15 +180,15 @@
               "label": "A net on the sand",
               "areas": [
                 [
-                  1280,
-                  280,
+                  1170,
+                  590,
                   1500,
-                  560
+                  760
                 ]
               ],
               "mark": [
-                1390,
-                420
+                1335,
+                670
               ],
               "line": "Kids play volleyball here. No kiosk on the sand."
             },
@@ -198,15 +199,15 @@
               "label": "A small tower on the sand",
               "areas": [
                 [
-                  340,
-                  200,
-                  520,
-                  520
+                  325,
+                  455,
+                  455,
+                  610
                 ]
               ],
               "mark": [
-                430,
-                360
+                390,
+                530
               ],
               "line": "A lifeguard post. Bia is not here. Find the kiosks."
             },
@@ -217,15 +218,15 @@
               "label": "A row of beach kiosks",
               "areas": [
                 [
-                  600,
-                  380,
-                  1250,
-                  780
+                  510,
+                  530,
+                  990,
+                  700
                 ]
               ],
               "mark": [
-                920,
-                580
+                750,
+                615
               ],
               "requires": "flyer",
               "lockedLine": "Three kiosks. Which one? Read the flyer first.",
@@ -237,10 +238,10 @@
               "label": "The sea and the sky",
               "areas": [
                 [
-                  560,
-                  0,
-                  1260,
-                  250
+                  1000,
+                  340,
+                  1536,
+                  580
                 ]
               ],
               "line": "Blue sea and Sugarloaf far away. Look at the kiosks."
@@ -306,7 +307,10 @@
           "title": "BIA IS HERE",
           "detail": "Bia works at Tia Lu's kiosk. Now she can tell her story."
         }
-      }
+      },
+      "notes": [
+        "Areas, marks and guideAt read off grid sheet grid_case_05_promenade_explore.webp on 2026-12-17: the blank flyer on the palm trunk left, the lifeguard post, the three green-roofed kiosks in the middle, the volleyball net right, the wave sidewalk across the bottom; Sugarloaf and the sea are the 'others' area; guideAt in the sky; no two areas overlap."
+      ]
     },
     {
       "missionId": "s10_ep05_m2",
@@ -438,6 +442,10 @@
                 {
                   "by": "speaker",
                   "text": "From 4:00 to 6:00 PM, every Tuesday and Thursday."
+                },
+                {
+                  "by": "speaker",
+                  "text": "Bruno, the lifeguard, signs my class sheet."
                 }
               ],
               "requires": [
@@ -641,8 +649,8 @@
         "title": "Bia's Thursday",
         "location": "TIA LU'S KIOSK",
         "story": [
-          "Bia's class was on Thursday afternoon.",
-          "The second tube was sold on Thursday too.",
+          "Bia's class was on Thursday, from 4:00 to 6:00 PM.",
+          "Was the tube sold in the middle of her class?",
           "Duda takes out her notes. \"Let's check the times.\""
         ],
         "letterIntro": "Bia's words, and Rita's sales book:",
@@ -756,11 +764,11 @@
         "\"Do you believe her?\" Duda asks."
       ],
       "letterIntro": "Your notes:",
-      "letter": "Bia's class: Thursday, 4:00 to 6:00 PM, at Ipanema.\nThe tube was sold at 5:00 PM, in the Saara.\nBia already said the headscarf was hers.\nBut only Bia says she was at Ipanema.\nA lifeguard signs her class sheet.",
+      "letter": "Bia's class: Thursday, 4:00 to 6:00 PM, at Ipanema.\nThe tube was sold at 5:00 PM, in the Saara.\nBia already said the headscarf was hers.\nAt Ipanema? Only Bia says so. We must check.\nBia said: Bruno, the lifeguard, signs her sheet.",
       "question": "What must we check now?",
       "hints": [
         "What does only Bia say?",
-        "Who signs her class sheet? Where?"
+        "Bia named the lifeguard. Who signs her sheet?"
       ],
       "successMessage": "We must check her class at Ipanema!",
       "transition": [

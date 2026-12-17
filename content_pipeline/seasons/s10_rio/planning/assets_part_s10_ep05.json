@@ -4,7 +4,9 @@
     "type": "scene",
     "use": "puzzle",
     "subject": "s10_rio.c05_promenade_explore",
-    "caseIds": ["s10_ep05"],
+    "caseIds": [
+      "s10_ep05"
+    ],
     "description": "M1's look round: the Copacabana promenade with a palm tree flyer, the wave sidewalk, a row of kiosks, a lifeguard post and a volleyball net.",
     "prompt": "The Copacabana beach promenade in Rio on a sunny summer morning, seen from the sidewalk. On the far left (5 to 20 percent of the width, 30 to 68 percent of the height), a palm tree trunk with one small plain blank paper flyer taped on it. Along the bottom (20 to 82 percent of the width, 78 to 98 percent of the height), the famous sidewalk of small black and white stones in a wave pattern. In the middle (39 to 81 percent of the width, 37 to 76 percent of the height), a row of three small beach kiosks with green roofs, too far to see their details. Left of centre on the sand (22 to 34 percent of the width, 20 to 50 percent of the height), a small lifeguard post tower. On the right on the sand (83 to 98 percent of the width, 27 to 55 percent of the height), a beach volleyball net. Across the top, the blue sea and the round Sugarloaf mountain far away. No people near, no text, letters or numbers anywhere.",
     "stylePreset": "rio_scene",
@@ -12,7 +14,9 @@
     "height": 1024,
     "transparent": false,
     "outputPath": "assets/seasons/season_10_rio/cases/case_05/promenade_explore.webp",
-    "references": ["s10_rio.asset.copacabana_promenade"],
+    "references": [
+      "s10_rio.asset.copacabana_promenade"
+    ],
     "status": "planned",
     "notes": [
       "UNMEASURED: the spot areas, marks and guideAt in s10_ep05_m1's play.explore are where this prompt puts things; measure them on the made picture. guideAt [760,90] must stay on the sea and sky."
@@ -23,58 +27,79 @@
     "type": "scene",
     "use": "puzzle",
     "subject": "s10_rio.c05_kiosk_spoon",
-    "caseIds": ["s10_ep05"],
+    "caseIds": [
+      "s10_ep05"
+    ],
     "description": "M1's right choice: a beach kiosk with a green roof, a big wooden spoon on the roof and two tall stools in front.",
-    "prompt": "A small beach kiosk on the Copacabana promenade seen from the front, filling the middle of the picture: a green roof with one big carved wooden spoon standing on top of it, a counter with purple acai bowls and bananas, and exactly two tall wooden stools standing in front of the counter. The black and white wave sidewalk in front, the sea behind. Sunny morning. No people, no text, letters or numbers anywhere.",
+    "prompt": "A small beach kiosk on the Copacabana promenade seen from the front, filling the middle of the picture: a green roof with one big carved wooden spoon standing on top of it, a counter with purple acai bowls and bananas, and exactly two tall wooden stools standing in front of the counter. The black and white wave sidewalk in front, the sea behind. Sunny morning. No people, no text, letters or numbers anywhere. Exactly TWO tall wooden stools stand in front of the counter, clearly apart, both fully visible.",
     "stylePreset": "rio_scene",
     "width": 1536,
     "height": 1024,
     "transparent": false,
     "outputPath": "assets/seasons/season_10_rio/cases/case_05/kiosk_spoon.webp",
-    "references": ["s10_rio.asset.tia_lu_kiosk"],
+    "references": [
+      "s10_rio.asset.tia_lu_kiosk"
+    ],
     "status": "planned",
-    "notes": ["The answer. The two wrong kiosks are drawn from this picture with one change each."]
+    "notes": [
+      "The answer. The two wrong kiosks are drawn from this picture with one change each.",
+      "Drawn first and checked by eye: exactly two stools. The other two kiosks are masked edits of it (#36)."
+    ]
   },
   {
     "assetId": "s10_rio.asset.c05_kiosk_coconut",
     "type": "scene",
     "use": "puzzle",
     "subject": "s10_rio.c05_kiosk_coconut",
-    "caseIds": ["s10_ep05"],
+    "caseIds": [
+      "s10_ep05"
+    ],
     "description": "M1's wrong choice: the same kiosk, but a big coconut on the roof instead of the spoon.",
-    "prompt": "The same picture exactly (the same green-roofed kiosk, the same counter, the same two tall stools, the same light and view), with one change: on top of the roof stands one big round green coconut instead of a wooden spoon. No people, no text, letters or numbers anywhere.",
+    "prompt": "A masked edit of kiosk_spoon.webp: the same kiosk, view, light and colours; only the big wooden spoon on the roof becomes a big green coconut; the two stools stay. Nothing else changes. No people. No text, letters or numbers anywhere.",
     "stylePreset": "rio_scene",
     "width": 1536,
     "height": 1024,
     "transparent": false,
     "outputPath": "assets/seasons/season_10_rio/cases/case_05/kiosk_coconut.webp",
-    "references": ["s10_rio.asset.c05_kiosk_spoon"],
+    "references": [
+      "s10_rio.asset.c05_kiosk_spoon"
+    ],
     "status": "planned",
-    "notes": ["Drawn from kiosk_spoon.webp."]
+    "notes": [
+      "Masked edit of kiosk_spoon.webp; count the stools on all three before accepting."
+    ]
   },
   {
     "assetId": "s10_rio.asset.c05_kiosk_bench",
     "type": "scene",
     "use": "puzzle",
     "subject": "s10_rio.c05_kiosk_bench",
-    "caseIds": ["s10_ep05"],
+    "caseIds": [
+      "s10_ep05"
+    ],
     "description": "M1's wrong choice: the same kiosk with the wooden spoon, but a low bench instead of two stools.",
-    "prompt": "The same picture exactly (the same green-roofed kiosk with the big wooden spoon on its roof, the same counter, the same light and view), with one change: no stools; instead one long low wooden bench stands in front of the counter. No people, no text, letters or numbers anywhere.",
+    "prompt": "A masked edit of kiosk_spoon.webp: the same kiosk, view, light and colours; only the two stools become one low wooden bench; the spoon stays. Nothing else changes. No people. No text, letters or numbers anywhere.",
     "stylePreset": "rio_scene",
     "width": 1536,
     "height": 1024,
     "transparent": false,
     "outputPath": "assets/seasons/season_10_rio/cases/case_05/kiosk_bench.webp",
-    "references": ["s10_rio.asset.c05_kiosk_spoon"],
+    "references": [
+      "s10_rio.asset.c05_kiosk_spoon"
+    ],
     "status": "planned",
-    "notes": ["Drawn from kiosk_spoon.webp."]
+    "notes": [
+      "Masked edit of kiosk_spoon.webp; count the stools on all three before accepting."
+    ]
   },
   {
     "assetId": "s10_rio.asset.ev_lu_flyer",
     "type": "document",
     "use": "puzzle",
     "subject": "s10_ep05_e1",
-    "caseIds": ["s10_ep05"],
+    "caseIds": [
+      "s10_ep05"
+    ],
     "description": "e1's card: Tia Lu's kiosk flyer (the game writes the words).",
     "prompt": "A small paper flyer with a cheerful hand-drawn picture of a purple acai bowl with banana slices and a big wooden spoon, a blank space below the drawing with no writing, a strip of tape at the top, lying on warm sand-coloured paper. Plain light background. No letters or numbers.",
     "stylePreset": "object",
@@ -84,31 +109,43 @@
     "outputPath": "assets/seasons/season_10_rio/objects/ev_lu_flyer.webp",
     "references": [],
     "status": "planned",
-    "notes": ["e1's card picture (Tia Lu's Flyer)."]
+    "notes": [
+      "e1's card picture (Tia Lu's Flyer)."
+    ]
   },
   {
     "assetId": "s10_rio.asset.ev_bia_story",
     "type": "object",
     "use": "puzzle",
     "subject": "s10_ep05_e2",
-    "caseIds": ["s10_ep05", "s10_ep06"],
+    "caseIds": [
+      "s10_ep05",
+      "s10_ep06"
+    ],
     "description": "e2's card: a child's drawing of kids dancing samba by a lifeguard tower, and Bia's folded headscarf.",
-    "prompt": "A child's crayon drawing of small children dancing samba on a beach by a lifeguard tower, lying on a wooden kiosk counter, a small blue and white headscarf folded beside it. Plain light background. No letters or numbers.",
+    "prompt": "A child's crayon drawing on white paper of five smiling kids dancing samba on a beach next to a lifeguard tower, the sun and waves; Bia's folded blue headscarf with small white dots lies on the lower corner of the drawing. The drawing fills most of the picture; the headscarf is small. Plain light background. No letters, numbers or writing anywhere.",
     "stylePreset": "object",
     "width": 1024,
     "height": 1024,
     "transparent": false,
     "outputPath": "assets/seasons/season_10_rio/objects/ev_bia_story.webp",
-    "references": ["s10_rio.asset.c04_find_headscarf"],
+    "references": [
+      "s10_rio.asset.c04_find_headscarf"
+    ],
     "status": "planned",
-    "notes": ["e2's card picture (Bia's Story). Offered in Case 06's talk."]
+    "notes": [
+      "e2's card picture (Bia's Story). Offered in Case 06's talk."
+    ]
   },
   {
     "assetId": "s10_rio.asset.ev_bia_thursday",
     "type": "document",
     "use": "puzzle",
     "subject": "s10_ep05_e3",
-    "caseIds": ["s10_ep05", "s10_ep06"],
+    "caseIds": [
+      "s10_ep05",
+      "s10_ep06"
+    ],
     "description": "e3's card: four small clock faces drawn in a row on a notebook page (the game writes the hours).",
     "prompt": "A notebook page lying flat with four small hand-drawn round clock faces in a row, each with two plain hands and no numbers, a blue pencil beside the page, a few grains of sand on the paper. Plain light background. No letters or numbers.",
     "stylePreset": "object",
@@ -118,14 +155,19 @@
     "outputPath": "assets/seasons/season_10_rio/objects/ev_bia_thursday.webp",
     "references": [],
     "status": "planned",
-    "notes": ["e3's card picture (Bia's Thursday). Offered in Case 06's talk."]
+    "notes": [
+      "e3's card picture (Bia's Thursday). Offered in Case 06's talk."
+    ]
   },
   {
     "assetId": "s10_rio.asset.ev_ipanema_check",
     "type": "object",
     "use": "puzzle",
     "subject": "s10_ep05_e4",
-    "caseIds": ["s10_ep05", "s10_ep06"],
+    "caseIds": [
+      "s10_ep05",
+      "s10_ep06"
+    ],
     "description": "e4's card: a small toy-like drawing of an Ipanema lifeguard tower with a flag on top, on a beach map.",
     "prompt": "A small folded beach map of Ipanema lying open, a tiny painted wooden model of a lifeguard tower with a little flag on top standing on it, a pair of sunglasses beside it. Plain light background. No letters or numbers.",
     "stylePreset": "object",
@@ -135,6 +177,8 @@
     "outputPath": "assets/seasons/season_10_rio/objects/ev_ipanema_check.webp",
     "references": [],
     "status": "planned",
-    "notes": ["e4's card picture (Check the Ipanema Class)."]
+    "notes": [
+      "e4's card picture (Check the Ipanema Class)."
+    ]
   }
 ]

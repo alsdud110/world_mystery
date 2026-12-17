@@ -22,7 +22,7 @@
     "A friend is someone you can trust; being friendly is not the same."
   ],
   "startingSituation": "Saturday morning, eight days before the Carnival parade. Estrela do Morro takes its Golden Star flag up Sugarloaf by cable car for the poster photo. At the top, Celeste opens the tube: the flag inside is the practice flag. Duda, a tour guide and dancer of the school, calls the detective.",
-  "ending": "On Carnival Sunday at 11:00 PM, Bia carries the Golden Star flag down the Sambadrome while Tião's drums play and Kauã plays his tamborim. Celeste cries 'Minha estrela!'. Leo does not sell anything; the buyer never comes. The school dances.",
+  "ending": "On Carnival Sunday at 11:00 PM, Bia carries the Golden Star flag down the Sambadrome while Tião's drums play and Kauã plays his tamborim. Celeste cries 'Minha estrela!'. Leo does not sell anything; the buyer will never get the flag. The school dances.",
   "characters": [
     {
       "charId": "duda_costa",
@@ -82,7 +82,7 @@
       "name": "Bia Rocha",
       "role": "The school's flag bearer (porta-bandeira); first a suspect, then a helper",
       "personality": "Graceful, honest and a little shy; says what she thinks, even when it sounds bad.",
-      "purpose": "Red herring: the practice flag is hers, she walked past the bench, and she once wished for a lighter flag. Cleared by her Thursday class at Ipanema.",
+      "purpose": "Red herring: the practice flag is hers, she walked past the bench, and she once wished for a lighter flag. Her Thursday class at Ipanema shows she did not buy the tube (Case 06); Kauã's photo of Leo at the kiosk clears her Saturday (Case 08).",
       "appearance": "A Brazilian woman of twenty, light brown skin, long dark braids, a blue headscarf with small white dots, a white top, blue dance skirt, gold hoop earrings.",
       "relationships": [
         {
@@ -168,6 +168,7 @@
         "s10_ep06",
         "s10_ep07",
         "s10_ep08",
+        "s10_ep10",
         "s10_ep11",
         "s10_ep12"
       ]
@@ -175,19 +176,13 @@
     {
       "charId": "ana_lima",
       "name": "Ana Lima",
-      "role": "Park ranger of the Tijuca forest and the Botanical Garden",
+      "role": "Park ranger of the Tijuca forest",
       "personality": "Calm, sharp-eyed and patient; knows every toucan and monkey; notices small things.",
-      "purpose": "Watches Leo for the team on the Corcovado train and at the Botanical Garden; knows the Maracanã bag rule.",
+      "purpose": "Saw Leo at the Corcovado train's forest stop; reads the mud with the team (Case 09). No relative of anyone in the story.",
       "appearance": "A Brazilian woman of thirty-five, tan skin, short black hair, a green ranger shirt and cap, binoculars round her neck, a small notebook in her shirt pocket.",
-      "relationships": [
-        {
-          "charId": "duda_costa",
-          "relation": "Her cousin."
-        }
-      ],
+      "relationships": [],
       "cases": [
-        "s10_ep09",
-        "s10_ep10"
+        "s10_ep09"
       ]
     }
   ],
@@ -322,7 +317,7 @@
       "locId": "maracana",
       "name": "Maracanã Stadium",
       "cityArea": "North Zone",
-      "visual": "A huge round football stadium, fans in bright shirts, the green pitch, a press gate and a bag room under the stands.",
+      "visual": "A huge round football stadium, fans in bright shirts, the green football field, a press gate and a bag room under the stands.",
       "storyRole": "The bag room and the confession (Case 11).",
       "cases": [
         "s10_ep11"
@@ -390,7 +385,7 @@
       "caseId": "s10_ep01",
       "title": "Not Our Flag",
       "question": "What happened to the Golden Star flag on the way up Sugarloaf?",
-      "solution": "The flag in the tube is the school's printed practice flag, and the tube has no gold star sticker: the tube was changed on the way. The only time it was out of everyone's hands was on the bench at Urca Hill, 9:35 to 9:50 AM.",
+      "solution": "The flag in the tube is the school's printed practice flag; the tube has no gold star sticker and no white scratch, so the tube was changed on the way. The only time it was out of everyone's hands was on the bench at Urca Hill, 9:35 to 9:50 AM.",
       "fromPrevious": "The season opens: Celeste opens the tube on top of Sugarloaf for the poster photo.",
       "toNext": "Kauã took marmoset photos at Urca Hill, with the bench in them."
     },
@@ -398,7 +393,7 @@
       "caseId": "s10_ep02",
       "title": "Marmosets at Urca Hill",
       "question": "What happened at the bench?",
-      "solution": "Kauã's photos show the tube changed between 9:40 and 9:45 AM. Under the bench lies Casa Folia's price sticker. A young woman in a blue headscarf walked past the bench. It was a SWAP.",
+      "solution": "Kauã's photos show the tube changed between 9:40 and 9:45 AM: a lighter lid, no sticker, no scratch. Under the bench lies Casa Folia's price sticker; its torn corner fits the wrong tube. A young woman in a blue headscarf walked past the bench. It was a SWAP.",
       "fromPrevious": "The tube was alone on the Urca Hill bench.",
       "toNext": "The price sticker leads to Casa Folia in the Saara market."
     },
@@ -406,7 +401,7 @@
       "caseId": "s10_ep03",
       "title": "Under the Sun Mask",
       "question": "Who bought the second tube?",
-      "solution": "Casa Folia sells the same tube. One was sold on Thursday at 5:00 PM, for cash, with a blue school card with a gold star and a drum: an Estrela do Morro card. Someone of the school planned it.",
+      "solution": "Casa Folia sells the same tube. One was sold on Thursday at 5:00 PM, for cash, 'by Saturday', with a blue school card with a gold star and a drum: an Estrela do Morro card, which members and helpers have. Someone close to the school planned it.",
       "fromPrevious": "The price sticker from under the bench.",
       "toNext": "The practice flag lives in the school's costume room: who could take it?"
     },
@@ -415,14 +410,14 @@
       "title": "Rehearsal Night",
       "question": "Who could take the practice flag and plan the swap?",
       "solution": "Bia's practice flag box is empty. Only four people knew about Saturday's photo: Celeste, Bia, Tião and Leo. Bia's headscarf, her flag and her words point to her.",
-      "fromPrevious": "Someone of the school bought the tube on Thursday.",
+      "fromPrevious": "Someone close to the school bought the tube on Thursday, 'by Saturday'.",
       "toNext": "Bia works at her aunt's açaí kiosk in Copacabana."
     },
     {
       "caseId": "s10_ep05",
       "title": "Waves on the Sidewalk",
       "question": "What does Bia say?",
-      "solution": "Bia says she went to the bathroom at Urca Hill and on Thursday from 4:00 to 6:00 PM she taught the kids' samba class at Ipanema. The tube was sold in the middle of her class.",
+      "solution": "Bia says she went to the bathroom at Urca Hill and on Thursday from 4:00 to 6:00 PM she taught the kids' samba class at Ipanema. The tube was sold in the middle of her class. Bruno the lifeguard signs her class sheet.",
       "fromPrevious": "Three clues point to Bia.",
       "toNext": "Check her class at Ipanema on Tuesday."
     },
@@ -430,7 +425,7 @@
       "caseId": "s10_ep06",
       "title": "Samba on Ipanema Beach",
       "question": "Was Bia at Ipanema on Thursday at 5:00 PM?",
-      "solution": "The class sheet and two witnesses say yes; after class she could reach the shop only at 6:40 PM, after it closed. Bia is cleared. Only two keys open the costume room: hers and Tião's.",
+      "solution": "The class sheet and two witnesses say yes; after class she could reach the shop only at 6:40 PM, after it closed. Bia did not buy the tube. Only two keys open the costume room: hers and Tião's.",
       "fromPrevious": "Bia's story must be checked.",
       "toNext": "Ask Tião about his key at the Selarón Steps."
     },
@@ -438,7 +433,7 @@
       "caseId": "s10_ep07",
       "title": "The Steps of Many Tiles",
       "question": "Who had the practice flag on Thursday?",
-      "solution": "Graça and Beto saw a man with a black cap, two cameras and a long black bag photograph the practice flag on the Steps on Thursday at 4:00 PM: Leo. Leo says he was at home.",
+      "solution": "Graça and Beto saw a man with a black cap, two cameras and a long black bag photograph the practice flag on the Steps on Thursday at 4:00 PM: Leo. Leo says he was at home. Kauã saw the flag box full at 3:00 PM, when Tião opened the room for his drum, and then found Bia already at Ipanema; so only Tião's key can have let the flag out.",
       "fromPrevious": "Only Bia and Tião have keys.",
       "toNext": "How did Leo get the flag? Tião's key. Leo invites everyone to his studio."
     },
@@ -446,23 +441,23 @@
       "caseId": "s10_ep08",
       "title": "Tião's Secret",
       "question": "How did Leo get the practice flag, and did he buy the tube?",
-      "solution": "Tião lent Leo the practice flag on Thursday at 3:00 PM as a 'surprise'. Leo's studio holds the Casa Folia receipt and his FRIEND card. His words about Thursday do not match. The friend of the school planned it.",
+      "solution": "Tião lent Leo the practice flag on Thursday at 3:15 PM as a 'surprise'. Leo's studio holds the Casa Folia receipt, and Rita recognises Leo from Kauã's photo. Celeste saw him photograph the sticker on Friday; Kauã's enlarged 9:40 photo shows him at the kiosk. His words about Thursday do not match. His bilingual school card says FRIEND. The friend of the school planned it.",
       "fromPrevious": "Leo had the practice flag on Thursday.",
-      "toNext": "The flag is not in the studio: it must be in the long black bag Leo never puts down."
+      "toNext": "We found no flag in the studio: what about the long black bag Leo never puts down? He takes the first train to Christ the Redeemer tomorrow."
     },
     {
       "caseId": "s10_ep09",
       "title": "Above the Clouds",
       "question": "Where is the real flag?",
-      "solution": "On the Corcovado train and at Christ the Redeemer, Leo never puts his long bag down and never opens it. Ana sees our blue lid with the gold star sticker in it. The flag is in the bag.",
-      "fromPrevious": "Leo planned it, but the flag is not in his studio.",
-      "toNext": "Leo shoots the Botanical Garden tomorrow; Ana works there."
+      "solution": "On the Corcovado train (first train 8:00 AM) and at Christ the Redeemer, Leo leaves no bag mark in the mud and never opens his long bag. Lúcio saw its zip open a little; Sofia's enlarged train photo shows our blue lid with the gold star sticker on a long blue tube. Our tube is in the bag; the flag inside is still a question.",
+      "fromPrevious": "Leo planned it, but we found no flag in his studio.",
+      "toNext": "Leo shoots the Botanical Garden tomorrow; the team goes too."
     },
     {
       "caseId": "s10_ep10",
       "title": "Palms and Giant Lilies",
       "question": "When will the bag leave Leo's hands?",
-      "solution": "Leo's permit shows his day: the Botanical Garden at 9:00 AM, Maracanã at 4:00 PM. Ana hears him plan to bring 'the star' to a buyer at the parade. At Maracanã every big bag goes to the bag room.",
+      "solution": "Leo's job sheet, pinned to his garden permit, shows his day: the Botanical Garden at 9:00 AM, Maracanã at 4:00 PM. Kauã hears him: 'Bring the money. I will bring the old flag.' The Maracanã website says every big bag goes to the bag room, 30 minutes before work.",
       "fromPrevious": "The flag is in the long black bag.",
       "toNext": "Go to Maracanã this afternoon."
     },
@@ -478,7 +473,7 @@
       "caseId": "s10_ep12",
       "title": "The Golden Star Parades",
       "question": "Is the flag real, and can Estrela do Morro parade?",
-      "solution": "Celeste checks the sewn star, the white wave and the red heart: it is the Golden Star flag. Bia carries it down the Sambadrome. SAMBA.",
+      "solution": "Celeste checked the flag all night: it is the Golden Star flag. Bia holds it the right way up (star on top, heart bottom right) and carries it down the Sambadrome. SAMBA.",
       "fromPrevious": "Leo confessed; the flag is back.",
       "toNext": "The season ends."
     }
@@ -554,11 +549,11 @@
   "timeline": [
     {
       "when": "Wednesday, 7:00 PM",
-      "what": "Poster meeting at the hall: Celeste, Bia, Tião and Leo plan the photo with the real flag on top of Sugarloaf on Saturday at 9:00 AM."
+      "what": "Poster meeting at the hall: Celeste, Bia, Tião and Leo plan the photo with the real flag on top of Sugarloaf on Saturday at 10:00 AM (the van leaves at 9:00 AM)."
     },
     {
-      "when": "Thursday, 3:00 PM",
-      "what": "Leo asks Tião for the practice flag \"for a surprise\"; Tião opens the costume room with his key."
+      "when": "Thursday, 3:00–3:15 PM",
+      "what": "3:00 PM: Tião opens the costume room with his key to get Kauã's tamborim; Kauã sees the practice flag box full and leaves. Bia worked at Tia Lu's kiosk until 3:00 PM; Tia Lu drove her to Ipanema, where Bruno saw her from 3:20 PM. 3:15 PM: Leo asks Tião for the practice flag \"for a surprise\"; Tião gives it."
     },
     {
       "when": "Thursday, 4:00 PM",
@@ -578,7 +573,7 @@
     },
     {
       "when": "Saturday, 9:35 to 9:50 AM",
-      "what": "At Urca Hill the tube lies on the bench while everyone watches the marmosets; between 9:40 and 9:45 Leo swaps the tubes by the kiosk. Kauã's photos: 9:40 with the sticker, 9:45 without."
+      "what": "At Urca Hill the tube lies on the bench while everyone watches the marmosets; between 9:40 and 9:45 Leo swaps the tubes by the kiosk. Kauã's photos: 9:40 with the sticker, 9:45 without. Kauã's 9:40 photo also catches Leo, tiny, in the kiosk window. Our tube has a white scratch on its side; the new one has none."
     },
     {
       "when": "Saturday, 10:00 AM",
@@ -601,12 +596,12 @@
       "what": "Case 07: the new poster shoot on the Selarón Steps."
     },
     {
-      "when": "Thursday, 3:00 PM",
-      "what": "Case 08: the yellow tram and Leo's studio in Santa Teresa."
+      "when": "Thursday, 3:00–3:15 PM",
+      "what": "3:00 PM: Tião opens the costume room with his key to get Kauã's tamborim; Kauã sees the practice flag box full and leaves. Bia worked at Tia Lu's kiosk until 3:00 PM; Tia Lu drove her to Ipanema, where Bruno saw her from 3:20 PM. 3:15 PM: Leo asks Tião for the practice flag \"for a surprise\"; Tião gives it."
     },
     {
-      "when": "Friday, 6:00 AM",
-      "what": "Case 09: the Corcovado train and Christ the Redeemer at sunrise."
+      "when": "Friday, 8:00 AM",
+      "what": "Case 09: Leo takes the first Corcovado train (it opens at 8:00 AM); the team takes the next one; Christ the Redeemer in the morning."
     },
     {
       "when": "Saturday (the day before the parade), 9:00 AM",
@@ -719,14 +714,14 @@
         "s10_ep03_final",
         "s10_ep04_m2"
       ],
-      "meaning": "An Estrela do Morro card: only school people have one."
+      "meaning": "An Estrela do Morro card: members and helpers of the school have one."
     },
     {
       "from": "s10_ep03_e4",
       "to": [
         "s10_ep04_m1"
       ],
-      "meaning": "Someone of the school planned the swap."
+      "meaning": "Someone close to the school planned the swap."
     },
     {
       "from": "s10_ep04_c1",
@@ -860,7 +855,7 @@
       "to": [
         "s10_ep07_m1"
       ],
-      "meaning": "Bia is cleared; only two keys open her room: hers and Tião's. Tião is here."
+      "meaning": "Bia did not buy the tube; only two keys open her room: hers and Tião's. Tião is here."
     },
     {
       "from": "s10_ep07_c1",
@@ -912,7 +907,7 @@
         "s10_ep08_m2",
         "s10_ep08_m3"
       ],
-      "meaning": "Leo had the practice flag from Thursday at 3:00 PM."
+      "meaning": "Leo had the practice flag from Thursday at 3:15 PM."
     },
     {
       "from": "s10_ep08_c2",
@@ -935,7 +930,7 @@
       "to": [
         "s10_ep09_m1"
       ],
-      "meaning": "Leo planned it; the flag was not in his studio; his long bag never leaves his back."
+      "meaning": "Leo planned it; we found no flag in his studio; his long bag never leaves his back."
     },
     {
       "from": "s10_ep09_c1",
@@ -960,7 +955,7 @@
       "to": [
         "s10_ep09_final"
       ],
-      "meaning": "In its pocket: our lid with the star sticker."
+      "meaning": "Sofia's photo: our lid on a long blue tube in his bag."
     },
     {
       "from": "s10_ep09_e4",
@@ -999,14 +994,14 @@
       "to": [
         "s10_ep10_m2"
       ],
-      "meaning": "Shown for 'Where does he go next?': his permit."
+      "meaning": "Shown for 'Where does he go next?': his job sheet."
     },
     {
       "from": "s10_ep10_e2",
       "to": [
         "s10_ep11_final"
       ],
-      "meaning": "Shown for 'I only came for the match!': 'I will bring the star.'"
+      "meaning": "Shown for 'I only came for the match!': 'Bring the money. I will bring the old flag.'"
     },
     {
       "from": "s10_ep10_e4",
@@ -1221,6 +1216,8 @@
     "Planned by Claude Code with tool/season_planner (PLAYBOOK.md) from the input 'Season 10, Rio de Janeiro'. Not released: not in SeasonCatalog.",
     "Every location is a real place in Rio except Morro da Estrela and its samba school (made up); Casa Folia, Tia Lu's kiosk, the buyer and every person are made up.",
     "Standing rules: clue used in its case or the next one only; Rookie <=10 words a sentence, Junior <=15, Master <=22; glossary covers every on-screen form; 2/3 of missions hands-on.",
-    "Respect: Morro da Estrela is shown as a proud, musical community of families and kids; Christ the Redeemer is a backdrop shown with respect."
+    "Respect: Morro da Estrela is shown as a proud, musical community of families and kids; Christ the Redeemer is a backdrop shown with respect.",
+    "Codex review fixes (2026-12-17): photo at 10:00 AM; our tube has a white scratch (the swap is proved by more than a sticker); the price sticker's torn corner fits the wrong tube; the buyer said 'by Saturday'; school cards for members AND helpers (bilingual, for visitors); Bia is only 'did not buy' in Case 06; Kauã saw the box full at 3:00 PM (Case 07); Rita recognises Leo from a photo, Kauã's 9:40 photo shows Leo at the kiosk (Case 08); Corcovado train after 8:00 AM; tripod explained; Sofia's photo shows lid and tube (no wind); Ana is only the Tijuca ranger (no cousin, no Botanical Garden, no brother); Leo's call says 'Bring the money'; the Maracanã bag rule is public; Case 12 M2 is 'hold it the right way up' (no copies).",
+    "The second tube's little lock was never locked (Leo had no key to it, only a copy of the tube): at the top Celeste finds the tube not even locked, the first sign it is not hers (Case 01 intro, 2026-12-17)."
   ]
 }

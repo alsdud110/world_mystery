@@ -307,17 +307,25 @@ abstract final class SeasonQuality {
   }
 
   /// A typed answer's blank (`play.prompt`'s run of `_`) has one `_` per
-  /// letter of the answer, so its length never misleads (the user,
-  /// 2026-12-07; PLAYBOOK standing rule 9). Seasons before 8 are left as they are.
+  /// letter of the answer, so its length never misleads; so does a blank
+  /// for it in the mission's other lines (question, letter, hints, wrong-answer
+  /// lines) (the user, 2026-12-07 and 2026-12-18; PLAYBOOK standing rule 9).
   static void _blankLength(SeasonPlan season, List<CasePlan> plans, Findings out) {
-    if (season.number < 8) return;
     for (final c in plans) {
       for (final m in c.allMissions) {
-        final blanks = RegExp(r'_{2,}').allMatches(m.play?.prompt ?? '').map((b) => b.group(0)!.length).toList();
-        final want = m.puzzle.answerSpec.answer.replaceAll(' ', '').length;
-        if (blanks.isEmpty || m.puzzle.missionType != 'wordInput') continue;
-        if (blanks.length != 1 || blanks.single != want) {
-          out.error('blank_length', 'cases/${c.caseId} ${m.missionId}', 'its blank has ${blanks.join('+')} _ but the answer ${m.puzzle.answerSpec.answer} has $want letters', source: Source.puzzle);
+        final w = m.play;
+        if (w == null || !_wordTypes.contains(m.puzzle.missionType)) continue;
+        final want = m.puzzle.answerSpec.answer.replaceAll(RegExp('[^A-Za-z0-9]'), '').length;
+        final lines = {
+          'prompt': w.prompt, 'question': w.question, 'letter': w.letter, 'orderFeedback': w.orderFeedback,
+          for (final (i, h) in w.hints.indexed) 'hints[$i]': h,
+          for (final e in w.feedback.entries) 'feedback[${e.key}]': e.value,
+        };
+        for (final MapEntry(:key, :value) in lines.entries) {
+          final blanks = RegExp(r'_{2,}').allMatches(value ?? '').map((b) => b.group(0)!.length).toList();
+          // One blank for the word, or one per word of it ("UNDER ___ ___": BIG BEN).
+          if (blanks.isEmpty || blanks.length == 1 && blanks.single == want || blanks.reduce((a, b) => a + b) == want) continue;
+          out.error('blank_length', 'cases/${c.caseId} ${m.missionId} play.$key', 'its blank has ${blanks.join('+')} _ but the answer ${m.puzzle.answerSpec.answer} has $want letters', source: Source.puzzle);
         }
       }
     }

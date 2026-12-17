@@ -58,7 +58,7 @@
         "status": "awaitingAssets",
         "notes": [
           "A talk in the tea house kitchen: Uncle Ma the cook, Grandma and Song. Ma and Grandma agree Song came into the kitchen at 7:40, after the lion dance; Song says 7:25 (his story from Case 07).",
-          "Heard after the deduction (then): Ma says nobody was in the kitchen at 7:30 but him."
+          "Heard after the deduction (then): Ma says nobody but him was in the kitchen at 7:30 (only Uncle Ma was there)."
         ]
       },
       "clueInputs": [
@@ -75,7 +75,7 @@
       "learning": {
         "dependency": "essential",
         "level": "comprehension",
-        "objective": "세 사람에게 같은 질문(When did Song come into the kitchen?)을 하고 같은 시각(7:40)을 말한 두 진술을 찾는다. 이어서 7시 30분 부엌에 아무도 없었다는 말을 듣는다.",
+        "objective": "세 사람에게 같은 질문(When did Song come into the kitchen?)을 하고 같은 시각(7:40)을 말한 두 진술을 찾는다. 이어서 7시 30분 부엌에는 마 아저씨뿐이었다는 말을 듣는다.",
         "skill": "sentenceMeaning",
         "expressions": [
           "came into the kitchen",
@@ -108,8 +108,8 @@
         "mapY": 0.31,
         "clue": {
           "title": "Song Came at 7:40",
-          "value": "KITCHEN AT 7:40 · NOBODY THERE AT 7:30",
-          "note": "Song came into the kitchen at 7:40. At 7:30, nobody was there.",
+          "value": "KITCHEN AT 7:40 · ONLY UNCLE MA AT 7:30",
+          "note": "Song came into the kitchen at 7:40. At 7:30, only Uncle Ma was there.",
           "symbol": "clock"
         },
         "evidence": {
@@ -148,7 +148,7 @@
               "greeting": "Dumplings! One has a lucky coin inside!",
               "answers": {
                 "came": {
-                  "line": "At 7:40, after the drums stopped.",
+                  "line": "He came into the kitchen at 7:40. That was after the drums stopped.",
                   "thing": "at 7:40"
                 },
                 "did": {
@@ -156,7 +156,7 @@
                   "thing": "honey tea"
                 },
                 "who": {
-                  "line": "Nobody. Just me and my dumplings.",
+                  "line": "Nobody but me and my dumplings.",
                   "thing": "nobody but Ma"
                 }
               }
@@ -227,7 +227,7 @@
             "retryLine": "Try another pair.",
             "thenGoal": "Who was in the kitchen at 7:30? Find out.",
             "thenHow": "Ask Uncle Ma.",
-            "doneLine": "Song came at 7:40. Nobody was there at 7:30.",
+            "doneLine": "Song came at 7:40. Only Uncle Ma was there at 7:30.",
             "notesLine": "Every answer is in your notes."
           }
         },
@@ -255,7 +255,7 @@
         "discovery": {
           "type": "clueFound",
           "title": "NOT IN THE KITCHEN",
-          "detail": "At 7:30 nobody was in the kitchen. Where was Song?"
+          "detail": "At 7:30 only Uncle Ma was in the kitchen. Where was Song?"
         }
       }
     },
@@ -288,7 +288,7 @@
             {
               "id": "red",
               "label": "A thin red string and a golden staff",
-              "altText": "a hand with a thin red string, holding a golden staff",
+              "altText": "a hand with a red string, holding a golden staff",
               "picture": "assets/seasons/season_09_beijing/cases/case_09/hand_red.webp"
             },
             {
@@ -308,7 +308,7 @@
         ],
         "status": "awaitingAssets",
         "notes": [
-          "A picture choice with the names hidden: Mei's photos of four hands in the yard (Bao, Grandma, Song, Tao). Grandma explains the red string: in your own zodiac year you wear red for luck; this is the Year of the Goat; Song was born in a Year of the Goat, Bao in a Year of the Rabbit. Only one wrist has the thin red string from Dou Dou's video (Case 08), and that hand holds Song's golden staff.",
+          "A picture choice with the names hidden: Mei's photos of four hands in the yard (Bao, Grandma, Song, Tao). Grandma explains the red string: in your own zodiac year you wear red for luck; this is the Year of the Goat; Song was born in a Year of the Goat, Bao in a Year of the Rabbit. Only one wrist has the thin red string from the Monkey King's hand in Dou Dou's video (Case 08), and that hand holds Song's golden staff. The Monkey King that night was Song or Bao (Song says Bao, Case 07); Bao, a Rabbit, wears no red string: so the hand was Song's.",
           "Told apart by what is on the wrist and what the hand holds, never by colour alone."
         ]
       },
@@ -343,15 +343,15 @@
           "Mei quietly takes four photos of hands."
         ],
         "letterIntro": "Grandma Wang says:",
-        "letter": "This is the Year of the Goat.\nIn your own zodiac year, you wear red for luck.\nMany people tie a red string on the wrist.\nSong was born in a Year of the Goat.\nBao was born in a Year of the Rabbit.",
+        "letter": "This is the Year of the Goat.\nIn your own zodiac year, you wear red for luck.\nMany people tie a red string on the wrist.\nSong says Bao was the Monkey King that night.\nSong was born in a Year of the Goat.\nBao was born in a Year of the Rabbit.",
         "question": "Which hand matches Dou Dou's video?",
         "hints": [
-          "Dou Dou's video showed a red string on a wrist.",
+          "The video: the Monkey King's hand had a red string.",
           "Look at each wrist. Which one has a red string?"
         ],
         "successMessage": "The red string, and Song's golden staff!",
         "transition": [
-          "Only Song wears a red string this year.",
+          "Bao has no red string. Song does.",
           "And he was not in the kitchen at 7:30.",
           "Mei opens her notebook again."
         ],
@@ -394,7 +394,7 @@
         "discovery": {
           "type": "deduction",
           "title": "SONG'S WRIST",
-          "detail": "Only Song wears a red string this year. The hand in the video wore one."
+          "detail": "Bao has no red string. Song does, like the hand in the video."
         }
       }
     },
@@ -416,7 +416,7 @@
             },
             {
               "id": "shed",
-              "label": "After 9:00 PM · Someone walks to the shed in the snow"
+              "label": "After 9:00 PM · Someone walks to the shed"
             },
             {
               "id": "early",
@@ -428,7 +428,7 @@
             },
             {
               "id": "take",
-              "label": "7:30 PM · A hand with a red string takes the seal"
+              "label": "7:30 PM · A red string hand takes the seal"
             }
           ],
           "codeLength": 4
@@ -436,7 +436,7 @@
         "assetNeeds": [],
         "status": "ready",
         "notes": [
-          "Song's evening in order, from this case and Case 08: 7:00 the Monkey King sings (programme, said again); 7:30 a hand with a red string takes the seal (Dou Dou's video); 7:40 Song comes in for honey tea (Ma and Grandma); after 9:00 someone walks to the shed in the new snow (Grandma, said again). 'Song comes into the kitchen at 7:25' is Song's story: Ma and Grandma both say 7:40, so it is left out."
+          "The night's events in order, from this case and Case 08 (the shed visitor stays 'someone' until Song tells the truth in Case 11): 7:00 the Monkey King sings (programme, said again); 7:30 a hand with a red string takes the seal (Dou Dou's video); 7:40 Song comes in for honey tea (Ma and Grandma); after 9:00 someone walks to the shed in the new snow (Grandma, said again). 'Song comes into the kitchen at 7:25' is Song's story: Ma and Grandma both say 7:40, so it is left out."
         ]
       },
       "clueInputs": [
@@ -458,7 +458,7 @@
       "learning": {
         "dependency": "essential",
         "level": "application",
-        "objective": "여러 사람의 말과 시각을 읽고 송 원의 저녁을 순서대로 놓고, 사실이 아닌 송 원의 말(7:25) 카드를 뺀다.",
+        "objective": "여러 사람의 말과 시각을 읽고 그날 밤의 일을 순서대로 놓고, 사실이 아닌 송 원의 말(7:25) 카드를 뺀다.",
         "skill": "sentenceMeaning",
         "expressions": [
           "comes in for",
@@ -467,7 +467,7 @@
         ]
       },
       "play": {
-        "title": "Song's Evening",
+        "title": "The Night in Order",
         "location": "THE TEA HOUSE KITCHEN",
         "story": [
           "Uncle Ma gives you a hot dumpling.",
@@ -475,15 +475,15 @@
           "\"Good luck for a detective!\" he laughs."
         ],
         "letterIntro": "Your notebook:",
-        "letter": "The programme: The Monkey King sings at 7:00 PM.\nThe video: At 7:30, a red string hand takes the seal.\nUncle Ma: Song came in for honey tea at 7:40.\nGrandma: The snow began at nine.\nGrandma: Someone walked to the shed after that.\nSong: I came into the kitchen at 7:25.",
-        "question": "Put Song's evening in order. One card is not true. Leave it out.",
+        "letter": "The programme: The Monkey King sings at 7:00 PM.\nVideo: At 7:30, a red string hand takes the seal.\nUncle Ma: Song came in for honey tea at 7:40.\nGrandma: The snow began at nine.\nGrandma: Someone walked to the shed after nine.\nSong: I came into the kitchen at 7:25.",
+        "question": "Put the night in order. One card is not true. Leave it out.",
         "hints": [
           "Start with the singing at 7:00.",
           "Song says 7:25. Two people say 7:40. Leave his card out."
         ],
-        "successMessage": "Song's evening is in order!",
+        "successMessage": "The night is in order!",
         "transition": [
-          "There is no room for Song in the kitchen at 7:30.",
+          "At 7:30, Song was not in the kitchen.",
           "Song walks in, humming an opera song.",
           "\"Still looking for the seal?\" he asks, smiling."
         ],
@@ -497,9 +497,9 @@
           "symbol": "clock"
         },
         "evidence": {
-          "name": "Song's Evening",
+          "name": "The Night in Order",
           "icon": "clock",
-          "description": "Song came for honey tea at 7:40. At 7:30, a hand with a red string took the seal.",
+          "description": "Song came for honey tea at 7:40. At 7:30 a red string hand took the seal.",
           "inscription": "Not in the kitchen at 7:30."
         },
         "discovery": {
@@ -546,7 +546,7 @@
       {
         "ref": "s9_ep09_c2",
         "use": "textMention",
-        "note": "Only Song wears a red string this year."
+        "note": "Bao has no red string. Song does."
       },
       {
         "ref": "s9_ep09_c3",
@@ -623,7 +623,7 @@
               },
               {
                 "by": "speaker",
-                "text": "No? Then you cannot be sure."
+                "text": "No? You have nothing. You cannot be sure."
               },
               {
                 "by": "speaker",
@@ -650,7 +650,7 @@
             "lines": [
               {
                 "by": "detective",
-                "text": "Yours. Only you wear a red string this year."
+                "text": "The Monkey King's. Bao has no red string. You do."
               },
               {
                 "by": "speaker",
@@ -741,7 +741,7 @@
     "objectives": [
       "Find when Song came into the kitchen.",
       "Find the hand from Dou Dou's video.",
-      "Put Song's evening in order.",
+      "Put the night's events in order.",
       "Show Song what you know."
     ],
     "intro": [
@@ -751,7 +751,7 @@
       "Uncle Ma the cook is making dumplings.",
       "And Song is here too."
     ],
-    "caseSummary": "Song came into the kitchen at 7:40, not 7:25. At 7:30 nobody was there. This is the Year of the Goat. Song was born in a Goat year. He wears a red string for luck. The hand in the video wore one too. But Song says we have no seal.",
+    "caseSummary": "Song came into the kitchen at 7:40, not 7:25. At 7:30 only Uncle Ma was there. This is the Year of the Goat. Song was born in a Goat year. He wears a red string for luck. Bao does not. The Monkey King's hand in the video wore one. But Song says we have no seal.",
     "place": "THE RED LANTERN TEA HOUSE",
     "keyWords": [
       "kitchen",
@@ -785,6 +785,7 @@
       "dumplings": "만두(여러 개)",
       "eighth": "여덟 번째의",
       "eve": "전날 밤(New Year's Eve 섣달그믐)",
+      "event": "일, 사건",
       "excuse": "실례하다(Excuse me)",
       "festival": "축제(Lantern Festival 정월 대보름 등불 축제)",
       "fold": "접다",

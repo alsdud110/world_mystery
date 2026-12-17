@@ -55,7 +55,7 @@
         ],
         "status": "awaitingAssets",
         "notes": [
-          "A look round (ExploreScene) of the Temple of Heaven park at 7 AM. The park board is the document: the Echo Wall is a round wall where a whisper travels to the far side. Bao said (Case 09) Song sings here every morning; Lin adds (talk before) that after singing he makes his phone calls by the round wall, thinking nobody hears him there: so the team goes to listen (a known habit, not luck). The signpost opens the choice of three places."
+          "A look round (ExploreScene) of the Temple of Heaven park at 8:30 AM (the Echo Wall opens at 8 AM in winter). The park board is the document: the Echo Wall is a round wall where a whisper travels to the far side. Bao said (Case 09) Song sings here every morning; Lin adds (talk before) that after singing he makes his phone calls by the round wall, thinking nobody hears him there: so the team goes to listen (a known habit, not luck). The signpost opens the choice of three places."
         ]
       },
       "clueInputs": [
@@ -84,7 +84,7 @@
         "title": "Morning at the Temple of Heaven",
         "location": "THE TEMPLE OF HEAVEN PARK",
         "story": [
-          "It is seven in the morning.",
+          "It is half past eight in the morning.",
           "Old people dance, sing and fly kites.",
           "Somewhere, a man sings an opera song."
         ],
@@ -121,7 +121,8 @@
             "pixels": {
               "width": 1536,
               "height": 1024
-            }
+            },
+            "measuredOn": "sha256:58f791aea3c54b99fa1d2da2eabaa9cb23be4303ec1bc8caef1762276df5005b"
           },
           "place": "The Temple of Heaven park",
           "task": "Look around. Find the park board.",
@@ -139,15 +140,15 @@
               "label": "A wooden board",
               "areas": [
                 [
-                  61,
-                  410,
-                  276,
-                  768
+                  30,
+                  430,
+                  440,
+                  900
                 ]
               ],
               "mark": [
-                169,
-                584
+                235,
+                660
               ]
             },
             {
@@ -157,15 +158,15 @@
               "label": "People doing tai chi",
               "areas": [
                 [
-                  338,
-                  563,
-                  645,
-                  870
+                  445,
+                  650,
+                  905,
+                  900
                 ]
               ],
               "mark": [
-                492,
-                717
+                670,
+                770
               ],
               "line": "Slow, quiet tai chi in the morning air."
             },
@@ -176,15 +177,15 @@
               "label": "A kite in the sky",
               "areas": [
                 [
-                  691,
-                  31,
-                  922,
-                  256
+                  830,
+                  140,
+                  1030,
+                  300
                 ]
               ],
               "mark": [
-                799,
-                143
+                910,
+                210
               ],
               "line": "A swallow kite! Mei waves at it."
             },
@@ -195,15 +196,15 @@
               "label": "A signpost with three arms",
               "areas": [
                 [
-                  952,
-                  307,
-                  1475,
-                  819
+                  1040,
+                  200,
+                  1375,
+                  960
                 ]
               ],
               "mark": [
-                1213,
-                563
+                1160,
+                420
               ],
               "requires": "board",
               "lockedLine": "Three ways to go. Read the park board first.",
@@ -215,10 +216,10 @@
               "label": "The old trees",
               "areas": [
                 [
-                  1075,
+                  1200,
                   0,
                   1536,
-                  256
+                  190
                 ]
               ],
               "line": "Old cypress trees, hundreds of years old."
@@ -284,7 +285,10 @@
           "title": "THE ECHO WALL",
           "detail": "Song is by the wall, whispering on his phone. Mei can hear him!"
         }
-      }
+      },
+      "notes": [
+        "read off grid sheet grid_case_10_park_explore.webp on 2026-12-17"
+      ]
     },
     {
       "missionId": "s9_ep10_m2",
@@ -349,7 +353,7 @@
         "prompt": "THE SEAL IS INSIDE THE ___",
         "hints": [
           "Find Song's staff on the bench. Then look at its top.",
-          "What sits at the top end of the staff?"
+          "What sits at the top of the staff? It turns."
         ],
         "successMessage": "The cap! The seal is inside the gold cap!",
         "transition": [
@@ -383,7 +387,8 @@
             "pixels": {
               "width": 1536,
               "height": 1024
-            }
+            },
+            "measuredOn": "sha256:03b7e65c0530c37c377f20d151221490b043c706df478c57a0a96f2e491dfbfe"
           },
           "place": "Song's bench by the Echo Wall",
           "task": "Find Song's golden staff.",
@@ -399,10 +404,10 @@
               "label": "A tall flask",
               "areas": [
                 [
-                  61,
-                  461,
-                  276,
-                  819
+                  200,
+                  280,
+                  335,
+                  570
                 ]
               ],
               "line": "Honey tea for his voice.",
@@ -417,10 +422,10 @@
               "label": "A rolled paper",
               "areas": [
                 [
-                  338,
-                  512,
-                  584,
-                  768
+                  360,
+                  445,
+                  610,
+                  590
                 ]
               ],
               "line": "His Lantern Festival show. The Monkey King!",
@@ -435,10 +440,10 @@
               "label": "A dark blue scarf",
               "areas": [
                 [
-                  645,
-                  563,
-                  860,
-                  819
+                  600,
+                  470,
+                  865,
+                  665
                 ]
               ],
               "line": "A warm scarf. Nothing inside.",
@@ -453,10 +458,28 @@
               "label": "A long black case",
               "areas": [
                 [
-                  922,
-                  492,
-                  1475,
-                  717
+                  885,
+                  425,
+                  1170,
+                  705
+                ],
+                [
+                  1170,
+                  425,
+                  1390,
+                  580
+                ],
+                [
+                  1335,
+                  580,
+                  1390,
+                  705
+                ],
+                [
+                  1170,
+                  655,
+                  1335,
+                  705
                 ]
               ],
               "line": "His golden staff! The seal must be in here somewhere.",
@@ -472,10 +495,10 @@
               "label": "A gold cap with a dragon",
               "areas": [
                 [
-                  1290,
-                  307,
-                  1475,
-                  461
+                  1170,
+                  580,
+                  1335,
+                  655
                 ]
               ],
               "line": "A gold cap with a little dragon. It turns!",
@@ -518,7 +541,7 @@
               },
               {
                 "by": "detective",
-                "text": "In the gold cap with the dragon."
+                "text": "It's inside the cap. The gold one with the dragon."
               }
             ]
           }
@@ -528,7 +551,10 @@
           "title": "INSIDE THE GOLD CAP",
           "detail": "The seal is hidden in the top of his staff. Nobody looked there."
         }
-      }
+      },
+      "notes": [
+        "read off grid sheet grid_case_10_bench_lens.webp on 2026-12-17"
+      ]
     },
     {
       "missionId": "s9_ep10_m3",
@@ -547,7 +573,7 @@
         "assetNeeds": [],
         "status": "ready",
         "notes": [
-          "A time read in words: Mei hears that Song's show is at 8 PM on Lantern Festival night and his train leaves two hours after the show. 8:00 + 2 hours = 10:00 (HHMM 1000).",
+          "A time read in words: Mei hears that Song's show starts at 8 PM on Lantern Festival night and his train leaves two hours after his show starts. 8:00 + 2 hours = 10:00 (HHMM 1000). She also hears the staff stays locked in the theatre until the show: why the team waits six days and stops him at Houhai.",
           "Traps: 0800 (the show), 0200 (only the two hours), 0900."
         ]
       },
@@ -565,7 +591,7 @@
       "learning": {
         "dependency": "essential",
         "level": "application",
-        "objective": "메이가 들은 말(my train leaves two hours after my show)을 읽고 기차 시각(10:00)을 네 자리 숫자로 넣는다.",
+        "objective": "메이가 들은 말(my train leaves two hours after my show starts)을 읽고 기차 시각(10:00)을 네 자리 숫자로 넣는다.",
         "skill": "sentenceMeaning",
         "expressions": [
           "two hours after",
@@ -581,7 +607,7 @@
           "Mei writes fast in her notebook."
         ],
         "letterIntro": "More of what Mei heard:",
-        "letter": "MORE OF WHAT MEI HEARD\n\"...my show is at Houhai, 8 PM, Lantern Festival night...\"\n\"...after the show, I go to the station...\"\n\"...my train leaves two hours after my show...\"",
+        "letter": "MORE OF WHAT MEI HEARD\n\"...my show at Houhai starts at 8 PM...\"\n\"...on Lantern Festival night...\"\n\"...the staff stays locked in the theatre till then...\"\n\"...my train leaves two hours after my show starts...\"",
         "question": "When does Song's train leave? Type four numbers. 8:00 is 0800.",
         "hints": [
           "Find the time of his show.",
@@ -595,7 +621,7 @@
         ],
         "feedback": {
           "0800": "At 8:00 his show begins. The train is later.",
-          "0200": "Two hours after the show. When is the show?",
+          "0200": "Two hours after the show starts. When does it start?",
           "0900": "Count two hours after 8:00.",
           "2200": "Yes, 10 PM! But type it like 0800: 1000."
         },
@@ -611,7 +637,7 @@
         "evidence": {
           "name": "Song's Train",
           "icon": "train",
-          "description": "After his Lantern Festival show, Song takes a train at 10 PM.",
+          "description": "After his show, Song takes a train at 10 PM.",
           "inscription": "Show at 8. Train at 10."
         },
         "talk": {
@@ -626,11 +652,11 @@
               },
               {
                 "by": "speaker",
-                "text": "The Lantern Festival is in six days."
+                "text": "His staff is locked in the theatre till then."
               },
               {
                 "by": "detective",
-                "text": "Then we stop him before ten."
+                "text": "Then we stop him at Houhai, before ten."
               }
             ]
           }
@@ -675,7 +701,7 @@
       "status": "ready",
       "notes": [
         "Song's plan from this case: the seal is in his staff's gold cap (c2); he sings at Houhai at 8 PM on Lantern Festival night and takes the 10 PM train (c3).",
-        "10→11: six days later, the Lantern Festival at Houhai; the team will be there before eight."
+        "10→11: the staff is locked in the theatre until the show, so the team waits; six days later, the Lantern Festival at Houhai; the team will be there before eight."
       ]
     },
     "clueInputs": [
@@ -712,7 +738,7 @@
         "Mei runs round the wall to you."
       ],
       "letterIntro": "Your notebook:",
-      "letter": "Mei heard Song at the Echo Wall.\nThe seal is inside the gold cap of his staff.\nHe sings at Houhai at 8 PM on Lantern Festival.\nHis train leaves at 10 PM.",
+      "letter": "Mei heard Song at the Echo Wall.\nThe seal is inside the gold cap of his staff.\nHe sings at Houhai at 8 PM on Lantern Festival.\nHe will sing, then take the train at 10 PM.",
       "question": "What is Song's plan?",
       "hints": [
         "Where is the seal? What does he do at eight?",
@@ -770,7 +796,7 @@
       "Work out Song's plan."
     ],
     "intro": [
-      "The ninth day of the New Year, 7 AM.",
+      "The ninth day of the New Year, 8:30 AM.",
       "The Temple of Heaven park is waking up.",
       "Song comes here to sing every morning.",
       "Lin Fang meets you at the gate."
@@ -828,6 +854,7 @@
       "lie": "놓여 있다; 거짓말하다",
       "listening": "듣는",
       "liulichang": "류리창(붓·먹·도장 가게 거리)",
+      "locked": "잠긴",
       "lost": "잃어버린",
       "meet": "만나다",
       "missing": "사라진",
@@ -858,12 +885,14 @@
       "somewhere": "어딘가에",
       "spelling": "철자",
       "staff": "봉, 막대(손오공의 여의봉)",
+      "start": "시작하다",
       "station": "역",
       "stone": "돌",
       "swallow": "제비",
       "tai": "태(tai chi 태극권)",
       "tea": "차",
       "temple": "사원(Temple of Heaven 천단)",
+      "theatre": "극장",
       "thermos": "보온병",
       "tiptoe": "발끝으로 걷다",
       "train": "기차",

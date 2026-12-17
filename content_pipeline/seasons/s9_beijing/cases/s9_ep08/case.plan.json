@@ -122,15 +122,16 @@
             "pixels": {
               "width": 1536,
               "height": 1024
-            }
+            },
+            "measuredOn": "sha256:6d237feeab2d8c1088bbcc74a20c749ce8bd2a4c246d5cbccf52c1f09b868282"
           },
           "place": "The Panda House yard",
           "task": "Look around. Find the Panda Fans' board.",
           "nextTask": "Now tap the children at the glass.",
           "missLine": "Nothing here. Find the fans' board first.",
           "guideAt": [
-            184,
-            901
+            400,
+            720
           ],
           "spots": [
             {
@@ -140,15 +141,15 @@
               "label": "A board of drawings",
               "areas": [
                 [
-                  61,
-                  358,
-                  276,
-                  717
+                  10,
+                  330,
+                  300,
+                  760
                 ]
               ],
               "mark": [
-                169,
-                532
+                160,
+                540
               ]
             },
             {
@@ -158,15 +159,15 @@
               "label": "Two giant pandas",
               "areas": [
                 [
-                  384,
-                  205,
-                  845,
-                  614
+                  520,
+                  445,
+                  875,
+                  640
                 ]
               ],
               "mark": [
-                614,
-                410
+                700,
+                500
               ],
               "line": "Two pandas munch bamboo. Crunch, crunch!"
             },
@@ -177,15 +178,15 @@
               "label": "A pile of bamboo",
               "areas": [
                 [
-                  891,
-                  512,
-                  1106,
-                  768
+                  900,
+                  450,
+                  1480,
+                  650
                 ]
               ],
               "mark": [
-                998,
-                635
+                1100,
+                570
               ],
               "line": "Fresh bamboo. Pandas eat it for hours every day."
             },
@@ -196,15 +197,15 @@
               "label": "A wooden climbing frame",
               "areas": [
                 [
-                  1137,
-                  102,
-                  1459,
-                  461
+                  880,
+                  180,
+                  1480,
+                  440
                 ]
               ],
               "mark": [
-                1290,
-                276
+                1140,
+                260
               ],
               "line": "A panda sleeps on top. Shh!"
             },
@@ -215,15 +216,15 @@
               "label": "Children watching",
               "areas": [
                 [
-                  1121,
-                  563,
-                  1505,
-                  973
+                  530,
+                  660,
+                  1240,
+                  1020
                 ]
               ],
               "mark": [
-                1306,
-                768
+                880,
+                850
               ],
               "requires": "board",
               "lockedLine": "Lots of children. Read the fans' board first.",
@@ -235,10 +236,10 @@
               "label": "The snowy ground",
               "areas": [
                 [
-                  307,
-                  717,
-                  845,
-                  1004
+                  0,
+                  800,
+                  500,
+                  1020
                 ]
               ],
               "line": "Snow and paw prints. Look at the children."
@@ -316,11 +317,11 @@
           "options": [
             {
               "id": "box",
-              "label": "The red box is open and empty"
+              "label": "The seal is gone from the box"
             },
             {
               "id": "hand",
-              "label": "A hand with a red string reaches over the box"
+              "label": "A hand with a red string holds the seal"
             },
             {
               "id": "peach",
@@ -334,8 +335,9 @@
         ],
         "status": "awaitingAssets",
         "notes": [
-          "Spot the difference (CompareScene): two frames of Dou Dou's slow-motion video, ten seconds apart. 7:30:05: the box closed, five peaches, the Monkey King beside the table with one hand on his staff, the lion at the door. 7:30:15: the box open and empty, his other hand over it with a thin red string on the wrist, four peaches. The lion is still at the door in both.",
-          "Three changes, far apart; each at least 130 px wide. The face is never seen (he is seen from behind)."
+          "Spot the difference (CompareScene): two frames of Dou Dou's slow-motion video, ten seconds apart. 7:30:05: the box open with the green seal clearly inside, five clearly separated peaches, the Monkey King beside the table with one hand on his staff, the lion at the door. 7:30:15: the same box open and empty, his other hand holding the green seal with a thin red string on the wrist, four peaches. The lion is still at the door in both.",
+          "Three changes, far apart; each at least 130 px wide. The face is never seen (he is seen from behind).",
+          "Measured again on the remade frames (2026-12-18): read off grid sheets content_pipeline/asset_work/s9_beijing/review/grid_f5.webp / grid_f15.webp."
         ]
       },
       "clueInputs": [
@@ -352,7 +354,7 @@
       "learning": {
         "dependency": "essential",
         "level": "application",
-        "objective": "도우도우의 말(Tap every change in the second frame.)을 읽고, 10초 사이에 달라진 것 세 가지(빈 상자, 붉은 실을 맨 손, 사라진 복숭아)를 찾는다.",
+        "objective": "도우도우의 말(Tap every change in the second frame.)을 읽고, 10초 사이에 달라진 것 세 가지(도장이 사라진 상자, 도장을 쥔 붉은 실의 손, 사라진 복숭아)를 찾는다.",
         "skill": "sentenceMeaning",
         "expressions": [
           "ten seconds apart",
@@ -386,7 +388,7 @@
         "clue": {
           "title": "The Hand with the Red String",
           "value": "7:30:15 · A HAND · A RED STRING",
-          "note": "At 7:30:15 a hand reached over the empty box. Its wrist had a red string.",
+          "note": "At 7:30:05 the seal was in the box. At 7:30:15 a hand held it. Its wrist had a red string.",
           "symbol": "watch"
         },
         "evidence": {
@@ -397,10 +399,12 @@
         },
         "compare": {
           "before": {
-            "file": "assets/seasons/season_09_beijing/cases/case_08/frame_0005.webp"
+            "file": "assets/seasons/season_09_beijing/cases/case_08/frame_0005.webp",
+            "measuredOn": "sha256:6a512fca0c110d1345e625e666d39ff0a99dafdb3518a0c36145c43dc628ce9d"
           },
           "after": {
-            "file": "assets/seasons/season_09_beijing/cases/case_08/frame_0015.webp"
+            "file": "assets/seasons/season_09_beijing/cases/case_08/frame_0015.webp",
+            "measuredOn": "sha256:bb7e4134ab07cddb84b552ec760e9f4972b7f8d59225a8cee3287f9770ad298e"
           },
           "pixels": {
             "width": 1536,
@@ -414,32 +418,32 @@
             {
               "optionId": "box",
               "area": [
-                538,
-                563,
-                845,
-                870
+                670,
+                640,
+                825,
+                845
               ],
-              "found": "The red box is open and empty!",
+              "found": "The seal is gone from the open box!",
               "checklist": "The box is empty."
             },
             {
               "optionId": "hand",
               "area": [
-                584,
-                369,
-                799,
-                543
+                520,
+                510,
+                665,
+                690
               ],
-              "found": "A hand over the box. A red string on its wrist!",
+              "found": "A hand holds the green seal. A red string is on its wrist!",
               "checklist": "A hand with a red string."
             },
             {
               "optionId": "peach",
               "area": [
-                876,
-                614,
-                1106,
-                819
+                830,
+                700,
+                1165,
+                850
               ],
               "found": "Only four peaches now!",
               "checklist": "A peach is gone."
@@ -462,7 +466,7 @@
               },
               {
                 "by": "detective",
-                "text": "But whose hand was that?"
+                "text": "The Monkey King's hand. But who was he?"
               }
             ]
           }
@@ -492,7 +496,7 @@
         ],
         "status": "awaitingAssets",
         "notes": [
-          "A talk with evidence shown at the Panda House: Lin asks what the video shows (show Dou Dou's Frames, e2) and what Song says about 7:30 (show Song's Words, Case 07 e2). Then she tells her secret: Song is her cousin; last autumn she showed him an old museum photo of two young carvers, a Wang and a Song, and he said the seal was 'half ours'.",
+          "A talk with evidence shown at the Panda House: Lin asks what the video shows (show Dou Dou's Frames, e2) and what Song says about 7:30 (show Song's Words, Case 07 e2). Then she tells her secret: Song is her cousin; last autumn she showed him a torn old museum photo with only one young carver in it, Song He of his family, and he said 'the seal is ours'. The whole photo and both carvers' names wait for Case 12.",
           "The helper with a secret, revealed at Case 08 (PLAYBOOK)."
         ]
       },
@@ -515,12 +519,12 @@
       "learning": {
         "dependency": "essential",
         "level": "comprehension",
-        "objective": "린의 질문에 맞는 증거를 보여 주고, 린의 비밀(Song Wen is my cousin.)과 송 원이 한 말(the seal is half ours)을 듣는다.",
+        "objective": "린의 질문에 맞는 증거를 보여 주고, 린의 비밀(Song Wen is my cousin.)과 송 원이 한 말(the seal is ours)을 듣는다.",
         "skill": "sentenceMeaning",
         "expressions": [
           "my cousin",
           "last autumn",
-          "half ours"
+          "the seal is ours"
         ]
       },
       "play": {
@@ -549,15 +553,15 @@
         "mapY": 0.36,
         "clue": {
           "title": "Lin's Secret",
-          "value": "SONG IS HER COUSIN · 'HALF OURS'",
-          "note": "Song is Lin's cousin. He saw an old photo. He said the seal was half his.",
+          "value": "SONG IS HER COUSIN · 'THE SEAL IS OURS'",
+          "note": "Song is Lin's cousin. He saw an old photo. He said the seal was his family's.",
           "symbol": "key"
         },
         "evidence": {
           "name": "The Old Photo",
           "icon": "frame",
-          "description": "Lin's museum photo: two young carvers with the seal, 100 years ago.",
-          "inscription": "A Wang and a Song."
+          "description": "Lin's torn old photo: one young carver with the seal.",
+          "inscription": "Song He, of Song's family."
         },
         "interview": {
           "speaker": "lin_fang",
@@ -584,19 +588,19 @@
                 },
                 {
                   "by": "speaker",
-                  "text": "Last autumn I found an old museum photo."
+                  "text": "Last autumn I showed him an old museum photo."
                 },
                 {
                   "by": "speaker",
-                  "text": "Two young men carved the seal together."
+                  "text": "It was torn. Only one young carver was in it."
                 },
                 {
                   "by": "speaker",
-                  "text": "One was a Wang. One was a Song."
+                  "text": "He was Song He, from Song's family."
                 },
                 {
                   "by": "speaker",
-                  "text": "Song said, \"Then the seal is half ours!\""
+                  "text": "Song said, \"Then the seal is ours!\""
                 },
                 {
                   "by": "detective",
@@ -619,7 +623,7 @@
               "lines": [
                 {
                   "by": "detective",
-                  "text": "A hand with a red string, over the box."
+                  "text": "A hand with a red string, holding the seal."
                 },
                 {
                   "by": "speaker",
@@ -715,7 +719,7 @@
       "assetNeeds": [],
       "status": "ready",
       "notes": [
-        "The five tiles are Dou Dou's panda stickers, given in this case's missions: W and R (M1), I (M2), S and T (M3). The letter lists them by mission; the word is where the red string was: WRIST. Listed so they never spell the answer.",
+        "The five tiles are Dou Dou's panda stickers, given in this case's missions: W and R (M1), I (M2), S and T (M3). The letter lists the groups out of mission order (M3, M1, M2), with which mission gave each; the child puts them in the order given (M1, M2, M3). The word is where the red string was: WRIST.",
         "08→09: who wears a red string this year? The troupe practises at the tea house for the Lantern Festival show."
       ]
     },
@@ -747,7 +751,8 @@
       "expressions": [
         "wrist",
         "in the order"
-      ]
+      ],
+      "recallFrom": "s9_ep08_m2"
     },
     "play": {
       "title": "Dou Dou's Magic Word",
@@ -758,7 +763,7 @@
         "\"Can you make it?\""
       ],
       "letterIntro": "Dou Dou's panda stickers:",
-      "letter": "At the fans' board: W and R.\nAfter the video: I.\nAfter Lin's story: S and T.\nPut them in the order I gave them.\nIt is where the red string was!",
+      "letter": "After Lin's story: S and T.\nAt the fans' board: W and R.\nAfter the video: I.\nPut them in the order I gave them.\nIt is where the red string was!",
       "question": "What is Dou Dou's word? Use the five tiles.",
       "hints": [
         "Every tile is used once.",
@@ -776,7 +781,7 @@
       "evidence": {
         "name": "Look at the Wrist",
         "icon": "watch",
-        "description": "The hand at the box had a thin red string on its wrist.",
+        "description": "A thin red string was on the hand's wrist.",
         "inscription": "Who wears a red string?"
       },
       "lockTitle": "DOU DOU'S STICKERS",
@@ -824,7 +829,7 @@
       "Dou Dou comes here every day.",
       "But which girl is Dou Dou?"
     ],
-    "caseSummary": "Dou Dou's video shows the box at 7:30. In ten seconds, the box became empty. A hand reached over it. Its wrist had a thin red string. The lion was still at the door. Lin says Song is her cousin. He said the seal was half his.",
+    "caseSummary": "Dou Dou filmed the box. At 7:30:05 the seal was in it. Ten seconds later, the box was empty. The Monkey King's hand held the seal. Its wrist had a thin red string. The lion was still at the door. Lin says Song is her cousin. He said the seal was his family's.",
     "place": "BEIJING ZOO",
     "keyWords": [
       "panda",
@@ -844,6 +849,7 @@
       "breath": "숨",
       "card": "카드",
       "carve": "새기다, 조각하다",
+      "carver": "조각가",
       "climbing": "오르기(climbing frame 정글짐)",
       "clothes": "옷",
       "coat": "외투",
@@ -912,6 +918,7 @@
       "tiger": "호랑이",
       "tile": "글자 타일",
       "together": "함께",
+      "torn": "찢어진",
       "troupe": "극단, 공연단",
       "video": "동영상",
       "wear": "입다",

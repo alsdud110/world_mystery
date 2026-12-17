@@ -188,6 +188,12 @@ abstract final class SeasonIds {
 
   /// Sydney, made from its plans (`content_pipeline/seasons/s8_sydney`); plays eighth.
   static const sydney = 's8_sydney';
+
+  /// Beijing, made from its plans (`content_pipeline/seasons/s9_beijing`); plays ninth.
+  static const beijing = 's9_beijing';
+
+  /// Rio, made from its plans (`content_pipeline/seasons/s10_rio`); plays tenth.
+  static const rio = 's10_rio';
 }
 
 /// A season: the bigger story the cases belong to. Its cases are the
@@ -249,7 +255,7 @@ class Season {
   /// "SEASON ONE".
   String get label => 'SEASON ${_words[number] ?? '$number'}';
 
-  static const _words = {1: 'ONE', 2: 'TWO', 3: 'THREE', 4: 'FOUR', 5: 'FIVE', 6: 'SIX', 7: 'SEVEN', 8: 'EIGHT'};
+  static const _words = {1: 'ONE', 2: 'TWO', 3: 'THREE', 4: 'FOUR', 5: 'FIVE', 6: 'SIX', 7: 'SEVEN', 8: 'EIGHT', 9: 'NINE', 10: 'TEN'};
 
   /// The last figure revealed by the [solved] cases, or null (still a "?").
   SeasonFigure? figureFor(bool Function(String caseId) solved) {

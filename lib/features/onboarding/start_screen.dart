@@ -142,8 +142,8 @@ class _StartScreenState extends ConsumerState<StartScreen>
           content: Text(
             // Broken by phrase (no word left alone on a line); the name kept whole.
             required
-                ? 'Please update World\u00A0Mystery\nto keep playing.\n\n계속하려면 업데이트해 주세요.'
-                : 'A new version of\nWorld\u00A0Mystery is ready.\n\n새 버전이 나왔어요.',
+                ? 'Please update World\u00A0Mystery\nto keep playing.'
+                : 'A new version of\nWorld\u00A0Mystery is ready.',
             textAlign: TextAlign.center,
             style: AppText.bodyText(size: 16),
           ),

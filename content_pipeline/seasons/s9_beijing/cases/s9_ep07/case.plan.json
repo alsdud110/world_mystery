@@ -61,7 +61,7 @@
         ],
         "status": "awaitingAssets",
         "notes": [
-          "A search (InvestigationScene) backstage by Auntie Hu's list (on, in, next to). The coat and hat are like the buyer's (Case 04, said again by Mei); the book is Seals of Old Beijing with a bookmark at the seal's page (Case 03, said again): the copy's photo came from here.",
+          "A search (InvestigationScene) backstage by Auntie Hu's list (on, in, next to). The coat and hat are like the buyer's (Case 04, said again by Mei); the book is Seals of Old Beijing with a bookmark at the seal's page (Case 03, said again): someone in this corner studied the same photo the copy was carved from (a lead, not proof). The coat hook, the shelf and the trunk are one corner, used only by Song and Bao (M2).",
           "Find pixels are planned (1024 square before trimming): measure after the cut-outs are made."
         ]
       },
@@ -106,7 +106,7 @@
         "successMessage": "The old seal book, with a bookmark!",
         "transition": [
           "The grey coat, the black hat, the seal book.",
-          "\"Who uses this trunk?\" asks Mei.",
+          "\"Who uses this corner?\" asks Mei.",
           "Two actors walk in, laughing."
         ],
         "mapX": 0.12,
@@ -114,14 +114,14 @@
         "clue": {
           "title": "The Seal Book Backstage",
           "value": "GREY COAT · BLACK HAT · THE SEAL BOOK",
-          "note": "The trunk room has a grey coat and black hat. It has the old seal book too.",
+          "note": "One corner has a grey coat and black hat. Its trunk has the old seal book.",
           "symbol": "bag"
         },
         "evidence": {
           "name": "The Bookmark",
           "icon": "letter",
           "description": "The seal book from the troupe's trunk. A bookmark at the Jade Dragon Seal.",
-          "inscription": "The copy was carved from this photo."
+          "inscription": "The same photo Zhou carved the copy from."
         },
         "search": {
           "picture": {
@@ -129,7 +129,8 @@
             "pixels": {
               "width": 1536,
               "height": 1024
-            }
+            },
+            "measuredOn": "sha256:e320e7c95348c1c56439a34a03a98632bd56c1ca304f43d42c0bdc8b12927d94"
           },
           "task": "Find the four things on Auntie Hu's list.",
           "documentTitle": "AUNTIE HU'S LIST",
@@ -140,8 +141,8 @@
             "It smells of face paint and old wood."
           ],
           "guideAt": [
-            1014,
-            942
+            1030,
+            880
           ],
           "finds": [
             {
@@ -152,25 +153,25 @@
               "spot": "On the coat hook",
               "areas": [
                 [
-                  77,
-                  184,
-                  230,
-                  512
+                  10,
+                  270,
+                  165,
+                  600
                 ]
               ],
               "foundLine": "A long grey coat, like the buyer's!",
               "picture": {
                 "file": "assets/seasons/season_09_beijing/cases/case_07/find_coat.webp",
                 "pixels": {
-                  "width": 1024,
-                  "height": 1024
+                  "width": 486,
+                  "height": 965
                 }
               },
               "at": [
-                154,
-                348
+                87,
+                435
               ],
-              "width": 150
+              "width": 147
             },
             {
               "id": "hat",
@@ -180,25 +181,25 @@
               "spot": "On the top shelf",
               "areas": [
                 [
-                  430,
-                  72,
-                  614,
-                  205
+                  365,
+                  0,
+                  515,
+                  160
                 ]
               ],
               "foundLine": "A black wool hat, like the buyer's!",
               "picture": {
                 "file": "assets/seasons/season_09_beijing/cases/case_07/find_hat.webp",
                 "pixels": {
-                  "width": 1024,
-                  "height": 1024
+                  "width": 784,
+                  "height": 749
                 }
               },
               "at": [
-                522,
-                133
+                440,
+                80
               ],
-              "width": 160
+              "width": 142
             },
             {
               "id": "book",
@@ -208,25 +209,25 @@
               "spot": "In the open trunk",
               "areas": [
                 [
-                  691,
-                  717,
-                  876,
-                  901
+                  560,
+                  720,
+                  860,
+                  830
                 ]
               ],
               "foundLine": "Seals of Old Beijing! A bookmark at the Jade Dragon Seal!",
               "picture": {
                 "file": "assets/seasons/season_09_beijing/cases/case_07/find_book.webp",
                 "pixels": {
-                  "width": 1024,
-                  "height": 1024
+                  "width": 755,
+                  "height": 845
                 }
               },
               "at": [
-                783,
-                809
+                710,
+                775
               ],
-              "width": 170
+              "width": 93
             },
             {
               "id": "mhat",
@@ -236,25 +237,25 @@
               "spot": "Next to the mirror",
               "areas": [
                 [
-                  1336,
-                  307,
-                  1490,
-                  532
+                  1135,
+                  570,
+                  1262,
+                  710
                 ]
               ],
               "foundLine": "The Monkey King hat. Two long feathers!",
               "picture": {
                 "file": "assets/seasons/season_09_beijing/cases/case_07/find_monkey_hat.webp",
                 "pixels": {
-                  "width": 1024,
-                  "height": 1024
+                  "width": 738,
+                  "height": 787
                 }
               },
               "at": [
-                1413,
-                420
+                1198,
+                640
               ],
-              "width": 140
+              "width": 120
             }
           ],
           "spots": [
@@ -262,10 +263,10 @@
               "label": "The costume rack",
               "areas": [
                 [
-                  307,
-                  358,
-                  584,
-                  717
+                  170,
+                  250,
+                  455,
+                  760
                 ]
               ],
               "line": "Colourful costumes. The coat is ON the hook by the wall."
@@ -274,10 +275,10 @@
               "label": "The trunk's lid",
               "areas": [
                 [
-                  614,
-                  461,
-                  952,
-                  614
+                  460,
+                  500,
+                  770,
+                  715
                 ]
               ],
               "line": "The lid. The books are IN the trunk."
@@ -286,10 +287,10 @@
               "label": "The mirror",
               "areas": [
                 [
-                  1044,
-                  205,
-                  1321,
-                  563
+                  1265,
+                  330,
+                  1490,
+                  690
                 ]
               ],
               "line": "A mirror with bulbs. The hat is NEXT TO it."
@@ -337,7 +338,7 @@
         "discovery": {
           "type": "evidenceFound",
           "title": "THE SEAL BOOK",
-          "detail": "The copy's photo came from this room. Who uses this trunk?",
+          "detail": "Someone here marked the seal's photo. Who uses this corner?",
           "showEvidence": true
         }
       }
@@ -366,7 +367,7 @@
             {
               "id": "hu",
               "label": "Only Auntie Hu",
-              "feedback": "Auntie Hu keeps the costumes. Ask who uses the trunk."
+              "feedback": "Auntie Hu keeps the costumes. Ask who uses this corner."
             }
           ]
         },
@@ -378,7 +379,7 @@
         ],
         "status": "awaitingAssets",
         "notes": [
-          "A talk backstage: Song, Bao and Auntie Hu. Bao and Auntie Hu agree that only Song and Bao use the trunk; Song says everyone does.",
+          "A talk backstage: Song, Bao and Auntie Hu. Bao and Auntie Hu agree that only Song and Bao use this corner (the hook, the shelf and the trunk); Song says everyone does.",
           "Heard after the deduction (then): Song says Bao did the peach part at 7:30 while he rested his voice in the kitchen (the final and Case 08 test it)."
         ]
       },
@@ -386,7 +387,7 @@
         {
           "ref": "s9_ep07_c1",
           "use": "textMention",
-          "note": "The coat, hat and seal book are in the trunk room."
+          "note": "The coat, hat and seal book are in Song and Bao's corner."
         }
       ],
       "clueOutputs": {
@@ -396,7 +397,7 @@
       "learning": {
         "dependency": "essential",
         "level": "comprehension",
-        "objective": "세 사람에게 같은 질문(Who uses this trunk?)을 하고 같은 대답(only Song and Bao)을 한 두 진술을 찾는다. 이어서 송 원이 7시 30분에 대해 하는 말을 듣는다.",
+        "objective": "세 사람에게 같은 질문(Who uses this corner?)을 하고 같은 대답(only Song and Bao)을 한 두 진술을 찾는다. 이어서 송 원이 7시 30분에 대해 하는 말을 듣는다.",
         "skill": "sentenceMeaning",
         "expressions": [
           "who uses",
@@ -405,7 +406,7 @@
         ]
       },
       "play": {
-        "title": "Whose Trunk?",
+        "title": "Whose Corner?",
         "location": "THE GRAND STAGE",
         "story": [
           "Song Wen bows with a big smile.",
@@ -413,10 +414,10 @@
           "Auntie Hu threads a needle."
         ],
         "letterIntro": "Your notes say:",
-        "letter": "Ask all three about the trunk.\nTwo answers will match.",
-        "question": "Who uses the trunk?",
+        "letter": "Ask all three about this corner.\nTwo answers will match.",
+        "question": "Who uses this corner?",
         "hints": [
-          "Ask all three people about the trunk.",
+          "Ask all three people about this corner.",
           "Two people give the same answer. Which one?"
         ],
         "successMessage": "Only Song and Bao use it!",
@@ -428,31 +429,31 @@
         "mapX": 0.12,
         "mapY": 0.22,
         "clue": {
-          "title": "Song and Bao's Trunk",
+          "title": "Song and Bao's Corner",
           "value": "ONLY SONG AND BAO · SONG SAYS: BAO AT 7:30",
-          "note": "Only Song and Bao use the trunk. Song says Bao was the Monkey King at 7:30.",
+          "note": "Only Song and Bao use this corner. Song says Bao was the Monkey King at 7:30.",
           "symbol": "mask"
         },
         "evidence": {
           "name": "Song's Words",
           "icon": "mask",
           "description": "Song blames Bao for 7:30. He says he rested in the kitchen.",
-          "inscription": "Only Song and Bao use the trunk."
+          "inscription": "Only Song and Bao use this corner."
         },
         "dialogue": {
           "place": "THE GRAND STAGE",
           "background": "assets/seasons/season_09_beijing/locations/grand_stage.webp",
-          "goal": "Find out who uses the trunk.",
+          "goal": "Find out who uses this corner.",
           "how": "Ask each one. You write their answers down.",
           "guide": "Talk to a person.",
           "questions": [
             {
               "id": "trunk",
-              "text": "Who uses this trunk?"
+              "text": "Who uses this corner?"
             },
             {
               "id": "monkey",
-              "text": "Who was the Monkey King at 7:30 on New Year's Day?"
+              "text": "Who was the Monkey King at 7:30, New Year's Day?"
             },
             {
               "id": "coat",
@@ -491,7 +492,7 @@
               "greeting": "Hello... I'm Bao. I'm a student here.",
               "answers": {
                 "trunk": {
-                  "line": "Only Teacher Song and me. It's our trunk.",
+                  "line": "Only Teacher Song and me. It's our corner.",
                   "thing": "Song and Bao"
                 },
                 "monkey": {
@@ -513,7 +514,7 @@
               "greeting": "Mind the costumes, dears!",
               "answers": {
                 "trunk": {
-                  "line": "Just two people: Song Wen and Bao.",
+                  "line": "Only two people: Song Wen and Bao.",
                   "thing": "Song and Bao"
                 },
                 "monkey": {
@@ -539,11 +540,11 @@
             "askLine": "Ask a question.",
             "anotherLine": "Ask another person.",
             "readyLine": "Compare two answers.",
-            "compareGoal": "Find two people who agree about the trunk.",
+            "compareGoal": "Find two people who agree about this corner.",
             "compareHow": "Put two answers side by side.",
             "matchLine": "Both say: only Song and Bao.",
             "offTopicLine": "Not the same question. Try again.",
-            "checkLine": "Who uses the trunk? Look for it.",
+            "checkLine": "Who uses this corner? Look for it.",
             "differentLine": "They say two different things.",
             "retryLine": "Try another pair.",
             "thenGoal": "Who was the Monkey King at 7:30? Find out.",
@@ -673,7 +674,7 @@
         "evidence": {
           "name": "The Beam Painting",
           "icon": "frame",
-          "description": "A painting on the Long Corridor: the Monkey King on a cloud.",
+          "description": "A Long Corridor painting: the Monkey King on a cloud.",
           "inscription": "Bao's favourite."
         },
         "explore": {
@@ -682,15 +683,16 @@
             "pixels": {
               "width": 1536,
               "height": 1024
-            }
+            },
+            "measuredOn": "sha256:579bd16e7e77be6a9b501004a2048982ebe905998643286954209fb3758ea416"
           },
           "place": "The Long Corridor in winter",
           "task": "Look around. Find the guide board.",
           "nextTask": "Now tap the painted beams.",
           "missLine": "Nothing here. Find the guide board first.",
           "guideAt": [
-            1014,
-            973
+            600,
+            850
           ],
           "spots": [
             {
@@ -700,15 +702,15 @@
               "label": "A wooden board",
               "areas": [
                 [
-                  61,
-                  410,
-                  276,
-                  768
+                  40,
+                  80,
+                  340,
+                  960
                 ]
               ],
               "mark": [
-                169,
-                584
+                190,
+                520
               ]
             },
             {
@@ -718,15 +720,15 @@
               "label": "Tall red pillars",
               "areas": [
                 [
-                  338,
-                  328,
-                  492,
-                  922
+                  955,
+                  130,
+                  1052,
+                  850
                 ]
               ],
               "mark": [
-                415,
-                614
+                1003,
+                500
               ],
               "line": "Red pillars, all the way along."
             },
@@ -737,15 +739,15 @@
               "label": "A long bench",
               "areas": [
                 [
-                  614,
-                  717,
-                  891,
-                  942
+                  780,
+                  680,
+                  950,
+                  1000
                 ]
               ],
               "mark": [
-                753,
-                829
+                860,
+                840
               ],
               "line": "An empty bench. Bao is not here."
             },
@@ -756,15 +758,15 @@
               "label": "The white lake",
               "areas": [
                 [
-                  1152,
-                  410,
-                  1521,
-                  922
+                  1060,
+                  540,
+                  1536,
+                  780
                 ]
               ],
               "mark": [
-                1336,
-                666
+                1300,
+                640
               ],
               "line": "The lake is frozen. People skate on it in winter."
             },
@@ -775,15 +777,15 @@
               "label": "Paintings above",
               "areas": [
                 [
-                  461,
-                  31,
-                  1152,
-                  307
+                  420,
+                  30,
+                  950,
+                  250
                 ]
               ],
               "mark": [
-                799,
-                164
+                690,
+                85
               ],
               "requires": "board",
               "lockedLine": "So many paintings! Read the guide board first.",
@@ -795,10 +797,10 @@
               "label": "The far end",
               "areas": [
                 [
-                  768,
-                  358,
-                  1075,
-                  614
+                  560,
+                  300,
+                  820,
+                  560
                 ]
               ],
               "line": "The corridor goes on and on. Look up."
@@ -943,7 +945,7 @@
       "evidence": {
         "name": "Bao's Story",
         "icon": "clock",
-        "description": "Bao says he was at home with a fever on New Year's Day.",
+        "description": "Bao says he was home sick on New Year's Day.",
         "inscription": "Song says Bao was the Monkey King."
       },
       "interview": {
@@ -1082,7 +1084,7 @@
   "play": {
     "objectives": [
       "Search the troupe's room backstage.",
-      "Find out who uses the trunk.",
+      "Find out who uses this corner.",
       "Find Bao in the Long Corridor.",
       "Hear Bao's side."
     ],
@@ -1093,7 +1095,7 @@
       "Long ago, empresses watched opera here.",
       "Backstage, a big trunk waits."
     ],
-    "caseSummary": "The trunk room has a grey coat and black hat. It has the old seal book too. Only Song and Bao use it. Song says Bao was the Monkey King at 7:30. Bao says he was at home with a fever.",
+    "caseSummary": "One corner backstage has a grey coat and black hat. Its trunk has the old seal book. Only Song and Bao use that corner. Song says Bao was the Monkey King at 7:30. Bao says he was at home with a fever.",
     "place": "THE SUMMER PALACE",
     "keyWords": [
       "trunk",
@@ -1127,6 +1129,7 @@
       "colourful": "알록달록한",
       "compare": "비교하다",
       "copy": "복제품, 가짜; 베끼다",
+      "corner": "구석",
       "corridor": "복도, 회랑(Long Corridor 장랑)",
       "costume": "의상",
       "cover": "덮다",
@@ -1165,6 +1168,7 @@
       "lid": "뚜껑",
       "lion": "사자(사자춤의 사자)",
       "list": "목록",
+      "marked": "표시했다(mark의 과거)",
       "match": "맞다, 일치하다",
       "measure": "재다",
       "metres": "미터",

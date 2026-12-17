@@ -9,7 +9,7 @@
     "A new poster shoot on the famous tiled steps.",
     "But someone saw the practice flag here before."
   ],
-  "goal": "Find out who had the practice flag on Thursday.",
+  "goal": "Find out who had the practice flag.",
   "characters": [
     "duda_costa",
     "celeste_moreira",
@@ -68,7 +68,7 @@
         {
           "ref": "s10_ep06_e4",
           "use": "textMention",
-          "note": "Bia is cleared; only two keys open her room: hers and Tião's. Tião is here."
+          "note": "Bia did not buy the tube; only two keys open her room: hers and Tião's. Tião is here."
         }
       ],
       "clueOutputs": {
@@ -126,15 +126,16 @@
             "pixels": {
               "width": 1536,
               "height": 1024
-            }
+            },
+            "measuredOn": "sha256:2cac14d7c9d97dec1e62ddb3591b26f931366612efa0178d58a5bdcaf23a2982"
           },
           "place": "The Selarón Steps",
           "task": "Look around the steps. Find Celeste's plan.",
           "nextTask": "Now look at the steps and their tiles.",
           "missLine": "Nothing here. Find Celeste's plan first.",
           "guideAt": [
-            1380,
-            120
+            770,
+            60
           ],
           "spots": [
             {
@@ -144,15 +145,15 @@
               "label": "A paper on a folding chair",
               "areas": [
                 [
-                  60,
-                  620,
-                  300,
-                  940
+                  80,
+                  690,
+                  400,
+                  1010
                 ]
               ],
               "mark": [
-                180,
-                780
+                290,
+                808
               ]
             },
             {
@@ -162,17 +163,17 @@
               "label": "A small stall of tile magnets",
               "areas": [
                 [
-                  1150,
-                  600,
-                  1480,
-                  960
+                  1070,
+                  740,
+                  1536,
+                  1020
                 ]
               ],
               "mark": [
-                1310,
-                780
+                1300,
+                860
               ],
-              "line": "Little tile magnets for visitors. A woman sells them."
+              "line": "Little tile magnets for visitors. Dona Graça sells them."
             },
             {
               "id": "easel",
@@ -181,17 +182,17 @@
               "label": "An easel with a painting",
               "areas": [
                 [
-                  1120,
-                  180,
-                  1400,
-                  560
+                  1070,
+                  400,
+                  1370,
+                  735
                 ]
               ],
               "mark": [
-                1260,
-                370
+                1220,
+                560
               ],
-              "line": "A painter paints the steps. He sees everybody here."
+              "line": "A painting of the steps. Its painter sees everybody here."
             },
             {
               "id": "wall",
@@ -200,15 +201,15 @@
               "label": "A wall full of tiles",
               "areas": [
                 [
-                  40,
-                  60,
-                  420,
-                  560
+                  0,
+                  130,
+                  400,
+                  680
                 ]
               ],
               "mark": [
-                230,
-                300
+                200,
+                420
               ],
               "line": "Tiles from many countries. An artist put them here."
             },
@@ -219,15 +220,15 @@
               "label": "The tiled stairway",
               "areas": [
                 [
-                  480,
-                  200,
-                  1080,
-                  980
+                  420,
+                  370,
+                  1060,
+                  1000
                 ]
               ],
               "mark": [
-                780,
-                600
+                740,
+                680
               ],
               "requires": "plan",
               "lockedLine": "So many steps! Which one? Read the plan first.",
@@ -239,10 +240,10 @@
               "label": "The sky",
               "areas": [
                 [
-                  1100,
+                  640,
                   0,
-                  1536,
-                  170
+                  900,
+                  120
                 ]
               ],
               "line": "Blue sky over Lapa. Look at the steps."
@@ -308,7 +309,10 @@
           "title": "THE SHOOT",
           "detail": "Tião is here, and so is Leo. Ask about the key."
         }
-      }
+      },
+      "notes": [
+        "Areas, marks and guideAt read off grid sheet grid_case_07_steps_explore.webp on 2026-12-17: the blank paper on the folding chair bottom left, the tiled wall left, the easel with its painting right, the tile magnet table bottom right, the tiled steps in the middle; the strip of sky at the top is the 'others' area and holds guideAt; no two areas overlap."
+      ]
     },
     {
       "missionId": "s10_ep07_m2",
@@ -367,7 +371,7 @@
         "objective": "세 사람에게 같은 질문(When did you see this flag?)을 하고 같은 때(on Thursday at 4:00 PM)를 말한 두 진술을 찾는다. 이어서 베투에게 그 남자의 모습을 듣는다.",
         "skill": "sentenceMeaning",
         "expressions": [
-          "That flag again!",
+          "That blue flag again!",
           "on Thursday at 4:00 PM",
           "a long black bag"
         ]
@@ -441,8 +445,8 @@
                   "thing": "on Thursday at 4:00 PM"
                 },
                 "what": {
-                  "line": "A man laid it on a step. Click, click!",
-                  "thing": "a man took photos of it"
+                  "line": "A man laid it on a step. Star, wave, no heart.",
+                  "thing": "a star and a wave, no heart"
                 },
                 "who": {
                   "line": "A man. I only saw his back.",
@@ -463,8 +467,8 @@
                   "thing": "on Thursday at 4:00 PM"
                 },
                 "what": {
-                  "line": "He took photos. Then he rolled it up fast.",
-                  "thing": "photos, then rolled it up"
+                  "line": "He took photos, then rolled it up. It had no heart.",
+                  "thing": "photos; the flag had no heart"
                 },
                 "who": {
                   "line": "He had a long black bag and a black cap.",
@@ -523,7 +527,7 @@
         "discovery": {
           "type": "clueFound",
           "title": "HERE ON THURSDAY",
-          "detail": "The practice flag left Bia's box before Saturday. Who had it?"
+          "detail": "No heart, so it was Bia's practice flag. Who had it?"
         }
       }
     },
@@ -541,29 +545,29 @@
           "options": [
             {
               "id": "tiao",
-              "label": "White cap, a whistle and a drum",
-              "feedback": "Beto says a black cap. Look at the cap.",
-              "altText": "a big man in a white cap with a whistle and a drum",
+              "label": "Black cap and a long brown bag",
+              "feedback": "A black cap, yes. But what colour is the bag?",
+              "altText": "A man in a black cap. A long brown bag. Two cameras.",
               "picture": "assets/seasons/season_10_rio/cases/case_07/person_tiao.webp"
             },
             {
               "id": "tourist",
               "label": "Black cap and a short backpack",
               "feedback": "A black cap, yes. But is his bag long?",
-              "altText": "a man in a black cap with a short backpack and one camera",
+              "altText": "A man in a black cap. A short backpack. One camera.",
               "picture": "assets/seasons/season_10_rio/cases/case_07/person_tourist.webp"
             },
             {
               "id": "leo",
               "label": "Black cap and a long black bag",
-              "altText": "a man in a black cap with a long black bag and two cameras",
+              "altText": "A man in a black cap. A long black bag. Two cameras.",
               "picture": "assets/seasons/season_10_rio/cases/case_07/person_leo.webp"
             },
             {
               "id": "hat",
               "label": "Straw hat and a long black bag",
               "feedback": "A long bag, yes. But Beto says a black cap.",
-              "altText": "a man in a straw hat with a long black bag",
+              "altText": "A man in a straw hat. A long black bag.",
               "picture": "assets/seasons/season_10_rio/cases/case_07/person_hat.webp"
             }
           ]
@@ -705,7 +709,8 @@
       "status": "ready",
       "notes": [
         "Not who (M3 found Leo) but how: Leo had Bia's practice flag on Thursday, so a key opened her costume room. Only two keys (Case 06 final, e4): Bia's never leaves her neck and she was at Ipanema 4:00–6:00 PM (Case 06), so Tião's. Answers the 07→08 handoff and opens Case 08 'Tião's Secret' (CEO review 2026-12-17: the old final repeated M3's answer).",
-        "Leo laughs it off: \"I was at home all day!\" (a lie, used in Case 08 M3)."
+        "Leo laughs it off: \"I was at home all day!\" (a lie, used in Case 08 M3).",
+        "Kauã's words fix the window: the flag was in the locked room at 3:00 PM (Tião opened it for Kauã's drum), and Bia was already at Ipanema when Kauã arrived, with her key on her neck. Leo had the flag at 4:00 PM. So only Tião's key can have let it out (Case 08 tells how)."
       ]
     },
     "clueInputs": [
@@ -749,18 +754,19 @@
       "story": [
         "Leo laughs. \"Thursday? I was at home all day!\"",
         "But he had Bia's practice flag here.",
-        "The flag was in Bia's locked room. Who opened it?"
+        "The flag was in Bia's locked room. Who opened it?",
+        "Kauã tugs your arm. \"I was in that room on Thursday!\""
       ],
-      "letterIntro": "Your notes:",
-      "letter": "Leo had the practice flag on Thursday at 4:00 PM.\nThe flag was in Bia's locked costume room.\nOnly two keys open the room: Bia's and Tião's.\nBia's key never leaves her neck.\nBia taught kids at Ipanema from 4:00 to 6:00 PM.",
+      "letterIntro": "Your notes, Kauã, and two phone calls:",
+      "letter": "Leo had the practice flag on Thursday at 4:00 PM.\nOnly two keys open Bia's room: hers and Tião's.\nKauã: \"At 3:00 PM, Uncle Tião got my drum there.\"\n\"The flag box was still full.\"\nTia Lu: \"Bia worked at my kiosk until 3:00 PM.\"\n\"Then I drove her to Ipanema.\"\nBruno: \"Bia came at 3:20. She stayed until 6:00.\"\nBia's key never leaves her neck.",
       "question": "Which key opened Bia's room for Leo?",
       "hints": [
-        "Only two keys open the room.",
+        "At 3:00 PM the flag was still in the room.",
         "Bia was at Ipanema with her key. Whose key is left?"
       ],
       "successMessage": "Tião's key opened the room!",
       "transition": [
-        "Leo did not have a key.",
+        "The flag was there at 3:00. Leo had it at 4:00.",
         "Bia's key was with her at Ipanema.",
         "So Tião's key opened the room. Tião stares at his drum.",
         "Leo smiles. \"Come to my studio tomorrow!\""
@@ -770,7 +776,7 @@
       "evidence": {
         "name": "Leo Had the Practice Flag on Thursday",
         "icon": "cloth",
-        "description": "On Thursday at 4:00 PM, Leo photographed it on the Steps.",
+        "description": "Thursday, 4:00 PM: Leo photographed it here.",
         "inscription": "Leo says: \"I was at home all day.\""
       },
       "ending": [
@@ -822,11 +828,11 @@
       "Find the poster shoot on the steps.",
       "Find out when the flag was here before.",
       "Find the man with the flag.",
-      "Find who had the practice flag on Thursday."
+      "Find who opened Bia's costume room."
     ],
     "intro": [
       "Wednesday morning in Lapa. The sun is hot.",
-      "Bia is cleared. Only two keys open her room.",
+      "Bia did not buy the tube. Two keys open her room.",
       "Hers, and Mestre Tião's.",
       "Today Celeste makes a new poster with the practice flag.",
       "Leo chose the Selarón Steps. \"My favourite light!\"",
@@ -1014,7 +1020,10 @@
       "match": "맞다, 일치하다",
       "choice": "선택",
       "round": "둥근; 둘레에",
-      "wall": "벽"
+      "wall": "벽",
+      "uncle": "삼촌",
+      "already": "이미",
+      "tugs": "잡아당긴다"
     }
   },
   "notes": [

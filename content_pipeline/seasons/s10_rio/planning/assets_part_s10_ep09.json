@@ -8,7 +8,7 @@
       "s10_ep09"
     ],
     "description": "M1's traces: the small train stop in the Tijuca rainforest.",
-    "prompt": "A small stop of the red Corcovado mountain train in the green Tijuca rainforest, early morning light through tall trees. On the left (4 to 25 percent of the width, 47 to 74 percent of the height), a wooden bench by a tiny station shelter. In the middle left (26 to 52 percent of the width, 29 to 68 percent of the height), the red train waiting on its track. In the middle right (55 to 79 percent of the width, 37 to 72 percent of the height), a big grey rock under a tree with a toucan with a big orange beak on a branch above it. On the right (82 to 98 percent of the width, 20 to 60 percent of the height), a little waterfall over mossy stones. The ground in front is soft brown mud: at the foot of the big rock (57 to 66 percent of the width, 74 to 82 percent of the height), three tiny round holes close together in the mud; just right of it by a big green fern (81 to 87 percent of the width, 76 to 85 percent of the height), one small black lens cap; across the lower middle (36 to 56 percent of the width, 80 to 94 percent of the height), a line of fresh boot prints going toward the rock. Nothing at the foot of the bench or the waterfall. Green leaves fill the top left. No people. No text, letters or numbers anywhere.",
+    "prompt": "A small stop of the red Corcovado mountain train in the green Tijuca rainforest, early morning light through tall trees. On the left (4 to 25 percent of the width, 47 to 74 percent of the height), a wooden bench by a tiny station shelter. In the middle left (26 to 52 percent of the width, 29 to 68 percent of the height), the red train waiting on its track. In the middle right (55 to 79 percent of the width, 37 to 72 percent of the height), a big grey rock under a tree with a toucan with a big orange beak on a branch above it. On the right (82 to 98 percent of the width, 20 to 60 percent of the height), a little waterfall over mossy stones. The ground in front is soft brown mud: at the foot of the big rock (57 to 66 percent of the width, 74 to 82 percent of the height), three tiny round holes close together in the mud; just right of it by a big green fern (81 to 87 percent of the width, 76 to 85 percent of the height), one small black lens cap; across the lower middle (36 to 56 percent of the width, 80 to 94 percent of the height), a line of fresh boot prints going toward the rock. Nothing at the foot of the bench or the waterfall. Green leaves fill the top left. No people. No text, letters or numbers anywhere. Exactly THREE tiny round holes in a neat small triangle in the mud at the foot of the big rock, clearly apart; no long mark anywhere in the mud.",
     "stylePreset": "rio_scene",
     "width": 1536,
     "height": 1024,
@@ -19,7 +19,8 @@
     ],
     "status": "planned",
     "notes": [
-      "UNMEASURED: the traces' areas, places and guideAt in s10_ep09_m1 play.traces are where this prompt puts things; measure them on the made picture. guideAt [300,120] must stay on the leaves."
+      "UNMEASURED: the traces' areas, places and guideAt in s10_ep09_m1 play.traces are where this prompt puts things; measure them on the made picture. guideAt [300,120] must stay on the leaves.",
+      "Controlled artwork: if the made picture does not show exactly three clear holes, paint them in by a masked edit at the planned area and check again before measuring (#36)."
     ]
   },
   {
@@ -61,89 +62,97 @@
     "pose": "base"
   },
   {
-    "assetId": "s10_rio.asset.c09_lid_star",
+    "assetId": "s10_rio.asset.c09_zip_star",
     "type": "object",
     "use": "puzzle",
     "subject": "s10_ep09_e3",
     "caseIds": [
       "s10_ep09"
     ],
-    "description": "M3 choice (right) and e3's card: our tube's blue lid with Bia's small gold star sticker, in the bag pocket.",
-    "prompt": "A close front view of a round royal-blue tube lid with a tiny silver lock and one small shiny gold star sticker on it, filling the middle of the picture, lying on dark black bag cloth. Plain light background around, dark outline. No text, letters or numbers.",
+    "description": "M3's right photo (e3 Sofia's Photo): Leo's long black bag, zip open a little, our lid on a long blue tube.",
+    "prompt": "A close-up from a phone photo taken inside a red mountain train, enlarged and a little soft: one bag on a train seat, seen from the side, its zip open a little at the top, the same framing, light and size in all four pictures. A LONG BLACK tripod bag; through the open zip, the round dark blue lid of a long royal-blue tube with one small shiny gold STAR sticker on the lid, and a little of the blue tube below it. No people's faces. No text, letters or numbers anywhere.",
     "stylePreset": "object",
     "width": 1024,
     "height": 1024,
     "transparent": false,
-    "outputPath": "assets/seasons/season_10_rio/cases/case_09/lid_star.webp",
+    "outputPath": "assets/seasons/season_10_rio/cases/case_09/zip_star.webp",
     "references": [
-      "s10_rio.asset.tube_with_sticker",
-      "s10_rio.asset.tripod_bag"
+      "s10_rio.asset.tripod_bag",
+      "s10_rio.asset.tube_with_sticker"
     ],
     "status": "planned",
     "notes": [
-      "The four choice pictures share one framing and size; each differs only by what Ana's words name."
+      "One of four same-framed enlarged photo crops (M3). Drawn from zip_star.webp so only the bag and what shows in the zip differ."
     ]
   },
   {
-    "assetId": "s10_rio.asset.c09_lid_plain",
+    "assetId": "s10_rio.asset.c09_zip_tripod",
     "type": "object",
     "use": "puzzle",
-    "subject": "s10_rio.c09_lid_plain",
+    "subject": "s10_rio.c09_zip_tripod",
     "caseIds": [
       "s10_ep09"
     ],
-    "description": "M3 choice: a lighter blue lid with no sticker.",
-    "prompt": "A close front view of a round, slightly lighter, brand-new blue tube lid with a tiny silver lock and no sticker, filling the middle of the picture, lying on dark black bag cloth. Plain light background around, dark outline. No text, letters or numbers.",
+    "description": "M3's wrong photo: a long black bag with black tripod legs inside.",
+    "prompt": "A close-up from a phone photo taken inside a red mountain train, enlarged and a little soft: one bag on a train seat, seen from the side, its zip open a little at the top, the same framing, light and size in all four pictures. A LONG BLACK tripod bag; through the open zip, three folded BLACK metal tripod legs. Nothing blue. No people's faces. No text, letters or numbers anywhere.",
     "stylePreset": "object",
     "width": 1024,
     "height": 1024,
     "transparent": false,
-    "outputPath": "assets/seasons/season_10_rio/cases/case_09/lid_plain.webp",
+    "outputPath": "assets/seasons/season_10_rio/cases/case_09/zip_tripod.webp",
     "references": [
-      "s10_rio.asset.tube_no_sticker",
-      "s10_rio.asset.c09_lid_star"
+      "s10_rio.asset.c09_zip_star"
     ],
-    "status": "planned"
+    "status": "planned",
+    "notes": [
+      "One of four same-framed enlarged photo crops (M3). Drawn from zip_star.webp so only the bag and what shows in the zip differ."
+    ]
   },
   {
-    "assetId": "s10_rio.asset.c09_lid_heart",
+    "assetId": "s10_rio.asset.c09_zip_umbrella",
     "type": "object",
     "use": "puzzle",
-    "subject": "s10_rio.c09_lid_heart",
+    "subject": "s10_rio.c09_zip_umbrella",
     "caseIds": [
       "s10_ep09"
     ],
-    "description": "M3 choice: a blue lid with a small gold heart sticker.",
-    "prompt": "A close front view of a round royal-blue tube lid with a tiny silver lock and one small shiny gold heart sticker on it, filling the middle of the picture, lying on dark black bag cloth. Plain light background around, dark outline. No text, letters or numbers.",
+    "description": "M3's wrong photo: a long black bag with a blue umbrella inside.",
+    "prompt": "A close-up from a phone photo taken inside a red mountain train, enlarged and a little soft: one bag on a train seat, seen from the side, its zip open a little at the top, the same framing, light and size in all four pictures. A LONG BLACK tripod bag; through the open zip, the handle and top of a folded plain BLUE umbrella, no sticker. No people's faces. No text, letters or numbers anywhere.",
     "stylePreset": "object",
     "width": 1024,
     "height": 1024,
     "transparent": false,
-    "outputPath": "assets/seasons/season_10_rio/cases/case_09/lid_heart.webp",
+    "outputPath": "assets/seasons/season_10_rio/cases/case_09/zip_umbrella.webp",
     "references": [
-      "s10_rio.asset.c09_lid_star"
+      "s10_rio.asset.c09_zip_star"
     ],
-    "status": "planned"
+    "status": "planned",
+    "notes": [
+      "One of four same-framed enlarged photo crops (M3). Drawn from zip_star.webp so only the bag and what shows in the zip differ."
+    ]
   },
   {
-    "assetId": "s10_rio.asset.c09_lens_cap",
+    "assetId": "s10_rio.asset.c09_zip_bottle",
     "type": "object",
     "use": "puzzle",
-    "subject": "s10_rio.c09_lens_cap",
+    "subject": "s10_rio.c09_zip_bottle",
     "caseIds": [
       "s10_ep09"
     ],
-    "description": "M3 choice: a black camera lens cap.",
-    "prompt": "A close front view of a round black camera lens cap, filling the middle of the picture, lying on dark black bag cloth. Plain light background around, dark outline. No text, letters or numbers.",
+    "description": "M3's wrong photo: a small red backpack with a blue bottle with a gold star sticker.",
+    "prompt": "A close-up from a phone photo taken inside a red mountain train, enlarged and a little soft: one bag on a train seat, seen from the side, its zip open a little at the top, the same framing, light and size in all four pictures. A SMALL RED backpack; through the open zip, a blue water bottle with one small gold star sticker. No people's faces. No text, letters or numbers anywhere.",
     "stylePreset": "object",
     "width": 1024,
     "height": 1024,
     "transparent": false,
-    "outputPath": "assets/seasons/season_10_rio/cases/case_09/lens_cap.webp",
+    "outputPath": "assets/seasons/season_10_rio/cases/case_09/zip_bottle.webp",
     "references": [
-      "s10_rio.asset.c09_lid_star"
+      "s10_rio.asset.c09_zip_star"
     ],
-    "status": "planned"
+    "status": "planned",
+    "notes": [
+      "One of four same-framed enlarged photo crops (M3). Drawn from zip_star.webp so only the bag and what shows in the zip differ."
+    ]
   },
   {
     "assetId": "s10_rio.asset.ev_tripod_holes",
@@ -189,8 +198,8 @@
     "caseIds": [
       "s10_ep09"
     ],
-    "description": "e4's card: Leo's long black bag, its side pocket a little open, a blue tube inside.",
-    "prompt": "A long black zipped tripod bag standing upright, its zip opened a few centimetres at the top so the round royal-blue lid of a tube with a small gold star sticker peeks out. Plain light background. No text, letters or numbers.",
+    "description": "e4 Our Tube Is in the Long Black Bag: Leo's long black bag, zipped, with the shape of a long tube inside.",
+    "prompt": "A long black zipped tripod bag standing upright, the faint long round shape of a tube showing through its soft side, a question-mark-shaped loop of its own strap hanging beside it. Plain light background. No letters or numbers.",
     "stylePreset": "object",
     "width": 1024,
     "height": 1024,

@@ -12,7 +12,7 @@
   "goal": "Find out when Leo's bag will leave his hands.",
   "characters": [
     "duda_costa",
-    "ana_lima",
+    "kaua_silva",
     "leo_vidal"
   ],
   "locations": [
@@ -55,10 +55,10 @@
         ],
         "status": "awaitingAssets",
         "notes": [
-          "Played as a look round (ExploreScene) on the avenue of royal palms. Why here: in Case 09 Leo said 'Tomorrow: palms in the Botanical Garden!', and Ana works here on Saturdays. Every photographer needs a photo permit from the garden; the permits hang on the board of the little garden office by the avenue (the document).",
-          "Leo's permit gives his day: 9:00 AM the Botanical Garden; 4:00 PM Maracanã, photos of the big football match. Ana's line in the letter says what Maracanã is (the big round football stadium), so no outside knowledge is needed.",
-          "The three choice pictures are drawn apart from this place's picture (rule 12): a big round football stadium (right), a long parade avenue with stands, a volleyball court on the sand. Told apart by 'round' and 'football' in the words, never by colour.",
-          "Note spots: the royal palms, a marmoset on a palm trunk, Christ the Redeemer small on the mountain above, Leo far away with his long black bag on his back. Areas are where the prompt puts things; measure them on the made picture."
+          "Played as a look round (ExploreScene) on the avenue of royal palms. Why here: in Case 09 Leo said 'Tomorrow, the Botanical Garden!', so the team came too.",
+          "Every photographer needs a garden photo permit; the office pins them on its board, and Leo pinned his job sheet (his day's jobs) to his. It gives his day: 9:00 AM the garden; 4:00 PM Maracanã, photos of the big match. Duda's line says what Maracanã is, so no outside knowledge is needed.",
+          "Choice: three places, told apart by the words 'big round football stadium'.",
+          "Areas, marks and guideAt read off grid sheet grid_case_10_palms_explore.webp on 2026-12-17: the office board on its post left, the marmoset on the first trunk, the palm rows middle, Leo with his long bag on the path, the iron gate and road right, Christ on the mountain top middle; guideAt in the sky top left; no two areas overlap."
         ]
       },
       "clueInputs": [
@@ -75,7 +75,7 @@
       "learning": {
         "dependency": "essential",
         "level": "application",
-        "objective": "식물원 사무실 게시판에서 레오의 사진 허가증(4:00 PM: Maracanã, photos of the big football match)을 찾아 읽고, 아나의 말(Maracanã is our big round football stadium)로 레오가 오후 4시에 갈 곳의 그림을 고른다.",
+        "objective": "식물원 사무실 게시판에서 레오의 허가증에 붙은 작업 일정표(4:00 PM: Maracanã, photos of the big football match)를 찾아 읽고, 두다의 말(our big round football stadium)로 레오가 4시에 갈 곳을 고른다.",
         "skill": "sentenceMeaning",
         "expressions": [
           "photo permit",
@@ -84,7 +84,7 @@
         ]
       },
       "play": {
-        "title": "Leo's Photo Permit",
+        "title": "Leo's Job Sheet",
         "location": "THE AVENUE OF ROYAL PALMS",
         "story": [
           "Saturday, 9:00 AM. One day before the parade.",
@@ -92,31 +92,31 @@
           "Far down the palms, Leo takes photos.",
           "His long black bag is on his back. As always."
         ],
-        "letterIntro": "Leo's photo permit, on the garden office board:",
-        "letter": "BOTANICAL GARDEN PHOTO PERMIT\nName: Leo Vidal\nSaturday:\n9:00 AM: Botanical Garden, the palms and the lily pond.\n4:00 PM: Maracanã. Photos of the big football match.\n\nAna says: \"Maracanã is our big round football stadium.\"",
+        "letterIntro": "On the garden office board: Leo's permit and job sheet.",
+        "letter": "PHOTO PERMIT: Leo Vidal\nHIS JOB SHEET, SATURDAY:\n9:00 AM: Botanical Garden, the palms and the lily pond.\n4:00 PM: Maracanã. Photos of the big football match.\n\nDuda says: \"Maracanã is our big round football stadium.\"",
         "question": "Where does Leo go at 4:00 PM?",
         "hints": [
-          "Find the garden office board first. Read Leo's permit.",
-          "Read the 4:00 PM line. Then read Ana's words."
+          "Find the garden office board first. Read Leo's job sheet.",
+          "Read the 4:00 PM line. Then read Duda's words."
         ],
         "successMessage": "The big round football stadium: Maracanã!",
         "transition": [
           "9:00 AM here. 4:00 PM at Maracanã.",
-          "Ana points to the lily pond. \"Leo went there.\"",
-          "\"I watched him for you. Come and hear!\""
+          "Leo walks to the lily pond.",
+          "Kauã runs after him, quiet as a cat."
         ],
         "mapX": 0.36,
         "mapY": 0.62,
         "clue": {
           "title": "Leo's Day",
           "value": "9:00 AM GARDEN · 4:00 PM MARACANÃ",
-          "note": "Leo's permit: the Botanical Garden at 9:00 AM. Maracanã at 4:00 PM, photos of the big match.",
+          "note": "Leo's job sheet: the Botanical Garden at 9:00 AM. Maracanã at 4:00 PM, photos of the big match.",
           "symbol": "ticket"
         },
         "evidence": {
-          "name": "Leo's Photo Permit",
+          "name": "Leo's Job Sheet",
           "icon": "ticket",
-          "description": "The garden's photo permit for Leo Vidal. It shows his Saturday.",
+          "description": "Leo's job sheet, pinned to his garden photo permit. It shows his Saturday.",
           "inscription": "9:00 AM: Botanical Garden. 4:00 PM: Maracanã."
         },
         "explore": {
@@ -125,15 +125,16 @@
             "pixels": {
               "width": 1536,
               "height": 1024
-            }
+            },
+            "measuredOn": "sha256:e0dc6f0f77ad9cd9f616ee86d7b8ea9a908d7919ceed2c67171b42bd9b19cf9a"
           },
           "place": "The avenue of royal palms",
           "task": "Look around. Find the garden office board.",
           "nextTask": "Now tap the road out of the garden.",
           "missLine": "Nothing here. Find the board by the office.",
           "guideAt": [
-            760,
-            120
+            250,
+            150
           ],
           "spots": [
             {
@@ -143,15 +144,15 @@
               "label": "A board by the little garden office",
               "areas": [
                 [
-                  70,
-                  430,
-                  330,
-                  860
+                  175,
+                  570,
+                  425,
+                  990
                 ]
               ],
               "mark": [
-                200,
-                640
+                300,
+                700
               ]
             },
             {
@@ -161,15 +162,15 @@
               "label": "Two rows of very tall palms",
               "areas": [
                 [
-                  480,
-                  250,
-                  1050,
-                  700
+                  500,
+                  360,
+                  910,
+                  800
                 ]
               ],
               "mark": [
-                760,
-                450
+                700,
+                560
               ],
               "line": "Very tall royal palms. They look like grey columns."
             },
@@ -180,15 +181,15 @@
               "label": "A small monkey on a trunk",
               "areas": [
                 [
-                  360,
-                  300,
-                  470,
-                  480
+                  400,
+                  285,
+                  495,
+                  500
                 ]
               ],
               "mark": [
-                415,
-                390
+                450,
+                360
               ],
               "line": "A little marmoset. It watches you, then runs up."
             },
@@ -199,15 +200,15 @@
               "label": "A man with a long black bag",
               "areas": [
                 [
-                  1080,
-                  520,
-                  1230,
-                  800
+                  915,
+                  605,
+                  1035,
+                  925
                 ]
               ],
               "mark": [
-                1155,
-                660
+                975,
+                760
               ],
               "line": "Leo takes photos. The long bag stays on his back."
             },
@@ -218,19 +219,19 @@
               "label": "The garden gate and the road",
               "areas": [
                 [
-                  1260,
-                  620,
-                  1500,
-                  960
+                  1170,
+                  420,
+                  1430,
+                  990
                 ]
               ],
               "mark": [
-                1380,
-                800
+                1310,
+                700
               ],
               "requires": "board",
               "lockedLine": "Where does Leo go next? Read the board first.",
-              "unreadLine": "Read Leo's permit on the board first."
+              "unreadLine": "Read Leo's job sheet on the board first."
             }
           ],
           "others": [
@@ -238,17 +239,17 @@
               "label": "Christ on the mountain",
               "areas": [
                 [
-                  560,
-                  20,
-                  980,
-                  230
+                  740,
+                  70,
+                  900,
+                  350
                 ]
               ],
               "line": "Christ the Redeemer opens his arms above the garden."
             }
           ],
           "choiceTitle": "WHERE AT 4:00 PM?",
-          "choiceHow": "Tap the place the permit and Ana describe.",
+          "choiceHow": "Tap the place the job sheet and Duda describe.",
           "choicePixels": {
             "width": 1536,
             "height": 1024
@@ -278,22 +279,22 @@
           ]
         },
         "talk": {
-          "speaker": "ana_lima",
-          "portrait": "assets/seasons/season_10_rio/characters/ana_base.webp",
+          "speaker": "duda_costa",
+          "portrait": "assets/seasons/season_10_rio/characters/duda_base.webp",
           "goal": "Find out Leo's day.",
           "before": {
             "lines": [
               {
                 "by": "speaker",
-                "text": "Bom dia! I work here on Saturdays."
+                "text": "Photographers need a permit to work here."
               },
               {
                 "by": "speaker",
-                "text": "Every photographer needs a permit from our office."
+                "text": "The office pins every permit on its board."
               },
               {
                 "by": "speaker",
-                "text": "Leo's permit is on the board. It shows his day."
+                "text": "Leo pinned his job sheet to his. It shows his day!"
               },
               {
                 "by": "detective",
@@ -327,9 +328,9 @@
         ],
         "status": "awaitingAssets",
         "notes": [
-          "A talk in which evidence is shown (TalkScene) at the lily pond (its place picture as background). Why here: Ana promised in Case 09 to watch Leo for the team; while we read the permit, she watched him at the lily pond.",
-          "Ana asks why she must watch him (show Case 09's e4: the flag is in the bag) and where he goes next (show e1, the permit). Then she tells what she heard: Leo on the phone, 'Tomorrow at 11:00 PM, at the parade. I will bring the star.' And her brother Sérgio, a guard at Maracanã, says photographers take cameras only to the pitch side: every big bag goes to the bag room.",
-          "Offered cards (2–3) on every present: Case 09 and Case 10 cards only (clue distance <= 1)."
+          "A talk in which evidence is shown (TalkScene) at the lily pond (its place picture as background). Why here: Kauã followed Leo to the pond (M1 transition); kids are not noticed.",
+          "Kauã asks why we must watch him (show Case 09's e4: our tube is in the bag) and where he goes next (show e1, the job sheet). Then he tells what he heard: 'Tomorrow at 11:00 PM, at the parade. Bring the money. I will bring the old flag.' The money line is what shows a sale (#3).",
+          "The bag rule is the match organiser's, printed on the back of Leo's job sheet; Kauã photographed it (no relative at the stadium)."
         ]
       },
       "clueInputs": [
@@ -356,54 +357,55 @@
       "learning": {
         "dependency": "essential",
         "level": "comprehension",
-        "objective": "아나의 질문(Why must I watch him? Where does he go next?)에 맞는 증거를 보여 주고, 레오의 전화(I will bring the star)와 마라카낭의 가방 규칙(Every big bag goes to the bag room)을 듣는다.",
+        "objective": "카우아의 질문(Why must we watch him? Where does he go next?)에 맞는 증거를 보여 주고, 레오의 전화(Bring the money. I will bring the old flag.)와 작업 일정표 뒷면의 경기 규칙(Every big bag goes to the bag room)을 듣는다.",
         "skill": "sentenceMeaning",
         "expressions": [
-          "I will bring the star.",
-          "Every big bag goes to the bag room.",
-          "cameras only"
+          "bring the money",
+          "I will bring the old flag",
+          "cameras only",
+          "the bag room"
         ]
       },
       "play": {
-        "title": "What Ana Heard",
+        "title": "What Kauã Heard",
         "location": "THE GIANT LILY POND",
         "story": [
           "Giant round lily leaves float like green trays.",
-          "Ana waits by the rail with her notebook.",
-          "She watched Leo here. Just as she promised."
+          "Leo has gone. Kauã waits by the rail.",
+          "He watched Leo here, behind a palm tree."
         ],
-        "letterIntro": "Ana says:",
-        "letter": "I watched Leo by the pond.\nHe made a phone call. I heard every word.\nFirst, show me why I must watch him.\nThen tell me where he goes next.\nThen I will tell you everything.",
-        "question": "What did Ana hear, and what is the bag rule?",
+        "letterIntro": "Kauã says:",
+        "letter": "I watched Leo by the pond.\nHe made a phone call. I heard every word.\nFirst, show me why we must watch him.\nThen tell me where he goes next.\nThen I will tell you everything.",
+        "question": "What did Kauã hear, and what is the bag rule?",
         "hints": [
-          "Show Ana the card about Leo's long bag.",
-          "Then show her Leo's photo permit."
+          "Show Kauã the card about Leo's long bag.",
+          "Then show him Leo's job sheet."
         ],
-        "successMessage": "Ana tells you the call and the rule!",
+        "successMessage": "Kauã tells you the call and the rule!",
         "transition": [
-          "\"I will bring the star,\" Leo said.",
-          "The star is our flag. The buyer waits.",
+          "\"Bring the money. I will bring the old flag.\"",
+          "Leo wants to sell our flag at the parade!",
           "Duda opens her notebook. \"Let's put his plan in order.\""
         ],
-        "orderFeedback": "Ana wants a reason. Read her question again.",
+        "orderFeedback": "Kauã wants a reason. Read his question again.",
         "mapX": 0.36,
         "mapY": 0.62,
         "clue": {
           "title": "The Call and the Bag Rule",
-          "value": "\"I WILL BRING THE STAR\" · BIG BAGS: BAG ROOM",
-          "note": "Leo said: \"Tomorrow, 11:00 PM, the parade. I will bring the star.\" At Maracanã, every big bag goes to the bag room.",
+          "value": "\"BRING THE MONEY. I WILL BRING THE OLD FLAG\" · BIG BAGS: BAG ROOM",
+          "note": "Leo said: \"Tomorrow, 11:00 PM, the parade. Bring the money. I will bring the old flag.\" At Maracanã, big bags go to the bag room.",
           "symbol": "whistle"
         },
         "evidence": {
-          "name": "Ana's Notes",
+          "name": "What Kauã Heard",
           "icon": "letter",
-          "description": "Ana's notes from the lily pond. Leo's phone call, and the Maracanã bag rule.",
-          "inscription": "Tomorrow, 11:00 PM, the parade. Big bags: bag room."
+          "description": "Leo's phone call by the pond. The Maracanã bag rule.",
+          "inscription": "Tomorrow, 11:00 PM, the parade. Bring the money. Big bags: bag room."
         },
         "interview": {
-          "speaker": "ana_lima",
-          "portrait": "assets/seasons/season_10_rio/characters/ana_base.webp",
-          "goal": "Find out what Ana heard.",
+          "speaker": "kaua_silva",
+          "portrait": "assets/seasons/season_10_rio/characters/kaua_base.webp",
+          "goal": "Find out what Kauã heard.",
           "opening": [
             {
               "by": "speaker",
@@ -429,11 +431,11 @@
                 },
                 {
                   "by": "speaker",
-                  "text": "Then: \"I will bring the star.\""
+                  "text": "\"Bring the money. I will bring the old flag.\""
                 },
                 {
                   "by": "speaker",
-                  "text": "The star? He means your flag!"
+                  "text": "The old flag? He wants to sell our star!"
                 }
               ],
               "requires": [
@@ -446,11 +448,11 @@
               "lines": [
                 {
                   "by": "speaker",
-                  "text": "My brother Sérgio is a guard at Maracanã."
+                  "text": "Look, my photo of his job sheet. The back has the match rules."
                 },
                 {
                   "by": "speaker",
-                  "text": "Photographers take cameras only to the pitch side."
+                  "text": "Photographers go in with cameras only."
                 },
                 {
                   "by": "speaker",
@@ -465,18 +467,18 @@
           "presents": [
             {
               "id": "p_why",
-              "prompt": "Ana asks: \"Why must I watch Leo so closely?\"",
+              "prompt": "Kauã asks: \"Why must we watch Leo so closely?\"",
               "accepted": [
                 "s10_ep09_e4"
               ],
               "lines": [
                 {
                   "by": "detective",
-                  "text": "Our flag is in his long black bag."
+                  "text": "Our tube is in his long black bag."
                 },
                 {
                   "by": "speaker",
-                  "text": "In our tube, with the gold sticker. I saw it."
+                  "text": "With Bia's sticker? Then maybe our flag too!"
                 }
               ],
               "miss": "That card is not about Leo's long bag.",
@@ -485,23 +487,23 @@
                 "s10_ep10_e1",
                 "s10_ep09_e1"
               ],
-              "tell": "Which card says where the flag is?",
+              "tell": "Which card says where our tube is?",
               "litAfter": 3
             },
             {
               "id": "p_next",
-              "prompt": "Ana asks: \"Where does Leo go after the garden?\"",
+              "prompt": "Kauã asks: \"Where does Leo go after the garden?\"",
               "accepted": [
                 "s10_ep10_e1"
               ],
               "lines": [
                 {
                   "by": "detective",
-                  "text": "His permit says Maracanã, at 4:00 PM."
+                  "text": "His job sheet says Maracanã, at 4:00 PM."
                 },
                 {
                   "by": "speaker",
-                  "text": "Maracanã! Then I know something."
+                  "text": "Maracanã! I know that stadium well."
                 }
               ],
               "miss": "That card does not show Leo's day.",
@@ -523,7 +525,7 @@
             "call",
             "rule"
           ],
-          "finishLabel": "HEAR ANA'S NOTES"
+          "finishLabel": "HEAR WHAT KAUÃ HEARD"
         },
         "discovery": {
           "type": "newLead",
@@ -542,23 +544,23 @@
         "engineTable": null,
         "missionType": "sequence",
         "answerSpec": {
-          "answer": "sunrise,garden,match,parade",
+          "answer": "redeemer,garden,match,parade",
           "options": [
             {
               "id": "match",
-              "label": "Saturday, 4:00 PM · Maracanã: the bag room"
+              "label": "Saturday, 4:00 PM · Maracanã: photos of the match"
             },
             {
               "id": "open",
               "label": "Saturday, 10:00 AM · Leo opens his bag at the pond"
             },
             {
-              "id": "sunrise",
-              "label": "Friday, 6:00 AM · Sunrise photos at Christ the Redeemer"
+              "id": "redeemer",
+              "label": "Friday, 9:30 AM · Photos at Christ the Redeemer"
             },
             {
               "id": "parade",
-              "label": "Sunday, 11:00 PM · The parade: the buyer waits"
+              "label": "Sunday, 11:00 PM · The parade: the buyer brings money"
             },
             {
               "id": "garden",
@@ -570,8 +572,8 @@
         "assetNeeds": [],
         "status": "ready",
         "notes": [
-          "Leo's plan in order, from this case's cards and Case 09: Friday 6:00 AM sunrise at Christ the Redeemer (Case 09); Saturday 9:00 AM the garden (e1); Saturday 4:00 PM Maracanã, the bag in the bag room (c2); Carnival Sunday 11:00 PM the buyer at the parade (c2).",
-          "Decoy 'Leo opens his bag at the pond' never happened: Ana says he never put it down (her opening line, and Case 09's 'the bag never opens').",
+          "Leo's plan in order, from this case's cards and Case 09: Friday 9:30 AM photos at Christ the Redeemer (Case 09); Saturday 9:00 AM the garden (e1); Saturday 4:00 PM Maracanã, the bag in the bag room (c2); Carnival Sunday 11:00 PM the buyer at the parade (c2).",
+          "Decoy 'Leo opens his bag at the pond' never happened: Kauã says he never opened it here (his line in the letter, and Case 09's 'the bag never opens').",
           "Why now: Duda wants to see the one time the bag is away from Leo. The order shows it is only at Maracanã, before the parade."
         ]
       },
@@ -599,7 +601,7 @@
       "learning": {
         "dependency": "essential",
         "level": "comprehension",
-        "objective": "두에다의 수첩과 아나의 메모를 읽고 레오의 계획을 순서대로 놓는다(금요일 해돋이 → 토요일 식물원 → 토요일 마라카낭 → 일요일 퍼레이드). 일어나지 않은 카드(가방을 연다)는 빼다.",
+        "objective": "두다의 수첩과 카우아의 말을 읽고 레오의 계획을 순서대로 놓는다(금요일 예수상 → 토요일 식물원 → 토요일 마라카낭 → 일요일 퍼레이드). 카우아가 틀렸다고 한 카드(연못에서 가방을 연 일)는 뺀다.",
         "skill": "grammarInContext",
         "expressions": [
           "Friday, Saturday, Sunday",
@@ -611,22 +613,22 @@
         "location": "THE GIANT LILY POND",
         "story": [
           "Duda sits on the bench by the pond.",
-          "\"The bag never leaves Leo,\" she says.",
+          "\"Leo's bag? He never put it down,\" she says.",
           "\"Is there one time it does? Let's see.\""
         ],
-        "letterIntro": "Duda's notebook, and Ana's notes:",
-        "letter": "Saturday, 4:00 PM: Maracanã. Big bags go to the bag room.\nFriday, 6:00 AM: sunrise photos at Christ the Redeemer.\nSunday, 11:00 PM: the parade. \"I will bring the star.\"\nSaturday, 9:00 AM: photos here in the garden.\n\nAna: \"He never opened his bag. Not here, not on Friday.\"",
-        "question": "Put Leo's plan in order. One card never happened. Leave it out.",
+        "letterIntro": "Duda's notebook, and Kauã's words:",
+        "letter": "Saturday, 4:00 PM: Maracanã. Photos of the big match.\nFriday, 9:30 AM: photos at Christ the Redeemer.\nSunday, 11:00 PM: the parade. \"Bring the money.\"\nSaturday, 9:00 AM: photos here in the garden.\n\nKauã: \"He never opened his bag here.\"",
+        "question": "Put Leo's plan in order. Leave out the card Kauã says is wrong.",
         "hints": [
-          "Friday comes first. Then Saturday morning.",
-          "Ana says he never opened the bag. Leave that card out."
+          "Friday, Saturday, Sunday. Saturday morning comes before afternoon.",
+          "Kauã says he never opened the bag. Leave that card out."
         ],
         "successMessage": "Leo's plan is in order!",
         "transition": [
           "Only one time without the bag: at Maracanã.",
-          "Ana nods. \"I'll ask my brother Sérgio when.\""
+          "Duda reads Kauã's photo of the rules. \"When, exactly?\""
         ],
-        "orderFeedback": "Not yet. One card never happened. Then start with Friday.",
+        "orderFeedback": "Not yet. Leave out the card Kauã says is wrong. Then start with Friday.",
         "mapX": 0.36,
         "mapY": 0.62,
         "clue": {
@@ -665,7 +667,7 @@
         "discovery": {
           "type": "deduction",
           "title": "ONE TIME WITHOUT THE BAG",
-          "detail": "At 4:00 PM today, the bag leaves him."
+          "detail": "At Maracanã today, the bag leaves him."
         }
       }
     }
@@ -687,9 +689,9 @@
       "assetNeeds": [],
       "status": "ready",
       "notes": [
-        "A time read in words (number entry, was a text choice; made hands-on for rule 8). M3 found the one time the bag leaves Leo: at Maracanã. Now: when? Leo's permit (c1, this case) says Maracanã at 4:00 PM; Sérgio's message (Ana's brother, the guard of m2) says photographers leave big bags 30 minutes before work. 4:00 - 30 minutes = 3:30 PM (HHMM 0330), half past three: one easy step, said again in hint 2.",
-        "Traps: 0400 (work starts), 0430 (30 minutes after), 0300 (an hour before). 1530 is the same time in 24 hours: its feedback asks for 0330.",
-        "Its transition is the 10→11 handoff: Ana tells Sérgio they will be at the gate; Duda calls Celeste; Case 11 opens at Maracanã at 3:30 PM. No coincidence: Sérgio works there and helps because Ana asks him."
+        "A time read in words (number entry, hands-on for rule 8). M3 found the one time the bag leaves Leo: at Maracanã. Now: when? Leo's job sheet (c1) says Maracanã at 4:00 PM; the match rules on the back of his job sheet say photographers leave big bags 30 minutes before work → 3:30 PM → 0330.",
+        "The question says how to type a time (4:00 is 0400).",
+        "Its transition is the 10→11 handoff: Duda calls Celeste; Celeste calls the stadium and a guard (Sérgio) will help; Case 11 opens at Maracanã at 3:30 PM."
       ]
     },
     "clueInputs": [
@@ -720,7 +722,7 @@
     "learning": {
       "dependency": "essential",
       "level": "application",
-      "objective": "세르지우의 메시지(30 minutes before work)와 레오의 허가증(4:00 PM)을 읽고, 가방이 보관실에 들어가는 시각(3:30 PM, 0330)을 입력한다.",
+      "objective": "작업 일정표 뒷면의 경기 규칙(30 minutes before work)와 레오의 작업 일정표(4:00 PM)를 읽고, 가방이 보관실에 들어가는 시각(3:30 PM, 0330)을 입력한다.",
       "skill": "grammarInContext",
       "expressions": [
         "30 minutes before",
@@ -733,11 +735,11 @@
       "location": "THE GIANT LILY POND",
       "story": [
         "A big pink lily flower opens in the sun.",
-        "Ana reads a message from her brother Sérgio.",
-        "\"We must be at the bag room on time,\" she says."
+        "Duda reads the match rules on Kauã's photo.",
+        "\"We must reach the bag room on time.\""
       ],
-      "letterIntro": "Leo's permit, and Sérgio's message:",
-      "letter": "LEO'S PERMIT: Maracanã at 4:00 PM.\nSÉRGIO: Photographers leave big bags in the bag room.\nThey leave them 30 minutes before work.\nThen they go in with cameras only.",
+      "letterIntro": "Leo's job sheet, front and back:",
+      "letter": "LEO'S JOB SHEET: Maracanã at 4:00 PM.\nMATCH RULES: Photographers leave big bags in the bag room.\nThey leave them 30 minutes before work.\nThen they go in with cameras only.",
       "question": "When will Leo's bag go into the bag room? Type four numbers. 4:00 is 0400.",
       "hints": [
         "Leo starts work at Maracanã at 4:00 PM.",
@@ -746,14 +748,14 @@
       "successMessage": "3:30 PM! Then the bag leaves him.",
       "transition": [
         "At 3:30 PM today, the bag leaves Leo.",
-        "Ana calls Sérgio back. \"We will be at the gate!\"",
-        "Duda calls Dona Celeste. \"Meet us at Maracanã!\""
+        "Duda calls Dona Celeste. \"Meet us at Maracanã!\"",
+        "Celeste calls the stadium. A guard will help us."
       ],
       "feedback": {
         "0400": "At 4:00 Leo starts work. The bag goes in before that.",
         "0430": "That is 30 minutes after 4:00. Go back, not forward.",
-        "0300": "That is one hour before. Sérgio says 30 minutes.",
-        "1530": "Yes, 3:30 PM! But type it like the permit: 0330."
+        "0300": "That is one hour before. The rules say 30 minutes.",
+        "1530": "Yes, 3:30 PM! But type it like the job sheet: 0330."
       },
       "orderFeedback": "Right numbers, wrong order. Hours first.",
       "mapX": 0.36,
@@ -761,15 +763,15 @@
       "evidence": {
         "name": "Today at Maracanã",
         "icon": "clock",
-        "description": "Leo's bag leaves his hands once: today at 3:30 PM, in the Maracanã bag room.",
+        "description": "At 3:30 PM, Leo's bag goes to the bag room.",
         "inscription": "3:30 PM. The bag room."
       },
       "ending": [
         {
           "by": "speaker",
-          "text": "Sérgio says yes. He will meet us at the gate.",
-          "speaker": "ana_lima",
-          "portrait": "assets/seasons/season_10_rio/characters/ana_base.webp"
+          "text": "Celeste called the stadium. A guard will meet us.",
+          "speaker": "duda_costa",
+          "portrait": "assets/seasons/season_10_rio/characters/duda_base.webp"
         },
         {
           "by": "detective",
@@ -789,7 +791,7 @@
       ]
     }
   },
-  "hook": "A permit, a phone call, and one rule at Maracanã.",
+  "hook": "A job sheet, a phone call, one Maracanã rule.",
   "learningGoal": {
     "title": "Reading a plan, rules, putting days in order",
     "titleKo": "일정 읽기·규칙 이해하기·요일 순서 정하기"
@@ -797,19 +799,19 @@
   "play": {
     "objectives": [
       "Find out where Leo goes at 4:00 PM.",
-      "Hear what Ana heard at the pond.",
+      "Hear what Kauã heard at the pond.",
       "Put Leo's plan in order.",
       "Find when the bag leaves Leo's hands."
     ],
     "intro": [
       "Saturday morning. Carnival Sunday is tomorrow.",
-      "Our Golden Star flag is in Leo's long bag.",
+      "Our old tube is in Leo's long bag.",
       "Leo never puts that bag down.",
       "Today he takes photos in the Botanical Garden.",
-      "Ana the ranger works there on Saturdays.",
-      "\"Come on,\" says Duda. \"Ana is watching him for us.\""
+      "Kauã comes too. Leo never looks at kids.",
+      "\"Come on,\" says Duda. \"Let's watch him.\""
     ],
-    "caseSummary": "On Saturday morning, Leo took photos in the Botanical Garden. His permit said: Maracanã at 4:00 PM. Ana heard him on the phone. \"Tomorrow at 11:00 PM, at the parade. I will bring the star.\" At Maracanã, every big bag goes to the bag room. So today, the bag will leave his hands.",
+    "caseSummary": "On Saturday morning, Leo took photos in the Botanical Garden. His job sheet said: Maracanã at 4:00 PM. Kauã heard his phone call. Leo wants to sell our flag at the parade. Big bags go to the bag room at Maracanã. So today, the bag will leave his hands.",
     "place": "THE BOTANICAL GARDEN",
     "keyWords": [
       "permit",
@@ -840,14 +842,12 @@
       "volleyball": "배구",
       "court": "경기장(코트)",
       "sand": "모래",
-      "ranger": "공원 관리인",
       "marmoset": "마모셋(작은 원숭이)",
       "trunk": "나무 줄기",
       "column": "기둥",
       "redeemer": "구원자(Christ the Redeemer 예수상)",
       "christ": "그리스도(Christ the Redeemer 예수상)",
       "mountain": "산",
-      "sunrise": "해돋이",
       "buyer": "사는 사람, 구매자",
       "star": "별(여기서는 우리 깃발)",
       "flag": "깃발",
@@ -856,9 +856,7 @@
       "room": "방(bag room 가방 보관실)",
       "rule": "규칙",
       "guard": "경비원",
-      "brother": "남동생, 오빠",
       "camera": "카메라",
-      "pitch": "축구장 그라운드",
       "side": "옆, 쪽",
       "phone": "전화",
       "call": "전화 통화; 전화하다",
@@ -937,13 +935,20 @@
       "before": "전에",
       "after": "후에",
       "forward": "앞으로",
-      "leaves": "떠난다, 두고 간다"
+      "leaves": "떠난다, 두고 간다",
+      "job": "일, 작업",
+      "sheet": "종이 한 장, 표",
+      "website": "웹사이트",
+      "money": "돈",
+      "sell": "팔다",
+      "old": "오래된"
     }
   },
   "notes": [
-    "Season 10 Case 10 (planned, not generated). Facts from CASE_CONTRACT.md: Saturday, the day before the parade; Leo's photo permit at the garden office ('9:00 AM Botanical Garden; 4:00 PM Maracanã, photos of the big match'); Ana heard Leo's call: 'Tomorrow at 11:00 PM, at the parade. I will bring the star.'; Maracanã press rule: cameras only on the pitch side, every big bag goes to the bag room.",
-    "Takes: s10_ep09_e4 (the flag is in the long black bag) and s10_ep09_c2 (the bag never opens). Gives: c1 LEO'S DAY (M1), c2 THE CALL AND THE BAG RULE (M2), c3 ONE TIME WITHOUT THE BAG (M3); e1 Leo's Photo Permit, e2 Ana's Notes, e3 Leo's Plan in Order, e4 Today at Maracanã.",
-    "Why each mission follows: M1 Leo said in Case 09 he shoots the garden today, and photographers need a garden permit (Ana works here) → his day; M2 Ana watched him for us at the pond → the call and the bag rule; M3 put his plan in order to find the one time without the bag → Maracanã; the final names it; the transition sends the team to Maracanã with Ana's brother Sérgio, a guard there.",
-    "Rio culture in the play: the royal palms and giant water lilies of the Jardim Botânico, Christ the Redeemer above, marmosets, football at Maracanã, 'Bom dia', 'Nossa!', 'Bora!'."
+    "Season 10 Case 10 (planned, not generated). Facts from CASE_CONTRACT.md: Saturday, the day before the parade; Leo's job sheet pinned to his photo permit at the garden office ('9:00 AM Botanical Garden; 4:00 PM Maracanã, photos of the big match'); Ana heard Leo's call: 'Tomorrow at 11:00 PM, at the parade. I will bring the star.'; Maracanã press rule: cameras only on the pitch side, every big bag goes to the bag room.",
+    "Takes: s10_ep09_e4 (the flag is in the long black bag) and s10_ep09_c2 (the bag never opens). Gives: c1 LEO'S DAY (M1), c2 THE CALL AND THE BAG RULE (M2), c3 ONE TIME WITHOUT THE BAG (M3); e1 Leo's Job Sheet, e2 What Kauã Heard (was Ana's Notes, e3 Leo's Plan in Order, e4 Today at Maracanã.",
+    "Why each mission follows: M1 Leo said in Case 09 he shoots the garden today, and photographers need a garden permit (the team came too) → his day; M2 Kauã followed him to the pond → the call and the bag rule; M3 put his plan in order to find the one time without the bag → Maracanã; the final names it; the transition sends the team to Maracanã with Ana's brother Sérgio, a guard there.",
+    "Rio culture in the play: the royal palms and giant water lilies of the Jardim Botânico, Christ the Redeemer above, marmosets, football at Maracanã, 'Bom dia', 'Nossa!', 'Bora!'.",
+    "Codex review fixes: Ana (Tijuca ranger) is not in this case; Kauã hears the call ('Bring the money...'); the bag rule is the match organiser's, printed on the back of Leo's job sheet; no relative at the stadium."
   ]
 }

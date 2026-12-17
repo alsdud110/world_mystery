@@ -53,7 +53,8 @@
         "status": "awaitingAssets",
         "notes": [
           "Traces read (DeductionScene) in the snowy courtyard. Snow began at 9 PM (Case 01's transition, said again in the notes), so the marks were made after nine. Footprints start at the hall's back door; a red silk thread (like the seal's cord) hangs on the plum tree; snow is pushed back at the shed door. All three point to the costume shed.",
-          "The prints start at the hall: the walker came from inside the tea house, not from the lane. Nobody can tell whose shoes they are (soft snow)."
+          "The prints start at the hall: the walker came from inside the tea house, not from the lane. Nobody can tell whose shoes they are (soft snow).",
+          "Measured: read off grid sheet content_pipeline/asset_work/s9_beijing/review/grid_case_02_yard_traces.webp on 2026-12-17."
         ]
       },
       "clueInputs": [
@@ -119,7 +120,8 @@
             "pixels": {
               "width": 1536,
               "height": 1024
-            }
+            },
+            "measuredOn": "sha256:3fdfccc5db6b918bd83f9e1e7e45c19385f14e9a6cb75a5e2952de58f9e8b523"
           },
           "place": "The courtyard on a snowy morning",
           "task": "Find the three things in Mei's notes.",
@@ -127,8 +129,8 @@
           "missLine": "Nothing here. Look at the snow.",
           "notPlaceLine": "Where did the walker go? Tap a door.",
           "guideAt": [
-            876,
-            963
+            900,
+            960
           ],
           "clues": [
             {
@@ -136,15 +138,15 @@
               "label": "Footprints",
               "areas": [
                 [
-                  184,
-                  717,
-                  538,
-                  922
+                  320,
+                  690,
+                  700,
+                  910
                 ]
               ],
               "mark": [
-                353,
-                819
+                520,
+                820
               ],
               "line": "Footprints start at the back door of the hall."
             },
@@ -153,15 +155,15 @@
               "label": "A red thread",
               "areas": [
                 [
-                  676,
-                  358,
-                  829,
-                  512
+                  655,
+                  310,
+                  735,
+                  550
                 ]
               ],
               "mark": [
-                753,
-                430
+                692,
+                440
               ],
               "line": "A red silk thread hangs on the plum tree."
             },
@@ -170,15 +172,15 @@
               "label": "Pushed snow",
               "areas": [
                 [
-                  1137,
-                  768,
-                  1382,
-                  942
+                  1130,
+                  690,
+                  1360,
+                  790
                 ]
               ],
               "mark": [
-                1260,
-                850
+                1245,
+                740
               ],
               "line": "Snow is pushed back at one door."
             }
@@ -188,45 +190,45 @@
               "optionId": "kitchen",
               "areas": [
                 [
-                  891,
-                  205,
-                  1106,
-                  563
+                  905,
+                  360,
+                  1060,
+                  650
                 ]
               ],
               "mark": [
-                998,
-                379
+                982,
+                500
               ]
             },
             {
               "optionId": "shed",
               "areas": [
                 [
-                  1167,
-                  256,
-                  1505,
-                  737
+                  1110,
+                  340,
+                  1460,
+                  685
                 ]
               ],
               "mark": [
-                1336,
-                492
+                1250,
+                560
               ]
             },
             {
               "optionId": "gate",
               "areas": [
                 [
-                  307,
-                  154,
-                  522,
-                  512
+                  430,
+                  330,
+                  650,
+                  660
                 ]
               ],
               "mark": [
-                415,
-                328
+                540,
+                500
               ]
             }
           ],
@@ -235,10 +237,10 @@
               "label": "The hall's back door",
               "areas": [
                 [
-                  31,
-                  256,
-                  246,
-                  676
+                  20,
+                  280,
+                  270,
+                  660
                 ]
               ],
               "line": "The back door of the hall. Look at the snow in front of it."
@@ -300,7 +302,7 @@
           "options": [
             {
               "id": "head",
-              "label": "The lion's head on the top shelf"
+              "label": "The lion's head on the middle shelf"
             },
             {
               "id": "drum",
@@ -329,7 +331,9 @@
         "status": "awaitingAssets",
         "notes": [
           "A search (InvestigationScene) of the dim costume shed by Tao's list on its door (on, under, next to, in). The four finds are cut-outs laid by the app. Only the lion head has a red silk cord hanging from its mouth: the seal's cord (M1's thread).",
-          "Find pixels and positions are planned (1024 square before trimming): measure after the cut-outs are made."
+          "Measured: read off grid sheet content_pipeline/asset_work/s9_beijing/review/grid_case_02_shed_search.webp on 2026-12-17.",
+          "Find pictures are still 1024 squares on white (no transparency): when they are cut out and trimmed, update each find picture.pixels; at/width are scene positions and stay.",
+          "Measured again on the remade shed (no lion head or drum drawn in it): read off grid sheet content_pipeline/asset_work/s9_beijing/review/grid_case_02_shed_search_v2.webp on 2026-12-17. The head sits on the middle shelf (the top board has no room), so 'middle shelf' became 'middle shelf'."
         ]
       },
       "clueInputs": [
@@ -349,7 +353,7 @@
         "objective": "타오의 목록(The drum is under the bench.)을 읽고 네 물건을 위치(on, under, next to, in)대로 찾은 뒤, 붉은 끈이 나온 사자 머리를 고른다.",
         "skill": "grammarInContext",
         "expressions": [
-          "on the top shelf",
+          "on the middle shelf",
           "under the bench",
           "next to the door",
           "in the red trunk"
@@ -364,7 +368,7 @@
           "A list hangs on the inside of the door."
         ],
         "letterIntro": "Tao's list on the door:",
-        "letter": "TAO'S SHED LIST\nThe lion's head is on the top shelf.\nThe drum is under the bench.\nThe cymbals are next to the door.\nThe lion's tail is in the red trunk.",
+        "letter": "TAO'S SHED LIST\nThe lion's head is on the middle shelf.\nThe drum is under the bench.\nThe cymbals are next to the door.\nThe lion's tail is in the red trunk.",
         "question": "Which thing hides the seal?",
         "hints": [
           "Find all four things on Tao's list.",
@@ -396,7 +400,8 @@
             "pixels": {
               "width": 1536,
               "height": 1024
-            }
+            },
+            "measuredOn": "sha256:aba40b6327619b6a9e190f1fd0d05180e3e695308f29958d148664bd82974b85"
           },
           "task": "Find the four things on Tao's list.",
           "documentTitle": "TAO'S SHED LIST",
@@ -407,37 +412,37 @@
             "Mei's phone light moves over the shelves."
           ],
           "guideAt": [
-            1075,
-            942
+            1300,
+            900
           ],
           "finds": [
             {
               "id": "head",
               "name": "The lion's head",
               "title": "THE LION'S HEAD",
-              "reportLine": "The lion's head is on the top shelf.",
-              "spot": "On the top shelf",
+              "reportLine": "The lion's head is on the middle shelf.",
+              "spot": "On the middle shelf",
               "areas": [
                 [
-                  307,
-                  82,
-                  614,
-                  307
+                  470,
+                  130,
+                  690,
+                  300
                 ]
               ],
               "foundLine": "The lion's head. A red silk cord hangs from its mouth!",
               "picture": {
                 "file": "assets/seasons/season_09_beijing/cases/case_02/find_head.webp",
                 "pixels": {
-                  "width": 1024,
-                  "height": 1024
+                  "width": 674,
+                  "height": 889
                 }
               },
               "at": [
-                461,
-                195
+                580,
+                215
               ],
-              "width": 260
+              "width": 125
             },
             {
               "id": "drum",
@@ -447,25 +452,25 @@
               "spot": "Under the bench",
               "areas": [
                 [
-                  645,
-                  717,
-                  891,
-                  942
+                  560,
+                  610,
+                  870,
+                  830
                 ]
               ],
               "foundLine": "The lion dance drum. Nothing inside it.",
               "picture": {
                 "file": "assets/seasons/season_09_beijing/cases/case_02/find_drum.webp",
                 "pixels": {
-                  "width": 1024,
-                  "height": 1024
+                  "width": 906,
+                  "height": 850
                 }
               },
               "at": [
-                768,
-                829
+                715,
+                725
               ],
-              "width": 220
+              "width": 222
             },
             {
               "id": "cymbals",
@@ -475,25 +480,25 @@
               "spot": "Next to the door",
               "areas": [
                 [
-                  1198,
-                  461,
-                  1382,
-                  666
+                  890,
+                  640,
+                  1045,
+                  780
                 ]
               ],
               "foundLine": "Two brass cymbals. Cold and shiny.",
               "picture": {
                 "file": "assets/seasons/season_09_beijing/cases/case_02/find_cymbals.webp",
                 "pixels": {
-                  "width": 1024,
-                  "height": 1024
+                  "width": 900,
+                  "height": 581
                 }
               },
               "at": [
-                1290,
-                563
+                968,
+                715
               ],
-              "width": 170
+              "width": 150
             },
             {
               "id": "tail",
@@ -503,25 +508,25 @@
               "spot": "In the red trunk",
               "areas": [
                 [
-                  108,
-                  635,
-                  353,
-                  881
+                  40,
+                  630,
+                  470,
+                  770
                 ]
               ],
               "foundLine": "The lion's furry tail, folded up.",
               "picture": {
                 "file": "assets/seasons/season_09_beijing/cases/case_02/find_tail.webp",
                 "pixels": {
-                  "width": 1024,
-                  "height": 1024
+                  "width": 931,
+                  "height": 726
                 }
               },
               "at": [
-                230,
-                758
+                255,
+                700
               ],
-              "width": 210
+              "width": 180
             }
           ],
           "spots": [
@@ -529,10 +534,10 @@
               "label": "The bench",
               "areas": [
                 [
-                  584,
-                  532,
-                  952,
-                  676
+                  470,
+                  505,
+                  925,
+                  600
                 ]
               ],
               "line": "The bench. The drum is UNDER it."
@@ -541,22 +546,22 @@
               "label": "The lower shelf",
               "areas": [
                 [
-                  230,
-                  358,
-                  691,
-                  512
+                  270,
+                  410,
+                  520,
+                  500
                 ]
               ],
-              "line": "Paint pots. The head is on the TOP shelf."
+              "line": "Paint pots. The head is on the MIDDLE shelf."
             },
             {
               "label": "The door",
               "areas": [
                 [
-                  1229,
-                  102,
-                  1505,
-                  410
+                  1050,
+                  0,
+                  1200,
+                  700
                 ]
               ],
               "line": "The door. The cymbals are NEXT TO it."
@@ -565,10 +570,10 @@
               "label": "The trunk's lid",
               "areas": [
                 [
-                  77,
-                  461,
-                  384,
-                  594
+                  0,
+                  400,
+                  270,
+                  620
                 ]
               ],
               "line": "The trunk's lid. The tail is IN the trunk."
@@ -788,7 +793,7 @@
                 },
                 {
                   "by": "speaker",
-                  "text": "And Tao was inside that lion!"
+                  "text": "And Tao was inside the lion!"
                 }
               ],
               "miss": "That card does not say where the lion was.",
@@ -905,7 +910,7 @@
       "evidence": {
         "name": "The Print with No Bite",
         "icon": "seal",
-        "description": "The seal from the lion makes a print with four sharp corners. It is a copy.",
+        "description": "The lion's seal makes a print with four sharp corners. It is a copy.",
         "inscription": "A tiny plum blossom on its side."
       },
       "ending": [

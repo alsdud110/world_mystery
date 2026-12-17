@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'dart:convert' show LineSplitter;
 import 'dart:io' show File, FileSystemEntity, FileSystemEntityType;
 
@@ -22,6 +24,8 @@ import 'package:world_mystery/data/models/season.dart' show SeasonIds;
 import 'package:world_mystery/data/repositories/episode_repository.dart';
 import 'package:world_mystery/features/game/game_providers.dart';
 import 'package:shared_preferences/shared_preferences.dart';
+import 'package:in_app_purchase/in_app_purchase.dart';
+import 'package:world_mystery/features/game/season_purchases.dart';
 
 import '../tool/asset_optimizer/image_file.dart';
 
@@ -86,11 +90,63 @@ Future<List<Override>> testOverridesFor(
   SharedPreferences prefs, {
   AudioService? audio,
   bool adsOff = true,
-}) async => [
-  sharedPreferencesProvider.overrideWithValue(prefs),
-  audioServiceProvider.overrideWithValue(audio ?? MockAudioService()),
-  if (adsOff) adsOffOverride(),
-];
+  SeasonStore? store,
+}) async {
+  // Every paid season already bought, unless a test says otherwise
+  // (season_purchase_test.dart plays the purchase).
+  if (!prefs.containsKey(SeasonPurchases.storageKey)) {
+    await prefs.setStringList(SeasonPurchases.storageKey, [for (final s in SeasonCatalog.all) ?productIdOf(s.season.id)]);
+  }
+  return [
+    sharedPreferencesProvider.overrideWithValue(prefs),
+    audioServiceProvider.overrideWithValue(audio ?? MockAudioService()),
+    if (adsOff) adsOffOverride(),
+    seasonStoreProvider.overrideWithValue(store ?? FakeSeasonStore()),
+  ];
+}
+
+/// The stores in a test: [products] for sale, every purchase answered with
+/// [answer] (purchased unless set), restore giving back [restorable].
+class FakeSeasonStore implements SeasonStore {
+  FakeSeasonStore({this.products = const {}, this.answer = PurchaseStatus.purchased, this.restorable = const {}});
+
+  final Map<String, String> products;
+  PurchaseStatus answer;
+  final Set<String> restorable;
+  final _stream = StreamController<List<PurchaseDetails>>.broadcast();
+  final completed = <String>[];
+
+  PurchaseDetails _details(String id, PurchaseStatus status) => PurchaseDetails(
+    productID: id,
+    verificationData: PurchaseVerificationData(localVerificationData: '', serverVerificationData: '', source: 'test'),
+    transactionDate: null,
+    status: status,
+  )..pendingCompletePurchase = status != PurchaseStatus.pending;
+
+  @override
+  Stream<List<PurchaseDetails>> get purchases => _stream.stream;
+
+  @override
+  Future<ProductDetails?> product(String productId) async => products[productId] == null
+      ? null
+      : ProductDetails(
+          id: productId,
+          title: productId,
+          description: '',
+          price: products[productId]!,
+          rawPrice: 3900,
+          currencyCode: 'KRW',
+        );
+
+  @override
+  Future<void> buy(ProductDetails product) async => _stream.add([_details(product.id, answer)]);
+
+  @override
+  Future<void> restore() async => _stream.add([for (final id in restorable) _details(id, PurchaseStatus.restored)]);
+
+  @override
+  Future<void> complete(PurchaseDetails purchase) async => completed.add(purchase.productID);
+}
 
 /// Ads off: nothing reaches the ads plugin (banner_ad_area_test.dart plays
 /// them), and no consent request leaves a timer behind.

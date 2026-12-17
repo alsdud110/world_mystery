@@ -1,5 +1,28 @@
 [
   {
+    "assetId": "s10_rio.asset.c01_flag_real",
+    "type": "object",
+    "use": "puzzle",
+    "subject": "s10_rio.c01_flag_real",
+    "caseIds": [
+      "s10_ep01"
+    ],
+    "description": "M1's right photo: the real flag in Celeste's album, framed like the three wrong ones.",
+    "prompt": "An old square photo with a thin white border, lying flat on a dark wooden table: inside it, a royal-blue silk flag laid flat and seen straight from the front, filling the photo, with a gold fringe along its edges and a big gold five-point star sewn with shining gold thread in its middle. a white wavy line sewn under the star, and a small red cloth heart patch sewn in its bottom right corner. No letters or numbers.",
+    "stylePreset": "object",
+    "width": 1024,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_10_rio/cases/case_01/flag_real.webp",
+    "references": [
+      "s10_rio.asset.golden_star_flag"
+    ],
+    "status": "planned",
+    "notes": [
+      "Drawn first; the three wrong photos are masked edits of it, so the four differ only by what Celeste's words name."
+    ]
+  },
+  {
     "assetId": "s10_rio.asset.c01_flag_heart_top",
     "type": "object",
     "use": "puzzle",
@@ -8,18 +31,18 @@
       "s10_ep01"
     ],
     "description": "M1's wrong photo: the heart is in the top left corner.",
-    "prompt": "An old photo of a royal-blue silk flag with a big gold five-point star sewn with shining gold thread in its middle, a white wavy line sewn under the star, and a small red cloth heart patch sewn in its TOP LEFT corner (nothing in the bottom right corner), laid flat, seen from the front. A white photo border. Plain light background. No letters or numbers.",
+    "prompt": "An old square photo with a thin white border, lying flat on a dark wooden table: inside it, a royal-blue silk flag laid flat and seen straight from the front, filling the photo, with a gold fringe along its edges and a big gold five-point star sewn with shining gold thread in its middle. a white wavy line sewn under the star, and a small red cloth heart patch sewn in its TOP LEFT corner (the bottom right corner plain blue). Make it as a masked edit of flag_real.webp: the frame, table, fringe, star, folds and light stay exactly the same; only the named part changes. No letters or numbers.",
     "stylePreset": "object",
     "width": 1024,
     "height": 1024,
     "transparent": false,
     "outputPath": "assets/seasons/season_10_rio/cases/case_01/flag_heart_top.webp",
     "references": [
-      "s10_rio.asset.golden_star_flag"
+      "s10_rio.asset.c01_flag_real"
     ],
     "status": "planned",
     "notes": [
-      "Drawn from objects/golden_star_flag.webp: only the heart moves to the top left corner."
+      "Masked edit of cases/case_01/flag_real.webp: only the wave or heart area changes. Check the four side by side before accepting: nothing but that part may differ."
     ]
   },
   {
@@ -31,18 +54,18 @@
       "s10_ep01"
     ],
     "description": "M1's wrong photo: no white wave under the star.",
-    "prompt": "An old photo of a royal-blue silk flag with a big gold five-point star sewn with shining gold thread in its middle, NO white line under the star (plain blue there), and a small red cloth heart patch sewn in its bottom right corner, laid flat, seen from the front. A white photo border. Plain light background. No letters or numbers.",
+    "prompt": "An old square photo with a thin white border, lying flat on a dark wooden table: inside it, a royal-blue silk flag laid flat and seen straight from the front, filling the photo, with a gold fringe along its edges and a big gold five-point star sewn with shining gold thread in its middle. NO white line under the star (plain blue there), and a small red cloth heart patch sewn in its bottom right corner. Make it as a masked edit of flag_real.webp: the frame, table, fringe, star, folds and light stay exactly the same; only the named part changes. No letters or numbers.",
     "stylePreset": "object",
     "width": 1024,
     "height": 1024,
     "transparent": false,
     "outputPath": "assets/seasons/season_10_rio/cases/case_01/flag_no_wave.webp",
     "references": [
-      "s10_rio.asset.golden_star_flag"
+      "s10_rio.asset.c01_flag_real"
     ],
     "status": "planned",
     "notes": [
-      "Drawn from objects/golden_star_flag.webp: only the white wave is gone."
+      "Masked edit of cases/case_01/flag_real.webp: only the wave or heart area changes. Check the four side by side before accepting: nothing but that part may differ."
     ]
   },
   {
@@ -54,18 +77,18 @@
       "s10_ep01"
     ],
     "description": "M1's wrong photo: no red heart in any corner.",
-    "prompt": "An old photo of a royal-blue silk flag with a big gold five-point star sewn with shining gold thread in its middle, a white wavy line sewn under the star, and NO heart patch in any corner (all four corners plain blue), laid flat, seen from the front. A white photo border. Plain light background. No letters or numbers.",
+    "prompt": "An old square photo with a thin white border, lying flat on a dark wooden table: inside it, a royal-blue silk flag laid flat and seen straight from the front, filling the photo, with a gold fringe along its edges and a big gold five-point star sewn with shining gold thread in its middle. a white wavy line sewn under the star, and NO heart patch in any corner (all four corners plain blue). Make it as a masked edit of flag_real.webp: the frame, table, fringe, star, folds and light stay exactly the same; only the named part changes. No letters or numbers.",
     "stylePreset": "object",
     "width": 1024,
     "height": 1024,
     "transparent": false,
     "outputPath": "assets/seasons/season_10_rio/cases/case_01/flag_no_heart.webp",
     "references": [
-      "s10_rio.asset.golden_star_flag"
+      "s10_rio.asset.c01_flag_real"
     ],
     "status": "planned",
     "notes": [
-      "Drawn from objects/golden_star_flag.webp: only the heart is gone. The star is still sewn (not the practice flag)."
+      "Masked edit of cases/case_01/flag_real.webp: only the wave or heart area changes. Check the four side by side before accepting: nothing but that part may differ."
     ]
   },
   {

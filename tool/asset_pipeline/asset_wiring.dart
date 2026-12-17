@@ -149,6 +149,17 @@ abstract final class AssetWiring {
       }
     }
 
+    // The opening's first-case picture, when no evidence card carries it: shown by the generated SeasonPrologue.
+    if (season.prologue?.firstCase?.picture == a.outputPath && !PlanIds.evidence.hasMatch(a.subject)) {
+      return Wiring(
+        asset: a,
+        status: generated,
+        screen: "The season's opening, its first case (SeasonPrologueScreen)",
+        field: 'season.plan.json prologue.firstCase.picture → SeasonPrologue',
+        via: 'generator',
+        note: 'Shown by the generated content.${made ? '' : ' Not in assets/ yet.'}',
+      );
+    }
     switch (a.type) {
       case 'place':
         final place = season.places.where((p) => p.placeId == a.subject).firstOrNull;

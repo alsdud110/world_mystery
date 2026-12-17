@@ -120,15 +120,16 @@
             "pixels": {
               "width": 1536,
               "height": 1024
-            }
+            },
+            "measuredOn": "sha256:cdc9681f5c84221964884eb708d0ba0f368eb0159236be13590fbaef541e7c7e"
           },
           "place": "The Great Wall at the cable car stop",
           "task": "Look around. Find the trail board.",
           "nextTask": "Now tap the towers up the wall.",
           "missLine": "Nothing here. Find the trail board first.",
           "guideAt": [
-            461,
-            461
+            700,
+            920
           ],
           "spots": [
             {
@@ -138,15 +139,15 @@
               "label": "A board on a post",
               "areas": [
                 [
-                  61,
-                  410,
-                  307,
-                  768
+                  100,
+                  440,
+                  350,
+                  800
                 ]
               ],
               "mark": [
-                184,
-                584
+                225,
+                620
               ]
             },
             {
@@ -156,15 +157,15 @@
               "label": "A red cable car",
               "areas": [
                 [
-                  338,
-                  614,
-                  614,
-                  922
+                  480,
+                  650,
+                  650,
+                  800
                 ]
               ],
               "mark": [
-                476,
-                768
+                565,
+                725
               ],
               "line": "The cable car stops here, at Tower 14."
             },
@@ -175,15 +176,15 @@
               "label": "Steep stone steps",
               "areas": [
                 [
-                  691,
-                  563,
-                  922,
-                  870
+                  830,
+                  480,
+                  1040,
+                  830
                 ]
               ],
               "mark": [
-                799,
-                717
+                935,
+                680
               ],
               "line": "Steep steps. Hold on to the side!"
             },
@@ -194,15 +195,15 @@
               "label": "A metal slide",
               "areas": [
                 [
-                  952,
-                  666,
-                  1229,
-                  973
+                  1060,
+                  690,
+                  1380,
+                  1010
                 ]
               ],
               "mark": [
-                1091,
-                819
+                1220,
+                860
               ],
               "line": "A long slide down the mountain. A toboggan ride!"
             },
@@ -213,15 +214,15 @@
               "label": "Towers along the wall",
               "areas": [
                 [
-                  768,
-                  82,
-                  1505,
-                  461
+                  840,
+                  40,
+                  1380,
+                  240
                 ]
               ],
               "mark": [
-                1137,
-                266
+                1100,
+                160
               ],
               "requires": "board",
               "lockedLine": "Three towers. Read the trail board first.",
@@ -234,9 +235,9 @@
               "areas": [
                 [
                   0,
-                  0,
-                  691,
-                  358
+                  40,
+                  820,
+                  300
                 ]
               ],
               "line": "Snowy mountains. Look along the wall."
@@ -512,7 +513,7 @@
               "id": "summer",
               "label": "Green leaves, a lantern on the pine",
               "feedback": "No snow here. Kai says it snowed.",
-              "altText": "Tao by the pine in summer, a red lantern on it",
+              "altText": "Tao by the pine in summer, with a red lantern",
               "picture": "assets/seasons/season_09_beijing/cases/case_05/photo_summer.webp"
             },
             {
@@ -525,7 +526,7 @@
             {
               "id": "eve",
               "label": "Snow, and a red lantern on the pine",
-              "altText": "Tao by the pine in snow, a red lantern on it",
+              "altText": "Tao by the pine in snow, with a red lantern",
               "picture": "assets/seasons/season_09_beijing/objects/kai_photo.webp"
             },
             {
@@ -705,11 +706,11 @@
         "Tao holds his breath."
       ],
       "letterIntro": "Your notebook:",
-      "letter": "Ling: He came at 11 AM, New Year's Eve.\nThe shop is on Liulichang, in the city.\nKai's photo: Tao at Tower 20, 11 AM, New Year's Eve.\nTao: The wall is two hours from the city.",
+      "letter": "Ling: He came at 11 AM, New Year's Eve.\nThe shop is on Liulichang, in the city.\nPhoto: Tao at Tower 20, 11 AM, New Year's Eve.\nTao: The wall is two hours from the city.",
       "question": "Could Tao pick up the copy?",
       "hints": [
         "Find the time in both notes.",
-        "Can one person be in two places at eleven?"
+        "Can you be in two places at the same time?"
       ],
       "successMessage": "No! Tao was on the Great Wall!",
       "transition": [
@@ -722,7 +723,7 @@
       "evidence": {
         "name": "Two Places at 11 AM",
         "icon": "clock",
-        "description": "The copy was picked up in the city at 11 AM. Tao was on the Great Wall then.",
+        "description": "Someone picked up the copy at 11 AM, in the city. Tao was on the Great Wall then.",
         "inscription": "Tao did not do it."
       },
       "ending": [
@@ -771,7 +772,7 @@
     "intro": [
       "The fourth day of the New Year.",
       "The Great Wall winds over snowy mountains.",
-      "You and Mei ride the cable car up to Tower 14.",
+      "You and Mei ride the cable car to Tower 14.",
       "Tower 20 is six towers along the wall.",
       "Is Tao there?"
     ],
