@@ -1,0 +1,3495 @@
+{
+  "schemaVersion": 1,
+  "seasonId": "s10_rio",
+  "assetRoot": "assets/seasons/season_10_rio",
+  "model": "gpt-image-2",
+  "quality": "medium",
+  "seasonStyles": [
+    {
+      "id": "rio_scene",
+      "kind": "scene",
+      "size": "1536x1024",
+      "background": "opaque",
+      "text": "Storybook illustration for a children's detective mystery game (ages 8-12): bright, warm, inviting and gently mysterious, never scary. No text, letters, numbers, signatures, watermarks or logos anywhere in the image. Style: soft watercolour and ink like a fine travel sketchbook, clean line work, flat areas of colour with light washes, soft paper grain; Rio de Janeiro summer colours of ocean blue, rainforest green, sunny yellow, samba red and warm sand, with warm lamp light at night; bright natural light with soft shadows; clear perspective; full-bleed composition with no border."
+    }
+  ],
+  "assets": [
+    {
+      "assetId": "s10_rio.asset.cover",
+      "type": "cover",
+      "use": "notWired",
+      "subject": "s10_rio.cover",
+      "caseIds": [],
+      "description": "Season cover (portrait): Sugarloaf and the bay at golden dusk, Christ the Redeemer far away, the Golden Star flag in front.",
+      "prompt": "A tall portrait view of Rio de Janeiro at golden summer dusk: in the middle, the round Sugarloaf Mountain over the blue bay with a small cable car on its wire; far away on the left mountain, the small white statue of Christ the Redeemer with open arms; a toucan flying in the peach and violet sky. In front, a royal-blue silk flag waving softly, with a big gold five-point star sewn in gold thread in its middle, a white wavy line under the star and a small red heart patch in its bottom right corner. Calm, bright, a little mysterious, inviting. Composition for a phone screen: the upper third is open evening sky with only the small toucan; the mountains and bay fill the middle; the flag sits in the lower middle, above a plain strip of dark blue water along the bottom edge; keep everything important within the central two-thirds of the width.",
+      "stylePreset": "rio_scene",
+      "width": 1024,
+      "height": 1536,
+      "outputPath": "assets/seasons/season_10_rio/cover/season10_cover_rio.webp",
+      "references": [],
+      "status": "planned",
+      "transparent": false
+    },
+    {
+      "assetId": "s10_rio.asset.city_map",
+      "type": "map",
+      "use": "notWired",
+      "subject": "s10_rio.map",
+      "caseIds": [],
+      "description": "The season map of Rio for the mission pins: the season's eleven places as small drawn landmarks, roughly where they really are.",
+      "prompt": "An illustrated bird's-eye picture map of Rio de Janeiro on light sandy paper, like a friendly travel map seen from high above, north at the top. Guanabara Bay in blue on the right, the Atlantic Ocean along the bottom, green mountains in the middle. Eleven landmarks drawn larger and clearly apart, roughly where they really are: on the bay at the right, the round Sugarloaf Mountain with its cable car; at the top middle, a huge round football stadium; in the upper left middle, downtown with a long straight parade avenue with stands, and next to it narrow market streets with little flags; just below downtown, a long stairway of bright tiles and above it a hill of old houses with a small yellow tram; in the middle, a tall mountain with the white statue of Christ with open arms in a green rainforest; below it to the left, a garden with rows of tall palms and a round pond; between the mountain and Sugarloaf, a green hill of colourful little houses with a gold star on one roof; along the bottom right, the long curved Copacabana beach with a wave pattern sidewalk; along the bottom left, Ipanema beach with two twin hills at its end. Small boats on the water. Soft, clear, friendly, no labels, no names, no pins, no writing.",
+      "stylePreset": "rio_scene",
+      "width": 1536,
+      "height": 1024,
+      "outputPath": "assets/seasons/season_10_rio/locations/map/rio_map.webp",
+      "notes": [
+        "art.map landmarks are measured on the made picture by the season factory."
+      ],
+      "references": [],
+      "status": "planned",
+      "transparent": false
+    },
+    {
+      "assetId": "s10_rio.asset.prologue",
+      "type": "prologue",
+      "use": "notWired",
+      "subject": "s10_rio.prologue",
+      "caseIds": [],
+      "description": "Season opening, first scene (portrait, full screen): Sugarloaf at night, one cable car cabin lit on its wire.",
+      "prompt": "A tall portrait view of Sugarloaf Mountain in Rio at night from the water: in the upper middle, the dark round peak with one small cable car cabin hanging on its wire, its window glowing warm yellow; far to the left on its mountain, the softly lit white statue of Christ the Redeemer against a deep blue summer night sky with stars. Quiet, mysterious, inviting, never scary. Composition for a full-screen phone opening scene (portrait, shown edge to edge by cover-fit): the top 12% is quiet night sky; the main subject sits in the upper middle (between 15% and 55% of the height) and within the central two-thirds of the width; the lower 40% is calm, darker foreground (dark bay water softly reflecting the lights) with no important detail, because words are laid over it.",
+      "stylePreset": "rio_scene",
+      "width": 1024,
+      "height": 1536,
+      "outputPath": "assets/seasons/season_10_rio/cover/season10_prologue_night.webp",
+      "references": [],
+      "status": "planned",
+      "transparent": false
+    },
+    {
+      "assetId": "s10_rio.asset.sugarloaf_summit",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s10_rio.sugarloaf_summit",
+      "caseIds": [
+        "s10_ep01"
+      ],
+      "description": "The top of Sugarloaf on a sunny morning",
+      "prompt": "The flat rock top of Sugarloaf Mountain on a bright summer morning: a wooden viewing deck with a rail, a small folding table in the middle, the cable car station roof on one side, the blue bay, Copacabana beach and Christ the Redeemer on its far mountain behind. Bright, nobody standing on the deck.",
+      "stylePreset": "rio_scene",
+      "width": 1536,
+      "height": 1024,
+      "outputPath": "assets/seasons/season_10_rio/locations/sugarloaf_summit.webp",
+      "references": [],
+      "status": "planned",
+      "transparent": false
+    },
+    {
+      "assetId": "s10_rio.asset.urca_terrace",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s10_rio.urca_terrace",
+      "caseIds": [
+        "s10_ep02"
+      ],
+      "description": "Urca Hill terrace, halfway up to Sugarloaf",
+      "prompt": "The Urca Hill terrace halfway up to Sugarloaf on a sunny morning: a stone path, a long wooden bench by a small kiosk with fruit drinks, a railing over green trees where small grey marmoset monkeys sit, the round Sugarloaf peak and its cable car wire behind. Bright, peaceful, no people.",
+      "stylePreset": "rio_scene",
+      "width": 1536,
+      "height": 1024,
+      "outputPath": "assets/seasons/season_10_rio/locations/urca_terrace.webp",
+      "references": [],
+      "status": "planned",
+      "transparent": false
+    },
+    {
+      "assetId": "s10_rio.asset.saara_street",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s10_rio.saara_street",
+      "caseIds": [
+        "s10_ep03"
+      ],
+      "description": "A busy street of the Saara market",
+      "prompt": "A narrow, busy street of the Saara market in downtown Rio: small shops on both sides full of Carnival masks, feather fans, sequins and coloured cloth, strings of little flags across the street, old buildings above. Bright daylight, cheerful, a few shoppers far away.",
+      "stylePreset": "rio_scene",
+      "width": 1536,
+      "height": 1024,
+      "outputPath": "assets/seasons/season_10_rio/locations/saara_street.webp",
+      "references": [],
+      "status": "planned",
+      "transparent": false
+    },
+    {
+      "assetId": "s10_rio.asset.casa_folia",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s10_rio.casa_folia",
+      "caseIds": [
+        "s10_ep03"
+      ],
+      "description": "Inside Casa Folia, a Carnival shop",
+      "prompt": "Inside a small Carnival shop: shelves up to the ceiling with masks, feather boas, sequin rolls and long blue cardboard tubes; a wooden counter with an old till; a big gold sun mask hanging over the door. Warm, crowded but tidy, nobody inside.",
+      "stylePreset": "rio_scene",
+      "width": 1536,
+      "height": 1024,
+      "outputPath": "assets/seasons/season_10_rio/locations/casa_folia.webp",
+      "references": [],
+      "status": "planned",
+      "transparent": false
+    },
+    {
+      "assetId": "s10_rio.asset.school_hall",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s10_rio.school_hall",
+      "caseIds": [
+        "s10_ep04"
+      ],
+      "description": "The samba school hall at night",
+      "prompt": "The hall of a samba school at night: a big open floor under a high metal roof, drums of the drum group standing ready on one side, a huge gold star painted on the blue back wall, strings of light bulbs, plastic chairs along the walls. Warm, lively, empty for now.",
+      "stylePreset": "rio_scene",
+      "width": 1536,
+      "height": 1024,
+      "outputPath": "assets/seasons/season_10_rio/locations/school_hall.webp",
+      "references": [],
+      "status": "planned",
+      "transparent": false
+    },
+    {
+      "assetId": "s10_rio.asset.costume_room",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s10_rio.costume_room",
+      "caseIds": [
+        "s10_ep04"
+      ],
+      "description": "The costume room of the samba school",
+      "prompt": "A small dim costume room behind a samba school hall: tall metal shelves with folded sparkling costumes and boxes, feather headdresses on stands, hooks on the wall, one bare lamp. Quiet, a little mysterious, never scary.",
+      "stylePreset": "rio_scene",
+      "width": 1536,
+      "height": 1024,
+      "outputPath": "assets/seasons/season_10_rio/locations/costume_room.webp",
+      "references": [],
+      "status": "planned",
+      "transparent": false
+    },
+    {
+      "assetId": "s10_rio.asset.copacabana_promenade",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s10_rio.copacabana_promenade",
+      "caseIds": [
+        "s10_ep05"
+      ],
+      "description": "Copacabana promenade on a summer morning",
+      "prompt": "The Copacabana beach promenade on a sunny summer morning: the famous black and white wave pattern on the wide sidewalk, a row of small beach kiosks with green coconuts, palm trees, the long curved beach and blue sea, Sugarloaf far away. Bright, cheerful, a few people far away.",
+      "stylePreset": "rio_scene",
+      "width": 1536,
+      "height": 1024,
+      "outputPath": "assets/seasons/season_10_rio/locations/copacabana_promenade.webp",
+      "references": [],
+      "status": "planned",
+      "transparent": false
+    },
+    {
+      "assetId": "s10_rio.asset.tia_lu_kiosk",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s10_rio.tia_lu_kiosk",
+      "caseIds": [
+        "s10_ep05"
+      ],
+      "description": "Tia Lu's açaí kiosk on Copacabana",
+      "prompt": "A small beach kiosk on the Copacabana promenade: a green roof, a counter with purple açaí bowls, bananas and granola, green coconuts in a basket, two tall stools, the black and white wave sidewalk in front and the sea behind. Bright, friendly, nobody at the counter.",
+      "stylePreset": "rio_scene",
+      "width": 1536,
+      "height": 1024,
+      "outputPath": "assets/seasons/season_10_rio/locations/tia_lu_kiosk.webp",
+      "references": [],
+      "status": "planned",
+      "transparent": false
+    },
+    {
+      "assetId": "s10_rio.asset.ipanema_post9",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s10_rio.ipanema_post9",
+      "caseIds": [
+        "s10_ep06"
+      ],
+      "description": "Ipanema beach by a lifeguard tower",
+      "prompt": "Ipanema beach on a sunny late afternoon: a lifeguard tower with a small flag on top, golden sand with a cleared space where children dance, the Two Brothers hills at the end of the beach, beach umbrellas, a man selling iced tea from two big metal drums on his shoulders far away. Warm, happy.",
+      "stylePreset": "rio_scene",
+      "width": 1536,
+      "height": 1024,
+      "outputPath": "assets/seasons/season_10_rio/locations/ipanema_post9.webp",
+      "references": [],
+      "status": "planned",
+      "transparent": false
+    },
+    {
+      "assetId": "s10_rio.asset.arpoador_rock",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s10_rio.arpoador_rock",
+      "caseIds": [
+        "s10_ep06"
+      ],
+      "description": "Arpoador rock at sunset",
+      "prompt": "Arpoador rock at the end of Ipanema beach at sunset: a big smooth rock by the sea, the orange sun going down behind the Two Brothers hills, warm golden light over the waves. Peaceful and beautiful, a few small figures sitting far away.",
+      "stylePreset": "rio_scene",
+      "width": 1536,
+      "height": 1024,
+      "outputPath": "assets/seasons/season_10_rio/locations/arpoador_rock.webp",
+      "references": [],
+      "status": "planned",
+      "transparent": false
+    },
+    {
+      "assetId": "s10_rio.asset.selaron_steps",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s10_rio.selaron_steps",
+      "caseIds": [
+        "s10_ep07"
+      ],
+      "description": "The Selarón Steps",
+      "prompt": "The Selarón Steps in Rio on a sunny morning: a long stairway climbing between old houses, every step and wall covered with bright tiles of red, yellow, green and blue, plants on balconies. Bright, colourful, nobody on the steps.",
+      "stylePreset": "rio_scene",
+      "width": 1536,
+      "height": 1024,
+      "outputPath": "assets/seasons/season_10_rio/locations/selaron_steps.webp",
+      "references": [],
+      "status": "planned",
+      "transparent": false
+    },
+    {
+      "assetId": "s10_rio.asset.santa_teresa_tram",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s10_rio.santa_teresa_tram",
+      "caseIds": [
+        "s10_ep08"
+      ],
+      "description": "The yellow tram in Santa Teresa",
+      "prompt": "A tram stop on a hill street in Santa Teresa, Rio: the little open yellow tram on its tracks, old colourful houses with balconies and trees, a view down to the city and the bay. Sunny afternoon, quiet.",
+      "stylePreset": "rio_scene",
+      "width": 1536,
+      "height": 1024,
+      "outputPath": "assets/seasons/season_10_rio/locations/santa_teresa_tram.webp",
+      "references": [],
+      "status": "planned",
+      "transparent": false
+    },
+    {
+      "assetId": "s10_rio.asset.leo_studio",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s10_rio.leo_studio",
+      "caseIds": [
+        "s10_ep08"
+      ],
+      "description": "Leo's photo studio",
+      "prompt": "A photographer's studio in an old house: big photo prints of Carnival dancers pinned on the walls, a desk with a laptop and boxes, a kitchen corner, a tall window with dark blackout curtains half closed, soft dim light. Calm, a little mysterious.",
+      "stylePreset": "rio_scene",
+      "width": 1536,
+      "height": 1024,
+      "outputPath": "assets/seasons/season_10_rio/locations/leo_studio.webp",
+      "references": [],
+      "status": "planned",
+      "transparent": false
+    },
+    {
+      "assetId": "s10_rio.asset.tijuca_train",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s10_rio.tijuca_train",
+      "caseIds": [
+        "s10_ep09"
+      ],
+      "description": "The Corcovado train in the Tijuca forest",
+      "prompt": "A small red mountain train stopped at a little station in the green Tijuca rainforest: tall trees, ferns, a toucan with a big orange beak on a branch, small monkeys in the leaves, a stone path. Early morning light through the leaves, peaceful.",
+      "stylePreset": "rio_scene",
+      "width": 1536,
+      "height": 1024,
+      "outputPath": "assets/seasons/season_10_rio/locations/tijuca_train.webp",
+      "references": [],
+      "status": "planned",
+      "transparent": false
+    },
+    {
+      "assetId": "s10_rio.asset.redeemer_terrace",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s10_rio.redeemer_terrace",
+      "caseIds": [
+        "s10_ep09"
+      ],
+      "description": "The terrace of Christ the Redeemer",
+      "prompt": "The terrace at the feet of the great white statue of Christ the Redeemer with open arms, early morning, soft clouds below, the city, the bay and Sugarloaf far below. Calm, bright, respectful, a few small visitors far away.",
+      "stylePreset": "rio_scene",
+      "width": 1536,
+      "height": 1024,
+      "outputPath": "assets/seasons/season_10_rio/locations/redeemer_terrace.webp",
+      "references": [],
+      "status": "planned",
+      "transparent": false
+    },
+    {
+      "assetId": "s10_rio.asset.royal_palms",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s10_rio.royal_palms",
+      "caseIds": [
+        "s10_ep10"
+      ],
+      "description": "The avenue of royal palms",
+      "prompt": "The avenue of very tall royal palm trees in the Rio Botanical Garden on a sunny morning: a straight path between two rows of grey palm trunks, green lawns, Christ the Redeemer small on the mountain above. Bright, calm, nobody on the path.",
+      "stylePreset": "rio_scene",
+      "width": 1536,
+      "height": 1024,
+      "outputPath": "assets/seasons/season_10_rio/locations/royal_palms.webp",
+      "references": [],
+      "status": "planned",
+      "transparent": false
+    },
+    {
+      "assetId": "s10_rio.asset.lily_pond",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s10_rio.lily_pond",
+      "caseIds": [
+        "s10_ep10"
+      ],
+      "description": "The giant water lily pond",
+      "prompt": "A pond in the Rio Botanical Garden with giant round water lily leaves like green trays with raised edges, a few pink and white flowers, a wooden rail and a bench, tall trees behind. Sunny morning, peaceful.",
+      "stylePreset": "rio_scene",
+      "width": 1536,
+      "height": 1024,
+      "outputPath": "assets/seasons/season_10_rio/locations/lily_pond.webp",
+      "references": [],
+      "status": "planned",
+      "transparent": false
+    },
+    {
+      "assetId": "s10_rio.asset.maracana_gate",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s10_rio.maracana_gate",
+      "caseIds": [
+        "s10_ep11"
+      ],
+      "description": "The press gate of Maracanã",
+      "prompt": "Outside the great round Maracanã football stadium on a match afternoon: a press gate with a blue door, a board on a stand beside it, fans far away in bright shirts with flags. Sunny, exciting, nobody at the gate.",
+      "stylePreset": "rio_scene",
+      "width": 1536,
+      "height": 1024,
+      "outputPath": "assets/seasons/season_10_rio/locations/maracana_gate.webp",
+      "references": [],
+      "status": "planned",
+      "transparent": false
+    },
+    {
+      "assetId": "s10_rio.asset.maracana_bag_room",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s10_rio.maracana_bag_room",
+      "caseIds": [
+        "s10_ep11"
+      ],
+      "description": "The bag room under the Maracanã stands",
+      "prompt": "A long bag room under the stands of a football stadium: rows of metal shelves with bags and big cases, a counter with a bell, one dim lamp, the concrete stand rising above. A little dim, quiet, never scary.",
+      "stylePreset": "rio_scene",
+      "width": 1536,
+      "height": 1024,
+      "outputPath": "assets/seasons/season_10_rio/locations/maracana_bag_room.webp",
+      "references": [],
+      "status": "planned",
+      "transparent": false
+    },
+    {
+      "assetId": "s10_rio.asset.sambadrome_floats",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s10_rio.sambadrome_floats",
+      "caseIds": [
+        "s10_ep12"
+      ],
+      "description": "The floats waiting before the parade",
+      "prompt": "The waiting area before a Carnival parade at night: giant colourful floats with a big gold star and blue waves, dancers in sparkling blue and white costumes, drummers tuning drums, bright lights. Exciting and joyful, faces small and far.",
+      "stylePreset": "rio_scene",
+      "width": 1536,
+      "height": 1024,
+      "outputPath": "assets/seasons/season_10_rio/locations/sambadrome_floats.webp",
+      "references": [],
+      "status": "planned",
+      "transparent": false
+    },
+    {
+      "assetId": "s10_rio.asset.sambadrome_avenue",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s10_rio.sambadrome_avenue",
+      "caseIds": [
+        "s10_ep12"
+      ],
+      "description": "The Sambadrome avenue at night",
+      "prompt": "The Sambadrome parade avenue in Rio at night: a long lit avenue between tall stands full of happy people, confetti in the air, a samba school parading far away in blue and white. Joyful, bright, festive.",
+      "stylePreset": "rio_scene",
+      "width": 1536,
+      "height": 1024,
+      "outputPath": "assets/seasons/season_10_rio/locations/sambadrome_avenue.webp",
+      "references": [],
+      "status": "planned",
+      "transparent": false
+    },
+    {
+      "assetId": "s10_rio.asset.char_duda_base",
+      "type": "character",
+      "use": "puzzle",
+      "subject": "duda_costa",
+      "caseIds": [
+        "s10_ep01",
+        "s10_ep02",
+        "s10_ep03",
+        "s10_ep04",
+        "s10_ep05",
+        "s10_ep06",
+        "s10_ep07",
+        "s10_ep08",
+        "s10_ep09",
+        "s10_ep10",
+        "s10_ep11",
+        "s10_ep12"
+      ],
+      "description": "Duda Costa, Carioca tour guide and samba dancer, the detective's friend in Rio.",
+      "prompt": "A Brazilian woman of nineteen, warm brown skin, big curly dark hair tied up with a yellow scarf, a bright smile, a green T-shirt, white shorts, a small blue backpack, sandals.",
+      "stylePreset": "character",
+      "width": 1024,
+      "height": 1536,
+      "outputPath": "assets/seasons/season_10_rio/characters/duda_base.webp",
+      "pose": "base",
+      "notes": [
+        "Shown by the generated content: a witness of a talk or the face of a talk or an ending."
+      ],
+      "references": [],
+      "status": "planned",
+      "transparent": false
+    },
+    {
+      "assetId": "s10_rio.asset.char_celeste_base",
+      "type": "character",
+      "use": "puzzle",
+      "subject": "celeste_moreira",
+      "caseIds": [
+        "s10_ep01",
+        "s10_ep02",
+        "s10_ep03",
+        "s10_ep04",
+        "s10_ep07",
+        "s10_ep08",
+        "s10_ep09",
+        "s10_ep11",
+        "s10_ep12"
+      ],
+      "description": "Dona Celeste Moreira, President of the Estrela do Morro samba school, keeper of the Golden Star flag.",
+      "prompt": "An Afro-Brazilian woman of seventy-four, short white curly hair, round glasses, gold hoop earrings, a long white lace dress with a blue sash (a baiana of the samba school), a small gold key on a ribbon round her neck.",
+      "stylePreset": "character",
+      "width": 1024,
+      "height": 1536,
+      "outputPath": "assets/seasons/season_10_rio/characters/celeste_base.webp",
+      "pose": "base",
+      "notes": [
+        "Shown by the generated content: a witness of a talk or the face of a talk or an ending."
+      ],
+      "references": [],
+      "status": "planned",
+      "transparent": false
+    },
+    {
+      "assetId": "s10_rio.asset.char_bia_base",
+      "type": "character",
+      "use": "puzzle",
+      "subject": "bia_rocha",
+      "caseIds": [
+        "s10_ep01",
+        "s10_ep04",
+        "s10_ep05",
+        "s10_ep06",
+        "s10_ep07",
+        "s10_ep08",
+        "s10_ep12"
+      ],
+      "description": "Bia Rocha, The school's flag bearer (porta-bandeira); first a suspect, then a helper.",
+      "prompt": "A Brazilian woman of twenty, light brown skin, long dark braids, a blue headscarf with small white dots, a white top, blue dance skirt, gold hoop earrings.",
+      "stylePreset": "character",
+      "width": 1024,
+      "height": 1536,
+      "outputPath": "assets/seasons/season_10_rio/characters/bia_base.webp",
+      "pose": "base",
+      "notes": [
+        "Shown by the generated content: a witness of a talk or the face of a talk or an ending."
+      ],
+      "references": [],
+      "status": "planned",
+      "transparent": false
+    },
+    {
+      "assetId": "s10_rio.asset.char_tiao_base",
+      "type": "character",
+      "use": "puzzle",
+      "subject": "tiao_alves",
+      "caseIds": [
+        "s10_ep01",
+        "s10_ep02",
+        "s10_ep04",
+        "s10_ep07",
+        "s10_ep08",
+        "s10_ep12"
+      ],
+      "description": "Mestre Tião Alves, Drum master (mestre de bateria) of the school, the helper with a secret.",
+      "prompt": "An Afro-Brazilian man of fifty-five, big and strong, short grey beard, a white cap, a blue and white school shirt, a silver whistle on a red cord round his neck with a small key on it, drumsticks in his back pocket.",
+      "stylePreset": "character",
+      "width": 1024,
+      "height": 1536,
+      "outputPath": "assets/seasons/season_10_rio/characters/tiao_base.webp",
+      "pose": "base",
+      "notes": [
+        "Shown by the generated content: a witness of a talk or the face of a talk or an ending."
+      ],
+      "references": [],
+      "status": "planned",
+      "transparent": false
+    },
+    {
+      "assetId": "s10_rio.asset.char_leo_base",
+      "type": "character",
+      "use": "puzzle",
+      "subject": "leo_vidal",
+      "caseIds": [
+        "s10_ep01",
+        "s10_ep02",
+        "s10_ep04",
+        "s10_ep07",
+        "s10_ep08",
+        "s10_ep09",
+        "s10_ep10",
+        "s10_ep11",
+        "s10_ep12"
+      ],
+      "description": "Leo Vidal, Photographer of the school's Carnival poster, secretly the one who took the flag.",
+      "prompt": "A Brazilian man of about forty, slim, neat black beard, black cap, round sunglasses pushed up, a grey shirt with many pockets, two cameras round his neck, a long black tripod bag on his back.",
+      "stylePreset": "character",
+      "width": 1024,
+      "height": 1536,
+      "outputPath": "assets/seasons/season_10_rio/characters/leo_base.webp",
+      "pose": "base",
+      "notes": [
+        "Shown by the generated content: a witness of a talk or the face of a talk or an ending."
+      ],
+      "references": [],
+      "status": "planned",
+      "transparent": false
+    },
+    {
+      "assetId": "s10_rio.asset.char_kaua_base",
+      "type": "character",
+      "use": "puzzle",
+      "subject": "kaua_silva",
+      "caseIds": [
+        "s10_ep01",
+        "s10_ep02",
+        "s10_ep03",
+        "s10_ep04",
+        "s10_ep06",
+        "s10_ep07",
+        "s10_ep08",
+        "s10_ep11",
+        "s10_ep12"
+      ],
+      "description": "Kauã Silva, A ten-year-old tamborim player in the school's kids' drum group, who takes photos of everything.",
+      "prompt": "A Brazilian boy of ten, dark brown skin, short black hair, a big grin with one missing tooth, a blue and white school T-shirt too big for him, a small tamborim drum on a strap, an old phone in his hand.",
+      "stylePreset": "character",
+      "width": 1024,
+      "height": 1536,
+      "outputPath": "assets/seasons/season_10_rio/characters/kaua_base.webp",
+      "pose": "base",
+      "notes": [
+        "Shown by the generated content: a witness of a talk or the face of a talk or an ending."
+      ],
+      "references": [],
+      "status": "planned",
+      "transparent": false
+    },
+    {
+      "assetId": "s10_rio.asset.char_ana_base",
+      "type": "character",
+      "use": "puzzle",
+      "subject": "ana_lima",
+      "caseIds": [
+        "s10_ep09",
+        "s10_ep10"
+      ],
+      "description": "Ana Lima, Park ranger of the Tijuca forest and the Botanical Garden.",
+      "prompt": "A Brazilian woman of thirty-five, tan skin, short black hair, a green ranger shirt and cap, binoculars round her neck, a small notebook in her shirt pocket.",
+      "stylePreset": "character",
+      "width": 1024,
+      "height": 1536,
+      "outputPath": "assets/seasons/season_10_rio/characters/ana_base.webp",
+      "pose": "base",
+      "notes": [
+        "Shown by the generated content: a witness of a talk or the face of a talk or an ending."
+      ],
+      "references": [],
+      "status": "planned",
+      "transparent": false
+    },
+    {
+      "assetId": "s10_rio.asset.golden_star_flag",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s10_ep01_e1",
+      "caseIds": [
+        "s10_ep01",
+        "s10_ep12"
+      ],
+      "description": "The real Golden Star flag of 1958 (Celeste's photo card; the parade).",
+      "prompt": "An old, beautiful a royal-blue silk flag with a big gold five-point star sewn with shining gold thread in its middle, a white wavy line sewn under the star like a sea wave, and a small red cloth heart patch sewn in its bottom right corner, laid flat and seen from the front, the gold thread stitches clearly visible on the star, a gold fringe along the edges. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "outputPath": "assets/seasons/season_10_rio/objects/golden_star_flag.webp",
+      "notes": [
+        "e1's card picture (Celeste's Flag Photo); the opening's first-case picture; reused in Case 12."
+      ],
+      "references": [],
+      "status": "planned",
+      "transparent": false
+    },
+    {
+      "assetId": "s10_rio.asset.practice_flag",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s10_ep01_e2",
+      "caseIds": [
+        "s10_ep01",
+        "s10_ep02",
+        "s10_ep09"
+      ],
+      "description": "The practice flag: the same blue, the star printed flat, no heart patch.",
+      "prompt": "A light, new royal-blue cotton flag laid flat, seen from the front, a big flat yellow-gold five-point star PRINTED on it (flat paint, no stitches, no shine), a printed white wavy line under the star, and NO heart patch in any corner, plain blue corners. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "outputPath": "assets/seasons/season_10_rio/objects/practice_flag.webp",
+      "notes": [
+        "e2's card picture. Drawn from the real flag so only the star's print and the missing heart differ."
+      ],
+      "references": [
+        "s10_rio.asset.golden_star_flag"
+      ],
+      "status": "planned",
+      "transparent": false
+    },
+    {
+      "assetId": "s10_rio.asset.tube_no_sticker",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s10_ep01_e3",
+      "caseIds": [
+        "s10_ep01",
+        "s10_ep02",
+        "s10_ep03",
+        "s10_ep09"
+      ],
+      "description": "The tube opened at the top: a new tube, lighter blue lid, no gold star sticker.",
+      "prompt": "a long royal-blue cardboard flag tube with a black carrying strap and a round blue lid with a tiny silver lock, lying on its side, seen from the side and a little above; its lid a slightly lighter, brand-new blue, plain, with no sticker on it. Plain light background, dark outline around the tube. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "outputPath": "assets/seasons/season_10_rio/objects/tube_no_sticker.webp",
+      "notes": [
+        "e3's card picture (the wrong tube)."
+      ],
+      "references": [],
+      "status": "planned",
+      "transparent": false
+    },
+    {
+      "assetId": "s10_rio.asset.tube_with_sticker",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s10_rio.real_tube",
+      "caseIds": [
+        "s10_ep01",
+        "s10_ep02",
+        "s10_ep09",
+        "s10_ep11"
+      ],
+      "description": "The school's real tube: an older blue tube with a small gold star sticker on its lid.",
+      "prompt": "a long royal-blue cardboard flag tube with a black carrying strap and a round blue lid with a tiny silver lock, a little worn, lying on its side, seen from the side and a little above; on its round lid one small shiny gold star sticker. Plain light background, dark outline around the tube. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "outputPath": "assets/seasons/season_10_rio/objects/tube_with_sticker.webp",
+      "notes": [
+        "Reference for every picture that shows the real tube (Kauã's 9:40 photo, the bag room)."
+      ],
+      "references": [
+        "s10_rio.asset.tube_no_sticker"
+      ],
+      "status": "planned",
+      "transparent": false
+    },
+    {
+      "assetId": "s10_rio.asset.tripod_bag",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s10_rio.tripod_bag",
+      "caseIds": [
+        "s10_ep08",
+        "s10_ep09",
+        "s10_ep10",
+        "s10_ep11"
+      ],
+      "description": "Leo's long black tripod bag, zipped.",
+      "prompt": "A long black zipped tripod bag with a shoulder strap, standing upright, longer than a child, a little lumpy, its zip closed. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "outputPath": "assets/seasons/season_10_rio/objects/tripod_bag.webp",
+      "notes": [
+        "Reference for every picture of Leo's bag. Not an evidence card itself; cases give their own evidence pictures."
+      ],
+      "references": [],
+      "status": "planned",
+      "transparent": false
+    },
+    {
+      "assetId": "s10_rio.asset.c01_flag_heart_top",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s10_rio.c01_flag_heart_top",
+      "caseIds": [
+        "s10_ep01"
+      ],
+      "description": "M1's wrong photo: the heart is in the top left corner.",
+      "prompt": "An old photo of a royal-blue silk flag with a big gold five-point star sewn with shining gold thread in its middle, a white wavy line sewn under the star, and a small red cloth heart patch sewn in its TOP LEFT corner (nothing in the bottom right corner), laid flat, seen from the front. A white photo border. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/cases/case_01/flag_heart_top.webp",
+      "references": [
+        "s10_rio.asset.golden_star_flag"
+      ],
+      "status": "planned",
+      "notes": [
+        "Drawn from objects/golden_star_flag.webp: only the heart moves to the top left corner."
+      ]
+    },
+    {
+      "assetId": "s10_rio.asset.c01_flag_no_wave",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s10_rio.c01_flag_no_wave",
+      "caseIds": [
+        "s10_ep01"
+      ],
+      "description": "M1's wrong photo: no white wave under the star.",
+      "prompt": "An old photo of a royal-blue silk flag with a big gold five-point star sewn with shining gold thread in its middle, NO white line under the star (plain blue there), and a small red cloth heart patch sewn in its bottom right corner, laid flat, seen from the front. A white photo border. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/cases/case_01/flag_no_wave.webp",
+      "references": [
+        "s10_rio.asset.golden_star_flag"
+      ],
+      "status": "planned",
+      "notes": [
+        "Drawn from objects/golden_star_flag.webp: only the white wave is gone."
+      ]
+    },
+    {
+      "assetId": "s10_rio.asset.c01_flag_no_heart",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s10_rio.c01_flag_no_heart",
+      "caseIds": [
+        "s10_ep01"
+      ],
+      "description": "M1's wrong photo: no red heart in any corner.",
+      "prompt": "An old photo of a royal-blue silk flag with a big gold five-point star sewn with shining gold thread in its middle, a white wavy line sewn under the star, and NO heart patch in any corner (all four corners plain blue), laid flat, seen from the front. A white photo border. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/cases/case_01/flag_no_heart.webp",
+      "references": [
+        "s10_rio.asset.golden_star_flag"
+      ],
+      "status": "planned",
+      "notes": [
+        "Drawn from objects/golden_star_flag.webp: only the heart is gone. The star is still sewn (not the practice flag)."
+      ]
+    },
+    {
+      "assetId": "s10_rio.asset.c01_summit_table",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s10_rio.c01_summit_table",
+      "caseIds": [
+        "s10_ep01"
+      ],
+      "description": "M2's lens: the folding table on top of Sugarloaf with the open tube and the practice flag spread out.",
+      "prompt": "A small folding table on the wooden deck at the top of Sugarloaf Mountain on a bright morning, seen from the front and a little above, so the table top fills the lower three-quarters. On the far left (8 to 24 percent of the width, 55 to 80 percent of the height), a long royal-blue cardboard tube lying open, its round lighter-blue lid beside it, plain, with no sticker. In the middle, a royal-blue cotton flag spread flat: a big flat yellow-gold five-point star printed in its middle (36 to 64 percent of the width, 25 to 60 percent of the height), a printed white wavy line under the star, and its bottom right corner (65 to 81 percent of the width, 62 to 84 percent of the height) plain blue with no patch. On the right (83 to 98 percent of the width, 40 to 70 percent of the height), a round magnifying glass with a wooden handle lying on the table. The upper part is soft blurred blue sky and the bay far below. Every thing clearly apart from the others. No people, no text, letters or numbers anywhere.",
+      "stylePreset": "rio_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/cases/case_01/summit_table.webp",
+      "references": [
+        "s10_rio.asset.practice_flag",
+        "s10_rio.asset.tube_no_sticker",
+        "s10_rio.asset.sugarloaf_summit"
+      ],
+      "status": "planned",
+      "notes": [
+        "UNMEASURED: the areas in the plan are where this prompt puts things; measure them on the made picture before generation. lensAt [200,120] must stay on the sky."
+      ]
+    },
+    {
+      "assetId": "s10_rio.asset.c01_star_zoom",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s10_rio.c01_star_zoom",
+      "caseIds": [
+        "s10_ep01"
+      ],
+      "description": "M2's label card close-up: the practice flag's star under a magnifying glass: tiny dots of paint, no thread.",
+      "prompt": "A close-up through a round magnifying glass of the point of a flat yellow-gold star printed on blue cotton cloth: inside the glass, the star is made of tiny round dots of printed paint, flat, with the weave of the cloth showing through, and no thread or stitches at all. Bright daylight. Plain light background around the glass. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/cases/case_01/star_zoom.webp",
+      "references": [
+        "s10_rio.asset.practice_flag"
+      ],
+      "status": "planned",
+      "notes": [
+        "Label card picture (play.inspect.labelPicture) of s10_ep01_m2: the child sees the dots and no stitches (standing rule 9)."
+      ]
+    },
+    {
+      "assetId": "s10_rio.asset.ev_only_time",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s10_ep01_e4",
+      "caseIds": [
+        "s10_ep01",
+        "s10_ep02"
+      ],
+      "description": "e4 The Only Time: the long bench at Urca Hill with the blue tube lying alone on it.",
+      "prompt": "A long wooden park bench on a stone terrace, a long royal-blue tube with a black strap lying alone on it, small grey marmoset monkeys sitting on a railing behind, green trees, a small round wall clock on a post beside the bench with plain hands and no numbers. Plain light background around the scene, like a small square picture card. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/objects/only_time.webp",
+      "references": [
+        "s10_rio.asset.tube_with_sticker"
+      ],
+      "status": "planned",
+      "notes": [
+        "e4's card picture."
+      ]
+    },
+    {
+      "assetId": "s10_rio.asset.c02_photo_0936",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s10_rio.c02_photo_0936",
+      "caseIds": [
+        "s10_ep02"
+      ],
+      "description": "M1's 'before': Kauã's 9:40 AM photo: marmosets on the railing, the bench behind with our tube (gold star on the lid).",
+      "prompt": "A child's phone photo at Urca Hill terrace on a sunny morning, seen straight on: in the upper part, three small grey marmoset monkeys with white ear tufts sitting on a wooden railing over green trees, the round Sugarloaf peak far behind. In the lower middle, a long wooden bench. On the bench lies a long royal-blue tube with its round lid at the left end (21 to 31 percent of the width, 53 to 66 percent of the height): on the flat face of the lid, one small shiny gold star sticker. A black carrying strap lies flat ON TOP of the tube along the bench (40 to 58 percent of the width, 60 to 70 percent of the height). Under the bench on the right, plain stone ground with one green leaf and nothing on it (65 to 75 percent of the width, 80 to 90 percent of the height). No people. No text, letters or numbers anywhere.",
+      "stylePreset": "rio_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/cases/case_02/photo_0936.webp",
+      "references": [
+        "s10_rio.asset.urca_terrace",
+        "s10_rio.asset.tube_with_sticker"
+      ],
+      "status": "planned",
+      "notes": [
+        "Drawn first; photo_0946.webp is drawn from it.",
+        "UNMEASURED: the areas in the plan are where this prompt puts things; measure them on the made picture before generation."
+      ]
+    },
+    {
+      "assetId": "s10_rio.asset.c02_photo_0946",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s10_rio.c02_photo_0946",
+      "caseIds": [
+        "s10_ep02"
+      ],
+      "description": "M1's 'after': Kauã's 9:45 AM photo: the same view, the tube now with a lighter plain lid, the strap hanging down, a little white paper under the bench.",
+      "prompt": "The same picture exactly, the same view, size, light, colours, marmosets and positions, with only these three changes and nothing else different: (1) the tube's lid at the left end is a lighter, brand-new blue and has NO gold star sticker; (2) the black strap now hangs down off the front of the bench toward the ground instead of lying on top; (3) under the bench on the right, a small white paper sticker lies on the green leaf. No text, letters or numbers anywhere.",
+      "stylePreset": "rio_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/cases/case_02/photo_0946.webp",
+      "references": [
+        "s10_rio.asset.c02_photo_0936",
+        "s10_rio.asset.tube_no_sticker"
+      ],
+      "status": "planned",
+      "notes": [
+        "An edit of photo_0936.webp: only the three changes, each at least 130 px wide and apart. Check the two pictures line up before measuring.",
+        "UNMEASURED: the areas in the plan are where this prompt puts things; measure them on the made picture before generation."
+      ]
+    },
+    {
+      "assetId": "s10_rio.asset.ev_bench_photos",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s10_ep02_e1",
+      "caseIds": [
+        "s10_ep02",
+        "s10_ep03"
+      ],
+      "description": "e1 Kauã's Bench Photos (the opening's piece): two printed phone photos of the marmosets and the bench.",
+      "prompt": "Two small printed phone photos lying side by side on a stone wall, a little curled: both show small grey marmoset monkeys on a railing and a long bench behind with a long blue tube on it; in the left photo the tube's lid has a tiny gold star sticker, in the right photo the lid is plain light blue. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/cases/case_02/bench_photos.webp",
+      "references": [
+        "s10_rio.asset.c02_photo_0936",
+        "s10_rio.asset.c02_photo_0946"
+      ],
+      "status": "planned",
+      "notes": [
+        "e1's card picture; one of the four pictures of the opening (season.plan.json prologue.pieces)."
+      ]
+    },
+    {
+      "assetId": "s10_rio.asset.c02_terrace_explore",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s10_rio.c02_terrace_explore",
+      "caseIds": [
+        "s10_ep02"
+      ],
+      "description": "M2's look round: Urca Hill terrace with the bench, a leaf with a price sticker under it, the kiosk, the railing with marmosets, the bathroom door and a map board.",
+      "prompt": "The Urca Hill terrace halfway up to Sugarloaf on a sunny midday, seen from the front: on the left, a small bathroom building with a plain door (2 to 17 percent of the width, 50 to 92 percent of the height); top left, a wooden railing over green trees with small grey marmoset monkeys sitting on it and a small plain sign on a post (3 to 40 percent of the width, 12 to 47 percent of the height); in the middle, a long wooden bench, empty (29 to 64 percent of the width, 59 to 76 percent of the height); just under the bench, a green leaf on the stone with a small white paper sticker on it (43 to 52 percent of the width, 78 to 88 percent of the height), with a dark outline so it stands out; above the bench, a big plain map board of the city on two posts, its face painted with streets and hills but no writing (46 to 58 percent of the width, 20 to 50 percent of the height); on the right, a small fruit kiosk with a striped awning, a blender and green coconuts on the counter (68 to 98 percent of the width, 25 to 78 percent of the height). The round Sugarloaf peak and its cable car wire in the sky at the top. No people. No text, letters or numbers anywhere.",
+      "stylePreset": "rio_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/cases/case_02/terrace_explore.webp",
+      "references": [
+        "s10_rio.asset.urca_terrace"
+      ],
+      "status": "planned",
+      "notes": [
+        "UNMEASURED: the areas in the plan are where this prompt puts things; measure them on the made picture before generation. guideAt [770,60] must stay on the sky."
+      ]
+    },
+    {
+      "assetId": "s10_rio.asset.c02_shop_sun",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s10_rio.c02_shop_sun",
+      "caseIds": [
+        "s10_ep02",
+        "s10_ep03"
+      ],
+      "description": "M2's right choice: a Carnival shop front with a big gold sun mask over the door.",
+      "prompt": "The front of a small Carnival shop on a narrow market street in downtown Rio, seen straight on, sunny: an open door in the middle, windows full of colourful feather masks and sequins on each side, and over the door one big shiny gold SUN mask with rays all round it. Strings of little flags above. No people. No text, letters or numbers anywhere: the shop sign board is blank.",
+      "stylePreset": "rio_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/cases/case_02/shop_sun.webp",
+      "references": [
+        "s10_rio.asset.saara_street"
+      ],
+      "status": "planned",
+      "notes": [
+        "Drawn first; the two wrong shop fronts are drawn from it."
+      ]
+    },
+    {
+      "assetId": "s10_rio.asset.c02_shop_moon",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s10_rio.c02_shop_moon",
+      "caseIds": [
+        "s10_ep02"
+      ],
+      "description": "M2's wrong choice: the same kind of shop front with a silver moon mask over the door.",
+      "prompt": "The same shop front, the same view and light, but over the door hangs one big shiny SILVER crescent MOON mask instead of a sun. Everything else the same. No people. No text, letters or numbers anywhere.",
+      "stylePreset": "rio_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/cases/case_02/shop_moon.webp",
+      "references": [
+        "s10_rio.asset.c02_shop_sun"
+      ],
+      "status": "planned"
+    },
+    {
+      "assetId": "s10_rio.asset.c02_shop_fan",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s10_rio.c02_shop_fan",
+      "caseIds": [
+        "s10_ep02"
+      ],
+      "description": "M2's wrong choice: the same kind of shop front with a gold feather fan over the door.",
+      "prompt": "The same shop front, the same view and light, but over the door hangs one big gold FEATHER FAN, open like a half circle, instead of a mask. Everything else the same. No people. No text, letters or numbers anywhere.",
+      "stylePreset": "rio_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/cases/case_02/shop_fan.webp",
+      "references": [
+        "s10_rio.asset.c02_shop_sun"
+      ],
+      "status": "planned"
+    },
+    {
+      "assetId": "s10_rio.asset.ev_price_sticker",
+      "type": "document",
+      "use": "puzzle",
+      "subject": "s10_ep02_e2",
+      "caseIds": [
+        "s10_ep02",
+        "s10_ep03"
+      ],
+      "description": "e2 The Price Sticker: a small white price sticker, peeled, on a green leaf.",
+      "prompt": "A small white rectangular paper price sticker, a little curled from being peeled, lying on a green leaf, with a tiny gold sun drawing in one corner and blank lines (no writing). Plain light background, dark outline round the sticker. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/objects/price_sticker.webp",
+      "references": [],
+      "status": "planned",
+      "notes": [
+        "e2's card picture; the game writes 'Casa Folia, Saara Market'."
+      ]
+    },
+    {
+      "assetId": "s10_rio.asset.c02_ze_base",
+      "type": "character",
+      "use": "puzzle",
+      "subject": "s10_rio.ze",
+      "caseIds": [
+        "s10_ep02"
+      ],
+      "description": "Seu Zé, the fruit kiosk man at Urca Hill (not a season character): M3's witness.",
+      "prompt": "Seu Zé, a cheerful Brazilian man of about sixty, brown skin, a white moustache, a straw hat, a yellow apron over a striped shirt, holding a cup of purple açaí with a spoon, a warm smile.",
+      "stylePreset": "character",
+      "width": 1024,
+      "height": 1536,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/characters/ze_base.webp",
+      "references": [],
+      "status": "planned",
+      "notes": [
+        "Made up. A witness of Case 02 only."
+      ],
+      "pose": "base"
+    },
+    {
+      "assetId": "s10_rio.asset.c02_paulo_base",
+      "type": "character",
+      "use": "puzzle",
+      "subject": "s10_rio.paulo",
+      "caseIds": [
+        "s10_ep02"
+      ],
+      "description": "Paulo, a guard at the Urca Hill cable car gate (not a season character): M3's witness.",
+      "prompt": "Paulo, a young Brazilian guard of about twenty-five, dark skin, short hair, a light blue uniform shirt with a plain badge, a cap, a radio on his belt, polite and serious.",
+      "stylePreset": "character",
+      "width": 1024,
+      "height": 1536,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/characters/paulo_base.webp",
+      "references": [],
+      "status": "planned",
+      "notes": [
+        "Made up. A witness of Case 02 only."
+      ],
+      "pose": "base"
+    },
+    {
+      "assetId": "s10_rio.asset.ev_kiosk_pad",
+      "type": "document",
+      "use": "puzzle",
+      "subject": "s10_ep02_e3",
+      "caseIds": [
+        "s10_ep02"
+      ],
+      "description": "e3 The Kiosk Man's Words: Seu Zé's little order pad beside a cup of açaí.",
+      "prompt": "A small paper order pad with a pencil on a kiosk counter, its page with blank lines (no writing), a cup of purple açaí with banana slices and a green coconut beside it. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/objects/kiosk_pad.webp",
+      "references": [],
+      "status": "planned",
+      "notes": [
+        "e3's card picture."
+      ]
+    },
+    {
+      "assetId": "s10_rio.asset.ev_swap",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s10_ep02_e4",
+      "caseIds": [
+        "s10_ep02",
+        "s10_ep03"
+      ],
+      "description": "e4 It Was a Swap: two long blue tubes side by side, one with a gold star sticker on its lid, one with a plain lighter lid.",
+      "prompt": "Two long royal-blue cardboard tubes with black straps lying side by side, the same size and shape: the left one a little worn, a small gold star sticker on its round lid; the right one new, its lid a lighter blue and plain. A curved arrow of white dots between them like a swap. Plain light background, dark outline round each tube. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/objects/swap.webp",
+      "references": [
+        "s10_rio.asset.tube_with_sticker",
+        "s10_rio.asset.tube_no_sticker"
+      ],
+      "status": "planned",
+      "notes": [
+        "e4's card picture."
+      ]
+    },
+    {
+      "type": "scene",
+      "use": "puzzle",
+      "caseIds": [
+        "s10_ep02"
+      ],
+      "stylePreset": "rio_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "references": [
+        "s10_rio.asset.urca_terrace",
+        "s10_rio.asset.tube_with_sticker"
+      ],
+      "status": "planned",
+      "assetId": "s10_rio.asset.c02_what_marmoset",
+      "subject": "s10_rio.c02_what_marmoset",
+      "description": "Final wrong choice: a marmoset running off with the long blue tube.",
+      "prompt": "The Urca Hill terrace bench in morning light, the same bench as the terrace scene. A tiny grey marmoset with white ear tufts tugs one end of a long royal-blue cardboard tube with a black strap, pulling it off the bench, comically too big for it. Soft and funny, not scary. No people. No text, letters or numbers anywhere.",
+      "outputPath": "assets/seasons/season_10_rio/cases/case_02/what_marmoset.webp"
+    },
+    {
+      "type": "scene",
+      "use": "puzzle",
+      "caseIds": [
+        "s10_ep02"
+      ],
+      "stylePreset": "rio_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "references": [
+        "s10_rio.asset.urca_terrace",
+        "s10_rio.asset.tube_with_sticker"
+      ],
+      "status": "planned",
+      "assetId": "s10_rio.asset.c02_what_open",
+      "subject": "s10_rio.c02_what_open",
+      "description": "Final wrong choice: hands opening the tube on the bench and pulling a flag out.",
+      "prompt": "The Urca Hill terrace bench in morning light. Two adult hands (no face shown) hold a long royal-blue cardboard tube on the bench; its round lid with a small gold star sticker is off, and a folded blue cloth is half pulled out of the tube. Calm, no other people. No text, letters or numbers anywhere.",
+      "outputPath": "assets/seasons/season_10_rio/cases/case_02/what_open.webp"
+    },
+    {
+      "type": "scene",
+      "use": "puzzle",
+      "caseIds": [
+        "s10_ep02"
+      ],
+      "stylePreset": "rio_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "references": [
+        "s10_rio.asset.urca_terrace",
+        "s10_rio.asset.tube_with_sticker"
+      ],
+      "status": "planned",
+      "assetId": "s10_rio.asset.c02_what_wind",
+      "subject": "s10_rio.c02_what_wind",
+      "description": "Final wrong choice: the wind blowing the gold star sticker off the lid.",
+      "prompt": "The Urca Hill terrace bench in morning light. A long royal-blue cardboard tube lies on the bench; a strong gust bends the palm leaves, and a small gold star sticker flies off the tube's round lid into the air, with a few leaves. No people. No text, letters or numbers anywhere.",
+      "outputPath": "assets/seasons/season_10_rio/cases/case_02/what_wind.webp"
+    },
+    {
+      "assetId": "s10_rio.asset.c03_storeroom",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s10_rio.c03_storeroom",
+      "caseIds": [
+        "s10_ep03"
+      ],
+      "description": "M1's search: Casa Folia's dim back room: tubes on the top shelf, a red tin on a middle shelf, a sales book under a small desk.",
+      "prompt": "The dim little back room of a Carnival shop, seen from the doorway, one bare lamp: tall wooden shelves along the back wall; on the top shelf across the upper left (13 to 59 percent of the width, 6 to 25 percent of the height), a row of long royal-blue cardboard tubes lying side by side; carnival masks hanging on the left wall (4 to 32 percent of the width, 32 to 60 percent of the height); a middle shelf on the right with jars and boxes, and space for a small round tin (68 to 82 percent of the width, 41 to 57 percent of the height); a small wooden desk in the lower middle with an empty shelf under it (36 to 63 percent of the width, 55 to 90 percent of the height); on the far right, colourful feather boas hanging next to the door (81 to 98 percent of the width, 14 to 70 percent of the height). Cosy, a little dim, never scary. No people. No text, letters or numbers anywhere.",
+      "stylePreset": "rio_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/cases/case_03/storeroom.webp",
+      "references": [
+        "s10_rio.asset.casa_folia"
+      ],
+      "status": "planned",
+      "notes": [
+        "UNMEASURED: the areas in the plan are where this prompt puts things; measure them on the made picture before generation. The three finds are cut-outs laid by the game; their places in the room are left plain."
+      ]
+    },
+    {
+      "assetId": "s10_rio.asset.c03_find_tube",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s10_rio.c03_find_tube",
+      "caseIds": [
+        "s10_ep03"
+      ],
+      "description": "M1's find: one new long blue tube with a lighter lid and a small white price sticker on its side.",
+      "prompt": "A long royal-blue cardboard flag tube with a black strap, brand new, its round lid a lighter blue with no sticker on it, a small white price sticker on its side, lying on its side. Alone on a plain flat pure white background with nothing else in the picture, the whole thing inside the frame with a clear white margin all round, a dark outline around it. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/cases/case_03/find_tube.webp",
+      "references": [
+        "s10_rio.asset.tube_no_sticker"
+      ],
+      "status": "planned",
+      "notes": [
+        "Trim to the object after making; the plan's pixels follow the trimmed file.",
+        "Made on a plain white background; the background is cut away after making, before the search is measured: the game lays it on the scene as a cut-out.",
+        "The same kind as the wrong tube (objects/tube_no_sticker.webp)."
+      ]
+    },
+    {
+      "assetId": "s10_rio.asset.c03_find_tin",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s10_rio.c03_find_tin",
+      "caseIds": [
+        "s10_ep03"
+      ],
+      "description": "M1's find: a small red tin full of white price stickers.",
+      "prompt": "A small round red metal tin, open, full of small white rectangular paper price stickers with a tiny gold sun drawing in one corner and blank lines. Alone on a plain flat pure white background with nothing else in the picture, the whole thing inside the frame with a clear white margin all round, a dark outline around it. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/cases/case_03/find_tin.webp",
+      "references": [
+        "s10_rio.asset.ev_price_sticker"
+      ],
+      "status": "planned",
+      "notes": [
+        "Trim to the object after making; the plan's pixels follow the trimmed file.",
+        "Made on a plain white background; the background is cut away after making, before the search is measured: the game lays it on the scene as a cut-out."
+      ]
+    },
+    {
+      "assetId": "s10_rio.asset.c03_find_book",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s10_rio.c03_find_book",
+      "caseIds": [
+        "s10_ep03"
+      ],
+      "description": "M1's find: Rita's old sales book with a red cover.",
+      "prompt": "An old fat sales book with a worn red cloth cover and a pencil tucked in it, closed, lying flat. Alone on a plain flat pure white background with nothing else in the picture, the whole thing inside the frame with a clear white margin all round, a dark outline around it. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/cases/case_03/find_book.webp",
+      "references": [],
+      "status": "planned",
+      "notes": [
+        "Trim to the object after making; the plan's pixels follow the trimmed file.",
+        "Made on a plain white background; the background is cut away after making, before the search is measured: the game lays it on the scene as a cut-out."
+      ]
+    },
+    {
+      "assetId": "s10_rio.asset.ev_new_tube",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s10_ep03_e1",
+      "caseIds": [
+        "s10_ep03",
+        "s10_ep04"
+      ],
+      "description": "e1 A New Blue Tube: a new tube from Casa Folia with its price sticker still on.",
+      "prompt": "A long royal-blue cardboard flag tube with a black strap, brand new, its round lid a lighter blue, a small white price sticker with a tiny gold sun drawing still on its side, standing on a wooden shop counter. Plain light background, dark outline. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/objects/new_tube.webp",
+      "references": [
+        "s10_rio.asset.c03_find_tube"
+      ],
+      "status": "planned",
+      "notes": [
+        "e1's card picture."
+      ]
+    },
+    {
+      "assetId": "s10_rio.asset.c03_rita_base",
+      "type": "character",
+      "use": "puzzle",
+      "subject": "s10_rio.rita",
+      "caseIds": [
+        "s10_ep03"
+      ],
+      "description": "Dona Rita, owner of Casa Folia (not a season character): M2's witness.",
+      "prompt": "Dona Rita, a lively Brazilian shop owner of about fifty-five, light brown skin, short red-dyed hair, big glasses on a chain, gold earrings, a colourful flowered blouse, a tape measure round her neck.",
+      "stylePreset": "character",
+      "width": 1024,
+      "height": 1536,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/characters/rita_base.webp",
+      "references": [],
+      "status": "planned",
+      "notes": [
+        "Made up. A witness of Case 03 only."
+      ],
+      "pose": "base"
+    },
+    {
+      "assetId": "s10_rio.asset.c03_davi_base",
+      "type": "character",
+      "use": "puzzle",
+      "subject": "s10_rio.davi",
+      "caseIds": [
+        "s10_ep03"
+      ],
+      "description": "Davi, Rita's nephew who helps in the shop (not a season character): M2's witness.",
+      "prompt": "Davi, a Brazilian teenager of sixteen, brown skin, curly black hair, a bright green T-shirt, a pencil behind his ear, a friendly grin.",
+      "stylePreset": "character",
+      "width": 1024,
+      "height": 1536,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/characters/davi_base.webp",
+      "references": [],
+      "status": "planned",
+      "notes": [
+        "Made up. A witness of Case 03 only."
+      ],
+      "pose": "base"
+    },
+    {
+      "assetId": "s10_rio.asset.c03_neide_base",
+      "type": "character",
+      "use": "puzzle",
+      "subject": "s10_rio.neide",
+      "caseIds": [
+        "s10_ep03"
+      ],
+      "description": "Dona Neide, a costume maker sewing sequins in the shop (not a season character): M2's witness.",
+      "prompt": "Dona Neide, a kind Brazilian woman of about seventy, dark skin, grey hair in a bun, small round glasses on her nose, a blue apron covered in tiny shiny sequins, a needle and thread in her hand.",
+      "stylePreset": "character",
+      "width": 1024,
+      "height": 1536,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/characters/neide_base.webp",
+      "references": [],
+      "status": "planned",
+      "notes": [
+        "Made up. A witness of Case 03 only."
+      ],
+      "pose": "base"
+    },
+    {
+      "assetId": "s10_rio.asset.ev_sales_book",
+      "type": "document",
+      "use": "puzzle",
+      "subject": "s10_ep03_e2",
+      "caseIds": [
+        "s10_ep03",
+        "s10_ep04"
+      ],
+      "description": "e2 Rita's Sales Book: the old red book open on a line, its page with blank lines.",
+      "prompt": "An old sales book with a red cloth cover lying open on a wooden counter, its pages with neat blank ruled lines (no writing), a pencil across it, a few sequins beside it. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/objects/sales_book.webp",
+      "references": [
+        "s10_rio.asset.c03_find_book"
+      ],
+      "status": "planned",
+      "notes": [
+        "e2's card picture; the game writes the Thursday line."
+      ]
+    },
+    {
+      "assetId": "s10_rio.asset.ev_school_card",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s10_ep03_e3",
+      "caseIds": [
+        "s10_ep03",
+        "s10_ep04"
+      ],
+      "description": "e3 The School Card (M3's right picture): a blue card with a gold star and a little drum.",
+      "prompt": "A small plastic member card, royal blue, with a big shiny gold five-point star on the left and a small drawing of a samba drum on the right, rounded corners, a blank white strip at the bottom with no writing. Plain light background, dark outline. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/objects/school_card.webp",
+      "references": [],
+      "status": "planned",
+      "notes": [
+        "e3's card picture and M3's right picture. Drawn first; the three wrong cards are drawn from it."
+      ]
+    },
+    {
+      "assetId": "s10_rio.asset.c03_card_crown",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s10_rio.c03_card_crown",
+      "caseIds": [
+        "s10_ep03"
+      ],
+      "description": "M3's wrong card: blue, gold star, little crown.",
+      "prompt": "The same small plastic card, royal blue, with the same big shiny gold five-point star on the left, but a small gold CROWN drawing on the right instead of a drum. Plain light background, dark outline. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/cases/case_03/card_crown.webp",
+      "references": [
+        "s10_rio.asset.ev_school_card"
+      ],
+      "status": "planned"
+    },
+    {
+      "assetId": "s10_rio.asset.c03_card_silver",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s10_rio.c03_card_silver",
+      "caseIds": [
+        "s10_ep03"
+      ],
+      "description": "M3's wrong card: blue, silver star, little drum.",
+      "prompt": "The same small plastic card, royal blue, with a big shiny SILVER five-point star on the left and the same small samba drum drawing on the right. Plain light background, dark outline. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/cases/case_03/card_silver.webp",
+      "references": [
+        "s10_rio.asset.ev_school_card"
+      ],
+      "status": "planned"
+    },
+    {
+      "assetId": "s10_rio.asset.c03_card_shell",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s10_rio.c03_card_shell",
+      "caseIds": [
+        "s10_ep03"
+      ],
+      "description": "M3's wrong card: white, gold shell, little drum.",
+      "prompt": "The same small plastic card shape but WHITE, with a big shiny gold SEA SHELL on the left and the same small samba drum drawing on the right. Plain light background, dark outline round the white card. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/cases/case_03/card_shell.webp",
+      "references": [
+        "s10_rio.asset.ev_school_card"
+      ],
+      "status": "planned"
+    },
+    {
+      "assetId": "s10_rio.asset.ev_planned",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s10_ep03_e4",
+      "caseIds": [
+        "s10_ep03",
+        "s10_ep04"
+      ],
+      "description": "e4 Planned by Someone of the School: the blue school card lying on the lighter blue lid of a new tube.",
+      "prompt": "A small royal-blue member card with a gold star and a little drum lying on the round lighter-blue lid of a long blue cardboard tube, beside a small paper wall calendar page with blank squares (no writing). Plain light background, dark outline. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/objects/planned.webp",
+      "references": [
+        "s10_rio.asset.ev_school_card",
+        "s10_rio.asset.tube_no_sticker"
+      ],
+      "status": "planned",
+      "notes": [
+        "e4's card picture."
+      ]
+    },
+    {
+      "assetId": "s10_rio.asset.c04_costume_search",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s10_rio.c04_costume_search",
+      "caseIds": [
+        "s10_ep04"
+      ],
+      "description": "M1's search: the dim costume room behind the samba school hall (the finds are cut-outs laid by the app).",
+      "prompt": "Inside a small, dim costume room behind a samba school hall at night, seen from the front, one bare warm lamp hanging from the ceiling, nobody inside. On the left (8 to 36 percent of the width, 10 to 75 percent of the height), tall metal shelves: the lower shelves full of folded sparkling blue and white costumes, the top shelf (8 to 36 percent of the width, 11 to 24 percent of the height) left plain and empty. In the middle (42 to 65 percent of the width, 22 to 55 percent of the height), feather headdresses on stands. Lower middle (42 to 65 percent of the width, 62 to 78 percent of the height), a plain wooden bench, the floor under it (45 to 61 percent of the width, 81 to 94 percent of the height) plain and empty. On the right wall (77 to 88 percent of the width, 20 to 45 percent of the height), one empty metal hook. Lower right (72 to 92 percent of the width, 53 to 88 percent of the height), a big open wicker basket, its inside plain and empty. Leave the top shelf, the floor under the bench, the hook and the inside of the basket plain (the game lays things there). Quiet, a little mysterious, never scary. No text, letters or numbers anywhere.",
+      "stylePreset": "rio_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/cases/case_04/costume_search.webp",
+      "references": [
+        "s10_rio.asset.costume_room"
+      ],
+      "status": "planned",
+      "notes": [
+        "Drawn for M1's search; the same room as the place picture costume_room.webp (referenced for its look), with this layout.",
+        "UNMEASURED: the areas in s10_ep04_m1's play.search (finds, spots, guideAt) are where this prompt puts things; measure them on the made picture."
+      ]
+    },
+    {
+      "assetId": "s10_rio.asset.c04_find_box",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s10_ep04_e1",
+      "caseIds": [
+        "s10_ep04",
+        "s10_ep05"
+      ],
+      "description": "M1's find and e1's card: the practice flag's long blue box, lid open, empty inside.",
+      "prompt": "A long, narrow royal-blue cardboard box lying flat, seen from the front and a little above, its lid lifted and leaning open so the inside shows: completely empty, plain pale inside, nothing in it. A dark outline around the box. Alone on a plain flat pure white background with nothing else in the picture, the whole thing inside the frame with a clear white margin all round. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/cases/case_04/empty_box.webp",
+      "references": [],
+      "status": "planned",
+      "notes": [
+        "e1's card picture (The Empty Blue Box) and the opening's fourth piece; also M1's find (trim to the object after making; the plan's pixels follow the trimmed file).",
+        "Made on a plain white background; the background is cut away after making for the search. Shown again in Case 05's talk."
+      ]
+    },
+    {
+      "assetId": "s10_rio.asset.c04_find_headscarf",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s10_ep04_e4",
+      "caseIds": [
+        "s10_ep04",
+        "s10_ep05"
+      ],
+      "description": "M1's find and e4's card: Bia's blue headscarf with small white dots, hanging as from a hook.",
+      "prompt": "A soft royal-blue cotton headscarf with small white dots, hanging folded as if from a hook, seen from the front. A dark outline around it so the white dots stay clear. Alone on a plain flat pure white background with nothing else in the picture, the whole thing inside the frame with a clear white margin all round. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/cases/case_04/find_headscarf.webp",
+      "references": [
+        "s10_rio.asset.char_bia_base"
+      ],
+      "status": "planned",
+      "notes": [
+        "e4's card picture (Bia Must Answer Questions: she ran out and left it on the hook) and M1's find; the same headscarf as Bia's portrait (referenced).",
+        "Trim to the object after making; cut the white background away for the search."
+      ]
+    },
+    {
+      "assetId": "s10_rio.asset.c04_find_shoes",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s10_rio.c04_find_shoes",
+      "caseIds": [
+        "s10_ep04"
+      ],
+      "description": "M1's find: Bia's silver dance shoes.",
+      "prompt": "A pair of shiny silver dance shoes with small heels and thin straps, side by side, seen from the front and a little above. A dark outline around them so the silver stays clear. Alone on a plain flat pure white background with nothing else in the picture, the whole thing inside the frame with a clear white margin all round. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/cases/case_04/find_shoes.webp",
+      "references": [],
+      "status": "planned",
+      "notes": [
+        "Trim to the object after making; cut the white background away for the search."
+      ]
+    },
+    {
+      "assetId": "s10_rio.asset.c04_find_skirt",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s10_rio.c04_find_skirt",
+      "caseIds": [
+        "s10_ep04"
+      ],
+      "description": "M1's find: Bia's big blue dance skirt with white wave patterns.",
+      "prompt": "A big, wide royal-blue flag bearer's dance skirt with white wavy lines around its hem, gathered and folded as if lying in a basket, seen from the front and a little above. A dark outline around it. Alone on a plain flat pure white background with nothing else in the picture, the whole thing inside the frame with a clear white margin all round. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/cases/case_04/find_skirt.webp",
+      "references": [],
+      "status": "planned",
+      "notes": [
+        "Trim to the object after making; cut the white background away for the search."
+      ]
+    },
+    {
+      "assetId": "s10_rio.asset.ev_poster_plan",
+      "type": "document",
+      "use": "puzzle",
+      "subject": "s10_ep04_e2",
+      "caseIds": [
+        "s10_ep04",
+        "s10_ep05"
+      ],
+      "description": "e2's card: Celeste's notebook open at the Wednesday meeting page (the game writes the words).",
+      "prompt": "An old spiral notebook lying open on a wooden table, its two pages with blank lines and no writing, a small pencil sketch of a round mountain with a little cable car on one page, a blue pencil beside it, a small gold star sticker sheet half under the notebook, warm evening lamp light. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/objects/ev_poster_plan.webp",
+      "references": [],
+      "status": "planned",
+      "notes": [
+        "e2's card picture (Wednesday's Poster Plan). Offered in Case 05's talk."
+      ]
+    },
+    {
+      "assetId": "s10_rio.asset.ev_plan_order",
+      "type": "document",
+      "use": "puzzle",
+      "subject": "s10_ep04_e3",
+      "caseIds": [
+        "s10_ep04",
+        "s10_ep05"
+      ],
+      "description": "e3's card: the detective's notes laid in a row on the skin of a big samba drum.",
+      "prompt": "The round white skin of a big samba bass drum seen from above, with five small blank paper note cards laid on it in a neat row from left to right, a pencil and a pair of drumsticks beside them, warm lamp light. A dark outline around the white cards so they stay clear on the white drum skin. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/objects/ev_plan_order.webp",
+      "references": [],
+      "status": "planned",
+      "notes": [
+        "e3's card picture (The Plan in Order)."
+      ]
+    },
+    {
+      "assetId": "s10_rio.asset.c05_promenade_explore",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s10_rio.c05_promenade_explore",
+      "caseIds": [
+        "s10_ep05"
+      ],
+      "description": "M1's look round: the Copacabana promenade with a palm tree flyer, the wave sidewalk, a row of kiosks, a lifeguard post and a volleyball net.",
+      "prompt": "The Copacabana beach promenade in Rio on a sunny summer morning, seen from the sidewalk. On the far left (5 to 20 percent of the width, 30 to 68 percent of the height), a palm tree trunk with one small plain blank paper flyer taped on it. Along the bottom (20 to 82 percent of the width, 78 to 98 percent of the height), the famous sidewalk of small black and white stones in a wave pattern. In the middle (39 to 81 percent of the width, 37 to 76 percent of the height), a row of three small beach kiosks with green roofs, too far to see their details. Left of centre on the sand (22 to 34 percent of the width, 20 to 50 percent of the height), a small lifeguard post tower. On the right on the sand (83 to 98 percent of the width, 27 to 55 percent of the height), a beach volleyball net. Across the top, the blue sea and the round Sugarloaf mountain far away. No people near, no text, letters or numbers anywhere.",
+      "stylePreset": "rio_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/cases/case_05/promenade_explore.webp",
+      "references": [
+        "s10_rio.asset.copacabana_promenade"
+      ],
+      "status": "planned",
+      "notes": [
+        "UNMEASURED: the spot areas, marks and guideAt in s10_ep05_m1's play.explore are where this prompt puts things; measure them on the made picture. guideAt [760,90] must stay on the sea and sky."
+      ]
+    },
+    {
+      "assetId": "s10_rio.asset.c05_kiosk_spoon",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s10_rio.c05_kiosk_spoon",
+      "caseIds": [
+        "s10_ep05"
+      ],
+      "description": "M1's right choice: a beach kiosk with a green roof, a big wooden spoon on the roof and two tall stools in front.",
+      "prompt": "A small beach kiosk on the Copacabana promenade seen from the front, filling the middle of the picture: a green roof with one big carved wooden spoon standing on top of it, a counter with purple acai bowls and bananas, and exactly two tall wooden stools standing in front of the counter. The black and white wave sidewalk in front, the sea behind. Sunny morning. No people, no text, letters or numbers anywhere.",
+      "stylePreset": "rio_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/cases/case_05/kiosk_spoon.webp",
+      "references": [
+        "s10_rio.asset.tia_lu_kiosk"
+      ],
+      "status": "planned",
+      "notes": [
+        "The answer. The two wrong kiosks are drawn from this picture with one change each."
+      ]
+    },
+    {
+      "assetId": "s10_rio.asset.c05_kiosk_coconut",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s10_rio.c05_kiosk_coconut",
+      "caseIds": [
+        "s10_ep05"
+      ],
+      "description": "M1's wrong choice: the same kiosk, but a big coconut on the roof instead of the spoon.",
+      "prompt": "The same picture exactly (the same green-roofed kiosk, the same counter, the same two tall stools, the same light and view), with one change: on top of the roof stands one big round green coconut instead of a wooden spoon. No people, no text, letters or numbers anywhere.",
+      "stylePreset": "rio_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/cases/case_05/kiosk_coconut.webp",
+      "references": [
+        "s10_rio.asset.c05_kiosk_spoon"
+      ],
+      "status": "planned",
+      "notes": [
+        "Drawn from kiosk_spoon.webp."
+      ]
+    },
+    {
+      "assetId": "s10_rio.asset.c05_kiosk_bench",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s10_rio.c05_kiosk_bench",
+      "caseIds": [
+        "s10_ep05"
+      ],
+      "description": "M1's wrong choice: the same kiosk with the wooden spoon, but a low bench instead of two stools.",
+      "prompt": "The same picture exactly (the same green-roofed kiosk with the big wooden spoon on its roof, the same counter, the same light and view), with one change: no stools; instead one long low wooden bench stands in front of the counter. No people, no text, letters or numbers anywhere.",
+      "stylePreset": "rio_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/cases/case_05/kiosk_bench.webp",
+      "references": [
+        "s10_rio.asset.c05_kiosk_spoon"
+      ],
+      "status": "planned",
+      "notes": [
+        "Drawn from kiosk_spoon.webp."
+      ]
+    },
+    {
+      "assetId": "s10_rio.asset.ev_lu_flyer",
+      "type": "document",
+      "use": "puzzle",
+      "subject": "s10_ep05_e1",
+      "caseIds": [
+        "s10_ep05"
+      ],
+      "description": "e1's card: Tia Lu's kiosk flyer (the game writes the words).",
+      "prompt": "A small paper flyer with a cheerful hand-drawn picture of a purple acai bowl with banana slices and a big wooden spoon, a blank space below the drawing with no writing, a strip of tape at the top, lying on warm sand-coloured paper. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/objects/ev_lu_flyer.webp",
+      "references": [],
+      "status": "planned",
+      "notes": [
+        "e1's card picture (Tia Lu's Flyer)."
+      ]
+    },
+    {
+      "assetId": "s10_rio.asset.ev_bia_story",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s10_ep05_e2",
+      "caseIds": [
+        "s10_ep05",
+        "s10_ep06"
+      ],
+      "description": "e2's card: a child's drawing of kids dancing samba by a lifeguard tower, and Bia's folded headscarf.",
+      "prompt": "A child's crayon drawing of small children dancing samba on a beach by a lifeguard tower, lying on a wooden kiosk counter, a small blue and white headscarf folded beside it. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/objects/ev_bia_story.webp",
+      "references": [
+        "s10_rio.asset.c04_find_headscarf"
+      ],
+      "status": "planned",
+      "notes": [
+        "e2's card picture (Bia's Story). Offered in Case 06's talk."
+      ]
+    },
+    {
+      "assetId": "s10_rio.asset.ev_bia_thursday",
+      "type": "document",
+      "use": "puzzle",
+      "subject": "s10_ep05_e3",
+      "caseIds": [
+        "s10_ep05",
+        "s10_ep06"
+      ],
+      "description": "e3's card: four small clock faces drawn in a row on a notebook page (the game writes the hours).",
+      "prompt": "A notebook page lying flat with four small hand-drawn round clock faces in a row, each with two plain hands and no numbers, a blue pencil beside the page, a few grains of sand on the paper. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/objects/ev_bia_thursday.webp",
+      "references": [],
+      "status": "planned",
+      "notes": [
+        "e3's card picture (Bia's Thursday). Offered in Case 06's talk."
+      ]
+    },
+    {
+      "assetId": "s10_rio.asset.ev_ipanema_check",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s10_ep05_e4",
+      "caseIds": [
+        "s10_ep05",
+        "s10_ep06"
+      ],
+      "description": "e4's card: a small toy-like drawing of an Ipanema lifeguard tower with a flag on top, on a beach map.",
+      "prompt": "A small folded beach map of Ipanema lying open, a tiny painted wooden model of a lifeguard tower with a little flag on top standing on it, a pair of sunglasses beside it. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/objects/ev_ipanema_check.webp",
+      "references": [],
+      "status": "planned",
+      "notes": [
+        "e4's card picture (Check the Ipanema Class)."
+      ]
+    },
+    {
+      "assetId": "s10_rio.asset.c06_beach_explore",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s10_rio.c06_beach_explore",
+      "caseIds": [
+        "s10_ep06"
+      ],
+      "description": "M1's look round: Ipanema beach with the class chalkboard, dancing kids, a mate seller, the Two Brothers hills and lifeguard towers.",
+      "prompt": "Ipanema beach in Rio on a sunny late afternoon, seen from the sand. Lower left (9 to 23 percent of the width, 61 to 88 percent of the height), a small blank chalkboard sign on two legs standing in the sand, its board plain dark with no writing. Left of centre (28 to 56 percent of the width, 55 to 88 percent of the height), a group of small children dancing samba on the sand, seen small and from a distance, happy. On the right (80 to 92 percent of the width, 47 to 84 percent of the height), a man in a white cap carrying two shiny metal drums of iced tea on straps over his shoulders. Upper left (4 to 27 percent of the width, 12 to 37 percent of the height), the two green rounded Two Brothers hills at the end of the beach. Upper right of centre (58 to 78 percent of the width, 22 to 55 percent of the height), a row of three lifeguard towers along the sand, too far to see their details. Across the top, the blue sea with white waves. No text, letters or numbers anywhere.",
+      "stylePreset": "rio_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/cases/case_06/beach_explore.webp",
+      "references": [
+        "s10_rio.asset.ipanema_post9"
+      ],
+      "status": "planned",
+      "notes": [
+        "UNMEASURED: the spot areas, marks and guideAt in s10_ep06_m1's play.explore are where this prompt puts things; measure them on the made picture. guideAt [760,80] must stay on the sea."
+      ]
+    },
+    {
+      "assetId": "s10_rio.asset.c06_tower_board_flag",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s10_rio.c06_tower_board_flag",
+      "caseIds": [
+        "s10_ep06"
+      ],
+      "description": "M1's right choice: a lifeguard tower with a surfboard leaning on its side and a small flag on top.",
+      "prompt": "One lifeguard tower on Ipanema beach seen from the front, filling the middle of the picture: a small raised hut on legs with a ladder, one long surfboard leaning against its side, and one small flag on a pole on its top. Golden sand around it, the sea behind, late afternoon sun. No people, no text, letters or numbers anywhere.",
+      "stylePreset": "rio_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/cases/case_06/tower_board_flag.webp",
+      "references": [
+        "s10_rio.asset.ipanema_post9"
+      ],
+      "status": "planned",
+      "notes": [
+        "The answer. The two wrong towers are drawn from this picture with one change each."
+      ]
+    },
+    {
+      "assetId": "s10_rio.asset.c06_tower_board",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s10_rio.c06_tower_board",
+      "caseIds": [
+        "s10_ep06"
+      ],
+      "description": "M1's wrong choice: the same tower with the surfboard, but nothing on top.",
+      "prompt": "The same picture exactly (the same lifeguard tower, the same surfboard leaning on its side, the same light and view), with one change: no flag and no pole on its top; the roof is bare. No people, no text, letters or numbers anywhere.",
+      "stylePreset": "rio_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/cases/case_06/tower_board.webp",
+      "references": [
+        "s10_rio.asset.c06_tower_board_flag"
+      ],
+      "status": "planned",
+      "notes": [
+        "Drawn from tower_board_flag.webp."
+      ]
+    },
+    {
+      "assetId": "s10_rio.asset.c06_tower_ring",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s10_rio.c06_tower_ring",
+      "caseIds": [
+        "s10_ep06"
+      ],
+      "description": "M1's wrong choice: the same tower with the flag on top, but a rescue ring on its side instead of the surfboard.",
+      "prompt": "The same picture exactly (the same lifeguard tower with the small flag on its top, the same light and view), with one change: no surfboard; instead one round rescue ring hangs on its side. No people, no text, letters or numbers anywhere.",
+      "stylePreset": "rio_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/cases/case_06/tower_ring.webp",
+      "references": [
+        "s10_rio.asset.c06_tower_board_flag"
+      ],
+      "status": "planned",
+      "notes": [
+        "Drawn from tower_board_flag.webp."
+      ]
+    },
+    {
+      "assetId": "s10_rio.asset.c06_bruno_base",
+      "type": "character",
+      "use": "puzzle",
+      "subject": "s10_rio.bruno",
+      "pose": "base",
+      "caseIds": [
+        "s10_ep06"
+      ],
+      "description": "Bruno, the lifeguard at Ipanema post 9 (not a season character): M2's witness.",
+      "prompt": "Bruno, a strong, friendly Brazilian lifeguard of about thirty, brown skin, short black hair, a red lifeguard cap, a red shirt and yellow shorts, a whistle on a cord, a clipboard under one arm, a calm, open smile. Plain soft background.",
+      "stylePreset": "character",
+      "width": 1024,
+      "height": 1536,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/characters/bruno_base.webp",
+      "references": [],
+      "status": "planned",
+      "notes": [
+        "Made up. A witness of s10_ep06 who is not a season character, so has a portrait of his own."
+      ]
+    },
+    {
+      "assetId": "s10_rio.asset.c06_chico_base",
+      "type": "character",
+      "use": "puzzle",
+      "subject": "s10_rio.chico",
+      "pose": "base",
+      "caseIds": [
+        "s10_ep06"
+      ],
+      "description": "Seu Chico, the mate (iced tea) seller on Ipanema beach (not a season character): M2's witness.",
+      "prompt": "Seu Chico, a cheerful Brazilian beach seller of about sixty, tanned skin, a grey moustache, a white cap and a bright orange T-shirt, two shiny metal drums of iced tea hanging from straps over his shoulders, a stack of paper cups in one hand, a big warm grin. Plain soft background.",
+      "stylePreset": "character",
+      "width": 1024,
+      "height": 1536,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/characters/chico_base.webp",
+      "references": [],
+      "status": "planned",
+      "notes": [
+        "Made up. A witness of s10_ep06 who is not a season character. Ipanema's mate sellers are real beach culture."
+      ]
+    },
+    {
+      "assetId": "s10_rio.asset.ev_class_sheet",
+      "type": "document",
+      "use": "puzzle",
+      "subject": "s10_ep06_e1",
+      "caseIds": [
+        "s10_ep06"
+      ],
+      "description": "e1's card: Bruno's class sheet on a clipboard (the game writes the words).",
+      "prompt": "A red clipboard holding one white sheet with a neat table of empty rows and no writing, a lifeguard whistle on a cord lying across the bottom, a little sand on the clipboard. A dark outline around the white sheet. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/objects/ev_class_sheet.webp",
+      "references": [],
+      "status": "planned",
+      "notes": [
+        "e1's card picture (The Class Sheet). Shown in the final talk."
+      ]
+    },
+    {
+      "assetId": "s10_rio.asset.ev_two_witnesses",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s10_ep06_e2",
+      "caseIds": [
+        "s10_ep06"
+      ],
+      "description": "e2's card: the lifeguard's whistle and binoculars beside the tea seller's paper cup of mate.",
+      "prompt": "On golden sand: a lifeguard's red binoculars and a whistle on a cord, beside a paper cup of iced mate tea with a lemon slice. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/objects/ev_two_witnesses.webp",
+      "references": [],
+      "status": "planned",
+      "notes": [
+        "e2's card picture (Two Witnesses)."
+      ]
+    },
+    {
+      "assetId": "s10_rio.asset.ev_metro_map",
+      "type": "document",
+      "use": "puzzle",
+      "subject": "s10_ep06_e3",
+      "caseIds": [
+        "s10_ep06"
+      ],
+      "description": "e3's card: a simple metro map card with one coloured line from the beach to downtown (no words).",
+      "prompt": "A small folded paper metro map lying open: one thick orange line and one green line with round station dots, a little wave drawing at one end and a little drawing of tall city buildings at the other end, no words or numbers, a metro ticket card beside it. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/objects/ev_metro_map.webp",
+      "references": [],
+      "status": "planned",
+      "notes": [
+        "e3's card picture (The Metro Map). Shown in the final talk."
+      ]
+    },
+    {
+      "assetId": "s10_rio.asset.ev_two_keys",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s10_ep06_e4",
+      "caseIds": [
+        "s10_ep06",
+        "s10_ep07"
+      ],
+      "description": "e4's card: two small brass keys, one on a thin blue necklace, one on a red whistle cord with a silver whistle.",
+      "prompt": "Two small old brass keys lying side by side: the left one on a thin blue necklace cord, the right one on a red cord together with a silver whistle. A dark outline around the silver whistle. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/objects/ev_two_keys.webp",
+      "references": [],
+      "status": "planned",
+      "notes": [
+        "e4's card picture (Bia Is Cleared — Two Keys). Taken by Case 07."
+      ]
+    },
+    {
+      "assetId": "s10_rio.asset.c07_steps_explore",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s10_rio.c07_steps_explore",
+      "caseIds": [
+        "s10_ep07"
+      ],
+      "description": "M1's look round: the Selarón Steps during the poster shoot.",
+      "prompt": "The Selarón Steps in Rio on a sunny morning, seen from the bottom: a long stairway climbing up the middle between old houses (middle of the picture, 31 to 70 percent of the width, from 20 to 95 percent of the height), every step covered in bright red, yellow, green and blue tiles. On the far left (4 to 27 percent of the width, 6 to 55 percent of the height), a wall covered in many different tiles. Lower left (4 to 19 percent of the width, 60 to 92 percent of the height), a small folding chair with one blank white paper lying on its seat. On the right (73 to 91 percent of the width, 18 to 55 percent of the height), a wooden easel with a half-done painting of the steps. Lower right (75 to 96 percent of the width, 59 to 94 percent of the height), a small stall table covered in little tile magnets. Small children with drums stand far up the steps. Bright blue sky in the top right corner. Everything clearly apart. No text, letters or numbers anywhere.",
+      "stylePreset": "rio_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/cases/case_07/steps_explore.webp",
+      "references": [
+        "s10_rio.asset.selaron_steps"
+      ],
+      "status": "planned",
+      "notes": [
+        "UNMEASURED: the spot areas and guideAt in s10_ep07_m1 play.explore are where this prompt puts things; measure them on the made picture. guideAt [1380,120] must stay on the sky."
+      ]
+    },
+    {
+      "assetId": "s10_rio.asset.c07_step_star",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s10_rio.c07_step_star",
+      "caseIds": [
+        "s10_ep07"
+      ],
+      "description": "M1 choice: the flag on a step by a big yellow star tile.",
+      "prompt": "A close view of one wide stone step of the Selarón Steps, its front covered in small bright red, green and blue tiles. Lying flat on the step: a light royal-blue cotton flag with a flat printed yellow-gold five-point star and a printed white wavy line under it, no heart patch. Right beside the flag, set into the step's front, one big square tile showing a yellow five-point star on white, clearly bigger than the small tiles around it. Sunny morning light. No people. No text, letters or numbers.",
+      "stylePreset": "rio_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/cases/case_07/step_star.webp",
+      "references": [
+        "s10_rio.asset.practice_flag"
+      ],
+      "status": "planned"
+    },
+    {
+      "assetId": "s10_rio.asset.c07_step_sun",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s10_rio.c07_step_sun",
+      "caseIds": [
+        "s10_ep07"
+      ],
+      "description": "M1 choice (right): the flag on a step by a big yellow sun tile.",
+      "prompt": "A close view of one wide stone step of the Selarón Steps, its front covered in small bright red, green and blue tiles. Lying flat on the step: a light royal-blue cotton flag with a flat printed yellow-gold five-point star and a printed white wavy line under it, no heart patch. Right beside the flag, set into the step's front, one big square tile showing a round yellow sun with short rays on white, clearly bigger than the small tiles around it. Sunny morning light. No people. No text, letters or numbers.",
+      "stylePreset": "rio_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/cases/case_07/step_sun.webp",
+      "references": [
+        "s10_rio.asset.practice_flag",
+        "s10_rio.asset.c07_step_star"
+      ],
+      "status": "planned"
+    },
+    {
+      "assetId": "s10_rio.asset.c07_step_bluesun",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s10_rio.c07_step_bluesun",
+      "caseIds": [
+        "s10_ep07"
+      ],
+      "description": "M1 choice: the flag on a step by a big blue sun tile.",
+      "prompt": "A close view of one wide stone step of the Selarón Steps, its front covered in small bright red, green and blue tiles. Lying flat on the step: a light royal-blue cotton flag with a flat printed yellow-gold five-point star and a printed white wavy line under it, no heart patch. Right beside the flag, set into the step's front, one big square tile showing a round blue sun with short rays on white, clearly bigger than the small tiles around it. Sunny morning light. No people. No text, letters or numbers.",
+      "stylePreset": "rio_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/cases/case_07/step_bluesun.webp",
+      "references": [
+        "s10_rio.asset.practice_flag",
+        "s10_rio.asset.c07_step_star"
+      ],
+      "status": "planned"
+    },
+    {
+      "assetId": "s10_rio.asset.c07_graca_base",
+      "type": "character",
+      "use": "puzzle",
+      "subject": "s10_rio.graca",
+      "caseIds": [
+        "s10_ep07"
+      ],
+      "description": "Dona Graça, who sells tile magnets on the Selarón Steps (M2 witness).",
+      "prompt": "A Brazilian woman of sixty, warm brown skin, grey hair in a bun with a red flower, a bright yellow dress with an apron full of small tile magnets, kind laughing eyes.",
+      "stylePreset": "character",
+      "width": 1024,
+      "height": 1536,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/cases/case_07/graca_base.webp",
+      "references": [],
+      "status": "planned",
+      "pose": "base"
+    },
+    {
+      "assetId": "s10_rio.asset.c07_beto_base",
+      "type": "character",
+      "use": "puzzle",
+      "subject": "s10_rio.beto",
+      "caseIds": [
+        "s10_ep07"
+      ],
+      "description": "Seu Beto, a street painter on the Selarón Steps (M2 witness).",
+      "prompt": "A Brazilian man of seventy, thin, white beard, a straw-coloured linen shirt with paint spots, a small paint brush behind his ear, a calm smile.",
+      "stylePreset": "character",
+      "width": 1024,
+      "height": 1536,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/cases/case_07/beto_base.webp",
+      "references": [],
+      "status": "planned",
+      "pose": "base"
+    },
+    {
+      "assetId": "s10_rio.asset.c07_person_leo",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s10_ep07_e3",
+      "caseIds": [
+        "s10_ep07"
+      ],
+      "description": "M3 choice (right) and e3's card: the man from Thursday — black cap, long black bag, two cameras.",
+      "prompt": "A slim man seen from the back and a little to the side, standing on a tiled step: a black cap, a long black zipped tripod bag on his back, two cameras on straps round his neck, a grey shirt. Full figure. Plain light background. No text, letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/cases/case_07/person_leo.webp",
+      "references": [
+        "s10_rio.asset.char_leo_base",
+        "s10_rio.asset.tripod_bag"
+      ],
+      "status": "planned",
+      "notes": [
+        "The four person pictures share one pose and framing; each wrong one misses one of Beto's three things."
+      ]
+    },
+    {
+      "assetId": "s10_rio.asset.c07_person_tiao",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s10_rio.c07_person_tiao",
+      "caseIds": [
+        "s10_ep07"
+      ],
+      "description": "M3 choice: a big man in a white cap with a whistle and a drum.",
+      "prompt": "A big man seen from the back and a little to the side, standing on a tiled step: a white cap, a silver whistle on a red cord, a big drum on a strap, a blue and white shirt, no bag. Full figure. Plain light background. No text, letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/cases/case_07/person_tiao.webp",
+      "references": [
+        "s10_rio.asset.char_tiao_base",
+        "s10_rio.asset.c07_person_leo"
+      ],
+      "status": "planned"
+    },
+    {
+      "assetId": "s10_rio.asset.c07_person_tourist",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s10_rio.c07_person_tourist",
+      "caseIds": [
+        "s10_ep07"
+      ],
+      "description": "M3 choice: a man in a black cap with a short backpack and one camera.",
+      "prompt": "A man seen from the back and a little to the side, standing on a tiled step: a black cap, a short small backpack, one camera round his neck, shorts. Full figure. Plain light background. No text, letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/cases/case_07/person_tourist.webp",
+      "references": [
+        "s10_rio.asset.c07_person_leo"
+      ],
+      "status": "planned"
+    },
+    {
+      "assetId": "s10_rio.asset.c07_person_hat",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s10_rio.c07_person_hat",
+      "caseIds": [
+        "s10_ep07"
+      ],
+      "description": "M3 choice: a man in a straw hat with a long black bag.",
+      "prompt": "A man seen from the back and a little to the side, standing on a tiled step: a wide straw hat, a long black zipped bag on his back, no camera, a white shirt. Full figure. Plain light background. No text, letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/cases/case_07/person_hat.webp",
+      "references": [
+        "s10_rio.asset.c07_person_leo"
+      ],
+      "status": "planned"
+    },
+    {
+      "assetId": "s10_rio.asset.ev_shoot_plan",
+      "type": "document",
+      "use": "puzzle",
+      "subject": "s10_ep07_e1",
+      "caseIds": [
+        "s10_ep07"
+      ],
+      "description": "e1's card: Celeste's shoot plan on a clipboard.",
+      "prompt": "A clipboard with one blank white sheet with empty lines, lying on a step covered in bright red and yellow tiles, a pencil beside it. Plain light background. No text, letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/objects/ev_shoot_plan.webp",
+      "references": [],
+      "status": "planned"
+    },
+    {
+      "assetId": "s10_rio.asset.ev_beto_sketch",
+      "type": "document",
+      "use": "puzzle",
+      "subject": "s10_ep07_e2",
+      "caseIds": [
+        "s10_ep07"
+      ],
+      "description": "e2's card: Beto's quick pencil sketch of the man from Thursday.",
+      "prompt": "A small sheet of drawing paper with a quick loose pencil sketch of a man seen from the back: a cap, a long bag on his back, a flag rolled under his arm; no face. A paint brush lies beside it. Plain light background. No text, letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/objects/ev_beto_sketch.webp",
+      "references": [],
+      "status": "planned"
+    },
+    {
+      "assetId": "s10_rio.asset.ev_flag_on_steps",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s10_ep07_e4",
+      "caseIds": [
+        "s10_ep07"
+      ],
+      "description": "e4's card: the practice flag lying on the yellow sun step, a camera beside it.",
+      "prompt": "a light royal-blue cotton flag with a flat printed yellow-gold five-point star and a printed white wavy line under it, no heart patch, lying flat on a step covered in bright tiles, next to a big yellow sun tile; a black camera lies on the step beside it. Plain light background around. No text, letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/objects/ev_flag_on_steps.webp",
+      "references": [
+        "s10_rio.asset.practice_flag"
+      ],
+      "status": "planned"
+    },
+    {
+      "assetId": "s10_rio.asset.c08_studio_search",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s10_rio.c08_studio_search",
+      "caseIds": [
+        "s10_ep08"
+      ],
+      "description": "M2's search: the dim corner of Leo's studio.",
+      "prompt": "The dim corner of a photographer's studio in an old Rio house, seen from the front: on the left wall (1 to 29 percent of the width, 4 to 55 percent of the height), big pinned photo prints of Carnival dancers in sparkling costumes. In the middle, a wooden desk (31 to 65 percent of the width, the top at 55 to 63 percent of the height) with a closed laptop on it (51 to 64 percent of the width, 37 to 55 percent of the height) and an empty clear space on the desk left of the laptop (36 to 50 percent of the width, 42 to 55 percent of the height); an empty shadowy space under the desk (39 to 52 percent of the width, 74 to 94 percent of the height). On the lower left (16 to 29 percent of the width, 60 to 76 percent of the height), a small cabinet with its top drawer pulled open and empty. On the right (78 to 96 percent of the width, 6 to 59 percent of the height), a tall window with dark curtains half closed; just left of the window (65 to 77 percent of the width, 20 to 41 percent of the height), an empty bare patch of wall with one pin. Soft dim light from the window. No people. No text, letters or numbers anywhere.",
+      "stylePreset": "rio_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/cases/case_08/studio_search.webp",
+      "references": [
+        "s10_rio.asset.leo_studio"
+      ],
+      "status": "planned",
+      "notes": [
+        "UNMEASURED: the finds' areas and at, the spots and guideAt in s10_ep08_m2 play.search are where this prompt puts things; measure them on the made picture. The four finds are cut-outs laid in the empty places."
+      ]
+    },
+    {
+      "assetId": "s10_rio.asset.c08_find_receipt",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s10_ep08_e2",
+      "caseIds": [
+        "s10_ep08"
+      ],
+      "description": "M2 find (cut-out) and e2's card: a small shop receipt with a coffee ring on it.",
+      "prompt": "A small white paper shop receipt, slightly curled, with blank printed lines (no readable writing) and one brown coffee cup ring stain near its bottom. Plain flat pure white background with a clear white margin all round, a dark outline around the object. No text, letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/cases/case_08/find_receipt.webp",
+      "references": [],
+      "status": "planned"
+    },
+    {
+      "assetId": "s10_rio.asset.c08_find_folia_bag",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s10_rio.c08_find_folia_bag",
+      "caseIds": [
+        "s10_ep08"
+      ],
+      "description": "M2 find (cut-out): a paper shop bag with a gold sun mask drawn on it.",
+      "prompt": "A folded brown paper shop bag with a small gold sun mask printed on its side as a picture (no words). Plain flat pure white background with a clear white margin all round, a dark outline around the object. No text, letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/cases/case_08/find_folia_bag.webp",
+      "references": [],
+      "status": "planned"
+    },
+    {
+      "assetId": "s10_rio.asset.c08_find_steps_print",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s10_rio.c08_find_steps_print",
+      "caseIds": [
+        "s10_ep08"
+      ],
+      "description": "M2 find (cut-out): a photo print of the practice flag on the yellow sun step.",
+      "prompt": "A glossy photo print showing a blue flag with a flat yellow star lying on a step of bright tiles next to a big yellow sun tile. Plain flat pure white background with a clear white margin all round, a dark outline around the object. No text, letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/cases/case_08/find_steps_print.webp",
+      "references": [
+        "s10_rio.asset.practice_flag"
+      ],
+      "status": "planned"
+    },
+    {
+      "assetId": "s10_rio.asset.c08_find_sugarloaf_map",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s10_rio.c08_find_sugarloaf_map",
+      "caseIds": [
+        "s10_ep08"
+      ],
+      "description": "M2 find (cut-out): a small folded tourist map of Sugarloaf with a red circle round Urca Hill.",
+      "prompt": "A small unfolded picture map of two round hills by a bay with a cable car line between them, the smaller hill circled in red pen; no words on it. Plain flat pure white background with a clear white margin all round, a dark outline around the object. No text, letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/cases/case_08/find_sugarloaf_map.webp",
+      "references": [],
+      "status": "planned"
+    },
+    {
+      "assetId": "s10_rio.asset.c08_leo_words",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s10_rio.c08_leo_words",
+      "caseIds": [
+        "s10_ep08"
+      ],
+      "description": "M3 first record: Duda's notepad with Leo's week (blank; the game writes the words).",
+      "prompt": "One blank lined notepad page held flat on a small wooden coffee table in the middle (32 to 68 percent of the width, 14 to 90 percent of the height), seen straight from above, a pencil beside it, a little coffee cup on the right. The page is empty: no writing. No text, letters or numbers anywhere.",
+      "stylePreset": "rio_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/cases/case_08/leo_words.webp",
+      "references": [],
+      "status": "planned",
+      "notes": [
+        "UNMEASURED: sheet corners and crop in s10_ep08_m3 copy Sydney's clipboard; measure on the made picture."
+      ]
+    },
+    {
+      "assetId": "s10_rio.asset.c08_found_notes",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s10_rio.c08_found_notes",
+      "caseIds": [
+        "s10_ep08"
+      ],
+      "description": "M3 second record: the detective's notebook page (blank; the game writes the words).",
+      "prompt": "One blank page of an open brown leather notebook held flat on a wooden desk in the middle (32 to 68 percent of the width, 14 to 90 percent of the height), seen straight from above, a magnifying glass beside it. The page is empty: no writing. No text, letters or numbers anywhere.",
+      "stylePreset": "rio_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/cases/case_08/found_notes.webp",
+      "references": [],
+      "status": "planned",
+      "notes": [
+        "UNMEASURED: as leo_words."
+      ]
+    },
+    {
+      "assetId": "s10_rio.asset.ev_tiao_key",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s10_ep08_e1",
+      "caseIds": [
+        "s10_ep08"
+      ],
+      "description": "e1's card: Tião's silver whistle on a red cord with a small key.",
+      "prompt": "A silver whistle on a red cord, with one small brass key hanging from the cord, lying on a blue and white drum skin. Plain light background. No text, letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/objects/ev_tiao_key.webp",
+      "references": [],
+      "status": "planned"
+    },
+    {
+      "assetId": "s10_rio.asset.ev_two_papers",
+      "type": "document",
+      "use": "puzzle",
+      "subject": "s10_ep08_e3",
+      "caseIds": [
+        "s10_ep08"
+      ],
+      "description": "e3's card: a notepad page and a notebook page side by side, one line circled.",
+      "prompt": "Two small blank paper pages side by side on a desk, each with four empty lines; the second line on both pages is circled in red pencil. No writing. Plain light background. No text, letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/objects/ev_two_papers.webp",
+      "references": [],
+      "status": "planned"
+    },
+    {
+      "assetId": "s10_rio.asset.ev_friend_card",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s10_ep08_e4",
+      "caseIds": [
+        "s10_ep08"
+      ],
+      "description": "e4's card: Leo's blue school card with a gold star and a little drum (the game writes FRIEND).",
+      "prompt": "A small blue plastic member card with a gold five-point star and a little drum drawn on it, and one empty white strip where a word would go; it sticks out of an open black leather wallet. Plain light background. No text, letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/objects/ev_friend_card.webp",
+      "references": [],
+      "status": "planned"
+    },
+    {
+      "assetId": "s10_rio.asset.c09_forest_traces",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s10_rio.c09_forest_traces",
+      "caseIds": [
+        "s10_ep09"
+      ],
+      "description": "M1's traces: the small train stop in the Tijuca rainforest.",
+      "prompt": "A small stop of the red Corcovado mountain train in the green Tijuca rainforest, early morning light through tall trees. On the left (4 to 25 percent of the width, 47 to 74 percent of the height), a wooden bench by a tiny station shelter. In the middle left (26 to 52 percent of the width, 29 to 68 percent of the height), the red train waiting on its track. In the middle right (55 to 79 percent of the width, 37 to 72 percent of the height), a big grey rock under a tree with a toucan with a big orange beak on a branch above it. On the right (82 to 98 percent of the width, 20 to 60 percent of the height), a little waterfall over mossy stones. The ground in front is soft brown mud: at the foot of the big rock (57 to 66 percent of the width, 74 to 82 percent of the height), three tiny round holes close together in the mud; just right of it by a big green fern (81 to 87 percent of the width, 76 to 85 percent of the height), one small black lens cap; across the lower middle (36 to 56 percent of the width, 80 to 94 percent of the height), a line of fresh boot prints going toward the rock. Nothing at the foot of the bench or the waterfall. Green leaves fill the top left. No people. No text, letters or numbers anywhere.",
+      "stylePreset": "rio_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/cases/case_09/forest_traces.webp",
+      "references": [
+        "s10_rio.asset.tijuca_train"
+      ],
+      "status": "planned",
+      "notes": [
+        "UNMEASURED: the traces' areas, places and guideAt in s10_ep09_m1 play.traces are where this prompt puts things; measure them on the made picture. guideAt [300,120] must stay on the leaves."
+      ]
+    },
+    {
+      "assetId": "s10_rio.asset.c09_lucio_base",
+      "type": "character",
+      "use": "puzzle",
+      "subject": "s10_rio.lucio",
+      "caseIds": [
+        "s10_ep09"
+      ],
+      "description": "Seu Lúcio, guard of the Corcovado train (M2 witness).",
+      "prompt": "A Brazilian man of sixty, dark brown skin, a grey moustache, a red train guard cap and a red jacket with brass buttons, a friendly smile.",
+      "stylePreset": "character",
+      "width": 1024,
+      "height": 1536,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/cases/case_09/lucio_base.webp",
+      "references": [],
+      "status": "planned",
+      "pose": "base"
+    },
+    {
+      "assetId": "s10_rio.asset.c09_sofia_base",
+      "type": "character",
+      "use": "puzzle",
+      "subject": "s10_rio.sofia",
+      "caseIds": [
+        "s10_ep09"
+      ],
+      "description": "Sofia, a tourist mum at Christ the Redeemer (M2 witness).",
+      "prompt": "A woman of thirty-five, light skin, brown hair in a ponytail, a wide sun hat, a striped T-shirt, a small camera round her wrist, a happy face.",
+      "stylePreset": "character",
+      "width": 1024,
+      "height": 1536,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/cases/case_09/sofia_base.webp",
+      "references": [],
+      "status": "planned",
+      "pose": "base"
+    },
+    {
+      "assetId": "s10_rio.asset.c09_lid_star",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s10_ep09_e3",
+      "caseIds": [
+        "s10_ep09"
+      ],
+      "description": "M3 choice (right) and e3's card: our tube's blue lid with Bia's small gold star sticker, in the bag pocket.",
+      "prompt": "A close front view of a round royal-blue tube lid with a tiny silver lock and one small shiny gold star sticker on it, filling the middle of the picture, lying on dark black bag cloth. Plain light background around, dark outline. No text, letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/cases/case_09/lid_star.webp",
+      "references": [
+        "s10_rio.asset.tube_with_sticker",
+        "s10_rio.asset.tripod_bag"
+      ],
+      "status": "planned",
+      "notes": [
+        "The four choice pictures share one framing and size; each differs only by what Ana's words name."
+      ]
+    },
+    {
+      "assetId": "s10_rio.asset.c09_lid_plain",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s10_rio.c09_lid_plain",
+      "caseIds": [
+        "s10_ep09"
+      ],
+      "description": "M3 choice: a lighter blue lid with no sticker.",
+      "prompt": "A close front view of a round, slightly lighter, brand-new blue tube lid with a tiny silver lock and no sticker, filling the middle of the picture, lying on dark black bag cloth. Plain light background around, dark outline. No text, letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/cases/case_09/lid_plain.webp",
+      "references": [
+        "s10_rio.asset.tube_no_sticker",
+        "s10_rio.asset.c09_lid_star"
+      ],
+      "status": "planned"
+    },
+    {
+      "assetId": "s10_rio.asset.c09_lid_heart",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s10_rio.c09_lid_heart",
+      "caseIds": [
+        "s10_ep09"
+      ],
+      "description": "M3 choice: a blue lid with a small gold heart sticker.",
+      "prompt": "A close front view of a round royal-blue tube lid with a tiny silver lock and one small shiny gold heart sticker on it, filling the middle of the picture, lying on dark black bag cloth. Plain light background around, dark outline. No text, letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/cases/case_09/lid_heart.webp",
+      "references": [
+        "s10_rio.asset.c09_lid_star"
+      ],
+      "status": "planned"
+    },
+    {
+      "assetId": "s10_rio.asset.c09_lens_cap",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s10_rio.c09_lens_cap",
+      "caseIds": [
+        "s10_ep09"
+      ],
+      "description": "M3 choice: a black camera lens cap.",
+      "prompt": "A close front view of a round black camera lens cap, filling the middle of the picture, lying on dark black bag cloth. Plain light background around, dark outline. No text, letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/cases/case_09/lens_cap.webp",
+      "references": [
+        "s10_rio.asset.c09_lid_star"
+      ],
+      "status": "planned"
+    },
+    {
+      "assetId": "s10_rio.asset.ev_tripod_holes",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s10_ep09_e1",
+      "caseIds": [
+        "s10_ep09"
+      ],
+      "description": "e1's card: three tiny holes in soft mud and a black lens cap.",
+      "prompt": "A small patch of soft brown forest mud with three tiny round holes close together in a triangle, a small black lens cap lying beside them, a green fern leaf at the edge. Plain light background. No text, letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/objects/ev_tripod_holes.webp",
+      "references": [],
+      "status": "planned"
+    },
+    {
+      "assetId": "s10_rio.asset.ev_ana_train_notes",
+      "type": "document",
+      "use": "puzzle",
+      "subject": "s10_ep09_e2",
+      "caseIds": [
+        "s10_ep09"
+      ],
+      "description": "e2's card: Ana's small green ranger notebook with her binoculars.",
+      "prompt": "A small open green ranger notebook with blank lined pages and a pencil, lying next to black binoculars on a stone wall. No writing. Plain light background. No text, letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/objects/ev_ana_train_notes.webp",
+      "references": [],
+      "status": "planned"
+    },
+    {
+      "assetId": "s10_rio.asset.ev_bag_flag",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s10_ep09_e4",
+      "caseIds": [
+        "s10_ep09"
+      ],
+      "description": "e4's card: Leo's long black bag, its side pocket a little open, a blue tube inside.",
+      "prompt": "A long black zipped tripod bag standing upright, its zip opened a few centimetres at the top so the round royal-blue lid of a tube with a small gold star sticker peeks out. Plain light background. No text, letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/objects/ev_bag_flag.webp",
+      "references": [
+        "s10_rio.asset.tripod_bag",
+        "s10_rio.asset.tube_with_sticker"
+      ],
+      "status": "planned"
+    },
+    {
+      "assetId": "s10_rio.asset.c10_palms_explore",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s10_rio.c10_palms_explore",
+      "caseIds": [
+        "s10_ep10"
+      ],
+      "description": "M1's look round: the palm avenue, the office board with Leo's permit, Leo far away, the gate.",
+      "prompt": "The avenue of very tall royal palms in the Rio Botanical Garden on a sunny morning, seen from the path. On the left (5 to 21 percent of the width, 42 to 84 percent of the height), a small white garden office kiosk with a big blank notice board on a post in front of it, a few blank papers pinned on it. In the middle (31 to 68 percent of the width), two rows of grey royal palm trunks going away along a straight path; on one near trunk at the left of the rows (24 to 30 percent of the width, 30 to 47 percent of the height), one small grey marmoset monkey clinging. Far down the path right of centre (70 to 80 percent of the width, 51 to 78 percent of the height), a small slim man in a black cap with a long black bag on his back taking a photo. On the right (82 to 98 percent of the width, 60 to 94 percent of the height), an open iron garden gate and a road beyond it. Christ the Redeemer small on the green mountain at the top middle. Sky and palm tops at the very top centre are quiet. No text anywhere: the board and papers are blank.",
+      "stylePreset": "rio_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/cases/case_10/palms_explore.webp",
+      "references": [
+        "s10_rio.asset.royal_palms",
+        "s10_rio.asset.char_leo_base"
+      ],
+      "status": "planned",
+      "notes": [
+        "UNMEASURED: the areas in the plan are where this prompt puts things; measure them on the made picture. guideAt [760,120] must be on quiet sky between palm tops."
+      ]
+    },
+    {
+      "assetId": "s10_rio.asset.c10_choice_stadium",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s10_rio.c10_choice_stadium",
+      "caseIds": [
+        "s10_ep10"
+      ],
+      "description": "M1 choice (right): a big round football stadium (Leo's 4:00 PM job).",
+      "prompt": "A big round football stadium in Rio seen from a little above on a sunny afternoon: a huge round bowl of stands around a green pitch, flags of fans, blue sky. No text, no logos.",
+      "stylePreset": "rio_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/cases/case_10/choice_stadium.webp",
+      "references": [],
+      "status": "planned"
+    },
+    {
+      "assetId": "s10_rio.asset.c10_choice_avenue",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s10_rio.c10_choice_avenue",
+      "caseIds": [
+        "s10_ep10"
+      ],
+      "description": "M1 choice (wrong): a long parade avenue with stands, not round, no football.",
+      "prompt": "A long straight parade avenue in Rio in daylight seen from a little above: tall concrete stands along both sides of a long empty grey avenue, a few strings of little flags. No text.",
+      "stylePreset": "rio_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/cases/case_10/choice_avenue.webp",
+      "references": [],
+      "status": "planned"
+    },
+    {
+      "assetId": "s10_rio.asset.c10_choice_court",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s10_rio.c10_choice_court",
+      "caseIds": [
+        "s10_ep10"
+      ],
+      "description": "M1 choice (wrong): a volleyball court on the sand.",
+      "prompt": "A beach volleyball court on the golden sand of a Rio beach on a sunny afternoon: a net on two poles, lines in the sand, the sea behind, palm trees. No people close, no text.",
+      "stylePreset": "rio_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/cases/case_10/choice_court.webp",
+      "references": [],
+      "status": "planned"
+    },
+    {
+      "assetId": "s10_rio.asset.ev_photo_permit",
+      "type": "document",
+      "use": "puzzle",
+      "subject": "s10_ep10_e1",
+      "caseIds": [
+        "s10_ep10"
+      ],
+      "description": "e1's card picture: Leo's photo permit (the game writes his day).",
+      "prompt": "A garden photo permit: one white card with a small green leaf drawn in a corner, a neat empty table of blank lines, pinned on a little cork board with a red pin. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/objects/photo_permit.webp",
+      "references": [],
+      "status": "planned"
+    },
+    {
+      "assetId": "s10_rio.asset.ev_ana_notes",
+      "type": "document",
+      "use": "puzzle",
+      "subject": "s10_ep10_e2",
+      "caseIds": [
+        "s10_ep10"
+      ],
+      "description": "e2's card picture: Ana's notes (the game writes the call and the bag rule).",
+      "prompt": "A small open green ranger's notebook with blank lined pages, a pencil lying across it, a giant round green water lily leaf behind. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/objects/ana_notes.webp",
+      "references": [],
+      "status": "planned"
+    },
+    {
+      "assetId": "s10_rio.asset.ev_leo_plan",
+      "type": "document",
+      "use": "puzzle",
+      "subject": "s10_ep10_e3",
+      "caseIds": [
+        "s10_ep10"
+      ],
+      "description": "e3's card picture: Duda's page with Leo's plan in order (the game writes the steps).",
+      "prompt": "An open spiral notebook page with four blank boxes joined by drawn arrows in a row, a yellow pencil beside it, a royal palm leaf on the corner. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/objects/leo_plan.webp",
+      "references": [],
+      "status": "planned"
+    },
+    {
+      "assetId": "s10_rio.asset.ev_today_maracana",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s10_ep10_e4",
+      "caseIds": [
+        "s10_ep10"
+      ],
+      "description": "e4's card picture: the bag and the bag room at half past three.",
+      "prompt": "A long black zipped tripod bag standing on its end in front of the open dark doorway of a stadium bag room, a round stadium wall clock above the door with its hands showing half past three (short hand between 3 and 4, long hand straight down) and no numbers. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/objects/today_maracana.webp",
+      "references": [
+        "s10_rio.asset.tripod_bag"
+      ],
+      "status": "planned"
+    },
+    {
+      "assetId": "s10_rio.asset.c11_gate_explore",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s10_rio.c11_gate_explore",
+      "caseIds": [
+        "s10_ep11"
+      ],
+      "description": "M1's look round at the press gate: the rules board, the stadium wall, the snack cart, the fans, the way in.",
+      "prompt": "Outside the great round Maracanã football stadium on a sunny match afternoon. On the left (6 to 24 percent of the width, 40 to 86 percent of the height), a big blank board on a metal stand by a press gate. In the middle back (34 to 66 percent of the width, 12 to 50 percent of the height), the curved wall of the stadium with a closed press gate. Lower middle (36 to 60 percent of the width, 58 to 92 percent of the height), a small snack cart with paper bags of round biscuits. On the right (70 to 94 percent of the width, 46 to 90 percent of the height), happy fans far away waving red, black, green and white flags. A path to the stadium door far right (88 to 99 percent of the width, 20 to 55 percent of the height). No text anywhere: the board is blank, no logos.",
+      "stylePreset": "rio_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/cases/case_11/gate_explore.webp",
+      "references": [
+        "s10_rio.asset.maracana_gate"
+      ],
+      "status": "planned",
+      "notes": [
+        "UNMEASURED: the areas in the plan are where this prompt puts things; measure them on the made picture. guideAt [760,560] must be on the open ground."
+      ]
+    },
+    {
+      "assetId": "s10_rio.asset.c11_door_bag",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s10_rio.c11_door_bag",
+      "caseIds": [
+        "s10_ep11"
+      ],
+      "description": "M1 choice (right): the blue door with the white bag sign.",
+      "prompt": "A blue metal door under concrete stadium stands, a small white sign on it with a simple drawing of a bag (a picture only, no words), a bare light above. No text.",
+      "stylePreset": "rio_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/cases/case_11/door_bag.webp",
+      "references": [],
+      "status": "planned"
+    },
+    {
+      "assetId": "s10_rio.asset.c11_door_ball",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s10_rio.c11_door_ball",
+      "caseIds": [
+        "s10_ep11"
+      ],
+      "description": "M1 choice (wrong): a blue door with a football sign (blue, but no bag).",
+      "prompt": "A blue metal door under concrete stadium stands, a small white sign on it with a simple drawing of a football (a picture only, no words), a bare light above. No text.",
+      "stylePreset": "rio_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/cases/case_11/door_ball.webp",
+      "references": [
+        "s10_rio.asset.c11_door_bag"
+      ],
+      "status": "planned"
+    },
+    {
+      "assetId": "s10_rio.asset.c11_door_red",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s10_rio.c11_door_red",
+      "caseIds": [
+        "s10_ep11"
+      ],
+      "description": "M1 choice (wrong): a red door with a bag sign (a bag, but not blue).",
+      "prompt": "A red metal door under concrete stadium stands, a small white sign on it with a simple drawing of a bag (a picture only, no words), a bare light above. No text.",
+      "stylePreset": "rio_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/cases/case_11/door_red.webp",
+      "references": [
+        "s10_rio.asset.c11_door_bag"
+      ],
+      "status": "planned"
+    },
+    {
+      "assetId": "s10_rio.asset.c11_marta_base",
+      "type": "character",
+      "use": "puzzle",
+      "subject": "s10_rio.marta",
+      "caseIds": [
+        "s10_ep11"
+      ],
+      "description": "Marta, the bag room keeper (not a season character): M2 witness.",
+      "prompt": "Marta, a Brazilian woman of about fifty, short curly grey hair, reading glasses on a cord, a dark blue stadium staff jacket, a pencil behind her ear, a small stack of numbered tickets (blank) in her hand.",
+      "stylePreset": "character",
+      "width": 1024,
+      "height": 1536,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/characters/marta_base.webp",
+      "references": [],
+      "status": "planned",
+      "pose": "base",
+      "notes": [
+        "Made up. A witness of s10_ep11 who is not a season character, so has a portrait of their own."
+      ]
+    },
+    {
+      "assetId": "s10_rio.asset.c11_lia_base",
+      "type": "character",
+      "use": "puzzle",
+      "subject": "s10_rio.lia",
+      "caseIds": [
+        "s10_ep11"
+      ],
+      "description": "Lia, a TV camerawoman (not a season character): M2 witness.",
+      "prompt": "Lia, a Brazilian woman of about thirty, a ponytail of straight black hair, a black T-shirt and vest with many pockets, a big TV video camera on her shoulder, a press pass (blank) on a cord.",
+      "stylePreset": "character",
+      "width": 1024,
+      "height": 1536,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/characters/lia_base.webp",
+      "references": [],
+      "status": "planned",
+      "pose": "base",
+      "notes": [
+        "Made up. A witness of s10_ep11 who is not a season character, so has a portrait of their own."
+      ]
+    },
+    {
+      "assetId": "s10_rio.asset.c11_sergio_base",
+      "type": "character",
+      "use": "puzzle",
+      "subject": "s10_rio.sergio",
+      "caseIds": [
+        "s10_ep11"
+      ],
+      "description": "Sérgio, stadium guard and Ana's brother (not a season character): M2 witness.",
+      "prompt": "Sérgio, a Brazilian man of about thirty-eight, tan skin, short black hair, Ana the ranger's brother, a friendly calm face, a yellow stadium guard vest over a white shirt, a small radio on his belt.",
+      "stylePreset": "character",
+      "width": 1024,
+      "height": 1536,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/characters/sergio_base.webp",
+      "references": [],
+      "status": "planned",
+      "pose": "base",
+      "notes": [
+        "Made up. A witness of s10_ep11 who is not a season character, so has a portrait of their own."
+      ]
+    },
+    {
+      "assetId": "s10_rio.asset.c11_bag_search",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s10_rio.c11_bag_search",
+      "caseIds": [
+        "s10_ep11"
+      ],
+      "description": "M3's search: Marta's bag room with four empty places for the four bags.",
+      "prompt": "A long dim bag room under the concrete stands of a football stadium, seen from the counter. Upper left (8 to 40 percent of the width, 10 to 40 percent of the height), a top shelf with an empty space in the middle and a round wall clock with no numbers above it. Lower left (6 to 40 percent of the width, 62 to 92 percent of the height), a bottom shelf with an empty space. Middle front (44 to 70 percent of the width, 60 to 96 percent of the height), a wooden counter with a bell on it and an empty dark space under it. Right (76 to 96 percent of the width, 20 to 92 percent of the height), the inside of a door, with an empty floor space next to it. Other shelves have a few plain boxes. One dim lamp, quiet, never scary. No text, numbers or labels.",
+      "stylePreset": "rio_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/cases/case_11/bag_search.webp",
+      "references": [
+        "s10_rio.asset.maracana_bag_room"
+      ],
+      "status": "planned",
+      "notes": [
+        "UNMEASURED: the areas in the plan are where this prompt puts things; measure them on the made picture. The four bags are laid in as cut-outs."
+      ]
+    },
+    {
+      "assetId": "s10_rio.asset.c11_find_black_bag",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s10_rio.c11_find_black_bag",
+      "caseIds": [
+        "s10_ep11"
+      ],
+      "description": "M3 find (ticket 18): Leo's long black bag.",
+      "prompt": "A long black zipped tripod bag lying on its side, a small plain white paper ticket tied to its handle with string. Alone on a plain flat pure white background with nothing else in the picture, the whole thing inside the frame with a clear white margin all round, a thin dark outline around it. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/cases/case_11/find_black_bag.webp",
+      "references": [
+        "s10_rio.asset.tripod_bag"
+      ],
+      "status": "planned",
+      "notes": [
+        "Trim to the object; the background is cut away after making."
+      ]
+    },
+    {
+      "assetId": "s10_rio.asset.c11_find_camera_case",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s10_rio.c11_find_camera_case",
+      "caseIds": [
+        "s10_ep11"
+      ],
+      "description": "M3 find (ticket 17): Lia's silver camera case.",
+      "prompt": "A silver metal camera case with a black handle, a small plain white paper ticket tied to the handle. Alone on a plain flat pure white background with nothing else in the picture, the whole thing inside the frame with a clear white margin all round, a thin dark outline around it. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/cases/case_11/find_camera_case.webp",
+      "references": [],
+      "status": "planned",
+      "notes": [
+        "Trim and cut out after making."
+      ]
+    },
+    {
+      "assetId": "s10_rio.asset.c11_find_drum_case",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s10_rio.c11_find_drum_case",
+      "caseIds": [
+        "s10_ep11"
+      ],
+      "description": "M3 find (ticket 16): a red drum case.",
+      "prompt": "A round red drum case with a black strap, a small plain white paper ticket tied to the strap. Alone on a plain flat pure white background with nothing else in the picture, the whole thing inside the frame with a clear white margin all round, a thin dark outline around it. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/cases/case_11/find_drum_case.webp",
+      "references": [],
+      "status": "planned",
+      "notes": [
+        "Trim and cut out after making."
+      ]
+    },
+    {
+      "assetId": "s10_rio.asset.c11_find_green_bag",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s10_rio.c11_find_green_bag",
+      "caseIds": [
+        "s10_ep11"
+      ],
+      "description": "M3 find (ticket 19): a long green bag (long, but green).",
+      "prompt": "A long dark green zipped sports bag lying on its side, a small plain white paper ticket tied to its handle. Alone on a plain flat pure white background with nothing else in the picture, the whole thing inside the frame with a clear white margin all round, a thin dark outline around it. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/cases/case_11/find_green_bag.webp",
+      "references": [],
+      "status": "planned",
+      "notes": [
+        "Trim and cut out after making."
+      ]
+    },
+    {
+      "assetId": "s10_rio.asset.ev_press_rules",
+      "type": "document",
+      "use": "puzzle",
+      "subject": "s10_ep11_e1",
+      "caseIds": [
+        "s10_ep11"
+      ],
+      "description": "e1's card picture: the press rules board (the game writes the rules).",
+      "prompt": "A blank white rules board on a metal stand with a small drawing of a camera and a small drawing of a bag at the top, empty lines below, by a stadium wall. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/objects/press_rules.webp",
+      "references": [],
+      "status": "planned"
+    },
+    {
+      "assetId": "s10_rio.asset.ev_ticket_18",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s10_ep11_e2",
+      "caseIds": [
+        "s10_ep11"
+      ],
+      "description": "e2's card picture: ticket 18 (no number drawn; the game writes 18).",
+      "prompt": "One small plain white paper bag ticket with a hole and a loop of string, the number space blank, lying on a wooden counter next to a small silver bell. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/objects/ticket_18.webp",
+      "references": [],
+      "status": "planned"
+    },
+    {
+      "assetId": "s10_rio.asset.ev_bag_18",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s10_ep11_e3",
+      "caseIds": [
+        "s10_ep11"
+      ],
+      "description": "e3's card picture: bag 18 on the top shelf.",
+      "prompt": "A long black zipped tripod bag lying on a metal shelf under a round wall clock with no numbers, a small plain white ticket tied to its handle. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/objects/bag_18.webp",
+      "references": [
+        "s10_rio.asset.tripod_bag"
+      ],
+      "status": "planned"
+    },
+    {
+      "assetId": "s10_rio.asset.ev_confession",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s10_ep11_e4",
+      "caseIds": [
+        "s10_ep11"
+      ],
+      "description": "e4's card picture: Leo's confession, the open bag with the school's tube.",
+      "prompt": "A long black tripod bag lying open, and inside it a long royal-blue cardboard tube with a black strap whose round blue lid has one small shiny gold star sticker; the lid is off and a corner of royal-blue silk with gold fringe peeks out. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/objects/confession.webp",
+      "references": [
+        "s10_rio.asset.tripod_bag",
+        "s10_rio.asset.tube_with_sticker"
+      ],
+      "status": "planned"
+    },
+    {
+      "assetId": "s10_rio.asset.c12_floats_explore",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s10_rio.c12_floats_explore",
+      "caseIds": [
+        "s10_ep12"
+      ],
+      "description": "M1's look round: the baianas, the covered floats, Kauã with Celeste's note, the drummers.",
+      "prompt": "The waiting area before a Carnival parade in Rio at night, bright lights. On the left (4 to 26 percent of the width, 46 to 90 percent of the height), a small group of older women in wide white lace dresses and turbans (baianas). Upper middle (30 to 70 percent of the width, 8 to 62 percent of the height), the backs of three giant floats side by side, all hidden under big dark covers, only their wheels showing. Lower middle (36 to 58 percent of the width, 68 to 96 percent of the height), a boy of ten with a small tamborim drum, holding out a folded paper. Right (72 to 96 percent of the width, 40 to 92 percent of the height), drummers in blue and white tuning big drums. Confetti on the ground. Joyful, faces small. No text.",
+      "stylePreset": "rio_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/cases/case_12/floats_explore.webp",
+      "references": [
+        "s10_rio.asset.sambadrome_floats",
+        "s10_rio.asset.char_kaua_base"
+      ],
+      "status": "planned",
+      "notes": [
+        "UNMEASURED: the areas in the plan are where this prompt puts things; measure them on the made picture. guideAt [760,40] must be on dark sky."
+      ]
+    },
+    {
+      "assetId": "s10_rio.asset.c12_float_star_waves",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s10_rio.c12_float_star_waves",
+      "caseIds": [
+        "s10_ep12"
+      ],
+      "description": "M1 choice (right): the float with the gold star and blue waves.",
+      "prompt": "A giant Carnival float at night with a big shining gold five-point star on top and rolling blue and white sea waves along its sides, lights all over it. No people, no text.",
+      "stylePreset": "rio_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/cases/case_12/float_star_waves.webp",
+      "references": [],
+      "status": "planned"
+    },
+    {
+      "assetId": "s10_rio.asset.c12_float_star_leaves",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s10_rio.c12_float_star_leaves",
+      "caseIds": [
+        "s10_ep12"
+      ],
+      "description": "M1 choice (wrong): gold star, but green leaves.",
+      "prompt": "A giant Carnival float at night with a big shining gold five-point star on top and big green rainforest leaves along its sides, lights all over it. No people, no text.",
+      "stylePreset": "rio_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/cases/case_12/float_star_leaves.webp",
+      "references": [
+        "s10_rio.asset.c12_float_star_waves"
+      ],
+      "status": "planned"
+    },
+    {
+      "assetId": "s10_rio.asset.c12_float_moon_waves",
+      "type": "scene",
+      "use": "puzzle",
+      "subject": "s10_rio.c12_float_moon_waves",
+      "caseIds": [
+        "s10_ep12"
+      ],
+      "description": "M1 choice (wrong): blue waves, but a silver moon.",
+      "prompt": "A giant Carnival float at night with a big shining silver crescent moon on top and rolling blue and white sea waves along its sides, lights all over it. No people, no text.",
+      "stylePreset": "rio_scene",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/cases/case_12/float_moon_waves.webp",
+      "references": [
+        "s10_rio.asset.c12_float_star_waves"
+      ],
+      "status": "planned"
+    },
+    {
+      "assetId": "s10_rio.asset.c12_flag_heart_top",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s10_rio.c12_flag_heart_top",
+      "caseIds": [
+        "s10_ep12"
+      ],
+      "description": "M2 choice (wrong): a kids' copy with the heart in the top left corner.",
+      "prompt": "a royal-blue silk flag laid flat and seen from the front, a big gold five-point star sewn with gold thread in its middle, a gold fringe along its edges, a white wavy line under the star, and a small red cloth heart patch in its TOP LEFT corner; the bottom right corner is plain blue. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/cases/case_12/flag_heart_top.webp",
+      "references": [
+        "s10_rio.asset.golden_star_flag"
+      ],
+      "status": "planned",
+      "notes": [
+        "Same flag as golden_star_flag; only the heart is moved."
+      ]
+    },
+    {
+      "assetId": "s10_rio.asset.c12_flag_no_wave",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s10_rio.c12_flag_no_wave",
+      "caseIds": [
+        "s10_ep12"
+      ],
+      "description": "M2 choice (wrong): a kids' copy with no white wave.",
+      "prompt": "a royal-blue silk flag laid flat and seen from the front, a big gold five-point star sewn with gold thread in its middle, a gold fringe along its edges, NO wavy line under the star (plain blue there), and a small red cloth heart patch in its bottom right corner. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/cases/case_12/flag_no_wave.webp",
+      "references": [
+        "s10_rio.asset.golden_star_flag"
+      ],
+      "status": "planned",
+      "notes": [
+        "Same flag as golden_star_flag; only the wave is gone."
+      ]
+    },
+    {
+      "assetId": "s10_rio.asset.c12_flag_no_heart",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s10_rio.c12_flag_no_heart",
+      "caseIds": [
+        "s10_ep12"
+      ],
+      "description": "M2 choice (wrong): a kids' copy with no red heart.",
+      "prompt": "a royal-blue silk flag laid flat and seen from the front, a big gold five-point star sewn with gold thread in its middle, a gold fringe along its edges, a white wavy line under the star, and NO heart patch: all four corners plain blue. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/cases/case_12/flag_no_heart.webp",
+      "references": [
+        "s10_rio.asset.golden_star_flag"
+      ],
+      "status": "planned",
+      "notes": [
+        "Same flag as golden_star_flag; only the heart is gone."
+      ]
+    },
+    {
+      "assetId": "s10_rio.asset.ev_star_float",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s10_ep12_e1",
+      "caseIds": [
+        "s10_ep12"
+      ],
+      "description": "e1's card picture: the star float.",
+      "prompt": "A small model of a Carnival float with a gold five-point star on top and blue and white waves on its sides, glittering. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/objects/star_float.webp",
+      "references": [],
+      "status": "planned"
+    },
+    {
+      "assetId": "s10_rio.asset.ev_flag_on_pole",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s10_ep12_e2",
+      "caseIds": [
+        "s10_ep12"
+      ],
+      "description": "e2's card picture: the real flag, checked and on its pole.",
+      "prompt": "The royal-blue Golden Star flag with its gold sewn star, white wavy line and small red heart patch in the bottom right corner, hanging from a carved wooden flag pole with a gold tip, ready to be carried. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/objects/flag_on_pole.webp",
+      "references": [
+        "s10_rio.asset.golden_star_flag"
+      ],
+      "status": "planned"
+    },
+    {
+      "assetId": "s10_rio.asset.ev_whole_story",
+      "type": "document",
+      "use": "puzzle",
+      "subject": "s10_ep12_e3",
+      "caseIds": [
+        "s10_ep12"
+      ],
+      "description": "e3's card picture: the whole story in order (the game writes the steps).",
+      "prompt": "A detective's notebook open on two pages, five small blank boxes in a row joined by arrows, a little drawing of a blue tube and a little drawing of a long black bag at the sides. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/objects/whole_story.webp",
+      "references": [],
+      "status": "planned"
+    },
+    {
+      "assetId": "s10_rio.asset.ev_samba",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s10_ep12_e4",
+      "caseIds": [
+        "s10_ep12"
+      ],
+      "description": "e4's card picture: five drum kids in a row in parade shirts, one big letter each (the game writes S-A-M-B-A).",
+      "prompt": "Five smiling children of a samba school's kids' drum group standing in a row on the lit Sambadrome avenue at night, each in a blue and white parade shirt with one big plain white blank square patch on the chest, holding small tamborim drums; confetti in the air, the star float glowing behind. No text, letters or numbers anywhere.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "outputPath": "assets/seasons/season_10_rio/objects/samba.webp",
+      "references": [],
+      "status": "planned"
+    }
+  ],
+  "notes": [
+    "Season 10 Rio de Janeiro, planned: no picture made. Case writers add puzzle and evidence pictures in planning/assets_part_<caseId>.json, merged here afterwards."
+  ]
+}

@@ -1,0 +1,1030 @@
+{
+  "schemaVersion": 1,
+  "caseId": "s10_ep09",
+  "seasonId": "s10_rio",
+  "number": 9,
+  "actId": "act3",
+  "title": "Above the Clouds",
+  "synopsis": [
+    "A red train climbs through the rainforest.",
+    "At the top, a long bag hides a secret."
+  ],
+  "goal": "Find out where the Golden Star flag is.",
+  "characters": [
+    "duda_costa",
+    "celeste_moreira",
+    "leo_vidal",
+    "ana_lima"
+  ],
+  "locations": [
+    "corcovado"
+  ],
+  "missions": [
+    {
+      "missionId": "s10_ep09_m1",
+      "slot": "m1",
+      "placeId": "s10_rio.tijuca_train",
+      "puzzle": {
+        "paletteId": "trace_deduction",
+        "surface": "mission",
+        "engineTable": "deductions",
+        "missionType": "multipleChoice",
+        "answerSpec": {
+          "answer": "rock",
+          "options": [
+            {
+              "id": "bench",
+              "label": "The bench by the station",
+              "feedback": "No prints go to the bench. Follow the traces."
+            },
+            {
+              "id": "rock",
+              "label": "The big rock under the toucan"
+            },
+            {
+              "id": "falls",
+              "label": "The little waterfall",
+              "feedback": "Water, but no traces. Where do the prints go?"
+            }
+          ]
+        },
+        "assetNeeds": [
+          "s10_rio.asset.c09_forest_traces"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "Traces read (DeductionScene) at a small stop of the red Corcovado train in the Tijuca rainforest. Why here: Case 08 ended with Leo going to shoot the sunrise at Christ the Redeemer; the red train through the forest is the way up. Ana rode his 6:00 AM train and saw him get off at this stop for a toucan photo; the team comes on the next train to look at where he stood.",
+          "Three traces from Ana's notes point to the big rock under the toucan's tree: three tiny tripod holes in the soft mud at its foot, a lens cap by the big fern beside it, fresh boot prints going to it. The bench and the little waterfall have nothing at their feet.",
+          "Ana's letter says the mud is soft and anything put down leaves a mark; there are only the three tiny holes, no long mark: he never put the long bag down (c1).",
+          "Areas are where the scene prompt puts things; measure them on the made picture."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s10_ep08_e4",
+          "use": "textMention",
+          "note": "Leo planned it; the flag was not in his studio; his long bag never leaves his back."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s10_ep09_c1",
+        "evidence": "s10_ep09_e1"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "application",
+        "objective": "아나의 메모(Fresh boot prints go to the big rock.)를 읽고 흔적 세 가지를 모두 찾은 뒤, 레우가 서서 사진을 찍은 곳(큰 바위)을 고른다.",
+        "skill": "sentenceMeaning",
+        "expressions": [
+          "in the mud",
+          "by the big fern",
+          "go to the big rock"
+        ]
+      },
+      "play": {
+        "title": "A Stop in the Rainforest",
+        "location": "THE TIJUCA FOREST STOP",
+        "story": [
+          "The red train climbs through the green rainforest.",
+          "Ana was on Leo's train an hour ago.",
+          "\"He got off here for a toucan,\" she says."
+        ],
+        "letterIntro": "Ana's notes:",
+        "letter": "Leo got off here with his long black bag.\nHe took photos of a toucan.\nThree tiny holes are in the mud.\nA lens cap lies by the big fern.\nFresh boot prints go to the big rock.\nThe mud here is soft. Things put down leave marks.",
+        "question": "Where did Leo stand to take his photos?",
+        "hints": [
+          "Tap the holes, the lens cap and the prints.",
+          "Where do the three traces lead?"
+        ],
+        "successMessage": "The big rock under the toucan!",
+        "transition": [
+          "By the rock: three tiny holes. A little tripod.",
+          "But no long mark in the soft mud.",
+          "Leo never put his long bag down."
+        ],
+        "mapX": 0.44,
+        "mapY": 0.56,
+        "clue": {
+          "title": "He Never Put the Bag Down",
+          "value": "THREE TINY HOLES · NO LONG MARK",
+          "note": "Leo used a little tripod by the big rock. His long bag never touched the mud.",
+          "symbol": "footprint"
+        },
+        "evidence": {
+          "name": "Three Little Holes",
+          "icon": "footprint",
+          "description": "Three tiny holes in the mud, and a lens cap.",
+          "inscription": "A little tripod. No mark of a long bag."
+        },
+        "traces": {
+          "picture": {
+            "file": "assets/seasons/season_10_rio/cases/case_09/forest_traces.webp",
+            "pixels": {
+              "width": 1536,
+              "height": 1024
+            }
+          },
+          "place": "The forest stop",
+          "task": "Look for three things in Ana's notes.",
+          "chooseTask": "Where did Leo stand? Tap the place.",
+          "missLine": "Nothing here. Look at the mud and the ferns.",
+          "notPlaceLine": "Where did Leo stand? Tap a place.",
+          "guideAt": [
+            300,
+            120
+          ],
+          "clues": [
+            {
+              "id": "holes",
+              "label": "Three tiny holes",
+              "areas": [
+                [
+                  880,
+                  760,
+                  1010,
+                  840
+                ]
+              ],
+              "mark": [
+                945,
+                800
+              ],
+              "line": "Three tiny holes are in the mud."
+            },
+            {
+              "id": "cap",
+              "label": "A lens cap",
+              "areas": [
+                [
+                  1240,
+                  780,
+                  1340,
+                  870
+                ]
+              ],
+              "mark": [
+                1290,
+                825
+              ],
+              "line": "A lens cap lies by the big fern."
+            },
+            {
+              "id": "prints",
+              "label": "Boot prints",
+              "areas": [
+                [
+                  560,
+                  820,
+                  860,
+                  960
+                ]
+              ],
+              "mark": [
+                710,
+                890
+              ],
+              "line": "Fresh boot prints go to the big rock."
+            }
+          ],
+          "places": [
+            {
+              "optionId": "bench",
+              "areas": [
+                [
+                  60,
+                  480,
+                  380,
+                  760
+                ]
+              ],
+              "mark": [
+                220,
+                620
+              ]
+            },
+            {
+              "optionId": "rock",
+              "areas": [
+                [
+                  840,
+                  380,
+                  1220,
+                  740
+                ]
+              ],
+              "mark": [
+                1030,
+                560
+              ]
+            },
+            {
+              "optionId": "falls",
+              "areas": [
+                [
+                  1260,
+                  200,
+                  1500,
+                  620
+                ]
+              ],
+              "mark": [
+                1380,
+                410
+              ]
+            }
+          ],
+          "others": [
+            {
+              "label": "The red train",
+              "areas": [
+                [
+                  400,
+                  300,
+                  800,
+                  700
+                ]
+              ],
+              "line": "The red train waits. Look at the mud by the rocks."
+            }
+          ],
+          "inside": [
+            10,
+            10,
+            1526,
+            1014
+          ],
+          "opening": [
+            10,
+            10,
+            1526,
+            1014
+          ],
+          "rereadLetter": true
+        },
+        "talk": {
+          "speaker": "ana_lima",
+          "portrait": "assets/seasons/season_10_rio/characters/ana_base.webp",
+          "goal": "Meet Ana.",
+          "before": {
+            "lines": [
+              {
+                "by": "speaker",
+                "text": "Hi! I'm Ana, Duda's cousin. I'm a ranger."
+              },
+              {
+                "by": "speaker",
+                "text": "Toucans and monkeys live in this forest."
+              },
+              {
+                "by": "speaker",
+                "text": "Leo stopped here. Did he put his bag down?"
+              },
+              {
+                "by": "detective",
+                "text": "The mud will tell us."
+              }
+            ]
+          }
+        },
+        "discovery": {
+          "type": "deduction",
+          "title": "NO LONG MARK",
+          "detail": "The long bag never touched the ground. What is inside?"
+        }
+      }
+    },
+    {
+      "missionId": "s10_ep09_m2",
+      "slot": "m2",
+      "placeId": "s10_rio.redeemer_terrace",
+      "puzzle": {
+        "paletteId": "witness_compare",
+        "surface": "mission",
+        "engineTable": "dialogues",
+        "missionType": "multipleChoice",
+        "answerSpec": {
+          "answer": "never",
+          "options": [
+            {
+              "id": "opened",
+              "label": "He opened it for his tripod",
+              "feedback": "Nobody saw that. Which two people say the same?"
+            },
+            {
+              "id": "never",
+              "label": "He never opened it"
+            },
+            {
+              "id": "belt",
+              "label": "He opened it at the top",
+              "feedback": "Sofia saw a little belt bag. Is that the long bag?"
+            }
+          ]
+        },
+        "assetNeeds": [
+          "s10_rio.asset.redeemer_terrace",
+          "s10_rio.asset.char_ana_base",
+          "s10_rio.asset.c09_lucio_base",
+          "s10_rio.asset.c09_sofia_base"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "Played as a talk (DialogueScene) on the terrace of Christ the Redeemer at sunrise (the place picture as background). Why now: at the forest stop the long bag never touched the ground; at the top Leo shoots the sunrise — did anyone see inside the bag?",
+          "Ana and Seu Lúcio (the train guard) agree: he never opened the long bag. Sofia, a tourist mum, saw him open a small bag on his belt (a different bag). Then: Ana says the long bag is longer than any tripod (used by the final).",
+          "The statue is only the background, shown with respect; nothing happens on it."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s10_ep09_c1",
+          "use": "textMention",
+          "note": "He never put the long bag down in the forest."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s10_ep09_c2",
+        "evidence": "s10_ep09_e2"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "comprehension",
+        "objective": "세 사람에게 같은 질문(Did he open his long bag?)을 하고 같은 말(He never opened it.)을 한 두 진술을 찾는다. 이어서 아나에게 가방의 길이를 듣는다.",
+        "skill": "sentenceMeaning",
+        "expressions": [
+          "He never opened it.",
+          "a little tripod from his pocket",
+          "longer than any tripod"
+        ]
+      },
+      "play": {
+        "title": "The Bag That Never Opens",
+        "location": "CHRIST THE REDEEMER",
+        "story": [
+          "The great statue opens its arms over Rio.",
+          "Clouds float far below. The sun comes up.",
+          "Leo takes photos. His long bag stays on his back."
+        ],
+        "letterIntro": "Your notes say:",
+        "letter": "Leo never put his long bag down.\nDid anybody see inside it?\nAsk each person the same questions.\nFind two people who say the same.",
+        "question": "Did Leo open his long black bag?",
+        "hints": [
+          "Ask all three people about the long bag.",
+          "One person talks about a different bag."
+        ],
+        "successMessage": "Two people agree: he never opened it!",
+        "transition": [
+          "Leo never opened the long bag.",
+          "He used a little tripod from his pocket.",
+          "\"That bag is longer than any tripod,\" says Ana."
+        ],
+        "mapX": 0.44,
+        "mapY": 0.56,
+        "clue": {
+          "title": "The Bag Never Opens",
+          "value": "NEVER OPENED · A LITTLE POCKET TRIPOD",
+          "note": "Leo never opens his long black bag. He uses a little tripod from his pocket.",
+          "symbol": "bag"
+        },
+        "evidence": {
+          "name": "Ana's Train Notes",
+          "icon": "letter",
+          "description": "Ana's ranger notebook from the train and the top.",
+          "inscription": "The long bag never opens. It is longer than any tripod."
+        },
+        "dialogue": {
+          "place": "CHRIST THE REDEEMER",
+          "background": "assets/seasons/season_10_rio/locations/redeemer_terrace.webp",
+          "goal": "Find out if Leo opened his long bag.",
+          "how": "Ask each person. Their answers go in your notes.",
+          "guide": "Talk to a person.",
+          "questions": [
+            {
+              "id": "open",
+              "text": "Did he open his long bag?"
+            },
+            {
+              "id": "use",
+              "text": "What did he use for photos?"
+            },
+            {
+              "id": "notice",
+              "text": "What did you notice?"
+            }
+          ],
+          "witnesses": [
+            {
+              "id": "ana",
+              "name": "Ana",
+              "title": "THE RANGER",
+              "portrait": "assets/seasons/season_10_rio/characters/ana_base.webp",
+              "description": "a ranger with binoculars",
+              "greeting": "I watched him all the way up.",
+              "answers": {
+                "open": {
+                  "line": "No. He never opened the long bag.",
+                  "thing": "he never opened it"
+                },
+                "use": {
+                  "line": "Two cameras and a tiny tripod.",
+                  "thing": "two cameras and a tiny tripod"
+                },
+                "notice": {
+                  "line": "That bag is longer than any tripod.",
+                  "thing": "longer than any tripod"
+                }
+              }
+            },
+            {
+              "id": "lucio",
+              "name": "Seu Lúcio",
+              "title": "THE TRAIN GUARD",
+              "portrait": "assets/seasons/season_10_rio/cases/case_09/lucio_base.webp",
+              "description": "a man in a red train cap",
+              "greeting": "Bom dia! The first train is my train.",
+              "answers": {
+                "open": {
+                  "line": "Never. Not on the train, not up here.",
+                  "thing": "he never opened it"
+                },
+                "use": {
+                  "line": "A little tripod from his pocket.",
+                  "thing": "a little tripod from his pocket"
+                },
+                "notice": {
+                  "line": "He held that bag like a baby!",
+                  "thing": "he held it close"
+                }
+              }
+            },
+            {
+              "id": "sofia",
+              "name": "Sofia",
+              "title": "A TOURIST MUM",
+              "portrait": "assets/seasons/season_10_rio/cases/case_09/sofia_base.webp",
+              "description": "a mum with a sun hat",
+              "greeting": "Hello! What a sunrise!",
+              "answers": {
+                "open": {
+                  "line": "Yes! He opened a little bag on his belt.",
+                  "thing": "a little bag on his belt"
+                },
+                "use": {
+                  "line": "Cameras. He took photos of my kids too!",
+                  "thing": "cameras"
+                },
+                "notice": {
+                  "line": "He said \"Smile!\" a lot.",
+                  "thing": "he said \"Smile!\""
+                }
+              }
+            }
+          ],
+          "deduction": {
+            "topic": "open",
+            "pair": [
+              "ana.open",
+              "lucio.open"
+            ],
+            "then": [
+              "ana.notice"
+            ],
+            "askLine": "Ask a question.",
+            "anotherLine": "Ask another person.",
+            "readyLine": "Compare two answers.",
+            "compareGoal": "Find two people who agree about the long bag.",
+            "compareHow": "Tap two answers to compare them.",
+            "matchLine": "Both say: he never opened it.",
+            "offTopicLine": "These answers are not about that.",
+            "checkLine": "Did he open the long bag? Look for it.",
+            "differentLine": "These two say different things.",
+            "retryLine": "Try another pair.",
+            "thenGoal": "What is odd about the bag? Find out.",
+            "thenHow": "Ask Ana what she noticed.",
+            "doneLine": "Never opened. Longer than any tripod.",
+            "notesLine": "Your witness notes are ready."
+          }
+        },
+        "discovery": {
+          "type": "clueFound",
+          "title": "NEVER OPENED",
+          "detail": "A long bag, never opened, longer than a tripod. What is in it?"
+        }
+      }
+    },
+    {
+      "missionId": "s10_ep09_m3",
+      "slot": "m3",
+      "placeId": "s10_rio.redeemer_terrace",
+      "puzzle": {
+        "paletteId": "picture_choice",
+        "surface": "mission",
+        "engineTable": null,
+        "missionType": "imageChoice",
+        "answerSpec": {
+          "answer": "star",
+          "options": [
+            {
+              "id": "plain",
+              "label": "A lighter blue lid, no sticker",
+              "feedback": "Ana saw a sticker. Read her words.",
+              "altText": "a round lighter blue lid with no sticker",
+              "picture": "assets/seasons/season_10_rio/cases/case_09/lid_plain.webp"
+            },
+            {
+              "id": "heart",
+              "label": "A blue lid with a gold heart sticker",
+              "feedback": "A gold sticker, yes. But is it a heart?",
+              "altText": "a round blue lid with a small gold heart sticker",
+              "picture": "assets/seasons/season_10_rio/cases/case_09/lid_heart.webp"
+            },
+            {
+              "id": "star",
+              "label": "A blue lid with a gold star sticker",
+              "altText": "a round blue lid with a small gold star sticker",
+              "picture": "assets/seasons/season_10_rio/cases/case_09/lid_star.webp"
+            },
+            {
+              "id": "cap",
+              "label": "A black lens cap",
+              "feedback": "Ana saw a blue lid. Is this blue?",
+              "altText": "a round black camera lens cap",
+              "picture": "assets/seasons/season_10_rio/cases/case_09/lens_cap.webp"
+            }
+          ]
+        },
+        "assetNeeds": [
+          "s10_rio.asset.c09_lid_plain",
+          "s10_rio.asset.c09_lid_heart",
+          "s10_rio.asset.c09_lid_star",
+          "s10_rio.asset.c09_lens_cap"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "A picture choice with names hidden: what Ana saw through her binoculars when the wind flapped the bag's side pocket open for a second. All four are round things the same size, seen close from the front on the same dark bag cloth: a lighter blue lid with no sticker; a blue lid with a small gold heart sticker; a blue lid with a small gold star sticker (right); a black lens cap. Told apart by the sticker's shape (star, heart, none) and the thing itself, never by colour alone.",
+          "Why now: Ana said the bag is longer than any tripod (M2 then); then the wind opens the pocket. Celeste says again (Case 01/02 facts in her own words) that Bia put a gold star sticker on the real tube's lid, and the second tube had none.",
+          "The right picture is e3's picture, drawn from objects/tube_with_sticker.webp."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s10_ep09_c2",
+          "use": "textMention",
+          "note": "The long bag never opens; it is longer than any tripod."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s10_ep09_c3",
+        "evidence": "s10_ep09_e3"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "application",
+        "objective": "아나의 말(A round blue lid. On it, a small gold star sticker.)을 읽고, 금색 별 스티커가 붙은 파란 뚜껑 그림을 고른다.",
+        "skill": "vocabulary",
+        "expressions": [
+          "a round blue lid",
+          "a small gold star sticker"
+        ]
+      },
+      "play": {
+        "title": "A Lid in the Pocket",
+        "location": "CHRIST THE REDEEMER",
+        "story": [
+          "A strong wind blows over the mountain.",
+          "The side pocket of Leo's bag flaps open!",
+          "Ana looks through her binoculars. Then it shuts."
+        ],
+        "letterIntro": "Ana and Celeste say:",
+        "letter": "Ana: \"I saw it for one second.\"\n\"A round blue lid. On it, a small gold star sticker.\"\nCeleste: \"Bia put a gold star sticker on our lid.\"\n\"The other tube had no sticker at all.\"",
+        "question": "Which one did Ana see in the pocket?",
+        "hints": [
+          "Ana saw a blue lid with a sticker.",
+          "What shape is the sticker? A star or a heart?"
+        ],
+        "successMessage": "A blue lid with a gold star sticker!",
+        "transition": [
+          "A blue lid with a gold star sticker.",
+          "That is our tube's lid!",
+          "Celeste holds her key on its ribbon. \"Minha estrela!\""
+        ],
+        "mapX": 0.44,
+        "mapY": 0.56,
+        "clue": {
+          "title": "Our Lid Is in His Bag",
+          "value": "A BLUE LID · A GOLD STAR STICKER",
+          "note": "Ana saw our lid in the pocket of Leo's bag. It has Bia's gold star sticker.",
+          "symbol": "gem"
+        },
+        "evidence": {
+          "name": "Our Lid in the Bag",
+          "icon": "gem",
+          "description": "The blue lid Ana saw in Leo's bag pocket.",
+          "inscription": "Bia's gold star sticker is on it."
+        },
+        "hideOptionNames": true,
+        "talk": {
+          "speaker": "celeste_moreira",
+          "portrait": "assets/seasons/season_10_rio/characters/celeste_base.webp",
+          "goal": "Think about the lid.",
+          "after": {
+            "lines": [
+              {
+                "by": "speaker",
+                "text": "Bia put that sticker on for luck."
+              },
+              {
+                "by": "speaker",
+                "text": "On Friday night, on our real tube."
+              },
+              {
+                "by": "speaker",
+                "text": "My star is in that bag!"
+              },
+              {
+                "by": "detective",
+                "text": "Then the flag rides with Leo."
+              }
+            ]
+          }
+        },
+        "discovery": {
+          "type": "evidenceFound",
+          "title": "OUR LID",
+          "detail": "Our real tube is inside Leo's long bag.",
+          "showEvidence": true
+        }
+      }
+    }
+  ],
+  "final": {
+    "missionId": "s10_ep09_final",
+    "slot": "final",
+    "placeId": "s10_rio.redeemer_terrace",
+    "puzzle": {
+      "paletteId": "picture_choice",
+      "surface": "finalMission",
+      "engineTable": null,
+      "missionType": "imageChoice",
+      "answerSpec": {
+        "answer": "our_tube",
+        "options": [
+          {
+            "id": "new_tube",
+            "label": "The new tube with the light lid",
+            "feedback": "Celeste has the new tube. Ana saw a star sticker.",
+            "altText": "a long blue tube with a plain lighter blue lid",
+            "picture": "assets/seasons/season_10_rio/objects/tube_no_sticker.webp"
+          },
+          {
+            "id": "our_tube",
+            "label": "Our old tube, with the star sticker",
+            "altText": "a long blue tube with a gold star sticker on its lid",
+            "picture": "assets/seasons/season_10_rio/objects/tube_with_sticker.webp"
+          },
+          {
+            "id": "practice",
+            "label": "The practice flag",
+            "feedback": "Celeste has the practice flag. Read the last line.",
+            "altText": "a blue flag with a flat printed star and no heart",
+            "picture": "assets/seasons/season_10_rio/objects/practice_flag.webp"
+          }
+        ]
+      },
+      "assetNeeds": [
+        "s10_rio.asset.tube_no_sticker",
+        "s10_rio.asset.tube_with_sticker",
+        "s10_rio.asset.practice_flag"
+      ],
+      "status": "awaitingAssets",
+      "notes": [
+        "A picture choice (names shown): what is inside Leo's long bag? The letter says the case's findings again: the bag never opens and is longer than any tripod (c2), his little tripod lives in his pocket (c2), and our lid with Bia's star sticker showed in the bag's pocket (c3). Celeste has the new tube and the practice flag (said in the letter, so nothing from two cases back is needed). Only our old tube with the star sticker fits; the Golden Star rides inside it. Was a text choice; made a picture choice for more hands-on play (rule 8) with the season's existing object pictures.",
+        "Ana: nobody may open a private bag without its owner; we must wait for it to leave his hands. Its transition is the 09→10 handoff: Leo says his next job is the Botanical Garden tomorrow (Saturday) morning; Ana works there on Saturdays and will watch him."
+      ]
+    },
+    "clueInputs": [
+      {
+        "ref": "s10_ep09_c1",
+        "use": "answerDerivation",
+        "note": "The bag never touched the ground."
+      },
+      {
+        "ref": "s10_ep09_c2",
+        "use": "answerDerivation",
+        "note": "Never opened; longer than any tripod."
+      },
+      {
+        "ref": "s10_ep09_c3",
+        "use": "answerDerivation",
+        "note": "In its pocket: our lid with the star sticker."
+      },
+      {
+        "ref": "s10_ep08_c2",
+        "use": "textMention",
+        "note": "The studio held the receipt, not the flag."
+      }
+    ],
+    "clueOutputs": {
+      "evidence": "s10_ep09_e4"
+    },
+    "learning": {
+      "dependency": "essential",
+      "level": "application",
+      "objective": "메모(The bag is longer than any tripod. In the bag's pocket: a blue lid with a star sticker.)를 읽고, 레우의 긴 가방 안에 든 것(별 스티커가 붙은 우리 통)을 그림에서 고른다.",
+      "skill": "sentenceMeaning",
+      "expressions": [
+        "longer than any tripod",
+        "in the bag's pocket"
+      ]
+    },
+    "play": {
+      "title": "What Is in the Long Bag?",
+      "location": "CHRIST THE REDEEMER",
+      "story": [
+        "Leo packs his little tripod in his pocket.",
+        "The long bag stays on his back.",
+        "Celeste looks at it. Her hands shake."
+      ],
+      "letterIntro": "Your notes:",
+      "letter": "Leo never opens his long bag.\nIt is longer than any tripod.\nHis little tripod lives in his pocket.\nIn the bag's pocket: a blue lid with a star sticker.\nCeleste has the new tube and the practice flag.",
+      "question": "What is inside Leo's long black bag?",
+      "hints": [
+        "Read about the lid in the bag's pocket.",
+        "Which tube has a star sticker on its lid?"
+      ],
+      "successMessage": "Our tube! The Golden Star rides in that bag!",
+      "transition": [
+        "The Golden Star rides in Leo's long bag.",
+        "Leo walks to the train. \"Tomorrow, the Botanical Garden!\"",
+        "Ana smiles. \"I work there on Saturdays.\"",
+        "\"I will watch him.\""
+      ],
+      "mapX": 0.44,
+      "mapY": 0.56,
+      "evidence": {
+        "name": "The Flag Is in the Long Black Bag",
+        "icon": "bag",
+        "description": "The real flag rides in Leo's long black bag.",
+        "inscription": "It never opens. It never leaves his back."
+      },
+      "hideOptionNames": false,
+      "ending": [
+        {
+          "by": "speaker",
+          "text": "My star is in that bag! Open it, Leo!",
+          "speaker": "celeste_moreira",
+          "portrait": "assets/seasons/season_10_rio/characters/celeste_base.webp"
+        },
+        {
+          "by": "speaker",
+          "text": "Nobody touches my bag! Smile!",
+          "speaker": "leo_vidal",
+          "portrait": "assets/seasons/season_10_rio/characters/leo_base.webp"
+        },
+        {
+          "by": "speaker",
+          "text": "We cannot open a private bag, Dona Celeste.",
+          "speaker": "ana_lima",
+          "portrait": "assets/seasons/season_10_rio/characters/ana_base.webp"
+        },
+        {
+          "by": "detective",
+          "text": "The flag is in his long black bag.",
+          "evidence": "s10_ep09_e4"
+        },
+        {
+          "by": "speaker",
+          "text": "Then we wait until it leaves his hands.",
+          "speaker": "ana_lima",
+          "portrait": "assets/seasons/season_10_rio/characters/ana_base.webp"
+        },
+        {
+          "by": "speaker",
+          "text": "Nossa! Does that bag ever leave him?",
+          "speaker": "duda_costa",
+          "portrait": "assets/seasons/season_10_rio/characters/duda_base.webp"
+        },
+        {
+          "by": "narrator",
+          "text": "Tomorrow, the Botanical Garden. Will Leo slip up?"
+        }
+      ]
+    }
+  },
+  "hook": "A toucan, a sunrise, and a bag that never opens.",
+  "learningGoal": {
+    "title": "Following traces, agreeing answers, shapes on a picture",
+    "titleKo": "흔적 따라가기·같은 진술 찾기·모양으로 그림 고르기"
+  },
+  "play": {
+    "objectives": [
+      "Find where Leo stood in the forest.",
+      "Find out if Leo opened his long bag.",
+      "Find what was in the bag's pocket.",
+      "Find where the Golden Star flag is."
+    ],
+    "intro": [
+      "Friday, before sunrise. The air is cool.",
+      "Leo planned the swap. Now, where is the flag?",
+      "Not in his studio. Only one thing never leaves him.",
+      "His long black bag.",
+      "Today Leo shoots the sunrise at Christ the Redeemer.",
+      "The red train climbs through the Tijuca forest.",
+      "Duda waves. \"My cousin Ana is a ranger. She can help!\""
+    ],
+    "caseSummary": "On Friday, Leo took the red train up the mountain. In the Tijuca forest, he used a little tripod. His long bag never touched the mud. At the top, he never opened it. The bag is longer than any tripod. The wind opened its pocket. Ana saw our lid with Bia's gold star sticker. The flag is in Leo's bag.",
+    "place": "CHRIST THE REDEEMER",
+    "keyWords": [
+      "train",
+      "tripod",
+      "bag",
+      "lid",
+      "sticker"
+    ],
+    "glossary": {
+      "train": "기차",
+      "red": "빨간색",
+      "climbs": "올라가다",
+      "rainforest": "열대 우림",
+      "forest": "숲",
+      "tijuca": "치주카(숲 이름)",
+      "green": "초록색",
+      "toucan": "투칸(부리가 큰 새)",
+      "monkey": "원숭이",
+      "monkeys": "원숭이들",
+      "fern": "고사리",
+      "mud": "진흙",
+      "soft": "부드러운",
+      "hole": "구멍",
+      "holes": "구멍들",
+      "tiny": "아주 작은",
+      "tripod": "삼각대",
+      "pocket": "주머니",
+      "lens": "렌즈",
+      "cap": "뚜껑; 모자",
+      "boot": "부츠",
+      "prints": "자국들",
+      "fresh": "새로 생긴",
+      "rock": "바위",
+      "waterfall": "폭포",
+      "bench": "긴 의자",
+      "station": "역",
+      "stop": "정류장; 멈추다",
+      "trace": "흔적",
+      "traces": "흔적들",
+      "mark": "자국",
+      "marks": "자국들",
+      "touched": "닿았다",
+      "ground": "땅",
+      "stood": "서 있었다(stand의 과거)",
+      "stand": "서다",
+      "statue": "조각상",
+      "arms": "팔",
+      "clouds": "구름",
+      "float": "떠다니다",
+      "sunrise": "해돋이",
+      "sun": "해",
+      "mountain": "산",
+      "terrace": "테라스",
+      "christ": "그리스도(Christ the Redeemer 예수상)",
+      "redeemer": "구원자(Christ the Redeemer 예수상)",
+      "ranger": "공원 관리인",
+      "cousin": "사촌",
+      "binoculars": "쌍안경",
+      "guard": "안내원, 경비원",
+      "tourist": "관광객",
+      "mum": "엄마",
+      "belt": "허리띠",
+      "hat": "모자",
+      "wind": "바람",
+      "strong": "강한",
+      "blows": "불다",
+      "flaps": "펄럭이다",
+      "flapped": "펄럭였다",
+      "shuts": "닫히다",
+      "second": "1초; 두 번째의",
+      "lid": "뚜껑",
+      "round": "둥근",
+      "sticker": "스티커",
+      "gold": "금색",
+      "star": "별",
+      "heart": "하트",
+      "shape": "모양",
+      "lighter": "더 연한",
+      "luck": "행운",
+      "tube": "긴 통",
+      "flag": "깃발",
+      "golden": "황금빛의",
+      "bag": "가방",
+      "long": "긴",
+      "longer": "더 긴",
+      "private": "개인의",
+      "wait": "기다리다",
+      "hands": "손",
+      "packs": "챙겨 넣다",
+      "shake": "떨리다",
+      "held": "잡았다(hold의 과거)",
+      "holds": "잡다; 담고 있다",
+      "baby": "아기",
+      "close": "가까이",
+      "ribbon": "리본",
+      "key": "열쇠",
+      "rides": "타고 가다",
+      "slip": "실수하다(slip up)",
+      "palms": "야자나무들",
+      "botanical": "식물의(Botanical Garden 식물원)",
+      "garden": "정원",
+      "studio": "작업실",
+      "receipt": "영수증",
+      "swap": "바꿔치기",
+      "photos": "사진들",
+      "photo": "사진",
+      "cameras": "카메라들",
+      "kids": "아이들",
+      "notice": "알아차리다",
+      "noticed": "알아차렸다",
+      "inside": "안에",
+      "anybody": "누구든",
+      "never": "한 번도 ~않다",
+      "opened": "열었다",
+      "open": "열다",
+      "saw": "보았다(see의 과거)",
+      "got": "내렸다(got off 내리다)",
+      "took": "찍었다(take의 과거)",
+      "put": "놓았다(put의 과거)",
+      "said": "말했다(say의 과거)",
+      "lies": "놓여 있다",
+      "lead": "이어지다",
+      "leave": "남기다; 떠나다",
+      "leaves": "남기다; 떠나다",
+      "odd": "이상한",
+      "agree": "의견이 같다",
+      "match": "맞다",
+      "cool": "시원한",
+      "air": "공기",
+      "hour": "시간",
+      "ago": "전에",
+      "friday": "금요일",
+      "saturday": "토요일",
+      "saturdays": "토요일마다",
+      "tomorrow": "내일",
+      "today": "오늘",
+      "watch": "지켜보다",
+      "watched": "지켜보았다",
+      "nossa": "우와!(포르투갈어)",
+      "bom": "좋은(Bom dia! 좋은 아침!)",
+      "dia": "날(Bom dia! 좋은 아침!)",
+      "minha": "나의(포르투갈어, Minha estrela! 나의 별!)",
+      "estrela": "별(포르투갈어)",
+      "dona": "도나(여성을 높여 부르는 말)",
+      "seu": "세우(남성을 높여 부르는 말)",
+      "sofia": "소피아(이름)",
+      "ana": "아나(이름)",
+      "leo": "레우(이름)",
+      "celeste": "셀레스치(이름)",
+      "duda": "두다(이름)",
+      "bia": "비아(이름)",
+      "rio": "리우",
+      "smile": "웃다",
+      "nobody": "아무도 ~않다",
+      "touches": "만지다",
+      "secret": "비밀",
+      "casa": "집(Casa Folia 가게 이름)",
+      "folia": "축제 소동(Casa Folia 가게 이름)",
+      "urca": "우르카(언덕)",
+      "hill": "언덕",
+      "thursday": "목요일",
+      "notes": "메모",
+      "shapes": "모양들",
+      "picture": "그림",
+      "hides": "숨기다",
+      "shoots": "(사진을) 찍다",
+      "stopped": "멈췄다",
+      "sold": "팔았다(sell의 과거)",
+      "planned": "계획했다",
+      "notebook": "수첩",
+      "follow": "따라가다",
+      "through": "~을 통과하여",
+      "below": "아래에",
+      "cannot": "~할 수 없다",
+      "ever": "언제든, 한 번이라도",
+      "lot": "많이(a lot)",
+      "meet": "만나다",
+      "live": "살다",
+      "great": "거대한, 멋진",
+      "witness": "목격자",
+      "compare": "비교하다",
+      "different": "다른",
+      "real": "진짜의",
+      "far": "멀리",
+      "water": "물"
+    }
+  },
+  "notes": [
+    "Season 10 Case 09 (planned, not generated). Facts from CASE_CONTRACT.md: Leo's long black tripod bag never opens after Saturday; he uses a little pocket tripod; inside it is the school's real tube with Bia's gold star sticker on its lid, holding the real flag. Ana Lima (Duda's cousin, park ranger) comes in.",
+    "Gives: c1 HE NEVER PUT THE BAG DOWN (M1), c2 THE BAG NEVER OPENS (M2), c3 OUR LID IS IN HIS BAG (M3); e1 Three Little Holes (objects/ev_tripod_holes.webp), e2 Ana's Train Notes (objects/ev_ana_train_notes.webp), e3 Our Lid in the Bag (cases/case_09/lid_star.webp), e4 The Flag Is in the Long Black Bag (objects/ev_bag_flag.webp).",
+    "Takes from Case 08 only: e4 (Leo planned it; the long bag), c2 (the studio held the receipt, not the flag). The gold star sticker (Cases 01/02) is said again by Celeste in M3's letter.",
+    "Contract note: the final is text_choice (the contract's \"word_entry-free\" was a slip).",
+    "Previous → why here → next: Leo planned it but the flag was not in his studio, and he shoots the sunrise at Christ the Redeemer → we ride the red train through the Tijuca forest with ranger Ana, read the mud where he stood and ask at the top about his bag → the flag is in his long bag, which we may not open; his next job is the Botanical Garden tomorrow, where Ana works on Saturdays (Case 10).",
+    "Rio culture in the play: the red Corcovado train, the Tijuca rainforest (toucans, monkeys, ferns), Christ the Redeemer above the clouds (shown with respect, only as the place), \"Bom dia\", \"Nossa!\", \"Minha estrela!\"."
+  ]
+}

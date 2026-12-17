@@ -1,0 +1,335 @@
+[
+  {
+    "assetId": "s10_rio.asset.c11_gate_explore",
+    "type": "scene",
+    "use": "puzzle",
+    "subject": "s10_rio.c11_gate_explore",
+    "caseIds": [
+      "s10_ep11"
+    ],
+    "description": "M1's look round at the press gate: the rules board, the stadium wall, the snack cart, the fans, the way in.",
+    "prompt": "Outside the great round Maracanã football stadium on a sunny match afternoon. On the left (6 to 24 percent of the width, 40 to 86 percent of the height), a big blank board on a metal stand by a press gate. In the middle back (34 to 66 percent of the width, 12 to 50 percent of the height), the curved wall of the stadium with a closed press gate. Lower middle (36 to 60 percent of the width, 58 to 92 percent of the height), a small snack cart with paper bags of round biscuits. On the right (70 to 94 percent of the width, 46 to 90 percent of the height), happy fans far away waving red, black, green and white flags. A path to the stadium door far right (88 to 99 percent of the width, 20 to 55 percent of the height). No text anywhere: the board is blank, no logos.",
+    "stylePreset": "rio_scene",
+    "width": 1536,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_10_rio/cases/case_11/gate_explore.webp",
+    "references": [
+      "s10_rio.asset.maracana_gate"
+    ],
+    "status": "planned",
+    "notes": [
+      "UNMEASURED: the areas in the plan are where this prompt puts things; measure them on the made picture. guideAt [760,560] must be on the open ground."
+    ]
+  },
+  {
+    "assetId": "s10_rio.asset.c11_door_bag",
+    "type": "scene",
+    "use": "puzzle",
+    "subject": "s10_rio.c11_door_bag",
+    "caseIds": [
+      "s10_ep11"
+    ],
+    "description": "M1 choice (right): the blue door with the white bag sign.",
+    "prompt": "A blue metal door under concrete stadium stands, a small white sign on it with a simple drawing of a bag (a picture only, no words), a bare light above. No text.",
+    "stylePreset": "rio_scene",
+    "width": 1536,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_10_rio/cases/case_11/door_bag.webp",
+    "references": [],
+    "status": "planned"
+  },
+  {
+    "assetId": "s10_rio.asset.c11_door_ball",
+    "type": "scene",
+    "use": "puzzle",
+    "subject": "s10_rio.c11_door_ball",
+    "caseIds": [
+      "s10_ep11"
+    ],
+    "description": "M1 choice (wrong): a blue door with a football sign (blue, but no bag).",
+    "prompt": "A blue metal door under concrete stadium stands, a small white sign on it with a simple drawing of a football (a picture only, no words), a bare light above. No text.",
+    "stylePreset": "rio_scene",
+    "width": 1536,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_10_rio/cases/case_11/door_ball.webp",
+    "references": [
+      "s10_rio.asset.c11_door_bag"
+    ],
+    "status": "planned"
+  },
+  {
+    "assetId": "s10_rio.asset.c11_door_red",
+    "type": "scene",
+    "use": "puzzle",
+    "subject": "s10_rio.c11_door_red",
+    "caseIds": [
+      "s10_ep11"
+    ],
+    "description": "M1 choice (wrong): a red door with a bag sign (a bag, but not blue).",
+    "prompt": "A red metal door under concrete stadium stands, a small white sign on it with a simple drawing of a bag (a picture only, no words), a bare light above. No text.",
+    "stylePreset": "rio_scene",
+    "width": 1536,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_10_rio/cases/case_11/door_red.webp",
+    "references": [
+      "s10_rio.asset.c11_door_bag"
+    ],
+    "status": "planned"
+  },
+  {
+    "assetId": "s10_rio.asset.c11_marta_base",
+    "type": "character",
+    "use": "puzzle",
+    "subject": "s10_rio.marta",
+    "caseIds": [
+      "s10_ep11"
+    ],
+    "description": "Marta, the bag room keeper (not a season character): M2 witness.",
+    "prompt": "Marta, a Brazilian woman of about fifty, short curly grey hair, reading glasses on a cord, a dark blue stadium staff jacket, a pencil behind her ear, a small stack of numbered tickets (blank) in her hand.",
+    "stylePreset": "character",
+    "width": 1024,
+    "height": 1536,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_10_rio/characters/marta_base.webp",
+    "references": [],
+    "status": "planned",
+    "pose": "base",
+    "notes": [
+      "Made up. A witness of s10_ep11 who is not a season character, so has a portrait of their own."
+    ]
+  },
+  {
+    "assetId": "s10_rio.asset.c11_lia_base",
+    "type": "character",
+    "use": "puzzle",
+    "subject": "s10_rio.lia",
+    "caseIds": [
+      "s10_ep11"
+    ],
+    "description": "Lia, a TV camerawoman (not a season character): M2 witness.",
+    "prompt": "Lia, a Brazilian woman of about thirty, a ponytail of straight black hair, a black T-shirt and vest with many pockets, a big TV video camera on her shoulder, a press pass (blank) on a cord.",
+    "stylePreset": "character",
+    "width": 1024,
+    "height": 1536,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_10_rio/characters/lia_base.webp",
+    "references": [],
+    "status": "planned",
+    "pose": "base",
+    "notes": [
+      "Made up. A witness of s10_ep11 who is not a season character, so has a portrait of their own."
+    ]
+  },
+  {
+    "assetId": "s10_rio.asset.c11_sergio_base",
+    "type": "character",
+    "use": "puzzle",
+    "subject": "s10_rio.sergio",
+    "caseIds": [
+      "s10_ep11"
+    ],
+    "description": "Sérgio, stadium guard and Ana's brother (not a season character): M2 witness.",
+    "prompt": "Sérgio, a Brazilian man of about thirty-eight, tan skin, short black hair, Ana the ranger's brother, a friendly calm face, a yellow stadium guard vest over a white shirt, a small radio on his belt.",
+    "stylePreset": "character",
+    "width": 1024,
+    "height": 1536,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_10_rio/characters/sergio_base.webp",
+    "references": [],
+    "status": "planned",
+    "pose": "base",
+    "notes": [
+      "Made up. A witness of s10_ep11 who is not a season character, so has a portrait of their own."
+    ]
+  },
+  {
+    "assetId": "s10_rio.asset.c11_bag_search",
+    "type": "scene",
+    "use": "puzzle",
+    "subject": "s10_rio.c11_bag_search",
+    "caseIds": [
+      "s10_ep11"
+    ],
+    "description": "M3's search: Marta's bag room with four empty places for the four bags.",
+    "prompt": "A long dim bag room under the concrete stands of a football stadium, seen from the counter. Upper left (8 to 40 percent of the width, 10 to 40 percent of the height), a top shelf with an empty space in the middle and a round wall clock with no numbers above it. Lower left (6 to 40 percent of the width, 62 to 92 percent of the height), a bottom shelf with an empty space. Middle front (44 to 70 percent of the width, 60 to 96 percent of the height), a wooden counter with a bell on it and an empty dark space under it. Right (76 to 96 percent of the width, 20 to 92 percent of the height), the inside of a door, with an empty floor space next to it. Other shelves have a few plain boxes. One dim lamp, quiet, never scary. No text, numbers or labels.",
+    "stylePreset": "rio_scene",
+    "width": 1536,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_10_rio/cases/case_11/bag_search.webp",
+    "references": [
+      "s10_rio.asset.maracana_bag_room"
+    ],
+    "status": "planned",
+    "notes": [
+      "UNMEASURED: the areas in the plan are where this prompt puts things; measure them on the made picture. The four bags are laid in as cut-outs."
+    ]
+  },
+  {
+    "assetId": "s10_rio.asset.c11_find_black_bag",
+    "type": "object",
+    "use": "puzzle",
+    "subject": "s10_rio.c11_find_black_bag",
+    "caseIds": [
+      "s10_ep11"
+    ],
+    "description": "M3 find (ticket 18): Leo's long black bag.",
+    "prompt": "A long black zipped tripod bag lying on its side, a small plain white paper ticket tied to its handle with string. Alone on a plain flat pure white background with nothing else in the picture, the whole thing inside the frame with a clear white margin all round, a thin dark outline around it. No letters or numbers.",
+    "stylePreset": "object",
+    "width": 1024,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_10_rio/cases/case_11/find_black_bag.webp",
+    "references": [
+      "s10_rio.asset.tripod_bag"
+    ],
+    "status": "planned",
+    "notes": [
+      "Trim to the object; the background is cut away after making."
+    ]
+  },
+  {
+    "assetId": "s10_rio.asset.c11_find_camera_case",
+    "type": "object",
+    "use": "puzzle",
+    "subject": "s10_rio.c11_find_camera_case",
+    "caseIds": [
+      "s10_ep11"
+    ],
+    "description": "M3 find (ticket 17): Lia's silver camera case.",
+    "prompt": "A silver metal camera case with a black handle, a small plain white paper ticket tied to the handle. Alone on a plain flat pure white background with nothing else in the picture, the whole thing inside the frame with a clear white margin all round, a thin dark outline around it. No letters or numbers.",
+    "stylePreset": "object",
+    "width": 1024,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_10_rio/cases/case_11/find_camera_case.webp",
+    "references": [],
+    "status": "planned",
+    "notes": [
+      "Trim and cut out after making."
+    ]
+  },
+  {
+    "assetId": "s10_rio.asset.c11_find_drum_case",
+    "type": "object",
+    "use": "puzzle",
+    "subject": "s10_rio.c11_find_drum_case",
+    "caseIds": [
+      "s10_ep11"
+    ],
+    "description": "M3 find (ticket 16): a red drum case.",
+    "prompt": "A round red drum case with a black strap, a small plain white paper ticket tied to the strap. Alone on a plain flat pure white background with nothing else in the picture, the whole thing inside the frame with a clear white margin all round, a thin dark outline around it. No letters or numbers.",
+    "stylePreset": "object",
+    "width": 1024,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_10_rio/cases/case_11/find_drum_case.webp",
+    "references": [],
+    "status": "planned",
+    "notes": [
+      "Trim and cut out after making."
+    ]
+  },
+  {
+    "assetId": "s10_rio.asset.c11_find_green_bag",
+    "type": "object",
+    "use": "puzzle",
+    "subject": "s10_rio.c11_find_green_bag",
+    "caseIds": [
+      "s10_ep11"
+    ],
+    "description": "M3 find (ticket 19): a long green bag (long, but green).",
+    "prompt": "A long dark green zipped sports bag lying on its side, a small plain white paper ticket tied to its handle. Alone on a plain flat pure white background with nothing else in the picture, the whole thing inside the frame with a clear white margin all round, a thin dark outline around it. No letters or numbers.",
+    "stylePreset": "object",
+    "width": 1024,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_10_rio/cases/case_11/find_green_bag.webp",
+    "references": [],
+    "status": "planned",
+    "notes": [
+      "Trim and cut out after making."
+    ]
+  },
+  {
+    "assetId": "s10_rio.asset.ev_press_rules",
+    "type": "document",
+    "use": "puzzle",
+    "subject": "s10_ep11_e1",
+    "caseIds": [
+      "s10_ep11"
+    ],
+    "description": "e1's card picture: the press rules board (the game writes the rules).",
+    "prompt": "A blank white rules board on a metal stand with a small drawing of a camera and a small drawing of a bag at the top, empty lines below, by a stadium wall. Plain light background. No letters or numbers.",
+    "stylePreset": "object",
+    "width": 1024,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_10_rio/objects/press_rules.webp",
+    "references": [],
+    "status": "planned"
+  },
+  {
+    "assetId": "s10_rio.asset.ev_ticket_18",
+    "type": "object",
+    "use": "puzzle",
+    "subject": "s10_ep11_e2",
+    "caseIds": [
+      "s10_ep11"
+    ],
+    "description": "e2's card picture: ticket 18 (no number drawn; the game writes 18).",
+    "prompt": "One small plain white paper bag ticket with a hole and a loop of string, the number space blank, lying on a wooden counter next to a small silver bell. Plain light background. No letters or numbers.",
+    "stylePreset": "object",
+    "width": 1024,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_10_rio/objects/ticket_18.webp",
+    "references": [],
+    "status": "planned"
+  },
+  {
+    "assetId": "s10_rio.asset.ev_bag_18",
+    "type": "object",
+    "use": "puzzle",
+    "subject": "s10_ep11_e3",
+    "caseIds": [
+      "s10_ep11"
+    ],
+    "description": "e3's card picture: bag 18 on the top shelf.",
+    "prompt": "A long black zipped tripod bag lying on a metal shelf under a round wall clock with no numbers, a small plain white ticket tied to its handle. Plain light background. No letters or numbers.",
+    "stylePreset": "object",
+    "width": 1024,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_10_rio/objects/bag_18.webp",
+    "references": [
+      "s10_rio.asset.tripod_bag"
+    ],
+    "status": "planned"
+  },
+  {
+    "assetId": "s10_rio.asset.ev_confession",
+    "type": "object",
+    "use": "puzzle",
+    "subject": "s10_ep11_e4",
+    "caseIds": [
+      "s10_ep11"
+    ],
+    "description": "e4's card picture: Leo's confession, the open bag with the school's tube.",
+    "prompt": "A long black tripod bag lying open, and inside it a long royal-blue cardboard tube with a black strap whose round blue lid has one small shiny gold star sticker; the lid is off and a corner of royal-blue silk with gold fringe peeks out. Plain light background. No letters or numbers.",
+    "stylePreset": "object",
+    "width": 1024,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_10_rio/objects/confession.webp",
+    "references": [
+      "s10_rio.asset.tripod_bag",
+      "s10_rio.asset.tube_with_sticker"
+    ],
+    "status": "planned"
+  }
+]

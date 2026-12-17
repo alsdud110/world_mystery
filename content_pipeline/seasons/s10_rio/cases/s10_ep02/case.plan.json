@@ -1,0 +1,1117 @@
+{
+  "schemaVersion": 1,
+  "caseId": "s10_ep02",
+  "seasonId": "s10_rio",
+  "number": 2,
+  "actId": "act1",
+  "title": "Marmosets at Urca Hill",
+  "synopsis": [
+    "Kauã's marmoset photos show the bench.",
+    "Between two photos, the tube changed!"
+  ],
+  "goal": "Find out what happened to the tube on the bench.",
+  "characters": [
+    "duda_costa",
+    "celeste_moreira",
+    "tiao_alves",
+    "leo_vidal",
+    "kaua_silva"
+  ],
+  "locations": [
+    "sugarloaf"
+  ],
+  "missions": [
+    {
+      "missionId": "s10_ep02_m1",
+      "slot": "m1",
+      "placeId": "s10_rio.urca_terrace",
+      "puzzle": {
+        "paletteId": "spot_difference",
+        "surface": "mission",
+        "engineTable": "compares",
+        "missionType": "spotDifferences",
+        "answerSpec": {
+          "answer": "sticker,strap,paper",
+          "options": [
+            {
+              "id": "sticker",
+              "label": "The star sticker on the lid is gone"
+            },
+            {
+              "id": "strap",
+              "label": "The strap hangs down now"
+            },
+            {
+              "id": "paper",
+              "label": "A little white paper lies under the bench"
+            }
+          ]
+        },
+        "assetNeeds": [
+          "s10_rio.asset.c02_photo_0936",
+          "s10_rio.asset.c02_photo_0946"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "Spot the difference (CompareScene): two of Kauã's phone photos of the marmosets, the bench behind them. 9:40: our tube, a gold star sticker on its lid, the strap on top, nothing under the bench. 9:45: a lighter plain lid, the strap hanging down, a little white paper on the leaf under the bench. The marmosets stay the same (a tap on them is never wrong).",
+          "Why here: Case 01 ended with the tube alone on this bench 9:35–9:50, and Kauã said his marmoset photos show the bench.",
+          "The white paper (the price sticker) is what M2 goes to look for."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s10_ep01_e4",
+          "use": "textMention",
+          "note": "The tube lay alone on this bench, 9:35 to 9:50."
+        },
+        {
+          "ref": "s10_ep01_c3",
+          "use": "textMention",
+          "note": "Alone on the bench at Urca Hill."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s10_ep02_c1",
+        "evidence": "s10_ep02_e1"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "comprehension",
+        "objective": "9시 36분과 9시 46분 사진을 비교해 바뀐 세 곳(사라진 금별 스티커, 늘어진 끈, 벤치 밑 흰 종이)을 찾는다.",
+        "skill": "vocabulary",
+        "expressions": [
+          "five minutes later",
+          "is gone",
+          "hangs down",
+          "under the bench"
+        ]
+      },
+      "play": {
+        "title": "Five Minutes on the Bench",
+        "location": "URCA HILL TERRACE",
+        "story": [
+          "The tube lay alone here, from 9:35 to 9:50.",
+          "Kauã scrolls through his marmoset photos.",
+          "\"Look! The bench is behind the monkeys!\""
+        ],
+        "letterIntro": "Kauã says:",
+        "letter": "Here are two of my photos.\nThe first is at 9:40 AM.\nThe second is at 9:45 AM.\nThe marmosets did not move much.\nLook at the tube and the bench.\nFind every change.",
+        "question": "What changed in five minutes?",
+        "hints": [
+          "Look at the lid. Then the strap. Then under the bench.",
+          "Check one part at a time. Is it the same in the first photo?"
+        ],
+        "successMessage": "You found all three changes!",
+        "transition": [
+          "At 9:40 the star sticker was there. At 9:45, gone.",
+          "And a little white paper lay under the bench.",
+          "\"Our tube changed right here,\" Duda whispers."
+        ],
+        "mapX": 0.81,
+        "mapY": 0.62,
+        "clue": {
+          "title": "Changed Between 9:40 and 9:45",
+          "value": "9:40 GOLD STAR · 9:45 NO STAR",
+          "note": "At 9:40 our tube had Bia's star sticker. At 9:45 the tube on the bench did not.",
+          "symbol": "frame"
+        },
+        "evidence": {
+          "name": "Kauã's Bench Photos",
+          "icon": "frame",
+          "description": "Two photos of the marmosets. Behind them, the bench and the tube.",
+          "inscription": "9:40 AM and 9:45 AM."
+        },
+        "compare": {
+          "before": {
+            "file": "assets/seasons/season_10_rio/cases/case_02/photo_0936.webp"
+          },
+          "after": {
+            "file": "assets/seasons/season_10_rio/cases/case_02/photo_0946.webp"
+          },
+          "pixels": {
+            "width": 1536,
+            "height": 1024
+          },
+          "beforeLabel": "9:40 AM",
+          "afterLabel": "9:45 AM",
+          "task": "Tap every change in the second photo.",
+          "missLine": "This is the same as the first photo. Look again.",
+          "changes": [
+            {
+              "optionId": "sticker",
+              "area": [
+                320,
+                540,
+                480,
+                680
+              ],
+              "found": "The star sticker on the lid is gone!",
+              "checklist": "The sticker is gone."
+            },
+            {
+              "optionId": "strap",
+              "area": [
+                610,
+                610,
+                900,
+                800
+              ],
+              "found": "The strap hangs down now!",
+              "checklist": "The strap hangs down."
+            },
+            {
+              "optionId": "paper",
+              "area": [
+                990,
+                810,
+                1160,
+                930
+              ],
+              "found": "A little white paper under the bench!",
+              "checklist": "A paper under the bench."
+            }
+          ]
+        },
+        "talk": {
+          "speaker": "kaua_silva",
+          "portrait": "assets/seasons/season_10_rio/characters/kaua_base.webp",
+          "goal": "Look at the photos.",
+          "before": {
+            "lines": [
+              {
+                "by": "speaker",
+                "text": "I love the marmosets. I took lots of photos!"
+              },
+              {
+                "by": "speaker",
+                "text": "Look, our bench is right behind them."
+              },
+              {
+                "by": "detective",
+                "text": "Then your photos saw the tube too."
+              }
+            ]
+          },
+          "after": {
+            "lines": [
+              {
+                "by": "speaker",
+                "text": "Someone changed our tube! Behind my monkeys!"
+              },
+              {
+                "by": "detective",
+                "text": "And dropped a little paper. Let's find it."
+              }
+            ]
+          }
+        },
+        "discovery": {
+          "type": "deduction",
+          "title": "OUR TUBE CHANGED",
+          "detail": "Between 9:40 and 9:45, our tube changed. How?"
+        }
+      }
+    },
+    {
+      "missionId": "s10_ep02_m2",
+      "slot": "m2",
+      "placeId": "s10_rio.urca_terrace",
+      "puzzle": {
+        "paletteId": "scene_explore_choose",
+        "surface": "mission",
+        "engineTable": "explores",
+        "missionType": "multipleChoice",
+        "answerSpec": {
+          "answer": "sun",
+          "options": [
+            {
+              "id": "moon",
+              "label": "The shop with a silver moon mask",
+              "feedback": "A moon is not a sun. Read the sticker again."
+            },
+            {
+              "id": "sun",
+              "label": "The shop with a big gold sun mask"
+            },
+            {
+              "id": "fan",
+              "label": "The shop with a gold feather fan",
+              "feedback": "Gold, yes. But is a fan a mask? Read the sticker."
+            }
+          ]
+        },
+        "assetNeeds": [
+          "s10_rio.asset.c02_terrace_explore",
+          "s10_rio.asset.c02_shop_moon",
+          "s10_rio.asset.c02_shop_sun",
+          "s10_rio.asset.c02_shop_fan"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "Played as a look round (ExploreScene) at the Urca Hill terrace: the little white paper under the bench (Kauã's 9:45 photo) is the document, a Casa Folia price sticker. Once read, the big map board opens the choice: three Carnival shop fronts; the sticker says \"under the big gold sun mask\".",
+          "The three shop fronts are the same view; they differ only by the thing over the door (gold sun mask, silver moon mask, gold feather fan). Told apart by the sticker's words, never by colour alone.",
+          "Note spots: the bench, the kiosk (Seu Zé), the railing with the \"Please do not feed the marmosets\" sign, the bathroom door.",
+          "Why here: M1 showed a little white paper under the bench at 9:45. The swapper peeled it off the new tube."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s10_ep02_c1",
+          "use": "textMention",
+          "note": "A little white paper appeared under the bench at 9:45."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s10_ep02_c2",
+        "evidence": "s10_ep02_e2"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "application",
+        "objective": "가격 스티커(Find us under the big gold sun mask!)를 읽고, 세 가게 앞모습 중 금빛 해 가면이 걸린 가게를 고른다.",
+        "skill": "sentenceMeaning",
+        "expressions": [
+          "find us under",
+          "a big gold sun mask",
+          "price sticker"
+        ]
+      },
+      "play": {
+        "title": "The Paper Under the Bench",
+        "location": "URCA HILL TERRACE",
+        "story": [
+          "In the photo, a white paper lay under the bench.",
+          "Is it still here? You look around the terrace.",
+          "A marmoset watches you from the railing."
+        ],
+        "letterIntro": "The little paper says:",
+        "letter": "CASA FOLIA\nSaara Market, downtown Rio\nLong blue flag tube\nFind us under the big gold sun mask!",
+        "question": "Which shop is Casa Folia?",
+        "hints": [
+          "Find the little paper by the bench first. Then tap the map board.",
+          "Not a moon, not a fan. What is over Casa Folia's door?"
+        ],
+        "successMessage": "The shop with the gold sun mask!",
+        "transition": [
+          "It is a price sticker from a new tube.",
+          "Someone peeled it off and dropped it.",
+          "\"So someone brought that new tube here,\" says Duda."
+        ],
+        "mapX": 0.81,
+        "mapY": 0.62,
+        "clue": {
+          "title": "Casa Folia, Saara Market",
+          "value": "UNDER THE GOLD SUN MASK",
+          "note": "The new tube came from Casa Folia. It is in the Saara market, downtown.",
+          "symbol": "mask"
+        },
+        "evidence": {
+          "name": "The Price Sticker",
+          "icon": "ticket",
+          "description": "A price sticker from under the bench. Someone peeled it off a new tube.",
+          "inscription": "Casa Folia, Saara Market. Long blue flag tube."
+        },
+        "explore": {
+          "picture": {
+            "file": "assets/seasons/season_10_rio/cases/case_02/terrace_explore.webp",
+            "pixels": {
+              "width": 1536,
+              "height": 1024
+            }
+          },
+          "place": "Urca Hill terrace",
+          "task": "Look around the bench. Find the little paper.",
+          "nextTask": "Now tap the map board.",
+          "missLine": "Nothing here. Find the little paper first.",
+          "guideAt": [
+            770,
+            60
+          ],
+          "spots": [
+            {
+              "id": "sticker",
+              "kind": "document",
+              "title": "A LITTLE PAPER",
+              "label": "A paper on a leaf under the bench",
+              "areas": [
+                [
+                  650,
+                  790,
+                  810,
+                  910
+                ]
+              ],
+              "mark": [
+                730,
+                850
+              ]
+            },
+            {
+              "id": "bench",
+              "kind": "note",
+              "title": "THE BENCH",
+              "label": "The long bench",
+              "areas": [
+                [
+                  440,
+                  600,
+                  640,
+                  780
+                ],
+                [
+                  820,
+                  600,
+                  990,
+                  780
+                ]
+              ],
+              "mark": [
+                540,
+                680
+              ],
+              "line": "Our tube lay here, alone, from 9:35 to 9:50."
+            },
+            {
+              "id": "kiosk",
+              "kind": "note",
+              "title": "THE KIOSK",
+              "label": "A fruit kiosk",
+              "areas": [
+                [
+                  1040,
+                  260,
+                  1510,
+                  800
+                ]
+              ],
+              "mark": [
+                1270,
+                520
+              ],
+              "line": "Seu Zé's kiosk. Açaí and coconut water!"
+            },
+            {
+              "id": "railing",
+              "kind": "note",
+              "title": "THE RAILING",
+              "label": "Marmosets on the railing",
+              "areas": [
+                [
+                  40,
+                  120,
+                  620,
+                  480
+                ]
+              ],
+              "mark": [
+                330,
+                300
+              ],
+              "line": "A sign says: Please do not feed the marmosets."
+            },
+            {
+              "id": "door",
+              "kind": "note",
+              "title": "THE BATHROOM",
+              "label": "A small door",
+              "areas": [
+                [
+                  30,
+                  520,
+                  260,
+                  940
+                ]
+              ],
+              "mark": [
+                145,
+                730
+              ],
+              "line": "The bathroom. People wait in a line here."
+            },
+            {
+              "id": "map",
+              "kind": "choice",
+              "title": "THE MAP BOARD",
+              "label": "A big map of the city",
+              "areas": [
+                [
+                  700,
+                  200,
+                  900,
+                  510
+                ]
+              ],
+              "mark": [
+                800,
+                350
+              ],
+              "requires": "sticker",
+              "lockedLine": "A map of downtown shops. Find a clue first.",
+              "unreadLine": "Read the little paper first."
+            }
+          ],
+          "others": [
+            {
+              "label": "Sky and Sugarloaf",
+              "areas": [
+                [
+                  0,
+                  0,
+                  1536,
+                  110
+                ]
+              ],
+              "line": "Sugarloaf and the sky. Look down by the bench."
+            }
+          ],
+          "choiceTitle": "THREE SHOPS",
+          "choiceHow": "Tap the shop the paper describes.",
+          "choicePixels": {
+            "width": 1536,
+            "height": 1024
+          },
+          "choices": [
+            {
+              "optionId": "moon",
+              "picture": "assets/seasons/season_10_rio/cases/case_02/shop_moon.webp",
+              "description": "a shop with a silver moon mask over the door"
+            },
+            {
+              "optionId": "sun",
+              "picture": "assets/seasons/season_10_rio/cases/case_02/shop_sun.webp",
+              "description": "a shop with a gold sun mask over the door"
+            },
+            {
+              "optionId": "fan",
+              "picture": "assets/seasons/season_10_rio/cases/case_02/shop_fan.webp",
+              "description": "a shop with a gold feather fan over the door"
+            }
+          ],
+          "opening": [
+            20,
+            20,
+            1516,
+            1004
+          ]
+        },
+        "talk": {
+          "speaker": "duda_costa",
+          "portrait": "assets/seasons/season_10_rio/characters/duda_base.webp",
+          "goal": "Think about the paper.",
+          "after": {
+            "lines": [
+              {
+                "by": "speaker",
+                "text": "Nossa! A new tube has a price sticker."
+              },
+              {
+                "by": "speaker",
+                "text": "Someone peeled it off here."
+              },
+              {
+                "by": "speaker",
+                "text": "Casa Folia is in the Saara market."
+              },
+              {
+                "by": "detective",
+                "text": "So the new tube came from there."
+              }
+            ]
+          }
+        },
+        "discovery": {
+          "type": "evidenceFound",
+          "title": "A PRICE STICKER",
+          "detail": "The new tube came from Casa Folia, in the Saara.",
+          "showEvidence": true
+        }
+      }
+    },
+    {
+      "missionId": "s10_ep02_m3",
+      "slot": "m3",
+      "placeId": "s10_rio.urca_terrace",
+      "puzzle": {
+        "paletteId": "witness_compare",
+        "surface": "mission",
+        "engineTable": "dialogues",
+        "missionType": "multipleChoice",
+        "answerSpec": {
+          "answer": "scarf",
+          "options": [
+            {
+              "id": "monkey",
+              "label": "A marmoset",
+              "feedback": "Marmosets are small. They can't carry a tube!"
+            },
+            {
+              "id": "scarf",
+              "label": "A young woman in a blue headscarf"
+            },
+            {
+              "id": "guard",
+              "label": "Paulo the guard",
+              "feedback": "Paulo watched the gate. Find two answers that agree."
+            },
+            {
+              "id": "nobody",
+              "label": "Nobody at all",
+              "feedback": "Two people saw someone. Find their answers."
+            }
+          ]
+        },
+        "assetNeeds": [
+          "s10_rio.asset.urca_terrace",
+          "s10_rio.asset.c02_ze_base",
+          "s10_rio.asset.c02_paulo_base",
+          "s10_rio.asset.char_kaua_base"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "Played as a talk (DialogueScene) on the Urca Hill terrace. Seu Zé (kiosk) and Paulo (gate guard) agree: a young woman in a blue headscarf walked past the bench, to the bathroom. Kauã only watched the marmosets.",
+          "Heard after (then): Zé: a man bought water from him then too; many people walk here. It keeps the case open (no name) and is said in the final's ending.",
+          "The blue headscarf points at Bia for Act 1 (she wears one), but nobody names her: Celeste says many girls wear one. Case 04 says it again itself.",
+          "Why here: the swap was between 9:40 and 9:45 (M1) and the swapper stood at this bench (M2): who walked near it then?"
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s10_ep02_c1",
+          "use": "textMention",
+          "note": "Our tube changed between 9:40 and 9:45."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s10_ep02_c3",
+        "evidence": "s10_ep02_e3"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "comprehension",
+        "objective": "세 사람에게 같은 질문(Who walked near the bench after 9:40?)을 하고 같은 사람(a young woman in a blue headscarf)을 말한 두 진술을 찾는다.",
+        "skill": "sentenceMeaning",
+        "expressions": [
+          "walked past the bench",
+          "a blue headscarf",
+          "many people walk here"
+        ]
+      },
+      "play": {
+        "title": "Who Walked by the Bench?",
+        "location": "URCA HILL TERRACE",
+        "story": [
+          "Our tube changed between 9:40 and 9:45.",
+          "Someone stood right here, by this bench.",
+          "Seu Zé and Paulo work here every day."
+        ],
+        "letterIntro": "Your notes say:",
+        "letter": "Ask each person the same questions.\nFind two answers that agree about the bench.",
+        "question": "Who walked near the bench after 9:40?",
+        "hints": [
+          "Ask all three people who walked near the bench.",
+          "Two people saw the same person. Who?"
+        ],
+        "successMessage": "Two people agree: a young woman in a blue headscarf!",
+        "transition": [
+          "A young woman in a blue headscarf walked by.",
+          "Dona Celeste frowns. \"Many girls wear one.\"",
+          "Duda opens her notes. \"Now, what really happened here?\""
+        ],
+        "mapX": 0.81,
+        "mapY": 0.62,
+        "clue": {
+          "title": "A Blue Headscarf by the Bench",
+          "value": "A YOUNG WOMAN · TO THE BATHROOM",
+          "note": "Zé and Paulo saw a woman in a blue headscarf. She walked past the bench.",
+          "symbol": "cloth"
+        },
+        "evidence": {
+          "name": "The Kiosk Man's Words",
+          "icon": "letter",
+          "description": "Seu Zé's notes from the kiosk, Saturday morning.",
+          "inscription": "\"A young woman in a blue headscarf walked past.\""
+        },
+        "dialogue": {
+          "place": "URCA HILL TERRACE",
+          "background": "assets/seasons/season_10_rio/locations/urca_terrace.webp",
+          "goal": "Find out who walked by the bench.",
+          "how": "Ask each person. Their answers go in your notes.",
+          "guide": "Talk to a person.",
+          "questions": [
+            {
+              "id": "near",
+              "text": "Who walked near the bench after 9:40?"
+            },
+            {
+              "id": "tube",
+              "text": "Did you see anyone carry a blue tube?"
+            },
+            {
+              "id": "else",
+              "text": "What else did you see?"
+            }
+          ],
+          "witnesses": [
+            {
+              "id": "ze",
+              "name": "Seu Zé",
+              "title": "THE KIOSK MAN",
+              "portrait": "assets/seasons/season_10_rio/characters/ze_base.webp",
+              "description": "a man with a straw hat and an apron",
+              "greeting": "Bom dia! Açaí? No? Then ask!",
+              "answers": {
+                "near": {
+                  "line": "A young woman in a blue headscarf. She walked past it.",
+                  "thing": "a young woman in a blue headscarf"
+                },
+                "tube": {
+                  "line": "No. My eyes were on my blender!",
+                  "thing": "he did not see"
+                },
+                "else": {
+                  "line": "A man bought water from me then. Many people walk here.",
+                  "thing": "a man bought water"
+                }
+              }
+            },
+            {
+              "id": "paulo",
+              "name": "Paulo",
+              "title": "THE GATE GUARD",
+              "portrait": "assets/seasons/season_10_rio/characters/paulo_base.webp",
+              "description": "a young guard in a blue shirt",
+              "greeting": "Hello. I watch the cable car gate.",
+              "answers": {
+                "near": {
+                  "line": "A young woman in a blue headscarf. She went to the bathroom.",
+                  "thing": "a young woman in a blue headscarf"
+                },
+                "tube": {
+                  "line": "No. I watched the cable car gate.",
+                  "thing": "he did not see"
+                },
+                "else": {
+                  "line": "A long line at the bathroom. As always!",
+                  "thing": "a long line"
+                }
+              }
+            },
+            {
+              "id": "kaua",
+              "name": "Kauã",
+              "title": "THE MARMOSET FAN",
+              "portrait": "assets/seasons/season_10_rio/characters/kaua_base.webp",
+              "description": "a boy with a little drum",
+              "greeting": "Ask me about marmosets!",
+              "answers": {
+                "near": {
+                  "line": "I don't know! I only looked at the marmosets!",
+                  "thing": "he does not know"
+                },
+                "tube": {
+                  "line": "No. But my photos show the bench!",
+                  "thing": "only his photos"
+                },
+                "else": {
+                  "line": "A marmoset ate a flower. So funny!",
+                  "thing": "a marmoset ate a flower"
+                }
+              }
+            }
+          ],
+          "deduction": {
+            "topic": "near",
+            "pair": [
+              "ze.near",
+              "paulo.near"
+            ],
+            "then": [
+              "ze.else"
+            ],
+            "askLine": "Ask a question.",
+            "anotherLine": "Ask another person.",
+            "readyLine": "Compare two answers.",
+            "compareGoal": "Find two people who agree about the bench.",
+            "compareHow": "Tap two answers to compare them.",
+            "matchLine": "Both say: a young woman in a blue headscarf.",
+            "offTopicLine": "These answers are not about that.",
+            "checkLine": "Who walked near the bench? Look for it.",
+            "differentLine": "These two say different things.",
+            "retryLine": "Try another pair.",
+            "thenGoal": "Did anyone else come by? Find out.",
+            "thenHow": "Ask Seu Zé what else he saw.",
+            "doneLine": "A young woman in a blue headscarf walked by.",
+            "notesLine": "Your witness notes are ready."
+          }
+        },
+        "discovery": {
+          "type": "newLead",
+          "title": "A BLUE HEADSCARF",
+          "detail": "Someone in a blue headscarf walked past the bench. But who?"
+        }
+      }
+    }
+  ],
+  "final": {
+    "missionId": "s10_ep02_final",
+    "slot": "final",
+    "placeId": "s10_rio.urca_terrace",
+    "puzzle": {
+      "paletteId": "picture_choice",
+      "surface": "finalMission",
+      "engineTable": null,
+      "missionType": "imageChoice",
+      "answerSpec": {
+        "answer": "swap",
+        "options": [
+          {
+            "id": "monkey",
+            "label": "A marmoset ran off with our tube",
+            "feedback": "A marmoset is tiny. And at 9:45 a tube still lay on the bench.",
+            "altText": "a little marmoset pulling a long blue tube off a bench",
+            "picture": "assets/seasons/season_10_rio/cases/case_02/what_marmoset.webp"
+          },
+          {
+            "id": "open",
+            "label": "Someone opened our tube and changed the flag",
+            "feedback": "Then our lid would still have the star sticker. Read your notes.",
+            "altText": "hands opening a blue tube on a bench and pulling out a flag",
+            "picture": "assets/seasons/season_10_rio/cases/case_02/what_open.webp"
+          },
+          {
+            "id": "swap",
+            "label": "Someone put down a new tube and took ours",
+            "altText": "two long blue tubes, one with a star sticker, one new",
+            "picture": "assets/seasons/season_10_rio/objects/swap.webp"
+          },
+          {
+            "id": "wind",
+            "label": "The wind blew the sticker off our lid",
+            "feedback": "Wind can't bring a price sticker from a new tube!",
+            "altText": "a gold star sticker blowing away from a blue tube in the wind",
+            "picture": "assets/seasons/season_10_rio/cases/case_02/what_wind.webp"
+          }
+        ]
+      },
+      "assetNeeds": [
+        "s10_rio.asset.c02_what_marmoset",
+        "s10_rio.asset.c02_what_open",
+        "s10_rio.asset.ev_swap",
+        "s10_rio.asset.c02_what_wind"
+      ],
+      "status": "awaitingAssets",
+      "notes": [
+        "A picture choice (names shown): what happened on the bench? The child joins the three finds of this case, restated in the letter: at 9:40 our lid had Bia's star sticker, at 9:45 a lighter lid with no sticker (M1); a price sticker from a NEW Casa Folia tube lay under the bench (M2); the flag inside is the practice flag (Case 01, said again). Only 'a new tube put down, ours taken' fits all three: the marmoset can't (a tube is still there), opening the tube can't (the lid changed), the wind can't (the price sticker).",
+        "Replaces the old letter-tile final (Duda's napkin game, SWAP), which had no natural source for its letters. The right picture is e4's own picture ev_swap.",
+        "Its transition is the 02→03 handoff: the price sticker says Casa Folia, Saara Market; the market opens on Sunday morning."
+      ]
+    },
+    "clueInputs": [
+      {
+        "ref": "s10_ep02_c1",
+        "use": "answerDerivation",
+        "note": "At 9:40 our lid had the star sticker; at 9:45 it did not."
+      },
+      {
+        "ref": "s10_ep02_c2",
+        "use": "answerDerivation",
+        "note": "The price sticker came off a NEW tube from Casa Folia."
+      },
+      {
+        "ref": "s10_ep02_c3",
+        "use": "textMention",
+        "note": "A woman in a blue headscarf walked past."
+      },
+      {
+        "ref": "s10_ep01_e3",
+        "use": "textMention",
+        "note": "The wrong tube held the practice flag."
+      }
+    ],
+    "clueOutputs": {
+      "evidence": "s10_ep02_e4"
+    },
+    "learning": {
+      "dependency": "essential",
+      "level": "comprehension",
+      "objective": "메모(9:40 스티커 있음, 9:45 스티커 없음, 새 통의 가격표)를 읽고 벤치에서 일어난 일을 그린 그림을 고른다: 누군가 새 통을 놓고 우리 통을 가져갔다.",
+      "skill": "sentenceMeaning",
+      "expressions": [
+        "put down",
+        "took ours",
+        "a new tube"
+      ]
+    },
+    "play": {
+      "title": "What Happened on the Bench?",
+      "location": "URCA HILL TERRACE",
+      "story": [
+        "Duda lays your notes on the bench.",
+        "A marmoset sits on the railing and watches.",
+        "\"Our tube changed here. But how?\" Duda asks."
+      ],
+      "letterIntro": "Your notes:",
+      "letter": "9:40 AM: our lid had Bia's star sticker.\n9:45 AM: a lighter lid, and no sticker.\nUnder the bench: a price sticker from a NEW tube.\nInside the tube on top: the practice flag.",
+      "question": "What happened on the bench?",
+      "hints": [
+        "Read each line. Which picture fits all four?",
+        "A new tube came. Our tube went. Which picture shows that?"
+      ],
+      "successMessage": "A swap! A new tube for our tube!",
+      "transition": [
+        "The new tube came from Casa Folia.",
+        "Duda checks her phone. \"The Saara opens tomorrow morning.\"",
+        "\"Bora!\" says Tião. \"Sunday at ten!\""
+      ],
+      "mapX": 0.81,
+      "mapY": 0.62,
+      "evidence": {
+        "name": "It Was a Swap",
+        "icon": "key",
+        "description": "Someone put a second blue tube on the bench. Inside was the practice flag. They took our tube.",
+        "inscription": "Between 9:40 and 9:45 AM."
+      },
+      "hideOptionNames": false,
+      "ending": [
+        {
+          "by": "speaker",
+          "text": "Two tubes! Someone planned this!",
+          "speaker": "tiao_alves",
+          "portrait": "assets/seasons/season_10_rio/characters/tiao_base.webp"
+        },
+        {
+          "by": "speaker",
+          "text": "And how did they get our practice flag?",
+          "speaker": "celeste_moreira",
+          "portrait": "assets/seasons/season_10_rio/characters/celeste_base.webp"
+        },
+        {
+          "by": "detective",
+          "text": "Our tube was swapped for a new one.",
+          "evidence": "s10_ep02_e4"
+        },
+        {
+          "by": "speaker",
+          "text": "A swap behind the monkeys! What a photo!",
+          "speaker": "leo_vidal",
+          "portrait": "assets/seasons/season_10_rio/characters/leo_base.webp"
+        },
+        {
+          "by": "speaker",
+          "text": "Zé saw a man buy water, too. Many people pass here.",
+          "speaker": "duda_costa",
+          "portrait": "assets/seasons/season_10_rio/characters/duda_base.webp"
+        },
+        {
+          "by": "narrator",
+          "text": "Who bought a blue tube at Casa Folia?"
+        }
+      ]
+    }
+  },
+  "hook": "Five minutes, a bench, and a row of marmosets!",
+  "learningGoal": {
+    "title": "Spotting changes, reading a sticker, agreeing answers",
+    "titleKo": "달라진 곳 찾기·스티커 읽기·같은 진술 찾기"
+  },
+  "play": {
+    "objectives": [
+      "Find what changed in Kauã's photos.",
+      "Find the little paper by the bench.",
+      "Find who walked by the bench.",
+      "Find out what happened on the bench."
+    ],
+    "intro": [
+      "Saturday, 1:00 PM. Back down at Urca Hill.",
+      "Little grey marmosets jump on the railing.",
+      "Our tube lay alone here this morning.",
+      "Kauã took marmoset photos the whole time.",
+      "The bench is in them!"
+    ],
+    "caseSummary": "Kauã's photos show the bench at 9:40 and 9:45. In five minutes, the tube changed. The star sticker was gone. A paper lay under the bench. It was a price sticker from Casa Folia. Two people saw a woman in a blue headscarf. Someone put down a new tube and took ours. It was a swap.",
+    "place": "URCA HILL",
+    "keyWords": [
+      "swap",
+      "sticker",
+      "marmoset",
+      "bench",
+      "headscarf"
+    ],
+    "glossary": {
+      "samba": "삼바(브라질 춤과 음악)",
+      "school": "학교; 삼바 스쿨(삼바 팀)",
+      "flag": "깃발",
+      "gold": "금, 금색",
+      "star": "별",
+      "tube": "긴 통",
+      "lid": "뚜껑",
+      "sticker": "스티커",
+      "strap": "끈",
+      "bench": "벤치, 긴 의자",
+      "marmoset": "마모셋(작은 원숭이)",
+      "monkey": "원숭이",
+      "urca": "우르카(슈가로프 옆 언덕)",
+      "hill": "언덕",
+      "photo": "사진",
+      "witness": "목격자",
+      "agree": "의견이 같다",
+      "compare": "비교하다",
+      "nossa": "우와!(포르투갈어)",
+      "bora": "가자!(포르투갈어)",
+      "obrigado": "고마워요(포르투갈어, 남자가 말할 때)",
+      "obrigada": "고마워요(포르투갈어, 여자가 말할 때)",
+      "kiosk": "매점, 가판대",
+      "practice": "연습",
+      "swap": "바꿔치기",
+      "alone": "혼자, 홀로",
+      "put": "놓다, 붙이다(과거도 put)",
+      "took": "찍었다, 가져갔다(take의 과거)",
+      "lay": "놓여 있었다(lie의 과거)",
+      "left": "두었다(leave의 과거); 왼쪽",
+      "saw": "보았다(see의 과거)",
+      "dona": "~부인(포르투갈어 존칭)",
+      "mestre": "스승, 대가(포르투갈어)",
+      "tamborim": "탐보림(작은 손북)",
+      "detective": "탐정",
+      "carnival": "카니발(브라질 축제)",
+      "parade": "퍼레이드, 행진",
+      "smile": "웃다; 미소",
+      "cable": "케이블, 줄",
+      "car": "차; 칸(cable car 케이블카)",
+      "printed": "인쇄된",
+      "heart": "하트, 심장",
+      "sugarloaf": "슈가로프(빵 지 아수카르 산)",
+      "thief": "도둑",
+      "changed": "바뀌었다",
+      "phone": "전화기, 휴대폰",
+      "first": "첫 번째",
+      "second": "두 번째",
+      "notes": "메모",
+      "carry": "나르다",
+      "peeled": "떼어 냈다",
+      "peel": "떼다, 벗기다",
+      "price": "가격",
+      "leaf": "나뭇잎",
+      "feed": "먹이를 주다",
+      "sign": "표지판; 간판",
+      "railing": "난간",
+      "bathroom": "화장실",
+      "line": "줄; 문장",
+      "headscarf": "머리 스카프",
+      "scarf": "스카프",
+      "walked": "걸었다",
+      "past": "~을 지나서",
+      "guard": "경비원",
+      "blender": "믹서기",
+      "coconut": "코코넛",
+      "water": "물",
+      "bought": "샀다(buy의 과거)",
+      "sold": "팔았다(sell의 과거)",
+      "gate": "문, 출입구",
+      "mask": "가면",
+      "masks": "가면들",
+      "silver": "은색",
+      "moon": "달",
+      "fan": "부채",
+      "feather": "깃털",
+      "shop": "가게",
+      "market": "시장",
+      "saara": "사아라(리우의 큰 시장)",
+      "downtown": "시내",
+      "folia": "폴리아(축제의 흥, 가게 이름)",
+      "casa": "집(포르투갈어, 가게 이름 Casa Folia)",
+      "napkin": "냅킨",
+      "hangs": "매달려 있다",
+      "hung": "매달렸다(hang의 과거)",
+      "hang": "매달리다",
+      "twisted": "꼬인",
+      "ate": "먹었다(eat의 과거)",
+      "flower": "꽃",
+      "funny": "웃긴",
+      "map": "지도",
+      "board": "판, 게시판",
+      "planned": "계획했다",
+      "plan": "계획",
+      "someone": "누군가",
+      "whose": "누구의",
+      "between": "~사이에",
+      "every": "모든",
+      "change": "바꾸다; 바뀐 것",
+      "tap": "톡 누르다",
+      "paper": "종이",
+      "under": "~아래에",
+      "busy": "바쁜",
+      "tomorrow": "내일",
+      "sunday": "일요일",
+      "morning": "아침",
+      "young": "젊은",
+      "woman": "여자",
+      "many": "많은",
+      "went": "갔다(go의 과거)",
+      "grandma": "할머니",
+      "word": "단어",
+      "wrote": "썼다(write의 과거)",
+      "means": "뜻하다",
+      "mean": "뜻하다",
+      "same": "같은",
+      "different": "다른",
+      "sure": "확실한",
+      "kind": "종류",
+      "new": "새",
+      "own": "자기 자신의",
+      "came": "왔다(came from ~에서 왔다)",
+      "found": "찾았다(find의 과거)",
+      "photographer": "사진작가",
+      "snaps": "찰칵 찍는다",
+      "apron": "앞치마",
+      "bom": "좋은(포르투갈어, Bom dia! 좋은 아침!)",
+      "dia": "날, 아침(포르투갈어, Bom dia!)",
+      "seu": "~씨, 아저씨(포르투갈어 존칭)",
+      "choice": "선택",
+      "clue": "단서",
+      "describes": "설명한다",
+      "document": "문서, 글",
+      "dropped": "떨어뜨렸다",
+      "else": "그 밖의",
+      "frowns": "얼굴을 찌푸린다",
+      "fruit": "과일",
+      "gone": "사라진",
+      "grey": "회색",
+      "happened": "일어났다(happen의 과거)",
+      "hat": "모자",
+      "jump": "뛰다",
+      "lots": "많음(lots of 많은)",
+      "once": "한 번",
+      "pass": "지나가다",
+      "row": "줄, 열",
+      "scrolls": "(화면을) 넘겨 본다",
+      "shirt": "셔츠",
+      "straw": "밀짚",
+      "swapped": "바꿔치기했다",
+      "swapper": "바꿔치기한 사람",
+      "terrace": "테라스, 전망대",
+      "through": "~을 통해",
+      "watches": "지켜본다",
+      "whole": "전체의",
+      "work": "일하다",
+      "tile": "타일, 글자 조각",
+      "drum": "북",
+      "stood": "서 있었다(stand의 과거)",
+      "wear": "입다, 쓰다",
+      "oi": "안녕(포르투갈어)",
+      "acai": "아사이(브라질 열매로 만든 보랏빛 디저트)",
+      "wind": "바람",
+      "blew": "불었다(blow의 과거)",
+      "lighter": "더 밝은, 더 연한",
+      "ran": "달렸다(run의 과거)",
+      "brought": "가져왔다(bring의 과거)"
+    }
+  },
+  "notes": [
+    "Season 10 Case 02 (planned, not generated). Facts from CASE_CONTRACT.md: Kauã's photos 9:40 (gold star on the lid) and 9:45 (no sticker, lighter lid); the Casa Folia price sticker under the bench; Zé and Paulo saw a young woman in a blue headscarf; Zé sold a man water then.",
+    "Gives: c1 CHANGED BETWEEN 9:40 AND 9:45 (M1), c2 CASA FOLIA, SAARA MARKET (M2), c3 A BLUE HEADSCARF BY THE BENCH (M3); e1 Kauã's Bench Photos (cases/case_02/bench_photos.webp, an opening piece), e2 The Price Sticker, e3 The Kiosk Man's Words, e4 It Was a Swap.",
+    "Takes from Case 01: e4 The Only Time, c3 the bench, e3 the wrong tube. Nothing from further back.",
+    "Culture in the play: marmosets at Urca Hill (\"Please do not feed the marmosets\"), açaí and coconut water at a kiosk, Bom dia, Bora, Nossa, the cable car.",
+    "Causal links: Case 01 (the tube was alone on the bench; Kauã has photos) → M1 (photos: swapped between 9:40 and 9:45; a paper appears) → M2 (find the paper: a Casa Folia price sticker) → M3 (who walked by the bench then: a blue headscarf) → final SWAP → Case 03 (go to Casa Folia)."
+  ]
+}

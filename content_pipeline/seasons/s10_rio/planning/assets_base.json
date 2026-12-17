@@ -1,0 +1,772 @@
+{
+  "schemaVersion": 1,
+  "seasonId": "s10_rio",
+  "assetRoot": "assets/seasons/season_10_rio",
+  "model": "gpt-image-2",
+  "quality": "medium",
+  "seasonStyles": [
+    {
+      "id": "rio_scene",
+      "kind": "scene",
+      "size": "1536x1024",
+      "background": "opaque",
+      "text": "Storybook illustration for a children's detective mystery game (ages 8-12): bright, warm, inviting and gently mysterious, never scary. No text, letters, numbers, signatures, watermarks or logos anywhere in the image. Style: soft watercolour and ink like a fine travel sketchbook, clean line work, flat areas of colour with light washes, soft paper grain; Rio de Janeiro summer colours of ocean blue, rainforest green, sunny yellow, samba red and warm sand, with warm lamp light at night; bright natural light with soft shadows; clear perspective; full-bleed composition with no border."
+    }
+  ],
+  "assets": [
+    {
+      "assetId": "s10_rio.asset.cover",
+      "type": "cover",
+      "use": "notWired",
+      "subject": "s10_rio.cover",
+      "caseIds": [],
+      "description": "Season cover (portrait): Sugarloaf and the bay at golden dusk, Christ the Redeemer far away, the Golden Star flag in front.",
+      "prompt": "A tall portrait view of Rio de Janeiro at golden summer dusk: in the middle, the round Sugarloaf Mountain over the blue bay with a small cable car on its wire; far away on the left mountain, the small white statue of Christ the Redeemer with open arms; a toucan flying in the peach and violet sky. In front, a royal-blue silk flag waving softly, with a big gold five-point star sewn in gold thread in its middle, a white wavy line under the star and a small red heart patch in its bottom right corner. Calm, bright, a little mysterious, inviting. Composition for a phone screen: the upper third is open evening sky with only the small toucan; the mountains and bay fill the middle; the flag sits in the lower middle, above a plain strip of dark blue water along the bottom edge; keep everything important within the central two-thirds of the width.",
+      "stylePreset": "rio_scene",
+      "width": 1024,
+      "height": 1536,
+      "outputPath": "assets/seasons/season_10_rio/cover/season10_cover_rio.webp",
+      "references": [],
+      "status": "planned",
+      "transparent": false
+    },
+    {
+      "assetId": "s10_rio.asset.city_map",
+      "type": "map",
+      "use": "notWired",
+      "subject": "s10_rio.map",
+      "caseIds": [],
+      "description": "The season map of Rio for the mission pins: the season's eleven places as small drawn landmarks, roughly where they really are.",
+      "prompt": "An illustrated bird's-eye picture map of Rio de Janeiro on light sandy paper, like a friendly travel map seen from high above, north at the top. Guanabara Bay in blue on the right, the Atlantic Ocean along the bottom, green mountains in the middle. Eleven landmarks drawn larger and clearly apart, roughly where they really are: on the bay at the right, the round Sugarloaf Mountain with its cable car; at the top middle, a huge round football stadium; in the upper left middle, downtown with a long straight parade avenue with stands, and next to it narrow market streets with little flags; just below downtown, a long stairway of bright tiles and above it a hill of old houses with a small yellow tram; in the middle, a tall mountain with the white statue of Christ with open arms in a green rainforest; below it to the left, a garden with rows of tall palms and a round pond; between the mountain and Sugarloaf, a green hill of colourful little houses with a gold star on one roof; along the bottom right, the long curved Copacabana beach with a wave pattern sidewalk; along the bottom left, Ipanema beach with two twin hills at its end. Small boats on the water. Soft, clear, friendly, no labels, no names, no pins, no writing.",
+      "stylePreset": "rio_scene",
+      "width": 1536,
+      "height": 1024,
+      "outputPath": "assets/seasons/season_10_rio/locations/map/rio_map.webp",
+      "notes": [
+        "art.map landmarks are measured on the made picture by the season factory."
+      ],
+      "references": [],
+      "status": "planned",
+      "transparent": false
+    },
+    {
+      "assetId": "s10_rio.asset.prologue",
+      "type": "prologue",
+      "use": "notWired",
+      "subject": "s10_rio.prologue",
+      "caseIds": [],
+      "description": "Season opening, first scene (portrait, full screen): Sugarloaf at night, one cable car cabin lit on its wire.",
+      "prompt": "A tall portrait view of Sugarloaf Mountain in Rio at night from the water: in the upper middle, the dark round peak with one small cable car cabin hanging on its wire, its window glowing warm yellow; far to the left on its mountain, the softly lit white statue of Christ the Redeemer against a deep blue summer night sky with stars. Quiet, mysterious, inviting, never scary. Composition for a full-screen phone opening scene (portrait, shown edge to edge by cover-fit): the top 12% is quiet night sky; the main subject sits in the upper middle (between 15% and 55% of the height) and within the central two-thirds of the width; the lower 40% is calm, darker foreground (dark bay water softly reflecting the lights) with no important detail, because words are laid over it.",
+      "stylePreset": "rio_scene",
+      "width": 1024,
+      "height": 1536,
+      "outputPath": "assets/seasons/season_10_rio/cover/season10_prologue_night.webp",
+      "references": [],
+      "status": "planned",
+      "transparent": false
+    },
+    {
+      "assetId": "s10_rio.asset.sugarloaf_summit",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s10_rio.sugarloaf_summit",
+      "caseIds": [
+        "s10_ep01"
+      ],
+      "description": "The top of Sugarloaf on a sunny morning",
+      "prompt": "The flat rock top of Sugarloaf Mountain on a bright summer morning: a wooden viewing deck with a rail, a small folding table in the middle, the cable car station roof on one side, the blue bay, Copacabana beach and Christ the Redeemer on its far mountain behind. Bright, nobody standing on the deck.",
+      "stylePreset": "rio_scene",
+      "width": 1536,
+      "height": 1024,
+      "outputPath": "assets/seasons/season_10_rio/locations/sugarloaf_summit.webp",
+      "references": [],
+      "status": "planned",
+      "transparent": false
+    },
+    {
+      "assetId": "s10_rio.asset.urca_terrace",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s10_rio.urca_terrace",
+      "caseIds": [
+        "s10_ep02"
+      ],
+      "description": "Urca Hill terrace, halfway up to Sugarloaf",
+      "prompt": "The Urca Hill terrace halfway up to Sugarloaf on a sunny morning: a stone path, a long wooden bench by a small kiosk with fruit drinks, a railing over green trees where small grey marmoset monkeys sit, the round Sugarloaf peak and its cable car wire behind. Bright, peaceful, no people.",
+      "stylePreset": "rio_scene",
+      "width": 1536,
+      "height": 1024,
+      "outputPath": "assets/seasons/season_10_rio/locations/urca_terrace.webp",
+      "references": [],
+      "status": "planned",
+      "transparent": false
+    },
+    {
+      "assetId": "s10_rio.asset.saara_street",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s10_rio.saara_street",
+      "caseIds": [
+        "s10_ep03"
+      ],
+      "description": "A busy street of the Saara market",
+      "prompt": "A narrow, busy street of the Saara market in downtown Rio: small shops on both sides full of Carnival masks, feather fans, sequins and coloured cloth, strings of little flags across the street, old buildings above. Bright daylight, cheerful, a few shoppers far away.",
+      "stylePreset": "rio_scene",
+      "width": 1536,
+      "height": 1024,
+      "outputPath": "assets/seasons/season_10_rio/locations/saara_street.webp",
+      "references": [],
+      "status": "planned",
+      "transparent": false
+    },
+    {
+      "assetId": "s10_rio.asset.casa_folia",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s10_rio.casa_folia",
+      "caseIds": [
+        "s10_ep03"
+      ],
+      "description": "Inside Casa Folia, a Carnival shop",
+      "prompt": "Inside a small Carnival shop: shelves up to the ceiling with masks, feather boas, sequin rolls and long blue cardboard tubes; a wooden counter with an old till; a big gold sun mask hanging over the door. Warm, crowded but tidy, nobody inside.",
+      "stylePreset": "rio_scene",
+      "width": 1536,
+      "height": 1024,
+      "outputPath": "assets/seasons/season_10_rio/locations/casa_folia.webp",
+      "references": [],
+      "status": "planned",
+      "transparent": false
+    },
+    {
+      "assetId": "s10_rio.asset.school_hall",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s10_rio.school_hall",
+      "caseIds": [
+        "s10_ep04"
+      ],
+      "description": "The samba school hall at night",
+      "prompt": "The hall of a samba school at night: a big open floor under a high metal roof, drums of the drum group standing ready on one side, a huge gold star painted on the blue back wall, strings of light bulbs, plastic chairs along the walls. Warm, lively, empty for now.",
+      "stylePreset": "rio_scene",
+      "width": 1536,
+      "height": 1024,
+      "outputPath": "assets/seasons/season_10_rio/locations/school_hall.webp",
+      "references": [],
+      "status": "planned",
+      "transparent": false
+    },
+    {
+      "assetId": "s10_rio.asset.costume_room",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s10_rio.costume_room",
+      "caseIds": [
+        "s10_ep04"
+      ],
+      "description": "The costume room of the samba school",
+      "prompt": "A small dim costume room behind a samba school hall: tall metal shelves with folded sparkling costumes and boxes, feather headdresses on stands, hooks on the wall, one bare lamp. Quiet, a little mysterious, never scary.",
+      "stylePreset": "rio_scene",
+      "width": 1536,
+      "height": 1024,
+      "outputPath": "assets/seasons/season_10_rio/locations/costume_room.webp",
+      "references": [],
+      "status": "planned",
+      "transparent": false
+    },
+    {
+      "assetId": "s10_rio.asset.copacabana_promenade",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s10_rio.copacabana_promenade",
+      "caseIds": [
+        "s10_ep05"
+      ],
+      "description": "Copacabana promenade on a summer morning",
+      "prompt": "The Copacabana beach promenade on a sunny summer morning: the famous black and white wave pattern on the wide sidewalk, a row of small beach kiosks with green coconuts, palm trees, the long curved beach and blue sea, Sugarloaf far away. Bright, cheerful, a few people far away.",
+      "stylePreset": "rio_scene",
+      "width": 1536,
+      "height": 1024,
+      "outputPath": "assets/seasons/season_10_rio/locations/copacabana_promenade.webp",
+      "references": [],
+      "status": "planned",
+      "transparent": false
+    },
+    {
+      "assetId": "s10_rio.asset.tia_lu_kiosk",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s10_rio.tia_lu_kiosk",
+      "caseIds": [
+        "s10_ep05"
+      ],
+      "description": "Tia Lu's açaí kiosk on Copacabana",
+      "prompt": "A small beach kiosk on the Copacabana promenade: a green roof, a counter with purple açaí bowls, bananas and granola, green coconuts in a basket, two tall stools, the black and white wave sidewalk in front and the sea behind. Bright, friendly, nobody at the counter.",
+      "stylePreset": "rio_scene",
+      "width": 1536,
+      "height": 1024,
+      "outputPath": "assets/seasons/season_10_rio/locations/tia_lu_kiosk.webp",
+      "references": [],
+      "status": "planned",
+      "transparent": false
+    },
+    {
+      "assetId": "s10_rio.asset.ipanema_post9",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s10_rio.ipanema_post9",
+      "caseIds": [
+        "s10_ep06"
+      ],
+      "description": "Ipanema beach by a lifeguard tower",
+      "prompt": "Ipanema beach on a sunny late afternoon: a lifeguard tower with a small flag on top, golden sand with a cleared space where children dance, the Two Brothers hills at the end of the beach, beach umbrellas, a man selling iced tea from two big metal drums on his shoulders far away. Warm, happy.",
+      "stylePreset": "rio_scene",
+      "width": 1536,
+      "height": 1024,
+      "outputPath": "assets/seasons/season_10_rio/locations/ipanema_post9.webp",
+      "references": [],
+      "status": "planned",
+      "transparent": false
+    },
+    {
+      "assetId": "s10_rio.asset.arpoador_rock",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s10_rio.arpoador_rock",
+      "caseIds": [
+        "s10_ep06"
+      ],
+      "description": "Arpoador rock at sunset",
+      "prompt": "Arpoador rock at the end of Ipanema beach at sunset: a big smooth rock by the sea, the orange sun going down behind the Two Brothers hills, warm golden light over the waves. Peaceful and beautiful, a few small figures sitting far away.",
+      "stylePreset": "rio_scene",
+      "width": 1536,
+      "height": 1024,
+      "outputPath": "assets/seasons/season_10_rio/locations/arpoador_rock.webp",
+      "references": [],
+      "status": "planned",
+      "transparent": false
+    },
+    {
+      "assetId": "s10_rio.asset.selaron_steps",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s10_rio.selaron_steps",
+      "caseIds": [
+        "s10_ep07"
+      ],
+      "description": "The Selarón Steps",
+      "prompt": "The Selarón Steps in Rio on a sunny morning: a long stairway climbing between old houses, every step and wall covered with bright tiles of red, yellow, green and blue, plants on balconies. Bright, colourful, nobody on the steps.",
+      "stylePreset": "rio_scene",
+      "width": 1536,
+      "height": 1024,
+      "outputPath": "assets/seasons/season_10_rio/locations/selaron_steps.webp",
+      "references": [],
+      "status": "planned",
+      "transparent": false
+    },
+    {
+      "assetId": "s10_rio.asset.santa_teresa_tram",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s10_rio.santa_teresa_tram",
+      "caseIds": [
+        "s10_ep08"
+      ],
+      "description": "The yellow tram in Santa Teresa",
+      "prompt": "A tram stop on a hill street in Santa Teresa, Rio: the little open yellow tram on its tracks, old colourful houses with balconies and trees, a view down to the city and the bay. Sunny afternoon, quiet.",
+      "stylePreset": "rio_scene",
+      "width": 1536,
+      "height": 1024,
+      "outputPath": "assets/seasons/season_10_rio/locations/santa_teresa_tram.webp",
+      "references": [],
+      "status": "planned",
+      "transparent": false
+    },
+    {
+      "assetId": "s10_rio.asset.leo_studio",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s10_rio.leo_studio",
+      "caseIds": [
+        "s10_ep08"
+      ],
+      "description": "Leo's photo studio",
+      "prompt": "A photographer's studio in an old house: big photo prints of Carnival dancers pinned on the walls, a desk with a laptop and boxes, a kitchen corner, a tall window with dark blackout curtains half closed, soft dim light. Calm, a little mysterious.",
+      "stylePreset": "rio_scene",
+      "width": 1536,
+      "height": 1024,
+      "outputPath": "assets/seasons/season_10_rio/locations/leo_studio.webp",
+      "references": [],
+      "status": "planned",
+      "transparent": false
+    },
+    {
+      "assetId": "s10_rio.asset.tijuca_train",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s10_rio.tijuca_train",
+      "caseIds": [
+        "s10_ep09"
+      ],
+      "description": "The Corcovado train in the Tijuca forest",
+      "prompt": "A small red mountain train stopped at a little station in the green Tijuca rainforest: tall trees, ferns, a toucan with a big orange beak on a branch, small monkeys in the leaves, a stone path. Early morning light through the leaves, peaceful.",
+      "stylePreset": "rio_scene",
+      "width": 1536,
+      "height": 1024,
+      "outputPath": "assets/seasons/season_10_rio/locations/tijuca_train.webp",
+      "references": [],
+      "status": "planned",
+      "transparent": false
+    },
+    {
+      "assetId": "s10_rio.asset.redeemer_terrace",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s10_rio.redeemer_terrace",
+      "caseIds": [
+        "s10_ep09"
+      ],
+      "description": "The terrace of Christ the Redeemer",
+      "prompt": "The terrace at the feet of the great white statue of Christ the Redeemer with open arms, early morning, soft clouds below, the city, the bay and Sugarloaf far below. Calm, bright, respectful, a few small visitors far away.",
+      "stylePreset": "rio_scene",
+      "width": 1536,
+      "height": 1024,
+      "outputPath": "assets/seasons/season_10_rio/locations/redeemer_terrace.webp",
+      "references": [],
+      "status": "planned",
+      "transparent": false
+    },
+    {
+      "assetId": "s10_rio.asset.royal_palms",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s10_rio.royal_palms",
+      "caseIds": [
+        "s10_ep10"
+      ],
+      "description": "The avenue of royal palms",
+      "prompt": "The avenue of very tall royal palm trees in the Rio Botanical Garden on a sunny morning: a straight path between two rows of grey palm trunks, green lawns, Christ the Redeemer small on the mountain above. Bright, calm, nobody on the path.",
+      "stylePreset": "rio_scene",
+      "width": 1536,
+      "height": 1024,
+      "outputPath": "assets/seasons/season_10_rio/locations/royal_palms.webp",
+      "references": [],
+      "status": "planned",
+      "transparent": false
+    },
+    {
+      "assetId": "s10_rio.asset.lily_pond",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s10_rio.lily_pond",
+      "caseIds": [
+        "s10_ep10"
+      ],
+      "description": "The giant water lily pond",
+      "prompt": "A pond in the Rio Botanical Garden with giant round water lily leaves like green trays with raised edges, a few pink and white flowers, a wooden rail and a bench, tall trees behind. Sunny morning, peaceful.",
+      "stylePreset": "rio_scene",
+      "width": 1536,
+      "height": 1024,
+      "outputPath": "assets/seasons/season_10_rio/locations/lily_pond.webp",
+      "references": [],
+      "status": "planned",
+      "transparent": false
+    },
+    {
+      "assetId": "s10_rio.asset.maracana_gate",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s10_rio.maracana_gate",
+      "caseIds": [
+        "s10_ep11"
+      ],
+      "description": "The press gate of Maracanã",
+      "prompt": "Outside the great round Maracanã football stadium on a match afternoon: a press gate with a blue door, a board on a stand beside it, fans far away in bright shirts with flags. Sunny, exciting, nobody at the gate.",
+      "stylePreset": "rio_scene",
+      "width": 1536,
+      "height": 1024,
+      "outputPath": "assets/seasons/season_10_rio/locations/maracana_gate.webp",
+      "references": [],
+      "status": "planned",
+      "transparent": false
+    },
+    {
+      "assetId": "s10_rio.asset.maracana_bag_room",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s10_rio.maracana_bag_room",
+      "caseIds": [
+        "s10_ep11"
+      ],
+      "description": "The bag room under the Maracanã stands",
+      "prompt": "A long bag room under the stands of a football stadium: rows of metal shelves with bags and big cases, a counter with a bell, one dim lamp, the concrete stand rising above. A little dim, quiet, never scary.",
+      "stylePreset": "rio_scene",
+      "width": 1536,
+      "height": 1024,
+      "outputPath": "assets/seasons/season_10_rio/locations/maracana_bag_room.webp",
+      "references": [],
+      "status": "planned",
+      "transparent": false
+    },
+    {
+      "assetId": "s10_rio.asset.sambadrome_floats",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s10_rio.sambadrome_floats",
+      "caseIds": [
+        "s10_ep12"
+      ],
+      "description": "The floats waiting before the parade",
+      "prompt": "The waiting area before a Carnival parade at night: giant colourful floats with a big gold star and blue waves, dancers in sparkling blue and white costumes, drummers tuning drums, bright lights. Exciting and joyful, faces small and far.",
+      "stylePreset": "rio_scene",
+      "width": 1536,
+      "height": 1024,
+      "outputPath": "assets/seasons/season_10_rio/locations/sambadrome_floats.webp",
+      "references": [],
+      "status": "planned",
+      "transparent": false
+    },
+    {
+      "assetId": "s10_rio.asset.sambadrome_avenue",
+      "type": "place",
+      "use": "seasonPlace",
+      "subject": "s10_rio.sambadrome_avenue",
+      "caseIds": [
+        "s10_ep12"
+      ],
+      "description": "The Sambadrome avenue at night",
+      "prompt": "The Sambadrome parade avenue in Rio at night: a long lit avenue between tall stands full of happy people, confetti in the air, a samba school parading far away in blue and white. Joyful, bright, festive.",
+      "stylePreset": "rio_scene",
+      "width": 1536,
+      "height": 1024,
+      "outputPath": "assets/seasons/season_10_rio/locations/sambadrome_avenue.webp",
+      "references": [],
+      "status": "planned",
+      "transparent": false
+    },
+    {
+      "assetId": "s10_rio.asset.char_duda_base",
+      "type": "character",
+      "use": "puzzle",
+      "subject": "duda_costa",
+      "caseIds": [
+        "s10_ep01",
+        "s10_ep02",
+        "s10_ep03",
+        "s10_ep04",
+        "s10_ep05",
+        "s10_ep06",
+        "s10_ep07",
+        "s10_ep08",
+        "s10_ep09",
+        "s10_ep10",
+        "s10_ep11",
+        "s10_ep12"
+      ],
+      "description": "Duda Costa, Carioca tour guide and samba dancer, the detective's friend in Rio.",
+      "prompt": "A Brazilian woman of nineteen, warm brown skin, big curly dark hair tied up with a yellow scarf, a bright smile, a green T-shirt, white shorts, a small blue backpack, sandals.",
+      "stylePreset": "character",
+      "width": 1024,
+      "height": 1536,
+      "outputPath": "assets/seasons/season_10_rio/characters/duda_base.webp",
+      "pose": "base",
+      "notes": [
+        "Shown by the generated content: a witness of a talk or the face of a talk or an ending."
+      ],
+      "references": [],
+      "status": "planned",
+      "transparent": false
+    },
+    {
+      "assetId": "s10_rio.asset.char_celeste_base",
+      "type": "character",
+      "use": "puzzle",
+      "subject": "celeste_moreira",
+      "caseIds": [
+        "s10_ep01",
+        "s10_ep02",
+        "s10_ep03",
+        "s10_ep04",
+        "s10_ep07",
+        "s10_ep08",
+        "s10_ep09",
+        "s10_ep11",
+        "s10_ep12"
+      ],
+      "description": "Dona Celeste Moreira, President of the Estrela do Morro samba school, keeper of the Golden Star flag.",
+      "prompt": "An Afro-Brazilian woman of seventy-four, short white curly hair, round glasses, gold hoop earrings, a long white lace dress with a blue sash (a baiana of the samba school), a small gold key on a ribbon round her neck.",
+      "stylePreset": "character",
+      "width": 1024,
+      "height": 1536,
+      "outputPath": "assets/seasons/season_10_rio/characters/celeste_base.webp",
+      "pose": "base",
+      "notes": [
+        "Shown by the generated content: a witness of a talk or the face of a talk or an ending."
+      ],
+      "references": [],
+      "status": "planned",
+      "transparent": false
+    },
+    {
+      "assetId": "s10_rio.asset.char_bia_base",
+      "type": "character",
+      "use": "puzzle",
+      "subject": "bia_rocha",
+      "caseIds": [
+        "s10_ep01",
+        "s10_ep04",
+        "s10_ep05",
+        "s10_ep06",
+        "s10_ep07",
+        "s10_ep08",
+        "s10_ep12"
+      ],
+      "description": "Bia Rocha, The school's flag bearer (porta-bandeira); first a suspect, then a helper.",
+      "prompt": "A Brazilian woman of twenty, light brown skin, long dark braids, a blue headscarf with small white dots, a white top, blue dance skirt, gold hoop earrings.",
+      "stylePreset": "character",
+      "width": 1024,
+      "height": 1536,
+      "outputPath": "assets/seasons/season_10_rio/characters/bia_base.webp",
+      "pose": "base",
+      "notes": [
+        "Shown by the generated content: a witness of a talk or the face of a talk or an ending."
+      ],
+      "references": [],
+      "status": "planned",
+      "transparent": false
+    },
+    {
+      "assetId": "s10_rio.asset.char_tiao_base",
+      "type": "character",
+      "use": "puzzle",
+      "subject": "tiao_alves",
+      "caseIds": [
+        "s10_ep01",
+        "s10_ep02",
+        "s10_ep04",
+        "s10_ep07",
+        "s10_ep08",
+        "s10_ep12"
+      ],
+      "description": "Mestre Tião Alves, Drum master (mestre de bateria) of the school, the helper with a secret.",
+      "prompt": "An Afro-Brazilian man of fifty-five, big and strong, short grey beard, a white cap, a blue and white school shirt, a silver whistle on a red cord round his neck with a small key on it, drumsticks in his back pocket.",
+      "stylePreset": "character",
+      "width": 1024,
+      "height": 1536,
+      "outputPath": "assets/seasons/season_10_rio/characters/tiao_base.webp",
+      "pose": "base",
+      "notes": [
+        "Shown by the generated content: a witness of a talk or the face of a talk or an ending."
+      ],
+      "references": [],
+      "status": "planned",
+      "transparent": false
+    },
+    {
+      "assetId": "s10_rio.asset.char_leo_base",
+      "type": "character",
+      "use": "puzzle",
+      "subject": "leo_vidal",
+      "caseIds": [
+        "s10_ep01",
+        "s10_ep02",
+        "s10_ep04",
+        "s10_ep07",
+        "s10_ep08",
+        "s10_ep09",
+        "s10_ep10",
+        "s10_ep11",
+        "s10_ep12"
+      ],
+      "description": "Leo Vidal, Photographer of the school's Carnival poster, secretly the one who took the flag.",
+      "prompt": "A Brazilian man of about forty, slim, neat black beard, black cap, round sunglasses pushed up, a grey shirt with many pockets, two cameras round his neck, a long black tripod bag on his back.",
+      "stylePreset": "character",
+      "width": 1024,
+      "height": 1536,
+      "outputPath": "assets/seasons/season_10_rio/characters/leo_base.webp",
+      "pose": "base",
+      "notes": [
+        "Shown by the generated content: a witness of a talk or the face of a talk or an ending."
+      ],
+      "references": [],
+      "status": "planned",
+      "transparent": false
+    },
+    {
+      "assetId": "s10_rio.asset.char_kaua_base",
+      "type": "character",
+      "use": "puzzle",
+      "subject": "kaua_silva",
+      "caseIds": [
+        "s10_ep01",
+        "s10_ep02",
+        "s10_ep03",
+        "s10_ep04",
+        "s10_ep06",
+        "s10_ep07",
+        "s10_ep08",
+        "s10_ep11",
+        "s10_ep12"
+      ],
+      "description": "Kauã Silva, A ten-year-old tamborim player in the school's kids' drum group, who takes photos of everything.",
+      "prompt": "A Brazilian boy of ten, dark brown skin, short black hair, a big grin with one missing tooth, a blue and white school T-shirt too big for him, a small tamborim drum on a strap, an old phone in his hand.",
+      "stylePreset": "character",
+      "width": 1024,
+      "height": 1536,
+      "outputPath": "assets/seasons/season_10_rio/characters/kaua_base.webp",
+      "pose": "base",
+      "notes": [
+        "Shown by the generated content: a witness of a talk or the face of a talk or an ending."
+      ],
+      "references": [],
+      "status": "planned",
+      "transparent": false
+    },
+    {
+      "assetId": "s10_rio.asset.char_ana_base",
+      "type": "character",
+      "use": "puzzle",
+      "subject": "ana_lima",
+      "caseIds": [
+        "s10_ep09",
+        "s10_ep10"
+      ],
+      "description": "Ana Lima, Park ranger of the Tijuca forest and the Botanical Garden.",
+      "prompt": "A Brazilian woman of thirty-five, tan skin, short black hair, a green ranger shirt and cap, binoculars round her neck, a small notebook in her shirt pocket.",
+      "stylePreset": "character",
+      "width": 1024,
+      "height": 1536,
+      "outputPath": "assets/seasons/season_10_rio/characters/ana_base.webp",
+      "pose": "base",
+      "notes": [
+        "Shown by the generated content: a witness of a talk or the face of a talk or an ending."
+      ],
+      "references": [],
+      "status": "planned",
+      "transparent": false
+    },
+    {
+      "assetId": "s10_rio.asset.golden_star_flag",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s10_ep01_e1",
+      "caseIds": [
+        "s10_ep01",
+        "s10_ep12"
+      ],
+      "description": "The real Golden Star flag of 1958 (Celeste's photo card; the parade).",
+      "prompt": "An old, beautiful a royal-blue silk flag with a big gold five-point star sewn with shining gold thread in its middle, a white wavy line sewn under the star like a sea wave, and a small red cloth heart patch sewn in its bottom right corner, laid flat and seen from the front, the gold thread stitches clearly visible on the star, a gold fringe along the edges. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "outputPath": "assets/seasons/season_10_rio/objects/golden_star_flag.webp",
+      "notes": [
+        "e1's card picture (Celeste's Flag Photo); the opening's first-case picture; reused in Case 12."
+      ],
+      "references": [],
+      "status": "planned",
+      "transparent": false
+    },
+    {
+      "assetId": "s10_rio.asset.practice_flag",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s10_ep01_e2",
+      "caseIds": [
+        "s10_ep01",
+        "s10_ep02",
+        "s10_ep09"
+      ],
+      "description": "The practice flag: the same blue, the star printed flat, no heart patch.",
+      "prompt": "A light, new royal-blue cotton flag laid flat, seen from the front, a big flat yellow-gold five-point star PRINTED on it (flat paint, no stitches, no shine), a printed white wavy line under the star, and NO heart patch in any corner, plain blue corners. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "outputPath": "assets/seasons/season_10_rio/objects/practice_flag.webp",
+      "notes": [
+        "e2's card picture. Drawn from the real flag so only the star's print and the missing heart differ."
+      ],
+      "references": [
+        "s10_rio.asset.golden_star_flag"
+      ],
+      "status": "planned",
+      "transparent": false
+    },
+    {
+      "assetId": "s10_rio.asset.tube_no_sticker",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s10_ep01_e3",
+      "caseIds": [
+        "s10_ep01",
+        "s10_ep02",
+        "s10_ep03",
+        "s10_ep09"
+      ],
+      "description": "The tube opened at the top: a new tube, lighter blue lid, no gold star sticker.",
+      "prompt": "a long royal-blue cardboard flag tube with a black carrying strap and a round blue lid with a tiny silver lock, lying on its side, seen from the side and a little above; its lid a slightly lighter, brand-new blue, plain, with no sticker on it. Plain light background, dark outline around the tube. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "outputPath": "assets/seasons/season_10_rio/objects/tube_no_sticker.webp",
+      "notes": [
+        "e3's card picture (the wrong tube)."
+      ],
+      "references": [],
+      "status": "planned",
+      "transparent": false
+    },
+    {
+      "assetId": "s10_rio.asset.tube_with_sticker",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s10_rio.real_tube",
+      "caseIds": [
+        "s10_ep01",
+        "s10_ep02",
+        "s10_ep09",
+        "s10_ep11"
+      ],
+      "description": "The school's real tube: an older blue tube with a small gold star sticker on its lid.",
+      "prompt": "a long royal-blue cardboard flag tube with a black carrying strap and a round blue lid with a tiny silver lock, a little worn, lying on its side, seen from the side and a little above; on its round lid one small shiny gold star sticker. Plain light background, dark outline around the tube. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "outputPath": "assets/seasons/season_10_rio/objects/tube_with_sticker.webp",
+      "notes": [
+        "Reference for every picture that shows the real tube (Kauã's 9:40 photo, the bag room)."
+      ],
+      "references": [
+        "s10_rio.asset.tube_no_sticker"
+      ],
+      "status": "planned",
+      "transparent": false
+    },
+    {
+      "assetId": "s10_rio.asset.tripod_bag",
+      "type": "object",
+      "use": "puzzle",
+      "subject": "s10_rio.tripod_bag",
+      "caseIds": [
+        "s10_ep08",
+        "s10_ep09",
+        "s10_ep10",
+        "s10_ep11"
+      ],
+      "description": "Leo's long black tripod bag, zipped.",
+      "prompt": "A long black zipped tripod bag with a shoulder strap, standing upright, longer than a child, a little lumpy, its zip closed. Plain light background. No letters or numbers.",
+      "stylePreset": "object",
+      "width": 1024,
+      "height": 1024,
+      "outputPath": "assets/seasons/season_10_rio/objects/tripod_bag.webp",
+      "notes": [
+        "Reference for every picture of Leo's bag. Not an evidence card itself; cases give their own evidence pictures."
+      ],
+      "references": [],
+      "status": "planned",
+      "transparent": false
+    }
+  ],
+  "notes": [
+    "Season 10 Rio de Janeiro, planned: no picture made. Case writers add puzzle and evidence pictures in planning/assets_part_<caseId>.json, merged here afterwards."
+  ]
+}

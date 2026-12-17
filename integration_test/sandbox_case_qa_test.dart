@@ -12,7 +12,7 @@ import 'package:world_mystery/features/game/game_controller.dart';
 import 'package:world_mystery/features/game/game_providers.dart';
 
 import '../test/helpers.dart' show testOverrides;
-import '../test/sandbox/generated/s9_sandbox/s9_ep01.g.dart';
+import '../test/sandbox/generated/s99_sandbox/s99_ep01.g.dart';
 import '../test/sandbox/sandbox_season.dart';
 
 /// The sandbox case (STEP 3-8, generated from its plans) played on a device
@@ -26,7 +26,7 @@ void main() {
   final binding = IntegrationTestWidgetsFlutterBinding.ensureInitialized();
   binding.framePolicy = LiveTestWidgetsFlutterBindingFramePolicy.fullyLive;
 
-  final game = Episode.fromJson(s9Ep01Json);
+  final game = Episode.fromJson(s99Ep01Json);
   final [m1, m2, m3, fin] = game.allMissions;
 
   testWidgets('The Lost Library Key, played and captured', (t) async {
@@ -38,7 +38,7 @@ void main() {
     ctrl.createDetective('Minyoung', DetectiveAvatar.girl);
     c.read(seasonPreviewSwitchProvider.notifier).set(true);
     expect(ctrl.openSeason(sandboxSeasonId), isTrue);
-    expect(ctrl.openEpisode('s9_ep01'), isTrue);
+    expect(ctrl.openEpisode('s99_ep01'), isTrue);
     await t.pumpWidget(UncontrolledProviderScope(container: c, child: const WorldMysteryApp()));
 
     Future<void> pause(int ms) async {

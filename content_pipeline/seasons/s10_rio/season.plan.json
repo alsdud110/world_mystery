@@ -1,0 +1,390 @@
+{
+  "schemaVersion": 1,
+  "seasonId": "s10_rio",
+  "number": 10,
+  "city": "Rio de Janeiro",
+  "title": "The Golden Star Flag",
+  "tagline": "EVERY BEAT TELLS THE TRUTH",
+  "plannedCases": 12,
+  "mainMystery": {
+    "truth": "Photographer Leo Vidal swapped the Estrela do Morro samba school's 1958 Golden Star flag for the school's own practice flag in a second blue tube, while the team watched marmosets at Urca Hill on the way up Sugarloaf. He carried the real flag in his long black tripod bag and planned to sell it to a buyer at the Carnival parade.",
+    "culprit": "Leo Vidal, the photographer making the school's Carnival poster, a \"friend of the school\".",
+    "motive": "A buyer from far away offered him a lot of money for the famous old flag, and he wanted his own big photo gallery.",
+    "revealCase": "s10_ep11"
+  },
+  "characters": [
+    {
+      "charId": "duda_costa",
+      "name": "Duda Costa",
+      "role": "Carioca tour guide and samba dancer, the detective's friend in Rio",
+      "firstCase": "s10_ep01"
+    },
+    {
+      "charId": "celeste_moreira",
+      "name": "Dona Celeste Moreira",
+      "role": "President of the Estrela do Morro samba school, keeper of the Golden Star flag",
+      "firstCase": "s10_ep01"
+    },
+    {
+      "charId": "bia_rocha",
+      "name": "Bia Rocha",
+      "role": "The school's flag bearer (porta-bandeira); first a suspect, then a helper",
+      "firstCase": "s10_ep01"
+    },
+    {
+      "charId": "tiao_alves",
+      "name": "Mestre Tião Alves",
+      "role": "Drum master (mestre de bateria) of the school, the helper with a secret",
+      "firstCase": "s10_ep01"
+    },
+    {
+      "charId": "leo_vidal",
+      "name": "Leo Vidal",
+      "role": "Photographer of the school's Carnival poster, secretly the one who took the flag",
+      "firstCase": "s10_ep01",
+      "revealCase": "s10_ep11",
+      "secretUntil": "s10_ep11"
+    },
+    {
+      "charId": "kaua_silva",
+      "name": "Kauã Silva",
+      "role": "A ten-year-old tamborim player in the school's kids' drum group, who takes photos of everything",
+      "firstCase": "s10_ep01"
+    },
+    {
+      "charId": "ana_lima",
+      "name": "Ana Lima",
+      "role": "Park ranger of the Tijuca forest and the Botanical Garden",
+      "firstCase": "s10_ep09"
+    }
+  ],
+  "locations": [
+    {
+      "locId": "sugarloaf",
+      "name": "Sugarloaf Mountain",
+      "landmarkKey": "sugarloaf"
+    },
+    {
+      "locId": "saara_market",
+      "name": "Saara Market",
+      "landmarkKey": "saaraMarket"
+    },
+    {
+      "locId": "morro_estrela",
+      "name": "Morro da Estrela",
+      "landmarkKey": "morroEstrela"
+    },
+    {
+      "locId": "copacabana",
+      "name": "Copacabana Beach",
+      "landmarkKey": "copacabana"
+    },
+    {
+      "locId": "ipanema",
+      "name": "Ipanema Beach",
+      "landmarkKey": "ipanema"
+    },
+    {
+      "locId": "selaron_steps",
+      "name": "Selarón Steps",
+      "landmarkKey": "selaronSteps"
+    },
+    {
+      "locId": "santa_teresa",
+      "name": "Santa Teresa",
+      "landmarkKey": "santaTeresa"
+    },
+    {
+      "locId": "corcovado",
+      "name": "Christ the Redeemer and the Tijuca Forest",
+      "landmarkKey": "corcovado"
+    },
+    {
+      "locId": "botanical_garden",
+      "name": "Rio Botanical Garden",
+      "landmarkKey": "botanicalGarden"
+    },
+    {
+      "locId": "maracana",
+      "name": "Maracanã Stadium",
+      "landmarkKey": "maracana"
+    },
+    {
+      "locId": "sambadrome",
+      "name": "The Sambadrome",
+      "landmarkKey": "sambadrome"
+    }
+  ],
+  "acts": [
+    {
+      "actId": "act1",
+      "theme": "THE WRONG FLAG",
+      "caseIds": [
+        "s10_ep01",
+        "s10_ep02",
+        "s10_ep03",
+        "s10_ep04"
+      ]
+    },
+    {
+      "actId": "act2",
+      "theme": "WHO HAD THE PRACTICE FLAG?",
+      "caseIds": [
+        "s10_ep05",
+        "s10_ep06",
+        "s10_ep07",
+        "s10_ep08"
+      ]
+    },
+    {
+      "actId": "act3",
+      "theme": "THE LONG BLACK BAG",
+      "caseIds": [
+        "s10_ep09",
+        "s10_ep10",
+        "s10_ep11",
+        "s10_ep12"
+      ]
+    }
+  ],
+  "prologue": {
+    "city": "Rio is sunny and full of samba.\nBut something is wrong.",
+    "cases": [
+      "A samba flag goes up a mountain.",
+      "A blue tube waits on a bench.",
+      "A shop sells a long blue tube.",
+      "And a costume box is empty."
+    ],
+    "separate": [
+      "They look like different cases.",
+      "But a good detective\nputs the pieces together."
+    ],
+    "question": "Who changed the flag?",
+    "bigger": "Every beat may be a piece\nof one big plan.",
+    "promise": [
+      "Find the pieces.",
+      "Listen to the beat.",
+      "Every beat tells the truth."
+    ],
+    "firstCase": {
+      "picture": "assets/seasons/season_10_rio/objects/golden_star_flag.webp",
+      "line": "Your first case starts\non top of Sugarloaf."
+    },
+    "pieces": [
+      "assets/seasons/season_10_rio/objects/practice_flag.webp",
+      "assets/seasons/season_10_rio/cases/case_02/bench_photos.webp",
+      "assets/seasons/season_10_rio/objects/tube_no_sticker.webp",
+      "assets/seasons/season_10_rio/cases/case_04/empty_box.webp"
+    ]
+  },
+  "outro": [
+    "The Golden Star flag is home with Estrela do Morro.",
+    "There was no lucky thief. Only a friend with a plan."
+  ],
+  "finale": [
+    "Rio dances from the beaches to the hills.",
+    "This time, you listened to the beat. You found the truth."
+  ],
+  "languageArc": [
+    "Act 1: describing things (colour, shape, what it has, where it is), times (at, before, after, between), the same and different.",
+    "Act 2: a fact or a guess (must, can't, maybe), where people were and when, comparing what people say with what is there.",
+    "Act 3: plans and rules (must, can't, only), putting the whole story in order."
+  ],
+  "places": [
+    {
+      "placeId": "s10_rio.sugarloaf_summit",
+      "file": "assets/seasons/season_10_rio/locations/sugarloaf_summit.webp",
+      "pixels": {
+        "width": 1536,
+        "height": 1024
+      },
+      "locId": "sugarloaf"
+    },
+    {
+      "placeId": "s10_rio.urca_terrace",
+      "file": "assets/seasons/season_10_rio/locations/urca_terrace.webp",
+      "pixels": {
+        "width": 1536,
+        "height": 1024
+      },
+      "locId": "sugarloaf"
+    },
+    {
+      "placeId": "s10_rio.saara_street",
+      "file": "assets/seasons/season_10_rio/locations/saara_street.webp",
+      "pixels": {
+        "width": 1536,
+        "height": 1024
+      },
+      "locId": "saara_market"
+    },
+    {
+      "placeId": "s10_rio.casa_folia",
+      "file": "assets/seasons/season_10_rio/locations/casa_folia.webp",
+      "pixels": {
+        "width": 1536,
+        "height": 1024
+      },
+      "locId": "saara_market"
+    },
+    {
+      "placeId": "s10_rio.school_hall",
+      "file": "assets/seasons/season_10_rio/locations/school_hall.webp",
+      "pixels": {
+        "width": 1536,
+        "height": 1024
+      },
+      "locId": "morro_estrela"
+    },
+    {
+      "placeId": "s10_rio.costume_room",
+      "file": "assets/seasons/season_10_rio/locations/costume_room.webp",
+      "pixels": {
+        "width": 1536,
+        "height": 1024
+      },
+      "locId": "morro_estrela"
+    },
+    {
+      "placeId": "s10_rio.copacabana_promenade",
+      "file": "assets/seasons/season_10_rio/locations/copacabana_promenade.webp",
+      "pixels": {
+        "width": 1536,
+        "height": 1024
+      },
+      "locId": "copacabana"
+    },
+    {
+      "placeId": "s10_rio.tia_lu_kiosk",
+      "file": "assets/seasons/season_10_rio/locations/tia_lu_kiosk.webp",
+      "pixels": {
+        "width": 1536,
+        "height": 1024
+      },
+      "locId": "copacabana"
+    },
+    {
+      "placeId": "s10_rio.ipanema_post9",
+      "file": "assets/seasons/season_10_rio/locations/ipanema_post9.webp",
+      "pixels": {
+        "width": 1536,
+        "height": 1024
+      },
+      "locId": "ipanema"
+    },
+    {
+      "placeId": "s10_rio.arpoador_rock",
+      "file": "assets/seasons/season_10_rio/locations/arpoador_rock.webp",
+      "pixels": {
+        "width": 1536,
+        "height": 1024
+      },
+      "locId": "ipanema"
+    },
+    {
+      "placeId": "s10_rio.selaron_steps",
+      "file": "assets/seasons/season_10_rio/locations/selaron_steps.webp",
+      "pixels": {
+        "width": 1536,
+        "height": 1024
+      },
+      "locId": "selaron_steps"
+    },
+    {
+      "placeId": "s10_rio.santa_teresa_tram",
+      "file": "assets/seasons/season_10_rio/locations/santa_teresa_tram.webp",
+      "pixels": {
+        "width": 1536,
+        "height": 1024
+      },
+      "locId": "santa_teresa"
+    },
+    {
+      "placeId": "s10_rio.leo_studio",
+      "file": "assets/seasons/season_10_rio/locations/leo_studio.webp",
+      "pixels": {
+        "width": 1536,
+        "height": 1024
+      },
+      "locId": "santa_teresa"
+    },
+    {
+      "placeId": "s10_rio.tijuca_train",
+      "file": "assets/seasons/season_10_rio/locations/tijuca_train.webp",
+      "pixels": {
+        "width": 1536,
+        "height": 1024
+      },
+      "locId": "corcovado"
+    },
+    {
+      "placeId": "s10_rio.redeemer_terrace",
+      "file": "assets/seasons/season_10_rio/locations/redeemer_terrace.webp",
+      "pixels": {
+        "width": 1536,
+        "height": 1024
+      },
+      "locId": "corcovado"
+    },
+    {
+      "placeId": "s10_rio.royal_palms",
+      "file": "assets/seasons/season_10_rio/locations/royal_palms.webp",
+      "pixels": {
+        "width": 1536,
+        "height": 1024
+      },
+      "locId": "botanical_garden"
+    },
+    {
+      "placeId": "s10_rio.lily_pond",
+      "file": "assets/seasons/season_10_rio/locations/lily_pond.webp",
+      "pixels": {
+        "width": 1536,
+        "height": 1024
+      },
+      "locId": "botanical_garden"
+    },
+    {
+      "placeId": "s10_rio.maracana_gate",
+      "file": "assets/seasons/season_10_rio/locations/maracana_gate.webp",
+      "pixels": {
+        "width": 1536,
+        "height": 1024
+      },
+      "locId": "maracana"
+    },
+    {
+      "placeId": "s10_rio.maracana_bag_room",
+      "file": "assets/seasons/season_10_rio/locations/maracana_bag_room.webp",
+      "pixels": {
+        "width": 1536,
+        "height": 1024
+      },
+      "locId": "maracana"
+    },
+    {
+      "placeId": "s10_rio.sambadrome_floats",
+      "file": "assets/seasons/season_10_rio/locations/sambadrome_floats.webp",
+      "pixels": {
+        "width": 1536,
+        "height": 1024
+      },
+      "locId": "sambadrome"
+    },
+    {
+      "placeId": "s10_rio.sambadrome_avenue",
+      "file": "assets/seasons/season_10_rio/locations/sambadrome_avenue.webp",
+      "pixels": {
+        "width": 1536,
+        "height": 1024
+      },
+      "locId": "sambadrome"
+    }
+  ],
+  "notes": [
+    "Season 10, planned by Claude Code with tool/season_planner (PLAYBOOK.md) from the input 'Season 10, Rio de Janeiro'. Not released: not in SeasonCatalog.",
+    "Every place's picture is planned in assets.manifest.json and not made yet.",
+    "Every location is a real place in Rio except Morro da Estrela and its samba school Estrela do Morro (made up); Casa Folia, Tia Lu's kiosk, the buyer and every person are made up.",
+    "art (cover framing, map landmarks) is written by the season factory once the pictures are made."
+  ]
+}

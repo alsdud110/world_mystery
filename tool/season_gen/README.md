@@ -252,13 +252,13 @@ optional: a plan without them keeps its format and structure as before.
 
 ```sh
 dart run tool/season_gen/validate_plan.dart --season <season.plan.json> --playable <case.plan.json>
-dart run tool/season_gen/generate_case.dart --season content_pipeline/seasons/s9_sandbox/season.plan.json \
-  --target sandbox content_pipeline/seasons/s9_sandbox/cases/s9_ep01/case.plan.json   # --check: compare only
+dart run tool/season_gen/generate_case.dart --season content_pipeline/seasons/s99_sandbox/season.plan.json \
+  --target sandbox content_pipeline/seasons/s99_sandbox/cases/s99_ep01/case.plan.json   # --check: compare only
 ```
 
 `--target sandbox` writes `test/sandbox/generated/<seasonId>/` only (never
 `lib/`, never `SeasonCatalog`); `test/sandbox/sandbox_season.dart` puts it in
-the real app for the tests (`test/sandbox/s9_ep01_test.dart`,
+the real app for the tests (`test/sandbox/s99_ep01_test.dart`,
 `integration_test/sandbox_case_qa_test.dart`). Only the sandbox's text
 puzzles (`text_choice`, `order_sequence`, `word_entry`, `letter_tile_lock`,
 and the final's `combo_dial_lock`) are made (STEP 3-13 adds four on pictures, below). Nothing is written when a check
@@ -334,7 +334,7 @@ checks them again (`test/difficulty_content_test.dart`).
 
 ```sh
 dart run tool/season_gen/generate_season.dart \
-  --season content_pipeline/seasons/s9_sandbox/season.plan.json --target sandbox   # --check, --force, --out
+  --season content_pipeline/seasons/s99_sandbox/season.plan.json --target sandbox   # --check, --force, --out
 ```
 
 ```
@@ -367,7 +367,7 @@ content_pipeline/seasons/<seasonId>/        test/sandbox/generated/<seasonId>/
 
 The sandbox season holds Case 01 (STEP 3-6) and Case 02, "The Story Box
 Code" (STEP 3-9, planned by Claude Code), played one after the other in
-`test/sandbox/s9_multi_case_test.dart` and on a device by
+`test/sandbox/s99_multi_case_test.dart` and on a device by
 `integration_test/sandbox_multi_case_qa_test.dart` (screenshots under
 `qa/screenshots/sandbox/multi_case/`).
 
@@ -400,7 +400,7 @@ the game's own engine (`PlayCheck.generatable`):
   `testPlaces`) lets a season outside the game find its scene tables.
 
 The sandbox's Case 03, "The Travelling Book", is one mission of each:
-`test/sandbox/s9_ep03_test.dart` checks it against its plan and the game's
+`test/sandbox/s99_ep03_test.dart` checks it against its plan and the game's
 validator, then plays it from the map with each engine's own controls.
 
 ## The story around the puzzles (STEP 3-13B)
@@ -428,7 +428,7 @@ plays (no new screen). Without them a mission plays as it always did.
   INVESTIGATE leads without it (`MissionScreen`, `PuzzleEngineDispatch`).
 - The talks are `final` in the generated files (`TalkScene` is not constant).
 
-The sandbox's Case 02 has each of them: `test/sandbox/s9_presentation_test.dart`
+The sandbox's Case 02 has each of them: `test/sandbox/s99_presentation_test.dart`
 plays it in the app (talks, discoveries, the ending, saves left halfway).
 
 ## Story faces, measured places, a slice (STEP 3-15A)

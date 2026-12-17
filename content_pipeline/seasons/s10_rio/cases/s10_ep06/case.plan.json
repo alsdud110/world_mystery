@@ -1,0 +1,1108 @@
+{
+  "schemaVersion": 1,
+  "caseId": "s10_ep06",
+  "seasonId": "s10_rio",
+  "number": 6,
+  "actId": "act2",
+  "title": "Samba on Ipanema Beach",
+  "synopsis": [
+    "Bia says she was teaching when the tube was sold.",
+    "The lifeguard, the tea seller and the kids can check."
+  ],
+  "goal": "Find out if Bia was at Ipanema at 5:00 PM.",
+  "characters": [
+    "duda_costa",
+    "bia_rocha",
+    "kaua_silva"
+  ],
+  "locations": [
+    "ipanema"
+  ],
+  "missions": [
+    {
+      "missionId": "s10_ep06_m1",
+      "slot": "m1",
+      "placeId": "s10_rio.ipanema_post9",
+      "puzzle": {
+        "paletteId": "scene_explore_choose",
+        "surface": "mission",
+        "engineTable": "explores",
+        "missionType": "multipleChoice",
+        "answerSpec": {
+          "answer": "board_flag",
+          "options": [
+            {
+              "id": "board",
+              "label": "The tower with a surfboard and no flag",
+              "feedback": "A surfboard, yes. But what is on top?"
+            },
+            {
+              "id": "board_flag",
+              "label": "The tower with a surfboard and a flag on top"
+            },
+            {
+              "id": "ring",
+              "label": "The tower with a rescue ring and a flag",
+              "feedback": "A flag, yes. But where is the surfboard?"
+            }
+          ]
+        },
+        "assetNeeds": [
+          "s10_rio.asset.c06_beach_explore",
+          "s10_rio.asset.c06_tower_board",
+          "s10_rio.asset.c06_tower_board_flag",
+          "s10_rio.asset.c06_tower_ring"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "Played as a look round (ExploreScene) on Ipanema beach during Bia's Tuesday class: the class's small chalkboard sign in the sand (the document) says the lifeguard Bruno signs the class sheet at post 9, the tower with a surfboard on its side and a flag on top. Once it is read, the row of towers opens the choice board.",
+          "The three choice pictures are the same tower view; each differs by what the sign names: a surfboard but no flag; a surfboard and a flag (the answer); a flag and a rescue ring but no surfboard. Never by colour.",
+          "Why here: Case 05's final: Bia's story must be checked at Ipanema; the lifeguard who signs her class sheet is the first to ask.",
+          "Gives e1 The Class Sheet: Bruno shows it after the tower is found (transition).",
+          "UNMEASURED: areas, marks and guideAt are where c06_beach_explore's prompt puts things; measure them on the made picture."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s10_ep05_e4",
+          "use": "textMention",
+          "note": "Check Bia's story at Ipanema, by lifeguard post 9."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s10_ep06_c1",
+        "evidence": "s10_ep06_e1"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "application",
+        "objective": "수업 안내판(a surfboard on its side and a flag on top)을 읽고 세 구조대 초소 중 9번 초소를 고른다.",
+        "skill": "vocabulary",
+        "expressions": [
+          "on its side",
+          "a flag on top",
+          "signs the class sheet"
+        ]
+      },
+      "play": {
+        "title": "Lifeguard Post 9",
+        "location": "IPANEMA BEACH",
+        "story": [
+          "Bia said: check my class at Ipanema.",
+          "Today is Tuesday. Her kids are dancing samba again.",
+          "First find the lifeguard who signs her sheet."
+        ],
+        "letterIntro": "A small chalkboard in the sand says:",
+        "letter": "KIDS' SAMBA, FREE!\nTuesday and Thursday, 4:00 to 6:00 PM.\nTeacher: Bia.\nOur lifeguard Bruno signs the class sheet.\nHe works at post 9.\nPost 9 has a surfboard on its side.\nIt has a flag on top.",
+        "question": "Which tower is post 9?",
+        "hints": [
+          "Find the chalkboard in the sand first.",
+          "Look for a surfboard AND a flag."
+        ],
+        "successMessage": "A surfboard and a flag: post 9!",
+        "transition": [
+          "Bruno climbs down from post 9.",
+          "He shows you his class sheet.",
+          "\"Thursday: 4:00 to 6:00 PM. Teacher: Bia. I signed it.\""
+        ],
+        "mapX": 0.36,
+        "mapY": 0.84,
+        "clue": {
+          "title": "Lifeguard Post 9",
+          "value": "A SURFBOARD · A FLAG ON TOP",
+          "note": "Bruno works at post 9. He signs Bia's class sheet.",
+          "symbol": "map"
+        },
+        "evidence": {
+          "name": "The Class Sheet",
+          "icon": "letter",
+          "description": "Bruno's sheet for the kids' samba class at post 9.",
+          "inscription": "Thursday: kids' samba, 4:00 to 6:00 PM. Teacher: Bia. Signed: Bruno."
+        },
+        "explore": {
+          "picture": {
+            "file": "assets/seasons/season_10_rio/cases/case_06/beach_explore.webp",
+            "pixels": {
+              "width": 1536,
+              "height": 1024
+            }
+          },
+          "place": "Ipanema beach",
+          "task": "Look around the beach. Find the class sign.",
+          "nextTask": "Now look at the lifeguard towers.",
+          "missLine": "Nothing here. Find the class sign first.",
+          "guideAt": [
+            760,
+            80
+          ],
+          "spots": [
+            {
+              "id": "sign",
+              "kind": "document",
+              "title": "THE CLASS SIGN",
+              "label": "A small chalkboard in the sand",
+              "areas": [
+                [
+                  140,
+                  620,
+                  360,
+                  900
+                ]
+              ],
+              "mark": [
+                250,
+                760
+              ]
+            },
+            {
+              "id": "kids",
+              "kind": "note",
+              "title": "THE DANCING KIDS",
+              "label": "Kids dancing on the sand",
+              "areas": [
+                [
+                  420,
+                  560,
+                  860,
+                  900
+                ]
+              ],
+              "mark": [
+                640,
+                730
+              ],
+              "line": "Bia's kids dance samba. Kauã waves his drum!"
+            },
+            {
+              "id": "chico",
+              "kind": "note",
+              "title": "THE TEA SELLER",
+              "label": "A man with two metal drums",
+              "areas": [
+                [
+                  1220,
+                  480,
+                  1420,
+                  860
+                ]
+              ],
+              "mark": [
+                1320,
+                670
+              ],
+              "line": "\"Mate! Limão!\" He sells cold tea here every day."
+            },
+            {
+              "id": "hills",
+              "kind": "note",
+              "title": "TWO BROTHERS HILLS",
+              "label": "Two hills at the end of the beach",
+              "areas": [
+                [
+                  60,
+                  120,
+                  420,
+                  380
+                ]
+              ],
+              "mark": [
+                240,
+                250
+              ],
+              "line": "The Two Brothers hills. The towers are on the sand."
+            },
+            {
+              "id": "towers",
+              "kind": "choice",
+              "title": "THE TOWERS",
+              "label": "Lifeguard towers along the beach",
+              "areas": [
+                [
+                  880,
+                  220,
+                  1200,
+                  560
+                ]
+              ],
+              "mark": [
+                1040,
+                390
+              ],
+              "requires": "sign",
+              "lockedLine": "Three towers. Which one? Read the class sign first.",
+              "unreadLine": "Read the class sign first."
+            }
+          ],
+          "others": [
+            {
+              "label": "The sea",
+              "areas": [
+                [
+                  460,
+                  0,
+                  1536,
+                  200
+                ]
+              ],
+              "line": "Big blue waves. Look on the sand."
+            }
+          ],
+          "choiceTitle": "THREE TOWERS",
+          "choiceHow": "Tap the tower the class sign describes.",
+          "choicePixels": {
+            "width": 1536,
+            "height": 1024
+          },
+          "choices": [
+            {
+              "optionId": "board",
+              "picture": "assets/seasons/season_10_rio/cases/case_06/tower_board.webp",
+              "description": "a tower with a surfboard and nothing on top"
+            },
+            {
+              "optionId": "board_flag",
+              "picture": "assets/seasons/season_10_rio/cases/case_06/tower_board_flag.webp",
+              "description": "a tower with a surfboard and a flag on top"
+            },
+            {
+              "optionId": "ring",
+              "picture": "assets/seasons/season_10_rio/cases/case_06/tower_ring.webp",
+              "description": "a tower with a rescue ring and a flag"
+            }
+          ],
+          "opening": [
+            20,
+            20,
+            1516,
+            1004
+          ]
+        },
+        "talk": {
+          "speaker": "bia_rocha",
+          "portrait": "assets/seasons/season_10_rio/characters/bia_base.webp",
+          "goal": "Find the lifeguard who signs the class sheet.",
+          "before": {
+            "lines": [
+              {
+                "by": "speaker",
+                "text": "You came! I can't stop now. The kids are dancing."
+              },
+              {
+                "by": "speaker",
+                "text": "Read my class sign. It says where Bruno is."
+              },
+              {
+                "by": "detective",
+                "text": "Then we'll find Bruno first."
+              }
+            ]
+          }
+        },
+        "discovery": {
+          "type": "evidenceFound",
+          "title": "THE CLASS SHEET",
+          "detail": "Bruno signed it: Thursday, 4:00 to 6:00 PM. But was Bia really there?",
+          "showEvidence": true
+        }
+      }
+    },
+    {
+      "missionId": "s10_ep06_m2",
+      "slot": "m2",
+      "placeId": "s10_rio.ipanema_post9",
+      "puzzle": {
+        "paletteId": "witness_compare",
+        "surface": "mission",
+        "engineTable": "dialogues",
+        "missionType": "multipleChoice",
+        "answerSpec": {
+          "answer": "beach",
+          "options": [
+            {
+              "id": "beach",
+              "label": "Here on Ipanema beach, dancing with the kids"
+            },
+            {
+              "id": "shop",
+              "label": "At Casa Folia, in the Saara market",
+              "feedback": "Nobody here says the Saara. Find two answers that match."
+            },
+            {
+              "id": "kiosk",
+              "label": "At Tia Lu's kiosk in Copacabana",
+              "feedback": "Bia left the kiosk at 3:00. Find two answers that match."
+            }
+          ]
+        },
+        "assetNeeds": [
+          "s10_rio.asset.ipanema_post9",
+          "s10_rio.asset.c06_bruno_base",
+          "s10_rio.asset.c06_chico_base",
+          "s10_rio.asset.char_kaua_base"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "Played as a talk (DialogueScene) by post 9 (its place picture as background). Bruno the lifeguard, Seu Chico the mate seller and Kauã are asked where Bia was on Thursday at 5:00 PM, what the class did, and when it ended. Bruno and Chico agree: here on the beach at 5:00 PM. Kauã was dancing and had no watch.",
+          "Heard after the deduction (then): Kauã says the class danced until 6:00, then they all ate corn. Used in m3 (the class ended at 6:00 PM).",
+          "Why here: the sheet (m1) is paper; two people who saw her at 5:00 PM make it sure."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s10_ep06_c1",
+          "use": "textMention",
+          "note": "Bruno signs the class sheet at post 9."
+        },
+        {
+          "ref": "s10_ep05_c3",
+          "use": "textMention",
+          "note": "The tube was sold at 5:00 PM, in the middle of Bia's class."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s10_ep06_c2",
+        "evidence": "s10_ep06_e2"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "comprehension",
+        "objective": "세 사람에게 같은 질문(Where was Bia on Thursday at 5:00 PM?)을 하고, 같은 곳(here on the beach)을 말한 두 진술을 찾는다.",
+        "skill": "sentenceMeaning",
+        "expressions": [
+          "at 5:00 PM",
+          "right here",
+          "until 6:00"
+        ]
+      },
+      "play": {
+        "title": "Who Saw Bia at Five?",
+        "location": "IPANEMA BEACH",
+        "story": [
+          "The sheet says Bia taught on Thursday.",
+          "But was she here at 5:00 PM?",
+          "Bruno, Seu Chico and Kauã were all here."
+        ],
+        "letterIntro": "Your notes say:",
+        "letter": "The tube was sold at 5:00 PM.\nAsk each person the same questions.\nFind two answers that match.",
+        "question": "Where was Bia on Thursday at 5:00 PM?",
+        "hints": [
+          "Ask all three people about 5:00 PM.",
+          "Two grown ups say the same place. Which place?"
+        ],
+        "successMessage": "Two people agree: Bia was here!",
+        "transition": [
+          "At 5:00 PM, Bia was dancing on this beach.",
+          "Kauã says the class went on until 6:00.",
+          "Duda opens her phone. \"Now the metro.\""
+        ],
+        "mapX": 0.36,
+        "mapY": 0.84,
+        "clue": {
+          "title": "Bia Was Here at 5:00 PM",
+          "value": "IPANEMA · THURSDAY · 5:00 PM",
+          "note": "Bruno and Seu Chico saw Bia dancing at 5:00 PM.",
+          "symbol": "footprint"
+        },
+        "evidence": {
+          "name": "Two Witnesses",
+          "icon": "whistle",
+          "description": "On Thursday at 5:00 PM, two people saw Bia here.",
+          "inscription": "Bruno: from my tower. Chico: she bought my tea."
+        },
+        "dialogue": {
+          "place": "IPANEMA BEACH",
+          "background": "assets/seasons/season_10_rio/locations/ipanema_post9.webp",
+          "goal": "Find out where Bia was at 5:00 PM.",
+          "how": "Ask each person. Their answers go in your notes.",
+          "guide": "Talk to a person.",
+          "questions": [
+            {
+              "id": "five",
+              "text": "Where was Bia on Thursday at 5:00 PM?"
+            },
+            {
+              "id": "class",
+              "text": "What did the class do?"
+            },
+            {
+              "id": "end",
+              "text": "When did the class end?"
+            }
+          ],
+          "witnesses": [
+            {
+              "id": "bruno",
+              "name": "Bruno",
+              "title": "THE LIFEGUARD",
+              "portrait": "assets/seasons/season_10_rio/characters/bruno_base.webp",
+              "description": "a lifeguard with a red cap and a whistle",
+              "greeting": "Hi! I watch the sea and the kids.",
+              "answers": {
+                "five": {
+                  "line": "Right here on the beach. I saw her from my tower.",
+                  "thing": "here on the beach at 5:00"
+                },
+                "class": {
+                  "line": "Samba steps. Lots of happy noise!",
+                  "thing": "samba steps"
+                },
+                "end": {
+                  "line": "I signed the sheet. I didn't watch the clock.",
+                  "thing": "he does not know"
+                }
+              }
+            },
+            {
+              "id": "chico",
+              "name": "Seu Chico",
+              "title": "THE TEA SELLER",
+              "portrait": "assets/seasons/season_10_rio/characters/chico_base.webp",
+              "description": "a man with two metal drums of tea",
+              "greeting": "Mate! Limão! Cold tea, my friend?",
+              "answers": {
+                "five": {
+                  "line": "Here on the beach. At 5:00 she bought my tea.",
+                  "thing": "here on the beach at 5:00"
+                },
+                "class": {
+                  "line": "They danced. I sold a lot of tea!",
+                  "thing": "they danced"
+                },
+                "end": {
+                  "line": "Late. I went home before the end.",
+                  "thing": "he left early"
+                }
+              }
+            },
+            {
+              "id": "kaua",
+              "name": "Kauã",
+              "title": "A DRUM KID",
+              "portrait": "assets/seasons/season_10_rio/characters/kaua_base.webp",
+              "description": "a boy with a small tamborim drum",
+              "greeting": "Hi again! I'm in Bia's class!",
+              "answers": {
+                "five": {
+                  "line": "With us! But I don't have a watch.",
+                  "thing": "no watch"
+                },
+                "class": {
+                  "line": "We danced and I played my tamborim.",
+                  "thing": "danced and played"
+                },
+                "end": {
+                  "line": "We danced until 6:00. Then we all ate corn.",
+                  "thing": "until 6:00"
+                }
+              }
+            }
+          ],
+          "deduction": {
+            "topic": "five",
+            "pair": [
+              "bruno.five",
+              "chico.five"
+            ],
+            "then": [
+              "kaua.end"
+            ],
+            "askLine": "Ask a question.",
+            "anotherLine": "Ask another person.",
+            "readyLine": "Compare two answers.",
+            "compareGoal": "Find two people who agree about 5:00 PM.",
+            "compareHow": "Tap two answers to compare them.",
+            "matchLine": "Both say: here on the beach at 5:00.",
+            "offTopicLine": "These answers are not about that.",
+            "checkLine": "Where was Bia at 5:00 PM? Look for it.",
+            "differentLine": "These two say different things.",
+            "retryLine": "Try another pair.",
+            "thenGoal": "When did the class end? Find out.",
+            "thenHow": "Ask Kauã about the end.",
+            "doneLine": "Here at 5:00. The class ended at 6:00.",
+            "notesLine": "Your witness notes are ready."
+          }
+        },
+        "discovery": {
+          "type": "clueConfirmed",
+          "title": "SHE WAS DANCING",
+          "detail": "At 5:00 PM Bia was on Ipanema beach. Could she still reach the shop?"
+        }
+      }
+    },
+    {
+      "missionId": "s10_ep06_m3",
+      "slot": "m3",
+      "placeId": "s10_rio.ipanema_post9",
+      "puzzle": {
+        "paletteId": "number_entry",
+        "surface": "mission",
+        "engineTable": null,
+        "missionType": "numberCode",
+        "answerSpec": {
+          "answer": "0640",
+          "codeLength": 4,
+          "codeFormat": "time"
+        },
+        "assetNeeds": [],
+        "status": "ready",
+        "notes": [
+          "A time read in words: the class ended at 6:00 PM (Kauã, m2's then); the metro from Ipanema to the Saara takes 40 minutes. 6:00 + 40 minutes = 6:40 PM (HHMM 0640). Casa Folia closed at 6:00 PM and sold the tube at 5:00 PM: Bia could not buy it.",
+          "Traps: 0600 (the class end), 0500 (the sale), 0540 (40 minutes after 5:00), 0040 (only the metro). 1840 is the same time in 24 hours: its feedback asks for 0640.",
+          "Why here: Bia was here at 5:00 (m2); could she still have gone to the shop after class?"
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s10_ep06_c2",
+          "use": "answerDerivation",
+          "note": "The class ended at 6:00 PM (Kauã)."
+        },
+        {
+          "ref": "s10_ep05_c3",
+          "use": "answerDerivation",
+          "note": "Casa Folia sold the tube at 5:00 PM and closes at 6:00 PM."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s10_ep06_c3",
+        "evidence": "s10_ep06_e3"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "application",
+        "objective": "수업이 끝난 시각(6:00 PM)과 지하철 시간(40 minutes)을 읽고, 비아가 가게에 가장 일찍 갈 수 있는 시각(6:40)을 네 자리 숫자로 넣는다.",
+        "skill": "sentenceMeaning",
+        "expressions": [
+          "takes 40 minutes",
+          "the earliest",
+          "too late"
+        ]
+      },
+      "play": {
+        "title": "Too Late for the Shop",
+        "location": "IPANEMA BEACH",
+        "story": [
+          "Bia was here at 5:00. Her class ended at 6:00.",
+          "Duda frowns. \"What if Rita wrote the wrong time?\"",
+          "\"Could Bia get to the shop after class?\""
+        ],
+        "letterIntro": "Your notes, and the metro times:",
+        "letter": "Bia's class ended at 6:00 PM.\nThe metro from Ipanema to the Saara takes 40 minutes.\nCasa Folia closes at 6:00 PM.",
+        "question": "What time could Bia get to Casa Folia? Type four numbers. 6:00 is 0600.",
+        "hints": [
+          "Start at 6:00 PM, when the class ended.",
+          "Add 40 minutes to 6:00."
+        ],
+        "successMessage": "6:40 PM. Far too late!",
+        "transition": [
+          "At 6:40 PM, Casa Folia was closed.",
+          "The tube was sold at 5:00 PM.",
+          "Bia could not buy it. She did not plan the swap."
+        ],
+        "feedback": {
+          "0600": "At 6:00 the class ended. Now add the metro.",
+          "0500": "At 5:00 the tube was sold. When did the class end?",
+          "0540": "At 5:00 Bia was still dancing. Start at the class end.",
+          "0040": "40 minutes after what? Start at the class end.",
+          "1840": "Yes, 6:40 PM! But type it like the notes: 0640."
+        },
+        "orderFeedback": "Right numbers, wrong order. Hours first.",
+        "mapX": 0.36,
+        "mapY": 0.84,
+        "clue": {
+          "title": "She Could Not Be at the Shop",
+          "value": "CLASS ENDS 6:00 + METRO 40 MIN = 6:40",
+          "note": "Bia could reach the shop at 6:40 PM at the earliest. It closed at 6:00.",
+          "symbol": "train"
+        },
+        "evidence": {
+          "name": "The Metro Map",
+          "icon": "train",
+          "description": "The metro from Ipanema to the Saara takes 40 minutes.",
+          "inscription": "Class ends 6:00 PM. Shop at 6:40 PM. Closed!"
+        },
+        "discovery": {
+          "type": "deduction",
+          "title": "NOT BIA",
+          "detail": "Bia could not buy the tube. Someone else did."
+        }
+      }
+    }
+  ],
+  "final": {
+    "missionId": "s10_ep06_final",
+    "slot": "final",
+    "placeId": "s10_rio.arpoador_rock",
+    "puzzle": {
+      "paletteId": "evidence_talk",
+      "surface": "finalMission",
+      "engineTable": "talks",
+      "missionType": "examine",
+      "answerSpec": {
+        "answer": "two_keys"
+      },
+      "assetNeeds": [
+        "s10_rio.asset.arpoador_rock",
+        "s10_rio.asset.char_bia_base"
+      ],
+      "status": "awaitingAssets",
+      "notes": [
+        "A talk in which evidence is shown (TalkScene) on Arpoador rock at sunset (the place picture as background), after the class. Bia asks if Bruno signed her sheet (show e1) and if they still think it was her (show e3, or e2). Every present has offered cards (2–3).",
+        "Then she tells what clears the way forward: only two keys open her costume room, hers (it never leaves her neck) and Mestre Tião's (on his whistle cord). Tomorrow Tião's drum kids play at the Selarón Steps for the new poster, with Leo.",
+        "Gives e4 BIA IS CLEARED — TWO KEYS (red herring cleared). Why here: m3 showed she could not buy the tube; the practice flag still left her locked room, so who else had a key?",
+        "Rio culture: people clap the sunset on Arpoador rock."
+      ]
+    },
+    "clueInputs": [
+      {
+        "ref": "s10_ep06_e1",
+        "use": "talkPresent",
+        "note": "Shown for 'Did Bruno sign my class sheet?'."
+      },
+      {
+        "ref": "s10_ep06_e3",
+        "use": "talkPresent",
+        "note": "Shown for 'Do you still think it was me?'."
+      },
+      {
+        "ref": "s10_ep06_e2",
+        "use": "talkPresent",
+        "note": "Also accepted for 'Do you still think it was me?'."
+      },
+      {
+        "ref": "s10_ep05_e2",
+        "use": "textMention",
+        "note": "Bia's story is now checked."
+      },
+      {
+        "ref": "s10_ep06_c3",
+        "use": "textMention",
+        "note": "Bia could reach the shop at 6:40 PM at the earliest: too late."
+      }
+    ],
+    "clueOutputs": {
+      "evidence": "s10_ep06_e4"
+    },
+    "learning": {
+      "dependency": "essential",
+      "level": "comprehension",
+      "objective": "비아의 질문(Do you still think it was me?)에 맞는 증거를 보여 주고, 의상실 열쇠가 두 개뿐이라는 말(Only two keys open my costume room)을 듣는다.",
+      "skill": "sentenceMeaning",
+      "expressions": [
+        "only two keys",
+        "it never leaves me",
+        "on his whistle cord"
+      ]
+    },
+    "play": {
+      "title": "Two Keys",
+      "location": "ARPOADOR ROCK",
+      "story": [
+        "The class is over. The sun is going down.",
+        "Bia sits on the big rock with you.",
+        "\"Tell me the truth,\" she says. \"Am I free?\""
+      ],
+      "letterIntro": "Bia says:",
+      "letter": "Show me what you found today.\nThen I will tell you about my room.\nSomeone took my practice flag from it.",
+      "question": "Who else could open Bia's costume room?",
+      "hints": [
+        "Show Bia the class sheet first.",
+        "Then show the card about 6:40 PM."
+      ],
+      "successMessage": "Only two keys: Bia's and Tião's!",
+      "transition": [
+        "The sun drops behind the hills.",
+        "Everyone on the rock claps for the sunset.",
+        "Two keys. Bia's never leaves her neck.",
+        "Tomorrow: Mestre Tião, at the Selarón Steps."
+      ],
+      "orderFeedback": "Bia wants proof. Read her question again.",
+      "mapX": 0.33,
+      "mapY": 0.86,
+      "evidence": {
+        "name": "Bia Is Cleared — Two Keys",
+        "icon": "key",
+        "description": "Bia could not buy the tube. Only two keys open her costume room.",
+        "inscription": "Bia's key: on her neck. Tião's key: on his whistle cord."
+      },
+      "interview": {
+        "speaker": "bia_rocha",
+        "portrait": "assets/seasons/season_10_rio/characters/bia_base.webp",
+        "goal": "Tell Bia what you found. Ask about her room.",
+        "opening": [
+          {
+            "by": "speaker",
+            "text": "In Rio we clap for the sunset. Look!"
+          },
+          {
+            "by": "speaker",
+            "text": "But first, tell me. What did you find?"
+          },
+          {
+            "by": "detective",
+            "text": "We checked your story, Bia."
+          }
+        ],
+        "questions": [
+          {
+            "id": "keys",
+            "text": "Who can open your costume room?",
+            "lines": [
+              {
+                "by": "speaker",
+                "text": "Only two keys open my costume room."
+              },
+              {
+                "by": "speaker",
+                "text": "Mine never leaves my neck. Look!"
+              },
+              {
+                "by": "speaker",
+                "text": "The other is Mestre Tião's. It hangs on his whistle cord."
+              }
+            ],
+            "requires": [
+              "p_class",
+              "p_clear"
+            ]
+          },
+          {
+            "id": "tomorrow",
+            "text": "Where can we find Tião?",
+            "lines": [
+              {
+                "by": "speaker",
+                "text": "Tomorrow his drum kids play at the Selarón Steps."
+              },
+              {
+                "by": "speaker",
+                "text": "Leo takes a new poster photo there."
+              },
+              {
+                "by": "speaker",
+                "text": "With my practice flag. The real one is still lost."
+              }
+            ],
+            "requires": [
+              "keys"
+            ]
+          }
+        ],
+        "presents": [
+          {
+            "id": "p_class",
+            "prompt": "Bia asks: \"Did Bruno sign my class sheet?\"",
+            "accepted": [
+              "s10_ep06_e1"
+            ],
+            "lines": [
+              {
+                "by": "detective",
+                "text": "Yes. Thursday, 4:00 to 6:00 PM. Signed: Bruno."
+              },
+              {
+                "by": "speaker",
+                "text": "Good. Bruno never forgets."
+              }
+            ],
+            "miss": "That card is not the class sheet.",
+            "offered": [
+              "s10_ep05_e2",
+              "s10_ep06_e1",
+              "s10_ep06_e3"
+            ],
+            "tell": "Bruno's sheet is the card from post 9."
+          },
+          {
+            "id": "p_clear",
+            "prompt": "Bia asks: \"Do you still think it was me?\"",
+            "accepted": [
+              "s10_ep06_e3",
+              "s10_ep06_e2"
+            ],
+            "lines": [
+              {
+                "by": "detective",
+                "text": "At 5:00 PM you were dancing here."
+              },
+              {
+                "by": "detective",
+                "text": "At 6:40 the shop was closed. It was not you."
+              },
+              {
+                "by": "speaker",
+                "text": "Obrigada! I was so scared."
+              }
+            ],
+            "miss": "That card does not show where Bia was.",
+            "offered": [
+              "s10_ep06_e3",
+              "s10_ep05_e4",
+              "s10_ep06_e1"
+            ],
+            "tell": "Show the card that says 6:40 PM.",
+            "requires": [
+              "p_class"
+            ]
+          }
+        ],
+        "finishWhen": [
+          "p_class",
+          "p_clear",
+          "keys",
+          "tomorrow"
+        ],
+        "finishLabel": "HEAR ABOUT THE KEYS"
+      },
+      "ending": [
+        {
+          "by": "speaker",
+          "text": "My key never left me. Not for one day.",
+          "speaker": "bia_rocha",
+          "portrait": "assets/seasons/season_10_rio/characters/bia_base.webp"
+        },
+        {
+          "by": "detective",
+          "text": "Bia is cleared. Only one other key is left.",
+          "evidence": "s10_ep06_e4"
+        },
+        {
+          "by": "speaker",
+          "text": "Mestre Tião? But he loves our school!",
+          "speaker": "duda_costa",
+          "portrait": "assets/seasons/season_10_rio/characters/duda_base.webp"
+        },
+        {
+          "by": "speaker",
+          "text": "Tomorrow I play at the Selarón Steps. Come!",
+          "speaker": "kaua_silva",
+          "portrait": "assets/seasons/season_10_rio/characters/kaua_base.webp"
+        },
+        {
+          "by": "narrator",
+          "text": "Did someone use Tião's key?"
+        }
+      ]
+    }
+  },
+  "hook": "Samba on the sand, a lifeguard tower, and two keys.",
+  "learningGoal": {
+    "title": "Describing a place, agreeing answers, adding minutes",
+    "titleKo": "장소 묘사 읽기·같은 진술 찾기·시간 더하기"
+  },
+  "play": {
+    "objectives": [
+      "Find lifeguard post 9.",
+      "Find out where Bia was at 5:00 PM.",
+      "Find when Bia could reach the shop.",
+      "Ask Bia about her room's keys."
+    ],
+    "intro": [
+      "Tuesday afternoon at Ipanema beach.",
+      "Two green hills stand at the end of the sand.",
+      "A man sings, \"Mate! Limão!\" He sells cold tea.",
+      "Bia's kids dance samba by the sea.",
+      "Bia said she was here on Thursday at 5:00 PM.",
+      "Duda nods. \"Let's check it, step by step.\""
+    ],
+    "caseSummary": "Bruno at post 9 signed Bia's class sheet. Bruno and Seu Chico saw Bia here at 5:00 PM. The class ended at 6:00 PM. The metro to the Saara takes 40 minutes. Bia could reach the shop at 6:40 at the earliest. It was closed. Bia is cleared. Only two keys open her room: hers and Tião's.",
+    "place": "IPANEMA BEACH",
+    "keyWords": [
+      "lifeguard",
+      "witness",
+      "metro",
+      "key",
+      "cleared"
+    ],
+    "glossary": {
+      "ipanema": "이파네마(리우의 해변)",
+      "copacabana": "코파카바나(리우의 해변)",
+      "arpoador": "아르포아도르(이파네마 끝의 큰 바위)",
+      "beach": "해변",
+      "sand": "모래",
+      "sea": "바다",
+      "waves": "손을 흔들다; 파도",
+      "hills": "언덕들",
+      "brothers": "형제(Two Brothers 두 형제 언덕)",
+      "lifeguard": "인명 구조원",
+      "post": "구조대 초소(lifeguard post)",
+      "tower": "탑, 초소",
+      "towers": "탑들, 초소들",
+      "surfboard": "서핑 보드",
+      "side": "옆면(on its side 옆면에)",
+      "flag": "깃발",
+      "top": "꼭대기(on top 꼭대기에)",
+      "rescue": "구조",
+      "ring": "고리(rescue ring 구명 튜브)",
+      "chalkboard": "칠판",
+      "sign": "표지판; 서명하다",
+      "signs": "서명하다",
+      "signed": "서명했다",
+      "sheet": "종이 한 장, 표(class sheet 수업 기록지)",
+      "class": "수업",
+      "teacher": "선생님",
+      "free": "무료의; 자유로운",
+      "kids": "아이들",
+      "samba": "삼바(브라질 춤과 음악)",
+      "dancing": "춤추는",
+      "danced": "춤췄다",
+      "dance": "춤추다",
+      "steps": "춤 동작; 계단",
+      "step": "단계(step by step 한 걸음씩)",
+      "noise": "소리, 소음",
+      "mate": "마테차(남미의 차, 포르투갈어로 외치는 소리)",
+      "tea": "차",
+      "seller": "파는 사람",
+      "sells": "팔다",
+      "sold": "팔았다(sell의 과거)",
+      "bought": "샀다(buy의 과거)",
+      "metal": "금속",
+      "drums": "북들; 통",
+      "drum": "북",
+      "corn": "옥수수",
+      "ate": "먹었다(eat의 과거)",
+      "watch": "손목시계; 지켜보다",
+      "clock": "시계",
+      "until": "~까지",
+      "ended": "끝났다",
+      "end": "끝; 끝나다",
+      "metro": "지하철",
+      "takes": "(시간이) 걸리다",
+      "minutes": "분",
+      "earliest": "가장 이른(the earliest 가장 일찍)",
+      "reach": "도착하다",
+      "closes": "문을 닫다",
+      "closed": "닫힌",
+      "late": "늦은",
+      "far": "훨씬(far too late 너무 늦은)",
+      "casa": "집, 가게(포르투갈어 Casa Folia 가게 이름)",
+      "folia": "축제 놀이(포르투갈어 Casa Folia 가게 이름)",
+      "saara": "사아라(리우 시내의 큰 시장)",
+      "shop": "가게",
+      "tube": "통, 원통",
+      "swap": "바꿔치기",
+      "witness": "목격자",
+      "witnesses": "목격자들",
+      "grown": "다 자란(grown ups 어른들)",
+      "ups": "(grown ups 어른들)",
+      "agree": "의견이 같다",
+      "match": "일치하다",
+      "climbs": "오르다, 내려오다(climb down)",
+      "shows": "보여 주다",
+      "phone": "전화기",
+      "key": "열쇠",
+      "keys": "열쇠들",
+      "costume": "의상",
+      "room": "방",
+      "neck": "목",
+      "hangs": "걸려 있다",
+      "whistle": "호루라기",
+      "cord": "끈",
+      "mestre": "마스터, 대장(포르투갈어)",
+      "poster": "포스터",
+      "practice": "연습",
+      "lost": "잃어버린",
+      "cleared": "혐의를 벗은",
+      "proof": "증거",
+      "truth": "진실",
+      "scared": "무서운, 겁먹은",
+      "forgets": "잊다",
+      "never": "결코 ~ 않다",
+      "left": "떠났다(leave의 과거); 남은",
+      "leaves": "떠나다, 떨어지다",
+      "went": "갔다(go의 과거)",
+      "saw": "보았다(see의 과거)",
+      "took": "가져갔다(take의 과거)",
+      "found": "찾았다(find의 과거)",
+      "sunset": "해 질 녘, 노을",
+      "sun": "해",
+      "drops": "떨어지다, 지다",
+      "clap": "박수 치다",
+      "claps": "박수 치다",
+      "rock": "바위",
+      "sits": "앉다",
+      "obrigada": "고마워요(여성이 말할 때, 포르투갈어)",
+      "seu": "~씨(남성을 높이는 말, 포르투갈어)",
+      "tamborim": "탐보림(작은 삼바 북)",
+      "played": "연주했다",
+      "play": "연주하다; 놀다",
+      "happy": "행복한",
+      "lots": "많은(lots of 많은)",
+      "friend": "친구",
+      "red": "빨간",
+      "cap": "모자",
+      "dropped": "떨어졌다",
+      "today": "오늘",
+      "tomorrow": "내일",
+      "thursday": "목요일",
+      "tuesday": "화요일",
+      "afternoon": "오후",
+      "loves": "사랑하다",
+      "school": "학교; 삼바 학교",
+      "detective": "탐정",
+      "story": "이야기",
+      "checked": "확인했다",
+      "check": "확인하다",
+      "sure": "확실한",
+      "nods": "고개를 끄덕이다",
+      "sings": "노래하다",
+      "cold": "차가운",
+      "green": "초록색의",
+      "other": "다른",
+      "over": "끝난(The class is over 수업이 끝났다)",
+      "going": "가는 중(going down 지고 있다)",
+      "limo": "레몬(Limão!, 포르투갈어로 레몬)",
+      "add": "더하다",
+      "hours": "시간들",
+      "lot": "많음(a lot of 많은)",
+      "market": "시장",
+      "min": "분(minutes)",
+      "taught": "가르쳤다(teach의 과거)",
+      "teach": "가르치다",
+      "type": "입력하다",
+      "compare": "비교하다",
+      "run": "달리다",
+      "kiosk": "가판대, 작은 가게",
+      "map": "지도",
+      "plan": "계획",
+      "opens": "열다",
+      "open": "열다",
+      "early": "일찍",
+      "home": "집",
+      "rio": "리우(리우데자네이루)",
+      "tia": "이모, 고모(포르투갈어)",
+      "around": "주위에",
+      "behind": "~뒤에",
+      "both": "둘 다",
+      "describe": "묘사하다",
+      "else": "그 밖의",
+      "everyone": "모든 사람",
+      "hear": "듣다",
+      "nobody": "아무도 ~ 않다",
+      "nothing": "아무것도 ~ 않다",
+      "order": "순서",
+      "question": "질문",
+      "questions": "질문들",
+      "ready": "준비된",
+      "someone": "누군가",
+      "start": "시작하다",
+      "stand": "서 있다",
+      "stop": "멈추다",
+      "talk": "이야기하다",
+      "show": "보여 주다",
+      "blue": "파란색의",
+      "buy": "사다",
+      "along": "~을 따라",
+      "works": "일하다",
+      "use": "쓰다",
+      "kids'": "아이들의"
+    }
+  },
+  "notes": [
+    "Season 10 Case 06 (planned, not generated). Facts from CASE_CONTRACT.md: Bia's free kids' samba class on Ipanema beach by lifeguard post 9, Tuesdays and Thursdays 4:00 to 6:00 PM; lifeguard Bruno signs the class sheet; Seu Chico the mate seller; Kauã is in the class; Ipanema to the Saara by metro takes 40 minutes; Casa Folia sold the tube on Thursday at 5:00 PM and closes at 6:00 PM; two keys open the costume room (Bia's, Tião's on his whistle cord); tomorrow (Wednesday) the drum kids play at the Selarón Steps for Leo's new poster.",
+    "Takes: s10_ep05_e4 (m1), s10_ep05_c3 (m2, m3), s10_ep05_e2 (final; offered). Gives: c1 LIFEGUARD POST 9, c2 BIA WAS HERE AT 5:00 PM, c3 SHE COULD NOT BE AT THE SHOP; e1 The Class Sheet, e2 Two Witnesses, e3 The Metro Map, e4 Bia Is Cleared — Two Keys.",
+    "The red herring is cleared here (Act 2). Tião is named only as the other key holder; nothing says he took the flag (his secret is Case 08's).",
+    "Rio culture in the play: Ipanema's lifeguard posts, mate sellers ('Mate! Limão!'), corn on the beach, the Two Brothers hills, kids' samba, clapping the sunset on Arpoador rock, the metro, 'Obrigada'.",
+    "06→07 handoff: Bia's words in the final: Tião's drum kids play at the Selarón Steps tomorrow, where Leo shoots the new poster with the practice flag."
+  ]
+}

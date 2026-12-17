@@ -78,9 +78,9 @@ void main() {
     });
 
     test('the sandbox plans (STEP 3-8, their words written)', () {
-      const root = 'content_pipeline/seasons/s9_sandbox';
+      const root = 'content_pipeline/seasons/s99_sandbox';
       agree(jsonDecode(File('$root/season.plan.json').readAsStringSync()), 'season_plan.schema.json', valid: true);
-      agree(jsonDecode(File('$root/cases/s9_ep01/case.plan.json').readAsStringSync()), 'case_plan.schema.json', valid: true);
+      agree(jsonDecode(File('$root/cases/s99_ep01/case.plan.json').readAsStringSync()), 'case_plan.schema.json', valid: true);
     });
 
     test('the Paris fixtures', () {
@@ -288,7 +288,7 @@ void main() {
     }
 
     // STEP 3-13: the scenes of puzzles played on pictures (the sandbox's Case 03).
-    final scenes = jsonDecode(File('content_pipeline/seasons/s9_sandbox/cases/s9_ep03/case.plan.json').readAsStringSync()) as Map<String, Object?>;
+    final scenes = jsonDecode(File('content_pipeline/seasons/s99_sandbox/cases/s99_ep03/case.plan.json').readAsStringSync()) as Map<String, Object?>;
     Map<String, Object?> sceneOf(Map<String, Object?> j, int i, String key) =>
         (((j['missions'] as List)[i] as Map)['play'] as Map)[key] as Map<String, Object?>;
     Map<String, Object?> optionOf(Map<String, Object?> j) =>

@@ -68,6 +68,13 @@ These hold for every season from now on and override anything below.
    its close-up picture (`labelPicture`, an existing evidence picture
    when one shows it), so the child reads the answer off a picture, not
    only off the card's small line.
+10. **Every step has a reason a child can follow.** Inside a case, each
+   mission says why the detective goes there or does this now, from what
+   the mission before revealed; across the season, each case grows out of
+   the last one and hands something on to the next. No coincidence carries
+   the plot, and the detective never "just knows". Judge it as a 7–10-year-
+   old would (the user, 2026-12-17). Before reporting, write one line per
+   case: previous → why here → leads to next.
 
 ## 0. Before writing anything
 
@@ -165,7 +172,7 @@ picture beyond the place's):
 
 Puzzles played on pictures (STEP 3-13; `status: awaitingAssets`, their
 pictures in `assetNeeds` and in the manifest with `use: puzzle`). The worked
-example is the sandbox's `s9_sandbox/cases/s9_ep03/case.plan.json`.
+example is the sandbox's `s99_sandbox/cases/s99_ep03/case.plan.json`.
 
 | Puzzle (`paletteId`) | `engineTable` · `missionType` | The detective… | Plan data |
 |---|---|---|---|
@@ -245,7 +252,7 @@ and one `evidenceLink` (with `evidenceLinkLine`). Case `play`: objectives,
 intro, caseSummary, place, keyWords, glossary (one lower-case word each).
 
 **The story around the puzzles** (optional, STEP 3-13B; the worked example
-is the sandbox's `s9_sandbox/cases/s9_ep02/case.plan.json`). Use them where
+is the sandbox's `s99_sandbox/cases/s99_ep02/case.plan.json`). Use them where
 the story needs a voice, not on every mission:
 
 - `play.talk.before` — a short talk with a person of the case before the

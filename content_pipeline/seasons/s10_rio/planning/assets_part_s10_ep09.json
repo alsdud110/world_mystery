@@ -1,0 +1,205 @@
+[
+  {
+    "assetId": "s10_rio.asset.c09_forest_traces",
+    "type": "scene",
+    "use": "puzzle",
+    "subject": "s10_rio.c09_forest_traces",
+    "caseIds": [
+      "s10_ep09"
+    ],
+    "description": "M1's traces: the small train stop in the Tijuca rainforest.",
+    "prompt": "A small stop of the red Corcovado mountain train in the green Tijuca rainforest, early morning light through tall trees. On the left (4 to 25 percent of the width, 47 to 74 percent of the height), a wooden bench by a tiny station shelter. In the middle left (26 to 52 percent of the width, 29 to 68 percent of the height), the red train waiting on its track. In the middle right (55 to 79 percent of the width, 37 to 72 percent of the height), a big grey rock under a tree with a toucan with a big orange beak on a branch above it. On the right (82 to 98 percent of the width, 20 to 60 percent of the height), a little waterfall over mossy stones. The ground in front is soft brown mud: at the foot of the big rock (57 to 66 percent of the width, 74 to 82 percent of the height), three tiny round holes close together in the mud; just right of it by a big green fern (81 to 87 percent of the width, 76 to 85 percent of the height), one small black lens cap; across the lower middle (36 to 56 percent of the width, 80 to 94 percent of the height), a line of fresh boot prints going toward the rock. Nothing at the foot of the bench or the waterfall. Green leaves fill the top left. No people. No text, letters or numbers anywhere.",
+    "stylePreset": "rio_scene",
+    "width": 1536,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_10_rio/cases/case_09/forest_traces.webp",
+    "references": [
+      "s10_rio.asset.tijuca_train"
+    ],
+    "status": "planned",
+    "notes": [
+      "UNMEASURED: the traces' areas, places and guideAt in s10_ep09_m1 play.traces are where this prompt puts things; measure them on the made picture. guideAt [300,120] must stay on the leaves."
+    ]
+  },
+  {
+    "assetId": "s10_rio.asset.c09_lucio_base",
+    "type": "character",
+    "use": "puzzle",
+    "subject": "s10_rio.lucio",
+    "caseIds": [
+      "s10_ep09"
+    ],
+    "description": "Seu Lúcio, guard of the Corcovado train (M2 witness).",
+    "prompt": "A Brazilian man of sixty, dark brown skin, a grey moustache, a red train guard cap and a red jacket with brass buttons, a friendly smile.",
+    "stylePreset": "character",
+    "width": 1024,
+    "height": 1536,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_10_rio/cases/case_09/lucio_base.webp",
+    "references": [],
+    "status": "planned",
+    "pose": "base"
+  },
+  {
+    "assetId": "s10_rio.asset.c09_sofia_base",
+    "type": "character",
+    "use": "puzzle",
+    "subject": "s10_rio.sofia",
+    "caseIds": [
+      "s10_ep09"
+    ],
+    "description": "Sofia, a tourist mum at Christ the Redeemer (M2 witness).",
+    "prompt": "A woman of thirty-five, light skin, brown hair in a ponytail, a wide sun hat, a striped T-shirt, a small camera round her wrist, a happy face.",
+    "stylePreset": "character",
+    "width": 1024,
+    "height": 1536,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_10_rio/cases/case_09/sofia_base.webp",
+    "references": [],
+    "status": "planned",
+    "pose": "base"
+  },
+  {
+    "assetId": "s10_rio.asset.c09_lid_star",
+    "type": "object",
+    "use": "puzzle",
+    "subject": "s10_ep09_e3",
+    "caseIds": [
+      "s10_ep09"
+    ],
+    "description": "M3 choice (right) and e3's card: our tube's blue lid with Bia's small gold star sticker, in the bag pocket.",
+    "prompt": "A close front view of a round royal-blue tube lid with a tiny silver lock and one small shiny gold star sticker on it, filling the middle of the picture, lying on dark black bag cloth. Plain light background around, dark outline. No text, letters or numbers.",
+    "stylePreset": "object",
+    "width": 1024,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_10_rio/cases/case_09/lid_star.webp",
+    "references": [
+      "s10_rio.asset.tube_with_sticker",
+      "s10_rio.asset.tripod_bag"
+    ],
+    "status": "planned",
+    "notes": [
+      "The four choice pictures share one framing and size; each differs only by what Ana's words name."
+    ]
+  },
+  {
+    "assetId": "s10_rio.asset.c09_lid_plain",
+    "type": "object",
+    "use": "puzzle",
+    "subject": "s10_rio.c09_lid_plain",
+    "caseIds": [
+      "s10_ep09"
+    ],
+    "description": "M3 choice: a lighter blue lid with no sticker.",
+    "prompt": "A close front view of a round, slightly lighter, brand-new blue tube lid with a tiny silver lock and no sticker, filling the middle of the picture, lying on dark black bag cloth. Plain light background around, dark outline. No text, letters or numbers.",
+    "stylePreset": "object",
+    "width": 1024,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_10_rio/cases/case_09/lid_plain.webp",
+    "references": [
+      "s10_rio.asset.tube_no_sticker",
+      "s10_rio.asset.c09_lid_star"
+    ],
+    "status": "planned"
+  },
+  {
+    "assetId": "s10_rio.asset.c09_lid_heart",
+    "type": "object",
+    "use": "puzzle",
+    "subject": "s10_rio.c09_lid_heart",
+    "caseIds": [
+      "s10_ep09"
+    ],
+    "description": "M3 choice: a blue lid with a small gold heart sticker.",
+    "prompt": "A close front view of a round royal-blue tube lid with a tiny silver lock and one small shiny gold heart sticker on it, filling the middle of the picture, lying on dark black bag cloth. Plain light background around, dark outline. No text, letters or numbers.",
+    "stylePreset": "object",
+    "width": 1024,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_10_rio/cases/case_09/lid_heart.webp",
+    "references": [
+      "s10_rio.asset.c09_lid_star"
+    ],
+    "status": "planned"
+  },
+  {
+    "assetId": "s10_rio.asset.c09_lens_cap",
+    "type": "object",
+    "use": "puzzle",
+    "subject": "s10_rio.c09_lens_cap",
+    "caseIds": [
+      "s10_ep09"
+    ],
+    "description": "M3 choice: a black camera lens cap.",
+    "prompt": "A close front view of a round black camera lens cap, filling the middle of the picture, lying on dark black bag cloth. Plain light background around, dark outline. No text, letters or numbers.",
+    "stylePreset": "object",
+    "width": 1024,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_10_rio/cases/case_09/lens_cap.webp",
+    "references": [
+      "s10_rio.asset.c09_lid_star"
+    ],
+    "status": "planned"
+  },
+  {
+    "assetId": "s10_rio.asset.ev_tripod_holes",
+    "type": "object",
+    "use": "puzzle",
+    "subject": "s10_ep09_e1",
+    "caseIds": [
+      "s10_ep09"
+    ],
+    "description": "e1's card: three tiny holes in soft mud and a black lens cap.",
+    "prompt": "A small patch of soft brown forest mud with three tiny round holes close together in a triangle, a small black lens cap lying beside them, a green fern leaf at the edge. Plain light background. No text, letters or numbers.",
+    "stylePreset": "object",
+    "width": 1024,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_10_rio/objects/ev_tripod_holes.webp",
+    "references": [],
+    "status": "planned"
+  },
+  {
+    "assetId": "s10_rio.asset.ev_ana_train_notes",
+    "type": "document",
+    "use": "puzzle",
+    "subject": "s10_ep09_e2",
+    "caseIds": [
+      "s10_ep09"
+    ],
+    "description": "e2's card: Ana's small green ranger notebook with her binoculars.",
+    "prompt": "A small open green ranger notebook with blank lined pages and a pencil, lying next to black binoculars on a stone wall. No writing. Plain light background. No text, letters or numbers.",
+    "stylePreset": "object",
+    "width": 1024,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_10_rio/objects/ev_ana_train_notes.webp",
+    "references": [],
+    "status": "planned"
+  },
+  {
+    "assetId": "s10_rio.asset.ev_bag_flag",
+    "type": "object",
+    "use": "puzzle",
+    "subject": "s10_ep09_e4",
+    "caseIds": [
+      "s10_ep09"
+    ],
+    "description": "e4's card: Leo's long black bag, its side pocket a little open, a blue tube inside.",
+    "prompt": "A long black zipped tripod bag standing upright, its zip opened a few centimetres at the top so the round royal-blue lid of a tube with a small gold star sticker peeks out. Plain light background. No text, letters or numbers.",
+    "stylePreset": "object",
+    "width": 1024,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_10_rio/objects/ev_bag_flag.webp",
+    "references": [
+      "s10_rio.asset.tripod_bag",
+      "s10_rio.asset.tube_with_sticker"
+    ],
+    "status": "planned"
+  }
+]

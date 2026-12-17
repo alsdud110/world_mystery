@@ -21,7 +21,7 @@ import 'helpers.dart';
 /// The place belongs to a test season that is not in the game
 /// (`SeasonCatalog.testPlaces`); its picture is a bundled file.
 void main() {
-  const id = 's9_test.station';
+  const id = 's99_test.station';
   const place = ScenePlace(file: ArtAssets.season2GareDuNord, pixels: ScenePixels(941, 1671));
   const scene = SeasonScene(id);
 
@@ -36,7 +36,7 @@ void main() {
   Mission seasonMission({String key = id, bool finale = false}) {
     final json = bundled.first.toJson()
       ..remove('scene')
-      ..['id'] = 's9_test_ep01_m1'
+      ..['id'] = 's99_test_ep01_m1'
       ..['sceneKey'] = key;
     return Mission.fromJson(json, finale: finale);
   }
@@ -120,7 +120,7 @@ void main() {
     });
 
     test('an unregistered place is an error, never another picture', () {
-      const gone = SeasonScene('s9_test.gone');
+      const gone = SeasonScene('s99_test.gone');
       expect(() => SeasonCatalog.placeFor(gone.id), throwsStateError);
       expect(() => LandmarkArt.aspectOfScene(gone), throwsStateError);
       expect(() => LandmarkArt.ofScene(gone), throwsStateError);
@@ -128,13 +128,13 @@ void main() {
     });
 
     testWidgets('an unregistered place on a page is an error', (t) async {
-      await pumpIn(t, const PlaceScenery.scene(SeasonScene('s9_test.gone')));
+      await pumpIn(t, const PlaceScenery.scene(SeasonScene('s99_test.gone')));
       expect(t.takeException(), isStateError);
     });
 
     testWidgets('a picture that does not load is said as an error, not covered', (t) async {
-      SeasonCatalog.testPlaces['s9_test.missing'] = const ScenePlace(file: 'assets/seasons/none.png', pixels: ScenePixels(10, 10));
-      await pumpIn(t, LandmarkArt.ofScene(const SeasonScene('s9_test.missing')));
+      SeasonCatalog.testPlaces['s99_test.missing'] = const ScenePlace(file: 'assets/seasons/none.png', pixels: ScenePixels(10, 10));
+      await pumpIn(t, LandmarkArt.ofScene(const SeasonScene('s99_test.missing')));
       await t.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 50)));
       await t.pump();
       expect(find.byType(ErrorWidget), findsOneWidget);

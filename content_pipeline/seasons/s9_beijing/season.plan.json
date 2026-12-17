@@ -1,0 +1,357 @@
+{
+  "schemaVersion": 1,
+  "seasonId": "s9_beijing",
+  "number": 9,
+  "city": "Beijing",
+  "title": "The Jade Dragon Seal",
+  "tagline": "EVERY MASK HIDES A FACE",
+  "plannedCases": 12,
+  "mainMystery": {
+    "truth": "Opera actor Song Wen, the Monkey King of the tea house's New Year show, took Grandma Wang's Jade Dragon Seal at 7:30 PM on New Year's Day, while firecrackers made everyone look at the door. He hid it in his wide yellow sleeve, then in the hollow gold cap of his golden staff. That night, after the snow began, he put a green stone copy (ordered at Master Zhou's shop in Tao's name and picked up on New Year's Eve) into Tao's lion head. He planned to take the seal away on the 10 PM train after his Lantern Festival show.",
+    "culprit": "Song Wen, Beijing opera actor who plays the Monkey King.",
+    "motive": "A hundred-year-old museum photo shows his great-grandfather carving the seal with Grandma Wang's great-grandfather. Song decided the seal was his family's and took it.",
+    "revealCase": "s9_ep11"
+  },
+  "characters": [
+    {
+      "charId": "li_mei",
+      "name": "Li Mei",
+      "role": "University student and kite flyer, the detective's friend in Beijing",
+      "firstCase": "s9_ep01"
+    },
+    {
+      "charId": "wang_nainai",
+      "name": "Grandma Wang",
+      "role": "Owner of the Red Lantern Tea House, keeper of the Jade Dragon Seal",
+      "firstCase": "s9_ep01"
+    },
+    {
+      "charId": "song_wen",
+      "name": "Song Wen",
+      "role": "Beijing opera actor who plays the Monkey King, secretly the one who took the seal",
+      "firstCase": "s9_ep01",
+      "revealCase": "s9_ep11",
+      "secretUntil": "s9_ep11"
+    },
+    {
+      "charId": "wang_tao",
+      "name": "Tao",
+      "role": "Grandma Wang's grandson, the head of the lion in the lion dance; first a suspect, then a helper",
+      "firstCase": "s9_ep01",
+      "revealCase": "s9_ep05"
+    },
+    {
+      "charId": "lin_fang",
+      "name": "Lin Fang",
+      "role": "Curator at the Palace Museum, planning the New Year show \"Dragons of the Palace\"; Song Wen's cousin",
+      "firstCase": "s9_ep01",
+      "revealCase": "s9_ep08",
+      "secretUntil": "s9_ep08"
+    },
+    {
+      "charId": "zhou_ming",
+      "name": "Master Zhou",
+      "role": "Old seal carver with a shop on Liulichang",
+      "firstCase": "s9_ep03"
+    },
+    {
+      "charId": "dou_dou",
+      "name": "Dou Dou",
+      "role": "A nine-year-old girl from the hutong who loves pandas and filmed the lion dance",
+      "firstCase": "s9_ep08"
+    },
+    {
+      "charId": "xiao_bao",
+      "name": "Bao",
+      "role": "Song Wen's sixteen-year-old opera student",
+      "firstCase": "s9_ep07"
+    }
+  ],
+  "locations": [
+    {
+      "locId": "red_lantern_teahouse",
+      "name": "The Red Lantern Tea House",
+      "landmarkKey": "redLanternTeahouse"
+    },
+    {
+      "locId": "liulichang",
+      "name": "Liulichang Culture Street",
+      "landmarkKey": "liulichang"
+    },
+    {
+      "locId": "great_wall",
+      "name": "The Great Wall at Mutianyu",
+      "landmarkKey": "greatWall"
+    },
+    {
+      "locId": "summer_palace",
+      "name": "The Summer Palace",
+      "landmarkKey": "summerPalace"
+    },
+    {
+      "locId": "beijing_zoo",
+      "name": "Beijing Zoo",
+      "landmarkKey": "beijingZoo"
+    },
+    {
+      "locId": "temple_of_heaven",
+      "name": "The Temple of Heaven",
+      "landmarkKey": "templeOfHeaven"
+    },
+    {
+      "locId": "houhai",
+      "name": "Houhai Lake",
+      "landmarkKey": "houhai"
+    },
+    {
+      "locId": "forbidden_city",
+      "name": "The Forbidden City (Palace Museum)",
+      "landmarkKey": "forbiddenCity"
+    }
+  ],
+  "acts": [
+    {
+      "actId": "act1",
+      "theme": "THE EMPTY RED BOX",
+      "caseIds": [
+        "s9_ep01",
+        "s9_ep02",
+        "s9_ep03",
+        "s9_ep04"
+      ]
+    },
+    {
+      "actId": "act2",
+      "theme": "THE MONKEY KING'S HAND",
+      "caseIds": [
+        "s9_ep05",
+        "s9_ep06",
+        "s9_ep07",
+        "s9_ep08"
+      ]
+    },
+    {
+      "actId": "act3",
+      "theme": "THE GOLDEN STAFF",
+      "caseIds": [
+        "s9_ep09",
+        "s9_ep10",
+        "s9_ep11",
+        "s9_ep12"
+      ]
+    }
+  ],
+  "prologue": {
+    "city": "Beijing glows red for the New Year.\nBut something is wrong.",
+    "cases": [
+      "A jade seal vanishes in a minute.",
+      "A lion's head hides a copy.",
+      "A tiny plum blossom leads the way.",
+      "And someone borrows a name."
+    ],
+    "separate": [
+      "They look like different cases.",
+      "But a good detective\nputs the pieces together."
+    ],
+    "question": "Who wore the mask that night?",
+    "bigger": "Every piece may be part\nof one big plan.",
+    "promise": [
+      "Find the pieces.",
+      "Look past the masks.",
+      "Every mask hides a face."
+    ],
+    "firstCase": {
+      "picture": "assets/seasons/season_09_beijing/objects/jade_seal.webp",
+      "line": "Your first case starts\nat a tea house."
+    },
+    "pieces": [
+      "assets/seasons/season_09_beijing/objects/firecracker_clock.webp",
+      "assets/seasons/season_09_beijing/objects/lion_head_copy.webp",
+      "assets/seasons/season_09_beijing/objects/plum_mark.webp",
+      "assets/seasons/season_09_beijing/objects/order_slip_name.webp"
+    ]
+  },
+  "outro": [
+    "The Jade Dragon Seal is safe in the Palace Museum.",
+    "It was never one family's. Two friends made it together."
+  ],
+  "finale": [
+    "Beijing shines at the Lantern Festival, from the hutongs to the palace.",
+    "This time, you looked past the mask. You found the face."
+  ],
+  "languageArc": [
+    "Act 1: times (at, before, after), shapes and corners, where things are (on, under, next to), describing people.",
+    "Act 2: telling a fact from a guess, comparing what people say with what a photo shows, first, then, after.",
+    "Act 3: plans and future (will, is going to), checking a story against the facts, putting the whole story in order."
+  ],
+  "places": [
+    {
+      "placeId": "s9_beijing.teahouse_hall",
+      "file": "assets/seasons/season_09_beijing/locations/teahouse_hall.webp",
+      "pixels": {
+        "width": 1536,
+        "height": 1024
+      },
+      "locId": "red_lantern_teahouse"
+    },
+    {
+      "placeId": "s9_beijing.teahouse_courtyard",
+      "file": "assets/seasons/season_09_beijing/locations/teahouse_courtyard.webp",
+      "pixels": {
+        "width": 1536,
+        "height": 1024
+      },
+      "locId": "red_lantern_teahouse"
+    },
+    {
+      "placeId": "s9_beijing.costume_shed",
+      "file": "assets/seasons/season_09_beijing/locations/costume_shed.webp",
+      "pixels": {
+        "width": 1536,
+        "height": 1024
+      },
+      "locId": "red_lantern_teahouse"
+    },
+    {
+      "placeId": "s9_beijing.tao_room",
+      "file": "assets/seasons/season_09_beijing/locations/tao_room.webp",
+      "pixels": {
+        "width": 1536,
+        "height": 1024
+      },
+      "locId": "red_lantern_teahouse"
+    },
+    {
+      "placeId": "s9_beijing.teahouse_kitchen",
+      "file": "assets/seasons/season_09_beijing/locations/teahouse_kitchen.webp",
+      "pixels": {
+        "width": 1536,
+        "height": 1024
+      },
+      "locId": "red_lantern_teahouse"
+    },
+    {
+      "placeId": "s9_beijing.liulichang_street",
+      "file": "assets/seasons/season_09_beijing/locations/liulichang_street.webp",
+      "pixels": {
+        "width": 1536,
+        "height": 1024
+      },
+      "locId": "liulichang"
+    },
+    {
+      "placeId": "s9_beijing.zhou_shop",
+      "file": "assets/seasons/season_09_beijing/locations/zhou_shop.webp",
+      "pixels": {
+        "width": 1536,
+        "height": 1024
+      },
+      "locId": "liulichang"
+    },
+    {
+      "placeId": "s9_beijing.wall_walk",
+      "file": "assets/seasons/season_09_beijing/locations/wall_walk.webp",
+      "pixels": {
+        "width": 1536,
+        "height": 1024
+      },
+      "locId": "great_wall"
+    },
+    {
+      "placeId": "s9_beijing.tower_twenty",
+      "file": "assets/seasons/season_09_beijing/locations/tower_twenty.webp",
+      "pixels": {
+        "width": 1536,
+        "height": 1024
+      },
+      "locId": "great_wall"
+    },
+    {
+      "placeId": "s9_beijing.grand_stage",
+      "file": "assets/seasons/season_09_beijing/locations/grand_stage.webp",
+      "pixels": {
+        "width": 1536,
+        "height": 1024
+      },
+      "locId": "summer_palace"
+    },
+    {
+      "placeId": "s9_beijing.long_corridor",
+      "file": "assets/seasons/season_09_beijing/locations/long_corridor.webp",
+      "pixels": {
+        "width": 1536,
+        "height": 1024
+      },
+      "locId": "summer_palace"
+    },
+    {
+      "placeId": "s9_beijing.panda_house",
+      "file": "assets/seasons/season_09_beijing/locations/panda_house.webp",
+      "pixels": {
+        "width": 1536,
+        "height": 1024
+      },
+      "locId": "beijing_zoo"
+    },
+    {
+      "placeId": "s9_beijing.temple_park",
+      "file": "assets/seasons/season_09_beijing/locations/temple_park.webp",
+      "pixels": {
+        "width": 1536,
+        "height": 1024
+      },
+      "locId": "temple_of_heaven"
+    },
+    {
+      "placeId": "s9_beijing.echo_wall",
+      "file": "assets/seasons/season_09_beijing/locations/echo_wall.webp",
+      "pixels": {
+        "width": 1536,
+        "height": 1024
+      },
+      "locId": "temple_of_heaven"
+    },
+    {
+      "placeId": "s9_beijing.houhai_lanterns",
+      "file": "assets/seasons/season_09_beijing/locations/houhai_lanterns.webp",
+      "pixels": {
+        "width": 1536,
+        "height": 1024
+      },
+      "locId": "houhai"
+    },
+    {
+      "placeId": "s9_beijing.lantern_tent",
+      "file": "assets/seasons/season_09_beijing/locations/lantern_tent.webp",
+      "pixels": {
+        "width": 1536,
+        "height": 1024
+      },
+      "locId": "houhai"
+    },
+    {
+      "placeId": "s9_beijing.palace_exhibition",
+      "file": "assets/seasons/season_09_beijing/locations/palace_exhibition.webp",
+      "pixels": {
+        "width": 1536,
+        "height": 1024
+      },
+      "locId": "forbidden_city"
+    },
+    {
+      "placeId": "s9_beijing.palace_archive",
+      "file": "assets/seasons/season_09_beijing/locations/palace_archive.webp",
+      "pixels": {
+        "width": 1536,
+        "height": 1024
+      },
+      "locId": "forbidden_city"
+    }
+  ],
+  "notes": [
+    "Season 9, planned by Claude Code with tool/season_planner (PLAYBOOK.md) from the input 'Season 9, Beijing'. Not released: not in SeasonCatalog.",
+    "Every place's picture is planned in assets.manifest.json and not made yet.",
+    "Every location is a real place in Beijing except the Red Lantern Tea House (made up, in a real hutong near Houhai); the show, the shops and every person are made up.",
+    "When planning began, init refused number 9 because the test sandbox s9_sandbox held it (since moved to s99_sandbox); the folder was made by init in a scratch root and copied here, brief.json as init wrote it."
+  ]
+}

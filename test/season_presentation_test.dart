@@ -14,7 +14,7 @@ void main() {
     expect(SeasonMap.forSeason(SeasonIds.london)!.artwork, ArtAssets.londonMap);
     expect(SeasonMap.forSeason(SeasonIds.paris)!.artwork, ArtAssets.parisMap);
     expect(SeasonMap.forSeason(SeasonIds.seoul)!.artwork, 'assets/seasons/season_05_seoul/locations/map/season_map.webp');
-    expect(SeasonMap.forSeason('s9_nowhere'), isNull);
+    expect(SeasonMap.forSeason('s99_nowhere'), isNull);
   });
 
   test('the covers: their pictures and framing as before; none for an unknown season', () {
@@ -39,7 +39,7 @@ void main() {
     final seoul = ArtAssets.seasonCovers[SeasonIds.seoul]!;
     expect(seoul.file, 'assets/seasons/season_05_seoul/cover/season5_prologue_night.webp');
     expect(seoul.pixels, const Size(1024, 1536));
-    expect(ArtAssets.seasonCovers['s9_nowhere'], isNull);
+    expect(ArtAssets.seasonCovers['s99_nowhere'], isNull);
   });
 
   test("the board's map print is the season's own map; London's for a season without one", () {
@@ -47,7 +47,7 @@ void main() {
     expect((london.file, london.pixels, london.strength), (ArtAssets.londonMap, ArtAssets.londonMapPixels, 0.62));
     final paris = MapPrint.ofSeason(SeasonIds.paris);
     expect((paris.file, paris.pixels), (ArtAssets.parisMap, ArtAssets.parisMapPixels));
-    final unknown = MapPrint.ofSeason('s9_nowhere');
+    final unknown = MapPrint.ofSeason('s99_nowhere');
     expect((unknown.file, unknown.pixels), (ArtAssets.londonMap, ArtAssets.londonMapPixels));
   });
 }

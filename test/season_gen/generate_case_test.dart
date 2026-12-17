@@ -19,22 +19,22 @@ import '../../tool/season_gen/season_cases.dart';
 /// the LF it was written with. (The content it makes is checked and played
 /// in `test/sandbox/`.)
 void main() {
-  const seasonDir = 'content_pipeline/seasons/s9_sandbox';
+  const seasonDir = 'content_pipeline/seasons/s99_sandbox';
   late Directory tmp;
   late String dir, season, casePath, case02Path, out;
 
   setUp(() {
     tmp = Directory.systemTemp.createTempSync('generate_case');
-    dir = '${tmp.path.replaceAll(r'\', '/')}/seasons/s9_sandbox';
+    dir = '${tmp.path.replaceAll(r'\', '/')}/seasons/s99_sandbox';
     season = '$dir/season.plan.json';
-    casePath = '$dir/cases/s9_ep01/case.plan.json';
-    case02Path = '$dir/cases/s9_ep02/case.plan.json';
+    casePath = '$dir/cases/s99_ep01/case.plan.json';
+    case02Path = '$dir/cases/s99_ep02/case.plan.json';
     out = '${tmp.path}/generated';
     File(casePath).createSync(recursive: true);
     File(case02Path).createSync(recursive: true);
     File('$seasonDir/season.plan.json').copySync(season);
-    File('$seasonDir/cases/s9_ep01/case.plan.json').copySync(casePath);
-    File('$seasonDir/cases/s9_ep02/case.plan.json').copySync(case02Path);
+    File('$seasonDir/cases/s99_ep01/case.plan.json').copySync(casePath);
+    File('$seasonDir/cases/s99_ep02/case.plan.json').copySync(case02Path);
   });
   tearDown(() => tmp.deleteSync(recursive: true));
 
@@ -55,11 +55,11 @@ void main() {
 
     test('a folder of no case of the season, or a case folder with no plan, is refused', () {
       Directory('$dir/cases/s8_ep01').createSync();
-      Directory('$dir/cases/s9_ep04').createSync();
+      Directory('$dir/cases/s99_ep04').createSync();
       expect(() => SeasonCases.of(season), failsWith([
         'FAILED  $season',
-        '  error    [case_not_in_season] cases/s8_ep01: not a case of s9_sandbox (its acts)',
-        '  error    [case_plan_missing] cases/s9_ep04: no case.plan.json',
+        '  error    [case_not_in_season] cases/s8_ep01: not a case of s99_sandbox (its acts)',
+        '  error    [case_plan_missing] cases/s99_ep04: no case.plan.json',
       ]));
     });
 
@@ -72,7 +72,7 @@ void main() {
   group('the cases made together', () {
     test('the season, each case, the list of cases and their manifest, from the plans alone, the same each time', () {
       final made = make();
-      expect(made.files.keys, ['s9_sandbox_season.g.dart', 's9_ep01.g.dart', 's9_ep02.g.dart', 's9_sandbox_cases.g.dart', manifestName]);
+      expect(made.files.keys, ['s99_sandbox_season.g.dart', 's99_ep01.g.dart', 's99_ep02.g.dart', 's99_sandbox_cases.g.dart', manifestName]);
       expect(make().files, made.files);
       expect(make([case02Path, casePath]).files, made.files, reason: 'in play order, whatever order they are given in');
       for (final MapEntry(:key, :value) in made.files.entries) {
@@ -81,44 +81,44 @@ void main() {
       }
       final manifest = jsonDecode(made.files[manifestName]!) as Map<String, Object?>;
       expect(manifest['generatorVersion'], generatorVersion);
-      expect(manifest['cases'], ['s9_ep01', 's9_ep02']);
+      expect(manifest['cases'], ['s99_ep01', 's99_ep02']);
       expect(manifest['inputs'], {
         'season.plan.json': ContentHash.ofJson(read(season)),
-        'cases/s9_ep01/case.plan.json': ContentHash.ofJson(read(casePath)),
-        'cases/s9_ep02/case.plan.json': ContentHash.ofJson(read(case02Path)),
+        'cases/s99_ep01/case.plan.json': ContentHash.ofJson(read(casePath)),
+        'cases/s99_ep02/case.plan.json': ContentHash.ofJson(read(case02Path)),
       });
       expect(manifest['outputs'], {
         for (final MapEntry(:key, :value) in made.files.entries)
           if (key != manifestName) key: ContentHash.ofBytes(utf8.encode(value)),
       });
       expect(made.files[manifestName], isNot(contains(RegExp(r'20\d\d-'))), reason: 'no time in it');
-      final list = made.files['s9_sandbox_cases.g.dart']!;
-      expect(list, contains("import 's9_ep01.g.dart';\nimport 's9_ep02.g.dart';\n"));
-      expect(list, contains("  's9_ep01': s9Ep01Json,\n  's9_ep02': s9Ep02Json,\n"));
+      final list = made.files['s99_sandbox_cases.g.dart']!;
+      expect(list, contains("import 's99_ep01.g.dart';\nimport 's99_ep02.g.dart';\n"));
+      expect(list, contains("  's99_ep01': s99Ep01Json,\n  's99_ep02': s99Ep02Json,\n"));
     });
 
     test('the first case alone is the season so far: a list of one', () {
       final made = make([casePath]);
-      expect(made.files.keys, ['s9_sandbox_season.g.dart', 's9_ep01.g.dart', 's9_sandbox_cases.g.dart', manifestName]);
-      expect(made.files['s9_sandbox_cases.g.dart'], isNot(contains('s9_ep02')));
+      expect(made.files.keys, ['s99_sandbox_season.g.dart', 's99_ep01.g.dart', 's99_sandbox_cases.g.dart', manifestName]);
+      expect(made.files['s99_sandbox_cases.g.dart'], isNot(contains('s99_ep02')));
     });
 
     test('a case given without the one before it is refused: it could never be unlocked', () {
       expect(() => make([case02Path]), failsWith([
         'FAILED  $case02Path',
-        '  error    [case_missing] s9_ep01 comes before s9_ep02 in s9_sandbox and is not given: s9_ep02 could never be unlocked',
+        '  error    [case_missing] s99_ep01 comes before s99_ep02 in s99_sandbox and is not given: s99_ep02 could never be unlocked',
       ]));
     });
 
     test('a case given twice is refused', () {
-      expect(() => make([casePath, casePath]), failsWith(contains(contains('[case_given_twice] s9_ep01'))));
+      expect(() => make([casePath, casePath]), failsWith(contains(contains('[case_given_twice] s99_ep01'))));
     });
 
     test('a case plan away from its own folder is refused', () {
-      final away = '$dir/cases/s9_ep02/copy/case.plan.json';
+      final away = '$dir/cases/s99_ep02/copy/case.plan.json';
       File(away).createSync(recursive: true);
       File(casePath).copySync(away);
-      expect(() => make([away]), failsWith(contains(contains('[case_misplaced] not cases/s9_ep01/case.plan.json'))));
+      expect(() => make([away]), failsWith(contains(contains('[case_misplaced] not cases/s99_ep01/case.plan.json'))));
     });
 
     test('a case plan of another season is refused before anything else', () {
@@ -136,7 +136,7 @@ void main() {
 
     test("a clue of a case after its own is refused (the season's clue graph)", () {
       edit(casePath, (json) => ((json['missions'] as List)[0] as Map)['clueInputs'] = [
-        {'ref': 's9_ep02_c1', 'use': 'textMention'},
+        {'ref': 's99_ep02_c1', 'use': 'textMention'},
       ]);
       expect(make, failsWith(contains(contains('clue_used_before_discovery'))));
     });
@@ -181,14 +181,14 @@ void main() {
       writeLevels(season, (s, level) => '$s ($level)');
       final made = make();
       if (SeasonLevels.rookieLines(read(season)).isNotEmpty) {
-        expect(made.files['s9_sandbox_levels.g.dart'], contains(' (master)'), reason: "the season's own lines at its level");
+        expect(made.files['s99_sandbox_levels.g.dart'], contains(' (master)'), reason: "the season's own lines at its level");
       }
-      expect(made.files.keys, containsAll(['s9_ep01_levels.g.dart', 's9_ep02_levels.g.dart', 's9_sandbox_levels.g.dart']));
-      expect((jsonDecode(made.files[manifestName]!) as Map)['inputs'], containsPair('cases/s9_ep01/levels.json', ContentHash.ofJson(read(CaseLevels.pathFor(casePath)))));
-      final all = made.files['s9_sandbox_levels.g.dart']!;
-      expect(all, contains("'s9_ep01': {Difficulty.rookie, Difficulty.junior, Difficulty.master}"));
-      expect(all, contains("Difficulty.master: {\n    's9_ep01': s9Ep01MasterPatch,"));
-      expect(made.files['s9_ep01.g.dart'], CaseGenerator.sandbox(seasonPath: season, casePaths: [casePath]).files['s9_ep01.g.dart'],
+      expect(made.files.keys, containsAll(['s99_ep01_levels.g.dart', 's99_ep02_levels.g.dart', 's99_sandbox_levels.g.dart']));
+      expect((jsonDecode(made.files[manifestName]!) as Map)['inputs'], containsPair('cases/s99_ep01/levels.json', ContentHash.ofJson(read(CaseLevels.pathFor(casePath)))));
+      final all = made.files['s99_sandbox_levels.g.dart']!;
+      expect(all, contains("'s99_ep01': {Difficulty.rookie, Difficulty.junior, Difficulty.master}"));
+      expect(all, contains("Difficulty.master: {\n    's99_ep01': s99Ep01MasterPatch,"));
+      expect(made.files['s99_ep01.g.dart'], CaseGenerator.sandbox(seasonPath: season, casePaths: [casePath]).files['s99_ep01.g.dart'],
           reason: "the case's own file is the same with or without its levels");
     });
 
@@ -222,13 +222,13 @@ void main() {
       expect(GeneratedFiles.stale(out, made.files), isEmpty, reason: 'CRLF reads as LF');
       expect(GeneratedFiles.write(out, made.files), isEmpty, reason: 'written again over its own files');
       edit(case02Path, (json) => (json['play'] as Map)['caseSummary'] = 'Another summary.');
-      expect(GeneratedFiles.stale(out, make().files), ['s9_ep02.g.dart', manifestName]);
+      expect(GeneratedFiles.stale(out, make().files), ['s99_ep02.g.dart', manifestName]);
     });
 
     test('a generated file changed by hand, or one it did not make, is never written over (but with --force)', () {
       final made = make();
       GeneratedFiles.write(out, made.files);
-      final file = File('$out/s9_ep01.g.dart');
+      final file = File('$out/s99_ep01.g.dart');
       file.writeAsStringSync('${file.readAsStringSync()}// a hand-made line\n');
       expect(() => GeneratedFiles.write(out, made.files), failsWith([contains('[hand_edited]')]));
       expect(file.readAsStringSync(), endsWith('// a hand-made line\n'), reason: 'nothing written');
@@ -247,12 +247,12 @@ void main() {
       edit(casePath, (json) => (json['play'] as Map)['caseSummary'] = 'Another summary.');
       edit(case02Path, (json) => (json['play'] as Map)['caseSummary'] = 'Another summary too.');
       final after = make();
-      Directory('$out/s9_ep02.g.dart.part').createSync(); // in the way of Case 02's file
+      Directory('$out/s99_ep02.g.dart.part').createSync(); // in the way of Case 02's file
       expect(() => GeneratedFiles.write(out, after.files), failsWith([contains('[write_failed]')]));
       for (final MapEntry(:key, :value) in was.entries) {
         expect(File('$out/$key').readAsStringSync(), value, reason: '$key as it was: Case 01 is not made alone');
       }
-      expect(File('$out/s9_ep01.g.dart.part').existsSync(), isFalse, reason: 'the files written beside are taken away');
+      expect(File('$out/s99_ep01.g.dart.part').existsSync(), isFalse, reason: 'the files written beside are taken away');
       expect(GeneratedFiles.stale(out, before.files), isEmpty);
     });
   });

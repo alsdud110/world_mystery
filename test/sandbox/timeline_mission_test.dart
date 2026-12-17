@@ -33,7 +33,7 @@ import 'sandbox_season.dart';
 /// has one). Its words at each level are its own; the order is one.
 void main() {
   final base = sandboxContent;
-  final caseJson = jsonDecode(jsonEncode(base.episodes['s9_ep01'])) as Map<String, dynamic>;
+  final caseJson = jsonDecode(jsonEncode(base.episodes['s99_ep01'])) as Map<String, dynamic>;
   final m1Json = (caseJson['missions'] as List).first as Map<String, dynamic>;
   final m1 = m1Json['id'] as String;
 
@@ -68,7 +68,7 @@ void main() {
 
   SeasonContent content({Map<Difficulty, SeasonContent>? variants}) => SeasonContent(
     info: base.info,
-    episodes: {...base.episodes, 's9_ep01': caseJson},
+    episodes: {...base.episodes, 's99_ep01': caseJson},
     places: base.places,
     released: false,
     storyGreeting: base.storyGreeting,
@@ -116,7 +116,7 @@ void main() {
   });
 
   test('each level finds its own words, the one order', () {
-    final m = Episode.fromJson(season.episodes['s9_ep01']!).missions.first;
+    final m = Episode.fromJson(season.episodes['s99_ep01']!).missions.first;
     for (final (d, words) in [
       (Difficulty.rookie, 'The clerk writes to the palace.'),
       (Difficulty.junior, 'The clerk writes a letter to the palace.'),
@@ -143,7 +143,7 @@ void main() {
       if (fresh) ctrl.createDetective('Kim', DetectiveAvatar.girl);
       expect(ctrl.openSeason(sandboxSeasonId), isTrue);
       if (fresh) {
-        expect(ctrl.openEpisode('s9_ep01'), isTrue);
+        expect(ctrl.openEpisode('s99_ep01'), isTrue);
         ctrl.startInvestigation();
       }
       await t.pumpWidget(const SizedBox());

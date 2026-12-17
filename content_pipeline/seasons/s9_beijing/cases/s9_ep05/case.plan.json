@@ -1,0 +1,860 @@
+{
+  "schemaVersion": 1,
+  "caseId": "s9_ep05",
+  "seasonId": "s9_beijing",
+  "number": 5,
+  "actId": "act2",
+  "title": "Tower Twenty",
+  "synopsis": [
+    "Tao is hiding on the Great Wall.",
+    "A photo shows where he really was."
+  ],
+  "goal": "Find Tao. Where was he on New Year's Eve?",
+  "characters": [
+    "li_mei",
+    "wang_tao"
+  ],
+  "locations": [
+    "great_wall"
+  ],
+  "missions": [
+    {
+      "missionId": "s9_ep05_m1",
+      "slot": "m1",
+      "placeId": "s9_beijing.wall_walk",
+      "puzzle": {
+        "paletteId": "scene_explore_choose",
+        "surface": "mission",
+        "engineTable": "explores",
+        "missionType": "multipleChoice",
+        "answerSpec": {
+          "answer": "pine",
+          "options": [
+            {
+              "id": "flag",
+              "label": "The tower with a flag on top",
+              "feedback": "That is Tower 16. Read the board."
+            },
+            {
+              "id": "arches",
+              "label": "The tower with three arch windows",
+              "feedback": "That is Tower 18. Keep going."
+            },
+            {
+              "id": "pine",
+              "label": "The tower with a little pine tree"
+            }
+          ]
+        },
+        "assetNeeds": [
+          "s9_beijing.asset.c05_wall_explore",
+          "s9_beijing.asset.c05_tower_flag",
+          "s9_beijing.asset.c05_tower_arches",
+          "s9_beijing.asset.pine_tower"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "A look round (ExploreScene) at the cable car stop. The trail board is the document: Tower 16 has a flag, Tower 18 three arch windows, Tower 20 a little pine tree by its door (Case 04's Tower 20 and pine, said again). The towers far up the wall open the choice."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s9_ep04_c3",
+          "use": "answerDerivation",
+          "note": "Grandpa's tower is Tower 20, with a little pine."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s9_ep05_c1",
+        "evidence": "s9_ep05_e1"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "application",
+        "objective": "안내판(Tower 20 has a little pine tree by its door.)을 읽고, 세 망루 중 소나무가 있는 20번 망루를 고른다.",
+        "skill": "vocabulary",
+        "expressions": [
+          "by its door",
+          "arch windows",
+          "a flag on top"
+        ]
+      },
+      "play": {
+        "title": "Along the Great Wall",
+        "location": "THE GREAT WALL AT MUTIANYU",
+        "story": [
+          "The cable car stops at Tower 14.",
+          "The wall winds over the snowy mountains.",
+          "Cold wind whistles through the towers."
+        ],
+        "letterIntro": "The trail board says:",
+        "letter": "MUTIANYU: TOWERS 14 TO 20\nWalk along the wall. Mind the steep steps!\nTower 16 has a red flag on top.\nTower 18 has three arch windows.\nTower 20 has a little pine tree by its door.",
+        "question": "Which tower is Tower 20?",
+        "hints": [
+          "Read the trail board. Then tap the towers.",
+          "Tao's note said Grandpa's tower had a little pine tree."
+        ],
+        "successMessage": "The tower with the little pine!",
+        "transition": [
+          "Someone in a red jacket sits by the pine.",
+          "It's Tao!",
+          "He looks up, very surprised."
+        ],
+        "mapX": 0.55,
+        "mapY": 0.06,
+        "clue": {
+          "title": "The Pine by Tower 20",
+          "value": "A LITTLE PINE · BY THE DOOR",
+          "note": "Tower 20 has a little pine tree by its door. Tao sat there with Grandpa.",
+          "symbol": "map"
+        },
+        "evidence": {
+          "name": "The Little Pine",
+          "icon": "map",
+          "description": "Tower 20 on the Great Wall. A little pine tree grows by its door.",
+          "inscription": "Grandpa's tower."
+        },
+        "explore": {
+          "picture": {
+            "file": "assets/seasons/season_09_beijing/cases/case_05/wall_explore.webp",
+            "pixels": {
+              "width": 1536,
+              "height": 1024
+            }
+          },
+          "place": "The Great Wall at the cable car stop",
+          "task": "Look around. Find the trail board.",
+          "nextTask": "Now tap the towers up the wall.",
+          "missLine": "Nothing here. Find the trail board first.",
+          "guideAt": [
+            461,
+            461
+          ],
+          "spots": [
+            {
+              "id": "board",
+              "kind": "document",
+              "title": "THE TRAIL BOARD",
+              "label": "A board on a post",
+              "areas": [
+                [
+                  61,
+                  410,
+                  307,
+                  768
+                ]
+              ],
+              "mark": [
+                184,
+                584
+              ]
+            },
+            {
+              "id": "cable",
+              "kind": "note",
+              "title": "THE CABLE CAR",
+              "label": "A red cable car",
+              "areas": [
+                [
+                  338,
+                  614,
+                  614,
+                  922
+                ]
+              ],
+              "mark": [
+                476,
+                768
+              ],
+              "line": "The cable car stops here, at Tower 14."
+            },
+            {
+              "id": "steps",
+              "kind": "note",
+              "title": "THE STEPS",
+              "label": "Steep stone steps",
+              "areas": [
+                [
+                  691,
+                  563,
+                  922,
+                  870
+                ]
+              ],
+              "mark": [
+                799,
+                717
+              ],
+              "line": "Steep steps. Hold on to the side!"
+            },
+            {
+              "id": "toboggan",
+              "kind": "note",
+              "title": "THE TOBOGGAN",
+              "label": "A metal slide",
+              "areas": [
+                [
+                  952,
+                  666,
+                  1229,
+                  973
+                ]
+              ],
+              "mark": [
+                1091,
+                819
+              ],
+              "line": "A long slide down the mountain. A toboggan ride!"
+            },
+            {
+              "id": "towers",
+              "kind": "choice",
+              "title": "THE TOWERS",
+              "label": "Towers along the wall",
+              "areas": [
+                [
+                  768,
+                  82,
+                  1505,
+                  461
+                ]
+              ],
+              "mark": [
+                1137,
+                266
+              ],
+              "requires": "board",
+              "lockedLine": "Three towers. Read the trail board first.",
+              "unreadLine": "Read the trail board first."
+            }
+          ],
+          "others": [
+            {
+              "label": "The mountains",
+              "areas": [
+                [
+                  0,
+                  0,
+                  691,
+                  358
+                ]
+              ],
+              "line": "Snowy mountains. Look along the wall."
+            }
+          ],
+          "choiceTitle": "THREE TOWERS",
+          "choiceHow": "Tap the tower the board describes.",
+          "choicePixels": {
+            "width": 1024,
+            "height": 1024
+          },
+          "choices": [
+            {
+              "optionId": "flag",
+              "picture": "assets/seasons/season_09_beijing/cases/case_05/tower_flag.webp",
+              "description": "a tower with a flag on top"
+            },
+            {
+              "optionId": "arches",
+              "picture": "assets/seasons/season_09_beijing/cases/case_05/tower_arches.webp",
+              "description": "a tower with three arch windows"
+            },
+            {
+              "optionId": "pine",
+              "picture": "assets/seasons/season_09_beijing/objects/pine_tower.webp",
+              "description": "a tower with a little pine tree"
+            }
+          ],
+          "opening": [
+            20,
+            20,
+            1516,
+            1004
+          ]
+        },
+        "talk": {
+          "speaker": "li_mei",
+          "portrait": "assets/seasons/season_09_beijing/characters/mei_base.webp",
+          "goal": "Find Tower 20.",
+          "before": {
+            "lines": [
+              {
+                "by": "speaker",
+                "text": "Look! The wall goes on and on."
+              },
+              {
+                "by": "speaker",
+                "text": "Tower 20 is up there somewhere."
+              },
+              {
+                "by": "detective",
+                "text": "The trail board can help us."
+              }
+            ]
+          }
+        },
+        "discovery": {
+          "type": "newLead",
+          "title": "TOWER 20",
+          "detail": "A little pine by the door. Someone in a red jacket sits there."
+        }
+      }
+    },
+    {
+      "missionId": "s9_ep05_m2",
+      "slot": "m2",
+      "placeId": "s9_beijing.tower_twenty",
+      "puzzle": {
+        "paletteId": "evidence_talk",
+        "surface": "mission",
+        "engineTable": "talks",
+        "missionType": "examine",
+        "answerSpec": {
+          "answer": "eve_here"
+        },
+        "assetNeeds": [
+          "s9_beijing.asset.tower_twenty",
+          "s9_beijing.asset.char_tao_base"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "A talk with evidence shown at Tower 20: Tao asks why people blame him (show A Borrowed Name, Case 04's e4) and when the copy was picked up (show Ling's Drawing, Case 04's e1: 11 AM on New Year's Eve). He says he was here with Kai at that time, and Kai took photos."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s9_ep04_e4",
+          "use": "talkPresent",
+          "note": "Shown for 'Why do people think it was me?'"
+        },
+        {
+          "ref": "s9_ep04_e1",
+          "use": "talkPresent",
+          "note": "Shown for 'When did he pick it up?': 11 AM on New Year's Eve."
+        },
+        {
+          "ref": "s9_ep05_c1",
+          "use": "textMention",
+          "note": "Tao is at Tower 20, by the pine."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s9_ep05_c2",
+        "evidence": "s9_ep05_e2"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "comprehension",
+        "objective": "타오의 질문(Why do people think it was me? When did he pick it up?)에 맞는 증거를 보여 주고, 타오가 섣달그믐 아침에 어디 있었는지 듣는다.",
+        "skill": "sentenceMeaning",
+        "expressions": [
+          "pick it up",
+          "on New Year's Eve",
+          "I was right here"
+        ]
+      },
+      "play": {
+        "title": "Tao's Story",
+        "location": "TOWER 20",
+        "story": [
+          "Tao sits by the little pine, his nose red.",
+          "\"I didn't take it,\" he says quietly.",
+          "\"But nobody believes me.\""
+        ],
+        "letterIntro": "Mei says:",
+        "letter": "Tao, we know the slip has your name.\nBut we want the truth.\nShow Tao the cards he asks for.",
+        "question": "Where was Tao on New Year's Eve morning?",
+        "hints": [
+          "First show the card about the borrowed name.",
+          "Then show Ling's drawing. It has the time."
+        ],
+        "successMessage": "Tao says he was here on New Year's Eve!",
+        "transition": [
+          "Tao calls his friend Kai.",
+          "Kai sends four photos from his phone.",
+          "\"Which one is from New Year's Eve?\""
+        ],
+        "orderFeedback": "Tao wants to know why people blame him first.",
+        "mapX": 0.57,
+        "mapY": 0.05,
+        "clue": {
+          "title": "Tao Says: Here!",
+          "value": "NEW YEAR'S EVE · AT TOWER 20 · WITH KAI",
+          "note": "Tao says he was at Tower 20 with Kai. It was New Year's Eve morning.",
+          "symbol": "map"
+        },
+        "evidence": {
+          "name": "The Red Lantern",
+          "icon": "umbrella",
+          "description": "Kai's little red lantern on the pine. He hung it on New Year's Eve.",
+          "inscription": "For good luck."
+        },
+        "interview": {
+          "speaker": "wang_tao",
+          "portrait": "assets/seasons/season_09_beijing/characters/tao_base.webp",
+          "goal": "Show Tao what you know.",
+          "opening": [
+            {
+              "by": "speaker",
+              "text": "How did you find me?"
+            },
+            {
+              "by": "detective",
+              "text": "Your note, and Grandpa's tower."
+            }
+          ],
+          "questions": [
+            {
+              "id": "proof",
+              "text": "Can you show it?",
+              "lines": [
+                {
+                  "by": "speaker",
+                  "text": "Kai took photos of me here."
+                },
+                {
+                  "by": "speaker",
+                  "text": "He hung that red lantern on the pine."
+                },
+                {
+                  "by": "speaker",
+                  "text": "Let's call him!"
+                }
+              ],
+              "requires": [
+                "p_name",
+                "p_time"
+              ]
+            }
+          ],
+          "presents": [
+            {
+              "id": "p_name",
+              "prompt": "Tao asks: \"Why do people think it was me?\"",
+              "accepted": [
+                "s9_ep04_e4"
+              ],
+              "lines": [
+                {
+                  "by": "detective",
+                  "text": "A man bought the copy. He gave your name."
+                },
+                {
+                  "by": "speaker",
+                  "text": "My name? I never went to that shop!"
+                }
+              ],
+              "miss": "That card does not say why people blame Tao.",
+              "offered": [
+                "s9_ep04_e3",
+                "s9_ep04_e4",
+                "s9_ep04_e2"
+              ],
+              "tell": "Which card is about the borrowed name?",
+              "litAfter": 3
+            },
+            {
+              "id": "p_time",
+              "prompt": "Tao asks: \"When did he pick it up?\"",
+              "accepted": [
+                "s9_ep04_e1"
+              ],
+              "lines": [
+                {
+                  "by": "detective",
+                  "text": "On New Year's Eve, at 11 in the morning."
+                },
+                {
+                  "by": "speaker",
+                  "text": "New Year's Eve? I was right here with Kai!"
+                }
+              ],
+              "miss": "That card does not say when he came.",
+              "offered": [
+                "s9_ep04_e1",
+                "s9_ep04_e2",
+                "s9_ep04_e3"
+              ],
+              "tell": "Which card has Ling's time?",
+              "litAfter": 3,
+              "requires": [
+                "p_name"
+              ]
+            }
+          ],
+          "finishWhen": [
+            "p_name",
+            "p_time",
+            "proof"
+          ],
+          "finishLabel": "TAKE TAO'S STORY"
+        },
+        "discovery": {
+          "type": "storyDiscovery",
+          "title": "TAO'S STORY",
+          "detail": "He says he was here on New Year's Eve. Kai has photos."
+        }
+      }
+    },
+    {
+      "missionId": "s9_ep05_m3",
+      "slot": "m3",
+      "placeId": "s9_beijing.tower_twenty",
+      "puzzle": {
+        "paletteId": "picture_choice",
+        "surface": "mission",
+        "engineTable": null,
+        "missionType": "imageChoice",
+        "answerSpec": {
+          "answer": "eve",
+          "options": [
+            {
+              "id": "summer",
+              "label": "Green leaves, a lantern on the pine",
+              "feedback": "No snow here. Kai says it snowed.",
+              "altText": "Tao by the pine in summer, a red lantern on it",
+              "picture": "assets/seasons/season_09_beijing/cases/case_05/photo_summer.webp"
+            },
+            {
+              "id": "nolantern",
+              "label": "Snow, no lantern",
+              "feedback": "Where is Kai's red lantern?",
+              "altText": "Tao by the pine in snow, no lantern",
+              "picture": "assets/seasons/season_09_beijing/cases/case_05/photo_nolantern.webp"
+            },
+            {
+              "id": "eve",
+              "label": "Snow, and a red lantern on the pine",
+              "altText": "Tao by the pine in snow, a red lantern on it",
+              "picture": "assets/seasons/season_09_beijing/objects/kai_photo.webp"
+            },
+            {
+              "id": "autumn",
+              "label": "Orange leaves, no lantern",
+              "feedback": "No snow and no lantern. Read Kai's words.",
+              "altText": "Tao by the pine in autumn, no lantern",
+              "picture": "assets/seasons/season_09_beijing/cases/case_05/photo_autumn.webp"
+            }
+          ]
+        },
+        "assetNeeds": [
+          "s9_beijing.asset.c05_photo_summer",
+          "s9_beijing.asset.c05_photo_nolantern",
+          "s9_beijing.asset.kai_photo",
+          "s9_beijing.asset.c05_photo_autumn"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "A picture choice with the names hidden: four of Kai's photos of Tao by the same pine. Kai's message: it snowed on New Year's Eve and he hung his red lantern on the pine first. Only one photo has both snow and the lantern (told apart by two things, never by colour alone)."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s9_ep05_c2",
+          "use": "answerDerivation",
+          "note": "Kai hung the red lantern on New Year's Eve and took photos."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s9_ep05_c3",
+        "evidence": "s9_ep05_e3"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "application",
+        "objective": "카이의 메시지(It snowed. I hung my red lantern on the little pine.)를 읽고, 눈과 붉은 등이 모두 있는 섣달그믐 사진을 고른다.",
+        "skill": "sentenceMeaning",
+        "expressions": [
+          "it snowed",
+          "I hung",
+          "then I took"
+        ]
+      },
+      "play": {
+        "title": "Kai's Photos",
+        "location": "TOWER 20",
+        "story": [
+          "Tao holds out his phone.",
+          "Four photos of him, all by this pine.",
+          "\"Kai takes my photo here every time,\" he says."
+        ],
+        "letterIntro": "Kai's message:",
+        "letter": "On New Year's Eve, it snowed on the wall.\nFirst I hung my red lantern on the little pine.\nThen I took Tao's photo by it.\nMy phone says: New Year's Eve, 11:00 AM.",
+        "question": "Which photo is from New Year's Eve?",
+        "hints": [
+          "Look for snow first.",
+          "Then look for the red lantern on the pine."
+        ],
+        "successMessage": "Snow and the red lantern: New Year's Eve!",
+        "transition": [
+          "11 AM on New Year's Eve, at Tower 20.",
+          "Mei opens her notebook.",
+          "\"And the copy was picked up at 11 AM...\""
+        ],
+        "mapX": 0.57,
+        "mapY": 0.05,
+        "clue": {
+          "title": "Kai's Photo",
+          "value": "NEW YEAR'S EVE · 11:00 AM · TOWER 20",
+          "note": "Kai's photo shows Tao at Tower 20. New Year's Eve, 11 AM.",
+          "symbol": "frame"
+        },
+        "evidence": {
+          "name": "Kai's Photo",
+          "icon": "frame",
+          "description": "Tao by the pine at Tower 20. Snow, and Kai's red lantern.",
+          "inscription": "New Year's Eve, 11:00 AM."
+        },
+        "hideOptionNames": true,
+        "talk": {
+          "speaker": "wang_tao",
+          "portrait": "assets/seasons/season_09_beijing/characters/tao_base.webp",
+          "goal": "Think about the photo.",
+          "after": {
+            "lines": [
+              {
+                "by": "speaker",
+                "text": "That's the one! Eleven o'clock."
+              },
+              {
+                "by": "speaker",
+                "text": "We ate dumplings from a box after that."
+              },
+              {
+                "by": "detective",
+                "text": "Then let's think about eleven o'clock."
+              }
+            ]
+          }
+        },
+        "discovery": {
+          "type": "evidenceFound",
+          "title": "11 AM AT TOWER 20",
+          "detail": "Kai's photo puts Tao on the wall at eleven o'clock.",
+          "showEvidence": true
+        }
+      }
+    }
+  ],
+  "final": {
+    "missionId": "s9_ep05_final",
+    "slot": "final",
+    "placeId": "s9_beijing.tower_twenty",
+    "puzzle": {
+      "paletteId": "text_choice",
+      "surface": "finalMission",
+      "engineTable": null,
+      "missionType": "multipleChoice",
+      "answerSpec": {
+        "answer": "no",
+        "options": [
+          {
+            "id": "no",
+            "label": "No. At 11 AM he was two hours away"
+          },
+          {
+            "id": "fast",
+            "label": "Yes, he drove there very fast",
+            "feedback": "Two hours away, at the same eleven o'clock? Nobody is that fast."
+          },
+          {
+            "id": "old",
+            "label": "Yes, the photo is from last year",
+            "feedback": "Kai hung the lantern this New Year's Eve. Read again."
+          }
+        ]
+      },
+      "assetNeeds": [],
+      "status": "ready",
+      "notes": [
+        "Red herring cleared: the copy was picked up at 11 AM on New Year's Eve at Liulichang (Ling, Case 04, said again); Kai's photo has Tao at Tower 20 at 11 AM on New Year's Eve; the wall is two hours from the city. Tao could not be in two places.",
+        "05→06: Tao remembers something he saw from inside the lion at 7:30, and wants to show it at the tea house."
+      ]
+    },
+    "clueInputs": [
+      {
+        "ref": "s9_ep05_c3",
+        "use": "answerDerivation",
+        "note": "Tao at Tower 20 at 11 AM on New Year's Eve."
+      },
+      {
+        "ref": "s9_ep04_c1",
+        "use": "answerDerivation",
+        "note": "The copy was picked up at 11 AM on New Year's Eve."
+      }
+    ],
+    "clueOutputs": {
+      "evidence": "s9_ep05_e4"
+    },
+    "learning": {
+      "dependency": "essential",
+      "level": "application",
+      "objective": "메모(The man picked up the copy at 11 AM. Kai's photo: Tao at Tower 20, at 11 AM.)를 비교해 타오가 가게에 갈 수 없었음을 고른다.",
+      "skill": "sentenceMeaning",
+      "expressions": [
+        "two hours from the city",
+        "at the same time"
+      ]
+    },
+    "play": {
+      "title": "Two Places at Eleven",
+      "location": "TOWER 20",
+      "story": [
+        "The sun shines on the snowy wall.",
+        "Mei reads her notes out loud.",
+        "Tao holds his breath."
+      ],
+      "letterIntro": "Your notebook:",
+      "letter": "Ling: He came at 11 AM, New Year's Eve.\nThe shop is on Liulichang, in the city.\nKai's photo: Tao at Tower 20, 11 AM, New Year's Eve.\nTao: The wall is two hours from the city.",
+      "question": "Could Tao pick up the copy?",
+      "hints": [
+        "Find the time in both notes.",
+        "Can one person be in two places at eleven?"
+      ],
+      "successMessage": "No! Tao was on the Great Wall!",
+      "transition": [
+        "You ride the toboggan down the mountain.",
+        "Tao laughs for the first time in days.",
+        "At home, he wants to show you something."
+      ],
+      "mapX": 0.57,
+      "mapY": 0.05,
+      "evidence": {
+        "name": "Two Places at 11 AM",
+        "icon": "clock",
+        "description": "The copy was picked up in the city at 11 AM. Tao was on the Great Wall then.",
+        "inscription": "Tao did not do it."
+      },
+      "ending": [
+        {
+          "by": "speaker",
+          "text": "So you believe me?",
+          "speaker": "wang_tao",
+          "portrait": "assets/seasons/season_09_beijing/characters/tao_base.webp"
+        },
+        {
+          "by": "detective",
+          "text": "At 11 AM you were here. Not in the shop.",
+          "evidence": "s9_ep05_e4"
+        },
+        {
+          "by": "speaker",
+          "text": "Grandma will be so happy, Tao!",
+          "speaker": "li_mei",
+          "portrait": "assets/seasons/season_09_beijing/characters/mei_base.webp"
+        },
+        {
+          "by": "speaker",
+          "text": "Wait. I saw something from inside the lion.",
+          "speaker": "wang_tao",
+          "portrait": "assets/seasons/season_09_beijing/characters/tao_base.webp"
+        },
+        {
+          "by": "narrator",
+          "text": "What did Tao see at 7:30?"
+        }
+      ]
+    }
+  },
+  "hook": "The Great Wall, a little pine, and a red lantern!",
+  "learningGoal": {
+    "title": "Describing places, comparing times, two places at once",
+    "titleKo": "장소 묘사·시각 비교·알리바이"
+  },
+  "play": {
+    "objectives": [
+      "Find Tower 20.",
+      "Hear Tao's story.",
+      "Find Kai's New Year's Eve photo.",
+      "Find out if Tao could pick up the copy."
+    ],
+    "intro": [
+      "The fourth day of the New Year.",
+      "The Great Wall winds over snowy mountains.",
+      "You and Mei ride the cable car up to Tower 14.",
+      "Tower 20 is six towers along the wall.",
+      "Is Tao there?"
+    ],
+    "caseSummary": "Tao was at Tower 20 of the Great Wall. Kai's photo shows him there at 11 AM that day. Then, the copy was picked up in the city. The wall is two hours away. Tao did not do it.",
+    "place": "THE GREAT WALL AT MUTIANYU",
+    "keyWords": [
+      "tower",
+      "pine",
+      "lantern",
+      "photo",
+      "eleven"
+    ],
+    "glossary": {
+      "arch": "아치(둥근 문)",
+      "believe": "믿다",
+      "blame": "탓하다, 의심하다",
+      "board": "판, 게시판",
+      "borrowed": "빌린",
+      "bought": "샀다(buy의 과거)",
+      "breath": "숨",
+      "cable": "케이블(cable car 케이블카)",
+      "card": "카드",
+      "compare": "비교하다",
+      "copy": "복제품, 가짜; 베끼다",
+      "describe": "묘사하다",
+      "drawing": "그림",
+      "drove": "운전했다(drive의 과거)",
+      "dumplings": "만두(여러 개)",
+      "eve": "전날 밤(New Year's Eve 섣달그믐)",
+      "flag": "깃발",
+      "fourth": "네 번째의",
+      "friend": "친구",
+      "gave": "주었다(give의 과거)",
+      "great": "큰, 위대한",
+      "hide": "숨기다, 숨다",
+      "hung": "걸었다(hang의 과거)",
+      "jacket": "재킷",
+      "lantern": "등, 등롱",
+      "leaves": "떠나다; 잎들",
+      "lion": "사자(사자춤의 사자)",
+      "liulichang": "류리창(붓·먹·도장 가게 거리)",
+      "loud": "시끄러운",
+      "message": "메시지",
+      "metal": "금속",
+      "mind": "조심하다(Mind the steps! 계단 조심!)",
+      "mountain": "산",
+      "mutianyu": "무톈위(만리장성의 한 구간)",
+      "name": "이름",
+      "note": "쪽지, 메모",
+      "notebook": "공책, 수첩",
+      "photo": "사진",
+      "pine": "소나무",
+      "post": "기둥",
+      "quietly": "조용히",
+      "real": "진짜의",
+      "ride": "타다; 놀이기구",
+      "sat": "앉았다(sit의 과거)",
+      "saw": "보았다(see의 과거)",
+      "shop": "가게",
+      "show": "공연; 보여 주다",
+      "slide": "미끄럼틀",
+      "slip": "쪽지, 전표(order slip 주문서)",
+      "snowed": "눈이 왔다",
+      "snowy": "눈 덮인",
+      "somewhere": "어딘가에",
+      "steep": "가파른",
+      "step": "계단",
+      "stone": "돌",
+      "story": "이야기",
+      "surprised": "놀란",
+      "toboggan": "터보건(썰매 미끄럼틀)",
+      "tower": "망루, 탑",
+      "trail": "산책로",
+      "truth": "진실",
+      "twenty": "20, 스물",
+      "wall": "벽, 성벽(Great Wall 만리장성)",
+      "whistle": "휘파람 소리를 내다",
+      "wind": "바람; 구불구불 이어지다"
+    }
+  },
+  "notes": [
+    "Season 9 Case 05 (planned, not generated). Act 2: the red herring (Tao) is cleared by Kai's photo and the two hours.",
+    "Gives c1 THE PINE BY TOWER 20, c2 TAO SAYS: HERE!, c3 KAI'S PHOTO; e1 The Little Pine, e2 The Red Lantern, e3 Kai's Photo, e4 Two Places at 11 AM.",
+    "Chinese culture: the Great Wall at Mutianyu with its towers, cable car and toboggan; a red lantern for luck at New Year; dumplings."
+  ]
+}

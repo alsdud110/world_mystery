@@ -1,0 +1,1272 @@
+{
+  "schemaVersion": 1,
+  "caseId": "s9_ep11",
+  "seasonId": "s9_beijing",
+  "number": 11,
+  "actId": "act3",
+  "title": "The Golden Staff",
+  "synopsis": [
+    "Lanterns, riddles and fireworks at Houhai.",
+    "And the Monkey King tries the same trick again."
+  ],
+  "goal": "Find the seal before the 10 PM train.",
+  "characters": [
+    "li_mei",
+    "wang_nainai",
+    "song_wen",
+    "xiao_bao",
+    "dou_dou",
+    "wang_tao"
+  ],
+  "locations": [
+    "houhai"
+  ],
+  "missions": [
+    {
+      "missionId": "s9_ep11_m1",
+      "slot": "m1",
+      "placeId": "s9_beijing.houhai_lanterns",
+      "puzzle": {
+        "paletteId": "scene_explore_choose",
+        "surface": "mission",
+        "engineTable": "explores",
+        "missionType": "multipleChoice",
+        "answerSpec": {
+          "answer": "dragon",
+          "options": [
+            {
+              "id": "plain",
+              "label": "A golden staff with a plain cap",
+              "feedback": "Gold, yes. But where is the little dragon?"
+            },
+            {
+              "id": "red",
+              "label": "A wooden staff with red tips",
+              "feedback": "That one is plain wood. Read the riddle."
+            },
+            {
+              "id": "dragon",
+              "label": "A golden staff with a dragon on its cap"
+            }
+          ]
+        },
+        "assetNeeds": [
+          "s9_beijing.asset.c11_fair_explore",
+          "s9_beijing.asset.c11_staff_plain",
+          "s9_beijing.asset.c11_staff_red",
+          "s9_beijing.asset.c11_staff_dragon"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "A look round (ExploreScene) of the Lantern Festival at Houhai at 7:30 PM. Grandma's riddle lantern is the document (Lantern Festival riddles are a real custom): long and gold, a monkey spins it, a little dragon sits on its cap, it hides something green. The prop rack by the stage opens the choice of three staffs. Case 10 found the dragon on the cap.",
+          "After the choice, fireworks: everyone looks up, and the dragon staff is gone (the 7:30 trick again)."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s9_ep10_e2",
+          "use": "answerDerivation",
+          "note": "The gold cap with a little dragon."
+        },
+        {
+          "ref": "s9_ep10_e4",
+          "use": "textMention",
+          "note": "Song sings at 8 PM; the train at 10 PM."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s9_ep11_c1",
+        "evidence": "s9_ep11_e1"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "application",
+        "objective": "할머니의 등롱 수수께끼(A little dragon sits on my cap.)를 읽고, 세 봉 중 뚜껑에 용이 있는 금 봉을 고른다.",
+        "skill": "sentenceMeaning",
+        "expressions": [
+          "long and gold",
+          "spins me round",
+          "sits on my cap"
+        ]
+      },
+      "play": {
+        "title": "A Lantern Riddle",
+        "location": "HOUHAI LAKE",
+        "story": [
+          "Hundreds of red lanterns glow round the lake.",
+          "People eat sweet tangyuan and guess riddles.",
+          "It is 7:30. The show starts at eight."
+        ],
+        "letterIntro": "Grandma's lantern riddle:",
+        "letter": "A LANTERN RIDDLE FOR YOU\nI am long and gold.\nA monkey spins me round and round.\nA little dragon sits on my cap.\nI hide something green.\nWhat am I? Find me on the rack!",
+        "question": "Which staff hides the seal?",
+        "hints": [
+          "Read Grandma's riddle lantern. Then tap the rack.",
+          "Gold, and a little dragon on the cap."
+        ],
+        "successMessage": "The golden staff with the dragon cap!",
+        "transition": [
+          "BANG! Fireworks burst over the lake.",
+          "Everyone looks up at the sky.",
+          "When you look back, the dragon staff is gone!"
+        ],
+        "mapX": 0.38,
+        "mapY": 0.22,
+        "clue": {
+          "title": "The Staff with the Dragon Cap",
+          "value": "GOLD · A LITTLE DRAGON ON THE CAP",
+          "note": "Song's show staff has a dragon on its gold cap.",
+          "symbol": "key"
+        },
+        "evidence": {
+          "name": "Grandma's Riddle Lantern",
+          "icon": "umbrella",
+          "description": "A Lantern Festival riddle from Grandma. The answer is the dragon staff.",
+          "inscription": "I hide something green."
+        },
+        "explore": {
+          "picture": {
+            "file": "assets/seasons/season_09_beijing/cases/case_11/fair_explore.webp",
+            "pixels": {
+              "width": 1536,
+              "height": 1024
+            }
+          },
+          "place": "Houhai Lake on Lantern Festival night",
+          "task": "Look around. Find Grandma's riddle lantern.",
+          "nextTask": "Now tap the prop rack by the stage.",
+          "missLine": "Nothing here. Find the riddle lantern first.",
+          "guideAt": [
+            507,
+            205
+          ],
+          "spots": [
+            {
+              "id": "riddle",
+              "kind": "document",
+              "title": "GRANDMA'S RIDDLE",
+              "label": "A big red lantern",
+              "areas": [
+                [
+                  61,
+                  307,
+                  338,
+                  768
+                ]
+              ],
+              "mark": [
+                200,
+                532
+              ]
+            },
+            {
+              "id": "tangyuan",
+              "kind": "note",
+              "title": "TANGYUAN",
+              "label": "A pot of round tangyuan",
+              "areas": [
+                [
+                  384,
+                  461,
+                  645,
+                  819
+                ]
+              ],
+              "mark": [
+                507,
+                635
+              ],
+              "line": "Sweet tangyuan, round like the full moon."
+            },
+            {
+              "id": "bridge",
+              "kind": "note",
+              "title": "THE STONE BRIDGE",
+              "label": "An old bridge",
+              "areas": [
+                [
+                  691,
+                  205,
+                  1075,
+                  461
+                ]
+              ],
+              "mark": [
+                876,
+                328
+              ],
+              "line": "An old stone bridge, full of lanterns."
+            },
+            {
+              "id": "ice",
+              "kind": "note",
+              "title": "THE FROZEN LAKE",
+              "label": "Skaters on the ice",
+              "areas": [
+                [
+                  691,
+                  614,
+                  1075,
+                  973
+                ]
+              ],
+              "mark": [
+                876,
+                788
+              ],
+              "line": "Skaters glide under the lanterns."
+            },
+            {
+              "id": "rack",
+              "kind": "choice",
+              "title": "THE PROP RACK",
+              "label": "Three staffs by the stage",
+              "areas": [
+                [
+                  1152,
+                  358,
+                  1490,
+                  870
+                ]
+              ],
+              "mark": [
+                1321,
+                614
+              ],
+              "requires": "riddle",
+              "lockedLine": "Three staffs. Read Grandma's riddle first.",
+              "unreadLine": "Read Grandma's riddle first."
+            }
+          ],
+          "others": [
+            {
+              "label": "The full moon",
+              "areas": [
+                [
+                  1152,
+                  0,
+                  1536,
+                  256
+                ]
+              ],
+              "line": "The first full moon of the year."
+            }
+          ],
+          "choiceTitle": "THREE STAFFS",
+          "choiceHow": "Tap the staff the riddle describes.",
+          "choicePixels": {
+            "width": 1024,
+            "height": 1024
+          },
+          "choices": [
+            {
+              "optionId": "plain",
+              "picture": "assets/seasons/season_09_beijing/cases/case_11/staff_plain.webp",
+              "description": "a gold staff with a plain cap"
+            },
+            {
+              "optionId": "red",
+              "picture": "assets/seasons/season_09_beijing/cases/case_11/staff_red.webp",
+              "description": "a wooden staff with red tips"
+            },
+            {
+              "optionId": "dragon",
+              "picture": "assets/seasons/season_09_beijing/cases/case_11/staff_dragon.webp",
+              "description": "a gold staff with a dragon cap"
+            }
+          ],
+          "opening": [
+            20,
+            20,
+            1516,
+            1004
+          ]
+        },
+        "talk": {
+          "speaker": "wang_nainai",
+          "portrait": "assets/seasons/season_09_beijing/characters/nainai_base.webp",
+          "goal": "Find the right staff.",
+          "before": {
+            "lines": [
+              {
+                "by": "speaker",
+                "text": "I made a lantern riddle, just for you."
+              },
+              {
+                "by": "speaker",
+                "text": "It tells you which staff to watch."
+              },
+              {
+                "by": "detective",
+                "text": "I love riddles, Grandma!"
+              }
+            ]
+          }
+        },
+        "discovery": {
+          "type": "clueFound",
+          "title": "THE DRAGON STAFF",
+          "detail": "You found it on the rack. Then the fireworks went BANG."
+        }
+      }
+    },
+    {
+      "missionId": "s9_ep11_m2",
+      "slot": "m2",
+      "placeId": "s9_beijing.houhai_lanterns",
+      "puzzle": {
+        "paletteId": "witness_compare",
+        "surface": "mission",
+        "engineTable": "dialogues",
+        "missionType": "multipleChoice",
+        "answerSpec": {
+          "answer": "tent",
+          "options": [
+            {
+              "id": "bridge",
+              "label": "To the stone bridge",
+              "feedback": "Only Tao says that, and he was not sure."
+            },
+            {
+              "id": "tent",
+              "label": "Into the red tent behind the stage"
+            },
+            {
+              "id": "lake",
+              "label": "Out onto the frozen lake",
+              "feedback": "Nobody says the lake. Look again."
+            }
+          ]
+        },
+        "assetNeeds": [
+          "s9_beijing.asset.houhai_lanterns",
+          "s9_beijing.asset.char_bao_base",
+          "s9_beijing.asset.char_doudou_base",
+          "s9_beijing.asset.char_tao_base"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "A talk by the stage: Bao, Dou Dou and Tao. During the fireworks the Monkey King took the dragon staff; Bao and Dou Dou agree he carried it into the red tent behind the stage. Tao was watching the fireworks.",
+          "Heard after the deduction (then): Dou Dou says he came out again with no staff."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s9_ep11_c1",
+          "use": "textMention",
+          "note": "The dragon staff vanished in the fireworks."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s9_ep11_c2",
+        "evidence": "s9_ep11_e2"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "comprehension",
+        "objective": "세 사람에게 같은 질문(Where did he take it?)을 하고 같은 곳(the red tent)을 말한 두 진술을 찾는다. 이어서 그가 봉 없이 나왔다는 말을 듣는다.",
+        "skill": "sentenceMeaning",
+        "expressions": [
+          "into the red tent",
+          "behind the stage",
+          "came out with no staff"
+        ]
+      },
+      "play": {
+        "title": "Gone in the Fireworks",
+        "location": "HOUHAI LAKE",
+        "story": [
+          "Smoke from the fireworks drifts over the ice.",
+          "The prop rack has only two staffs now.",
+          "Bao, Dou Dou and Tao run over."
+        ],
+        "letterIntro": "Your notes say:",
+        "letter": "The dragon staff is gone.\nAsk the three of them where it went.\nTwo of them saw the same thing.",
+        "question": "Where did the dragon staff go?",
+        "hints": [
+          "Ask all three people where he took it.",
+          "Two people say the same place. Which place?"
+        ],
+        "successMessage": "Into the red tent!",
+        "transition": [
+          "It is 7:50. The show starts at eight.",
+          "Song is on the stage, warming up his voice.",
+          "You slip into the red tent."
+        ],
+        "mapX": 0.38,
+        "mapY": 0.22,
+        "clue": {
+          "title": "Into the Red Tent",
+          "value": "THE STAFF · IN THE RED TENT",
+          "note": "The Monkey King took the staff into the red tent. He came out without it.",
+          "symbol": "bag"
+        },
+        "evidence": {
+          "name": "The Red Tent",
+          "icon": "bag",
+          "description": "The red tent behind the stage. The Monkey King took the staff in.",
+          "inscription": "He came out with no staff."
+        },
+        "dialogue": {
+          "place": "HOUHAI LAKE",
+          "background": "assets/seasons/season_09_beijing/locations/houhai_lanterns.webp",
+          "goal": "Find out where the staff went.",
+          "how": "Ask all three. Their words go in your notes.",
+          "guide": "Talk to a person.",
+          "questions": [
+            {
+              "id": "who",
+              "text": "Who took the dragon staff?"
+            },
+            {
+              "id": "where",
+              "text": "Where did he take it?"
+            },
+            {
+              "id": "after",
+              "text": "What happened after that?"
+            }
+          ],
+          "witnesses": [
+            {
+              "id": "bao",
+              "name": "Bao",
+              "title": "THE STUDENT",
+              "portrait": "assets/seasons/season_09_beijing/characters/bao_base.webp",
+              "description": "a shy boy in a white practice shirt",
+              "greeting": "Teacher is getting ready. I'm worried.",
+              "answers": {
+                "who": {
+                  "line": "The Monkey King. He grabbed it in the fireworks.",
+                  "thing": "the Monkey King"
+                },
+                "where": {
+                  "line": "Into the red tent behind the stage.",
+                  "thing": "into the red tent"
+                },
+                "after": {
+                  "line": "I didn't see. I went to warm my hands.",
+                  "thing": "he did not see"
+                }
+              }
+            },
+            {
+              "id": "doudou",
+              "name": "Dou Dou",
+              "title": "THE PANDA FAN",
+              "portrait": "assets/seasons/season_09_beijing/characters/doudou_base.webp",
+              "description": "a girl in a panda hat",
+              "greeting": "I'm filming the lanterns! Hi again!",
+              "answers": {
+                "who": {
+                  "line": "The Monkey King! I filmed his feathers!",
+                  "thing": "the Monkey King"
+                },
+                "where": {
+                  "line": "Into the red tent. Right behind the stage!",
+                  "thing": "into the red tent"
+                },
+                "after": {
+                  "line": "He came out again with no staff!",
+                  "thing": "he came out with no staff"
+                }
+              }
+            },
+            {
+              "id": "tao",
+              "name": "Tao",
+              "title": "THE LION DANCER",
+              "portrait": "assets/seasons/season_09_beijing/characters/tao_base.webp",
+              "description": "a young man with a green scarf",
+              "greeting": "Want some tangyuan? They're sweet!",
+              "answers": {
+                "who": {
+                  "line": "I was looking at the fireworks.",
+                  "thing": "he watched the fireworks"
+                },
+                "where": {
+                  "line": "Maybe to the bridge? I'm not sure.",
+                  "thing": "maybe the bridge"
+                },
+                "after": {
+                  "line": "I ate four tangyuan!",
+                  "thing": "he ate tangyuan"
+                }
+              }
+            }
+          ],
+          "deduction": {
+            "topic": "where",
+            "pair": [
+              "bao.where",
+              "doudou.where"
+            ],
+            "then": [
+              "doudou.after"
+            ],
+            "askLine": "Ask a question.",
+            "anotherLine": "Ask another person.",
+            "readyLine": "Compare two answers.",
+            "compareGoal": "Find two people who agree about the staff.",
+            "compareHow": "Tap two answers to check them.",
+            "matchLine": "Both say: into the red tent.",
+            "offTopicLine": "Look for answers to the same question.",
+            "checkLine": "Where did the staff go? Look for it.",
+            "differentLine": "Those two answers do not match.",
+            "retryLine": "Try another pair.",
+            "thenGoal": "What happened next? Find out.",
+            "thenHow": "Ask Dou Dou.",
+            "doneLine": "Into the red tent. He came out with no staff.",
+            "notesLine": "All the answers are written down."
+          }
+        },
+        "talk": {
+          "speaker": "li_mei",
+          "portrait": "assets/seasons/season_09_beijing/characters/mei_base.webp",
+          "goal": "Find the staff.",
+          "before": {
+            "lines": [
+              {
+                "by": "speaker",
+                "text": "He did the same trick again!"
+              },
+              {
+                "by": "speaker",
+                "text": "Everyone looked up, and the staff was gone."
+              },
+              {
+                "by": "detective",
+                "text": "Someone must have seen him."
+              }
+            ]
+          }
+        },
+        "discovery": {
+          "type": "newLead",
+          "title": "THE RED TENT",
+          "detail": "The staff is in the tent. Quick, before the show!"
+        }
+      }
+    },
+    {
+      "missionId": "s9_ep11_m3",
+      "slot": "m3",
+      "placeId": "s9_beijing.lantern_tent",
+      "puzzle": {
+        "paletteId": "dark_room_search",
+        "surface": "mission",
+        "engineTable": "investigations",
+        "missionType": "multipleChoice",
+        "answerSpec": {
+          "answer": "case",
+          "options": [
+            {
+              "id": "case",
+              "label": "The long case under the bench"
+            },
+            {
+              "id": "coat",
+              "label": "The coat on the costume rail",
+              "feedback": "Its pockets are empty. Where is the staff?"
+            },
+            {
+              "id": "tea",
+              "label": "The thermos next to the mirror",
+              "feedback": "Just honey tea for his voice."
+            },
+            {
+              "id": "ticket",
+              "label": "The ticket on the stool",
+              "feedback": "The ticket says when, not where the seal is."
+            }
+          ]
+        },
+        "assetNeeds": [
+          "s9_beijing.asset.c11_tent_search",
+          "s9_beijing.asset.c11_find_case",
+          "s9_beijing.asset.c11_find_coat",
+          "s9_beijing.asset.c11_find_tea",
+          "s9_beijing.asset.c11_find_ticket"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "A search (InvestigationScene) of the red tent by Bao's words (under, on, next to). The long case holds the dragon staff; Case 10 found the seal is inside its gold cap (said again by Mei). The ticket is for the 10 PM train.",
+          "Find pixels are planned (1024 square before trimming): measure after the cut-outs are made."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s9_ep11_c2",
+          "use": "textMention",
+          "note": "The staff is in the red tent."
+        },
+        {
+          "ref": "s9_ep10_c2",
+          "use": "answerDerivation",
+          "note": "The seal is inside the gold cap of the staff."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s9_ep11_c3",
+        "evidence": "s9_ep11_e3"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "application",
+        "objective": "바오의 말(His long case is under the bench.)을 읽고 네 물건을 찾은 뒤, 봉이 든 긴 상자를 고른다.",
+        "skill": "grammarInContext",
+        "expressions": [
+          "under the bench",
+          "on the costume rail",
+          "next to the mirror",
+          "on the stool"
+        ]
+      },
+      "play": {
+        "title": "Inside the Red Tent",
+        "location": "THE RED TENT",
+        "story": [
+          "Red light fills the little tent.",
+          "Outside, the crowd claps and cheers.",
+          "Bao whispers through the flap."
+        ],
+        "letterIntro": "Bao whispers:",
+        "letter": "BAO'S WORDS\nTeacher's long case is under the bench.\nHis winter coat is on the costume rail.\nHis honey tea is next to the mirror.\nHis train ticket is on the stool.",
+        "question": "Which find hides the seal?",
+        "hints": [
+          "Find all four things in Bao's words.",
+          "The seal is in the gold cap of the staff. Where is the staff?"
+        ],
+        "successMessage": "The long case! The seal is in the gold cap!",
+        "transition": [
+          "You turn the gold cap. It opens.",
+          "Inside sits a small green seal with a dragon.",
+          "The tent flap opens behind you."
+        ],
+        "mapX": 0.38,
+        "mapY": 0.22,
+        "clue": {
+          "title": "The Seal in the Cap",
+          "value": "THE GOLD CAP TURNS · THE SEAL IS INSIDE",
+          "note": "A green jade seal sits inside the gold cap.",
+          "symbol": "seal"
+        },
+        "evidence": {
+          "name": "The Seal from the Staff",
+          "icon": "seal",
+          "description": "A small green jade seal with a dragon, found in the gold cap.",
+          "inscription": "Is it the real one?"
+        },
+        "search": {
+          "picture": {
+            "file": "assets/seasons/season_09_beijing/cases/case_11/tent_search.webp",
+            "pixels": {
+              "width": 1536,
+              "height": 1024
+            }
+          },
+          "task": "Find the four things in Bao's words.",
+          "documentTitle": "BAO'S WORDS",
+          "missLine": "Nothing here. Read Bao's words again.",
+          "doneLine": "All four things are found!",
+          "arrival": [
+            "Lanterns sway as you step in.",
+            "A mirror shines in the red light."
+          ],
+          "guideAt": [
+            1075,
+            942
+          ],
+          "finds": [
+            {
+              "id": "case",
+              "name": "The long case",
+              "title": "A LONG CASE",
+              "reportLine": "Teacher's long case is under the bench.",
+              "spot": "Under the bench",
+              "areas": [
+                [
+                  184,
+                  768,
+                  584,
+                  942
+                ]
+              ],
+              "foundLine": "A long case. The dragon staff is inside!",
+              "picture": {
+                "file": "assets/seasons/season_09_beijing/cases/case_11/find_case.webp",
+                "pixels": {
+                  "width": 1024,
+                  "height": 1024
+                }
+              },
+              "at": [
+                384,
+                850
+              ],
+              "width": 380
+            },
+            {
+              "id": "coat",
+              "name": "The winter coat",
+              "title": "A WINTER COAT",
+              "reportLine": "His winter coat is on the costume rail.",
+              "spot": "On the costume rail",
+              "areas": [
+                [
+                  154,
+                  123,
+                  430,
+                  410
+                ]
+              ],
+              "foundLine": "A winter coat. Its pockets are empty.",
+              "picture": {
+                "file": "assets/seasons/season_09_beijing/cases/case_11/find_coat.webp",
+                "pixels": {
+                  "width": 1024,
+                  "height": 1024
+                }
+              },
+              "at": [
+                292,
+                266
+              ],
+              "width": 200
+            },
+            {
+              "id": "tea",
+              "name": "The thermos",
+              "title": "HONEY TEA",
+              "reportLine": "His honey tea is next to the mirror.",
+              "spot": "Next to the mirror",
+              "areas": [
+                [
+                  1321,
+                  358,
+                  1490,
+                  563
+                ]
+              ],
+              "foundLine": "Honey tea, still warm.",
+              "picture": {
+                "file": "assets/seasons/season_09_beijing/cases/case_11/find_tea.webp",
+                "pixels": {
+                  "width": 1024,
+                  "height": 1024
+                }
+              },
+              "at": [
+                1398,
+                461
+              ],
+              "width": 130
+            },
+            {
+              "id": "ticket",
+              "name": "The ticket",
+              "title": "A TRAIN TICKET",
+              "reportLine": "His train ticket is on the stool.",
+              "spot": "On the stool",
+              "areas": [
+                [
+                  707,
+                  614,
+                  876,
+                  717
+                ]
+              ],
+              "foundLine": "A train ticket. 10 PM tonight!",
+              "picture": {
+                "file": "assets/seasons/season_09_beijing/cases/case_11/find_ticket.webp",
+                "pixels": {
+                  "width": 1024,
+                  "height": 1024
+                }
+              },
+              "at": [
+                783,
+                666
+              ],
+              "width": 140
+            }
+          ],
+          "spots": [
+            {
+              "label": "The bench",
+              "areas": [
+                [
+                  154,
+                  563,
+                  614,
+                  717
+                ]
+              ],
+              "line": "The bench. The case is UNDER it."
+            },
+            {
+              "label": "The costumes",
+              "areas": [
+                [
+                  553,
+                  82,
+                  845,
+                  410
+                ]
+              ],
+              "line": "Costumes. The coat is ON the rail, at the end."
+            },
+            {
+              "label": "The mirror",
+              "areas": [
+                [
+                  922,
+                  256,
+                  1306,
+                  563
+                ]
+              ],
+              "line": "A mirror. The tea is NEXT TO it."
+            },
+            {
+              "label": "The stool's legs",
+              "areas": [
+                [
+                  691,
+                  737,
+                  891,
+                  942
+                ]
+              ],
+              "line": "The stool. The ticket is ON it."
+            }
+          ],
+          "opening": [
+            20,
+            20,
+            1516,
+            1004
+          ],
+          "inside": [
+            10,
+            10,
+            1526,
+            1014
+          ],
+          "startLabel": "SEARCH THE TENT"
+        },
+        "talk": {
+          "speaker": "li_mei",
+          "portrait": "assets/seasons/season_09_beijing/characters/mei_base.webp",
+          "goal": "Find the seal.",
+          "before": {
+            "lines": [
+              {
+                "by": "speaker",
+                "text": "Remember the Echo Wall."
+              },
+              {
+                "by": "speaker",
+                "text": "The seal is in the gold cap."
+              },
+              {
+                "by": "detective",
+                "text": "Then I must find the staff."
+              }
+            ]
+          }
+        },
+        "discovery": {
+          "type": "evidenceFound",
+          "title": "THE SEAL IN THE CAP",
+          "detail": "A green seal with a dragon, inside the gold cap!",
+          "showEvidence": true
+        }
+      }
+    }
+  ],
+  "final": {
+    "missionId": "s9_ep11_final",
+    "slot": "final",
+    "placeId": "s9_beijing.lantern_tent",
+    "puzzle": {
+      "paletteId": "evidence_talk",
+      "surface": "finalMission",
+      "engineTable": "talks",
+      "missionType": "examine",
+      "answerSpec": {
+        "answer": "confess"
+      },
+      "assetNeeds": [
+        "s9_beijing.asset.lantern_tent",
+        "s9_beijing.asset.char_song_base"
+      ],
+      "status": "awaitingAssets",
+      "notes": [
+        "The culprit is caught (Case 11): Song comes in. He asks what you have (show The Seal from the Staff, e3) and who says he put it there (show The Red Tent, e2: Bao and Dou Dou saw him). He tells the truth and why: an old photo showed a man of his family carving the seal; he thought it should be his family's.",
+        "11→12: Song misses his train; Lin asks everyone to the Palace Museum tomorrow, where two families must see an old record."
+      ]
+    },
+    "clueInputs": [
+      {
+        "ref": "s9_ep11_e3",
+        "use": "talkPresent",
+        "note": "Shown for 'What do you have there?'"
+      },
+      {
+        "ref": "s9_ep11_e2",
+        "use": "talkPresent",
+        "note": "Shown for 'Who says I put it there?'"
+      },
+      {
+        "ref": "s9_ep11_c3",
+        "use": "textMention",
+        "note": "The seal was in the gold cap."
+      }
+    ],
+    "clueOutputs": {
+      "evidence": "s9_ep11_e4"
+    },
+    "learning": {
+      "dependency": "essential",
+      "level": "comprehension",
+      "objective": "송 원의 질문에 맞는 증거를 보여 주고, 그가 도장을 가져간 이유(I thought the seal should be ours.)를 듣는다.",
+      "skill": "sentenceMeaning",
+      "expressions": [
+        "I thought",
+        "it was wrong",
+        "I made a copy"
+      ]
+    },
+    "play": {
+      "title": "The Monkey King Unmasked",
+      "location": "THE RED TENT",
+      "story": [
+        "Song stands at the tent door.",
+        "His face is painted gold, like the Monkey King.",
+        "He sees the seal in your hand."
+      ],
+      "letterIntro": "Song says:",
+      "letter": "So. You found it.\nShow me what you have.\nThen I will tell you everything.",
+      "question": "Why did Song take the seal?",
+      "hints": [
+        "First show the seal from the staff.",
+        "Then show the card about the red tent."
+      ],
+      "successMessage": "Song tells the truth!",
+      "transition": [
+        "Song does not take his train.",
+        "Lin Fang runs in, out of breath.",
+        "\"Come to the Palace Museum tomorrow, all of you.\""
+      ],
+      "orderFeedback": "Song asks what you have first.",
+      "mapX": 0.38,
+      "mapY": 0.22,
+      "evidence": {
+        "name": "Song Tells the Truth",
+        "icon": "mask",
+        "description": "Song took the seal at 7:30 and hid it in his staff.",
+        "inscription": "He thought it was his family's."
+      },
+      "interview": {
+        "speaker": "song_wen",
+        "portrait": "assets/seasons/season_09_beijing/characters/song_base.webp",
+        "goal": "Hear the truth from Song.",
+        "opening": [
+          {
+            "by": "speaker",
+            "text": "Ah, young detective. You found my staff."
+          },
+          {
+            "by": "detective",
+            "text": "Look what was in your staff, Song."
+          }
+        ],
+        "questions": [
+          {
+            "id": "why",
+            "text": "Why did you take it, Song?",
+            "lines": [
+              {
+                "by": "speaker",
+                "text": "Long ago, a man from my family carved it."
+              },
+              {
+                "by": "speaker",
+                "text": "I saw him in an old photo."
+              },
+              {
+                "by": "speaker",
+                "text": "I thought, \"The seal should be ours.\""
+              },
+              {
+                "by": "speaker",
+                "text": "So I took it. I put a copy in Tao's lion."
+              },
+              {
+                "by": "speaker",
+                "text": "Tao did nothing wrong. I am truly sorry."
+              },
+              {
+                "by": "detective",
+                "text": "Then come and tell Grandma Wang."
+              }
+            ],
+            "requires": [
+              "p_seal",
+              "p_tent"
+            ]
+          }
+        ],
+        "presents": [
+          {
+            "id": "p_seal",
+            "prompt": "Song asks: \"What do you have there?\"",
+            "accepted": [
+              "s9_ep11_e3"
+            ],
+            "lines": [
+              {
+                "by": "detective",
+                "text": "Grandma's seal, from your staff's gold cap."
+              },
+              {
+                "by": "speaker",
+                "text": "...I see."
+              }
+            ],
+            "miss": "That card is not the seal.",
+            "offered": [
+              "s9_ep11_e1",
+              "s9_ep11_e3",
+              "s9_ep11_e2"
+            ],
+            "tell": "Which card is the seal from the staff?",
+            "litAfter": 3
+          },
+          {
+            "id": "p_tent",
+            "prompt": "Song asks: \"Who says I put it here?\"",
+            "accepted": [
+              "s9_ep11_e2"
+            ],
+            "lines": [
+              {
+                "by": "detective",
+                "text": "Bao and Dou Dou saw you bring the staff in."
+              },
+              {
+                "by": "speaker",
+                "text": "My own student..."
+              }
+            ],
+            "miss": "That card is not about the tent.",
+            "offered": [
+              "s9_ep11_e1",
+              "s9_ep11_e2"
+            ],
+            "tell": "Which card is about the red tent?",
+            "litAfter": 2,
+            "requires": [
+              "p_seal"
+            ]
+          }
+        ],
+        "finishWhen": [
+          "p_seal",
+          "p_tent",
+          "why"
+        ],
+        "finishLabel": "HEAR SONG'S TRUTH"
+      },
+      "ending": [
+        {
+          "by": "speaker",
+          "text": "I am sorry, Grandma Wang.",
+          "speaker": "song_wen",
+          "portrait": "assets/seasons/season_09_beijing/characters/song_base.webp"
+        },
+        {
+          "by": "speaker",
+          "text": "Oh, Song. Why didn't you just ask me?",
+          "speaker": "wang_nainai",
+          "portrait": "assets/seasons/season_09_beijing/characters/nainai_base.webp"
+        },
+        {
+          "by": "detective",
+          "text": "The seal was in your staff from the start.",
+          "evidence": "s9_ep11_e4"
+        },
+        {
+          "by": "speaker",
+          "text": "Teacher... why?",
+          "speaker": "xiao_bao",
+          "portrait": "assets/seasons/season_09_beijing/characters/bao_base.webp"
+        },
+        {
+          "by": "narrator",
+          "text": "Is this the real seal at last?"
+        }
+      ]
+    }
+  },
+  "hook": "Lantern riddles, fireworks, and a golden staff!",
+  "learningGoal": {
+    "title": "Riddles, agreeing answers, where things are",
+    "titleKo": "수수께끼 읽기·같은 진술 찾기·위치 표현"
+  },
+  "play": {
+    "objectives": [
+      "Solve Grandma's lantern riddle.",
+      "Find where the staff went.",
+      "Search the red tent.",
+      "Hear the truth from Song."
+    ],
+    "intro": [
+      "The fifteenth day: the Lantern Festival!",
+      "Red lanterns glow all round Houhai Lake.",
+      "People eat sweet tangyuan and guess riddles.",
+      "Song's show starts at 8 PM.",
+      "His train leaves at 10."
+    ],
+    "caseSummary": "In the fireworks, the Monkey King took the dragon staff. He took it into the red tent. The seal was inside its gold cap. Song told the truth. He thought the seal should be his family's.",
+    "place": "HOUHAI LAKE",
+    "keyWords": [
+      "lantern",
+      "riddle",
+      "tent",
+      "staff",
+      "truth"
+    ],
+    "glossary": {
+      "agree": "의견이 같다",
+      "bang": "쾅(하는 소리); 쾅 하다",
+      "bench": "긴 의자",
+      "blame": "탓하다, 의심하다",
+      "breath": "숨",
+      "bridge": "다리",
+      "burst": "터지다",
+      "cap": "뚜껑, 덮개",
+      "card": "카드",
+      "carve": "새기다, 조각하다",
+      "case": "사건; 상자, 진열장",
+      "check": "확인하다",
+      "cheer": "환호하다",
+      "clap": "박수 치다",
+      "coat": "외투",
+      "compare": "비교하다",
+      "copy": "복제품, 가짜; 베끼다",
+      "costume": "의상",
+      "crowd": "사람들, 관중",
+      "dancer": "춤추는 사람",
+      "describe": "묘사하다",
+      "detective": "탐정",
+      "dragon": "용",
+      "drift": "떠다니다",
+      "echo": "메아리",
+      "empty": "빈",
+      "face": "얼굴",
+      "family": "가족",
+      "fan": "부채; 팬",
+      "feather": "깃털",
+      "festival": "축제(Lantern Festival 정월 대보름 등불 축제)",
+      "fifteenth": "열다섯 번째의",
+      "film": "촬영하다",
+      "filmed": "촬영했다",
+      "fireworks": "불꽃놀이",
+      "flap": "천막 문",
+      "frozen": "얼어붙은",
+      "glide": "미끄러지듯 가다",
+      "glow": "빛나다",
+      "gold": "금; 금색",
+      "golden": "금빛의",
+      "gone": "사라진",
+      "grabbed": "움켜잡았다",
+      "guess": "맞히다",
+      "happened": "일어났다",
+      "hat": "모자",
+      "hide": "숨기다, 숨다",
+      "honey": "꿀",
+      "houhai": "허우하이(베이징의 호수)",
+      "hundreds": "수백",
+      "ice": "얼음",
+      "jade": "옥(초록빛 보석 돌)",
+      "king": "왕",
+      "lake": "호수",
+      "lantern": "등, 등롱",
+      "leaves": "떠나다; 잎들",
+      "lion": "사자(사자춤의 사자)",
+      "match": "맞다, 일치하다",
+      "mirror": "거울",
+      "monkey": "원숭이(Monkey King 손오공)",
+      "moon": "달",
+      "museum": "박물관",
+      "note": "쪽지, 메모",
+      "ours": "우리 것",
+      "painted": "그림을 그린, 칠한",
+      "pair": "짝, 한 쌍",
+      "palace": "궁전",
+      "panda": "판다",
+      "photo": "사진",
+      "plain": "무늬 없는",
+      "pocket": "주머니",
+      "pot": "통, 냄비",
+      "practice": "연습",
+      "prop": "소품",
+      "rack": "걸이, 선반",
+      "rail": "봉, 걸이대",
+      "real": "진짜의",
+      "remember": "기억하다",
+      "riddle": "수수께끼",
+      "riddles": "수수께끼들",
+      "saw": "보았다(see의 과거)",
+      "scarf": "목도리",
+      "seal": "도장",
+      "search": "찾다, 수색하다",
+      "shirt": "셔츠",
+      "show": "공연; 보여 주다",
+      "shy": "수줍은",
+      "skater": "스케이트 타는 사람",
+      "slip": "쪽지, 전표(order slip 주문서)",
+      "smoke": "연기",
+      "solve": "풀다",
+      "spin": "돌리다",
+      "staff": "봉, 막대(손오공의 여의봉)",
+      "stage": "무대",
+      "step": "계단",
+      "stone": "돌",
+      "stool": "등받이 없는 의자",
+      "student": "학생",
+      "sway": "흔들리다",
+      "sweet": "달콤한",
+      "tangyuan": "탕위안(대보름에 먹는 달콤한 찹쌀 경단)",
+      "tea": "차",
+      "teacher": "선생님",
+      "tent": "천막",
+      "thermos": "보온병",
+      "thought": "생각했다(think의 과거)",
+      "ticket": "표",
+      "tip": "끝",
+      "tonight": "오늘 밤",
+      "train": "기차",
+      "trick": "속임수",
+      "truth": "진실",
+      "unmasked": "가면이 벗겨진",
+      "voice": "목소리",
+      "wall": "벽, 성벽(Great Wall 만리장성)",
+      "warm": "따뜻한",
+      "warming": "데우는",
+      "whisper": "속삭이다; 속삭임",
+      "winter": "겨울",
+      "wood": "나무, 목재",
+      "wooden": "나무로 된",
+      "worried": "걱정하는",
+      "written": "쓰인(write의 과거분사)"
+    }
+  },
+  "notes": [
+    "Season 9 Case 11 (planned, not generated). The culprit is caught: the seal is found in the staff and Song tells the truth.",
+    "Gives c1 THE STAFF WITH THE DRAGON CAP, c2 INTO THE RED TENT, c3 THE SEAL IN THE CAP; e1 Grandma's Riddle Lantern, e2 The Red Tent, e3 The Seal from the Staff, e4 Song Tells the Truth.",
+    "Chinese culture: the Lantern Festival (the fifteenth day), lantern riddles, tangyuan, fireworks, skating on frozen Houhai."
+  ]
+}

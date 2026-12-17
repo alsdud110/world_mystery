@@ -24,7 +24,7 @@ import 'package:world_mystery/features/season/season_overview.dart';
 import '../full_playthrough_test.dart' show reveal, tapText, wait;
 import '../helpers.dart';
 import '../mission_play.dart';
-import 's9_ep03_test.dart' show hearAndCompare;
+import 's99_ep03_test.dart' show hearAndCompare;
 import 'sandbox_play.dart';
 import 'single_case.dart' show CasePlayer;
 import '../reading_finders.dart';

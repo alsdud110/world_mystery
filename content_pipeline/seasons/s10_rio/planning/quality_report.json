@@ -1,0 +1,2204 @@
+{
+  "schemaVersion": 1,
+  "seasonId": "s10_rio",
+  "tool": "tool/season_planner/plan_season.dart check",
+  "counts": {
+    "ERROR": 0,
+    "WARNING": 74,
+    "INFO": 228
+  },
+  "summary": {
+    "bible": {
+      "characters": 7,
+      "locations": 11,
+      "mysteryQuestions": 11,
+      "clueThreads": 61,
+      "longRangeThreads": 0,
+      "englishReviews": 12
+    },
+    "assets": {
+      "total": 164,
+      "byType": {
+        "cover": 1,
+        "map": 1,
+        "prologue": 1,
+        "place": 21,
+        "scene": 41,
+        "character": 21,
+        "object": 60,
+        "document": 18
+      },
+      "backgrounds": 65,
+      "characters": 21,
+      "objects": 78,
+      "reusedAcrossCases": 29,
+      "planned": 164,
+      "generated": 0,
+      "shownBySeasonPlaces": 21,
+      "model": "gpt-image-2",
+      "quality": "medium",
+      "estimatedUsd": 14.21684,
+      "estimateNote": "List prices of 2026-10-29 (image_pricing.dart), an estimate before any call, each reference picture priced as 8000 image input tokens; nothing was sent."
+    },
+    "generator": {
+      "run": true,
+      "compatible": true,
+      "blockedByPictures": 137,
+      "otherFailures": 0
+    },
+    "cases": 12,
+    "plannedCases": 12,
+    "acts": 3,
+    "missions": 36,
+    "finals": 12,
+    "puzzlesByKind": {
+      "picture_choice": 8,
+      "lens_inspect_word": 1,
+      "witness_compare": 8,
+      "order_sequence": 4,
+      "spot_difference": 1,
+      "scene_explore_choose": 7,
+      "dark_room_search": 4,
+      "text_choice": 3,
+      "timeline_board": 1,
+      "evidence_talk": 5,
+      "number_entry": 2,
+      "record_mismatch": 1,
+      "letter_tile_lock": 2,
+      "trace_deduction": 1
+    },
+    "puzzlesOnPictures": 36,
+    "finalsByKind": {
+      "order_sequence": 1,
+      "picture_choice": 3,
+      "text_choice": 3,
+      "evidence_talk": 2,
+      "letter_tile_lock": 2,
+      "number_entry": 1
+    },
+    "crossCaseClueInputs": 36,
+    "recallSteps": 0,
+    "evidenceLinks": 0,
+    "characters": 7,
+    "locations": 11,
+    "places": 21,
+    "picturesPending": 137,
+    "apiCalls": 0
+  },
+  "findings": [
+    {
+      "level": "WARNING",
+      "code": "repeated_in_case",
+      "where": "cases/s10_ep09",
+      "source": "plan",
+      "message": "puzzles [repeated_in_case] $.final.puzzle.paletteId: picture_choice again (also at $.missions[2].puzzle)"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s10_ep01 $.missions[0].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s10_ep01_e1 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s10_ep01 $.missions[1].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s10_ep01_e2 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s10_ep02 $.missions[0].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s10_ep02_e1 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s10_ep02 $.missions[2].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s10_ep02_e3 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s10_ep03 $.missions[0].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s10_ep03_e1 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s10_ep03 $.missions[1].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s10_ep03_e2 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s10_ep03 $.missions[2].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s10_ep03_e3 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s10_ep04 $.missions[2].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s10_ep04_e3 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s10_ep05 $.missions[0].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s10_ep05_e1 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s10_ep05 $.missions[2].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s10_ep05_e3 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s10_ep07 $.missions[0].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s10_ep07_e1 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s10_ep08 $.missions[0].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s10_ep08_e1 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s10_ep08 $.missions[1].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s10_ep08_e2 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s10_ep08 $.missions[2].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s10_ep08_e3 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s10_ep09 $.missions[0].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s10_ep09_e1 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s10_ep09 $.missions[1].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s10_ep09_e2 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s10_ep09 $.missions[2].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s10_ep09_e3 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s10_ep10 $.missions[2].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s10_ep10_e3 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s10_ep11 $.missions[1].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s10_ep11_e2 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s10_ep12 $.missions[0].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s10_ep12_e1 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s10_ep12 $.missions[1].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s10_ep12_e2 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s10_ep12 $.missions[2].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s10_ep12_e3 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "late_diversity_drop",
+      "where": "act3",
+      "source": "plan",
+      "message": "9 kinds of palette puzzle, fewer than act2's 10"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "season.plan.json $.places[0].file",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/locations/sugarloaf_summit.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "season.plan.json $.places[1].file",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/locations/urca_terrace.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "season.plan.json $.places[2].file",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/locations/saara_street.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "season.plan.json $.places[3].file",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/locations/casa_folia.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "season.plan.json $.places[4].file",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/locations/school_hall.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "season.plan.json $.places[5].file",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/locations/costume_room.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "season.plan.json $.places[6].file",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/locations/copacabana_promenade.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "season.plan.json $.places[7].file",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/locations/tia_lu_kiosk.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "season.plan.json $.places[8].file",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/locations/ipanema_post9.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "season.plan.json $.places[9].file",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/locations/arpoador_rock.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "season.plan.json $.places[10].file",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/locations/selaron_steps.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "season.plan.json $.places[11].file",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/locations/santa_teresa_tram.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "season.plan.json $.places[12].file",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/locations/leo_studio.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "season.plan.json $.places[13].file",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/locations/tijuca_train.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "season.plan.json $.places[14].file",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/locations/redeemer_terrace.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "season.plan.json $.places[15].file",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/locations/royal_palms.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "season.plan.json $.places[16].file",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/locations/lily_pond.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "season.plan.json $.places[17].file",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/locations/maracana_gate.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "season.plan.json $.places[18].file",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/locations/maracana_bag_room.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "season.plan.json $.places[19].file",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/locations/sambadrome_floats.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "season.plan.json $.places[20].file",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/locations/sambadrome_avenue.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep01 $.missions[0].puzzle.answerSpec.options[0].picture",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/cases/case_01/flag_heart_top.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep01 $.missions[0].puzzle.answerSpec.options[1].picture",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/cases/case_01/flag_no_wave.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep01 $.missions[0].puzzle.answerSpec.options[2].picture",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/objects/golden_star_flag.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep01 $.missions[0].puzzle.answerSpec.options[3].picture",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/cases/case_01/flag_no_heart.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s10_ep01 $.missions[0].play.talk.portrait",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/characters/celeste_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep01 $.missions[1].play.inspect.picture.file",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/cases/case_01/summit_table.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s10_ep01 $.missions[1].play.talk.portrait",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/characters/bia_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep01 $.missions[2].play.dialogue.background",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/locations/sugarloaf_summit.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep01 $.missions[2].play.dialogue.witnesses[0].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/characters/celeste_base.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep01 $.missions[2].play.dialogue.witnesses[1].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/characters/tiao_base.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep01 $.missions[2].play.dialogue.witnesses[2].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/characters/leo_base.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s10_ep01 $.final.play.ending[0].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/characters/celeste_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s10_ep01 $.final.play.ending[2].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/characters/leo_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s10_ep01 $.final.play.ending[3].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/characters/kaua_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s10_ep01 $.final.play.ending[4].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/characters/duda_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep02 $.missions[0].play.compare.before.file",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/cases/case_02/photo_0936.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep02 $.missions[0].play.compare.after.file",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/cases/case_02/photo_0946.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s10_ep02 $.missions[0].play.talk.portrait",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/characters/kaua_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep02 $.missions[1].play.explore.picture.file",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/cases/case_02/terrace_explore.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep02 $.missions[1].play.explore.choices[0].picture",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/cases/case_02/shop_moon.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep02 $.missions[1].play.explore.choices[1].picture",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/cases/case_02/shop_sun.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep02 $.missions[1].play.explore.choices[2].picture",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/cases/case_02/shop_fan.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s10_ep02 $.missions[1].play.talk.portrait",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/characters/duda_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep02 $.missions[2].play.dialogue.background",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/locations/urca_terrace.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep02 $.missions[2].play.dialogue.witnesses[0].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/characters/ze_base.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep02 $.missions[2].play.dialogue.witnesses[1].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/characters/paulo_base.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep02 $.missions[2].play.dialogue.witnesses[2].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/characters/kaua_base.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep02 $.final.puzzle.answerSpec.options[0].picture",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/cases/case_02/what_marmoset.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep02 $.final.puzzle.answerSpec.options[1].picture",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/cases/case_02/what_open.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep02 $.final.puzzle.answerSpec.options[2].picture",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/objects/swap.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep02 $.final.puzzle.answerSpec.options[3].picture",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/cases/case_02/what_wind.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s10_ep02 $.final.play.ending[0].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/characters/tiao_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s10_ep02 $.final.play.ending[1].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/characters/celeste_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s10_ep02 $.final.play.ending[3].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/characters/leo_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s10_ep02 $.final.play.ending[4].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/characters/duda_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep03 $.missions[0].play.search.picture.file",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/cases/case_03/storeroom.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep03 $.missions[0].play.search.finds[0].picture.file",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/cases/case_03/find_tube.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep03 $.missions[0].play.search.finds[1].picture.file",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/cases/case_03/find_tin.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep03 $.missions[0].play.search.finds[2].picture.file",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/cases/case_03/find_book.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s10_ep03 $.missions[0].play.talk.portrait",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/characters/duda_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep03 $.missions[1].play.dialogue.background",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/locations/casa_folia.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep03 $.missions[1].play.dialogue.witnesses[0].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/characters/rita_base.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep03 $.missions[1].play.dialogue.witnesses[1].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/characters/davi_base.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep03 $.missions[1].play.dialogue.witnesses[2].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/characters/neide_base.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep03 $.missions[2].puzzle.answerSpec.options[0].picture",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/cases/case_03/card_crown.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep03 $.missions[2].puzzle.answerSpec.options[1].picture",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/cases/case_03/card_silver.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep03 $.missions[2].puzzle.answerSpec.options[2].picture",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/objects/school_card.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep03 $.missions[2].puzzle.answerSpec.options[3].picture",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/cases/case_03/card_shell.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s10_ep03 $.missions[2].play.talk.portrait",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/characters/duda_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s10_ep03 $.final.play.ending[0].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/characters/celeste_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s10_ep03 $.final.play.ending[1].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/characters/duda_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s10_ep03 $.final.play.ending[3].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/characters/kaua_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s10_ep03 $.final.play.ending[4].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/characters/celeste_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep04 $.missions[0].play.search.picture.file",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/cases/case_04/costume_search.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep04 $.missions[0].play.search.finds[0].picture.file",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/cases/case_04/empty_box.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep04 $.missions[0].play.search.finds[1].picture.file",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/cases/case_04/find_headscarf.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep04 $.missions[0].play.search.finds[2].picture.file",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/cases/case_04/find_shoes.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep04 $.missions[0].play.search.finds[3].picture.file",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/cases/case_04/find_skirt.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s10_ep04 $.missions[0].play.talk.portrait",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/characters/bia_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep04 $.missions[1].play.dialogue.background",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/locations/school_hall.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep04 $.missions[1].play.dialogue.witnesses[0].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/characters/celeste_base.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep04 $.missions[1].play.dialogue.witnesses[1].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/characters/tiao_base.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep04 $.missions[1].play.dialogue.witnesses[2].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/characters/kaua_base.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep04 $.final.puzzle.answerSpec.options[0].picture",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/characters/celeste_base.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep04 $.final.puzzle.answerSpec.options[1].picture",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/characters/tiao_base.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep04 $.final.puzzle.answerSpec.options[2].picture",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/characters/bia_base.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep04 $.final.puzzle.answerSpec.options[3].picture",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/characters/leo_base.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s10_ep04 $.final.play.ending[0].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/characters/celeste_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s10_ep04 $.final.play.ending[2].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/characters/duda_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s10_ep04 $.final.play.ending[3].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/characters/tiao_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep05 $.missions[0].play.explore.picture.file",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/cases/case_05/promenade_explore.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep05 $.missions[0].play.explore.choices[0].picture",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/cases/case_05/kiosk_coconut.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep05 $.missions[0].play.explore.choices[1].picture",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/cases/case_05/kiosk_spoon.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep05 $.missions[0].play.explore.choices[2].picture",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/cases/case_05/kiosk_bench.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s10_ep05 $.missions[0].play.talk.portrait",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/characters/duda_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s10_ep05 $.missions[1].play.interview.portrait",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/characters/bia_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s10_ep05 $.final.play.ending[0].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/characters/duda_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s10_ep05 $.final.play.ending[2].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/characters/bia_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep06 $.missions[0].play.explore.picture.file",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/cases/case_06/beach_explore.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep06 $.missions[0].play.explore.choices[0].picture",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/cases/case_06/tower_board.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep06 $.missions[0].play.explore.choices[1].picture",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/cases/case_06/tower_board_flag.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep06 $.missions[0].play.explore.choices[2].picture",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/cases/case_06/tower_ring.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s10_ep06 $.missions[0].play.talk.portrait",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/characters/bia_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep06 $.missions[1].play.dialogue.background",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/locations/ipanema_post9.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep06 $.missions[1].play.dialogue.witnesses[0].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/characters/bruno_base.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep06 $.missions[1].play.dialogue.witnesses[1].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/characters/chico_base.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep06 $.missions[1].play.dialogue.witnesses[2].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/characters/kaua_base.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s10_ep06 $.final.play.interview.portrait",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/characters/bia_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s10_ep06 $.final.play.ending[0].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/characters/bia_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s10_ep06 $.final.play.ending[2].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/characters/duda_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s10_ep06 $.final.play.ending[3].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/characters/kaua_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep07 $.missions[0].play.explore.picture.file",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/cases/case_07/steps_explore.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep07 $.missions[0].play.explore.choices[0].picture",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/cases/case_07/step_star.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep07 $.missions[0].play.explore.choices[1].picture",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/cases/case_07/step_sun.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep07 $.missions[0].play.explore.choices[2].picture",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/cases/case_07/step_bluesun.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s10_ep07 $.missions[0].play.talk.portrait",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/characters/duda_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep07 $.missions[1].play.dialogue.background",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/locations/selaron_steps.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep07 $.missions[1].play.dialogue.witnesses[0].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/cases/case_07/graca_base.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep07 $.missions[1].play.dialogue.witnesses[1].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/cases/case_07/beto_base.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep07 $.missions[1].play.dialogue.witnesses[2].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/characters/tiao_base.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep07 $.missions[2].puzzle.answerSpec.options[0].picture",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/cases/case_07/person_tiao.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep07 $.missions[2].puzzle.answerSpec.options[1].picture",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/cases/case_07/person_tourist.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep07 $.missions[2].puzzle.answerSpec.options[2].picture",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/cases/case_07/person_leo.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep07 $.missions[2].puzzle.answerSpec.options[3].picture",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/cases/case_07/person_hat.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s10_ep07 $.missions[2].play.talk.portrait",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/characters/celeste_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s10_ep07 $.final.play.ending[0].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/characters/leo_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s10_ep07 $.final.play.ending[3].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/characters/bia_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s10_ep07 $.final.play.ending[4].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/characters/bia_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s10_ep07 $.final.play.ending[5].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/characters/leo_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s10_ep08 $.missions[0].play.interview.portrait",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/characters/tiao_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep08 $.missions[1].play.search.picture.file",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/cases/case_08/studio_search.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep08 $.missions[1].play.search.finds[0].picture.file",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/cases/case_08/find_receipt.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep08 $.missions[1].play.search.finds[1].picture.file",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/cases/case_08/find_folia_bag.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep08 $.missions[1].play.search.finds[2].picture.file",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/cases/case_08/find_steps_print.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep08 $.missions[1].play.search.finds[3].picture.file",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/cases/case_08/find_sugarloaf_map.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s10_ep08 $.missions[1].play.talk.portrait",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/characters/kaua_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep08 $.missions[2].play.records.first.picture.file",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/cases/case_08/leo_words.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep08 $.missions[2].play.records.second.picture.file",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/cases/case_08/found_notes.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s10_ep08 $.missions[2].play.talk.portrait",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/characters/duda_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s10_ep08 $.final.play.ending[0].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/characters/celeste_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s10_ep08 $.final.play.ending[3].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/characters/duda_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s10_ep08 $.final.play.ending[4].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/characters/bia_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s10_ep08 $.final.play.ending[5].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/characters/tiao_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s10_ep08 $.final.play.ending[6].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/characters/leo_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep09 $.missions[0].play.traces.picture.file",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/cases/case_09/forest_traces.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s10_ep09 $.missions[0].play.talk.portrait",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/characters/ana_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep09 $.missions[1].play.dialogue.background",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/locations/redeemer_terrace.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep09 $.missions[1].play.dialogue.witnesses[0].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/characters/ana_base.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep09 $.missions[1].play.dialogue.witnesses[1].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/cases/case_09/lucio_base.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep09 $.missions[1].play.dialogue.witnesses[2].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/cases/case_09/sofia_base.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep09 $.missions[2].puzzle.answerSpec.options[0].picture",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/cases/case_09/lid_plain.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep09 $.missions[2].puzzle.answerSpec.options[1].picture",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/cases/case_09/lid_heart.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep09 $.missions[2].puzzle.answerSpec.options[2].picture",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/cases/case_09/lid_star.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep09 $.missions[2].puzzle.answerSpec.options[3].picture",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/cases/case_09/lens_cap.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s10_ep09 $.missions[2].play.talk.portrait",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/characters/celeste_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep09 $.final.puzzle.answerSpec.options[0].picture",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/objects/tube_no_sticker.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep09 $.final.puzzle.answerSpec.options[1].picture",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/objects/tube_with_sticker.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep09 $.final.puzzle.answerSpec.options[2].picture",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/objects/practice_flag.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s10_ep09 $.final.play.ending[0].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/characters/celeste_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s10_ep09 $.final.play.ending[1].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/characters/leo_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s10_ep09 $.final.play.ending[2].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/characters/ana_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s10_ep09 $.final.play.ending[4].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/characters/ana_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s10_ep09 $.final.play.ending[5].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/characters/duda_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep10 $.missions[0].play.explore.picture.file",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/cases/case_10/palms_explore.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep10 $.missions[0].play.explore.choices[0].picture",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/cases/case_10/choice_stadium.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep10 $.missions[0].play.explore.choices[1].picture",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/cases/case_10/choice_avenue.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep10 $.missions[0].play.explore.choices[2].picture",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/cases/case_10/choice_court.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s10_ep10 $.missions[0].play.talk.portrait",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/characters/ana_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s10_ep10 $.missions[1].play.interview.portrait",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/characters/ana_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s10_ep10 $.missions[2].play.talk.portrait",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/characters/duda_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s10_ep10 $.final.play.ending[0].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/characters/ana_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s10_ep10 $.final.play.ending[2].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/characters/duda_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep11 $.missions[0].play.explore.picture.file",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/cases/case_11/gate_explore.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep11 $.missions[0].play.explore.choices[0].picture",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/cases/case_11/door_bag.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep11 $.missions[0].play.explore.choices[1].picture",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/cases/case_11/door_ball.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep11 $.missions[0].play.explore.choices[2].picture",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/cases/case_11/door_red.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s10_ep11 $.missions[0].play.talk.portrait",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/characters/celeste_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep11 $.missions[1].play.dialogue.background",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/locations/maracana_bag_room.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep11 $.missions[1].play.dialogue.witnesses[0].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/characters/marta_base.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep11 $.missions[1].play.dialogue.witnesses[1].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/characters/lia_base.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep11 $.missions[1].play.dialogue.witnesses[2].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/characters/sergio_base.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep11 $.missions[2].play.search.picture.file",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/cases/case_11/bag_search.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep11 $.missions[2].play.search.finds[0].picture.file",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/cases/case_11/find_black_bag.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep11 $.missions[2].play.search.finds[1].picture.file",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/cases/case_11/find_drum_case.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep11 $.missions[2].play.search.finds[2].picture.file",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/cases/case_11/find_camera_case.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep11 $.missions[2].play.search.finds[3].picture.file",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/cases/case_11/find_green_bag.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s10_ep11 $.missions[2].play.talk.portrait",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/characters/kaua_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s10_ep11 $.final.play.interview.portrait",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/characters/leo_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s10_ep11 $.final.play.ending[0].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/characters/leo_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s10_ep11 $.final.play.ending[1].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/characters/leo_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s10_ep11 $.final.play.ending[2].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/characters/leo_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s10_ep11 $.final.play.ending[3].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/characters/leo_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s10_ep11 $.final.play.ending[4].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/characters/leo_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s10_ep11 $.final.play.ending[5].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/characters/leo_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s10_ep11 $.final.play.ending[7].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/characters/celeste_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s10_ep11 $.final.play.ending[8].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/characters/leo_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep12 $.missions[0].play.explore.picture.file",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/cases/case_12/floats_explore.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep12 $.missions[0].play.explore.choices[0].picture",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/cases/case_12/float_star_waves.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep12 $.missions[0].play.explore.choices[1].picture",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/cases/case_12/float_star_leaves.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep12 $.missions[0].play.explore.choices[2].picture",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/cases/case_12/float_moon_waves.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s10_ep12 $.missions[0].play.talk.portrait",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/characters/duda_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep12 $.missions[1].puzzle.answerSpec.options[0].picture",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/cases/case_12/flag_heart_top.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep12 $.missions[1].puzzle.answerSpec.options[1].picture",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/cases/case_12/flag_no_wave.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep12 $.missions[1].puzzle.answerSpec.options[2].picture",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/objects/golden_star_flag.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s10_ep12 $.missions[1].puzzle.answerSpec.options[3].picture",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/cases/case_12/flag_no_heart.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s10_ep12 $.missions[1].play.talk.portrait",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/characters/bia_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s10_ep12 $.missions[2].play.talk.portrait",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/characters/tiao_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s10_ep12 $.final.play.ending[0].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/characters/celeste_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s10_ep12 $.final.play.ending[1].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/characters/duda_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s10_ep12 $.final.play.ending[3].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/characters/celeste_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s10_ep12 $.final.play.ending[4].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/characters/bia_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s10_ep12 $.final.play.ending[5].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_10_rio/characters/tiao_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "timeline_reasoning_review",
+      "where": "cases/s10_ep04 s10_ep04_m3",
+      "source": "puzzle",
+      "message": "its one order is checked; whether its words lead a player there is a person's reading (englishReview)"
+    },
+    {
+      "level": "WARNING",
+      "code": "en_repeated",
+      "where": "cases/s10_ep01 $.missions[2].puzzle.answerSpec.options[0].feedback",
+      "source": "englishHeuristic",
+      "message": "\"find two answers that agree.\" 6 times in the season (cases/s10_ep02 $.missions[2].puzzle.answerSpec.options[2].feedback; cases/s10_ep04 $.missions[1].puzzle.answerSpec.options[0].feedback; cases/s10_ep04 $.missions[1].puzzle.answerSpec.options[2].feedback…)"
+    },
+    {
+      "level": "WARNING",
+      "code": "en_repeated",
+      "where": "cases/s10_ep01 $.missions[2].play.letter",
+      "source": "englishHeuristic",
+      "message": "\"ask each person the same questions.\" 8 times in the season (cases/s10_ep02 $.missions[2].play.letter; cases/s10_ep03 $.missions[1].play.letter; cases/s10_ep04 $.missions[1].play.letter…)"
+    },
+    {
+      "level": "WARNING",
+      "code": "en_repeated",
+      "where": "cases/s10_ep01 $.missions[2].play.dialogue.how",
+      "source": "englishHeuristic",
+      "message": "\"their answers go in your notes.\" 8 times in the season (cases/s10_ep02 $.missions[2].play.dialogue.how; cases/s10_ep03 $.missions[1].play.dialogue.how; cases/s10_ep04 $.missions[1].play.dialogue.how…)"
+    },
+    {
+      "level": "WARNING",
+      "code": "en_repeated",
+      "where": "cases/s10_ep01 $.missions[2].play.dialogue.deduction.compareHow",
+      "source": "englishHeuristic",
+      "message": "\"tap two answers to compare them.\" 8 times in the season (cases/s10_ep02 $.missions[2].play.dialogue.deduction.compareHow; cases/s10_ep03 $.missions[1].play.dialogue.deduction.compareHow; cases/s10_ep04 $.missions[1].play.dialogue.deduction.compareHow…)"
+    },
+    {
+      "level": "WARNING",
+      "code": "en_repeated",
+      "where": "cases/s10_ep01 $.missions[2].play.dialogue.deduction.offTopicLine",
+      "source": "englishHeuristic",
+      "message": "\"these answers are not about that.\" 7 times in the season (cases/s10_ep02 $.missions[2].play.dialogue.deduction.offTopicLine; cases/s10_ep03 $.missions[1].play.dialogue.deduction.offTopicLine; cases/s10_ep04 $.missions[1].play.dialogue.deduction.offTopicLine…)"
+    },
+    {
+      "level": "WARNING",
+      "code": "en_repeated",
+      "where": "cases/s10_ep01 $.missions[2].play.dialogue.deduction.differentLine",
+      "source": "englishHeuristic",
+      "message": "\"these two say different things.\" 8 times in the season (cases/s10_ep02 $.missions[2].play.dialogue.deduction.differentLine; cases/s10_ep03 $.missions[1].play.dialogue.deduction.differentLine; cases/s10_ep04 $.missions[1].play.dialogue.deduction.differentLine…)"
+    },
+    {
+      "level": "WARNING",
+      "code": "en_repeated",
+      "where": "cases/s10_ep01 $.missions[2].play.dialogue.deduction.notesLine",
+      "source": "englishHeuristic",
+      "message": "\"your witness notes are ready.\" 8 times in the season (cases/s10_ep02 $.missions[2].play.dialogue.deduction.notesLine; cases/s10_ep03 $.missions[1].play.dialogue.deduction.notesLine; cases/s10_ep04 $.missions[1].play.dialogue.deduction.notesLine…)"
+    },
+    {
+      "level": "WARNING",
+      "code": "en_repeated",
+      "where": "cases/s10_ep05 $.play.caseSummary",
+      "source": "englishHeuristic",
+      "message": "\"the tube was sold at 5:00 pm.\" 4 times in the season (cases/s10_ep05 $.missions[2].play.clue.note; cases/s10_ep06 $.missions[1].play.letter; cases/s10_ep06 $.missions[2].play.transition[1]…)"
+    },
+    {
+      "level": "WARNING",
+      "code": "en_repeated",
+      "where": "cases/s10_ep05 $.missions[1].play.orderFeedback",
+      "source": "englishHeuristic",
+      "message": "\"read her question again.\" 3 times in the season (cases/s10_ep06 $.final.play.orderFeedback; cases/s10_ep10 $.missions[1].play.orderFeedback…)"
+    },
+    {
+      "level": "WARNING",
+      "code": "en_repeated",
+      "where": "cases/s10_ep06 $.missions[1].puzzle.answerSpec.options[1].feedback",
+      "source": "englishHeuristic",
+      "message": "\"find two answers that match.\" 3 times in the season (cases/s10_ep06 $.missions[1].puzzle.answerSpec.options[2].feedback; cases/s10_ep06 $.missions[1].play.letter…)"
+    },
+    {
+      "level": "WARNING",
+      "code": "en_repeated",
+      "where": "cases/s10_ep06 $.missions[1].play.dialogue.questions[2].text",
+      "source": "englishHeuristic",
+      "message": "\"when did the class end?\" 3 times in the season (cases/s10_ep06 $.missions[1].play.dialogue.deduction.thenGoal; cases/s10_ep06 $.missions[2].play.feedback.0500…)"
+    },
+    {
+      "level": "INFO",
+      "code": "english_review",
+      "where": "planning/story_bible.json s10_ep01",
+      "source": "claudeReview",
+      "message": "A1 (ages 7-10): Fits."
+    },
+    {
+      "level": "INFO",
+      "code": "english_review",
+      "where": "planning/story_bible.json s10_ep02",
+      "source": "claudeReview",
+      "message": "A1 (ages 7-10): Fits."
+    },
+    {
+      "level": "INFO",
+      "code": "english_review",
+      "where": "planning/story_bible.json s10_ep03",
+      "source": "claudeReview",
+      "message": "A1 (ages 7-10): Fits."
+    },
+    {
+      "level": "INFO",
+      "code": "english_review",
+      "where": "planning/story_bible.json s10_ep04",
+      "source": "claudeReview",
+      "message": "A1 (ages 7-10): Fits."
+    },
+    {
+      "level": "INFO",
+      "code": "english_review",
+      "where": "planning/story_bible.json s10_ep05",
+      "source": "claudeReview",
+      "message": "A1 (ages 7-10): Fits."
+    },
+    {
+      "level": "INFO",
+      "code": "english_review",
+      "where": "planning/story_bible.json s10_ep06",
+      "source": "claudeReview",
+      "message": "A1 (ages 7-10): Fits."
+    },
+    {
+      "level": "INFO",
+      "code": "english_review",
+      "where": "planning/story_bible.json s10_ep07",
+      "source": "claudeReview",
+      "message": "A1 (ages 7-10): Fits."
+    },
+    {
+      "level": "INFO",
+      "code": "english_review",
+      "where": "planning/story_bible.json s10_ep08",
+      "source": "claudeReview",
+      "message": "A1 (ages 7-10): Fits."
+    },
+    {
+      "level": "INFO",
+      "code": "english_review",
+      "where": "planning/story_bible.json s10_ep09",
+      "source": "claudeReview",
+      "message": "A1 (ages 7-10): Fits."
+    },
+    {
+      "level": "INFO",
+      "code": "english_review",
+      "where": "planning/story_bible.json s10_ep10",
+      "source": "claudeReview",
+      "message": "A1 (ages 7-10): Fits."
+    },
+    {
+      "level": "INFO",
+      "code": "english_review",
+      "where": "planning/story_bible.json s10_ep11",
+      "source": "claudeReview",
+      "message": "A1 (ages 7-10): Fits."
+    },
+    {
+      "level": "INFO",
+      "code": "english_review",
+      "where": "planning/story_bible.json s10_ep12",
+      "source": "claudeReview",
+      "message": "A1 (ages 7-10): Fits."
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s10_rio.asset.tripod_bag",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s10_rio.asset.ev_only_time",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s10_rio.asset.ev_bench_photos",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s10_rio.asset.ev_price_sticker",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s10_rio.asset.ev_kiosk_pad",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s10_rio.asset.ev_new_tube",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s10_rio.asset.ev_sales_book",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s10_rio.asset.ev_planned",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s10_rio.asset.ev_poster_plan",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s10_rio.asset.ev_plan_order",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s10_rio.asset.ev_lu_flyer",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s10_rio.asset.ev_bia_story",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s10_rio.asset.ev_bia_thursday",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s10_rio.asset.ev_ipanema_check",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s10_rio.asset.ev_class_sheet",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s10_rio.asset.ev_two_witnesses",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s10_rio.asset.ev_metro_map",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s10_rio.asset.ev_two_keys",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s10_rio.asset.ev_shoot_plan",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s10_rio.asset.ev_beto_sketch",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s10_rio.asset.ev_flag_on_steps",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s10_rio.asset.ev_tiao_key",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s10_rio.asset.ev_two_papers",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s10_rio.asset.ev_friend_card",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s10_rio.asset.ev_tripod_holes",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s10_rio.asset.ev_ana_train_notes",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s10_rio.asset.ev_bag_flag",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s10_rio.asset.ev_photo_permit",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s10_rio.asset.ev_ana_notes",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s10_rio.asset.ev_leo_plan",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s10_rio.asset.ev_today_maracana",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s10_rio.asset.ev_press_rules",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s10_rio.asset.ev_ticket_18",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s10_rio.asset.ev_bag_18",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s10_rio.asset.ev_confession",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s10_rio.asset.ev_star_float",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s10_rio.asset.ev_flag_on_pole",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s10_rio.asset.ev_whole_story",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s10_rio.asset.ev_samba",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "INFO",
+      "code": "asset_pending",
+      "where": "assets.manifest.json $.assets",
+      "source": "assets",
+      "message": "164 of 164 pictures planned, not made yet (no API was called)"
+    },
+    {
+      "level": "INFO",
+      "code": "generator_waits_for_pictures",
+      "where": "generate_season",
+      "source": "generator",
+      "message": "every check of the generator passes but one: 21 place and 116 puzzle pictures are not on disk yet"
+    }
+  ]
+}

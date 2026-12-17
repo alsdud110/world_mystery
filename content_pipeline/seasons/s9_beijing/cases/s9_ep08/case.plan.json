@@ -1,0 +1,933 @@
+{
+  "schemaVersion": 1,
+  "caseId": "s9_ep08",
+  "seasonId": "s9_beijing",
+  "number": 8,
+  "actId": "act2",
+  "title": "Dou Dou's Video",
+  "synopsis": [
+    "A girl in a panda hat filmed the lion dance.",
+    "Her video shows a hand, and a red string."
+  ],
+  "goal": "Find Dou Dou, and see what her video shows.",
+  "characters": [
+    "li_mei",
+    "dou_dou",
+    "lin_fang"
+  ],
+  "locations": [
+    "beijing_zoo"
+  ],
+  "missions": [
+    {
+      "missionId": "s9_ep08_m1",
+      "slot": "m1",
+      "placeId": "s9_beijing.panda_house",
+      "puzzle": {
+        "paletteId": "scene_explore_choose",
+        "surface": "mission",
+        "engineTable": "explores",
+        "missionType": "multipleChoice",
+        "answerSpec": {
+          "answer": "doudou",
+          "options": [
+            {
+              "id": "blue",
+              "label": "A panda hat and a blue coat",
+              "feedback": "The hat is right. What colour is her coat?"
+            },
+            {
+              "id": "doudou",
+              "label": "A panda hat and a red coat"
+            },
+            {
+              "id": "tiger",
+              "label": "A tiger hat and a red coat",
+              "feedback": "The coat is right. Look at the hat's ears and colours."
+            }
+          ]
+        },
+        "assetNeeds": [
+          "s9_beijing.asset.c08_panda_explore",
+          "s9_beijing.asset.c08_girl_blue",
+          "s9_beijing.asset.c08_girl_tiger",
+          "s9_beijing.asset.c08_girl_panda"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "A look round (ExploreScene) of the Panda House yard. The Panda Fans' board is the document: Dou Dou's drawing with her note (a panda hat and a red coat, every day of the holiday). The children at the glass open the choice: told apart by two things, the hat and the coat.",
+          "Grandma said in Case 07 that Dou Dou filmed the lion dance and comes to the pandas every day."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s9_ep07_e4",
+          "use": "textMention",
+          "note": "Two stories: a video of 7:30 would show the truth."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s9_ep08_c1",
+        "evidence": "s9_ep08_e1"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "application",
+        "objective": "도우도우의 쪽지(I wear my panda hat and my red coat.)를 읽고, 판다 모자와 빨간 외투를 입은 아이를 고른다.",
+        "skill": "vocabulary",
+        "expressions": [
+          "a panda hat",
+          "a red coat",
+          "every day of the holiday"
+        ]
+      },
+      "play": {
+        "title": "The Girl in the Panda Hat",
+        "location": "THE PANDA HOUSE",
+        "story": [
+          "Families crowd round the panda yard.",
+          "Two giant pandas munch bamboo in the sun.",
+          "So many children wear panda hats!"
+        ],
+        "letterIntro": "On the Panda Fans' board:",
+        "letter": "A drawing of two pandas eating bamboo.\nUnder it, a note:\nBy Dou Dou, age 9.\nI come every day of the holiday.\nI wear my panda hat and my red coat.\nCome and say hi!",
+        "question": "Which girl is Dou Dou?",
+        "hints": [
+          "Read the note on the fans' board. Then tap the children.",
+          "Look at two things: the hat and the coat."
+        ],
+        "successMessage": "A panda hat and a red coat: Dou Dou!",
+        "transition": [
+          "\"Hi! I'm Dou Dou!\" says the panda hat.",
+          "She gives you two panda stickers: W and R.",
+          "\"I give stickers to all my friends!\""
+        ],
+        "mapX": 0.22,
+        "mapY": 0.36,
+        "clue": {
+          "title": "Dou Dou at the Pandas",
+          "value": "PANDA HAT · RED COAT",
+          "note": "Dou Dou wears a panda hat and a red coat.",
+          "symbol": "ticket"
+        },
+        "evidence": {
+          "name": "Dou Dou's Drawing",
+          "icon": "frame",
+          "description": "Dou Dou's drawing of two pandas, from the fans' board.",
+          "inscription": "By Dou Dou, age 9."
+        },
+        "explore": {
+          "picture": {
+            "file": "assets/seasons/season_09_beijing/cases/case_08/panda_explore.webp",
+            "pixels": {
+              "width": 1536,
+              "height": 1024
+            }
+          },
+          "place": "The Panda House yard",
+          "task": "Look around. Find the Panda Fans' board.",
+          "nextTask": "Now tap the children at the glass.",
+          "missLine": "Nothing here. Find the fans' board first.",
+          "guideAt": [
+            184,
+            901
+          ],
+          "spots": [
+            {
+              "id": "board",
+              "kind": "document",
+              "title": "THE PANDA FANS' BOARD",
+              "label": "A board of drawings",
+              "areas": [
+                [
+                  61,
+                  358,
+                  276,
+                  717
+                ]
+              ],
+              "mark": [
+                169,
+                532
+              ]
+            },
+            {
+              "id": "pandas",
+              "kind": "note",
+              "title": "TWO PANDAS",
+              "label": "Two giant pandas",
+              "areas": [
+                [
+                  384,
+                  205,
+                  845,
+                  614
+                ]
+              ],
+              "mark": [
+                614,
+                410
+              ],
+              "line": "Two pandas munch bamboo. Crunch, crunch!"
+            },
+            {
+              "id": "bamboo",
+              "kind": "note",
+              "title": "BAMBOO",
+              "label": "A pile of bamboo",
+              "areas": [
+                [
+                  891,
+                  512,
+                  1106,
+                  768
+                ]
+              ],
+              "mark": [
+                998,
+                635
+              ],
+              "line": "Fresh bamboo. Pandas eat it for hours every day."
+            },
+            {
+              "id": "frame",
+              "kind": "note",
+              "title": "THE CLIMBING FRAME",
+              "label": "A wooden climbing frame",
+              "areas": [
+                [
+                  1137,
+                  102,
+                  1459,
+                  461
+                ]
+              ],
+              "mark": [
+                1290,
+                276
+              ],
+              "line": "A panda sleeps on top. Shh!"
+            },
+            {
+              "id": "children",
+              "kind": "choice",
+              "title": "CHILDREN AT THE GLASS",
+              "label": "Children watching",
+              "areas": [
+                [
+                  1121,
+                  563,
+                  1505,
+                  973
+                ]
+              ],
+              "mark": [
+                1306,
+                768
+              ],
+              "requires": "board",
+              "lockedLine": "Lots of children. Read the fans' board first.",
+              "unreadLine": "Read the fans' board first."
+            }
+          ],
+          "others": [
+            {
+              "label": "The snowy ground",
+              "areas": [
+                [
+                  307,
+                  717,
+                  845,
+                  1004
+                ]
+              ],
+              "line": "Snow and paw prints. Look at the children."
+            }
+          ],
+          "choiceTitle": "THREE GIRLS",
+          "choiceHow": "Tap the girl the note describes.",
+          "choicePixels": {
+            "width": 1024,
+            "height": 1024
+          },
+          "choices": [
+            {
+              "optionId": "blue",
+              "picture": "assets/seasons/season_09_beijing/cases/case_08/girl_blue.webp",
+              "description": "a panda hat and a blue coat"
+            },
+            {
+              "optionId": "doudou",
+              "picture": "assets/seasons/season_09_beijing/cases/case_08/girl_panda.webp",
+              "description": "a panda hat and a red coat"
+            },
+            {
+              "optionId": "tiger",
+              "picture": "assets/seasons/season_09_beijing/cases/case_08/girl_tiger.webp",
+              "description": "a tiger hat and a red coat"
+            }
+          ],
+          "opening": [
+            20,
+            20,
+            1516,
+            1004
+          ]
+        },
+        "talk": {
+          "speaker": "li_mei",
+          "portrait": "assets/seasons/season_09_beijing/characters/mei_base.webp",
+          "goal": "Find Dou Dou.",
+          "before": {
+            "lines": [
+              {
+                "by": "speaker",
+                "text": "Look at all these panda hats!"
+              },
+              {
+                "by": "speaker",
+                "text": "Grandma says Dou Dou pinned a drawing here."
+              },
+              {
+                "by": "detective",
+                "text": "Let's read it first."
+              }
+            ]
+          }
+        },
+        "discovery": {
+          "type": "newLead",
+          "title": "DOU DOU",
+          "detail": "She filmed the lion dance. Did her video see the box?"
+        }
+      }
+    },
+    {
+      "missionId": "s9_ep08_m2",
+      "slot": "m2",
+      "placeId": "s9_beijing.panda_house",
+      "puzzle": {
+        "paletteId": "spot_difference",
+        "surface": "mission",
+        "engineTable": "compares",
+        "missionType": "spotDifferences",
+        "answerSpec": {
+          "answer": "box,hand,peach",
+          "options": [
+            {
+              "id": "box",
+              "label": "The red box is open and empty"
+            },
+            {
+              "id": "hand",
+              "label": "A hand with a red string reaches over the box"
+            },
+            {
+              "id": "peach",
+              "label": "One peach is gone"
+            }
+          ]
+        },
+        "assetNeeds": [
+          "s9_beijing.asset.c08_frame_0005",
+          "s9_beijing.asset.frame_0015"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "Spot the difference (CompareScene): two frames of Dou Dou's slow-motion video, ten seconds apart. 7:30:05: the box closed, five peaches, the Monkey King beside the table with one hand on his staff, the lion at the door. 7:30:15: the box open and empty, his other hand over it with a thin red string on the wrist, four peaches. The lion is still at the door in both.",
+          "Three changes, far apart; each at least 130 px wide. The face is never seen (he is seen from behind)."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s9_ep08_c1",
+          "use": "textMention",
+          "note": "Dou Dou, who filmed the lion dance."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s9_ep08_c2",
+        "evidence": "s9_ep08_e2"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "application",
+        "objective": "도우도우의 말(Tap every change in the second frame.)을 읽고, 10초 사이에 달라진 것 세 가지(빈 상자, 붉은 실을 맨 손, 사라진 복숭아)를 찾는다.",
+        "skill": "sentenceMeaning",
+        "expressions": [
+          "ten seconds apart",
+          "still at the door",
+          "every change"
+        ]
+      },
+      "play": {
+        "title": "Ten Seconds",
+        "location": "THE PANDA HOUSE",
+        "story": [
+          "Dou Dou holds up her phone.",
+          "\"I filmed the lion in slow motion!\"",
+          "\"Look. Two frames, ten seconds apart.\""
+        ],
+        "letterIntro": "Dou Dou says:",
+        "letter": "I filmed the lion dance in slow motion.\nHere are two frames, ten seconds apart.\nThe lion is still at the door in both!\nTap every change in the second frame.",
+        "question": "What changed in ten seconds?",
+        "hints": [
+          "Look at the box, the peaches and the hands.",
+          "The lion did not move. What did?"
+        ],
+        "successMessage": "The box, the hand and a peach!",
+        "transition": [
+          "Dou Dou gives you one more sticker: I.",
+          "Mei sends the frames to Lin at the museum.",
+          "Lin arrives at the zoo very soon."
+        ],
+        "mapX": 0.22,
+        "mapY": 0.36,
+        "clue": {
+          "title": "The Hand with the Red String",
+          "value": "7:30:15 · A HAND · A RED STRING",
+          "note": "At 7:30:15 a hand reached over the empty box. Its wrist had a red string.",
+          "symbol": "watch"
+        },
+        "evidence": {
+          "name": "Dou Dou's Frames",
+          "icon": "frame",
+          "description": "Two video frames, ten seconds apart. A hand takes the seal.",
+          "inscription": "A thin red string on the wrist."
+        },
+        "compare": {
+          "before": {
+            "file": "assets/seasons/season_09_beijing/cases/case_08/frame_0005.webp"
+          },
+          "after": {
+            "file": "assets/seasons/season_09_beijing/cases/case_08/frame_0015.webp"
+          },
+          "pixels": {
+            "width": 1536,
+            "height": 1024
+          },
+          "beforeLabel": "7:30:05 PM",
+          "afterLabel": "7:30:15 PM",
+          "task": "Tap every change in the second frame.",
+          "missLine": "This is the same as the first frame. Look again.",
+          "changes": [
+            {
+              "optionId": "box",
+              "area": [
+                538,
+                563,
+                845,
+                870
+              ],
+              "found": "The red box is open and empty!",
+              "checklist": "The box is empty."
+            },
+            {
+              "optionId": "hand",
+              "area": [
+                584,
+                369,
+                799,
+                543
+              ],
+              "found": "A hand over the box. A red string on its wrist!",
+              "checklist": "A hand with a red string."
+            },
+            {
+              "optionId": "peach",
+              "area": [
+                876,
+                614,
+                1106,
+                819
+              ],
+              "found": "Only four peaches now!",
+              "checklist": "A peach is gone."
+            }
+          ]
+        },
+        "talk": {
+          "speaker": "dou_dou",
+          "portrait": "assets/seasons/season_09_beijing/characters/doudou_base.webp",
+          "goal": "Look at the frames.",
+          "after": {
+            "lines": [
+              {
+                "by": "speaker",
+                "text": "The lion was still at the door!"
+              },
+              {
+                "by": "speaker",
+                "text": "So the lion didn't take it."
+              },
+              {
+                "by": "detective",
+                "text": "But whose hand was that?"
+              }
+            ]
+          }
+        },
+        "discovery": {
+          "type": "clueFound",
+          "title": "A RED STRING",
+          "detail": "The hand at the box wore a thin red string. Before the lion came."
+        }
+      }
+    },
+    {
+      "missionId": "s9_ep08_m3",
+      "slot": "m3",
+      "placeId": "s9_beijing.panda_house",
+      "puzzle": {
+        "paletteId": "evidence_talk",
+        "surface": "mission",
+        "engineTable": "talks",
+        "missionType": "examine",
+        "answerSpec": {
+          "answer": "cousin"
+        },
+        "assetNeeds": [
+          "s9_beijing.asset.panda_house",
+          "s9_beijing.asset.char_lin_base"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "A talk with evidence shown at the Panda House: Lin asks what the video shows (show Dou Dou's Frames, e2) and what Song says about 7:30 (show Song's Words, Case 07 e2). Then she tells her secret: Song is her cousin; last autumn she showed him an old museum photo of two young carvers, a Wang and a Song, and he said the seal was 'half ours'.",
+          "The helper with a secret, revealed at Case 08 (PLAYBOOK)."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s9_ep08_e2",
+          "use": "talkPresent",
+          "note": "Shown for 'What does the video show?'"
+        },
+        {
+          "ref": "s9_ep07_e2",
+          "use": "talkPresent",
+          "note": "Shown for 'What does Song say about 7:30?'"
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s9_ep08_c3",
+        "evidence": "s9_ep08_e3"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "comprehension",
+        "objective": "린의 질문에 맞는 증거를 보여 주고, 린의 비밀(Song Wen is my cousin.)과 송 원이 한 말(the seal is half ours)을 듣는다.",
+        "skill": "sentenceMeaning",
+        "expressions": [
+          "my cousin",
+          "last autumn",
+          "half ours"
+        ]
+      },
+      "play": {
+        "title": "Lin's Secret",
+        "location": "THE PANDA HOUSE",
+        "story": [
+          "Lin Fang hurries over, out of breath.",
+          "She looks at the frames for a long time.",
+          "\"I have kept a secret,\" she says."
+        ],
+        "letterIntro": "Lin says:",
+        "letter": "Show me what you found.\nThen I must tell you something.",
+        "question": "What is Lin's secret?",
+        "hints": [
+          "Show Dou Dou's frames first.",
+          "Then show the card with Song's words."
+        ],
+        "successMessage": "Song is her cousin!",
+        "transition": [
+          "Dou Dou gives you two last stickers: S and T.",
+          "\"Now make my magic word!\" she says.",
+          "\"It tells you where to look!\""
+        ],
+        "orderFeedback": "Lin asks about the video first.",
+        "mapX": 0.22,
+        "mapY": 0.36,
+        "clue": {
+          "title": "Lin's Secret",
+          "value": "SONG IS HER COUSIN · 'HALF OURS'",
+          "note": "Song is Lin's cousin. He saw an old photo. He said the seal was half his.",
+          "symbol": "key"
+        },
+        "evidence": {
+          "name": "The Old Photo",
+          "icon": "frame",
+          "description": "Lin's museum photo: two young carvers with the seal, 100 years ago.",
+          "inscription": "A Wang and a Song."
+        },
+        "interview": {
+          "speaker": "lin_fang",
+          "portrait": "assets/seasons/season_09_beijing/characters/lin_base.webp",
+          "goal": "Hear what Lin knows.",
+          "opening": [
+            {
+              "by": "speaker",
+              "text": "I saw the frames. Oh dear."
+            },
+            {
+              "by": "detective",
+              "text": "Lin, you look worried."
+            }
+          ],
+          "questions": [
+            {
+              "id": "secret",
+              "text": "Lin, what do you know?",
+              "lines": [
+                {
+                  "by": "speaker",
+                  "text": "Song Wen is my cousin."
+                },
+                {
+                  "by": "speaker",
+                  "text": "Last autumn I found an old museum photo."
+                },
+                {
+                  "by": "speaker",
+                  "text": "Two young men carved the seal together."
+                },
+                {
+                  "by": "speaker",
+                  "text": "One was a Wang. One was a Song."
+                },
+                {
+                  "by": "speaker",
+                  "text": "Song said, \"Then the seal is half ours!\""
+                },
+                {
+                  "by": "detective",
+                  "text": "So Song wanted the seal."
+                }
+              ],
+              "requires": [
+                "p_video",
+                "p_song"
+              ]
+            }
+          ],
+          "presents": [
+            {
+              "id": "p_video",
+              "prompt": "Lin asks: \"What does the video show?\"",
+              "accepted": [
+                "s9_ep08_e2"
+              ],
+              "lines": [
+                {
+                  "by": "detective",
+                  "text": "A hand with a red string, over the box."
+                },
+                {
+                  "by": "speaker",
+                  "text": "A red string... Oh no."
+                }
+              ],
+              "miss": "That card is not the video.",
+              "offered": [
+                "s9_ep08_e1",
+                "s9_ep08_e2",
+                "s9_ep07_e4"
+              ],
+              "tell": "Which card has Dou Dou's frames?",
+              "litAfter": 3
+            },
+            {
+              "id": "p_song",
+              "prompt": "Lin asks: \"What does Song say about 7:30?\"",
+              "accepted": [
+                "s9_ep07_e2"
+              ],
+              "lines": [
+                {
+                  "by": "detective",
+                  "text": "He says Bao was the Monkey King."
+                },
+                {
+                  "by": "speaker",
+                  "text": "Bao? That isn't fair."
+                }
+              ],
+              "miss": "That card is not Song's words.",
+              "offered": [
+                "s9_ep07_e2",
+                "s9_ep08_e1"
+              ],
+              "tell": "Which card has Song's words?",
+              "litAfter": 2,
+              "requires": [
+                "p_video"
+              ]
+            }
+          ],
+          "finishWhen": [
+            "p_video",
+            "p_song",
+            "secret"
+          ],
+          "finishLabel": "TAKE LIN'S SECRET"
+        },
+        "discovery": {
+          "type": "storyDiscovery",
+          "title": "LIN'S SECRET",
+          "detail": "Song and Lin are cousins. Song wanted the seal."
+        }
+      }
+    }
+  ],
+  "final": {
+    "missionId": "s9_ep08_final",
+    "slot": "final",
+    "placeId": "s9_beijing.panda_house",
+    "puzzle": {
+      "paletteId": "letter_tile_lock",
+      "surface": "finalMission",
+      "engineTable": null,
+      "missionType": "letterLock",
+      "answerSpec": {
+        "answer": "WRIST",
+        "options": [
+          {
+            "id": "t",
+            "label": "T"
+          },
+          {
+            "id": "i",
+            "label": "I"
+          },
+          {
+            "id": "w",
+            "label": "W"
+          },
+          {
+            "id": "s",
+            "label": "S"
+          },
+          {
+            "id": "r",
+            "label": "R"
+          }
+        ]
+      },
+      "assetNeeds": [],
+      "status": "ready",
+      "notes": [
+        "The five tiles are Dou Dou's panda stickers, given in this case's missions: W and R (M1), I (M2), S and T (M3). The letter lists them by mission; the word is where the red string was: WRIST. Listed so they never spell the answer.",
+        "08→09: who wears a red string this year? The troupe practises at the tea house for the Lantern Festival show."
+      ]
+    },
+    "clueInputs": [
+      {
+        "ref": "s9_ep08_c1",
+        "use": "answerDerivation",
+        "note": "Stickers W and R."
+      },
+      {
+        "ref": "s9_ep08_c2",
+        "use": "answerDerivation",
+        "note": "Sticker I; the red string."
+      },
+      {
+        "ref": "s9_ep08_c3",
+        "use": "answerDerivation",
+        "note": "Stickers S and T."
+      }
+    ],
+    "clueOutputs": {
+      "evidence": "s9_ep08_e4"
+    },
+    "learning": {
+      "dependency": "essential",
+      "level": "application",
+      "objective": "도우도우가 준 스티커 글자(W, R, I, S, T)를 받은 순서대로 놓아, 붉은 실이 있던 곳(WRIST)을 만든다.",
+      "skill": "vocabulary",
+      "expressions": [
+        "wrist",
+        "in the order"
+      ]
+    },
+    "play": {
+      "title": "Dou Dou's Magic Word",
+      "location": "THE PANDA HOUSE",
+      "story": [
+        "Dou Dou lines up five panda stickers.",
+        "\"My magic word!\" she giggles.",
+        "\"Can you make it?\""
+      ],
+      "letterIntro": "Dou Dou's panda stickers:",
+      "letter": "At the fans' board: W and R.\nAfter the video: I.\nAfter Lin's story: S and T.\nPut them in the order I gave them.\nIt is where the red string was!",
+      "question": "What is Dou Dou's word? Use the five tiles.",
+      "hints": [
+        "Every tile is used once.",
+        "Start with the two stickers from the board."
+      ],
+      "successMessage": "WRIST! The red string was on the wrist!",
+      "transition": [
+        "Who wears a red string this year?",
+        "Lin says the troupe practises at the tea house.",
+        "\"Watch their wrists,\" she says."
+      ],
+      "orderFeedback": "All letters right. Now use the order she gave them.",
+      "mapX": 0.22,
+      "mapY": 0.36,
+      "evidence": {
+        "name": "Look at the Wrist",
+        "icon": "watch",
+        "description": "The hand at the box had a thin red string on its wrist.",
+        "inscription": "Who wears a red string?"
+      },
+      "lockTitle": "DOU DOU'S STICKERS",
+      "ending": [
+        {
+          "by": "speaker",
+          "text": "The red string was on the wrist!",
+          "speaker": "dou_dou",
+          "portrait": "assets/seasons/season_09_beijing/characters/doudou_base.webp"
+        },
+        {
+          "by": "speaker",
+          "text": "In your zodiac year, you wear red for luck.",
+          "speaker": "lin_fang",
+          "portrait": "assets/seasons/season_09_beijing/characters/lin_base.webp"
+        },
+        {
+          "by": "detective",
+          "text": "Then whose zodiac year is it?",
+          "evidence": "s9_ep08_e4"
+        },
+        {
+          "by": "narrator",
+          "text": "Who wears a red string this year?"
+        }
+      ]
+    }
+  },
+  "hook": "Pandas, a slow video, and a red string!",
+  "learningGoal": {
+    "title": "Describing clothes, spotting changes, a secret",
+    "titleKo": "옷차림 묘사·달라진 점 찾기·비밀 듣기"
+  },
+  "play": {
+    "objectives": [
+      "Find Dou Dou at the pandas.",
+      "Find every change in her video.",
+      "Hear Lin's secret.",
+      "Make Dou Dou's magic word."
+    ],
+    "intro": [
+      "The seventh day of the New Year.",
+      "Beijing Zoo is busy with holiday families.",
+      "Everyone wants to see the giant pandas.",
+      "Dou Dou comes here every day.",
+      "But which girl is Dou Dou?"
+    ],
+    "caseSummary": "Dou Dou's video shows the box at 7:30. In ten seconds, the box became empty. A hand reached over it. Its wrist had a thin red string. The lion was still at the door. Lin says Song is her cousin. He said the seal was half his.",
+    "place": "BEIJING ZOO",
+    "keyWords": [
+      "panda",
+      "video",
+      "frame",
+      "string",
+      "wrist"
+    ],
+    "glossary": {
+      "apart": "떨어져",
+      "arrive": "도착하다",
+      "autumn": "가을",
+      "bamboo": "대나무",
+      "became": "되었다(become의 과거)",
+      "beijing": "베이징(중국의 수도)",
+      "board": "판, 게시판",
+      "breath": "숨",
+      "card": "카드",
+      "carve": "새기다, 조각하다",
+      "climbing": "오르기(climbing frame 정글짐)",
+      "clothes": "옷",
+      "coat": "외투",
+      "colour": "색깔",
+      "cousin": "사촌",
+      "crowd": "사람들, 관중",
+      "crunch": "아삭(씹는 소리)",
+      "dance": "춤; 춤추다",
+      "dear": "얘야(다정한 호칭)",
+      "describe": "묘사하다",
+      "drawing": "그림",
+      "empty": "빈",
+      "fair": "공평한",
+      "family": "가족",
+      "fan": "부채; 팬",
+      "filmed": "촬영했다",
+      "frame": "(영상의) 한 장면",
+      "fresh": "새로운, 갓 생긴",
+      "friend": "친구",
+      "gave": "주었다(give의 과거)",
+      "giant": "거대한(giant panda 대왕판다)",
+      "giggle": "킥킥 웃다",
+      "glass": "유리",
+      "gone": "사라진",
+      "half": "반, 절반",
+      "hat": "모자",
+      "holiday": "휴일, 방학",
+      "hurry": "서두르다",
+      "kept": "지켰다(keep의 과거)",
+      "king": "왕",
+      "letter": "편지; 글자",
+      "lion": "사자(사자춤의 사자)",
+      "lot": "많음",
+      "luck": "행운",
+      "magic": "마법의",
+      "monkey": "원숭이(Monkey King 손오공)",
+      "motion": "움직임(slow motion 느린 화면)",
+      "munch": "우적우적 먹다",
+      "museum": "박물관",
+      "note": "쪽지, 메모",
+      "order": "주문; 순서",
+      "ours": "우리 것",
+      "panda": "판다",
+      "paw": "동물 발",
+      "peach": "복숭아",
+      "peaches": "복숭아들",
+      "photo": "사진",
+      "pile": "더미",
+      "pinned": "핀으로 꽂은",
+      "practise": "연습하다",
+      "print": "찍힌 자국; 찍다",
+      "reach": "닿다, 도착하다",
+      "saw": "보았다(see의 과거)",
+      "seal": "도장",
+      "second": "두 번째의; 초",
+      "secret": "비밀",
+      "seventh": "일곱 번째의",
+      "shh": "쉿!",
+      "show": "공연; 보여 주다",
+      "snowy": "눈 덮인",
+      "spotting": "찾아내기",
+      "sticker": "스티커",
+      "story": "이야기",
+      "string": "실, 끈",
+      "tea": "차",
+      "tiger": "호랑이",
+      "tile": "글자 타일",
+      "together": "함께",
+      "troupe": "극단, 공연단",
+      "video": "동영상",
+      "wear": "입다",
+      "whose": "누구의",
+      "wooden": "나무로 된",
+      "wore": "입었다(wear의 과거)",
+      "worried": "걱정하는",
+      "wrist": "손목",
+      "yard": "마당",
+      "zodiac": "띠(12지)",
+      "zoo": "동물원"
+    }
+  },
+  "notes": [
+    "Season 9 Case 08 (planned, not generated). Act 2 turning point: the hand with the red string took the seal before the lion came; Lin tells her secret.",
+    "Gives c1 DOU DOU AT THE PANDAS, c2 THE HAND WITH THE RED STRING, c3 LIN'S SECRET; e1 Dou Dou's Drawing, e2 Dou Dou's Frames (the after frame), e3 The Old Photo, e4 Look at the Wrist.",
+    "Chinese culture: the giant pandas at Beijing Zoo, a red string for luck in your own zodiac year."
+  ]
+}

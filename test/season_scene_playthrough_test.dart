@@ -30,9 +30,9 @@ import 'multi_season_test.dart' show assetOf;
 /// app and router: map → mission → answer → story scene → final → Case
 /// Solved → board. Each place's registered picture shows on every page.
 void main() {
-  const seasonId = 's9_test';
-  const station = 's9_test.station';
-  const office = 's9_test.office';
+  const seasonId = 's99_test';
+  const station = 's99_test.station';
+  const office = 's99_test.office';
   const stationPlace = ScenePlace(file: 'assets/seasons/season_02_paris/cover/season2_gare_du_nord.webp', pixels: ScenePixels(941, 1671));
   const officePlace = ScenePlace(file: 'assets/seasons/season_02_paris/cases/case_04/keeper_hut.webp', pixels: ScenePixels(1536, 1024));
 
@@ -48,7 +48,7 @@ void main() {
   };
 
   const caseJson = <String, dynamic>{
-    'id': 's9_test_ep01',
+    'id': 's99_test_ep01',
     'seasonId': seasonId,
     'number': 1,
     'title': 'The Test Station',
@@ -59,7 +59,7 @@ void main() {
     'caseSummary': 'A platform and a code closed the case.',
     'missions': [
       {
-        'id': 's9_test_ep01_m1',
+        'id': 's99_test_ep01_m1',
         'number': 1,
         'title': 'The Platform',
         'location': 'THE TEST STATION',
@@ -76,18 +76,18 @@ void main() {
         ],
         'answer': 'b',
         'hints': ['Read the letter again.'],
-        'clue': {'id': 's9_test_ep01_c1', 'title': 'The Platform', 'value': 'PLATFORM 2', 'note': 'The night train left from Platform 2.'},
-        'evidence': {'id': 's9_test_ep01_e1', 'name': 'The Board', 'icon': 'map', 'description': 'The board at the test station.'},
+        'clue': {'id': 's99_test_ep01_c1', 'title': 'The Platform', 'value': 'PLATFORM 2', 'note': 'The night train left from Platform 2.'},
+        'evidence': {'id': 's99_test_ep01_e1', 'name': 'The Board', 'icon': 'map', 'description': 'The board at the test station.'},
         'successMessage': 'You found the platform!',
         'transition': ['A small office stands at the end of Platform 2.'],
-        'nextMissionId': 's9_test_ep01_final',
+        'nextMissionId': 's99_test_ep01_final',
         'skills': ['reading'],
         'mapX': 0.4,
         'mapY': 0.4,
       },
     ],
     'finalMission': {
-      'id': 's9_test_ep01_final',
+      'id': 's99_test_ep01_final',
       'number': 2,
       'title': 'The Office',
       'location': 'THE STATION OFFICE',
@@ -100,7 +100,7 @@ void main() {
       'answer': '22',
       'codeLength': 2,
       'hints': ['Your clue has the number.'],
-      'evidence': {'id': 's9_test_ep01_e2', 'name': 'The Office Key', 'icon': 'key', 'description': 'It opens the test office.'},
+      'evidence': {'id': 's99_test_ep01_e2', 'name': 'The Office Key', 'icon': 'key', 'description': 'It opens the test office.'},
       'successMessage': 'The office is open!',
       'transition': ['The test case is closed.'],
       'skills': ['problemSolving'],
@@ -162,7 +162,7 @@ void main() {
     ctrl.createDetective('Kim', DetectiveAvatar.boy);
     c.read(seasonPreviewSwitchProvider.notifier).set(true); // the test season opens, unsealed
     expect(ctrl.openSeason(seasonId), isTrue);
-    expect(ctrl.openEpisode('s9_test_ep01'), isTrue);
+    expect(ctrl.openEpisode('s99_test_ep01'), isTrue);
     ctrl.startInvestigation();
 
     await t.pumpWidget(UncontrolledProviderScope(container: c, child: const WorldMysteryApp()));

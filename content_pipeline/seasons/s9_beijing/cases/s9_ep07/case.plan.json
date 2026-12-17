@@ -1,0 +1,1242 @@
+{
+  "schemaVersion": 1,
+  "caseId": "s9_ep07",
+  "seasonId": "s9_beijing",
+  "number": 7,
+  "actId": "act2",
+  "title": "The Troupe's Trunk",
+  "synopsis": [
+    "The buyer's coat and the seal book are backstage.",
+    "Song says his student was the Monkey King."
+  ],
+  "goal": "Search the troupe's trunk. Who was the Monkey King?",
+  "characters": [
+    "li_mei",
+    "song_wen",
+    "xiao_bao"
+  ],
+  "locations": [
+    "summer_palace"
+  ],
+  "missions": [
+    {
+      "missionId": "s9_ep07_m1",
+      "slot": "m1",
+      "placeId": "s9_beijing.grand_stage",
+      "puzzle": {
+        "paletteId": "dark_room_search",
+        "surface": "mission",
+        "engineTable": "investigations",
+        "missionType": "multipleChoice",
+        "answerSpec": {
+          "answer": "book",
+          "options": [
+            {
+              "id": "coat",
+              "label": "The grey coat on the hook",
+              "feedback": "It is like the buyer's. But which find has the seal's photo?"
+            },
+            {
+              "id": "hat",
+              "label": "The black hat on the top shelf",
+              "feedback": "Like the buyer's hat. But where is the seal's photo?"
+            },
+            {
+              "id": "book",
+              "label": "The old book in the open trunk"
+            },
+            {
+              "id": "mhat",
+              "label": "The Monkey King hat next to the mirror",
+              "feedback": "Two long feathers again. Which find has the photo?"
+            }
+          ]
+        },
+        "assetNeeds": [
+          "s9_beijing.asset.c07_backstage_search",
+          "s9_beijing.asset.c07_find_coat",
+          "s9_beijing.asset.c07_find_hat",
+          "s9_beijing.asset.c07_find_book",
+          "s9_beijing.asset.c07_find_monkey_hat"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "A search (InvestigationScene) backstage by Auntie Hu's list (on, in, next to). The coat and hat are like the buyer's (Case 04, said again by Mei); the book is Seals of Old Beijing with a bookmark at the seal's page (Case 03, said again): the copy's photo came from here.",
+          "Find pixels are planned (1024 square before trimming): measure after the cut-outs are made."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s9_ep06_e4",
+          "use": "textMention",
+          "note": "The Monkey King came first; the troupe plays here."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s9_ep07_c1",
+        "evidence": "s9_ep07_e1"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "application",
+        "objective": "옷 담당 후 아주머니의 목록(The old books are in the open trunk.)을 읽고 네 물건을 찾은 뒤, 도장 사진이 있는 책을 고른다.",
+        "skill": "grammarInContext",
+        "expressions": [
+          "on the coat hook",
+          "on the top shelf",
+          "in the open trunk",
+          "next to the mirror"
+        ]
+      },
+      "play": {
+        "title": "Backstage at the Grand Stage",
+        "location": "THE GRAND STAGE",
+        "story": [
+          "Auntie Hu, the costume keeper, waves you in.",
+          "\"Look all you like. We have nothing to hide!\"",
+          "Her list hangs by the door."
+        ],
+        "letterIntro": "Auntie Hu's list:",
+        "letter": "BACKSTAGE LIST\nThe long grey coat is on the coat hook.\nThe black wool hat is on the top shelf.\nThe old books are in the open trunk.\nThe Monkey King hat is next to the mirror.",
+        "question": "Which find has the seal's photo in it?",
+        "hints": [
+          "Find all four things on Auntie Hu's list.",
+          "The copy came from an old book photo."
+        ],
+        "successMessage": "The old seal book, with a bookmark!",
+        "transition": [
+          "The grey coat, the black hat, the seal book.",
+          "\"Who uses this trunk?\" asks Mei.",
+          "Two actors walk in, laughing."
+        ],
+        "mapX": 0.12,
+        "mapY": 0.22,
+        "clue": {
+          "title": "The Seal Book Backstage",
+          "value": "GREY COAT · BLACK HAT · THE SEAL BOOK",
+          "note": "The trunk room has a grey coat and black hat. It has the old seal book too.",
+          "symbol": "bag"
+        },
+        "evidence": {
+          "name": "The Bookmark",
+          "icon": "letter",
+          "description": "The seal book from the troupe's trunk. A bookmark at the Jade Dragon Seal.",
+          "inscription": "The copy was carved from this photo."
+        },
+        "search": {
+          "picture": {
+            "file": "assets/seasons/season_09_beijing/cases/case_07/backstage_search.webp",
+            "pixels": {
+              "width": 1536,
+              "height": 1024
+            }
+          },
+          "task": "Find the four things on Auntie Hu's list.",
+          "documentTitle": "AUNTIE HU'S LIST",
+          "missLine": "Nothing here. Read the list again.",
+          "doneLine": "All four things are found!",
+          "arrival": [
+            "Costumes shine in red, gold and blue.",
+            "It smells of face paint and old wood."
+          ],
+          "guideAt": [
+            1014,
+            942
+          ],
+          "finds": [
+            {
+              "id": "coat",
+              "name": "The grey coat",
+              "title": "A LONG GREY COAT",
+              "reportLine": "The long grey coat is on the coat hook.",
+              "spot": "On the coat hook",
+              "areas": [
+                [
+                  77,
+                  184,
+                  230,
+                  512
+                ]
+              ],
+              "foundLine": "A long grey coat, like the buyer's!",
+              "picture": {
+                "file": "assets/seasons/season_09_beijing/cases/case_07/find_coat.webp",
+                "pixels": {
+                  "width": 1024,
+                  "height": 1024
+                }
+              },
+              "at": [
+                154,
+                348
+              ],
+              "width": 150
+            },
+            {
+              "id": "hat",
+              "name": "The black hat",
+              "title": "A BLACK WOOL HAT",
+              "reportLine": "The black wool hat is on the top shelf.",
+              "spot": "On the top shelf",
+              "areas": [
+                [
+                  430,
+                  72,
+                  614,
+                  205
+                ]
+              ],
+              "foundLine": "A black wool hat, like the buyer's!",
+              "picture": {
+                "file": "assets/seasons/season_09_beijing/cases/case_07/find_hat.webp",
+                "pixels": {
+                  "width": 1024,
+                  "height": 1024
+                }
+              },
+              "at": [
+                522,
+                133
+              ],
+              "width": 160
+            },
+            {
+              "id": "book",
+              "name": "The old book",
+              "title": "SEALS OF OLD BEIJING",
+              "reportLine": "The old books are in the open trunk.",
+              "spot": "In the open trunk",
+              "areas": [
+                [
+                  691,
+                  717,
+                  876,
+                  901
+                ]
+              ],
+              "foundLine": "Seals of Old Beijing! A bookmark at the Jade Dragon Seal!",
+              "picture": {
+                "file": "assets/seasons/season_09_beijing/cases/case_07/find_book.webp",
+                "pixels": {
+                  "width": 1024,
+                  "height": 1024
+                }
+              },
+              "at": [
+                783,
+                809
+              ],
+              "width": 170
+            },
+            {
+              "id": "mhat",
+              "name": "The Monkey King hat",
+              "title": "THE MONKEY KING HAT",
+              "reportLine": "The Monkey King hat is next to the mirror.",
+              "spot": "Next to the mirror",
+              "areas": [
+                [
+                  1336,
+                  307,
+                  1490,
+                  532
+                ]
+              ],
+              "foundLine": "The Monkey King hat. Two long feathers!",
+              "picture": {
+                "file": "assets/seasons/season_09_beijing/cases/case_07/find_monkey_hat.webp",
+                "pixels": {
+                  "width": 1024,
+                  "height": 1024
+                }
+              },
+              "at": [
+                1413,
+                420
+              ],
+              "width": 140
+            }
+          ],
+          "spots": [
+            {
+              "label": "The costume rack",
+              "areas": [
+                [
+                  307,
+                  358,
+                  584,
+                  717
+                ]
+              ],
+              "line": "Colourful costumes. The coat is ON the hook by the wall."
+            },
+            {
+              "label": "The trunk's lid",
+              "areas": [
+                [
+                  614,
+                  461,
+                  952,
+                  614
+                ]
+              ],
+              "line": "The lid. The books are IN the trunk."
+            },
+            {
+              "label": "The mirror",
+              "areas": [
+                [
+                  1044,
+                  205,
+                  1321,
+                  563
+                ]
+              ],
+              "line": "A mirror with bulbs. The hat is NEXT TO it."
+            }
+          ],
+          "opening": [
+            20,
+            20,
+            1516,
+            1004
+          ],
+          "inside": [
+            10,
+            10,
+            1526,
+            1014
+          ],
+          "startLabel": "SEARCH BACKSTAGE"
+        },
+        "talk": {
+          "speaker": "li_mei",
+          "portrait": "assets/seasons/season_09_beijing/characters/mei_base.webp",
+          "goal": "Look backstage.",
+          "before": {
+            "lines": [
+              {
+                "by": "speaker",
+                "text": "Look at that big trunk."
+              },
+              {
+                "by": "speaker",
+                "text": "The copy came from a photo in an old book."
+              },
+              {
+                "by": "speaker",
+                "text": "The buyer wore a grey coat and black hat."
+              },
+              {
+                "by": "detective",
+                "text": "Let's see what's back here."
+              }
+            ]
+          }
+        },
+        "discovery": {
+          "type": "evidenceFound",
+          "title": "THE SEAL BOOK",
+          "detail": "The copy's photo came from this room. Who uses this trunk?",
+          "showEvidence": true
+        }
+      }
+    },
+    {
+      "missionId": "s9_ep07_m2",
+      "slot": "m2",
+      "placeId": "s9_beijing.grand_stage",
+      "puzzle": {
+        "paletteId": "witness_compare",
+        "surface": "mission",
+        "engineTable": "dialogues",
+        "missionType": "multipleChoice",
+        "answerSpec": {
+          "answer": "two",
+          "options": [
+            {
+              "id": "everyone",
+              "label": "Everyone in the troupe",
+              "feedback": "Only Song says that. Two others agree on something else."
+            },
+            {
+              "id": "two",
+              "label": "Only Song and Bao"
+            },
+            {
+              "id": "hu",
+              "label": "Only Auntie Hu",
+              "feedback": "Auntie Hu keeps the costumes. Ask who uses the trunk."
+            }
+          ]
+        },
+        "assetNeeds": [
+          "s9_beijing.asset.grand_stage",
+          "s9_beijing.asset.char_song_base",
+          "s9_beijing.asset.char_bao_base",
+          "s9_beijing.asset.c07_auntie_hu_base"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "A talk backstage: Song, Bao and Auntie Hu. Bao and Auntie Hu agree that only Song and Bao use the trunk; Song says everyone does.",
+          "Heard after the deduction (then): Song says Bao did the peach part at 7:30 while he rested his voice in the kitchen (the final and Case 08 test it)."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s9_ep07_c1",
+          "use": "textMention",
+          "note": "The coat, hat and seal book are in the trunk room."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s9_ep07_c2",
+        "evidence": "s9_ep07_e2"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "comprehension",
+        "objective": "세 사람에게 같은 질문(Who uses this trunk?)을 하고 같은 대답(only Song and Bao)을 한 두 진술을 찾는다. 이어서 송 원이 7시 30분에 대해 하는 말을 듣는다.",
+        "skill": "sentenceMeaning",
+        "expressions": [
+          "who uses",
+          "only two people",
+          "resting my voice"
+        ]
+      },
+      "play": {
+        "title": "Whose Trunk?",
+        "location": "THE GRAND STAGE",
+        "story": [
+          "Song Wen bows with a big smile.",
+          "Behind him, a shy boy holds a practice staff.",
+          "Auntie Hu threads a needle."
+        ],
+        "letterIntro": "Your notes say:",
+        "letter": "Ask all three about the trunk.\nTwo answers will match.",
+        "question": "Who uses the trunk?",
+        "hints": [
+          "Ask all three people about the trunk.",
+          "Two people give the same answer. Which one?"
+        ],
+        "successMessage": "Only Song and Bao use it!",
+        "transition": [
+          "Song blames his student, Bao.",
+          "Bao runs out of the room.",
+          "Auntie Hu sighs. \"He always hides in the Long Corridor.\""
+        ],
+        "mapX": 0.12,
+        "mapY": 0.22,
+        "clue": {
+          "title": "Song and Bao's Trunk",
+          "value": "ONLY SONG AND BAO · SONG SAYS: BAO AT 7:30",
+          "note": "Only Song and Bao use the trunk. Song says Bao was the Monkey King at 7:30.",
+          "symbol": "mask"
+        },
+        "evidence": {
+          "name": "Song's Words",
+          "icon": "mask",
+          "description": "Song blames Bao for 7:30. He says he rested in the kitchen.",
+          "inscription": "Only Song and Bao use the trunk."
+        },
+        "dialogue": {
+          "place": "THE GRAND STAGE",
+          "background": "assets/seasons/season_09_beijing/locations/grand_stage.webp",
+          "goal": "Find out who uses the trunk.",
+          "how": "Ask each one. You write their answers down.",
+          "guide": "Talk to a person.",
+          "questions": [
+            {
+              "id": "trunk",
+              "text": "Who uses this trunk?"
+            },
+            {
+              "id": "monkey",
+              "text": "Who was the Monkey King at 7:30 on New Year's Day?"
+            },
+            {
+              "id": "coat",
+              "text": "Whose grey coat is this?"
+            }
+          ],
+          "witnesses": [
+            {
+              "id": "song",
+              "name": "Song Wen",
+              "title": "THE MONKEY KING",
+              "portrait": "assets/seasons/season_09_beijing/characters/song_base.webp",
+              "description": "a man with a neat little beard",
+              "greeting": "Welcome, young detective! I am the Monkey King!",
+              "answers": {
+                "trunk": {
+                  "line": "Everyone in the troupe! Twenty people!",
+                  "thing": "everyone"
+                },
+                "monkey": {
+                  "line": "Bao did the peach part. I was in the kitchen, resting my voice.",
+                  "thing": "Bao, at 7:30"
+                },
+                "coat": {
+                  "line": "Any actor can wear it. It is for the shows.",
+                  "thing": "any actor"
+                }
+              }
+            },
+            {
+              "id": "bao",
+              "name": "Bao",
+              "title": "THE STUDENT",
+              "portrait": "assets/seasons/season_09_beijing/characters/bao_base.webp",
+              "description": "a shy boy in a white practice shirt",
+              "greeting": "Hello... I'm Bao. I'm a student here.",
+              "answers": {
+                "trunk": {
+                  "line": "Only Teacher Song and me. It's our trunk.",
+                  "thing": "Song and Bao"
+                },
+                "monkey": {
+                  "line": "I... I don't want to talk about that night.",
+                  "thing": "he will not say"
+                },
+                "coat": {
+                  "line": "It is for an old man's part. I never wear it.",
+                  "thing": "he never wears it"
+                }
+              }
+            },
+            {
+              "id": "hu",
+              "name": "Auntie Hu",
+              "title": "THE COSTUME KEEPER",
+              "portrait": "assets/seasons/season_09_beijing/characters/auntie_hu_base.webp",
+              "description": "a woman with a tape measure round her neck",
+              "greeting": "Mind the costumes, dears!",
+              "answers": {
+                "trunk": {
+                  "line": "Just two people: Song Wen and Bao.",
+                  "thing": "Song and Bao"
+                },
+                "monkey": {
+                  "line": "I was at home on New Year's Day. I don't know.",
+                  "thing": "she does not know"
+                },
+                "coat": {
+                  "line": "It is a costume coat. I keep it clean.",
+                  "thing": "a costume coat"
+                }
+              }
+            }
+          ],
+          "deduction": {
+            "topic": "trunk",
+            "pair": [
+              "bao.trunk",
+              "hu.trunk"
+            ],
+            "then": [
+              "song.monkey"
+            ],
+            "askLine": "Ask a question.",
+            "anotherLine": "Ask another person.",
+            "readyLine": "Compare two answers.",
+            "compareGoal": "Find two people who agree about the trunk.",
+            "compareHow": "Put two answers side by side.",
+            "matchLine": "Both say: only Song and Bao.",
+            "offTopicLine": "Not the same question. Try again.",
+            "checkLine": "Who uses the trunk? Look for it.",
+            "differentLine": "They say two different things.",
+            "retryLine": "Try another pair.",
+            "thenGoal": "Who was the Monkey King at 7:30? Find out.",
+            "thenHow": "Ask Song about 7:30.",
+            "doneLine": "Only Song and Bao. And Song says: Bao.",
+            "notesLine": "You heard everyone."
+          }
+        },
+        "talk": {
+          "speaker": "li_mei",
+          "portrait": "assets/seasons/season_09_beijing/characters/mei_base.webp",
+          "goal": "Think about Song's words.",
+          "after": {
+            "lines": [
+              {
+                "by": "speaker",
+                "text": "Song says Bao did it."
+              },
+              {
+                "by": "speaker",
+                "text": "But Bao looks so scared."
+              },
+              {
+                "by": "detective",
+                "text": "Let's hear Bao's side."
+              }
+            ]
+          }
+        },
+        "discovery": {
+          "type": "newLead",
+          "title": "SONG SAYS: BAO",
+          "detail": "Was Bao really the Monkey King that night?"
+        }
+      }
+    },
+    {
+      "missionId": "s9_ep07_m3",
+      "slot": "m3",
+      "placeId": "s9_beijing.long_corridor",
+      "puzzle": {
+        "paletteId": "scene_explore_choose",
+        "surface": "mission",
+        "engineTable": "explores",
+        "missionType": "multipleChoice",
+        "answerSpec": {
+          "answer": "monkey",
+          "options": [
+            {
+              "id": "lady",
+              "label": "A lady with a fan by a lake",
+              "feedback": "Pretty, but Bao loves the Monkey King."
+            },
+            {
+              "id": "monkey",
+              "label": "The Monkey King on a cloud"
+            },
+            {
+              "id": "fisher",
+              "label": "A fisherman on a boat",
+              "feedback": "No Monkey King here. Look again."
+            }
+          ]
+        },
+        "assetNeeds": [
+          "s9_beijing.asset.c07_corridor_explore",
+          "s9_beijing.asset.c07_beam_lady",
+          "s9_beijing.asset.c07_beam_fisher",
+          "s9_beijing.asset.beam_monkey"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "A look round (ExploreScene) of the Long Corridor. The guide board is the document (it is very long, and over 14,000 small paintings cover its beams, many from old stories). Mei passes on Auntie Hu's words: Bao always sits under the painting of the Monkey King on a cloud. The painted beams open the choice."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s9_ep07_c2",
+          "use": "textMention",
+          "note": "Bao ran off after Song blamed him."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s9_ep07_c3",
+        "evidence": "s9_ep07_e3"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "application",
+        "objective": "안내판과 메이의 말(The Monkey King on a cloud, with his staff.)을 읽고, 들보 그림 셋 중 구름 위 손오공 그림을 고른다.",
+        "skill": "vocabulary",
+        "expressions": [
+          "on a cloud",
+          "with his staff",
+          "painted beams"
+        ]
+      },
+      "play": {
+        "title": "The Long Corridor",
+        "location": "THE LONG CORRIDOR",
+        "story": [
+          "The corridor goes on and on.",
+          "Every beam has a tiny painting.",
+          "Skaters glide on the frozen lake."
+        ],
+        "letterIntro": "The guide board says:",
+        "letter": "THE LONG CORRIDOR\nIt is more than 700 metres long.\nOver 14,000 paintings cover its beams.\nMany show old stories, like the Monkey King's.",
+        "question": "Where is Bao sitting?",
+        "hints": [
+          "Read the board. Then tap the painted beams.",
+          "Bao loves one story. Which painting is it?"
+        ],
+        "successMessage": "Under the Monkey King on a cloud!",
+        "transition": [
+          "Bao sits on the bench, wiping his eyes.",
+          "\"Teacher says I did it,\" he whispers.",
+          "\"But I didn't.\""
+        ],
+        "mapX": 0.12,
+        "mapY": 0.2,
+        "clue": {
+          "title": "Bao Under the Painting",
+          "value": "THE MONKEY KING ON A CLOUD",
+          "note": "Bao sits under his favourite painting, a Monkey King.",
+          "symbol": "frame"
+        },
+        "evidence": {
+          "name": "The Beam Painting",
+          "icon": "frame",
+          "description": "A painting on the Long Corridor: the Monkey King on a cloud.",
+          "inscription": "Bao's favourite."
+        },
+        "explore": {
+          "picture": {
+            "file": "assets/seasons/season_09_beijing/cases/case_07/corridor_explore.webp",
+            "pixels": {
+              "width": 1536,
+              "height": 1024
+            }
+          },
+          "place": "The Long Corridor in winter",
+          "task": "Look around. Find the guide board.",
+          "nextTask": "Now tap the painted beams.",
+          "missLine": "Nothing here. Find the guide board first.",
+          "guideAt": [
+            1014,
+            973
+          ],
+          "spots": [
+            {
+              "id": "board",
+              "kind": "document",
+              "title": "THE GUIDE BOARD",
+              "label": "A wooden board",
+              "areas": [
+                [
+                  61,
+                  410,
+                  276,
+                  768
+                ]
+              ],
+              "mark": [
+                169,
+                584
+              ]
+            },
+            {
+              "id": "pillars",
+              "kind": "note",
+              "title": "RED PILLARS",
+              "label": "Tall red pillars",
+              "areas": [
+                [
+                  338,
+                  328,
+                  492,
+                  922
+                ]
+              ],
+              "mark": [
+                415,
+                614
+              ],
+              "line": "Red pillars, all the way along."
+            },
+            {
+              "id": "bench",
+              "kind": "note",
+              "title": "THE BENCH",
+              "label": "A long bench",
+              "areas": [
+                [
+                  614,
+                  717,
+                  891,
+                  942
+                ]
+              ],
+              "mark": [
+                753,
+                829
+              ],
+              "line": "An empty bench. Bao is not here."
+            },
+            {
+              "id": "lake",
+              "kind": "note",
+              "title": "THE FROZEN LAKE",
+              "label": "The white lake",
+              "areas": [
+                [
+                  1152,
+                  410,
+                  1521,
+                  922
+                ]
+              ],
+              "mark": [
+                1336,
+                666
+              ],
+              "line": "The lake is frozen. People skate on it in winter."
+            },
+            {
+              "id": "beams",
+              "kind": "choice",
+              "title": "THE PAINTED BEAMS",
+              "label": "Paintings above",
+              "areas": [
+                [
+                  461,
+                  31,
+                  1152,
+                  307
+                ]
+              ],
+              "mark": [
+                799,
+                164
+              ],
+              "requires": "board",
+              "lockedLine": "So many paintings! Read the guide board first.",
+              "unreadLine": "Read the guide board first."
+            }
+          ],
+          "others": [
+            {
+              "label": "The far end",
+              "areas": [
+                [
+                  768,
+                  358,
+                  1075,
+                  614
+                ]
+              ],
+              "line": "The corridor goes on and on. Look up."
+            }
+          ],
+          "choiceTitle": "THREE PAINTINGS",
+          "choiceHow": "Tap Bao's favourite painting.",
+          "choicePixels": {
+            "width": 1024,
+            "height": 1024
+          },
+          "choices": [
+            {
+              "optionId": "lady",
+              "picture": "assets/seasons/season_09_beijing/cases/case_07/beam_lady.webp",
+              "description": "a lady with a fan"
+            },
+            {
+              "optionId": "monkey",
+              "picture": "assets/seasons/season_09_beijing/objects/beam_monkey.webp",
+              "description": "the Monkey King on a cloud"
+            },
+            {
+              "optionId": "fisher",
+              "picture": "assets/seasons/season_09_beijing/cases/case_07/beam_fisher.webp",
+              "description": "a fisherman on a boat"
+            }
+          ],
+          "opening": [
+            20,
+            20,
+            1516,
+            1004
+          ]
+        },
+        "talk": {
+          "speaker": "li_mei",
+          "portrait": "assets/seasons/season_09_beijing/characters/mei_base.webp",
+          "goal": "Find Bao.",
+          "before": {
+            "lines": [
+              {
+                "by": "speaker",
+                "text": "Auntie Hu says Bao loves one painting."
+              },
+              {
+                "by": "speaker",
+                "text": "The Monkey King on a cloud, with his staff."
+              },
+              {
+                "by": "detective",
+                "text": "There are thousands of paintings here!"
+              }
+            ]
+          }
+        },
+        "discovery": {
+          "type": "newLead",
+          "title": "BAO",
+          "detail": "Bao sits under the Monkey King painting, wiping his eyes."
+        }
+      }
+    }
+  ],
+  "final": {
+    "missionId": "s9_ep07_final",
+    "slot": "final",
+    "placeId": "s9_beijing.long_corridor",
+    "puzzle": {
+      "paletteId": "evidence_talk",
+      "surface": "finalMission",
+      "engineTable": "talks",
+      "missionType": "examine",
+      "answerSpec": {
+        "answer": "two_stories"
+      },
+      "assetNeeds": [
+        "s9_beijing.asset.long_corridor",
+        "s9_beijing.asset.char_bao_base"
+      ],
+      "status": "awaitingAssets",
+      "notes": [
+        "A talk with evidence shown on the Long Corridor: Bao asks what his teacher said (show Song's Words, e2) and what was found in the trunk (show The Bookmark, e1). He says he was at home with a fever on New Year's Day and never saw the show. Two stories: Song's and Bao's.",
+        "07→08: Grandma phones: Dou Dou from the hutong filmed the lion dance; she is at the zoo with the pandas every day of the holiday."
+      ]
+    },
+    "clueInputs": [
+      {
+        "ref": "s9_ep07_e2",
+        "use": "talkPresent",
+        "note": "Shown for 'What did Teacher say about me?'"
+      },
+      {
+        "ref": "s9_ep07_e1",
+        "use": "talkPresent",
+        "note": "Shown for 'What did you find in our trunk?'"
+      },
+      {
+        "ref": "s9_ep07_c3",
+        "use": "textMention",
+        "note": "Bao sits under the Monkey King painting."
+      }
+    ],
+    "clueOutputs": {
+      "evidence": "s9_ep07_e4"
+    },
+    "learning": {
+      "dependency": "essential",
+      "level": "comprehension",
+      "objective": "바오의 질문에 맞는 증거를 보여 주고, 설날에 바오가 어디 있었는지(at home with a fever) 듣는다.",
+      "skill": "sentenceMeaning",
+      "expressions": [
+        "at home with a fever",
+        "stay in bed",
+        "two stories don't match"
+      ]
+    },
+    "play": {
+      "title": "Bao's Side",
+      "location": "THE LONG CORRIDOR",
+      "story": [
+        "Bao hugs his practice staff.",
+        "His breath makes clouds in the cold air.",
+        "Mei sits down next to him."
+      ],
+      "letterIntro": "Mei says:",
+      "letter": "Bao, we only want the truth.\nShow Bao the cards he asks for.\nThen ask him about New Year's Day.",
+      "question": "What does Bao say about New Year's Day?",
+      "hints": [
+        "First show the card with Song's words.",
+        "Then show what you found in the trunk."
+      ],
+      "successMessage": "Bao says he was at home with a fever!",
+      "transition": [
+        "Mei calls Grandma about the two stories.",
+        "\"Dou Dou from our lane filmed the lion dance!\"",
+        "\"She is at the zoo with the pandas every day.\""
+      ],
+      "orderFeedback": "Bao asks about his teacher first.",
+      "mapX": 0.12,
+      "mapY": 0.2,
+      "evidence": {
+        "name": "Bao's Story",
+        "icon": "clock",
+        "description": "Bao says he was at home with a fever on New Year's Day.",
+        "inscription": "Song says Bao was the Monkey King."
+      },
+      "interview": {
+        "speaker": "xiao_bao",
+        "portrait": "assets/seasons/season_09_beijing/characters/bao_base.webp",
+        "goal": "Hear Bao's side.",
+        "opening": [
+          {
+            "by": "speaker",
+            "text": "Are you here to blame me too?"
+          },
+          {
+            "by": "detective",
+            "text": "No. We want to hear you."
+          }
+        ],
+        "questions": [
+          {
+            "id": "night",
+            "text": "Where were you on New Year's Day?",
+            "lines": [
+              {
+                "by": "speaker",
+                "text": "At home, with a fever."
+              },
+              {
+                "by": "speaker",
+                "text": "My mum made me stay in bed all day."
+              },
+              {
+                "by": "speaker",
+                "text": "I didn't even see the show."
+              },
+              {
+                "by": "detective",
+                "text": "Then two stories don't match."
+              }
+            ],
+            "requires": [
+              "p_words",
+              "p_book"
+            ]
+          }
+        ],
+        "presents": [
+          {
+            "id": "p_words",
+            "prompt": "Bao asks: \"What did Teacher say about me?\"",
+            "accepted": [
+              "s9_ep07_e2"
+            ],
+            "lines": [
+              {
+                "by": "detective",
+                "text": "He says you were the Monkey King at 7:30."
+              },
+              {
+                "by": "speaker",
+                "text": "That's not true!"
+              }
+            ],
+            "miss": "That card is not Song's words.",
+            "offered": [
+              "s9_ep07_e1",
+              "s9_ep07_e2",
+              "s9_ep07_e3"
+            ],
+            "tell": "Which card has Song's words?",
+            "litAfter": 3
+          },
+          {
+            "id": "p_book",
+            "prompt": "Bao asks: \"What did you find in our trunk?\"",
+            "accepted": [
+              "s9_ep07_e1"
+            ],
+            "lines": [
+              {
+                "by": "detective",
+                "text": "The old seal book, with a bookmark."
+              },
+              {
+                "by": "speaker",
+                "text": "I never read that book."
+              }
+            ],
+            "miss": "That card is not from the trunk.",
+            "offered": [
+              "s9_ep07_e1",
+              "s9_ep07_e3"
+            ],
+            "tell": "Which card shows the book?",
+            "litAfter": 2,
+            "requires": [
+              "p_words"
+            ]
+          }
+        ],
+        "finishWhen": [
+          "p_words",
+          "p_book",
+          "night"
+        ],
+        "finishLabel": "TAKE BAO'S STORY"
+      },
+      "ending": [
+        {
+          "by": "speaker",
+          "text": "I didn't take it. I wasn't even there!",
+          "speaker": "xiao_bao",
+          "portrait": "assets/seasons/season_09_beijing/characters/bao_base.webp"
+        },
+        {
+          "by": "speaker",
+          "text": "Song says one thing. Bao says another.",
+          "speaker": "li_mei",
+          "portrait": "assets/seasons/season_09_beijing/characters/mei_base.webp"
+        },
+        {
+          "by": "detective",
+          "text": "We need to see 7:30 with our own eyes.",
+          "evidence": "s9_ep07_e4"
+        },
+        {
+          "by": "narrator",
+          "text": "Who is telling the truth, Song or Bao?"
+        }
+      ]
+    }
+  },
+  "hook": "An old stage, a grey coat, and two stories!",
+  "learningGoal": {
+    "title": "Where things are, agreeing answers, two stories",
+    "titleKo": "위치 표현·같은 진술 찾기·엇갈리는 이야기"
+  },
+  "play": {
+    "objectives": [
+      "Search the troupe's room backstage.",
+      "Find out who uses the trunk.",
+      "Find Bao in the Long Corridor.",
+      "Hear Bao's side."
+    ],
+    "intro": [
+      "The sixth day of the New Year.",
+      "The lake at the Summer Palace is frozen white.",
+      "Song Wen's troupe plays on the old Grand Stage.",
+      "Long ago, empresses watched opera here.",
+      "Backstage, a big trunk waits."
+    ],
+    "caseSummary": "The trunk room has a grey coat and black hat. It has the old seal book too. Only Song and Bao use it. Song says Bao was the Monkey King at 7:30. Bao says he was at home with a fever.",
+    "place": "THE SUMMER PALACE",
+    "keyWords": [
+      "trunk",
+      "coat",
+      "book",
+      "corridor",
+      "fever"
+    ],
+    "glossary": {
+      "actor": "배우",
+      "agree": "의견이 같다",
+      "auntie": "아주머니",
+      "backstage": "무대 뒤",
+      "beam": "들보(천장 나무)",
+      "beard": "턱수염",
+      "beijing": "베이징(중국의 수도)",
+      "bench": "긴 의자",
+      "blame": "탓하다, 의심하다",
+      "board": "판, 게시판",
+      "boat": "배",
+      "book": "책",
+      "bookmark": "책갈피",
+      "bow": "절하다",
+      "breath": "숨",
+      "bulb": "전구",
+      "buyer": "산 사람",
+      "card": "카드",
+      "clean": "깨끗한",
+      "cloud": "구름",
+      "coat": "외투",
+      "colourful": "알록달록한",
+      "compare": "비교하다",
+      "copy": "복제품, 가짜; 베끼다",
+      "corridor": "복도, 회랑(Long Corridor 장랑)",
+      "costume": "의상",
+      "cover": "덮다",
+      "dance": "춤; 춤추다",
+      "dear": "얘야(다정한 호칭)",
+      "detective": "탐정",
+      "different": "다른",
+      "dragon": "용",
+      "empress": "황후",
+      "empty": "빈",
+      "face": "얼굴",
+      "fan": "부채; 팬",
+      "favourite": "가장 좋아하는",
+      "feather": "깃털",
+      "fever": "열(병)",
+      "filmed": "촬영했다",
+      "fisherman": "어부",
+      "frozen": "얼어붙은",
+      "glide": "미끄러지듯 가다",
+      "gold": "금; 금색",
+      "grand": "웅장한(Grand Stage 대극장)",
+      "guide": "안내",
+      "hang": "걸다",
+      "hat": "모자",
+      "heard": "들었다(hear의 과거)",
+      "hide": "숨기다, 숨다",
+      "hook": "옷걸이 고리",
+      "hug": "껴안다",
+      "jade": "옥(초록빛 보석 돌)",
+      "keeper": "지키는 사람, 담당자",
+      "king": "왕",
+      "kitchen": "부엌",
+      "lady": "여인",
+      "lake": "호수",
+      "lane": "골목",
+      "lid": "뚜껑",
+      "lion": "사자(사자춤의 사자)",
+      "list": "목록",
+      "match": "맞다, 일치하다",
+      "measure": "재다",
+      "metres": "미터",
+      "mind": "조심하다(Mind the steps! 계단 조심!)",
+      "mirror": "거울",
+      "monkey": "원숭이(Monkey King 손오공)",
+      "neat": "단정한",
+      "neck": "목",
+      "needle": "바늘",
+      "note": "쪽지, 메모",
+      "opera": "오페라, 경극(Beijing opera 베이징 경극)",
+      "paint": "물감, 페인트; 분장",
+      "painted": "그림을 그린, 칠한",
+      "painting": "그림",
+      "pair": "짝, 한 쌍",
+      "palace": "궁전",
+      "panda": "판다",
+      "peach": "복숭아",
+      "photo": "사진",
+      "pillar": "기둥",
+      "practice": "연습",
+      "pretty": "예쁜",
+      "rack": "걸이, 선반",
+      "real": "진짜의",
+      "rest": "쉬다",
+      "scared": "무서워하는",
+      "seal": "도장",
+      "search": "찾다, 수색하다",
+      "shelf": "선반",
+      "shirt": "셔츠",
+      "show": "공연; 보여 주다",
+      "shy": "수줍은",
+      "sigh": "한숨 쉬다",
+      "sixth": "여섯 번째의",
+      "skate": "스케이트를 타다",
+      "skater": "스케이트 타는 사람",
+      "smell": "냄새가 나다",
+      "staff": "봉, 막대(손오공의 여의봉)",
+      "stage": "무대",
+      "stories": "이야기들",
+      "story": "이야기",
+      "student": "학생",
+      "summer": "여름",
+      "tape": "줄자(tape measure)",
+      "teacher": "선생님",
+      "thousands": "수천",
+      "thread": "실",
+      "tiny": "아주 작은",
+      "troupe": "극단, 공연단",
+      "true": "사실인",
+      "trunk": "큰 상자, 트렁크",
+      "truth": "진실",
+      "twenty": "20, 스물",
+      "voice": "목소리",
+      "wall": "벽, 성벽(Great Wall 만리장성)",
+      "wave": "손을 흔들다",
+      "wear": "입다",
+      "welcome": "환영하다",
+      "whisper": "속삭이다; 속삭임",
+      "whose": "누구의",
+      "winter": "겨울",
+      "wipe": "닦다",
+      "wood": "나무, 목재",
+      "wooden": "나무로 된",
+      "wool": "털실, 양모",
+      "wore": "입었다(wear의 과거)",
+      "zoo": "동물원"
+    }
+  },
+  "notes": [
+    "Season 9 Case 07 (planned, not generated). Song moves the blame to his student Bao; Bao's word against Song's until Case 08-09.",
+    "Gives c1 THE SEAL BOOK BACKSTAGE, c2 SONG AND BAO'S TRUNK, c3 BAO UNDER THE PAINTING; e1 The Bookmark, e2 Song's Words, e3 The Beam Painting, e4 Bao's Story.",
+    "Chinese culture: the Summer Palace's old Grand Stage where empresses watched opera, the Long Corridor's painted beams (Journey to the West), skating on the frozen lake, a costume keeper, rice porridge for a fever."
+  ]
+}

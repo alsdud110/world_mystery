@@ -1,0 +1,900 @@
+{
+  "schemaVersion": 1,
+  "caseId": "s9_ep04",
+  "seasonId": "s9_beijing",
+  "number": 4,
+  "actId": "act1",
+  "title": "A Borrowed Name",
+  "synopsis": [
+    "A man in a grey coat picked up the copy.",
+    "And Tao has gone to the Great Wall."
+  ],
+  "goal": "Find who picked up the copy, and where Tao went.",
+  "characters": [
+    "li_mei",
+    "zhou_ming",
+    "wang_nainai",
+    "wang_tao"
+  ],
+  "locations": [
+    "liulichang",
+    "red_lantern_teahouse"
+  ],
+  "missions": [
+    {
+      "missionId": "s9_ep04_m1",
+      "slot": "m1",
+      "placeId": "s9_beijing.zhou_shop",
+      "puzzle": {
+        "paletteId": "witness_compare",
+        "surface": "mission",
+        "engineTable": "dialogues",
+        "missionType": "multipleChoice",
+        "answerSpec": {
+          "answer": "coat_hat",
+          "options": [
+            {
+              "id": "red",
+              "label": "A red puffer jacket and a green scarf",
+              "feedback": "Nobody says red. Compare the answers again."
+            },
+            {
+              "id": "coat_hat",
+              "label": "A long grey coat and a black wool hat"
+            },
+            {
+              "id": "shape",
+              "label": "Just a grey shape",
+              "feedback": "Only Zhou says that. His eyes are old."
+            }
+          ]
+        },
+        "assetNeeds": [
+          "s9_beijing.asset.zhou_shop",
+          "s9_beijing.asset.char_zhou_base",
+          "s9_beijing.asset.c04_ling_base",
+          "s9_beijing.asset.c04_mr_fu_base"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "A talk in Zhou's shop: Master Zhou, Ling (his helper) and Old Fu (the tea seller next door). Only Ling and Old Fu agree on what the buyer wore: a long grey coat and a black wool hat. Zhou's eyes are old.",
+          "Heard after the deduction (then): Old Fu says he hummed an opera song; Ling says he came at 11 AM on New Year's Eve (Case 05 uses the time)."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s9_ep03_e4",
+          "use": "textMention",
+          "note": "The copy was picked up on New Year's Eve."
+        },
+        {
+          "ref": "s9_ep03_e3",
+          "use": "textMention",
+          "note": "The slip says Wang Tao."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s9_ep04_c1",
+        "evidence": "s9_ep04_e1"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "comprehension",
+        "objective": "세 사람에게 같은 질문(What did the man look like?)을 하고 같은 옷차림(a long grey coat and a black wool hat)을 말한 두 진술을 찾는다. 이어서 콧노래와 찾아간 시각을 듣는다.",
+        "skill": "sentenceMeaning",
+        "expressions": [
+          "a long grey coat",
+          "a black wool hat",
+          "he hummed"
+        ]
+      },
+      "play": {
+        "title": "The Man Who Came Back",
+        "location": "MASTER ZHOU'S SHOP",
+        "story": [
+          "The third morning of the New Year.",
+          "Ling sweeps snow from the shop step.",
+          "Next door, Old Fu opens his tea shop."
+        ],
+        "letterIntro": "Your notes say:",
+        "letter": "Ask Zhou, Ling and Old Fu about the man.\nTwo of them will say the same thing.",
+        "question": "What did the man who picked up the copy wear?",
+        "hints": [
+          "Ask all three people what the man looked like.",
+          "Two people say the same clothes. Which clothes?"
+        ],
+        "successMessage": "Two people agree: a grey coat and a black hat!",
+        "transition": [
+          "A grey coat, a black hat, an opera song.",
+          "Mei frowns. \"Tao wears a red jacket.\"",
+          "\"Let's go and ask Tao himself.\""
+        ],
+        "mapX": 0.38,
+        "mapY": 0.62,
+        "clue": {
+          "title": "The Man in the Grey Coat",
+          "value": "GREY COAT · BLACK HAT · HUMS OPERA · 11 AM",
+          "note": "A man picked up the copy on New Year's Eve. He wore a long grey coat and a black hat. He hummed opera.",
+          "symbol": "button"
+        },
+        "evidence": {
+          "name": "Ling's Drawing",
+          "icon": "frame",
+          "description": "Ling drew the man: a long grey coat and a black wool hat.",
+          "inscription": "New Year's Eve, 11 AM. He hummed opera."
+        },
+        "dialogue": {
+          "place": "MASTER ZHOU'S SHOP",
+          "background": "assets/seasons/season_09_beijing/locations/zhou_shop.webp",
+          "goal": "Find out what the man looked like.",
+          "how": "Ask each person. Their answers go in your notes.",
+          "guide": "Talk to a person.",
+          "questions": [
+            {
+              "id": "look",
+              "text": "What did the man look like?"
+            },
+            {
+              "id": "when",
+              "text": "When did he come for the copy?"
+            },
+            {
+              "id": "voice",
+              "text": "Did he say anything?"
+            }
+          ],
+          "witnesses": [
+            {
+              "id": "zhou",
+              "name": "Master Zhou",
+              "title": "THE SEAL CARVER",
+              "portrait": "assets/seasons/season_09_beijing/characters/zhou_base.webp",
+              "description": "an old man with small round glasses",
+              "greeting": "My eyes are old, I'm afraid.",
+              "answers": {
+                "look": {
+                  "line": "I saw a grey shape. My eyes are not good.",
+                  "thing": "a grey shape"
+                },
+                "when": {
+                  "line": "On New Year's Eve, I think.",
+                  "thing": "New Year's Eve"
+                },
+                "voice": {
+                  "line": "He said, \"It is for my grandma.\"",
+                  "thing": "for his grandma"
+                }
+              }
+            },
+            {
+              "id": "ling",
+              "name": "Ling",
+              "title": "ZHOU'S HELPER",
+              "portrait": "assets/seasons/season_09_beijing/characters/ling_base.webp",
+              "description": "a young woman in a blue apron",
+              "greeting": "Hi! I sweep, I sell, I see everything!",
+              "answers": {
+                "look": {
+                  "line": "A long grey coat and a black wool hat.",
+                  "thing": "grey coat, black hat"
+                },
+                "when": {
+                  "line": "New Year's Eve, at 11 in the morning.",
+                  "thing": "11 AM"
+                },
+                "voice": {
+                  "line": "He waited by the door. He kept his scarf up.",
+                  "thing": "his scarf up"
+                }
+              }
+            },
+            {
+              "id": "fu",
+              "name": "Old Fu",
+              "title": "THE TEA SELLER",
+              "portrait": "assets/seasons/season_09_beijing/characters/mr_fu_base.webp",
+              "description": "a round man in a black fur hat",
+              "greeting": "Tea? The best green tea on the street!",
+              "answers": {
+                "look": {
+                  "line": "A long grey coat. And a black wool hat, pulled low.",
+                  "thing": "grey coat, black hat"
+                },
+                "when": {
+                  "line": "In the morning. I was opening my shop.",
+                  "thing": "in the morning"
+                },
+                "voice": {
+                  "line": "He hummed an opera song. A good voice!",
+                  "thing": "he hummed opera"
+                }
+              }
+            }
+          ],
+          "deduction": {
+            "topic": "look",
+            "pair": [
+              "ling.look",
+              "fu.look"
+            ],
+            "then": [
+              "fu.voice",
+              "ling.when"
+            ],
+            "askLine": "Ask a question.",
+            "anotherLine": "Ask another person.",
+            "readyLine": "Compare two answers.",
+            "compareGoal": "Find two people who agree about the man.",
+            "compareHow": "Pick two answers and compare.",
+            "matchLine": "Both say: a long grey coat and a black hat.",
+            "offTopicLine": "Those answers are about something else.",
+            "checkLine": "What did he wear? Look for it.",
+            "differentLine": "These two answers are not the same.",
+            "retryLine": "Try another pair.",
+            "thenGoal": "What else did they notice? Find out.",
+            "thenHow": "Ask Old Fu and Ling.",
+            "doneLine": "A grey coat, a black hat, an opera song, 11 o'clock.",
+            "notesLine": "Your notes are full."
+          }
+        },
+        "talk": {
+          "speaker": "zhou_ming",
+          "portrait": "assets/seasons/season_09_beijing/characters/zhou_base.webp",
+          "goal": "Find out who picked up the copy.",
+          "before": {
+            "lines": [
+              {
+                "by": "speaker",
+                "text": "Ling saw him better than me."
+              },
+              {
+                "by": "speaker",
+                "text": "Ask her, and Old Fu next door."
+              },
+              {
+                "by": "detective",
+                "text": "Thank you, Master Zhou."
+              }
+            ]
+          }
+        },
+        "discovery": {
+          "type": "clueFound",
+          "title": "THE MAN IN THE GREY COAT",
+          "detail": "A grey coat, a black hat, an opera song. Who?"
+        }
+      }
+    },
+    {
+      "missionId": "s9_ep04_m2",
+      "slot": "m2",
+      "placeId": "s9_beijing.tao_room",
+      "puzzle": {
+        "paletteId": "scene_explore_choose",
+        "surface": "mission",
+        "engineTable": "explores",
+        "missionType": "multipleChoice",
+        "answerSpec": {
+          "answer": "wall",
+          "options": [
+            {
+              "id": "boat",
+              "label": "The lake with a stone boat",
+              "feedback": "There is no long wall here. Read Tao's note."
+            },
+            {
+              "id": "wall",
+              "label": "The long wall with towers"
+            },
+            {
+              "id": "hall",
+              "label": "The round blue hall",
+              "feedback": "Tao wrote about a wall on the mountains."
+            }
+          ]
+        },
+        "assetNeeds": [
+          "s9_beijing.asset.c04_room_explore",
+          "s9_beijing.asset.c04_photo_wall",
+          "s9_beijing.asset.c04_photo_boat",
+          "s9_beijing.asset.c04_photo_hall"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "A look round (ExploreScene) of Tao's room: Tao has gone. His note on the desk is the document: he went where Grandpa took him when he was sad, a long wall on the mountains with watchtowers and a cable car. The photo wall opens the choice of three of Grandpa's photos.",
+          "The wardrobe note says it plainly: no grey coat. Grandma (talk) says Tao cannot sing a note. Both go to the final."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s9_ep04_c1",
+          "use": "textMention",
+          "note": "The buyer wore a long grey coat and hummed opera."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s9_ep04_c2",
+        "evidence": "s9_ep04_e2"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "application",
+        "objective": "타오의 쪽지(A long wall on the mountains, with towers.)를 읽고, 할아버지 사진 셋 중 만리장성 사진을 고른다.",
+        "skill": "sentenceMeaning",
+        "expressions": [
+          "a long wall on the mountains",
+          "watchtowers",
+          "the cable car"
+        ]
+      },
+      "play": {
+        "title": "Tao's Empty Room",
+        "location": "TAO'S ROOM",
+        "story": [
+          "Tao's door is open. His bed is cold.",
+          "His red jacket is gone from its hook.",
+          "A folded note lies on his desk."
+        ],
+        "letterIntro": "Tao's note:",
+        "letter": "Grandma,\nI did not take your seal.\nI am going to Grandpa's place for sad days.\nA long wall on the mountains, with towers.\nWe rode the cable car up.\nGrandpa's tower is six towers past the cable car.\nI will come back soon.\nTao",
+        "question": "Where did Tao go?",
+        "hints": [
+          "Read Tao's note on the desk. Then tap the photos.",
+          "Which photo shows a long wall with towers?"
+        ],
+        "successMessage": "The Great Wall!",
+        "transition": [
+          "Tao went to the Great Wall at Mutianyu.",
+          "A leaflet lies on Tao's desk too.",
+          "Mei picks it up."
+        ],
+        "mapX": 0.44,
+        "mapY": 0.31,
+        "clue": {
+          "title": "Tao's Note",
+          "value": "GRANDPA'S WALL · THE CABLE CAR",
+          "note": "Tao went to the Great Wall, where Grandpa took him. He has no grey coat.",
+          "symbol": "letter"
+        },
+        "evidence": {
+          "name": "Tao's Note",
+          "icon": "letter",
+          "description": "Tao's note to Grandma. He went to the Great Wall.",
+          "inscription": "I did not take your seal."
+        },
+        "explore": {
+          "picture": {
+            "file": "assets/seasons/season_09_beijing/cases/case_04/room_explore.webp",
+            "pixels": {
+              "width": 1536,
+              "height": 1024
+            }
+          },
+          "place": "Tao's room",
+          "task": "Look around the room. Find Tao's note.",
+          "nextTask": "Now tap Grandpa's photos.",
+          "missLine": "Nothing here. Find Tao's note first.",
+          "guideAt": [
+            691,
+            922
+          ],
+          "spots": [
+            {
+              "id": "note",
+              "kind": "document",
+              "title": "TAO'S NOTE",
+              "label": "A folded note on the desk",
+              "areas": [
+                [
+                  77,
+                  461,
+                  461,
+                  768
+                ]
+              ],
+              "mark": [
+                261,
+                614
+              ]
+            },
+            {
+              "id": "wardrobe",
+              "kind": "note",
+              "title": "THE WARDROBE",
+              "label": "An open wardrobe",
+              "areas": [
+                [
+                  538,
+                  154,
+                  845,
+                  768
+                ]
+              ],
+              "mark": [
+                691,
+                461
+              ],
+              "line": "Red, green and blue clothes. No grey coat at all."
+            },
+            {
+              "id": "shoes",
+              "kind": "note",
+              "title": "LION DANCE SHOES",
+              "label": "Shoes with red pompoms",
+              "areas": [
+                [
+                  922,
+                  819,
+                  1152,
+                  983
+                ]
+              ],
+              "mark": [
+                1029,
+                901
+              ],
+              "line": "His lion dance shoes. He left them behind."
+            },
+            {
+              "id": "photos",
+              "kind": "choice",
+              "title": "GRANDPA'S PHOTOS",
+              "label": "Old photos on the wall",
+              "areas": [
+                [
+                  952,
+                  102,
+                  1475,
+                  461
+                ]
+              ],
+              "mark": [
+                1213,
+                276
+              ],
+              "requires": "note",
+              "lockedLine": "Grandpa's old photos. Read Tao's note first.",
+              "unreadLine": "Read Tao's note first."
+            }
+          ],
+          "others": [
+            {
+              "label": "The bed",
+              "areas": [
+                [
+                  1198,
+                  563,
+                  1505,
+                  799
+                ]
+              ],
+              "line": "The bed is made. He left very early."
+            }
+          ],
+          "choiceTitle": "GRANDPA'S PHOTOS",
+          "choiceHow": "Tap the place in Tao's note.",
+          "choicePixels": {
+            "width": 1024,
+            "height": 1024
+          },
+          "choices": [
+            {
+              "optionId": "boat",
+              "picture": "assets/seasons/season_09_beijing/cases/case_04/photo_boat.webp",
+              "description": "a lake with a stone boat"
+            },
+            {
+              "optionId": "wall",
+              "picture": "assets/seasons/season_09_beijing/cases/case_04/photo_wall.webp",
+              "description": "a long wall with towers"
+            },
+            {
+              "optionId": "hall",
+              "picture": "assets/seasons/season_09_beijing/cases/case_04/photo_hall.webp",
+              "description": "a round blue hall"
+            }
+          ],
+          "opening": [
+            20,
+            20,
+            1516,
+            1004
+          ]
+        },
+        "talk": {
+          "speaker": "wang_nainai",
+          "portrait": "assets/seasons/season_09_beijing/characters/nainai_base.webp",
+          "goal": "Find where Tao went.",
+          "before": {
+            "lines": [
+              {
+                "by": "speaker",
+                "text": "Tao didn't come home last night."
+              },
+              {
+                "by": "speaker",
+                "text": "Oh, what did I say to him?"
+              },
+              {
+                "by": "speaker",
+                "text": "And Tao can't sing a note, you know."
+              },
+              {
+                "by": "detective",
+                "text": "Let's look for a clue in his room."
+              }
+            ]
+          }
+        },
+        "discovery": {
+          "type": "newLead",
+          "title": "TAO WENT TO THE WALL",
+          "detail": "Grandpa's wall on the mountains. But where on the wall?"
+        }
+      }
+    },
+    {
+      "missionId": "s9_ep04_m3",
+      "slot": "m3",
+      "placeId": "s9_beijing.tao_room",
+      "puzzle": {
+        "paletteId": "number_entry",
+        "surface": "mission",
+        "engineTable": null,
+        "missionType": "numberCode",
+        "answerSpec": {
+          "answer": "20",
+          "codeLength": 2
+        },
+        "assetNeeds": [],
+        "status": "ready",
+        "notes": [
+          "A number read in words: the leaflet says the cable car goes up to Tower 14; Tao's note says Grandpa's tower is six towers past the cable car. 14 + 6 = 20.",
+          "Traps: 14 (the cable car), 08 (six before it), 16."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s9_ep04_c2",
+          "use": "answerDerivation",
+          "note": "Tao went to the Great Wall by the cable car."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s9_ep04_c3",
+        "evidence": "s9_ep04_e3"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "application",
+        "objective": "안내지(The cable car goes up to Tower 14.)와 쪽지(six towers past the cable car)를 읽고 할아버지의 망루 번호(20)를 넣는다.",
+        "skill": "sentenceMeaning",
+        "expressions": [
+          "goes up to",
+          "six towers past"
+        ]
+      },
+      "play": {
+        "title": "Grandpa's Tower",
+        "location": "TAO'S ROOM",
+        "story": [
+          "The leaflet shows the wall on green hills.",
+          "Little towers sit along it like beads.",
+          "Mei reads it out loud."
+        ],
+        "letterIntro": "The leaflet, and Tao's note:",
+        "letter": "MUTIANYU GREAT WALL\nThe cable car goes up to Tower 14.\nEvery tower on the wall has a number.\n\nTao's note says:\nGrandpa's tower is six towers past the cable car.\nWe always sat by its little pine tree.",
+        "question": "Which tower is Grandpa's tower? Type the number.",
+        "hints": [
+          "Find the cable car's tower on the leaflet.",
+          "Six towers past it. Count up from there."
+        ],
+        "successMessage": "Tower 20!",
+        "transition": [
+          "Tower 20, by a little pine tree.",
+          "Grandma holds Tao's note to her heart.",
+          "\"Bring him home. And find the truth.\""
+        ],
+        "feedback": {
+          "14": "Tower 14 is the cable car. Go six towers more.",
+          "08": "Past means after. Count up from 14.",
+          "16": "Count again: six towers past 14."
+        },
+        "orderFeedback": "Right numbers, wrong order. Count again.",
+        "mapX": 0.44,
+        "mapY": 0.31,
+        "clue": {
+          "title": "Tower Twenty",
+          "value": "14 + 6 = TOWER 20",
+          "note": "Grandpa's tower is Tower 20, six towers past the cable car. A little pine grows by it.",
+          "symbol": "map"
+        },
+        "evidence": {
+          "name": "The Mutianyu Leaflet",
+          "icon": "map",
+          "description": "A leaflet of the Great Wall at Mutianyu. The cable car goes to Tower 14.",
+          "inscription": "Tower 20: six towers past it."
+        },
+        "talk": {
+          "speaker": "li_mei",
+          "portrait": "assets/seasons/season_09_beijing/characters/mei_base.webp",
+          "goal": "Plan the trip.",
+          "after": {
+            "lines": [
+              {
+                "by": "speaker",
+                "text": "Tower 20! We can go tomorrow morning."
+              },
+              {
+                "by": "speaker",
+                "text": "The wall is two hours from the city."
+              },
+              {
+                "by": "detective",
+                "text": "Then we start early."
+              }
+            ]
+          }
+        },
+        "discovery": {
+          "type": "deduction",
+          "title": "GRANDPA'S TOWER",
+          "detail": "Tower 20, with a little pine tree. Tao must be there."
+        }
+      }
+    }
+  ],
+  "final": {
+    "missionId": "s9_ep04_final",
+    "slot": "final",
+    "placeId": "s9_beijing.tao_room",
+    "puzzle": {
+      "paletteId": "text_choice",
+      "surface": "finalMission",
+      "engineTable": null,
+      "missionType": "multipleChoice",
+      "answerSpec": {
+        "answer": "borrowed",
+        "options": [
+          {
+            "id": "tao",
+            "label": "Tao bought the copy",
+            "feedback": "Tao has no grey coat, and he can't sing."
+          },
+          {
+            "id": "borrowed",
+            "label": "Someone else bought it and used Tao's name"
+          },
+          {
+            "id": "zhou",
+            "label": "Master Zhou made up the name",
+            "feedback": "Zhou wrote the name the buyer gave him."
+          }
+        ]
+      },
+      "assetNeeds": [],
+      "status": "ready",
+      "notes": [
+        "The turning point of Act 1: the buyer wore a long grey coat and hummed opera (c1); Tao has no grey coat (M2's wardrobe) and cannot sing (Grandma). So someone else bought the copy and gave Tao's name: a plan to blame Tao.",
+        "04→05: Tao is at Tower 20 of the Great Wall; the team goes tomorrow."
+      ]
+    },
+    "clueInputs": [
+      {
+        "ref": "s9_ep04_c1",
+        "use": "answerDerivation",
+        "note": "Grey coat, black hat, hummed opera."
+      },
+      {
+        "ref": "s9_ep04_c2",
+        "use": "answerDerivation",
+        "note": "Tao has no grey coat."
+      },
+      {
+        "ref": "s9_ep03_c3",
+        "use": "textMention",
+        "note": "The slip says Wang Tao."
+      }
+    ],
+    "clueOutputs": {
+      "evidence": "s9_ep04_e4"
+    },
+    "learning": {
+      "dependency": "essential",
+      "level": "application",
+      "objective": "메모(The buyer wore a long grey coat. Tao has no grey coat. Tao can't sing a note!)를 읽고, 다른 사람이 타오의 이름을 빌렸다는 결론을 고른다.",
+      "skill": "sentenceMeaning",
+      "expressions": [
+        "can't sing a note",
+        "used his name"
+      ]
+    },
+    "play": {
+      "title": "A Borrowed Name",
+      "location": "TAO'S ROOM",
+      "story": [
+        "Grandma sits on the edge of Tao's bed.",
+        "Mei reads the notebook out loud.",
+        "\"Now let's think,\" she says."
+      ],
+      "letterIntro": "Your notebook:",
+      "letter": "The slip says the name Wang Tao.\nThe buyer wore a grey coat and a black hat.\nHe hummed an opera song.\nTao has no grey coat.\nGrandma: Tao can't sing a note!",
+      "question": "Who really bought the copy?",
+      "hints": [
+        "Compare the buyer with Tao.",
+        "Clothes and singing. Do they match Tao?"
+      ],
+      "successMessage": "Someone used Tao's name!",
+      "transition": [
+        "Someone borrowed Tao's name.",
+        "But first, Tao must come home.",
+        "Tomorrow: Tower 20 on the Great Wall."
+      ],
+      "mapX": 0.44,
+      "mapY": 0.31,
+      "evidence": {
+        "name": "A Borrowed Name",
+        "icon": "key",
+        "description": "The buyer was not Tao. He used Tao's name.",
+        "inscription": "Grey coat. Black hat. Hums opera."
+      },
+      "ending": [
+        {
+          "by": "speaker",
+          "text": "Not Tao? Oh, my poor boy!",
+          "speaker": "wang_nainai",
+          "portrait": "assets/seasons/season_09_beijing/characters/nainai_base.webp"
+        },
+        {
+          "by": "detective",
+          "text": "Someone borrowed his name. And planned it all.",
+          "evidence": "s9_ep04_e4"
+        },
+        {
+          "by": "speaker",
+          "text": "A grey coat, and an opera song...",
+          "speaker": "li_mei",
+          "portrait": "assets/seasons/season_09_beijing/characters/mei_base.webp"
+        },
+        {
+          "by": "narrator",
+          "text": "Who hums opera, and wanted Tao blamed?"
+        }
+      ]
+    }
+  },
+  "hook": "A grey coat, an opera song, and an empty room!",
+  "learningGoal": {
+    "title": "Describing people, reading a note, counting on",
+    "titleKo": "사람 묘사·쪽지 읽기·수 세기"
+  },
+  "play": {
+    "objectives": [
+      "Find out what the buyer wore.",
+      "Find where Tao went.",
+      "Find Grandpa's tower.",
+      "Find out who really bought the copy."
+    ],
+    "intro": [
+      "The third day of the New Year.",
+      "You and Mei go back to Liulichang.",
+      "Ling, Master Zhou's helper, sweeps the snow.",
+      "She saw the man who picked up the copy."
+    ],
+    "caseSummary": "At 11 AM on New Year's Eve, a man came. He wore a grey coat and a black hat. He hummed opera. Tao has no grey coat and can't sing. Someone borrowed his name. Tao has gone to Tower 20 on the Great Wall.",
+    "place": "LIULICHANG AND THE TEA HOUSE",
+    "keyWords": [
+      "coat",
+      "hat",
+      "opera",
+      "tower",
+      "name"
+    ],
+    "glossary": {
+      "afraid": "두려운, 유감인",
+      "agree": "의견이 같다",
+      "apron": "앞치마",
+      "bead": "구슬",
+      "blame": "탓하다, 의심하다",
+      "boat": "배",
+      "borrowed": "빌린",
+      "bought": "샀다(buy의 과거)",
+      "buyer": "산 사람",
+      "cable": "케이블(cable car 케이블카)",
+      "carver": "조각가, 도장 새기는 사람",
+      "clothes": "옷",
+      "clue": "단서",
+      "coat": "외투",
+      "compare": "비교하다",
+      "copy": "복제품, 가짜; 베끼다",
+      "count": "세다",
+      "dance": "춤; 춤추다",
+      "describe": "묘사하다",
+      "desk": "책상",
+      "edge": "가장자리",
+      "empty": "빈",
+      "eve": "전날 밤(New Year's Eve 섣달그믐)",
+      "folded": "접힌",
+      "frown": "얼굴을 찌푸리다",
+      "fur": "털",
+      "gave": "주었다(give의 과거)",
+      "glass": "유리",
+      "gone": "사라진",
+      "great": "큰, 위대한",
+      "grow": "자라다",
+      "hall": "홀, 큰 방",
+      "hat": "모자",
+      "heart": "마음, 심장",
+      "helper": "도우미",
+      "hill": "언덕",
+      "hook": "옷걸이 고리",
+      "hum": "콧노래를 부르다",
+      "hummed": "콧노래를 불렀다",
+      "jacket": "재킷",
+      "kept": "지켰다(keep의 과거)",
+      "lake": "호수",
+      "leaflet": "안내 전단",
+      "lies": "놓여 있다",
+      "lion": "사자(사자춤의 사자)",
+      "liulichang": "류리창(붓·먹·도장 가게 거리)",
+      "loud": "시끄러운",
+      "master": "장인, 선생",
+      "match": "맞다, 일치하다",
+      "means": "뜻하다",
+      "mountain": "산",
+      "mutianyu": "무톈위(만리장성의 한 구간)",
+      "name": "이름",
+      "note": "쪽지, 메모",
+      "notebook": "공책, 수첩",
+      "notice": "알림",
+      "opera": "오페라, 경극(Beijing opera 베이징 경극)",
+      "order": "주문; 순서",
+      "pair": "짝, 한 쌍",
+      "past": "지나서",
+      "photo": "사진",
+      "pine": "소나무",
+      "plan": "계획",
+      "planned": "계획했다",
+      "pompom": "방울 술",
+      "poor": "불쌍한",
+      "puffer": "패딩(puffer jacket 패딩 점퍼)",
+      "pull": "당기다",
+      "real": "진짜의",
+      "rode": "탔다(ride의 과거)",
+      "sat": "앉았다(sit의 과거)",
+      "saw": "보았다(see의 과거)",
+      "scarf": "목도리",
+      "seal": "도장",
+      "sell": "팔다",
+      "seller": "파는 사람",
+      "shape": "모양",
+      "shoe": "신발",
+      "shop": "가게",
+      "show": "공연; 보여 주다",
+      "sing": "노래하다",
+      "slip": "쪽지, 전표(order slip 주문서)",
+      "step": "계단",
+      "stone": "돌",
+      "street": "거리",
+      "sweep": "쓸다",
+      "tea": "차",
+      "third": "세 번째의",
+      "tower": "망루, 탑",
+      "trip": "여행",
+      "truth": "진실",
+      "twenty": "20, 스물",
+      "voice": "목소리",
+      "wall": "벽, 성벽(Great Wall 만리장성)",
+      "wardrobe": "옷장",
+      "wear": "입다",
+      "wool": "털실, 양모",
+      "wore": "입었다(wear의 과거)",
+      "wrote": "썼다(write의 과거)"
+    }
+  },
+  "notes": [
+    "Season 9 Case 04 (planned, not generated). Act 1 turning point: the copy was planned, and Tao's name was borrowed.",
+    "Gives c1 THE MAN IN THE GREY COAT, c2 TAO'S NOTE, c3 TOWER TWENTY; e1 Ling's Drawing, e2 Tao's Note, e3 The Mutianyu Leaflet, e4 A Borrowed Name.",
+    "Chinese culture: a tea seller on Liulichang, a courtyard house bedroom, lion dance shoes, the Great Wall at Mutianyu with numbered towers and a cable car."
+  ]
+}

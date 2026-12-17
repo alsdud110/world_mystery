@@ -1,0 +1,339 @@
+[
+  {
+    "assetId": "s10_rio.asset.c02_photo_0936",
+    "type": "scene",
+    "use": "puzzle",
+    "subject": "s10_rio.c02_photo_0936",
+    "caseIds": [
+      "s10_ep02"
+    ],
+    "description": "M1's 'before': Kauã's 9:40 AM photo: marmosets on the railing, the bench behind with our tube (gold star on the lid).",
+    "prompt": "A child's phone photo at Urca Hill terrace on a sunny morning, seen straight on: in the upper part, three small grey marmoset monkeys with white ear tufts sitting on a wooden railing over green trees, the round Sugarloaf peak far behind. In the lower middle, a long wooden bench. On the bench lies a long royal-blue tube with its round lid at the left end (21 to 31 percent of the width, 53 to 66 percent of the height): on the flat face of the lid, one small shiny gold star sticker. A black carrying strap lies flat ON TOP of the tube along the bench (40 to 58 percent of the width, 60 to 70 percent of the height). Under the bench on the right, plain stone ground with one green leaf and nothing on it (65 to 75 percent of the width, 80 to 90 percent of the height). No people. No text, letters or numbers anywhere.",
+    "stylePreset": "rio_scene",
+    "width": 1536,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_10_rio/cases/case_02/photo_0936.webp",
+    "references": [
+      "s10_rio.asset.urca_terrace",
+      "s10_rio.asset.tube_with_sticker"
+    ],
+    "status": "planned",
+    "notes": [
+      "Drawn first; photo_0946.webp is drawn from it.",
+      "UNMEASURED: the areas in the plan are where this prompt puts things; measure them on the made picture before generation."
+    ]
+  },
+  {
+    "assetId": "s10_rio.asset.c02_photo_0946",
+    "type": "scene",
+    "use": "puzzle",
+    "subject": "s10_rio.c02_photo_0946",
+    "caseIds": [
+      "s10_ep02"
+    ],
+    "description": "M1's 'after': Kauã's 9:45 AM photo: the same view, the tube now with a lighter plain lid, the strap hanging down, a little white paper under the bench.",
+    "prompt": "The same picture exactly, the same view, size, light, colours, marmosets and positions, with only these three changes and nothing else different: (1) the tube's lid at the left end is a lighter, brand-new blue and has NO gold star sticker; (2) the black strap now hangs down off the front of the bench toward the ground instead of lying on top; (3) under the bench on the right, a small white paper sticker lies on the green leaf. No text, letters or numbers anywhere.",
+    "stylePreset": "rio_scene",
+    "width": 1536,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_10_rio/cases/case_02/photo_0946.webp",
+    "references": [
+      "s10_rio.asset.c02_photo_0936",
+      "s10_rio.asset.tube_no_sticker"
+    ],
+    "status": "planned",
+    "notes": [
+      "An edit of photo_0936.webp: only the three changes, each at least 130 px wide and apart. Check the two pictures line up before measuring.",
+      "UNMEASURED: the areas in the plan are where this prompt puts things; measure them on the made picture before generation."
+    ]
+  },
+  {
+    "assetId": "s10_rio.asset.ev_bench_photos",
+    "type": "object",
+    "use": "puzzle",
+    "subject": "s10_ep02_e1",
+    "caseIds": [
+      "s10_ep02",
+      "s10_ep03"
+    ],
+    "description": "e1 Kauã's Bench Photos (the opening's piece): two printed phone photos of the marmosets and the bench.",
+    "prompt": "Two small printed phone photos lying side by side on a stone wall, a little curled: both show small grey marmoset monkeys on a railing and a long bench behind with a long blue tube on it; in the left photo the tube's lid has a tiny gold star sticker, in the right photo the lid is plain light blue. Plain light background. No letters or numbers.",
+    "stylePreset": "object",
+    "width": 1024,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_10_rio/cases/case_02/bench_photos.webp",
+    "references": [
+      "s10_rio.asset.c02_photo_0936",
+      "s10_rio.asset.c02_photo_0946"
+    ],
+    "status": "planned",
+    "notes": [
+      "e1's card picture; one of the four pictures of the opening (season.plan.json prologue.pieces)."
+    ]
+  },
+  {
+    "assetId": "s10_rio.asset.c02_terrace_explore",
+    "type": "scene",
+    "use": "puzzle",
+    "subject": "s10_rio.c02_terrace_explore",
+    "caseIds": [
+      "s10_ep02"
+    ],
+    "description": "M2's look round: Urca Hill terrace with the bench, a leaf with a price sticker under it, the kiosk, the railing with marmosets, the bathroom door and a map board.",
+    "prompt": "The Urca Hill terrace halfway up to Sugarloaf on a sunny midday, seen from the front: on the left, a small bathroom building with a plain door (2 to 17 percent of the width, 50 to 92 percent of the height); top left, a wooden railing over green trees with small grey marmoset monkeys sitting on it and a small plain sign on a post (3 to 40 percent of the width, 12 to 47 percent of the height); in the middle, a long wooden bench, empty (29 to 64 percent of the width, 59 to 76 percent of the height); just under the bench, a green leaf on the stone with a small white paper sticker on it (43 to 52 percent of the width, 78 to 88 percent of the height), with a dark outline so it stands out; above the bench, a big plain map board of the city on two posts, its face painted with streets and hills but no writing (46 to 58 percent of the width, 20 to 50 percent of the height); on the right, a small fruit kiosk with a striped awning, a blender and green coconuts on the counter (68 to 98 percent of the width, 25 to 78 percent of the height). The round Sugarloaf peak and its cable car wire in the sky at the top. No people. No text, letters or numbers anywhere.",
+    "stylePreset": "rio_scene",
+    "width": 1536,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_10_rio/cases/case_02/terrace_explore.webp",
+    "references": [
+      "s10_rio.asset.urca_terrace"
+    ],
+    "status": "planned",
+    "notes": [
+      "UNMEASURED: the areas in the plan are where this prompt puts things; measure them on the made picture before generation. guideAt [770,60] must stay on the sky."
+    ]
+  },
+  {
+    "assetId": "s10_rio.asset.c02_shop_sun",
+    "type": "scene",
+    "use": "puzzle",
+    "subject": "s10_rio.c02_shop_sun",
+    "caseIds": [
+      "s10_ep02",
+      "s10_ep03"
+    ],
+    "description": "M2's right choice: a Carnival shop front with a big gold sun mask over the door.",
+    "prompt": "The front of a small Carnival shop on a narrow market street in downtown Rio, seen straight on, sunny: an open door in the middle, windows full of colourful feather masks and sequins on each side, and over the door one big shiny gold SUN mask with rays all round it. Strings of little flags above. No people. No text, letters or numbers anywhere: the shop sign board is blank.",
+    "stylePreset": "rio_scene",
+    "width": 1536,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_10_rio/cases/case_02/shop_sun.webp",
+    "references": [
+      "s10_rio.asset.saara_street"
+    ],
+    "status": "planned",
+    "notes": [
+      "Drawn first; the two wrong shop fronts are drawn from it."
+    ]
+  },
+  {
+    "assetId": "s10_rio.asset.c02_shop_moon",
+    "type": "scene",
+    "use": "puzzle",
+    "subject": "s10_rio.c02_shop_moon",
+    "caseIds": [
+      "s10_ep02"
+    ],
+    "description": "M2's wrong choice: the same kind of shop front with a silver moon mask over the door.",
+    "prompt": "The same shop front, the same view and light, but over the door hangs one big shiny SILVER crescent MOON mask instead of a sun. Everything else the same. No people. No text, letters or numbers anywhere.",
+    "stylePreset": "rio_scene",
+    "width": 1536,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_10_rio/cases/case_02/shop_moon.webp",
+    "references": [
+      "s10_rio.asset.c02_shop_sun"
+    ],
+    "status": "planned"
+  },
+  {
+    "assetId": "s10_rio.asset.c02_shop_fan",
+    "type": "scene",
+    "use": "puzzle",
+    "subject": "s10_rio.c02_shop_fan",
+    "caseIds": [
+      "s10_ep02"
+    ],
+    "description": "M2's wrong choice: the same kind of shop front with a gold feather fan over the door.",
+    "prompt": "The same shop front, the same view and light, but over the door hangs one big gold FEATHER FAN, open like a half circle, instead of a mask. Everything else the same. No people. No text, letters or numbers anywhere.",
+    "stylePreset": "rio_scene",
+    "width": 1536,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_10_rio/cases/case_02/shop_fan.webp",
+    "references": [
+      "s10_rio.asset.c02_shop_sun"
+    ],
+    "status": "planned"
+  },
+  {
+    "assetId": "s10_rio.asset.ev_price_sticker",
+    "type": "document",
+    "use": "puzzle",
+    "subject": "s10_ep02_e2",
+    "caseIds": [
+      "s10_ep02",
+      "s10_ep03"
+    ],
+    "description": "e2 The Price Sticker: a small white price sticker, peeled, on a green leaf.",
+    "prompt": "A small white rectangular paper price sticker, a little curled from being peeled, lying on a green leaf, with a tiny gold sun drawing in one corner and blank lines (no writing). Plain light background, dark outline round the sticker. No letters or numbers.",
+    "stylePreset": "object",
+    "width": 1024,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_10_rio/objects/price_sticker.webp",
+    "references": [],
+    "status": "planned",
+    "notes": [
+      "e2's card picture; the game writes 'Casa Folia, Saara Market'."
+    ]
+  },
+  {
+    "assetId": "s10_rio.asset.c02_ze_base",
+    "type": "character",
+    "use": "puzzle",
+    "subject": "s10_rio.ze",
+    "caseIds": [
+      "s10_ep02"
+    ],
+    "description": "Seu Zé, the fruit kiosk man at Urca Hill (not a season character): M3's witness.",
+    "prompt": "Seu Zé, a cheerful Brazilian man of about sixty, brown skin, a white moustache, a straw hat, a yellow apron over a striped shirt, holding a cup of purple açaí with a spoon, a warm smile.",
+    "stylePreset": "character",
+    "width": 1024,
+    "height": 1536,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_10_rio/characters/ze_base.webp",
+    "references": [],
+    "status": "planned",
+    "notes": [
+      "Made up. A witness of Case 02 only."
+    ],
+    "pose": "base"
+  },
+  {
+    "assetId": "s10_rio.asset.c02_paulo_base",
+    "type": "character",
+    "use": "puzzle",
+    "subject": "s10_rio.paulo",
+    "caseIds": [
+      "s10_ep02"
+    ],
+    "description": "Paulo, a guard at the Urca Hill cable car gate (not a season character): M3's witness.",
+    "prompt": "Paulo, a young Brazilian guard of about twenty-five, dark skin, short hair, a light blue uniform shirt with a plain badge, a cap, a radio on his belt, polite and serious.",
+    "stylePreset": "character",
+    "width": 1024,
+    "height": 1536,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_10_rio/characters/paulo_base.webp",
+    "references": [],
+    "status": "planned",
+    "notes": [
+      "Made up. A witness of Case 02 only."
+    ],
+    "pose": "base"
+  },
+  {
+    "assetId": "s10_rio.asset.ev_kiosk_pad",
+    "type": "document",
+    "use": "puzzle",
+    "subject": "s10_ep02_e3",
+    "caseIds": [
+      "s10_ep02"
+    ],
+    "description": "e3 The Kiosk Man's Words: Seu Zé's little order pad beside a cup of açaí.",
+    "prompt": "A small paper order pad with a pencil on a kiosk counter, its page with blank lines (no writing), a cup of purple açaí with banana slices and a green coconut beside it. Plain light background. No letters or numbers.",
+    "stylePreset": "object",
+    "width": 1024,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_10_rio/objects/kiosk_pad.webp",
+    "references": [],
+    "status": "planned",
+    "notes": [
+      "e3's card picture."
+    ]
+  },
+  {
+    "assetId": "s10_rio.asset.ev_swap",
+    "type": "object",
+    "use": "puzzle",
+    "subject": "s10_ep02_e4",
+    "caseIds": [
+      "s10_ep02",
+      "s10_ep03"
+    ],
+    "description": "e4 It Was a Swap: two long blue tubes side by side, one with a gold star sticker on its lid, one with a plain lighter lid.",
+    "prompt": "Two long royal-blue cardboard tubes with black straps lying side by side, the same size and shape: the left one a little worn, a small gold star sticker on its round lid; the right one new, its lid a lighter blue and plain. A curved arrow of white dots between them like a swap. Plain light background, dark outline round each tube. No letters or numbers.",
+    "stylePreset": "object",
+    "width": 1024,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_10_rio/objects/swap.webp",
+    "references": [
+      "s10_rio.asset.tube_with_sticker",
+      "s10_rio.asset.tube_no_sticker"
+    ],
+    "status": "planned",
+    "notes": [
+      "e4's card picture."
+    ]
+  },
+  {
+    "type": "scene",
+    "use": "puzzle",
+    "caseIds": [
+      "s10_ep02"
+    ],
+    "stylePreset": "rio_scene",
+    "width": 1536,
+    "height": 1024,
+    "transparent": false,
+    "references": [
+      "s10_rio.asset.urca_terrace",
+      "s10_rio.asset.tube_with_sticker"
+    ],
+    "status": "planned",
+    "assetId": "s10_rio.asset.c02_what_marmoset",
+    "subject": "s10_rio.c02_what_marmoset",
+    "description": "Final wrong choice: a marmoset running off with the long blue tube.",
+    "prompt": "The Urca Hill terrace bench in morning light, the same bench as the terrace scene. A tiny grey marmoset with white ear tufts tugs one end of a long royal-blue cardboard tube with a black strap, pulling it off the bench, comically too big for it. Soft and funny, not scary. No people. No text, letters or numbers anywhere.",
+    "outputPath": "assets/seasons/season_10_rio/cases/case_02/what_marmoset.webp"
+  },
+  {
+    "type": "scene",
+    "use": "puzzle",
+    "caseIds": [
+      "s10_ep02"
+    ],
+    "stylePreset": "rio_scene",
+    "width": 1536,
+    "height": 1024,
+    "transparent": false,
+    "references": [
+      "s10_rio.asset.urca_terrace",
+      "s10_rio.asset.tube_with_sticker"
+    ],
+    "status": "planned",
+    "assetId": "s10_rio.asset.c02_what_open",
+    "subject": "s10_rio.c02_what_open",
+    "description": "Final wrong choice: hands opening the tube on the bench and pulling a flag out.",
+    "prompt": "The Urca Hill terrace bench in morning light. Two adult hands (no face shown) hold a long royal-blue cardboard tube on the bench; its round lid with a small gold star sticker is off, and a folded blue cloth is half pulled out of the tube. Calm, no other people. No text, letters or numbers anywhere.",
+    "outputPath": "assets/seasons/season_10_rio/cases/case_02/what_open.webp"
+  },
+  {
+    "type": "scene",
+    "use": "puzzle",
+    "caseIds": [
+      "s10_ep02"
+    ],
+    "stylePreset": "rio_scene",
+    "width": 1536,
+    "height": 1024,
+    "transparent": false,
+    "references": [
+      "s10_rio.asset.urca_terrace",
+      "s10_rio.asset.tube_with_sticker"
+    ],
+    "status": "planned",
+    "assetId": "s10_rio.asset.c02_what_wind",
+    "subject": "s10_rio.c02_what_wind",
+    "description": "Final wrong choice: the wind blowing the gold star sticker off the lid.",
+    "prompt": "The Urca Hill terrace bench in morning light. A long royal-blue cardboard tube lies on the bench; a strong gust bends the palm leaves, and a small gold star sticker flies off the tube's round lid into the air, with a few leaves. No people. No text, letters or numbers anywhere.",
+    "outputPath": "assets/seasons/season_10_rio/cases/case_02/what_wind.webp"
+  }
+]

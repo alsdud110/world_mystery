@@ -1,0 +1,1016 @@
+{
+  "schemaVersion": 1,
+  "caseId": "s9_ep12",
+  "seasonId": "s9_beijing",
+  "number": 12,
+  "actId": "act3",
+  "title": "One Seal, Two Families",
+  "synopsis": [
+    "Is the seal from the staff the real one?",
+    "And whose seal is it, really?"
+  ],
+  "goal": "Check the seal, and find out who made it.",
+  "characters": [
+    "li_mei",
+    "wang_nainai",
+    "song_wen",
+    "lin_fang",
+    "wang_tao",
+    "dou_dou"
+  ],
+  "locations": [
+    "forbidden_city"
+  ],
+  "missions": [
+    {
+      "missionId": "s9_ep12_m1",
+      "slot": "m1",
+      "placeId": "s9_beijing.palace_exhibition",
+      "puzzle": {
+        "paletteId": "picture_choice",
+        "surface": "mission",
+        "engineTable": null,
+        "missionType": "imageChoice",
+        "answerSpec": {
+          "answer": "bite",
+          "options": [
+            {
+              "id": "perfect",
+              "label": "Four sharp corners",
+              "feedback": "That is the copy's print. Read Grandma's words.",
+              "altText": "a square red print with four sharp corners",
+              "picture": "assets/seasons/season_09_beijing/cases/case_01/print_perfect.webp"
+            },
+            {
+              "id": "round",
+              "label": "A red circle",
+              "feedback": "The real print is a square.",
+              "altText": "a round red print with a dragon",
+              "picture": "assets/seasons/season_09_beijing/cases/case_01/print_round.webp"
+            },
+            {
+              "id": "bite",
+              "label": "A bite at the top left",
+              "altText": "a square red print with a bite at the top left",
+              "picture": "assets/seasons/season_09_beijing/objects/real_print.webp"
+            },
+            {
+              "id": "bottom",
+              "label": "A bite at the bottom right",
+              "feedback": "A bite, yes. But which corner?",
+              "altText": "a square red print with a bite at the bottom right",
+              "picture": "assets/seasons/season_09_beijing/cases/case_01/print_bottom.webp"
+            }
+          ]
+        },
+        "assetNeeds": [
+          "s9_beijing.asset.c01_print_perfect",
+          "s9_beijing.asset.c01_print_round",
+          "s9_beijing.asset.real_print",
+          "s9_beijing.asset.c01_print_bottom"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "A picture choice with the names hidden: Lin lays out four prints: the seal from the staff, Zhou's copy and two museum prints. Grandma says again how the real print looks (a square, the bite at the top left). The print with the bite came from the seal in the staff: it is the real seal.",
+          "The four pictures are Case 01's (one picture serves every case that shows it)."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s9_ep11_e3",
+          "use": "textMention",
+          "note": "The seal from the staff."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s9_ep12_c1",
+        "evidence": "s9_ep12_e1"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "application",
+        "objective": "할머니의 말(The bite is in the top left corner.)을 읽고, 네 도장 자국 중 진짜 도장의 자국을 고른다.",
+        "skill": "vocabulary",
+        "expressions": [
+          "the top left corner",
+          "four sharp corners"
+        ]
+      },
+      "play": {
+        "title": "The Real Print",
+        "location": "THE PALACE MUSEUM",
+        "story": [
+          "Snow lies on the golden roofs.",
+          "Lin lays four red prints on a white table.",
+          "Grandma holds her breath."
+        ],
+        "letterIntro": "Grandma Wang says:",
+        "letter": "My seal's print is a red square with a dragon.\nIt has a tiny bite.\nThe bite is in the top left corner.\nThe copy's print has four sharp corners.",
+        "question": "Which print is the real seal's?",
+        "hints": [
+          "Look at the shape. Then look at the corners.",
+          "Find the square with the bite. Which corner?"
+        ],
+        "successMessage": "The bite at the top left! It is real!",
+        "transition": [
+          "The print with the bite came from the staff.",
+          "Dou Dou hands you two paper letters: F and R.",
+          "\"For my banner! Keep them safe.\""
+        ],
+        "mapX": 0.5,
+        "mapY": 0.45,
+        "clue": {
+          "title": "The Real Seal",
+          "value": "THE BITE IS THERE · IT IS REAL",
+          "note": "Its print has the bite. The seal from the staff is real.",
+          "symbol": "seal"
+        },
+        "evidence": {
+          "name": "The Real Print",
+          "icon": "seal",
+          "description": "The print with the bite came from the staff's seal.",
+          "inscription": "It is the Jade Dragon Seal."
+        },
+        "hideOptionNames": true,
+        "talk": {
+          "speaker": "wang_nainai",
+          "portrait": "assets/seasons/season_09_beijing/characters/nainai_base.webp",
+          "goal": "Check the seal.",
+          "after": {
+            "lines": [
+              {
+                "by": "speaker",
+                "text": "My seal! My real seal!"
+              },
+              {
+                "by": "speaker",
+                "text": "That little bite was never so beautiful."
+              },
+              {
+                "by": "detective",
+                "text": "Now, Lin has something to show us."
+              }
+            ]
+          }
+        },
+        "discovery": {
+          "type": "clueConfirmed",
+          "title": "THE REAL SEAL",
+          "detail": "The bite is there. The Jade Dragon Seal is home."
+        }
+      }
+    },
+    {
+      "missionId": "s9_ep12_m2",
+      "slot": "m2",
+      "placeId": "s9_beijing.palace_archive",
+      "puzzle": {
+        "paletteId": "record_mismatch",
+        "surface": "mission",
+        "engineTable": "records",
+        "missionType": "matchPairs",
+        "answerSpec": {
+          "answer": "carved:carved",
+          "options": [
+            {
+              "id": "seal",
+              "label": "The seal"
+            },
+            {
+              "id": "when",
+              "label": "When"
+            },
+            {
+              "id": "where",
+              "label": "Where"
+            },
+            {
+              "id": "carved",
+              "label": "Carved by"
+            }
+          ]
+        },
+        "assetNeeds": [
+          "s9_beijing.asset.c12_archive_card",
+          "s9_beijing.asset.c12_family_notebook"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "Two records compared (RecordsScene) in the museum archive: the museum's record card for the old photo and Song's family notebook. They agree on the seal, when (100 years ago) and where (Liulichang); only 'carved by' differs: WANG SHAN AND SONG HE on the card, SONG HE in the notebook.",
+          "Both papers are blank in their pictures; the game writes every word. Sheet corners, crops and layouts are planned (Case 08 Sydney numbers) and must be measured on the made pictures."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s9_ep12_c1",
+          "use": "textMention",
+          "note": "The real seal is back."
+        },
+        {
+          "ref": "s9_ep11_e4",
+          "use": "textMention",
+          "note": "Song thought a man of his family carved it."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s9_ep12_c2",
+        "evidence": "s9_ep12_e2"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "comprehension",
+        "objective": "박물관 기록과 송 집안의 공책을 읽고, 맞지 않는 한 줄(Carved by)을 찾는다.",
+        "skill": "sentenceMeaning",
+        "expressions": [
+          "carved by",
+          "together",
+          "does not match"
+        ]
+      },
+      "play": {
+        "title": "Two Old Papers",
+        "location": "THE MUSEUM ARCHIVE",
+        "story": [
+          "The archive is quiet and smells of old paper.",
+          "Lin lays two papers under the green lamp.",
+          "Song looks at them for a long time."
+        ],
+        "letterIntro": "Lin says:",
+        "letter": "This is our museum record of the old photo.\nSong brought his family notebook.\nRead both papers.\nFind the line that does not match.",
+        "question": "Which line does not match?",
+        "hints": [
+          "Tap each paper and read it.",
+          "Who carved the seal? Read that line on both."
+        ],
+        "successMessage": "Carved by! The two papers do not match!",
+        "transition": [
+          "Two names on the museum card. One in the notebook.",
+          "Dou Dou hands you two more letters: I and E.",
+          "Song wipes his eyes."
+        ],
+        "feedback": {
+          "seal:seal": "Both say JADE DRAGON.",
+          "when:when": "Both say 100 YEARS AGO.",
+          "where:where": "Both say LIULICHANG."
+        },
+        "mapX": 0.5,
+        "mapY": 0.45,
+        "clue": {
+          "title": "Two Carvers",
+          "value": "WANG SHAN AND SONG HE · TOGETHER",
+          "note": "The museum record says two friends carved it together.",
+          "symbol": "letter"
+        },
+        "evidence": {
+          "name": "The Museum Record",
+          "icon": "letter",
+          "description": "The museum record of the old photo. Two friends carved the seal.",
+          "inscription": "Wang Shan and Song He, 100 years ago."
+        },
+        "records": {
+          "first": {
+            "id": "card",
+            "name": "THE MUSEUM RECORD",
+            "picture": {
+              "file": "assets/seasons/season_09_beijing/cases/case_12/archive_card.webp",
+              "pixels": {
+                "width": 1536,
+                "height": 1024
+              }
+            },
+            "crop": [
+              430,
+              30,
+              1110,
+              975
+            ],
+            "sheet": {
+              "corners": [
+                [
+                  498,
+                  150
+                ],
+                [
+                  1050,
+                  150
+                ],
+                [
+                  1050,
+                  912
+                ],
+                [
+                  498,
+                  912
+                ]
+              ],
+              "flat": [
+                340,
+                469
+              ],
+              "title": [
+                24,
+                40,
+                316,
+                88
+              ],
+              "rows": [
+                112,
+                184,
+                256,
+                328
+              ],
+              "rowHeight": 56,
+              "labelLeft": 20,
+              "labelRight": 150,
+              "valueLeft": 158,
+              "valueRight": 322,
+              "noteRow": 404,
+              "noteLeft": 20,
+              "reach": 3,
+              "ink": 0.62
+            },
+            "title": "PALACE MUSEUM RECORD",
+            "lines": [
+              {
+                "id": "seal",
+                "label": "SEAL",
+                "value": "JADE DRAGON"
+              },
+              {
+                "id": "when",
+                "label": "WHEN",
+                "value": "100 YEARS AGO"
+              },
+              {
+                "id": "where",
+                "label": "WHERE",
+                "value": "LIULICHANG"
+              },
+              {
+                "id": "carved",
+                "label": "CARVED BY",
+                "value": "WANG SHAN + SONG HE"
+              }
+            ],
+            "label": "The museum's record card",
+            "note": "Photo: two friends at work."
+          },
+          "second": {
+            "id": "notebook",
+            "name": "SONG'S NOTEBOOK",
+            "picture": {
+              "file": "assets/seasons/season_09_beijing/cases/case_12/family_notebook.webp",
+              "pixels": {
+                "width": 1536,
+                "height": 1024
+              }
+            },
+            "crop": [
+              430,
+              30,
+              1110,
+              975
+            ],
+            "sheet": {
+              "corners": [
+                [
+                  498,
+                  150
+                ],
+                [
+                  1050,
+                  150
+                ],
+                [
+                  1050,
+                  912
+                ],
+                [
+                  498,
+                  912
+                ]
+              ],
+              "flat": [
+                340,
+                469
+              ],
+              "title": [
+                24,
+                40,
+                316,
+                88
+              ],
+              "rows": [
+                112,
+                184,
+                256,
+                328
+              ],
+              "rowHeight": 56,
+              "labelLeft": 20,
+              "labelRight": 150,
+              "valueLeft": 158,
+              "valueRight": 322,
+              "noteRow": 404,
+              "noteLeft": 20,
+              "reach": 3,
+              "ink": 0.62
+            },
+            "title": "OUR FAMILY",
+            "lines": [
+              {
+                "id": "seal",
+                "label": "SEAL",
+                "value": "JADE DRAGON"
+              },
+              {
+                "id": "when",
+                "label": "WHEN",
+                "value": "100 YEARS AGO"
+              },
+              {
+                "id": "where",
+                "label": "WHERE",
+                "value": "LIULICHANG"
+              },
+              {
+                "id": "carved",
+                "label": "CARVED BY",
+                "value": "SONG HE"
+              }
+            ],
+            "label": "Song's family notebook",
+            "note": "Written by Song He's son."
+          },
+          "readTask": "Tap each paper to read it.",
+          "compareTask": "Tap the line that does not match.",
+          "checkLabel": "THESE DO NOT MATCH"
+        },
+        "talk": {
+          "speaker": "song_wen",
+          "portrait": "assets/seasons/season_09_beijing/characters/song_base.webp",
+          "goal": "Think about the two papers.",
+          "after": {
+            "lines": [
+              {
+                "by": "speaker",
+                "text": "Our notebook only wrote Song He."
+              },
+              {
+                "by": "speaker",
+                "text": "It left out his friend, Wang Shan."
+              },
+              {
+                "by": "speaker",
+                "text": "I was so wrong."
+              },
+              {
+                "by": "detective",
+                "text": "The seal was made by two friends."
+              }
+            ]
+          }
+        },
+        "discovery": {
+          "type": "storyDiscovery",
+          "title": "TWO FRIENDS",
+          "detail": "Wang Shan and Song He carved it together, long ago."
+        }
+      }
+    },
+    {
+      "missionId": "s9_ep12_m3",
+      "slot": "m3",
+      "placeId": "s9_beijing.palace_exhibition",
+      "puzzle": {
+        "paletteId": "scene_explore_choose",
+        "surface": "mission",
+        "engineTable": "explores",
+        "missionType": "multipleChoice",
+        "answerSpec": {
+          "answer": "seal",
+          "options": [
+            {
+              "id": "robe",
+              "label": "The case with a dragon robe",
+              "feedback": "That case is full. Read the plan."
+            },
+            {
+              "id": "bronze",
+              "label": "The case with a bronze dragon",
+              "feedback": "A bronze dragon, not a seal. Read the plan."
+            },
+            {
+              "id": "seal",
+              "label": "The small case with a photo of two friends"
+            }
+          ]
+        },
+        "assetNeeds": [
+          "s9_beijing.asset.c12_hall_explore",
+          "s9_beijing.asset.c12_case_robe",
+          "s9_beijing.asset.c12_case_bronze",
+          "s9_beijing.asset.case_seal"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "A look round (ExploreScene) of the exhibition hall. Lin's exhibition plan is the document: the new small case holds the jade seal with the photo of two friends beside it. The three glass cases open the choice."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s9_ep12_c2",
+          "use": "answerDerivation",
+          "note": "Two friends carved it; their photo goes beside it."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s9_ep12_c3",
+        "evidence": "s9_ep12_e3"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "application",
+        "objective": "전시 안내판(The new case: a small jade seal, with a photo of two friends beside it.)을 읽고, 도장이 들어갈 유리 상자를 고른다.",
+        "skill": "sentenceMeaning",
+        "expressions": [
+          "beside it",
+          "a photo of two friends"
+        ]
+      },
+      "play": {
+        "title": "The Seal's New Home",
+        "location": "THE PALACE MUSEUM",
+        "story": [
+          "The hall is red and gold and quiet.",
+          "Three glass cases wait in a row.",
+          "Lin smiles. \"One is for your seal, Grandma.\""
+        ],
+        "letterIntro": "Lin's exhibition plan:",
+        "letter": "DRAGONS OF THE PALACE\nCase one: a dragon robe for an emperor.\nCase two: a bronze dragon.\nThe new case: a small jade seal.\nA photo of two friends goes beside it.",
+        "question": "Which case is for the Jade Dragon Seal?",
+        "hints": [
+          "Read Lin's plan. Then tap the glass cases.",
+          "Which case has room for a small seal?"
+        ],
+        "successMessage": "The small case, with the two friends!",
+        "transition": [
+          "Grandma lays her seal on the red cushion.",
+          "Dou Dou hands you three letters: N, D and S.",
+          "\"Now my banner can go up!\""
+        ],
+        "mapX": 0.5,
+        "mapY": 0.45,
+        "clue": {
+          "title": "The Seal's New Home",
+          "value": "A SMALL CASE · TWO FRIENDS' PHOTO",
+          "note": "The seal goes in a small case by two friends.",
+          "symbol": "palace"
+        },
+        "evidence": {
+          "name": "The New Glass Case",
+          "icon": "palace",
+          "description": "A small glass case for the seal, with the photo of two friends.",
+          "inscription": "Dragons of the Palace."
+        },
+        "explore": {
+          "picture": {
+            "file": "assets/seasons/season_09_beijing/cases/case_12/hall_explore.webp",
+            "pixels": {
+              "width": 1536,
+              "height": 1024
+            }
+          },
+          "place": "A hall of the Palace Museum",
+          "task": "Look around. Find Lin's exhibition plan.",
+          "nextTask": "Now tap the glass cases.",
+          "missLine": "Nothing here. Find Lin's plan first.",
+          "guideAt": [
+            154,
+            922
+          ],
+          "spots": [
+            {
+              "id": "plan",
+              "kind": "document",
+              "title": "LIN'S PLAN",
+              "label": "A plan on a stand",
+              "areas": [
+                [
+                  61,
+                  410,
+                  276,
+                  768
+                ]
+              ],
+              "mark": [
+                169,
+                584
+              ]
+            },
+            {
+              "id": "wall",
+              "kind": "note",
+              "title": "THE RED WALL",
+              "label": "An old red wall",
+              "areas": [
+                [
+                  307,
+                  307,
+                  538,
+                  717
+                ]
+              ],
+              "mark": [
+                415,
+                512
+              ],
+              "line": "Palace walls, hundreds of years old."
+            },
+            {
+              "id": "beams",
+              "kind": "note",
+              "title": "THE BEAMS",
+              "label": "Painted roof beams",
+              "areas": [
+                [
+                  307,
+                  0,
+                  1229,
+                  205
+                ]
+              ],
+              "mark": [
+                768,
+                102
+              ],
+              "line": "Golden beams, painted blue and green."
+            },
+            {
+              "id": "doors",
+              "kind": "note",
+              "title": "THE COURTYARD",
+              "label": "Open doors to the snow",
+              "areas": [
+                [
+                  1260,
+                  205,
+                  1521,
+                  717
+                ]
+              ],
+              "mark": [
+                1382,
+                461
+              ],
+              "line": "Snow on the golden roofs outside."
+            },
+            {
+              "id": "cases",
+              "kind": "choice",
+              "title": "THREE GLASS CASES",
+              "label": "Three cases on red stands",
+              "areas": [
+                [
+                  614,
+                  358,
+                  1229,
+                  819
+                ]
+              ],
+              "mark": [
+                922,
+                584
+              ],
+              "requires": "plan",
+              "lockedLine": "Three cases. Read Lin's plan first.",
+              "unreadLine": "Read Lin's plan first."
+            }
+          ],
+          "others": [
+            {
+              "label": "The floor",
+              "areas": [
+                [
+                  384,
+                  870,
+                  1229,
+                  1024
+                ]
+              ],
+              "line": "Old stone floor. Look at the cases."
+            }
+          ],
+          "choiceTitle": "THREE GLASS CASES",
+          "choiceHow": "Tap the case for the seal.",
+          "choicePixels": {
+            "width": 1024,
+            "height": 1024
+          },
+          "choices": [
+            {
+              "optionId": "robe",
+              "picture": "assets/seasons/season_09_beijing/cases/case_12/case_robe.webp",
+              "description": "a case with a dragon robe"
+            },
+            {
+              "optionId": "bronze",
+              "picture": "assets/seasons/season_09_beijing/cases/case_12/case_bronze.webp",
+              "description": "a case with a bronze dragon"
+            },
+            {
+              "optionId": "seal",
+              "picture": "assets/seasons/season_09_beijing/objects/case_seal.webp",
+              "description": "a small case with a photo"
+            }
+          ],
+          "opening": [
+            20,
+            20,
+            1516,
+            1004
+          ]
+        },
+        "talk": {
+          "speaker": "lin_fang",
+          "portrait": "assets/seasons/season_09_beijing/characters/lin_base.webp",
+          "goal": "Find the seal's case.",
+          "before": {
+            "lines": [
+              {
+                "by": "speaker",
+                "text": "The show opens today, at last."
+              },
+              {
+                "by": "speaker",
+                "text": "Your seal will sit with two friends."
+              },
+              {
+                "by": "detective",
+                "text": "I'll read your plan first."
+              }
+            ]
+          }
+        },
+        "discovery": {
+          "type": "newLead",
+          "title": "A HOME FOR THE SEAL",
+          "detail": "The seal sits by the photo of the two friends."
+        }
+      }
+    }
+  ],
+  "final": {
+    "missionId": "s9_ep12_final",
+    "slot": "final",
+    "placeId": "s9_beijing.palace_exhibition",
+    "puzzle": {
+      "paletteId": "letter_tile_lock",
+      "surface": "finalMission",
+      "engineTable": null,
+      "missionType": "letterLock",
+      "answerSpec": {
+        "answer": "FRIENDS",
+        "options": [
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "s",
+            "label": "S"
+          },
+          {
+            "id": "f",
+            "label": "F"
+          },
+          {
+            "id": "n",
+            "label": "N"
+          },
+          {
+            "id": "i",
+            "label": "I"
+          },
+          {
+            "id": "r",
+            "label": "R"
+          }
+        ]
+      },
+      "assetNeeds": [],
+      "status": "ready",
+      "notes": [
+        "The seven tiles are Dou Dou's banner letters, given in this case's missions: F and R (M1), I and E (M2), N, D and S (M3). The letter lists them by mission; the word is what Wang Shan and Song He were, and what the two families become: FRIENDS. Listed so they never spell the answer.",
+        "The season ends here."
+      ]
+    },
+    "clueInputs": [
+      {
+        "ref": "s9_ep12_c1",
+        "use": "answerDerivation",
+        "note": "Letters F and R."
+      },
+      {
+        "ref": "s9_ep12_c2",
+        "use": "answerDerivation",
+        "note": "Letters I and E."
+      },
+      {
+        "ref": "s9_ep12_c3",
+        "use": "answerDerivation",
+        "note": "Letters N, D and S."
+      }
+    ],
+    "clueOutputs": {
+      "evidence": "s9_ep12_e4"
+    },
+    "learning": {
+      "dependency": "essential",
+      "level": "application",
+      "objective": "도우도우가 준 글자(F, R, I, E, N, D, S)를 받은 순서대로 놓아, 두 집안을 잇는 말(FRIENDS)을 만든다.",
+      "skill": "vocabulary",
+      "expressions": [
+        "friends",
+        "in the order"
+      ]
+    },
+    "play": {
+      "title": "One Seal, Two Families",
+      "location": "THE PALACE MUSEUM",
+      "story": [
+        "Dou Dou holds up her long red banner.",
+        "Its middle is empty.",
+        "\"Put my letters on it!\" she says."
+      ],
+      "letterIntro": "Dou Dou's banner letters:",
+      "letter": "After the prints: F and R.\nAfter the two papers: I and E.\nAfter the glass case: N, D and S.\nPut them in the order I gave them.\nIt is what Wang Shan and Song He were.",
+      "question": "What word goes on Dou Dou's banner? Use the seven tiles.",
+      "hints": [
+        "Every tile is used once.",
+        "Start with the two letters from the prints."
+      ],
+      "successMessage": "FRIENDS!",
+      "transition": [
+        "The banner goes up over the little case.",
+        "Two families stand under it, side by side.",
+        "Outside, the snow sparkles on the golden roofs."
+      ],
+      "orderFeedback": "All letters right. Now use the order she gave them.",
+      "mapX": 0.5,
+      "mapY": 0.45,
+      "evidence": {
+        "name": "Dou Dou's Banner",
+        "icon": "palace",
+        "description": "Dou Dou's banner over the seal's glass case.",
+        "inscription": "Two friends made it. Two families share it."
+      },
+      "lockTitle": "DOU DOU'S BANNER",
+      "ending": [
+        {
+          "by": "speaker",
+          "text": "Song, come and drink tea with me.",
+          "speaker": "wang_nainai",
+          "portrait": "assets/seasons/season_09_beijing/characters/nainai_base.webp"
+        },
+        {
+          "by": "speaker",
+          "text": "Thank you, Grandma Wang. I don't deserve it.",
+          "speaker": "song_wen",
+          "portrait": "assets/seasons/season_09_beijing/characters/song_base.webp"
+        },
+        {
+          "by": "speaker",
+          "text": "Bao and I will practise together!",
+          "speaker": "wang_tao",
+          "portrait": "assets/seasons/season_09_beijing/characters/tao_base.webp"
+        },
+        {
+          "by": "detective",
+          "text": "Two friends made this seal. Now two families share it.",
+          "evidence": "s9_ep12_e4"
+        },
+        {
+          "by": "narrator",
+          "text": "The snow falls softly on the golden roofs."
+        }
+      ]
+    }
+  },
+  "hook": "A real print, two old papers, and two friends!",
+  "learningGoal": {
+    "title": "Checking a print, comparing records, a word from letters",
+    "titleKo": "도장 자국 확인·기록 비교·글자로 낱말 만들기"
+  },
+  "play": {
+    "objectives": [
+      "Check the print of the seal from the staff.",
+      "Find the line that does not match.",
+      "Find the seal's glass case.",
+      "Make the word for Dou Dou's banner."
+    ],
+    "intro": [
+      "The sixteenth day of the New Year.",
+      "Snow lies on the golden roofs of the Forbidden City.",
+      "Today the seal comes to the Palace Museum.",
+      "Grandma, Tao, Song and Lin all come.",
+      "But first: is it the real seal?"
+    ],
+    "caseSummary": "The seal from the staff makes the bite print. It is real. The museum record says two friends carved it. Song's notebook only named Song He. The seal goes on show with both names. FRIENDS.",
+    "place": "THE PALACE MUSEUM",
+    "keyWords": [
+      "print",
+      "record",
+      "carved",
+      "case",
+      "friends"
+    ],
+    "glossary": {
+      "archive": "기록 보관실",
+      "banner": "현수막",
+      "beam": "들보(천장 나무)",
+      "beautiful": "아름다운",
+      "bite": "물어뜯은 자국(여기서는 깨진 자국)",
+      "breath": "숨",
+      "bronze": "청동",
+      "card": "카드",
+      "carve": "새기다, 조각하다",
+      "carvers": "도장 새기는 사람들",
+      "case": "사건; 상자, 진열장",
+      "check": "확인하다",
+      "circle": "원, 동그라미",
+      "compare": "비교하다",
+      "copy": "복제품, 가짜; 베끼다",
+      "corner": "모서리",
+      "courtyard": "안뜰",
+      "cushion": "방석",
+      "deserve": "~할 자격이 있다",
+      "dragon": "용",
+      "emperor": "황제",
+      "empty": "빈",
+      "exhibition": "전시회",
+      "family": "가족",
+      "forbidden": "금지된(Forbidden City 자금성)",
+      "friend": "친구",
+      "gave": "주었다(give의 과거)",
+      "glass": "유리",
+      "gold": "금; 금색",
+      "golden": "금빛의",
+      "hall": "홀, 큰 방",
+      "hundreds": "수백",
+      "jade": "옥(초록빛 보석 돌)",
+      "lamp": "등, 램프",
+      "lay": "놓다",
+      "letter": "편지; 글자",
+      "lies": "놓여 있다",
+      "liulichang": "류리창(붓·먹·도장 가게 거리)",
+      "match": "맞다, 일치하다",
+      "museum": "박물관",
+      "name": "이름",
+      "named": "이름을 붙인",
+      "notebook": "공책, 수첩",
+      "order": "주문; 순서",
+      "painted": "그림을 그린, 칠한",
+      "palace": "궁전",
+      "photo": "사진",
+      "plan": "계획",
+      "practise": "연습하다",
+      "print": "찍힌 자국; 찍다",
+      "real": "진짜의",
+      "record": "기록",
+      "robe": "긴 옷, 용포",
+      "roof": "지붕",
+      "row": "줄",
+      "safe": "안전한",
+      "seal": "도장",
+      "shape": "모양",
+      "share": "함께 나누다",
+      "sharp": "날카로운, 뾰족한",
+      "show": "공연; 보여 주다",
+      "sixteenth": "열여섯 번째의",
+      "smell": "냄새가 나다",
+      "sparkle": "반짝이다",
+      "square": "네모난; 정사각형",
+      "staff": "봉, 막대(손오공의 여의봉)",
+      "stone": "돌",
+      "tea": "차",
+      "tile": "글자 타일",
+      "tiny": "아주 작은",
+      "together": "함께",
+      "wall": "벽, 성벽(Great Wall 만리장성)",
+      "whose": "누구의",
+      "wipe": "닦다",
+      "written": "쓰인(write의 과거분사)",
+      "wrote": "썼다(write의 과거)"
+    }
+  },
+  "notes": [
+    "Season 9 Case 12 (planned, not generated). The season is resolved: the real seal, the two carvers, the two families.",
+    "Gives c1 THE REAL SEAL, c2 TWO CARVERS, c3 THE SEAL'S NEW HOME; e1 The Real Print, e2 The Museum Record, e3 The New Glass Case, e4 Dou Dou's Banner.",
+    "Chinese culture: the Forbidden City (Palace Museum), a dragon robe, bronze dragons, a family notebook, tea as a peace offering."
+  ]
+}

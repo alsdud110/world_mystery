@@ -2,7 +2,7 @@
 
 **작성:** 2026-10-29 · **상태:** 조사·설계 (코드 변경 없음)
 **목표:** Studio(`tool/season_gen/`)로 만든 Case를 실제 게임에서 플레이한다. 이를 위한 최소 구조와 작업 범위를 확정한다.
-**대상:** London Season 1 12개 Case, Paris Season 2 12개 Case, STEP 3-6 시범 Case `s9_sandbox / s9_ep01` "The Lost Library Key"
+**대상:** London Season 1 12개 Case, Paris Season 2 12개 Case, STEP 3-6 시범 Case `s99_sandbox / s99_ep01` "The Lost Library Key"
 **근거:** 실제 Dart 모델과 사용처. 24개 Case의 미션 유형과 테이블 사용은 `SeasonCatalog.all`을 읽어 집계했다(§1.9).
 
 ---
@@ -169,7 +169,7 @@
 | 선택 시즌 | `lm.selectedSeason.v1` | 들어갈 수 없는 시즌이면 London으로 되돌아감(`game_providers.dart:316`) |
 | 지갑 | `lm.wallet.v1` | XP·코인. **모든 시즌이 공유** |
 
-Case id와 시즌 id가 키에 들어가므로 `s9_*` 키는 London(`ep01`…)·Paris(`s2_*`)와 충돌하지 않는다. 단, 같은 기기의 실제 프로필로 플레이하면 지갑과 선택 시즌이 바뀐다. 그래서 Sandbox는 메모리 저장소만 쓴다(§6).
+Case id와 시즌 id가 키에 들어가므로 `s99_*` 키는 London(`ep01`…)·Paris(`s2_*`)와 충돌하지 않는다. 단, 같은 기기의 실제 프로필로 플레이하면 지갑과 선택 시즌이 바뀐다. 그래서 Sandbox는 메모리 저장소만 쓴다(§6).
 
 ### 1.11 라우팅과 화면 연결
 
@@ -216,7 +216,7 @@ Case를 열고 시작하는 상태 전환은 `GameController.openSeason / openEp
 | 승인 | `content_approval.dart` | `SeasonApprovals.readiness(caseId)`: 시즌 플랜·Case 플랜·필요 에셋이 모두 approved인지 |
 | 저장 | `plan_files.dart` | 정해진 한 가지 형식(2칸 들여쓰기, 모델 키 순서), 임시 파일에 쓴 뒤 교체 |
 
-STEP 3-6 `content_pipeline/seasons/s9_sandbox/`(미추적): 검증 0 errors / 0 warnings, 승인 상태 `draft`. letter와 question은 **`notes`에 자유 텍스트로만** 들어 있다. intro, hints, successMessage, transition, clue·evidence의 글, 장소 그림은 없다.
+STEP 3-6 `content_pipeline/seasons/s99_sandbox/`(미추적): 검증 0 errors / 0 warnings, 승인 상태 `draft`. letter와 question은 **`notes`에 자유 텍스트로만** 들어 있다. intro, hints, successMessage, transition, clue·evidence의 글, 장소 그림은 없다.
 
 ---
 
@@ -425,7 +425,7 @@ STEP 3-6 `content_pipeline/seasons/s9_sandbox/`(미추적): 검증 0 errors / 0 
 
 ### 6.1 이미 있는 경로: 게임 코드 변경 없음
 
-`test/season_scene_playthrough_test.dart:150-160`이 `SeasonCatalog.all`에 없는 시즌 `s9_test`를 **실제 앱과 라우터로** 맵 → 미션 → 정답 → 장면 → 최종 → Case Solved → 조사 보드까지 플레이한다. 사용하는 것:
+`test/season_scene_playthrough_test.dart:150-160`이 `SeasonCatalog.all`에 없는 시즌 `s99_test`를 **실제 앱과 라우터로** 맵 → 미션 → 정답 → 장면 → 최종 → Case Solved → 조사 보드까지 플레이한다. 사용하는 것:
 
 ```dart
 seasonsProvider.overrideWithValue([...SeasonCatalog.all.map((s) => s.season), Season.fromJson(sandboxInfo)]),
@@ -444,9 +444,9 @@ SeasonCatalog.testPlaces.addAll(sandboxPlaces);           // tearDown에서 clea
 | London·Paris 영향 없음 | `SeasonCatalog.all`, `season_catalog.dart`, 콘텐츠 파일을 건드리지 않는다. 기존 테스트의 시즌 목록도 그대로다. |
 | 출시 빌드에 노출 안 됨 | 생성 결과와 하네스가 `test/`·`integration_test/`에만 있다. `flutter build`는 `lib/main.dart`에서 닿는 코드만 컴파일하므로 들어갈 수 없다. |
 | 세계지도·Archive 영향 최소 | 실제 앱: 영향 0. 테스트 안: 세계지도는 `WorldCities`에 도시가 없어 표시하지 않고, Archive에는 override된 시즌 목록에서만 보인다. |
-| 저장 데이터 충돌 방지 | 메모리 저장소(`test/helpers.dart` `testOverrides`)를 쓴다. 기기 저장소를 읽지도 쓰지도 않는다(`integration_test/case10_visual_qa_test.dart`와 같은 방식). 키도 `s9_*`라 겹치지 않는다. |
+| 저장 데이터 충돌 방지 | 메모리 저장소(`test/helpers.dart` `testOverrides`)를 쓴다. 기기 저장소를 읽지도 쓰지도 않는다(`integration_test/case10_visual_qa_test.dart`와 같은 방식). 키도 `s99_*`라 겹치지 않는다. |
 | 개발 환경에서만 실행 | `flutter test`(위젯 테스트)와 `flutter drive`(시뮬레이터 캡처)로만 실행한다. |
-| 쉽게 제거 | `test/sandbox/`, `integration_test/sandbox_case_qa_test.dart`, `test_driver/sandbox_qa_driver.dart`, `content_pipeline/seasons/s9_sandbox/`를 삭제하면 끝이다. 다른 파일과 연결된 곳이 없다. |
+| 쉽게 제거 | `test/sandbox/`, `integration_test/sandbox_case_qa_test.dart`, `test_driver/sandbox_qa_driver.dart`, `content_pipeline/seasons/s99_sandbox/`를 삭제하면 끝이다. 다른 파일과 연결된 곳이 없다. |
 
 이 방식의 한계(카탈로그 밖 시즌이라 생기는 것):
 - `SeasonCatalog`가 찾아 주는 표(`learning`, `languageTopics`, `discoveries`, `storyScenes`, `evidenceLinks`, `casePatches`)는 화면에 반영되지 않는다.
@@ -483,9 +483,9 @@ Sandbox를 `SeasonCatalog.all`에 `released: false`로 넣었다고 가정하고
 
 ```sh
 dart run tool/season_gen/generate_case.dart \
-  --season content_pipeline/seasons/s9_sandbox/season.plan.json \
+  --season content_pipeline/seasons/s99_sandbox/season.plan.json \
   --target sandbox \
-  content_pipeline/seasons/s9_sandbox/cases/s9_ep01/case.plan.json
+  content_pipeline/seasons/s99_sandbox/cases/s99_ep01/case.plan.json
 # --check : 쓰지 않고 다시 생성해 디스크와 비교 (다르면 exit 1)
 ```
 
@@ -521,13 +521,13 @@ Flutter를 import하지 않는다. `tool/season_gen/` 규칙대로 `dart run`으
 `--target sandbox`(STEP 3-8에서 구현):
 
 ```
-test/sandbox/generated/s9_sandbox/
-  s9_sandbox_season.g.dart   const s9SandboxInfoJson (Map), s9SandboxPlaces (Map<String, ScenePlace>),
-                             s9SandboxStoryGreeting (bool)
-  s9_ep01.g.dart             const s9Ep01Json (Map, Episode JSON),
-                             s9Ep01Learning (Map<String, LearningObjective>),
-                             s9Ep01LanguageTopic (CaseLanguageTopic),
-                             s9Ep01EvidenceLinks (Map<String, EvidenceLink>)
+test/sandbox/generated/s99_sandbox/
+  s99_sandbox_season.g.dart   const s99SandboxInfoJson (Map), s99SandboxPlaces (Map<String, ScenePlace>),
+                             s99SandboxStoryGreeting (bool)
+  s99_ep01.g.dart             const s99Ep01Json (Map, Episode JSON),
+                             s99Ep01Learning (Map<String, LearningObjective>),
+                             s99Ep01LanguageTopic (CaseLanguageTopic),
+                             s99Ep01EvidenceLinks (Map<String, EvidenceLink>)
   generated.manifest.json
 ```
 
@@ -548,15 +548,15 @@ manifest:
   "generator": "generate_case.dart",
   "generatorVersion": 1,
   "target": "sandbox",
-  "seasonId": "s9_sandbox",
+  "seasonId": "s99_sandbox",
   "approved": false,
   "inputs": {
     "season.plan.json": "sha256:…",
-    "cases/s9_ep01/case.plan.json": "sha256:…"
+    "cases/s99_ep01/case.plan.json": "sha256:…"
   },
   "outputs": {
-    "s9_sandbox_season.g.dart": "sha256:…",
-    "s9_ep01.g.dart": "sha256:…"
+    "s99_sandbox_season.g.dart": "sha256:…",
+    "s99_ep01.g.dart": "sha256:…"
   }
 }
 ```
@@ -578,13 +578,13 @@ manifest:
   - 생성기는 자기 `generated/` 디렉터리 밖에는 쓰지 않는다. `season_catalog.dart` 같은 손으로 쓴 파일은 절대 수정하지 않는다.
   - 모든 생성 파일의 첫 두 줄은 다음과 같다.
     `// GENERATED by tool/season_gen/generate_case.dart — DO NOT EDIT.`
-    `// source: cases/s9_ep01/case.plan.json sha256:…`
+    `// source: cases/s99_ep01/case.plan.json sha256:…`
   - 대상 파일이 이미 있는데 이 머리말이 없거나, 바이트 해시가 manifest에 기록된 출력 해시와 다르면(누군가 손으로 고침) `hand_edited` 오류로 중단한다. 덮어쓰려면 `--force`가 필요하다.
   - manifest에 없는 파일이 `generated/`에 있으면 경고만 하고 지우지 않는다.
 
 ### 7.6 생성 후 검증 (STEP 3-8 테스트)
 
-1. **파싱:** `Episode.fromJson(s9Ep01Json)`, `Season.fromJson(info)`. 생성기와 게임 모델이 맞는지 확인한다.
+1. **파싱:** `Episode.fromJson(s99Ep01Json)`, `Season.fromJson(info)`. 생성기와 게임 모델이 맞는지 확인한다.
 2. **게임 검증기:** 하네스의 `SeasonContent`로 `SeasonContentValidator.validate`를 돌려 문제 0개를 확인한다. 보기 3개 이상, 힌트 노출, 정답 판정, `nextMissionId`, 핀, 장소 등록, 참조, 난이도 규칙이 모두 기존 코드로 검사된다.
 3. **Plan과 일치:** id, 정답, 보기, 단서·증거 id, 학습 항목이 Plan과 같은지.
 4. **결정성:** 생성기를 두 번 실행해 같은 바이트인지, `--check`가 exit 0인지.
@@ -603,7 +603,7 @@ manifest:
   - M2·Final은 `orderFeedback`과 `feedback`이 권장이다.
   - Final의 `transition`은 사건 후 장면이므로 필수다.
   - 지금 `notes`에 적어 둔 letter와 question 문장은 `play.letter`, `play.question`으로 옮긴다.
-- **시즌:** `places`에 3개(`s9_sandbox.front_desk`, `s9_sandbox.window_shelf`, `s9_sandbox.reading_room`).
+- **시즌:** `places`에 3개(`s99_sandbox.front_desk`, `s99_sandbox.window_shelf`, `s99_sandbox.reading_room`).
 - `recall`, `evidenceLinkLine`은 필요 없다. 이 Case에는 `use: recall`·`evidenceLink` 입력이 없다.
 
 ### 8.2 기존 퍼즐 엔진으로 구현할 수 있는가
@@ -614,12 +614,12 @@ manifest:
 
 ### 8.3 생성해야 하는 게임 데이터
 
-- `s9Ep01Json`: Episode 1개(미션 3개 + 최종 미션)
-- `s9SandboxInfoJson`
-- `s9SandboxPlaces`(장소 3개)
-- `s9Ep01Learning`(4개)
-- `s9Ep01LanguageTopic`(1개)
-- `s9Ep01EvidenceLinks`(0개)
+- `s99Ep01Json`: Episode 1개(미션 3개 + 최종 미션)
+- `s99SandboxInfoJson`
+- `s99SandboxPlaces`(장소 3개)
+- `s99Ep01Learning`(4개)
+- `s99Ep01LanguageTopic`(1개)
+- `s99Ep01EvidenceLinks`(0개)
 - manifest
 
 ### 8.4 새 이미지 없이 플레이할 수 있는가
@@ -666,10 +666,10 @@ manifest:
 | 4 | `PlayCheck` + `validate_plan` 요약에 playable 표시와 `--playable` 옵션 | `tool/season_gen/play_check.dart`, `validate_plan.dart` | §5.5. 보기 3개 기준 포함 |
 | 5 | 생성기: 변환, Dart 리터럴 작성기, manifest, `--check`, 덮어쓰기 방지 | `tool/season_gen/generate_case.dart`, `dart_literal.dart` | `--target sandbox`만 구현 |
 | 6 | 생성기 단위 테스트(결정성, 누락 오류, 손으로 고친 파일 거부) | `test/season_gen/generate_case_test.dart` | |
-| 7 | s9 draft에 `play`와 `places` 작성(콘텐츠) | `content_pipeline/seasons/s9_sandbox/…` | 사람 검토 필요 |
-| 8 | 생성 실행 → `test/sandbox/generated/s9_sandbox/` | (생성물) | |
+| 7 | s9 draft에 `play`와 `places` 작성(콘텐츠) | `content_pipeline/seasons/s99_sandbox/…` | 사람 검토 필요 |
+| 8 | 생성 실행 → `test/sandbox/generated/s99_sandbox/` | (생성물) | |
 | 9 | Sandbox 하네스(SeasonContent 조립, override, `testPlaces`) | `test/sandbox/sandbox_season.dart` | 손으로 한 번 작성 |
-| 10 | 생성 결과 검증 + 실제 앱 플레이 위젯 테스트 | `test/sandbox/s9_ep01_test.dart` | §7.6의 1~5 |
+| 10 | 생성 결과 검증 + 실제 앱 플레이 위젯 테스트 | `test/sandbox/s99_ep01_test.dart` | §7.6의 1~5 |
 | 11 | 시뮬레이터 화면 캡처 | `integration_test/sandbox_case_qa_test.dart`, `test_driver/sandbox_qa_driver.dart` → `qa/screenshots/sandbox/` | |
 | 12 | 관련 테스트와 `flutter analyze` | | 전체 테스트 실행 불필요 |
 | 13 | (확인 후) LF 고정 | `.gitattributes` | §7.5. Windows에서 `--check`와 기존 테스트 2개가 CRLF 때문에 실패하는 문제 |

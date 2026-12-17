@@ -1,0 +1,931 @@
+{
+  "schemaVersion": 1,
+  "caseId": "s9_ep03",
+  "seasonId": "s9_beijing",
+  "number": 3,
+  "actId": "act1",
+  "title": "The Plum Blossom Mark",
+  "synopsis": [
+    "A tiny flower leads to an old seal shop.",
+    "The copy has a story, and a name."
+  ],
+  "goal": "Find who carved the copy, and from what.",
+  "characters": [
+    "li_mei",
+    "zhou_ming"
+  ],
+  "locations": [
+    "liulichang"
+  ],
+  "missions": [
+    {
+      "missionId": "s9_ep03_m1",
+      "slot": "m1",
+      "placeId": "s9_beijing.liulichang_street",
+      "puzzle": {
+        "paletteId": "scene_explore_choose",
+        "surface": "mission",
+        "engineTable": "explores",
+        "missionType": "multipleChoice",
+        "answerSpec": {
+          "answer": "plum",
+          "options": [
+            {
+              "id": "bamboo",
+              "label": "The shop with bamboo leaves",
+              "feedback": "Bamboo has long thin leaves. The copy has a flower."
+            },
+            {
+              "id": "orchid",
+              "label": "The shop with long petals",
+              "feedback": "An orchid has long petals. A plum blossom has round ones."
+            },
+            {
+              "id": "plum",
+              "label": "The shop with five round petals"
+            }
+          ]
+        },
+        "assetNeeds": [
+          "s9_beijing.asset.c03_street_explore",
+          "s9_beijing.asset.c03_sign_bamboo",
+          "s9_beijing.asset.c03_sign_orchid",
+          "s9_beijing.asset.plum_mark"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "A look round (ExploreScene) of Liulichang. The notice board is the document: it says each seal shop hangs its mark, and tells the three marks apart (bamboo: long thin leaves; orchid: long petals; plum blossom: five round petals). The row of seal shops opens the choice of three signs.",
+          "Takes Case 02's copy: a plum blossom on its side (e2, said again in the talk). The right sign is e1's picture."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s9_ep02_e4",
+          "use": "answerDerivation",
+          "note": "The copy has a tiny plum blossom on its side."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s9_ep03_c1",
+        "evidence": "s9_ep03_e1"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "application",
+        "objective": "거리 안내판(The plum blossom shop carves five round petals.)을 읽고, 세 가게 간판 중 둥근 꽃잎 다섯 장인 매화 간판을 고른다.",
+        "skill": "vocabulary",
+        "expressions": [
+          "five round petals",
+          "long thin leaves",
+          "its mark"
+        ]
+      },
+      "play": {
+        "title": "Three Seal Shops",
+        "location": "LIULICHANG STREET",
+        "story": [
+          "Old shops line the snowy street.",
+          "Brushes hang in rows like long hair.",
+          "Mei holds the copy up to the light."
+        ],
+        "letterIntro": "The notice board says:",
+        "letter": "LIULICHANG: BRUSHES, INK, PAPER AND SEALS\nEvery seal shop hangs a sign with its mark.\nThe bamboo shop carves long thin leaves.\nThe orchid shop carves a flower with long petals.\nThe plum blossom shop carves five round petals.",
+        "question": "Which shop carved the copy?",
+        "hints": [
+          "Read the notice board. Then tap the seal shops.",
+          "A plum blossom has five round petals. Which sign shows them?"
+        ],
+        "successMessage": "Five round petals: the plum blossom shop!",
+        "transition": [
+          "A little bell rings as you open the door.",
+          "An old man looks up from his desk.",
+          "\"Ah, my plum blossom!\" says Master Zhou."
+        ],
+        "mapX": 0.38,
+        "mapY": 0.62,
+        "clue": {
+          "title": "The Plum Blossom Shop",
+          "value": "FIVE ROUND PETALS · MASTER ZHOU'S SHOP",
+          "note": "The plum blossom is the mark of Master Zhou's shop.",
+          "symbol": "frame"
+        },
+        "evidence": {
+          "name": "The Plum Blossom Sign",
+          "icon": "frame",
+          "description": "Master Zhou's shop sign. A plum blossom with five round petals.",
+          "inscription": "The same mark is on the copy."
+        },
+        "explore": {
+          "picture": {
+            "file": "assets/seasons/season_09_beijing/cases/case_03/street_explore.webp",
+            "pixels": {
+              "width": 1536,
+              "height": 1024
+            }
+          },
+          "place": "Liulichang Culture Street",
+          "task": "Look around the street. Find the notice board.",
+          "nextTask": "Now tap the seal shops.",
+          "missLine": "Nothing here. Find the notice board first.",
+          "guideAt": [
+            154,
+            922
+          ],
+          "spots": [
+            {
+              "id": "board",
+              "kind": "document",
+              "title": "THE NOTICE BOARD",
+              "label": "A board on two posts",
+              "areas": [
+                [
+                  61,
+                  358,
+                  276,
+                  717
+                ]
+              ],
+              "mark": [
+                169,
+                532
+              ]
+            },
+            {
+              "id": "brush",
+              "kind": "note",
+              "title": "THE BRUSH SHOP",
+              "label": "Brushes in rows",
+              "areas": [
+                [
+                  338,
+                  205,
+                  614,
+                  614
+                ]
+              ],
+              "mark": [
+                476,
+                410
+              ],
+              "line": "Soft brushes for writing and painting."
+            },
+            {
+              "id": "ink",
+              "kind": "note",
+              "title": "THE INK SHOP",
+              "label": "Black ink stones",
+              "areas": [
+                [
+                  676,
+                  205,
+                  922,
+                  614
+                ]
+              ],
+              "mark": [
+                799,
+                410
+              ],
+              "line": "Ink stones. You rub ink on them with water."
+            },
+            {
+              "id": "shops",
+              "kind": "choice",
+              "title": "THREE SEAL SHOPS",
+              "label": "Three small shop doors",
+              "areas": [
+                [
+                  983,
+                  154,
+                  1490,
+                  666
+                ]
+              ],
+              "mark": [
+                1229,
+                410
+              ],
+              "requires": "board",
+              "lockedLine": "Three seal shops. Read the notice board first.",
+              "unreadLine": "Read the notice board first."
+            }
+          ],
+          "others": [
+            {
+              "label": "The snowy street",
+              "areas": [
+                [
+                  307,
+                  768,
+                  922,
+                  1004
+                ]
+              ],
+              "line": "An old street in the snow. Look at the shops."
+            }
+          ],
+          "choiceTitle": "THREE SHOP SIGNS",
+          "choiceHow": "Tap the sign the board describes.",
+          "choicePixels": {
+            "width": 1024,
+            "height": 1024
+          },
+          "choices": [
+            {
+              "optionId": "bamboo",
+              "picture": "assets/seasons/season_09_beijing/cases/case_03/sign_bamboo.webp",
+              "description": "a sign with bamboo leaves"
+            },
+            {
+              "optionId": "orchid",
+              "picture": "assets/seasons/season_09_beijing/cases/case_03/sign_orchid.webp",
+              "description": "a sign with long petals"
+            },
+            {
+              "optionId": "plum",
+              "picture": "assets/seasons/season_09_beijing/objects/plum_mark.webp",
+              "description": "a sign with five round petals"
+            }
+          ],
+          "opening": [
+            20,
+            20,
+            1516,
+            1004
+          ]
+        },
+        "talk": {
+          "speaker": "li_mei",
+          "portrait": "assets/seasons/season_09_beijing/characters/mei_base.webp",
+          "goal": "Find the shop that carved the copy.",
+          "before": {
+            "lines": [
+              {
+                "by": "speaker",
+                "text": "So many seal shops!"
+              },
+              {
+                "by": "speaker",
+                "text": "The copy has a plum blossom on its side."
+              },
+              {
+                "by": "detective",
+                "text": "Then we need the plum blossom shop."
+              }
+            ]
+          }
+        },
+        "discovery": {
+          "type": "newLead",
+          "title": "THE PLUM BLOSSOM SHOP",
+          "detail": "Master Zhou's shop has the same mark. Did he carve the copy?"
+        }
+      }
+    },
+    {
+      "missionId": "s9_ep03_m2",
+      "slot": "m2",
+      "placeId": "s9_beijing.zhou_shop",
+      "puzzle": {
+        "paletteId": "lens_inspect_word",
+        "surface": "mission",
+        "engineTable": "inspections",
+        "missionType": "wordInput",
+        "answerSpec": {
+          "answer": "THIRTY",
+          "acceptedAnswers": [
+            "THIRTY",
+            "thirty",
+            "Thirty"
+          ]
+        },
+        "assetNeeds": [
+          "s9_beijing.asset.c03_desk_lens",
+          "s9_beijing.asset.c03_book_photo_zoom"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "Played under the glass (InspectScene) on Master Zhou's desk: knives, stone blocks, a red ink pad and the open book. The book is the match; the caption under its photo (label, locked until the book is found) says the photo was taken 30 years ago. The word typed answers letter line 5: the number in words.",
+          "Why it matters: the photo is older than last spring's chip, so a copy carved from it has no bite."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s9_ep03_c1",
+          "use": "textMention",
+          "note": "Master Zhou's shop carved the copy."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s9_ep03_c2",
+        "evidence": "s9_ep03_e2"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "application",
+        "objective": "주 장인의 말(Under the photo, it says how old the photo is.)을 읽고 돋보기로 책과 사진 설명을 찾아, 30을 영어 단어(THIRTY)로 쓴다.",
+        "skill": "vocabulary",
+        "expressions": [
+          "from a photo",
+          "how old",
+          "years old"
+        ]
+      },
+      "play": {
+        "title": "The Book on the Desk",
+        "location": "MASTER ZHOU'S SHOP",
+        "story": [
+          "Master Zhou turns the copy in his fingers.",
+          "\"Yes, this is my work,\" he says.",
+          "\"But I never saw the real seal.\""
+        ],
+        "letterIntro": "Master Zhou says:",
+        "letter": "Yes, I carved this copy.\nI did not see the real seal.\nI carved it from a photo in an old book.\nThe book is open on my desk.\nUnder the photo, it says how old the photo is.\nHow many years old is the photo? Write it in words.",
+        "question": "How old is the photo in the book?",
+        "prompt": "THE PHOTO IS ______ YEARS OLD",
+        "hints": [
+          "Find the open book. Then look under its photo.",
+          "Read the number. Write it in English words."
+        ],
+        "successMessage": "Thirty! The photo is thirty years old!",
+        "transition": [
+          "A photo from thirty years ago.",
+          "\"Who asked you to carve it?\" asks Mei.",
+          "Master Zhou opens a drawer of order slips."
+        ],
+        "feedback": {
+          "30": "Yes, 30! Now write it in English words.",
+          "THIRTEEN": "Thirteen is 13. Look again.",
+          "THREE": "Three is 3. Count the numbers again.",
+          "TWENTY": "Twenty is 20. Read the caption again."
+        },
+        "orderFeedback": "Check the spelling of the number.",
+        "mapX": 0.38,
+        "mapY": 0.62,
+        "clue": {
+          "title": "A Photo from Long Ago",
+          "value": "THE COPY · FROM A PHOTO 30 YEARS OLD",
+          "note": "Zhou carved the copy from a photo 30 years old. Back then, the seal had no bite.",
+          "symbol": "frame"
+        },
+        "evidence": {
+          "name": "Seals of Old Beijing",
+          "icon": "frame",
+          "description": "An old book of seals. It shows the Jade Dragon Seal 30 years ago.",
+          "inscription": "No bite in the photo."
+        },
+        "inspect": {
+          "picture": {
+            "file": "assets/seasons/season_09_beijing/cases/case_03/desk_lens.webp",
+            "pixels": {
+              "width": 1536,
+              "height": 1024
+            }
+          },
+          "place": "Master Zhou's desk",
+          "task": "Find the book with the photo.",
+          "nextTask": "Now tap the words under the photo.",
+          "dragGuide": "Move the glass over the desk.",
+          "tapGuide": "Or tap a thing.",
+          "missLine": "Nothing here. Look at the things on the desk.",
+          "spots": [
+            {
+              "id": "knives",
+              "kind": "exhibit",
+              "title": "CARVING KNIVES",
+              "label": "Small knives on a cloth",
+              "areas": [
+                [
+                  61,
+                  205,
+                  338,
+                  614
+                ]
+              ],
+              "line": "His knives. He carved the copy with them.",
+              "checks": [
+                0
+              ]
+            },
+            {
+              "id": "stones",
+              "kind": "exhibit",
+              "title": "GREEN STONES",
+              "label": "Small stone blocks",
+              "areas": [
+                [
+                  77,
+                  666,
+                  384,
+                  942
+                ]
+              ],
+              "line": "Green stone, not jade. He never had the real seal.",
+              "checks": [
+                1
+              ]
+            },
+            {
+              "id": "ink",
+              "kind": "exhibit",
+              "title": "THE INK PAD",
+              "label": "A round red ink pad",
+              "areas": [
+                [
+                  1075,
+                  256,
+                  1352,
+                  512
+                ]
+              ],
+              "line": "Red ink for testing new seals.",
+              "checks": [
+                0
+              ]
+            },
+            {
+              "id": "book",
+              "kind": "match",
+              "title": "THE OLD BOOK",
+              "label": "An open book with a photo",
+              "areas": [
+                [
+                  492,
+                  307,
+                  983,
+                  717
+                ]
+              ],
+              "line": "Seals of Old Beijing. A photo of the Jade Dragon Seal!",
+              "checks": [
+                2,
+                3
+              ]
+            },
+            {
+              "id": "caption",
+              "kind": "label",
+              "title": "UNDER THE PHOTO",
+              "label": "The words under the photo",
+              "areas": [
+                [
+                  614,
+                  737,
+                  891,
+                  840
+                ]
+              ],
+              "line": "Under the photo: Photo taken 30 years ago.",
+              "checks": [
+                4
+              ],
+              "requires": "book",
+              "lockedLine": "Small words. Find the book with the photo first."
+            }
+          ],
+          "labelTitle": "UNDER THE PHOTO",
+          "labelRoom": "MASTER ZHOU'S SHOP",
+          "labelWorn": "Photo taken 30 years ago. Every corner of the seal is whole.",
+          "taskLine": 5,
+          "lensAt": [
+            768,
+            82
+          ],
+          "inside": [
+            20,
+            20,
+            1516,
+            1004
+          ],
+          "labelPicture": "assets/seasons/season_09_beijing/cases/case_03/book_photo_zoom.webp"
+        },
+        "talk": {
+          "speaker": "zhou_ming",
+          "portrait": "assets/seasons/season_09_beijing/characters/zhou_base.webp",
+          "goal": "Think about the photo.",
+          "after": {
+            "lines": [
+              {
+                "by": "speaker",
+                "text": "My copy has no bite."
+              },
+              {
+                "by": "speaker",
+                "text": "The book photo is older than the bite."
+              },
+              {
+                "by": "detective",
+                "text": "So the copy looks like the seal long ago."
+              }
+            ]
+          }
+        },
+        "discovery": {
+          "type": "clueFound",
+          "title": "OLDER THAN THE BITE",
+          "detail": "The photo is thirty years old. The seal broke only last spring."
+        }
+      }
+    },
+    {
+      "missionId": "s9_ep03_m3",
+      "slot": "m3",
+      "placeId": "s9_beijing.zhou_shop",
+      "puzzle": {
+        "paletteId": "picture_choice",
+        "surface": "mission",
+        "engineTable": null,
+        "missionType": "imageChoice",
+        "answerSpec": {
+          "answer": "dragon",
+          "options": [
+            {
+              "id": "round",
+              "label": "A dragon on a round base",
+              "feedback": "A dragon, yes. But is the base square?",
+              "altText": "a slip with a drawing of a dragon on a round base",
+              "picture": "assets/seasons/season_09_beijing/cases/case_03/slip_round.webp"
+            },
+            {
+              "id": "lion",
+              "label": "A lion on a square base",
+              "feedback": "That is a lion on top. Read Zhou's words.",
+              "altText": "a slip with a drawing of a lion on a square base",
+              "picture": "assets/seasons/season_09_beijing/cases/case_03/slip_lion.webp"
+            },
+            {
+              "id": "dragon",
+              "label": "A dragon on a square base",
+              "altText": "a slip with a drawing of a dragon on a square base",
+              "picture": "assets/seasons/season_09_beijing/objects/order_slip_name.webp"
+            },
+            {
+              "id": "tortoise",
+              "label": "A tortoise on a square base",
+              "feedback": "A tortoise is on top. The copy has a dragon.",
+              "altText": "a slip with a drawing of a tortoise on a square base",
+              "picture": "assets/seasons/season_09_beijing/cases/case_03/slip_tortoise.webp"
+            }
+          ]
+        },
+        "assetNeeds": [
+          "s9_beijing.asset.c03_slip_round",
+          "s9_beijing.asset.c03_slip_lion",
+          "s9_beijing.asset.order_slip_name",
+          "s9_beijing.asset.c03_slip_tortoise"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "A picture choice with the names hidden: four order slips from Zhou's drawer, each with an ink drawing of the seal carved. Told apart by the animal on top and the shape of the base, as Zhou's words say.",
+          "The right slip (e3) says Name: Wang Tao (written by the game, not in the picture)."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s9_ep03_c2",
+          "use": "textMention",
+          "note": "Zhou carved the copy from the book photo."
+        },
+        {
+          "ref": "s9_ep02_c3",
+          "use": "textMention",
+          "note": "Grandma blamed Tao; Mei says Tao would never do it."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s9_ep03_c3",
+        "evidence": "s9_ep03_e3"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "application",
+        "objective": "주 장인의 말(Your copy has a dragon on top. Its base is square.)을 읽고, 용과 네모난 바닥이 그려진 주문서를 고른다.",
+        "skill": "vocabulary",
+        "expressions": [
+          "a dragon on top",
+          "a square base",
+          "order slip"
+        ]
+      },
+      "play": {
+        "title": "The Order Slips",
+        "location": "MASTER ZHOU'S SHOP",
+        "story": [
+          "The drawer is full of little paper slips.",
+          "Each one has a small ink drawing.",
+          "Master Zhou spreads four on the desk."
+        ],
+        "letterIntro": "Master Zhou says:",
+        "letter": "Every slip has a drawing of the seal I carved.\nYour copy has a dragon on top.\nIts base is square.\nFind that slip. The name is on it.",
+        "question": "Which slip is for the copy?",
+        "hints": [
+          "Look at the animal on top first.",
+          "Then look at the base. Is it square or round?"
+        ],
+        "successMessage": "The dragon on a square base!",
+        "transition": [
+          "The slip shakes in Mei's hand.",
+          "\"Name: Wang Tao,\" she reads.",
+          "\"Ordered ten days before New Year.\""
+        ],
+        "mapX": 0.38,
+        "mapY": 0.62,
+        "clue": {
+          "title": "The Name on the Slip",
+          "value": "NAME: WANG TAO",
+          "note": "The order slip for the copy says Wang Tao.",
+          "symbol": "letter"
+        },
+        "evidence": {
+          "name": "The Order Slip",
+          "icon": "letter",
+          "description": "Master Zhou's slip for the copy, with a drawing of a dragon seal.",
+          "inscription": "Name: Wang Tao. Ordered ten days before New Year."
+        },
+        "hideOptionNames": true,
+        "talk": {
+          "speaker": "li_mei",
+          "portrait": "assets/seasons/season_09_beijing/characters/mei_base.webp",
+          "goal": "Think about the name.",
+          "after": {
+            "lines": [
+              {
+                "by": "speaker",
+                "text": "Wang Tao? That's Tao's name!"
+              },
+              {
+                "by": "speaker",
+                "text": "No. Tao would never do this."
+              },
+              {
+                "by": "detective",
+                "text": "A name on a slip is only a name."
+              }
+            ]
+          }
+        },
+        "discovery": {
+          "type": "clueFound",
+          "title": "WANG TAO?",
+          "detail": "The slip says Tao's name. But who really came to the shop?"
+        }
+      }
+    }
+  ],
+  "final": {
+    "missionId": "s9_ep03_final",
+    "slot": "final",
+    "placeId": "s9_beijing.zhou_shop",
+    "puzzle": {
+      "paletteId": "order_sequence",
+      "surface": "finalMission",
+      "engineTable": null,
+      "missionType": "sequence",
+      "answerSpec": {
+        "answer": "photo,bite,order,pickup",
+        "options": [
+          {
+            "id": "order",
+            "label": "Ten days before New Year · Someone orders the copy"
+          },
+          {
+            "id": "photo",
+            "label": "30 years ago · The seal's photo goes in a book"
+          },
+          {
+            "id": "realseal",
+            "label": "Zhou carves the copy from the real seal"
+          },
+          {
+            "id": "pickup",
+            "label": "New Year's Eve · Someone picks up the copy"
+          },
+          {
+            "id": "bite",
+            "label": "Last spring · The seal breaks and gets its bite"
+          }
+        ],
+        "codeLength": 4
+      },
+      "assetNeeds": [],
+      "status": "ready",
+      "notes": [
+        "The copy's story in order, from the case: the book photo (30 years ago, c2), the chip (last spring, about ten months ago, Grandma's words said again), the order (ten days before New Year, c3), the pick-up (New Year's Eve, the day before New Year: the letter says so). Four cards: years, then months, then days. 'Zhou carves the copy from the real seal' never happened: he never saw it (M2). (Review 2026-12-17: the 'found in the lion this morning' card was dropped: five steps were too many for a Rookie.)",
+        "e4 The Copy's Story: it was planned ten days before New Year. 03→04: who picked it up? Ling, Zhou's helper, saw him."
+      ]
+    },
+    "clueInputs": [
+      {
+        "ref": "s9_ep03_c2",
+        "use": "answerDerivation",
+        "note": "The photo is 30 years old; Zhou never saw the real seal."
+      },
+      {
+        "ref": "s9_ep03_c3",
+        "use": "answerDerivation",
+        "note": "Ordered ten days before New Year, picked up on New Year's Eve."
+      }
+    ],
+    "clueOutputs": {
+      "evidence": "s9_ep03_e4"
+    },
+    "learning": {
+      "dependency": "essential",
+      "level": "application",
+      "objective": "메모의 때 표현(30 years ago, last spring, ten days before New Year, New Year's Eve)을 읽고 가짜 도장의 이야기를 순서대로 놓고, 일어나지 않은 카드 하나를 뺀다.",
+      "skill": "sentenceMeaning",
+      "expressions": [
+        "years ago",
+        "last spring",
+        "New Year's Eve"
+      ]
+    },
+    "play": {
+      "title": "The Copy's Story",
+      "location": "MASTER ZHOU'S SHOP",
+      "story": [
+        "Master Zhou pours three cups of tea.",
+        "Mei lays the cards on the desk.",
+        "\"Let's put it all in order for Grandma.\""
+      ],
+      "letterIntro": "Your notebook:",
+      "letter": "The book's photo was taken 30 years ago.\nThe copy was ordered ten days before New Year.\nGrandma's seal broke last spring, about ten months ago.\nThe copy was picked up on New Year's Eve.\nNew Year's Eve is the day before New Year.\nZhou: I never saw the real seal.",
+      "question": "Put the copy's story in order. One card never happened. Leave it out.",
+      "hints": [
+        "Years ago comes first. Then months ago. Then days.",
+        "Zhou never saw the real seal. Leave that card out."
+      ],
+      "successMessage": "The copy's story is in order!",
+      "transition": [
+        "Ten days before New Year. Someone planned it.",
+        "Zhou rubs his eyes. \"I did not see his face well.\"",
+        "\"But Ling, my helper, did. Come back tomorrow.\""
+      ],
+      "orderFeedback": "Not yet. Years ago, then months ago, then days. And Zhou never saw the real seal.",
+      "mapX": 0.38,
+      "mapY": 0.62,
+      "evidence": {
+        "name": "The Copy's Story",
+        "icon": "key",
+        "description": "The copy was carved from an old photo. It was ordered ten days before New Year.",
+        "inscription": "A plan, not an accident."
+      },
+      "ending": [
+        {
+          "by": "speaker",
+          "text": "He said it was a gift for his grandma.",
+          "speaker": "zhou_ming",
+          "portrait": "assets/seasons/season_09_beijing/characters/zhou_base.webp"
+        },
+        {
+          "by": "detective",
+          "text": "So someone planned this ten days before New Year.",
+          "evidence": "s9_ep03_e4"
+        },
+        {
+          "by": "speaker",
+          "text": "And they used Tao's name!",
+          "speaker": "li_mei",
+          "portrait": "assets/seasons/season_09_beijing/characters/mei_base.webp"
+        },
+        {
+          "by": "narrator",
+          "text": "Who came to the shop on New Year's Eve?"
+        }
+      ]
+    }
+  },
+  "hook": "A plum blossom, an old book, and a name!",
+  "learningGoal": {
+    "title": "Describing marks, numbers in words, time words",
+    "titleKo": "모양 묘사 읽기·숫자를 단어로 쓰기·때 표현 순서"
+  },
+  "play": {
+    "objectives": [
+      "Find the plum blossom shop.",
+      "Find how old the photo is.",
+      "Find the order slip.",
+      "Put the copy's story in order."
+    ],
+    "intro": [
+      "The same afternoon, on Liulichang Culture Street.",
+      "Old shops sell brushes, ink and paper.",
+      "Many shops carve seals by hand.",
+      "Each carver signs a seal with a tiny picture.",
+      "The copy has a plum blossom. Whose mark is that?"
+    ],
+    "caseSummary": "The plum blossom is Master Zhou's mark. He carved the copy from an old book photo. The photo is thirty years old. It is older than the bite. So the copy has no bite. His slip says Wang Tao. The copy was ordered ten days before New Year. It was picked up on New Year's Eve.",
+    "place": "LIULICHANG CULTURE STREET",
+    "keyWords": [
+      "plum",
+      "blossom",
+      "photo",
+      "slip",
+      "copy"
+    ],
+    "glossary": {
+      "animal": "동물",
+      "bamboo": "대나무",
+      "base": "바닥, 밑면",
+      "beijing": "베이징(중국의 수도)",
+      "bell": "종",
+      "bite": "물어뜯은 자국(여기서는 깨진 자국)",
+      "block": "덩어리",
+      "blossom": "꽃",
+      "board": "판, 게시판",
+      "book": "책",
+      "break": "깨지다",
+      "broke": "깨졌다(break의 과거)",
+      "brush": "붓",
+      "caption": "사진 설명",
+      "card": "카드",
+      "carve": "새기다, 조각하다",
+      "carver": "조각가, 도장 새기는 사람",
+      "carving": "조각, 새기기",
+      "check": "확인하다",
+      "cloth": "천",
+      "copy": "복제품, 가짜; 베끼다",
+      "corner": "모서리",
+      "count": "세다",
+      "culture": "문화",
+      "cup": "컵, 찻잔",
+      "describe": "묘사하다",
+      "desk": "책상",
+      "dragon": "용",
+      "drawer": "서랍",
+      "drawing": "그림",
+      "english": "영어",
+      "eve": "전날 밤(New Year's Eve 섣달그믐)",
+      "face": "얼굴",
+      "finger": "손가락",
+      "flower": "꽃",
+      "gift": "선물",
+      "glass": "유리",
+      "hair": "털, 머리카락",
+      "hang": "걸다",
+      "happened": "일어났다",
+      "helper": "도우미",
+      "ink": "먹, 잉크",
+      "jade": "옥(초록빛 보석 돌)",
+      "knives": "칼들",
+      "lay": "놓다",
+      "lead": "이끌다",
+      "leave": "떠나다",
+      "leaves": "떠나다; 잎들",
+      "lion": "사자(사자춤의 사자)",
+      "liulichang": "류리창(붓·먹·도장 가게 거리)",
+      "mark": "표시",
+      "master": "장인, 선생",
+      "month": "달, 개월",
+      "name": "이름",
+      "notebook": "공책, 수첩",
+      "notice": "알림",
+      "oldest": "가장 오래된",
+      "orchid": "난초",
+      "order": "주문; 순서",
+      "ordered": "주문했다",
+      "pad": "패드(ink pad 인주)",
+      "painting": "그림",
+      "petal": "꽃잎",
+      "photo": "사진",
+      "picture": "그림",
+      "planned": "계획했다",
+      "plum": "매화(plum blossom 매화꽃)",
+      "post": "기둥",
+      "pour": "따르다",
+      "real": "진짜의",
+      "rings": "울리다",
+      "row": "줄",
+      "rub": "문지르다",
+      "saw": "보았다(see의 과거)",
+      "seal": "도장",
+      "sell": "팔다",
+      "shake": "흔들다",
+      "shop": "가게",
+      "show": "공연; 보여 주다",
+      "sign": "간판, 표지판",
+      "slip": "쪽지, 전표(order slip 주문서)",
+      "snowy": "눈 덮인",
+      "spelling": "철자",
+      "spread": "펼치다",
+      "spring": "봄",
+      "square": "네모난; 정사각형",
+      "stone": "돌",
+      "story": "이야기",
+      "street": "거리",
+      "tea": "차",
+      "testing": "시험하는",
+      "thirteen": "13, 열셋",
+      "thirty": "30, 서른",
+      "tiny": "아주 작은",
+      "tortoise": "거북",
+      "twenty": "20, 스물",
+      "whose": "누구의"
+    }
+  },
+  "notes": [
+    "Season 9 Case 03 (planned, not generated). Master Zhou thought he carved a gift copy of a famous old seal for a grandson.",
+    "Gives c1 THE PLUM BLOSSOM SHOP, c2 A PHOTO FROM LONG AGO, c3 THE NAME ON THE SLIP; e1 The Plum Blossom Sign, e2 Seals of Old Beijing, e3 The Order Slip, e4 The Copy's Story.",
+    "Chinese culture: Liulichang, the street of brushes, ink stones, paper and seal carving; a carver's mark; tea for guests."
+  ]
+}

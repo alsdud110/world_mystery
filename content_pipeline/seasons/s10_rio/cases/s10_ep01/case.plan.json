@@ -1,0 +1,971 @@
+{
+  "schemaVersion": 1,
+  "caseId": "s10_ep01",
+  "seasonId": "s10_rio",
+  "number": 1,
+  "actId": "act1",
+  "title": "Not Our Flag",
+  "synopsis": [
+    "A famous samba flag goes up Sugarloaf for a poster.",
+    "At the top, the tube holds the wrong flag!"
+  ],
+  "goal": "Find out what happened to the Golden Star flag.",
+  "characters": [
+    "duda_costa",
+    "celeste_moreira",
+    "bia_rocha",
+    "tiao_alves",
+    "leo_vidal",
+    "kaua_silva"
+  ],
+  "locations": [
+    "sugarloaf"
+  ],
+  "missions": [
+    {
+      "missionId": "s10_ep01_m1",
+      "slot": "m1",
+      "placeId": "s10_rio.sugarloaf_summit",
+      "puzzle": {
+        "paletteId": "picture_choice",
+        "surface": "mission",
+        "engineTable": null,
+        "missionType": "imageChoice",
+        "answerSpec": {
+          "answer": "real",
+          "options": [
+            {
+              "id": "top",
+              "label": "A red heart in the top left corner",
+              "feedback": "Read again. Which corner has the heart?",
+              "altText": "a blue flag with a gold star, a wave, and a red heart top left",
+              "picture": "assets/seasons/season_10_rio/cases/case_01/flag_heart_top.webp"
+            },
+            {
+              "id": "nowave",
+              "label": "A star and a heart, but no wave",
+              "feedback": "Look under the star. Dona Celeste says a white wave.",
+              "altText": "a blue flag with a gold star and a red heart, no wave",
+              "picture": "assets/seasons/season_10_rio/cases/case_01/flag_no_wave.webp"
+            },
+            {
+              "id": "real",
+              "label": "A star, a white wave, and a heart bottom right",
+              "altText": "a blue flag: gold star, white wave, red heart bottom right",
+              "picture": "assets/seasons/season_10_rio/objects/golden_star_flag.webp"
+            },
+            {
+              "id": "noheart",
+              "label": "A star and a wave, but no heart",
+              "feedback": "Check all four corners. Dona Celeste says a little red heart.",
+              "altText": "a blue flag with a gold star and a wave, no heart",
+              "picture": "assets/seasons/season_10_rio/cases/case_01/flag_no_heart.webp"
+            }
+          ]
+        },
+        "assetNeeds": [
+          "s10_rio.asset.c01_flag_heart_top",
+          "s10_rio.asset.c01_flag_no_wave",
+          "s10_rio.asset.golden_star_flag",
+          "s10_rio.asset.c01_flag_no_heart"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "A picture choice with the names hidden: Celeste's photo album of the school flag. All four are blue flags with the same sewn gold star; they differ only by the white wave and the red heart patch (top left; no wave; right; no heart). Told apart by place words in Celeste's description (under the star, bottom right corner), never by colour alone.",
+          "The right picture is the base objects/golden_star_flag.webp (e1's picture); the three wrong ones are drawn from it.",
+          "Why here: Celeste just opened the tube and cried \"This is not my flag!\" The team must first learn the real one."
+        ]
+      },
+      "clueInputs": [],
+      "clueOutputs": {
+        "clue": "s10_ep01_c1",
+        "evidence": "s10_ep01_e1"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "application",
+        "objective": "셀레스치 부인의 말(Under the star is a white wave. In the bottom right corner is a little red heart.)을 읽고 진짜 깃발 사진을 고른다.",
+        "skill": "vocabulary",
+        "expressions": [
+          "in the middle",
+          "under the star",
+          "in the bottom right corner"
+        ]
+      },
+      "play": {
+        "title": "Which One Is Our Flag?",
+        "location": "THE TOP OF SUGARLOAF",
+        "story": [
+          "Dona Celeste holds a blue flag. Her hands shake.",
+          "\"This is not my flag!\" she cries.",
+          "She opens her photo album for you."
+        ],
+        "letterIntro": "Dona Celeste's words:",
+        "letter": "My mother sewed our flag in 1958.\nIt is blue silk.\nA big gold star is in the middle.\nIt has five points, sewn with gold thread.\nUnder the star is a white wave, like the sea.\nIn the bottom right corner is a little red heart.",
+        "question": "Which photo shows the real Golden Star flag?",
+        "hints": [
+          "Look under the star in each photo. Then the corners.",
+          "Find a wave under the star. Then a heart, bottom right."
+        ],
+        "successMessage": "The star, the wave, and the heart!",
+        "transition": [
+          "That is the real Golden Star flag.",
+          "Now look at the flag from the tube.",
+          "Bia spreads it out on a table."
+        ],
+        "mapX": 0.83,
+        "mapY": 0.6,
+        "clue": {
+          "title": "The Real Flag",
+          "value": "GOLD STAR · WHITE WAVE · RED HEART",
+          "note": "The real flag's gold star is sewn with gold thread. A white wave is under it. A red heart is in the bottom right corner.",
+          "symbol": "cloth"
+        },
+        "evidence": {
+          "name": "Dona Celeste's Flag Photo",
+          "icon": "frame",
+          "description": "A photo of the Golden Star flag. Dona Celeste's mother sewed it in 1958.",
+          "inscription": "Gold star, white wave, red heart in the corner."
+        },
+        "hideOptionNames": true,
+        "talk": {
+          "speaker": "celeste_moreira",
+          "portrait": "assets/seasons/season_10_rio/characters/celeste_base.webp",
+          "goal": "Learn the real flag.",
+          "before": {
+            "lines": [
+              {
+                "by": "speaker",
+                "text": "This flag came out of our tube."
+              },
+              {
+                "by": "speaker",
+                "text": "But it is not minha estrela. My star!"
+              },
+              {
+                "by": "detective",
+                "text": "Show me the real flag, please."
+              }
+            ]
+          },
+          "after": {
+            "lines": [
+              {
+                "by": "speaker",
+                "text": "Yes! That is our Golden Star flag."
+              },
+              {
+                "by": "speaker",
+                "text": "Bia carries it at the parade."
+              },
+              {
+                "by": "speaker",
+                "text": "Its heart covers an old tear."
+              },
+              {
+                "by": "detective",
+                "text": "Then the flag in the tube is wrong."
+              }
+            ]
+          }
+        },
+        "discovery": {
+          "type": "clueFound",
+          "title": "THE GOLDEN STAR FLAG",
+          "detail": "A sewn star, a wave, and a red heart. Now check the flag from the tube."
+        }
+      }
+    },
+    {
+      "missionId": "s10_ep01_m2",
+      "slot": "m2",
+      "placeId": "s10_rio.sugarloaf_summit",
+      "puzzle": {
+        "paletteId": "lens_inspect_word",
+        "surface": "mission",
+        "engineTable": "inspections",
+        "missionType": "wordInput",
+        "answerSpec": {
+          "answer": "PRINTED",
+          "acceptedAnswers": [
+            "PRINTED",
+            "printed",
+            "Printed"
+          ]
+        },
+        "assetNeeds": [
+          "s10_rio.asset.c01_summit_table",
+          "s10_rio.asset.c01_star_zoom"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "Played under the glass (InspectScene) on the folding table at the top: the open tube and its plain lid (exhibit), the flag's bottom right corner with no heart (exhibit), the flat star (match), Duda's magnifying glass (label, locked until the star is found). The label card shows star_zoom.webp: tiny dots of paint, no stitches. The word typed answers letter line 4.",
+          "SEWN and PAINTED have their own lines (PAINTED is close, but the note's word is printed).",
+          "Why here: the real flag was just learned (M1); now the team looks closely at the flag that was in the tube."
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s10_ep01_c1",
+          "use": "textMention",
+          "note": "The real flag: a sewn gold star, a white wave, a red heart bottom right."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s10_ep01_c2",
+        "evidence": "s10_ep01_e2"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "application",
+        "objective": "비아의 메모(Its gold star is sewn with gold thread. Is this star sewn, or is it printed?)를 읽고 돋보기로 별을 살펴 PRINTED를 쓴다.",
+        "skill": "vocabulary",
+        "expressions": [
+          "sewn with gold thread",
+          "printed",
+          "up close"
+        ]
+      },
+      "play": {
+        "title": "Sewn or Printed?",
+        "location": "THE TOP OF SUGARLOAF",
+        "story": [
+          "Bia lays the flag from the tube on a table.",
+          "Her long braids fall over the blue cloth.",
+          "\"Look closely,\" she says. \"Something is wrong.\""
+        ],
+        "letterIntro": "Bia says:",
+        "letter": "Friday night: I put a star sticker on the lid.\nOur real flag has a red heart in the corner.\nIts gold star is sewn with gold thread.\nUp close, you can see every stitch.\nIs this star sewn, or is it printed?",
+        "question": "Look at the star up close. Is it sewn or printed?",
+        "prompt": "THE STAR IS: _______",
+        "hints": [
+          "Find the star. Then use the magnifying glass.",
+          "Stitches mean sewn. Tiny dots of paint mean...?"
+        ],
+        "successMessage": "Printed! Not one stitch of gold thread.",
+        "transition": [
+          "The star is printed. The corner has no heart.",
+          "And the lid has no star sticker.",
+          "Bia gasps. \"I know this flag!\""
+        ],
+        "feedback": {
+          "SEWN": "Look under the glass again. Do you see stitches?",
+          "PAINTED": "Close! Use the word in Bia's note.",
+          "GOLD": "It looks gold. But is it sewn or printed?",
+          "THREAD": "No thread at all. So the star is...?"
+        },
+        "orderFeedback": "Check the spelling of the word.",
+        "mapX": 0.83,
+        "mapY": 0.6,
+        "clue": {
+          "title": "The Practice Flag",
+          "value": "PRINTED STAR · NO HEART",
+          "note": "This flag's star is printed, not sewn. It has no heart. It is the school's practice flag.",
+          "symbol": "cloth"
+        },
+        "evidence": {
+          "name": "The Practice Flag",
+          "icon": "cloth",
+          "description": "The flag from the tube. Its star is printed. It has no heart.",
+          "inscription": "Bia trains with it at the school hall."
+        },
+        "inspect": {
+          "picture": {
+            "file": "assets/seasons/season_10_rio/cases/case_01/summit_table.webp",
+            "pixels": {
+              "width": 1536,
+              "height": 1024
+            }
+          },
+          "place": "The table on top",
+          "task": "Find the star on the flag.",
+          "nextTask": "Now tap the magnifying glass.",
+          "dragGuide": "Move the glass over the table.",
+          "tapGuide": "Or tap a thing.",
+          "missLine": "Nothing here. Look at the things on the table.",
+          "spots": [
+            {
+              "id": "lid",
+              "kind": "exhibit",
+              "title": "THE LID",
+              "label": "The lid of the tube",
+              "areas": [
+                [
+                  120,
+                  560,
+                  370,
+                  820
+                ]
+              ],
+              "line": "A plain light blue lid. No star sticker!",
+              "checks": [
+                0
+              ]
+            },
+            {
+              "id": "corner",
+              "kind": "exhibit",
+              "title": "THE CORNER",
+              "label": "The bottom right corner",
+              "areas": [
+                [
+                  1000,
+                  640,
+                  1240,
+                  860
+                ]
+              ],
+              "line": "Plain blue. No red heart here.",
+              "checks": [
+                1
+              ]
+            },
+            {
+              "id": "star",
+              "kind": "match",
+              "title": "THE STAR",
+              "label": "A big gold star",
+              "areas": [
+                [
+                  560,
+                  250,
+                  980,
+                  620
+                ]
+              ],
+              "line": "A big gold star. It looks very flat.",
+              "checks": [
+                2
+              ]
+            },
+            {
+              "id": "glass",
+              "kind": "label",
+              "title": "UNDER THE GLASS",
+              "label": "A magnifying glass",
+              "areas": [
+                [
+                  1280,
+                  410,
+                  1500,
+                  720
+                ]
+              ],
+              "line": "Tiny dots of paint. No stitches at all!",
+              "checks": [
+                3
+              ],
+              "requires": "star",
+              "lockedLine": "A magnifying glass. What should it look at? Find the star first."
+            }
+          ],
+          "labelTitle": "THE STAR UP CLOSE",
+          "labelRoom": "THE TOP OF SUGARLOAF",
+          "labelWorn": "Tiny dots of paint. No thread, no stitches.",
+          "taskLine": 4,
+          "lensAt": [
+            200,
+            120
+          ],
+          "inside": [
+            20,
+            20,
+            1516,
+            1004
+          ],
+          "labelPicture": "assets/seasons/season_10_rio/cases/case_01/star_zoom.webp"
+        },
+        "talk": {
+          "speaker": "bia_rocha",
+          "portrait": "assets/seasons/season_10_rio/characters/bia_base.webp",
+          "goal": "Think about the flag.",
+          "after": {
+            "lines": [
+              {
+                "by": "speaker",
+                "text": "This is our practice flag!"
+              },
+              {
+                "by": "speaker",
+                "text": "I train with it. It is light."
+              },
+              {
+                "by": "speaker",
+                "text": "It lives in a box at our hall."
+              },
+              {
+                "by": "detective",
+                "text": "And the lid has no star sticker."
+              }
+            ]
+          }
+        },
+        "discovery": {
+          "type": "clueFound",
+          "title": "THE PRACTICE FLAG",
+          "detail": "Someone put the practice flag in. And the lid has no sticker!"
+        }
+      }
+    },
+    {
+      "missionId": "s10_ep01_m3",
+      "slot": "m3",
+      "placeId": "s10_rio.sugarloaf_summit",
+      "puzzle": {
+        "paletteId": "witness_compare",
+        "surface": "mission",
+        "engineTable": "dialogues",
+        "missionType": "multipleChoice",
+        "answerSpec": {
+          "answer": "bench",
+          "options": [
+            {
+              "id": "van",
+              "label": "In Tião's van",
+              "feedback": "In the van it was on Bia's lap. Find two answers that agree."
+            },
+            {
+              "id": "bench",
+              "label": "On the bench at Urca Hill"
+            },
+            {
+              "id": "never",
+              "label": "Never. It was always with us.",
+              "feedback": "Only Leo says that. Two other people agree."
+            },
+            {
+              "id": "top",
+              "label": "Here, on top of Sugarloaf",
+              "feedback": "Here Dona Celeste opened it. When was it put down?"
+            }
+          ]
+        },
+        "assetNeeds": [
+          "s10_rio.asset.sugarloaf_summit",
+          "s10_rio.asset.char_celeste_base",
+          "s10_rio.asset.char_tiao_base",
+          "s10_rio.asset.char_leo_base"
+        ],
+        "status": "awaitingAssets",
+        "notes": [
+          "Played as a talk (DialogueScene) on top of Sugarloaf (its place picture as background). Celeste and Tião agree: the tube lay on the long bench at Urca Hill while they watched the marmosets. Leo says \"always with us\" (vague, a showman, not a clue against him yet). Bia stays with the flag.",
+          "Heard after the deduction (then): Tião checked his watch: 9:35 to 9:50. Used by the final.",
+          "Why here: Bia put a gold star on the real lid on Friday night; this lid has none (M2). So the tube itself was changed on the way up: when was it out of our hands?"
+        ]
+      },
+      "clueInputs": [
+        {
+          "ref": "s10_ep01_c2",
+          "use": "textMention",
+          "note": "The lid has no gold star: this is not our tube."
+        }
+      ],
+      "clueOutputs": {
+        "clue": "s10_ep01_c3",
+        "evidence": "s10_ep01_e3"
+      },
+      "learning": {
+        "dependency": "essential",
+        "level": "comprehension",
+        "objective": "세 사람에게 같은 질문(When did you put the tube down?)을 하고 같은 곳(on the bench at Urca Hill)을 말한 두 진술을 찾는다. 이어서 티앙에게 시간(9:35 to 9:50)을 듣는다.",
+        "skill": "sentenceMeaning",
+        "expressions": [
+          "put the tube down",
+          "on the bench",
+          "from 9:35 to 9:50"
+        ]
+      },
+      "play": {
+        "title": "When Was It Alone?",
+        "location": "THE TOP OF SUGARLOAF",
+        "story": [
+          "Our lid had a star sticker. This lid does not.",
+          "So this is not even our tube!",
+          "When did someone change it?"
+        ],
+        "letterIntro": "Your notes say:",
+        "letter": "Ask each person the same questions.\nFind two answers that agree about the tube.",
+        "question": "Where was the tube out of everyone's hands?",
+        "hints": [
+          "Ask all three people when they put the tube down.",
+          "Two people say the same place. Which place?"
+        ],
+        "successMessage": "Two people agree: the bench at Urca Hill!",
+        "transition": [
+          "The tube lay alone on a bench.",
+          "At Urca Hill, from 9:35 to 9:50.",
+          "Tião opens his notebook. \"My trip notes!\""
+        ],
+        "mapX": 0.83,
+        "mapY": 0.6,
+        "clue": {
+          "title": "Alone on the Bench",
+          "value": "URCA HILL · 9:35 TO 9:50",
+          "note": "The tube lay alone on a bench at Urca Hill. Everyone watched the marmosets, from 9:35 to 9:50.",
+          "symbol": "clock"
+        },
+        "evidence": {
+          "name": "The Wrong Tube",
+          "icon": "bag",
+          "description": "The tube Dona Celeste opened on top. Its lid has no star sticker.",
+          "inscription": "Not our tube."
+        },
+        "dialogue": {
+          "place": "THE TOP OF SUGARLOAF",
+          "background": "assets/seasons/season_10_rio/locations/sugarloaf_summit.webp",
+          "goal": "Find out when the tube was alone.",
+          "how": "Ask each person. Their answers go in your notes.",
+          "guide": "Talk to a person.",
+          "questions": [
+            {
+              "id": "who",
+              "text": "Who carried the tube?"
+            },
+            {
+              "id": "down",
+              "text": "When did you put the tube down?"
+            },
+            {
+              "id": "time",
+              "text": "What time was it?"
+            }
+          ],
+          "witnesses": [
+            {
+              "id": "celeste",
+              "name": "Dona Celeste",
+              "title": "THE SCHOOL PRESIDENT",
+              "portrait": "assets/seasons/season_10_rio/characters/celeste_base.webp",
+              "description": "an old lady in a white lace dress",
+              "greeting": "Ask, my dear. I must find my star.",
+              "answers": {
+                "who": {
+                  "line": "I held it in the first cable car.",
+                  "thing": "Dona Celeste held it"
+                },
+                "down": {
+                  "line": "On the bench at Urca Hill. We watched the marmosets.",
+                  "thing": "on the bench at Urca Hill"
+                },
+                "time": {
+                  "line": "I don't know. I watched the little monkeys!",
+                  "thing": "she does not know"
+                }
+              }
+            },
+            {
+              "id": "tiao",
+              "name": "Mestre Tião",
+              "title": "THE DRUM MASTER",
+              "portrait": "assets/seasons/season_10_rio/characters/tiao_base.webp",
+              "description": "a big man with a whistle",
+              "greeting": "Bora! Ask me anything.",
+              "answers": {
+                "who": {
+                  "line": "Bia had it in my van. Then Celeste.",
+                  "thing": "Bia, then Dona Celeste"
+                },
+                "down": {
+                  "line": "We left it on the bench at Urca Hill.",
+                  "thing": "on the bench at Urca Hill"
+                },
+                "time": {
+                  "line": "From 9:35 to 9:50. I checked my watch.",
+                  "thing": "9:35 to 9:50"
+                }
+              }
+            },
+            {
+              "id": "leo",
+              "name": "Leo",
+              "title": "THE PHOTOGRAPHER",
+              "portrait": "assets/seasons/season_10_rio/characters/leo_base.webp",
+              "description": "a man with two cameras",
+              "greeting": "Smile! Oh, sorry. Ask away!",
+              "answers": {
+                "who": {
+                  "line": "Everyone! It went from hand to hand.",
+                  "thing": "everyone"
+                },
+                "down": {
+                  "line": "Never! It was always with us. Smile!",
+                  "thing": "always with us"
+                },
+                "time": {
+                  "line": "Time? I only look at the light.",
+                  "thing": "he does not know"
+                }
+              }
+            }
+          ],
+          "deduction": {
+            "topic": "down",
+            "pair": [
+              "celeste.down",
+              "tiao.down"
+            ],
+            "then": [
+              "tiao.time"
+            ],
+            "askLine": "Ask a question.",
+            "anotherLine": "Ask another person.",
+            "readyLine": "Compare two answers.",
+            "compareGoal": "Find two people who agree about the tube.",
+            "compareHow": "Tap two answers to compare them.",
+            "matchLine": "Both say: on the bench at Urca Hill.",
+            "offTopicLine": "These answers are not about that.",
+            "checkLine": "Where was the tube put down? Look for it.",
+            "differentLine": "These two say different things.",
+            "retryLine": "Try another pair.",
+            "thenGoal": "When was it on the bench? Find out.",
+            "thenHow": "Ask Tião about the time.",
+            "doneLine": "On the bench at Urca Hill, 9:35 to 9:50.",
+            "notesLine": "Your witness notes are ready."
+          }
+        },
+        "discovery": {
+          "type": "newLead",
+          "title": "ALONE ON A BENCH",
+          "detail": "For fifteen minutes, nobody held the tube. Where were we then?"
+        }
+      }
+    }
+  ],
+  "final": {
+    "missionId": "s10_ep01_final",
+    "slot": "final",
+    "placeId": "s10_rio.sugarloaf_summit",
+    "puzzle": {
+      "paletteId": "order_sequence",
+      "surface": "finalMission",
+      "engineTable": null,
+      "missionType": "sequence",
+      "answerSpec": {
+        "answer": "sticker,van,bench,open",
+        "options": [
+          {
+            "id": "bench",
+            "label": "9:35 AM · The tube lies on the Urca Hill bench"
+          },
+          {
+            "id": "open",
+            "label": "10:00 AM · Dona Celeste opens it on top"
+          },
+          {
+            "id": "sticker",
+            "label": "Friday 9:00 PM · Bia puts a sticker on the lid"
+          },
+          {
+            "id": "van",
+            "label": "Saturday, 9:00 AM · The tube rides in Tião's van"
+          }
+        ],
+        "codeLength": 4
+      },
+      "assetNeeds": [],
+      "status": "ready",
+      "notes": [
+        "The trip in order from Tião's trip notes (mixed in the letter), four cards only for the first case: Friday 9:00 PM sticker → Saturday 9:00 AM van → 9:35 bench → 10:00 opened. The cable car rides are left out on purpose (a 6-card order was too long for Case 01). Every card but the bench has a person holding the tube; so the bench is the only time it was alone.",
+        "Gives e4 The Only Time. Its transition is the 01→02 handoff: Kauã took marmoset photos at Urca Hill, and the bench is in them."
+      ]
+    },
+    "clueInputs": [
+      {
+        "ref": "s10_ep01_c3",
+        "use": "answerDerivation",
+        "note": "The tube lay on the bench at Urca Hill, 9:35 to 9:50."
+      },
+      {
+        "ref": "s10_ep01_c2",
+        "use": "textMention",
+        "note": "Bia put a gold star on the lid on Friday night."
+      }
+    ],
+    "clueOutputs": {
+      "evidence": "s10_ep01_e4"
+    },
+    "learning": {
+      "dependency": "essential",
+      "level": "comprehension",
+      "objective": "티앙의 이동 메모를 읽고 금요일 밤부터 정상까지의 순서를 놓아, 통이 혼자 있었던 때(우르카 언덕 벤치)를 찾는다.",
+      "skill": "grammarInContext",
+      "expressions": [
+        "Friday night",
+        "Saturday morning",
+        "on top"
+      ]
+    },
+    "play": {
+      "title": "The Trip in Order",
+      "location": "THE TOP OF SUGARLOAF",
+      "story": [
+        "The cable car hums down the wire.",
+        "Tião reads his trip notes out loud.",
+        "\"Where was our tube at every moment?\""
+      ],
+      "letterIntro": "Tião's trip notes, all mixed up:",
+      "letter": "10:00 AM: Celeste opened it on top.\nFriday, 9:00 PM: Bia put a star sticker on the lid.\n9:35 AM: We left it on the bench. Marmosets!\nSaturday, 9:00 AM: The tube rode in my van.",
+      "question": "Put the trip in order, from Friday night.",
+      "hints": [
+        "Start on Friday night. Then follow the clock.",
+        "Friday 9:00 PM, then Saturday 9:00 AM, 9:35, 10:00."
+      ],
+      "successMessage": "The trip is in order!",
+      "transition": [
+        "Only on the bench was the tube alone.",
+        "Kauã jumps up with his mum's old phone.",
+        "\"I took marmoset photos there! The bench is in them!\"",
+        "\"Bora!\" says Tião. \"Down to Urca Hill.\""
+      ],
+      "orderFeedback": "Not yet. Start on Friday night. Then follow the times.",
+      "mapX": 0.83,
+      "mapY": 0.6,
+      "evidence": {
+        "name": "The Only Time",
+        "icon": "clock",
+        "description": "The tube lay alone on the bench at Urca Hill. From 9:35 to 9:50 AM.",
+        "inscription": "Friday night: a star sticker on the lid."
+      },
+      "ending": [
+        {
+          "by": "speaker",
+          "text": "The parade is in eight days. I need my star!",
+          "speaker": "celeste_moreira",
+          "portrait": "assets/seasons/season_10_rio/characters/celeste_base.webp"
+        },
+        {
+          "by": "detective",
+          "text": "The tube was alone only on the bench.",
+          "evidence": "s10_ep01_e4"
+        },
+        {
+          "by": "speaker",
+          "text": "A swap? On a bench? Like a magic trick!",
+          "speaker": "leo_vidal",
+          "portrait": "assets/seasons/season_10_rio/characters/leo_base.webp"
+        },
+        {
+          "by": "speaker",
+          "text": "My photos! The bench is behind the marmosets!",
+          "speaker": "kaua_silva",
+          "portrait": "assets/seasons/season_10_rio/characters/kaua_base.webp"
+        },
+        {
+          "by": "speaker",
+          "text": "Nossa! Let's look at them at Urca Hill.",
+          "speaker": "duda_costa",
+          "portrait": "assets/seasons/season_10_rio/characters/duda_base.webp"
+        },
+        {
+          "by": "narrator",
+          "text": "What happened on that bench?"
+        }
+      ]
+    }
+  },
+  "hook": "A samba flag, a mountain, and the wrong flag!",
+  "learningGoal": {
+    "title": "Describing things, sewn or printed, times in order",
+    "titleKo": "모양 설명하기·바느질/인쇄 구별하기·시간 순서"
+  },
+  "play": {
+    "objectives": [
+      "Find which photo shows the real flag.",
+      "Look closely at the flag from the tube.",
+      "Find when the tube was alone.",
+      "Put the trip in order."
+    ],
+    "intro": [
+      "Saturday morning. The parade is in eight days.",
+      "It is summer in Rio, and very hot.",
+      "Estrela do Morro is a samba school.",
+      "Today they take a poster photo on top of Sugarloaf.",
+      "Dona Celeste opens the long blue tube. She cries out!",
+      "Duda runs to you. \"Nossa! Come quick!\""
+    ],
+    "caseSummary": "On Saturday, the samba school went up Sugarloaf. Their Golden Star flag rode in a blue tube. At the top, the tube held the practice flag! Its star is printed, and it has no heart. The lid had no gold star sticker. It lay alone at Urca Hill, 9:35 to 9:50.",
+    "place": "SUGARLOAF MOUNTAIN",
+    "keyWords": [
+      "flag",
+      "tube",
+      "sticker",
+      "printed",
+      "bench"
+    ],
+    "glossary": {
+      "samba": "삼바(브라질 춤과 음악)",
+      "school": "학교; 삼바 스쿨(삼바 팀)",
+      "poster": "포스터",
+      "parade": "퍼레이드, 행진",
+      "carnival": "카니발(브라질 축제)",
+      "mountain": "산",
+      "sugarloaf": "슈가로프(빵 지 아수카르 산)",
+      "cable": "케이블, 줄",
+      "car": "차; 칸(cable car 케이블카)",
+      "flag": "깃발",
+      "golden": "금빛의",
+      "gold": "금, 금색",
+      "star": "별",
+      "silk": "비단",
+      "sewn": "바느질된(sew의 과거분사)",
+      "sew": "바느질하다",
+      "sewed": "바느질했다",
+      "thread": "실",
+      "stitch": "바늘땀, 한 땀",
+      "wave": "물결, 파도",
+      "corner": "구석, 모서리",
+      "bottom": "아래쪽",
+      "heart": "하트, 심장",
+      "patch": "덧댄 천 조각",
+      "printed": "인쇄된",
+      "print": "인쇄하다",
+      "paint": "페인트, 물감",
+      "dot": "점",
+      "practice": "연습",
+      "tube": "긴 통",
+      "lid": "뚜껑",
+      "sticker": "스티커",
+      "strap": "끈",
+      "bench": "벤치, 긴 의자",
+      "marmoset": "마모셋(작은 원숭이)",
+      "monkey": "원숭이",
+      "urca": "우르카(슈가로프 옆 언덕)",
+      "hill": "언덕",
+      "van": "승합차",
+      "lap": "무릎(앉았을 때 허벅지 위)",
+      "album": "앨범",
+      "photo": "사진",
+      "magnifier": "돋보기",
+      "magnifying": "확대하는(magnifying glass 돋보기)",
+      "glass": "유리; 돋보기(magnifying glass)",
+      "gasps": "헉 하고 숨을 들이쉰다",
+      "braids": "땋은 머리",
+      "spreads": "펼친다",
+      "lays": "놓는다",
+      "witness": "목격자",
+      "agree": "의견이 같다",
+      "compare": "비교하다",
+      "nossa": "우와!(포르투갈어)",
+      "minha": "나의(포르투갈어, minha estrela 나의 별)",
+      "estrela": "별(포르투갈어)",
+      "morro": "언덕, 산(포르투갈어)",
+      "bora": "가자!(포르투갈어)",
+      "obrigada": "고마워요(포르투갈어, 여자가 말할 때)",
+      "obrigado": "고마워요(포르투갈어, 남자가 말할 때)",
+      "tamborim": "탐보림(작은 손북)",
+      "mestre": "스승, 대가(포르투갈어)",
+      "dona": "~부인(포르투갈어 존칭)",
+      "smile": "웃다; 미소",
+      "light": "빛; 가벼운",
+      "cried": "외쳤다(cry의 과거)",
+      "shake": "떨리다",
+      "shook": "떨렸다(shake의 과거)",
+      "put": "놓다, 붙이다(과거도 put)",
+      "held": "들고 있었다(hold의 과거)",
+      "left": "두었다(leave의 과거); 왼쪽",
+      "lay": "놓여 있었다(lie의 과거)",
+      "took": "찍었다, 가져갔다(take의 과거)",
+      "stuck": "붙였다(stick의 과거)",
+      "saw": "보았다(see의 과거)",
+      "rode": "탔다(ride의 과거)",
+      "ride": "타다",
+      "checked": "확인했다",
+      "watch": "보다; 손목시계",
+      "alone": "혼자, 홀로",
+      "trip": "여행, 이동",
+      "order": "순서",
+      "swap": "바꿔치기",
+      "changed": "바뀌었다",
+      "thief": "도둑",
+      "mother": "어머니",
+      "cry": "울다, 외치다",
+      "kiosk": "매점, 가판대",
+      "hand": "손",
+      "carry": "나르다",
+      "carries": "나른다",
+      "bearer": "드는 사람(flag bearer 기수)",
+      "rehearsal": "리허설, 연습",
+      "hall": "회관, 강당",
+      "perfect": "완벽한",
+      "sure": "확실한",
+      "detective": "탐정",
+      "remember": "기억하다",
+      "first": "첫 번째",
+      "second": "두 번째",
+      "opened": "열었다",
+      "plain": "무늬 없는",
+      "inside": "안에",
+      "close": "가까운",
+      "phone": "전화기, 휴대폰",
+      "notes": "메모",
+      "piece": "조각",
+      "blue": "파란색",
+      "white": "흰색",
+      "red": "빨간색",
+      "middle": "가운데",
+      "top": "꼭대기",
+      "whose": "누구의",
+      "watched": "보았다",
+      "grandma": "할머니",
+      "drum": "북",
+      "drummer": "북 치는 사람",
+      "master": "대가, 스승",
+      "nephew": "조카",
+      "uncle": "삼촌",
+      "sea": "바다",
+      "little": "작은",
+      "shine": "빛나다",
+      "cheered": "환호했다",
+      "parades": "행진한다",
+      "camera": "카메라",
+      "carried": "날랐다(carry의 과거)",
+      "cover": "덮다, 가리다",
+      "cries": "외친다",
+      "dress": "드레스",
+      "exhibit": "전시물, 살펴볼 것",
+      "famous": "유명한",
+      "fifteen": "15, 열다섯",
+      "happened": "일어났다(happen의 과거)",
+      "happen": "일어나다",
+      "hums": "윙윙거린다",
+      "jump": "뛰다",
+      "lace": "레이스",
+      "lady": "부인, 여성",
+      "learn": "배우다, 익히다",
+      "lies": "놓여 있다",
+      "lives": "(물건이) 놓여 있다; 산다",
+      "loud": "큰 소리로",
+      "magic": "마술",
+      "match": "맞는 것",
+      "mixed": "섞인",
+      "moment": "순간",
+      "notebook": "공책",
+      "photographer": "사진작가",
+      "points": "뾰족한 끝(별의 꼭짓점)",
+      "president": "회장",
+      "tear": "찢어진 곳",
+      "tiny": "아주 작은",
+      "train": "연습하다; 기차",
+      "trick": "마술, 속임수",
+      "went": "갔다(go의 과거)",
+      "whistle": "호루라기",
+      "wire": "줄, 전선",
+      "cloth": "천",
+      "clock": "시계",
+      "label": "설명 카드",
+      "spelling": "철자",
+      "flat": "납작한, 평평한",
+      "follow": "따라가다",
+      "fall": "떨어지다, 늘어지다",
+      "box": "상자",
+      "change": "바꾸다",
+      "summer": "여름"
+    }
+  },
+  "notes": [
+    "Season 10 Case 01 (planned, not generated). Facts from CASE_CONTRACT.md: the Golden Star flag (sewn gold star, white wave, red heart bottom right); the practice flag (printed, no heart); Bia's gold star sticker on the lid on Friday 9:00 PM; the trip times; the bench at Urca Hill 9:35–9:50.",
+    "Gives: c1 THE REAL FLAG (M1), c2 THE PRACTICE FLAG (M2), c3 ALONE ON THE BENCH AT URCA HILL (M3); e1 Celeste's Flag Photo (base objects/golden_star_flag.webp), e2 The Practice Flag (base objects/practice_flag.webp), e3 The Wrong Tube (base objects/tube_no_sticker.webp), e4 The Only Time (objects/only_time.webp).",
+    "Leo is the culprit (secret until Case 11): here he is only a cheerful photographer who says \"always with us\". Culture in the play: Sugarloaf cable car, marmosets, samba school, Carnival poster, Nossa, Bora, minha estrela.",
+    "Causal links: M1 (Celeste cries the flag is wrong → learn the real one) → M2 (look closely at the tube's flag: printed; the lid has no sticker) → M3 (so the tube was changed: when was it out of hands?) → final (the trip in order: only the bench) → Case 02 (Kauã's photos show the bench)."
+  ]
+}

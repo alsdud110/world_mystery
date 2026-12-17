@@ -1,0 +1,143 @@
+[
+  {
+    "assetId": "s10_rio.asset.c01_flag_heart_top",
+    "type": "object",
+    "use": "puzzle",
+    "subject": "s10_rio.c01_flag_heart_top",
+    "caseIds": [
+      "s10_ep01"
+    ],
+    "description": "M1's wrong photo: the heart is in the top left corner.",
+    "prompt": "An old photo of a royal-blue silk flag with a big gold five-point star sewn with shining gold thread in its middle, a white wavy line sewn under the star, and a small red cloth heart patch sewn in its TOP LEFT corner (nothing in the bottom right corner), laid flat, seen from the front. A white photo border. Plain light background. No letters or numbers.",
+    "stylePreset": "object",
+    "width": 1024,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_10_rio/cases/case_01/flag_heart_top.webp",
+    "references": [
+      "s10_rio.asset.golden_star_flag"
+    ],
+    "status": "planned",
+    "notes": [
+      "Drawn from objects/golden_star_flag.webp: only the heart moves to the top left corner."
+    ]
+  },
+  {
+    "assetId": "s10_rio.asset.c01_flag_no_wave",
+    "type": "object",
+    "use": "puzzle",
+    "subject": "s10_rio.c01_flag_no_wave",
+    "caseIds": [
+      "s10_ep01"
+    ],
+    "description": "M1's wrong photo: no white wave under the star.",
+    "prompt": "An old photo of a royal-blue silk flag with a big gold five-point star sewn with shining gold thread in its middle, NO white line under the star (plain blue there), and a small red cloth heart patch sewn in its bottom right corner, laid flat, seen from the front. A white photo border. Plain light background. No letters or numbers.",
+    "stylePreset": "object",
+    "width": 1024,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_10_rio/cases/case_01/flag_no_wave.webp",
+    "references": [
+      "s10_rio.asset.golden_star_flag"
+    ],
+    "status": "planned",
+    "notes": [
+      "Drawn from objects/golden_star_flag.webp: only the white wave is gone."
+    ]
+  },
+  {
+    "assetId": "s10_rio.asset.c01_flag_no_heart",
+    "type": "object",
+    "use": "puzzle",
+    "subject": "s10_rio.c01_flag_no_heart",
+    "caseIds": [
+      "s10_ep01"
+    ],
+    "description": "M1's wrong photo: no red heart in any corner.",
+    "prompt": "An old photo of a royal-blue silk flag with a big gold five-point star sewn with shining gold thread in its middle, a white wavy line sewn under the star, and NO heart patch in any corner (all four corners plain blue), laid flat, seen from the front. A white photo border. Plain light background. No letters or numbers.",
+    "stylePreset": "object",
+    "width": 1024,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_10_rio/cases/case_01/flag_no_heart.webp",
+    "references": [
+      "s10_rio.asset.golden_star_flag"
+    ],
+    "status": "planned",
+    "notes": [
+      "Drawn from objects/golden_star_flag.webp: only the heart is gone. The star is still sewn (not the practice flag)."
+    ]
+  },
+  {
+    "assetId": "s10_rio.asset.c01_summit_table",
+    "type": "scene",
+    "use": "puzzle",
+    "subject": "s10_rio.c01_summit_table",
+    "caseIds": [
+      "s10_ep01"
+    ],
+    "description": "M2's lens: the folding table on top of Sugarloaf with the open tube and the practice flag spread out.",
+    "prompt": "A small folding table on the wooden deck at the top of Sugarloaf Mountain on a bright morning, seen from the front and a little above, so the table top fills the lower three-quarters. On the far left (8 to 24 percent of the width, 55 to 80 percent of the height), a long royal-blue cardboard tube lying open, its round lighter-blue lid beside it, plain, with no sticker. In the middle, a royal-blue cotton flag spread flat: a big flat yellow-gold five-point star printed in its middle (36 to 64 percent of the width, 25 to 60 percent of the height), a printed white wavy line under the star, and its bottom right corner (65 to 81 percent of the width, 62 to 84 percent of the height) plain blue with no patch. On the right (83 to 98 percent of the width, 40 to 70 percent of the height), a round magnifying glass with a wooden handle lying on the table. The upper part is soft blurred blue sky and the bay far below. Every thing clearly apart from the others. No people, no text, letters or numbers anywhere.",
+    "stylePreset": "rio_scene",
+    "width": 1536,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_10_rio/cases/case_01/summit_table.webp",
+    "references": [
+      "s10_rio.asset.practice_flag",
+      "s10_rio.asset.tube_no_sticker",
+      "s10_rio.asset.sugarloaf_summit"
+    ],
+    "status": "planned",
+    "notes": [
+      "UNMEASURED: the areas in the plan are where this prompt puts things; measure them on the made picture before generation. lensAt [200,120] must stay on the sky."
+    ]
+  },
+  {
+    "assetId": "s10_rio.asset.c01_star_zoom",
+    "type": "object",
+    "use": "puzzle",
+    "subject": "s10_rio.c01_star_zoom",
+    "caseIds": [
+      "s10_ep01"
+    ],
+    "description": "M2's label card close-up: the practice flag's star under a magnifying glass: tiny dots of paint, no thread.",
+    "prompt": "A close-up through a round magnifying glass of the point of a flat yellow-gold star printed on blue cotton cloth: inside the glass, the star is made of tiny round dots of printed paint, flat, with the weave of the cloth showing through, and no thread or stitches at all. Bright daylight. Plain light background around the glass. No letters or numbers.",
+    "stylePreset": "object",
+    "width": 1024,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_10_rio/cases/case_01/star_zoom.webp",
+    "references": [
+      "s10_rio.asset.practice_flag"
+    ],
+    "status": "planned",
+    "notes": [
+      "Label card picture (play.inspect.labelPicture) of s10_ep01_m2: the child sees the dots and no stitches (standing rule 9)."
+    ]
+  },
+  {
+    "assetId": "s10_rio.asset.ev_only_time",
+    "type": "object",
+    "use": "puzzle",
+    "subject": "s10_ep01_e4",
+    "caseIds": [
+      "s10_ep01",
+      "s10_ep02"
+    ],
+    "description": "e4 The Only Time: the long bench at Urca Hill with the blue tube lying alone on it.",
+    "prompt": "A long wooden park bench on a stone terrace, a long royal-blue tube with a black strap lying alone on it, small grey marmoset monkeys sitting on a railing behind, green trees, a small round wall clock on a post beside the bench with plain hands and no numbers. Plain light background around the scene, like a small square picture card. No letters or numbers.",
+    "stylePreset": "object",
+    "width": 1024,
+    "height": 1024,
+    "transparent": false,
+    "outputPath": "assets/seasons/season_10_rio/objects/only_time.webp",
+    "references": [
+      "s10_rio.asset.tube_with_sticker"
+    ],
+    "status": "planned",
+    "notes": [
+      "e4's card picture."
+    ]
+  }
+]

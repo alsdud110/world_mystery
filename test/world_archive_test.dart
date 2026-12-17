@@ -161,7 +161,7 @@ void main() {
 
     testWidgets('three seasons or more: the archives scroll to every file', (t) async {
       // After Cairo (Season 7; Tokyo plays fourth since 2026-11-28): an eighth.
-      const third = Season(id: 's9_test', number: 9, title: 'A Ninth City', tagline: 'ONE MORE', prologue: SeasonPrologue(), outro: [], figures: []);
+      const third = Season(id: 's99_test', number: 99, title: 'A Ninth City', tagline: 'ONE MORE', prologue: SeasonPrologue(), outro: [], figures: []);
       await pumpApp(t, seasonSaves(0), extra: [
         seasonsProvider.overrideWithValue([
           for (final s in SeasonCatalog.all) s.season,
@@ -169,7 +169,7 @@ void main() {
         ]),
       ]);
       await openArchive(t);
-      expect(file('s9_test').hitTestable(), findsNothing, reason: 'below the fold');
+      expect(file('s99_test').hitTestable(), findsNothing, reason: 'below the fold');
       await reveal(t, file(SeasonIds.seoul));
       expect(find.text('SEASON THREE'), findsOneWidget);
       expect(find.text("THE KING'S LETTERS OF SEOUL"), findsNothing, reason: 'sealed: Paris is not solved');
@@ -181,7 +181,7 @@ void main() {
       expect(find.text('SEASON SIX'), findsOneWidget);
       await reveal(t, file(SeasonIds.cairo));
       expect(find.text('SEASON SEVEN'), findsOneWidget);
-      await reveal(t, file('s9_test'));
+      await reveal(t, file('s99_test'));
       expect(findText(third.label), findsOneWidget);
       expect(find.text('AN EIGHTH CITY'), findsNothing, reason: 'sealed: its season before is not solved');
       expect(t.takeException(), isNull);

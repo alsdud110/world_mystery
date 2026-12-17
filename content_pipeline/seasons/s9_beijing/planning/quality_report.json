@@ -1,0 +1,1936 @@
+{
+  "schemaVersion": 1,
+  "seasonId": "s9_beijing",
+  "tool": "tool/season_planner/plan_season.dart check",
+  "counts": {
+    "ERROR": 0,
+    "WARNING": 60,
+    "INFO": 204
+  },
+  "summary": {
+    "bible": {
+      "characters": 8,
+      "locations": 8,
+      "mysteryQuestions": 9,
+      "clueThreads": 61,
+      "longRangeThreads": 0,
+      "englishReviews": 12
+    },
+    "assets": {
+      "total": 152,
+      "byType": {
+        "cover": 1,
+        "map": 1,
+        "prologue": 1,
+        "place": 18,
+        "scene": 20,
+        "character": 12,
+        "object": 98,
+        "document": 1
+      },
+      "backgrounds": 41,
+      "characters": 12,
+      "objects": 99,
+      "reusedAcrossCases": 38,
+      "planned": 152,
+      "generated": 0,
+      "shownBySeasonPlaces": 18,
+      "model": "gpt-image-2",
+      "quality": "medium",
+      "estimatedUsd": 12.02062,
+      "estimateNote": "List prices of 2026-10-29 (image_pricing.dart), an estimate before any call, each reference picture priced as 8000 image input tokens; nothing was sent."
+    },
+    "generator": {
+      "run": true,
+      "compatible": true,
+      "blockedByPictures": 121,
+      "otherFailures": 0
+    },
+    "cases": 12,
+    "plannedCases": 12,
+    "acts": 3,
+    "missions": 36,
+    "finals": 12,
+    "puzzlesByKind": {
+      "witness_compare": 5,
+      "picture_choice": 6,
+      "scene_explore_choose": 9,
+      "number_entry": 3,
+      "trace_deduction": 2,
+      "dark_room_search": 3,
+      "evidence_talk": 7,
+      "text_choice": 4,
+      "lens_inspect_word": 2,
+      "order_sequence": 3,
+      "spot_difference": 1,
+      "letter_tile_lock": 2,
+      "record_mismatch": 1
+    },
+    "puzzlesOnPictures": 36,
+    "finalsByKind": {
+      "number_entry": 1,
+      "text_choice": 4,
+      "order_sequence": 2,
+      "evidence_talk": 3,
+      "letter_tile_lock": 2
+    },
+    "crossCaseClueInputs": 26,
+    "recallSteps": 0,
+    "evidenceLinks": 0,
+    "characters": 8,
+    "locations": 8,
+    "places": 18,
+    "picturesPending": 121,
+    "apiCalls": 0
+  },
+  "findings": [
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s9_ep01 $.missions[1].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s9_ep01_e2 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s9_ep02 $.missions[0].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s9_ep02_e1 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s9_ep02 $.missions[2].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s9_ep02_e3 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s9_ep03 $.missions[0].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s9_ep03_e1 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s9_ep03 $.missions[1].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s9_ep03_e2 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s9_ep04 $.missions[1].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s9_ep04_e2 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s9_ep04 $.missions[2].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s9_ep04_e3 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s9_ep05 $.missions[0].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s9_ep05_e1 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s9_ep05 $.missions[1].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s9_ep05_e2 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s9_ep06 $.missions[0].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s9_ep06_e1 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s9_ep06 $.missions[1].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s9_ep06_e2 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s9_ep06 $.missions[2].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s9_ep06_e3 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s9_ep07 $.missions[2].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s9_ep07_e3 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s9_ep08 $.missions[0].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s9_ep08_e1 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s9_ep08 $.missions[2].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s9_ep08_e3 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s9_ep09 $.missions[2].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s9_ep09_e3 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s9_ep10 $.missions[0].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s9_ep10_e1 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s9_ep10 $.missions[2].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s9_ep10_e3 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s9_ep11 $.missions[0].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s9_ep11_e1 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s9_ep12 $.missions[0].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s9_ep12_e1 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s9_ep12 $.missions[1].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s9_ep12_e2 is left, but no mission is given it"
+    },
+    {
+      "level": "WARNING",
+      "code": "clue_never_used",
+      "where": "cases/s9_ep12 $.missions[2].clueOutputs.evidence",
+      "source": "plan",
+      "message": "s9_ep12_e3 is left, but no mission is given it"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "season.plan.json $.places[0].file",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/locations/teahouse_hall.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "season.plan.json $.places[1].file",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/locations/teahouse_courtyard.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "season.plan.json $.places[2].file",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/locations/costume_shed.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "season.plan.json $.places[3].file",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/locations/tao_room.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "season.plan.json $.places[4].file",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/locations/teahouse_kitchen.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "season.plan.json $.places[5].file",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/locations/liulichang_street.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "season.plan.json $.places[6].file",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/locations/zhou_shop.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "season.plan.json $.places[7].file",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/locations/wall_walk.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "season.plan.json $.places[8].file",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/locations/tower_twenty.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "season.plan.json $.places[9].file",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/locations/grand_stage.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "season.plan.json $.places[10].file",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/locations/long_corridor.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "season.plan.json $.places[11].file",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/locations/panda_house.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "season.plan.json $.places[12].file",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/locations/temple_park.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "season.plan.json $.places[13].file",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/locations/echo_wall.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "season.plan.json $.places[14].file",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/locations/houhai_lanterns.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "season.plan.json $.places[15].file",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/locations/lantern_tent.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "season.plan.json $.places[16].file",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/locations/palace_exhibition.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "season.plan.json $.places[17].file",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/locations/palace_archive.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s9_ep01 $.missions[0].play.dialogue.background",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/locations/teahouse_hall.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s9_ep01 $.missions[0].play.dialogue.witnesses[0].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/characters/nainai_base.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s9_ep01 $.missions[0].play.dialogue.witnesses[1].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/characters/lin_base.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s9_ep01 $.missions[0].play.dialogue.witnesses[2].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/characters/tao_base.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s9_ep01 $.missions[0].play.talk.portrait",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/characters/mei_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s9_ep01 $.missions[1].puzzle.answerSpec.options[0].picture",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/cases/case_01/print_perfect.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s9_ep01 $.missions[1].puzzle.answerSpec.options[1].picture",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/objects/real_print.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s9_ep01 $.missions[1].puzzle.answerSpec.options[2].picture",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/cases/case_01/print_bottom.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s9_ep01 $.missions[1].puzzle.answerSpec.options[3].picture",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/cases/case_01/print_round.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s9_ep01 $.missions[1].play.talk.portrait",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/characters/nainai_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s9_ep01 $.missions[2].play.explore.picture.file",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/cases/case_01/hall_explore.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s9_ep01 $.missions[2].play.explore.choices[0].picture",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/cases/case_01/lion_door.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s9_ep01 $.missions[2].play.explore.choices[1].picture",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/cases/case_01/lion_table.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s9_ep01 $.missions[2].play.explore.choices[2].picture",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/cases/case_01/lion_drum.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s9_ep01 $.missions[2].play.talk.portrait",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/characters/lin_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s9_ep01 $.final.play.ending[0].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/characters/nainai_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s9_ep01 $.final.play.ending[2].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/characters/song_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s9_ep01 $.final.play.ending[3].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/characters/mei_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s9_ep02 $.missions[0].play.traces.picture.file",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/cases/case_02/yard_traces.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s9_ep02 $.missions[0].play.talk.portrait",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/characters/mei_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s9_ep02 $.missions[1].play.search.picture.file",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/cases/case_02/shed_search.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s9_ep02 $.missions[1].play.search.finds[0].picture.file",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/cases/case_02/find_head.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s9_ep02 $.missions[1].play.search.finds[1].picture.file",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/cases/case_02/find_drum.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s9_ep02 $.missions[1].play.search.finds[2].picture.file",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/cases/case_02/find_cymbals.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s9_ep02 $.missions[1].play.search.finds[3].picture.file",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/cases/case_02/find_tail.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s9_ep02 $.missions[1].play.talk.portrait",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/characters/mei_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s9_ep02 $.missions[2].play.interview.portrait",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/characters/nainai_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s9_ep02 $.final.play.ending[0].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/characters/nainai_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s9_ep02 $.final.play.ending[2].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/characters/mei_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s9_ep02 $.final.play.ending[3].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/characters/nainai_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s9_ep03 $.missions[0].play.explore.picture.file",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/cases/case_03/street_explore.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s9_ep03 $.missions[0].play.explore.choices[0].picture",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/cases/case_03/sign_bamboo.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s9_ep03 $.missions[0].play.explore.choices[1].picture",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/cases/case_03/sign_orchid.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s9_ep03 $.missions[0].play.explore.choices[2].picture",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/objects/plum_mark.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s9_ep03 $.missions[0].play.talk.portrait",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/characters/mei_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s9_ep03 $.missions[1].play.inspect.picture.file",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/cases/case_03/desk_lens.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s9_ep03 $.missions[1].play.talk.portrait",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/characters/zhou_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s9_ep03 $.missions[2].puzzle.answerSpec.options[0].picture",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/cases/case_03/slip_round.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s9_ep03 $.missions[2].puzzle.answerSpec.options[1].picture",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/cases/case_03/slip_lion.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s9_ep03 $.missions[2].puzzle.answerSpec.options[2].picture",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/objects/order_slip_name.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s9_ep03 $.missions[2].puzzle.answerSpec.options[3].picture",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/cases/case_03/slip_tortoise.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s9_ep03 $.missions[2].play.talk.portrait",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/characters/mei_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s9_ep03 $.final.play.ending[0].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/characters/zhou_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s9_ep03 $.final.play.ending[2].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/characters/mei_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s9_ep04 $.missions[0].play.dialogue.background",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/locations/zhou_shop.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s9_ep04 $.missions[0].play.dialogue.witnesses[0].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/characters/zhou_base.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s9_ep04 $.missions[0].play.dialogue.witnesses[1].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/characters/ling_base.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s9_ep04 $.missions[0].play.dialogue.witnesses[2].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/characters/mr_fu_base.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s9_ep04 $.missions[0].play.talk.portrait",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/characters/zhou_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s9_ep04 $.missions[1].play.explore.picture.file",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/cases/case_04/room_explore.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s9_ep04 $.missions[1].play.explore.choices[0].picture",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/cases/case_04/photo_boat.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s9_ep04 $.missions[1].play.explore.choices[1].picture",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/cases/case_04/photo_wall.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s9_ep04 $.missions[1].play.explore.choices[2].picture",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/cases/case_04/photo_hall.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s9_ep04 $.missions[1].play.talk.portrait",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/characters/nainai_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s9_ep04 $.missions[2].play.talk.portrait",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/characters/mei_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s9_ep04 $.final.play.ending[0].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/characters/nainai_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s9_ep04 $.final.play.ending[2].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/characters/mei_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s9_ep05 $.missions[0].play.explore.picture.file",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/cases/case_05/wall_explore.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s9_ep05 $.missions[0].play.explore.choices[0].picture",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/cases/case_05/tower_flag.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s9_ep05 $.missions[0].play.explore.choices[1].picture",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/cases/case_05/tower_arches.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s9_ep05 $.missions[0].play.explore.choices[2].picture",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/objects/pine_tower.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s9_ep05 $.missions[0].play.talk.portrait",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/characters/mei_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s9_ep05 $.missions[1].play.interview.portrait",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/characters/tao_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s9_ep05 $.missions[2].puzzle.answerSpec.options[0].picture",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/cases/case_05/photo_summer.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s9_ep05 $.missions[2].puzzle.answerSpec.options[1].picture",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/cases/case_05/photo_nolantern.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s9_ep05 $.missions[2].puzzle.answerSpec.options[2].picture",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/objects/kai_photo.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s9_ep05 $.missions[2].puzzle.answerSpec.options[3].picture",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/cases/case_05/photo_autumn.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s9_ep05 $.missions[2].play.talk.portrait",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/characters/tao_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s9_ep05 $.final.play.ending[0].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/characters/tao_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s9_ep05 $.final.play.ending[2].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/characters/mei_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s9_ep05 $.final.play.ending[3].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/characters/tao_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s9_ep06 $.missions[0].play.interview.portrait",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/characters/tao_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s9_ep06 $.missions[1].puzzle.answerSpec.options[0].picture",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/cases/case_06/costume_lion.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s9_ep06 $.missions[1].puzzle.answerSpec.options[1].picture",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/cases/case_06/costume_drummer.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s9_ep06 $.missions[1].puzzle.answerSpec.options[2].picture",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/objects/monkey_costume.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s9_ep06 $.missions[1].puzzle.answerSpec.options[3].picture",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/cases/case_06/costume_general.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s9_ep06 $.missions[1].play.talk.portrait",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/characters/nainai_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s9_ep06 $.missions[2].play.traces.picture.file",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/cases/case_06/hall_traces.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s9_ep06 $.missions[2].play.talk.portrait",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/characters/mei_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s9_ep06 $.final.play.ending[0].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/characters/nainai_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s9_ep06 $.final.play.ending[2].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/characters/tao_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s9_ep06 $.final.play.ending[3].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/characters/nainai_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s9_ep07 $.missions[0].play.search.picture.file",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/cases/case_07/backstage_search.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s9_ep07 $.missions[0].play.search.finds[0].picture.file",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/cases/case_07/find_coat.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s9_ep07 $.missions[0].play.search.finds[1].picture.file",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/cases/case_07/find_hat.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s9_ep07 $.missions[0].play.search.finds[2].picture.file",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/cases/case_07/find_book.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s9_ep07 $.missions[0].play.search.finds[3].picture.file",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/cases/case_07/find_monkey_hat.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s9_ep07 $.missions[0].play.talk.portrait",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/characters/mei_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s9_ep07 $.missions[1].play.dialogue.background",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/locations/grand_stage.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s9_ep07 $.missions[1].play.dialogue.witnesses[0].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/characters/song_base.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s9_ep07 $.missions[1].play.dialogue.witnesses[1].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/characters/bao_base.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s9_ep07 $.missions[1].play.dialogue.witnesses[2].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/characters/auntie_hu_base.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s9_ep07 $.missions[1].play.talk.portrait",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/characters/mei_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s9_ep07 $.missions[2].play.explore.picture.file",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/cases/case_07/corridor_explore.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s9_ep07 $.missions[2].play.explore.choices[0].picture",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/cases/case_07/beam_lady.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s9_ep07 $.missions[2].play.explore.choices[1].picture",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/objects/beam_monkey.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s9_ep07 $.missions[2].play.explore.choices[2].picture",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/cases/case_07/beam_fisher.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s9_ep07 $.missions[2].play.talk.portrait",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/characters/mei_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s9_ep07 $.final.play.interview.portrait",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/characters/bao_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s9_ep07 $.final.play.ending[0].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/characters/bao_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s9_ep07 $.final.play.ending[1].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/characters/mei_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s9_ep08 $.missions[0].play.explore.picture.file",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/cases/case_08/panda_explore.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s9_ep08 $.missions[0].play.explore.choices[0].picture",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/cases/case_08/girl_blue.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s9_ep08 $.missions[0].play.explore.choices[1].picture",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/cases/case_08/girl_panda.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s9_ep08 $.missions[0].play.explore.choices[2].picture",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/cases/case_08/girl_tiger.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s9_ep08 $.missions[0].play.talk.portrait",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/characters/mei_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s9_ep08 $.missions[1].play.compare.before.file",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/cases/case_08/frame_0005.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s9_ep08 $.missions[1].play.compare.after.file",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/cases/case_08/frame_0015.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s9_ep08 $.missions[1].play.talk.portrait",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/characters/doudou_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s9_ep08 $.missions[2].play.interview.portrait",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/characters/lin_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s9_ep08 $.final.play.ending[0].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/characters/doudou_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s9_ep08 $.final.play.ending[1].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/characters/lin_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s9_ep09 $.missions[0].play.dialogue.background",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/locations/teahouse_kitchen.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s9_ep09 $.missions[0].play.dialogue.witnesses[0].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/characters/uncle_ma_base.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s9_ep09 $.missions[0].play.dialogue.witnesses[1].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/characters/nainai_base.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s9_ep09 $.missions[0].play.dialogue.witnesses[2].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/characters/song_base.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s9_ep09 $.missions[0].play.talk.portrait",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/characters/mei_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s9_ep09 $.missions[1].puzzle.answerSpec.options[0].picture",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/cases/case_09/hand_plain.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s9_ep09 $.missions[1].puzzle.answerSpec.options[1].picture",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/cases/case_09/hand_jade.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s9_ep09 $.missions[1].puzzle.answerSpec.options[2].picture",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/cases/case_09/hand_red.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s9_ep09 $.missions[1].puzzle.answerSpec.options[3].picture",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/cases/case_09/hand_glove.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s9_ep09 $.missions[1].play.talk.portrait",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/characters/nainai_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s9_ep09 $.final.play.interview.portrait",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/characters/song_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s9_ep09 $.final.play.ending[0].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/characters/nainai_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s9_ep09 $.final.play.ending[1].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/characters/mei_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s9_ep09 $.final.play.ending[2].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/characters/bao_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s9_ep10 $.missions[0].play.explore.picture.file",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/cases/case_10/park_explore.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s9_ep10 $.missions[0].play.explore.choices[0].picture",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/cases/case_10/place_hall.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s9_ep10 $.missions[0].play.explore.choices[1].picture",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/cases/case_10/place_walkway.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s9_ep10 $.missions[0].play.explore.choices[2].picture",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/objects/echo_wall_pic.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s9_ep10 $.missions[0].play.talk.portrait",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/characters/lin_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s9_ep10 $.missions[1].play.inspect.picture.file",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/cases/case_10/bench_lens.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s9_ep10 $.missions[1].play.talk.portrait",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/characters/mei_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s9_ep10 $.missions[2].play.talk.portrait",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/characters/lin_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s9_ep10 $.final.play.ending[0].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/characters/lin_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s9_ep10 $.final.play.ending[1].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/characters/mei_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s9_ep11 $.missions[0].play.explore.picture.file",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/cases/case_11/fair_explore.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s9_ep11 $.missions[0].play.explore.choices[0].picture",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/cases/case_11/staff_plain.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s9_ep11 $.missions[0].play.explore.choices[1].picture",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/cases/case_11/staff_red.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s9_ep11 $.missions[0].play.explore.choices[2].picture",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/cases/case_11/staff_dragon.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s9_ep11 $.missions[0].play.talk.portrait",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/characters/nainai_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s9_ep11 $.missions[1].play.dialogue.background",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/locations/houhai_lanterns.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s9_ep11 $.missions[1].play.dialogue.witnesses[0].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/characters/bao_base.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s9_ep11 $.missions[1].play.dialogue.witnesses[1].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/characters/doudou_base.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s9_ep11 $.missions[1].play.dialogue.witnesses[2].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/characters/tao_base.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s9_ep11 $.missions[1].play.talk.portrait",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/characters/mei_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s9_ep11 $.missions[2].play.search.picture.file",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/cases/case_11/tent_search.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s9_ep11 $.missions[2].play.search.finds[0].picture.file",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/cases/case_11/find_case.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s9_ep11 $.missions[2].play.search.finds[1].picture.file",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/cases/case_11/find_coat.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s9_ep11 $.missions[2].play.search.finds[2].picture.file",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/cases/case_11/find_tea.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s9_ep11 $.missions[2].play.search.finds[3].picture.file",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/cases/case_11/find_ticket.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s9_ep11 $.missions[2].play.talk.portrait",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/characters/mei_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s9_ep11 $.final.play.interview.portrait",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/characters/song_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s9_ep11 $.final.play.ending[0].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/characters/song_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s9_ep11 $.final.play.ending[1].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/characters/nainai_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s9_ep11 $.final.play.ending[3].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/characters/bao_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s9_ep12 $.missions[0].puzzle.answerSpec.options[0].picture",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/cases/case_01/print_perfect.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s9_ep12 $.missions[0].puzzle.answerSpec.options[1].picture",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/cases/case_01/print_round.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s9_ep12 $.missions[0].puzzle.answerSpec.options[2].picture",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/objects/real_print.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s9_ep12 $.missions[0].puzzle.answerSpec.options[3].picture",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/cases/case_01/print_bottom.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s9_ep12 $.missions[0].play.talk.portrait",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/characters/nainai_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s9_ep12 $.missions[1].play.records.first.picture.file",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/cases/case_12/archive_card.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s9_ep12 $.missions[1].play.records.second.picture.file",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/cases/case_12/family_notebook.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s9_ep12 $.missions[1].play.talk.portrait",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/characters/song_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s9_ep12 $.missions[2].play.explore.picture.file",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/cases/case_12/hall_explore.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s9_ep12 $.missions[2].play.explore.choices[0].picture",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/cases/case_12/case_robe.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s9_ep12 $.missions[2].play.explore.choices[1].picture",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/cases/case_12/case_bronze.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "image_pending",
+      "where": "cases/s9_ep12 $.missions[2].play.explore.choices[2].picture",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/objects/case_seal.webp is not on disk: a picture still to be made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s9_ep12 $.missions[2].play.talk.portrait",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/characters/lin_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s9_ep12 $.final.play.ending[0].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/characters/nainai_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s9_ep12 $.final.play.ending[1].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/characters/song_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "story_picture_pending",
+      "where": "cases/s9_ep12 $.final.play.ending[2].portrait",
+      "source": "play",
+      "message": "assets/seasons/season_09_beijing/characters/tao_base.webp is not on disk: shown with no face until it is made (assets.manifest.json)"
+    },
+    {
+      "level": "INFO",
+      "code": "english_review",
+      "where": "planning/story_bible.json s9_ep01",
+      "source": "claudeReview",
+      "message": "Rookie A1 (ages 7-10); Junior and Master later in levels.json: Fits."
+    },
+    {
+      "level": "INFO",
+      "code": "english_review",
+      "where": "planning/story_bible.json s9_ep02",
+      "source": "claudeReview",
+      "message": "Rookie A1 (ages 7-10); Junior and Master later in levels.json: Fits."
+    },
+    {
+      "level": "INFO",
+      "code": "english_review",
+      "where": "planning/story_bible.json s9_ep03",
+      "source": "claudeReview",
+      "message": "Rookie A1 (ages 7-10); Junior and Master later in levels.json: Fits."
+    },
+    {
+      "level": "INFO",
+      "code": "english_review",
+      "where": "planning/story_bible.json s9_ep04",
+      "source": "claudeReview",
+      "message": "Rookie A1 (ages 7-10); Junior and Master later in levels.json: Fits."
+    },
+    {
+      "level": "INFO",
+      "code": "english_review",
+      "where": "planning/story_bible.json s9_ep05",
+      "source": "claudeReview",
+      "message": "Rookie A1 (ages 7-10); Junior and Master later in levels.json: Fits."
+    },
+    {
+      "level": "INFO",
+      "code": "english_review",
+      "where": "planning/story_bible.json s9_ep06",
+      "source": "claudeReview",
+      "message": "Rookie A1 (ages 7-10); Junior and Master later in levels.json: Fits."
+    },
+    {
+      "level": "INFO",
+      "code": "english_review",
+      "where": "planning/story_bible.json s9_ep07",
+      "source": "claudeReview",
+      "message": "Rookie A1 (ages 7-10); Junior and Master later in levels.json: Fits."
+    },
+    {
+      "level": "INFO",
+      "code": "english_review",
+      "where": "planning/story_bible.json s9_ep08",
+      "source": "claudeReview",
+      "message": "Rookie A1 (ages 7-10); Junior and Master later in levels.json: Fits."
+    },
+    {
+      "level": "INFO",
+      "code": "english_review",
+      "where": "planning/story_bible.json s9_ep09",
+      "source": "claudeReview",
+      "message": "Rookie A1 (ages 7-10); Junior and Master later in levels.json: Fits."
+    },
+    {
+      "level": "INFO",
+      "code": "english_review",
+      "where": "planning/story_bible.json s9_ep10",
+      "source": "claudeReview",
+      "message": "Rookie A1 (ages 7-10); Junior and Master later in levels.json: Fits."
+    },
+    {
+      "level": "INFO",
+      "code": "english_review",
+      "where": "planning/story_bible.json s9_ep11",
+      "source": "claudeReview",
+      "message": "Rookie A1 (ages 7-10); Junior and Master later in levels.json: Fits."
+    },
+    {
+      "level": "INFO",
+      "code": "english_review",
+      "where": "planning/story_bible.json s9_ep12",
+      "source": "claudeReview",
+      "message": "Rookie A1 (ages 7-10); Junior and Master later in levels.json: Fits."
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s9_beijing.asset.jade_seal",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s9_beijing.asset.programme",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s9_beijing.asset.lin_note",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s9_beijing.asset.firecracker_clock",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s9_beijing.asset.red_thread",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s9_beijing.asset.lion_head_copy",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s9_beijing.asset.tao_lion_head",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s9_beijing.asset.copy_print",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s9_beijing.asset.old_book",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s9_beijing.asset.copy_story",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s9_beijing.asset.ling_drawing",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s9_beijing.asset.tao_note",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s9_beijing.asset.mutianyu_leaflet",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s9_beijing.asset.borrowed_name",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s9_beijing.asset.red_lantern_pine",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s9_beijing.asset.two_places",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s9_beijing.asset.lion_mouth_view",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s9_beijing.asset.feather_tip",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s9_beijing.asset.peach_feather_box",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s9_beijing.asset.bookmark_page",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s9_beijing.asset.two_staffs",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s9_beijing.asset.bao_fever",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s9_beijing.asset.doudou_drawing",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s9_beijing.asset.two_carvers_photo",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s9_beijing.asset.red_string_wrist",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s9_beijing.asset.kitchen_clock",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s9_beijing.asset.honey_tea",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s9_beijing.asset.staff_by_door",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s9_beijing.asset.song_wrist",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s9_beijing.asset.lantern_ticket",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s9_beijing.asset.houhai_poster",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s9_beijing.asset.riddle_lantern",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s9_beijing.asset.red_tent",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s9_beijing.asset.seal_in_cap",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s9_beijing.asset.monkey_mask_staff",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s9_beijing.asset.museum_print",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s9_beijing.asset.archive_record",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "WARNING",
+      "code": "asset_unused",
+      "where": "assets.manifest.json s9_beijing.asset.friends_banner",
+      "source": "assets",
+      "message": "planned for a puzzle, but no scene or option of the cases shows it"
+    },
+    {
+      "level": "INFO",
+      "code": "asset_pending",
+      "where": "assets.manifest.json $.assets",
+      "source": "assets",
+      "message": "152 of 152 pictures planned, not made yet (no API was called)"
+    },
+    {
+      "level": "INFO",
+      "code": "generator_waits_for_pictures",
+      "where": "generate_season",
+      "source": "generator",
+      "message": "every check of the generator passes but one: 18 place and 103 puzzle pictures are not on disk yet"
+    }
+  ]
+}

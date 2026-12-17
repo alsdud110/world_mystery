@@ -48,7 +48,7 @@ manifest's `seasonStyles`), never changing another season's.
 
 ## The same character or place again
 
-A request names what it shows (`--subject`, as `s9_sandbox.front_desk` or
+A request names what it shows (`--subject`, as `s99_sandbox.front_desk` or
 `s3_rome.char.guide`) and the manifest keeps it with the picture's hash.
 A later picture of the same subject is to be drawn from that one
 (`--reference`, the image edits endpoint): sent since STEP 3-12A, and

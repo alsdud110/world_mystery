@@ -5,33 +5,33 @@ import 'package:world_mystery/data/repositories/episode_repository.dart';
 import 'package:world_mystery/features/game/game_providers.dart';
 import 'package:world_mystery/features/mission_map/map_world.dart';
 
-import 'generated/s9_sandbox/s9_sandbox_cases.g.dart';
-import 'generated/s9_sandbox/s9_sandbox_season.g.dart';
+import 'generated/s99_sandbox/s99_sandbox_cases.g.dart';
+import 'generated/s99_sandbox/s99_sandbox_season.g.dart';
 
 /// The sandbox season (STEP 3-8, 3-9): the content `tool/season_gen/generate_season.dart`
-/// made of `content_pipeline/seasons/s9_sandbox/`, put in the real app for the
+/// made of `content_pipeline/seasons/s99_sandbox/`, put in the real app for the
 /// tests only. Never in `SeasonCatalog.all`, never in `lib/`: the app as built
 /// has no way to it. Every case the season's folder holds comes in through
-/// the generated `s9_sandbox_cases.g.dart`: a new case needs no line here.
-const sandboxSeasonId = 's9_sandbox';
+/// the generated `s99_sandbox_cases.g.dart`: a new case needs no line here.
+const sandboxSeasonId = 's99_sandbox';
 
 /// The season as the game's validator checks a season (`SeasonContentValidator.validate`).
 /// Not a constant: its talks are not (STEP 3-13B).
 final sandboxContent = SeasonContent(
-  info: s9SandboxInfoJson,
-  episodes: s9SandboxEpisodes,
-  places: s9SandboxPlaces,
+  info: s99SandboxInfoJson,
+  episodes: s99SandboxEpisodes,
+  places: s99SandboxPlaces,
   released: false,
-  storyGreeting: s9SandboxStoryGreeting,
-  learning: s9SandboxLearning,
-  languageTopics: s9SandboxLanguageTopics,
-  evidenceLinks: s9SandboxEvidenceLinks,
-  explores: s9SandboxExplores,
-  investigations: s9SandboxInvestigations,
-  dialogues: s9SandboxDialogues,
-  talkMissions: s9SandboxTalkMissions,
-  discoveries: s9SandboxDiscoveries,
-  endings: s9SandboxEndings,
+  storyGreeting: s99SandboxStoryGreeting,
+  learning: s99SandboxLearning,
+  languageTopics: s99SandboxLanguageTopics,
+  evidenceLinks: s99SandboxEvidenceLinks,
+  explores: s99SandboxExplores,
+  investigations: s99SandboxInvestigations,
+  dialogues: s99SandboxDialogues,
+  talkMissions: s99SandboxTalkMissions,
+  discoveries: s99SandboxDiscoveries,
+  endings: s99SandboxEndings,
 );
 
 /// Its cases as the game reads them.

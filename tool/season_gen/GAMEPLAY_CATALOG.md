@@ -55,22 +55,22 @@ Story Intro(타자기) → Map(핀) → 장소 도착 Story(INVESTIGATE)
 
 | Type ID | 설명 | 사용 Case | Flutter 구현 | 입력 데이터 | 이미지 | 정답 판정 | Gen | Plan | 테스트 |
 |---|---|---|---|---|---|---|---|---|---|
-| `text_choice` | 문서를 읽고 3~4개 보기 중 하나 | L 02-M2·M3, 03-M2, 04-M1·M2, 05-M1, 06-M3·F, 07-M2, 08-M1·F, 09-M1, 10-M1, 11-M1·F, 12-M1 (16) | `MultipleChoiceQuestion` (`question_widgets.dart`) | letter, question, options(+feedback), answer, hints | 장소만 | 보기 id | ✅ | ✅ | `s9_multi_case_test`, `full_playthrough_test` |
-| `word_entry` | 단서 속 단어를 입력 | L 04-F, 05-M3, 06-M2, 08-M2, 09-M2·F, 11-M2, 12-M3 (8) | `WordInputQuestion` | answer, acceptedAnswers, prompt, feedback | 장소만 | 대문자·영숫자 정규화 비교 | ✅ | ✅ | `s9_ep01_test` |
-| `order_sequence` | 보기를 순서대로 누름 | L 03-M3, 05-M2, 07-M3, 10-M2·F, P 01-M2 (6) | `SequenceQuestion` | options, answer "a,b,c", codeLength, orderFeedback | 장소만 | id 순서 | ✅ | ✅ | `s9_multi_case_test` |
-| `picture_choice` | 그림 3~4장 중 선택(이름 숨김 가능) | L 01-M4, 03-F, 04-M3, 07-M1·F, 10-M3, 11-M3 (7) | `ImageChoiceQuestion` | options(+altText, feedback), hideOptionNames | **선택지마다 1장** | 보기 id | ✅ **신규** | ✅ **신규** | `s9_ep03_test` |
+| `text_choice` | 문서를 읽고 3~4개 보기 중 하나 | L 02-M2·M3, 03-M2, 04-M1·M2, 05-M1, 06-M3·F, 07-M2, 08-M1·F, 09-M1, 10-M1, 11-M1·F, 12-M1 (16) | `MultipleChoiceQuestion` (`question_widgets.dart`) | letter, question, options(+feedback), answer, hints | 장소만 | 보기 id | ✅ | ✅ | `s99_multi_case_test`, `full_playthrough_test` |
+| `word_entry` | 단서 속 단어를 입력 | L 04-F, 05-M3, 06-M2, 08-M2, 09-M2·F, 11-M2, 12-M3 (8) | `WordInputQuestion` | answer, acceptedAnswers, prompt, feedback | 장소만 | 대문자·영숫자 정규화 비교 | ✅ | ✅ | `s99_ep01_test` |
+| `order_sequence` | 보기를 순서대로 누름 | L 03-M3, 05-M2, 07-M3, 10-M2·F, P 01-M2 (6) | `SequenceQuestion` | options, answer "a,b,c", codeLength, orderFeedback | 장소만 | id 순서 | ✅ | ✅ | `s99_multi_case_test` |
+| `picture_choice` | 그림 3~4장 중 선택(이름 숨김 가능) | L 01-M4, 03-F, 04-M3, 07-M1·F, 10-M3, 11-M3 (7) | `ImageChoiceQuestion` | options(+altText, feedback), hideOptionNames | **선택지마다 1장** | 보기 id | ✅ **신규** | ✅ **신규** | `s99_ep03_test` |
 | `number_entry` | 숫자/시각을 키패드로 | L 08-M3, 09-M3, 12-M2 (3) | `NumberCodeQuestion` | answer, codeLength, codeFormat | 장소만 | 숫자열 | ❌ (생성기 미포함, 팔레트 textOnly) | ❌ | — |
-| `letter_tile_lock` | 글자 타일로 단어 | P 01-F (1, +`lockBoxes` 상자 연출) | `LetterLockQuestion` | options(타일), answer, lockTitle | 장소만(상자는 선택) | 타일 글자 | ✅ (상자 없이) | ✅ | `s9_ep01_test` |
-| `combo_dial_lock` | Final 다이얼 잠금 | L 01-F, 02-F, 05-F, 12-F (4) | `_Dial` (`final_mission_screen.dart`) | answer, codeLength, dialSymbols | 장소만 | 숫자열 | ✅ | ✅ | `s9_multi_case_test` |
+| `letter_tile_lock` | 글자 타일로 단어 | P 01-F (1, +`lockBoxes` 상자 연출) | `LetterLockQuestion` | options(타일), answer, lockTitle | 장소만(상자는 선택) | 타일 글자 | ✅ (상자 없이) | ✅ | `s99_ep01_test` |
+| `combo_dial_lock` | Final 다이얼 잠금 | L 01-F, 02-F, 05-F, 12-F (4) | `_Dial` (`final_mission_screen.dart`) | answer, codeLength, dialSymbols | 장소만 | 숫자열 | ✅ | ✅ | `s99_multi_case_test` |
 
 ### 3.2 그림 위 상호작용 — 이번에 생성 지원
 
 | Type ID | 설명 | 사용 Case | Flutter 구현 | 입력 데이터(Plan `play.*`) | 이미지 | 정답 판정 | Gen | Plan | 테스트 |
 |---|---|---|---|---|---|---|---|---|---|
-| `scene_explore_choose` | 장소 그림을 눌러 둘러봄 → 문서(편지)가 든 물건 발견 → 단서 메모 → 선택 보드에서 그림 하나 고름 | L 01-M1 | `SceneExplore` (`scene_explore.dart`), 모델 `ExploreScene` | `play.explore`: picture, spots(document 1·note·choice 1, areas, mark, requires/lockedLine/unreadLine), others(빈 곳), choices(optionId·그림·설명), choicePixels, guideAt, inside/opening | 장소 그림 1 + 선택 그림 N(같은 크기) | 고른 그림의 option id | ✅ | ✅ | `s9_ep03_test` M1 (잠긴 보드, 편지, 오답 후 재시도) |
-| `dark_room_search` | 문서(보고서)의 위치 문장대로 그림 속 물건을 찾음, 확대·드래그, 발견 카드 | L 03-M1 | `InvestigationSearch` (`investigation_search.dart`), 모델 `InvestigationScene` | `play.search`: picture, finds(reportLine = 편지의 한 줄, areas, 찾은 물건 그림·at·width·squash·turn), spots(빈 곳), arrival, guideAt, opening/inside, startLabel | 장소 그림 1 + 찾은 물건 오려낸 그림 N | 마지막 물건을 찾으면 puzzle answer 제출(오답 없음) | ✅ | ✅ | `s9_ep03_test` M2 (Back 후 유지, 재시작) |
-| `witness_compare` | 증인 선택 → 질문 → 진술이 노트에 기록 → 두 진술 비교(모순/일치 판정) → 남은 진술 확인 | L 06-M1 | `DialogueInvestigation` (`dialogue_investigation.dart`), 모델 `DialogueScene` | `play.dialogue`: background, questions, witnesses(초상화, greeting, answers{질문: line, thing?}), deduction(topic, pair, then, 대사 10+4줄) | 배경 1 + 증인 초상화 N | 비교한 두 진술이 pair면 deduction.answer 제출 | ✅ | ✅ | `s9_ep03_test` M3 |
-| `picture_choice` | (위 3.1) | | | `answerSpec.options[].picture`, `altText`, `play.hideOptionNames` | | | ✅ | ✅ | `s9_ep03_test` M4 (힌트, 오답, 재시도) |
+| `scene_explore_choose` | 장소 그림을 눌러 둘러봄 → 문서(편지)가 든 물건 발견 → 단서 메모 → 선택 보드에서 그림 하나 고름 | L 01-M1 | `SceneExplore` (`scene_explore.dart`), 모델 `ExploreScene` | `play.explore`: picture, spots(document 1·note·choice 1, areas, mark, requires/lockedLine/unreadLine), others(빈 곳), choices(optionId·그림·설명), choicePixels, guideAt, inside/opening | 장소 그림 1 + 선택 그림 N(같은 크기) | 고른 그림의 option id | ✅ | ✅ | `s99_ep03_test` M1 (잠긴 보드, 편지, 오답 후 재시도) |
+| `dark_room_search` | 문서(보고서)의 위치 문장대로 그림 속 물건을 찾음, 확대·드래그, 발견 카드 | L 03-M1 | `InvestigationSearch` (`investigation_search.dart`), 모델 `InvestigationScene` | `play.search`: picture, finds(reportLine = 편지의 한 줄, areas, 찾은 물건 그림·at·width·squash·turn), spots(빈 곳), arrival, guideAt, opening/inside, startLabel | 장소 그림 1 + 찾은 물건 오려낸 그림 N | 마지막 물건을 찾으면 puzzle answer 제출(오답 없음) | ✅ | ✅ | `s99_ep03_test` M2 (Back 후 유지, 재시작) |
+| `witness_compare` | 증인 선택 → 질문 → 진술이 노트에 기록 → 두 진술 비교(모순/일치 판정) → 남은 진술 확인 | L 06-M1 | `DialogueInvestigation` (`dialogue_investigation.dart`), 모델 `DialogueScene` | `play.dialogue`: background, questions, witnesses(초상화, greeting, answers{질문: line, thing?}), deduction(topic, pair, then, 대사 10+4줄) | 배경 1 + 증인 초상화 N | 비교한 두 진술이 pair면 deduction.answer 제출 | ✅ | ✅ | `s99_ep03_test` M3 |
+| `picture_choice` | (위 3.1) | | | `answerSpec.options[].picture`, `altText`, `play.hideOptionNames` | | | ✅ | ✅ | `s99_ep03_test` M4 (힌트, 오답, 재시도) |
 
 ### 3.2b Puzzle Engine 2.0 — 생성 지원 (2026-11-04, PART 3A–3C)
 
@@ -151,7 +151,7 @@ Story Intro(타자기) → Map(핀) → 장소 도착 Story(INVESTIGATE)
 | `puzzle.answerSpec.options[].picture` | 선택지 그림 파일 | `missionType: "imageChoice"` |
 | `missions[].play.hideOptionNames` | 그림 이름 숨김 | `imageChoice`만 |
 
-예시와 실제 동작은 `content_pipeline/seasons/s9_sandbox/cases/s9_ep03/case.plan.json`(Sandbox Case 03)을 본다.
+예시와 실제 동작은 `content_pipeline/seasons/s99_sandbox/cases/s99_ep03/case.plan.json`(Sandbox Case 03)을 본다.
 
 ### 4.1 좌표 규칙 (원본 그림 → 화면)
 
