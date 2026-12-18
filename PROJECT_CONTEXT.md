@@ -5,6 +5,8 @@
 > 새 세션은 반드시 이 파일을 먼저 읽고, 아래 *Session Continuity Protocol*을 따른다.
 > 코드와 이 문서가 다르면 **코드가 source of truth**다.
 >
+> **출시·인앱결제 최신 현황(2026-12-18~)은 `docs/RELEASE_STATUS.md`를 먼저 읽는다.** (1.0.6+9, 시즌 9+ 유료, 스토어 준비 체크리스트)
+>
 > 최종 검증일: 2026-10-18 — `flutter analyze` 0 issues, `flutter test` **1548개 전부 통과**, Android debug APK·iOS(`--no-codesign`) 빌드 성공, iPhone 시뮬레이터 실행. 단일 앱 `com.londonmystery.app` "London Mystery"(flavor 없음). (2026-10-28 리브랜딩 후: `com.worldmystery.app` "World Mystery")
 > 마지막 작업: **Wave 2.5.2 — Case 06-M1 추리 피드백 다듬기**(GOOD MATCH / 다름 구분, 판정을 카드 바로 아래로, 착지 후 말풍선, DESCRIPTION RECORDED + CONTINUE). 그 전: **Wave 2.5.1 — Case 06-M1 상호작용 다듬기**(TALK 은은한 빛, 초상화 비행 전환, 두 진술 선택 즉시 판정). 그 전: **Wave 2.5 — Case 06-M1 직관적 수사·진짜 추리**(화살표 제거, 진술 2개 선택 비교, 옷차림 확인 단계, Notebook 진술 기록, WORDS). 그 전: **Wave 2.4.1 — Case 06-M1 미조사 증인 안내 보정**(남은 증인마다 같은 작은 정적 화살표). 그 전: **Wave 2.4 — Case 06-M1 다음 행동 화살표**(GuidedActionIndicator·ASK ANOTHER WITNESS·CHOOSE ANOTHER PAIR). 그 전: Wave 2.3 — Case 06-M1 단계별 수사(한 번에 다음 행동 하나·YES/NO 비교). 그 전: Wave 2.2 — Case 06-M1 목표 중심 수사(YOUR MISSION·carry 진술 2명 조건·BACK TO WITNESSES). 그 전: Wave 2.1 — Case 06-M1 대화 화면 다듬기. 그 전: Wave 2 — Case 06-M1 증인 대화 수사. 그 전: Wave 1.2 — Case 03-M1 화면 마감. 그 전: Wave 1.1 — Case 03-M1 탐색 UX. 그 전: Wave 1 — Case 03-M1 현장 탐색. 그 전: **Phase 4 P1-3·P1-4 — 사건 간 영어 재사용**(12-M2 after, 12-F whose, 11-M3 never sleeps). 그 전: Phase 4 P1-1·P1-2(Notebook 단어 뜻, Operator Archive 참고 공개), TYPE B Phase 3B — Season 1 전 사건 TYPE B 적용.
 
