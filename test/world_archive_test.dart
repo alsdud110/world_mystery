@@ -437,14 +437,18 @@ void main() {
     // Tokyo, three on, never names Seoul; Rome, New York and Cairo neither.
     expect(files[2].unsealNote, 'Solve the season before it to unseal this file.');
     expect(files[3].unsealNote, 'Solve the season before it to unseal this file.');
-    expect(files.last.unsealNote, 'Solve the season before it to unseal this file.');
+    expect(files[7].unsealNote, 'Solve the season before it to unseal this file.');
+    // The paid seasons are sold, not earned (2026-12-29): never sealed.
+    expect(files[8].availability.canEnter, isTrue);
+    expect(files.last.availability.canEnter, isTrue);
     expect(files[1].unsealNote, 'Solve Shadows over London to unseal this file.');
     expect(files.first.state, SeasonFileState.inProgress);
     expect(files.first.availability.solvedCount, 4);
     expect(files.first.current, isTrue);
     expect(files[2].state, SeasonFileState.sealed);
     expect(files[3].state, SeasonFileState.sealed);
-    expect(files.last.state, SeasonFileState.sealed);
+    expect(files[7].state, SeasonFileState.sealed);
+    expect(files.last.state, SeasonFileState.notStarted);
     expect(files[1].before!.id, SeasonIds.london);
     expect(files[2].before!.id, SeasonIds.paris);
     expect(files[3].before!.id, SeasonIds.seoul);

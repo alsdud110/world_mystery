@@ -278,7 +278,8 @@ void main() {
       expect(paris.canEnter, isTrue);
       expect(c.read(gameControllerProvider.notifier).openSeason(SeasonIds.paris), isTrue);
       expect(c.read(selectedSeasonIdProvider), SeasonIds.paris);
-      expect(c.read(playableSeasonCountProvider), 2);
+      // London, Paris, and the two paid seasons (sold, not earned: bought on entering).
+      expect(c.read(playableSeasonCountProvider), 4);
     });
 
     test('not yet released, its map and Case 01 open no season', () async {
@@ -300,7 +301,8 @@ void main() {
       expect(paris.canEnter, isFalse);
       expect(c.read(gameControllerProvider.notifier).openSeason(SeasonIds.paris), isFalse);
       expect(c.read(selectedSeasonIdProvider), SeasonIds.london);
-      expect(c.read(playableSeasonCountProvider), 1);
+      // London, and the two paid seasons (sold, not earned: bought on entering).
+      expect(c.read(playableSeasonCountProvider), 3);
     });
   });
 

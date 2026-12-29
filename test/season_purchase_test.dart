@@ -5,6 +5,7 @@ import 'package:in_app_purchase/in_app_purchase.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:world_mystery/data/models/season.dart';
 import 'package:world_mystery/data/mock/season_catalog.dart';
+import 'package:world_mystery/features/game/game_controller.dart';
 import 'package:world_mystery/features/game/game_providers.dart';
 import 'package:world_mystery/features/game/season_purchases.dart';
 import 'package:world_mystery/features/season/season_pack_gate.dart';
@@ -152,5 +153,20 @@ void main() {
       await enter(t, ['season_09']);
       expect(find.byType(SeasonPurchaseDialog), findsNothing);
     });
+  });
+
+  test('a paid season is sold, not earned: open without Sydney, played once bought', () async {
+    SharedPreferences.setMockInitialValues({SeasonPurchases.storageKey: <String>[]});
+    final prefs = await SharedPreferences.getInstance();
+    final c = ProviderContainer(overrides: await testOverridesFor(prefs));
+    addTearDown(c.dispose);
+    expect(c.read(seasonAvailabilityProvider(SeasonIds.sydney))!.status, SeasonStatus.locked, reason: 'free seasons still unlock by play');
+    expect(c.read(seasonAvailabilityProvider(SeasonIds.beijing))!.canEnter, isTrue);
+    expect(c.read(gameControllerProvider.notifier).openSeason(SeasonIds.beijing), isFalse, reason: 'not bought: never played');
+    expect(c.read(selectedSeasonIdProvider), SeasonIds.london);
+    await prefs.setStringList(SeasonPurchases.storageKey, ['season_09']);
+    expect(c.read(gameControllerProvider.notifier).openSeason(SeasonIds.beijing), isTrue);
+    expect(c.read(selectedSeasonIdProvider), SeasonIds.beijing);
+    expect(c.read(gameControllerProvider.notifier).openSeason(SeasonIds.rio), isFalse, reason: 'each season bought on its own');
   });
 }

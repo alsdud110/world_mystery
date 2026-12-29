@@ -213,8 +213,9 @@ void main() {
         'newyork': WorldCityStatus.locked, // Season 6: sealed by Rome
         'cairo': WorldCityStatus.locked, // Season 7: sealed by New York
         'sydney': WorldCityStatus.locked, // Season 8: sealed by Cairo
-        'beijing': WorldCityStatus.locked, // Season 9: sealed by Sydney
-        'rio': WorldCityStatus.locked, // Season 10: sealed by Beijing
+        // Paid seasons are sold, not earned (2026-12-29): open, bought on entering.
+        'beijing': WorldCityStatus.playable,
+        'rio': WorldCityStatus.playable,
       });
       // London at the middle of the map, Paris beside it, named.
       final viewer = t.getRect(find.byKey(const ValueKey('world-map-viewer')));

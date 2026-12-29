@@ -439,7 +439,8 @@ void main() {
       expect(parisNow().status, SeasonStatus.comingSoon);
       expect(c.read(gameControllerProvider.notifier).openSeason(SeasonIds.paris), isFalse);
       expect(c.read(gameControllerProvider.notifier).openEpisode('s2_ep01'), isFalse);
-      expect(c.read(playableSeasonCountProvider), 1);
+      // London, and the two paid seasons (sold, not earned: bought on entering).
+      expect(c.read(playableSeasonCountProvider), 3);
     });
 
     test('a release build has no season preview to switch on', () async {

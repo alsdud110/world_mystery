@@ -23,6 +23,7 @@ import '../../data/repositories/profile_store.dart';
 import '../../data/repositories/progress_repository.dart';
 import '../mission_map/map_world.dart' show SeasonMap;
 import 'game_controller.dart';
+import 'season_purchases.dart' show firstPaidSeason, seasonBought;
 
 // These are overridden in main() once async setup (prefs, content) is done.
 
@@ -240,7 +241,9 @@ class SeasonAvailability {
     if (i < 0) return null;
     final cases = casesOf(seasonId, allEpisodes);
     final own = record(seasonId);
-    var unlocked = i == 0 || preview;
+    // A paid season (Nine on) is sold, not earned: open without the season
+    // before it, entered once bought (the user, 2026-12-29; see [seasonBought]).
+    var unlocked = i == 0 || preview || seasons[i].number >= firstPaidSeason;
     if (!unlocked) {
       final before = casesOf(seasons[i - 1].id, allEpisodes);
       // The season before is all in the game (as many cases as planned), and
@@ -327,7 +330,7 @@ class SelectedSeasonNotifier extends Notifier<String> {
   @override
   String build() {
     final saved = ref.read(progressRepositoryProvider).loadSelectedSeason();
-    if (saved != null && (_availabilityNow(ref, saved)?.canEnter ?? false)) return saved;
+    if (saved != null && (_availabilityNow(ref, saved)?.canEnter ?? false) && seasonBought(ref, saved)) return saved;
     return SeasonIds.london;
   }
 
@@ -336,7 +339,7 @@ class SelectedSeasonNotifier extends Notifier<String> {
   /// the UI. Use `GameController.openSeason`, which also banks the play time.
   bool select(String seasonId) {
     if (seasonId == state) return true;
-    if (!(_availabilityNow(ref, seasonId)?.canEnter ?? false)) return false;
+    if (!(_availabilityNow(ref, seasonId)?.canEnter ?? false) || !seasonBought(ref, seasonId)) return false;
     state = seasonId;
     ref.read(progressRepositoryProvider).saveSelectedSeason(seasonId);
     return true;

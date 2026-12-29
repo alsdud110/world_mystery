@@ -12,6 +12,7 @@ import '../../data/models/profile.dart';
 import '../../data/models/season_progress.dart';
 import '../../data/models/wallet.dart';
 import 'game_providers.dart';
+import 'season_purchases.dart' show seasonBought;
 import 'scoring.dart';
 import 'wallet_controller.dart';
 
@@ -111,7 +112,7 @@ class GameController extends Notifier<GameProgress> {
   /// Profile, coins and badges are the detective's, in every season.
   bool openSeason(String seasonId) {
     if (seasonId == ref.read(selectedSeasonIdProvider)) return true;
-    if (!(ref.read(seasonAvailabilityProvider(seasonId))?.canEnter ?? false)) return false;
+    if (!(ref.read(seasonAvailabilityProvider(seasonId))?.canEnter ?? false) || !seasonBought(ref, seasonId)) return false;
     final repo = ref.read(progressRepositoryProvider);
     return repo.transaction(() {
       _update(state); // bank the play time of the case being left

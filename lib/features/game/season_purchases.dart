@@ -21,6 +21,16 @@ String? productIdOf(String seasonId) {
   return 'season_${n.toString().padLeft(2, '0')}';
 }
 
+/// Whether season [seasonId] may be played: free, bought on this device (as
+/// saved, read now), or an operator build's season preview. The check behind
+/// every way into a season, not only the purchase page.
+bool seasonBought(Ref ref, String seasonId) {
+  final id = productIdOf(seasonId);
+  return id == null ||
+      ref.read(seasonPreviewProvider) ||
+      (ref.read(sharedPreferencesProvider).getStringList(SeasonPurchases.storageKey)?.contains(id) ?? false);
+}
+
 /// The stores, as the game uses them ([InAppStore] on a phone; a fake in tests).
 abstract interface class SeasonStore {
   Stream<List<PurchaseDetails>> get purchases;
