@@ -1,7 +1,7 @@
 # Paris Case 07~09 — 난이도별 영어 콘텐츠 검토 보고서 (PART 7C)
 
 > Season 2 *Paris Stands Still*. 다루는 사건: Case 07 *The Phantom Performance*, Case 08 *The Painter's Last Sketch*, Case 09 *The Clockwork Garden*.
-> 작업일: 2026-10-27. 로컬 `main`에서 작업했다(시작 HEAD `19f924d`).
+> 작업일: 2026-10-27. 로컬 `main`에서 작업했다(시작 HEAD `61f5c43`).
 > 기준 문서:
 > - `docs/SEASON2_PARIS_STORY_BIBLE.md` §6 (Case 07 v1.5, Case 08 v1.6, Case 09 v1.7), §7~9
 > - `docs/SEASON2_CASE08_SPEC.md`, `docs/SEASON2_CASE09_SPEC.md`
@@ -538,6 +538,6 @@
 
 ## 부록 B. 재현 방법
 
-- 원본: `lib/data/mock/season2/difficulty/ep07_levels.dart`~`ep09_levels.dart`(Case별 Rookie·Junior·Master 패치, 장면 `juniorScenes07` 등, `sameAtEveryLevel07`·`08`, 학습 표현 `juniorLearning07` 등). 공통 빌더 `retold`·`levelObjective`: `difficulty/level_words.dart`. 연결: `season2_difficulty.dart`. (PART 7C 당시 원본은 `season2_levels_07_09.dart` 한 파일이었고, 2026-10-27 Case별로 분리, `77e65d2`, 내용 불변.) 회상 오답 줄 패치: `difficulty_content.dart`의 `_applyMission`·`_missionProblems`.
+- 원본: `lib/data/mock/season2/difficulty/ep07_levels.dart`~`ep09_levels.dart`(Case별 Rookie·Junior·Master 패치, 장면 `juniorScenes07` 등, `sameAtEveryLevel07`·`08`, 학습 표현 `juniorLearning07` 등). 공통 빌더 `retold`·`levelObjective`: `difficulty/level_words.dart`. 연결: `season2_difficulty.dart`. (PART 7C 당시 원본은 `season2_levels_07_09.dart` 한 파일이었고, 2026-10-27 Case별로 분리, `f87d749`, 내용 불변.) 회상 오답 줄 패치: `difficulty_content.dart`의 `_applyMission`·`_missionProblems`.
 - 확인 방법: `DifficultyContent.episodeAt(...)`, `missingAt('s2_ep08', Difficulty.master)`, `problems()`.
 - 부록 A와 §D 통계는 위 API로 뽑은 것이다. 위치 체계는 테스트의 `fields()`와 같다(회상 포함).

@@ -123,7 +123,7 @@ flutter test test/sandbox/s3_rome_ep05_test.dart
 
 ## 8. Git 추적 정책 (마무리 작업)
 
-`content_pipeline/asset_work/`는 `.gitignore` 대상이고 README 정책은 "Git 밖, 별도 백업"이다. 커밋 `150f353`(이미 `origin/main`에 push됨)이 STEP 3-12B의 5개 파일을 강제 추가해 `.gitignore` 테스트가 실패했다. `git rm -r --cached content_pipeline/asset_work`로 추적만 해제했다(디스크의 원본 8장·기록 2개는 그대로, 삭제는 다음 커밋에 들어감). 원격 히스토리에는 3-12B의 3장이 남는다. **asset_work 폴더는 이제 Git에 없으므로 별도 백업이 필요하다**(원본 8장, 실지출 $0.38).
+`content_pipeline/asset_work/`는 `.gitignore` 대상이고 README 정책은 "Git 밖, 별도 백업"이다. 커밋 `626ee5d`(이미 `origin/main`에 push됨)이 STEP 3-12B의 5개 파일을 강제 추가해 `.gitignore` 테스트가 실패했다. `git rm -r --cached content_pipeline/asset_work`로 추적만 해제했다(디스크의 원본 8장·기록 2개는 그대로, 삭제는 다음 커밋에 들어감). 원격 히스토리에는 3-12B의 3장이 남는다. **asset_work 폴더는 이제 Git에 없으므로 별도 백업이 필요하다**(원본 8장, 실지출 $0.38).
 
 ## 9. cast_workshop 재생성 (사용자 승인: 1장, 호출 1회, 예산 $0.10)
 

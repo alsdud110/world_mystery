@@ -1,7 +1,7 @@
 # World Mystery — 아이콘 이미지 에셋화 진행 기록
 
 - 기준 문서: [WORLD_MYSTERY_ICON_AUDIT.md](WORLD_MYSTERY_ICON_AUDIT.md)
-- 시작: 2026-11-01, 기준 커밋 `3d0f852`
+- 시작: 2026-11-01, 기준 커밋 `988daae`
 - 이미지 비용 상한(사전 승인): **USD 10**
 - 생성 매니페스트(추적): [content_pipeline/icon_upgrade/icon_asset_manifest.json](../content_pipeline/icon_upgrade/icon_asset_manifest.json), 재사용·기각 목록: [reused.json](../content_pipeline/icon_upgrade/reused.json)
 - 생성 원본·호출 기록(git 제외): `qa/icon_upgrade/raw/`, `qa/icon_upgrade/api/<id>.json`, 버린 시도 `qa/icon_upgrade/superseded/`
@@ -112,7 +112,7 @@
 | [test/icon_upgrade_test.dart](../test/icon_upgrade_test.dart) (신규 13) | 통과 — 194건 전부 그림 표시(3개 난이도 모두), 중복 등록 없음, 파일 존재·번들, 종이 비율=파일 비율, 스탬프 단색, Star Print 정답 노출 방지, 문서 문장 난이도별 표시(320×568, 글씨 1.3배, 넘침 없음), 가장 긴 문장, 타일 접근성 라벨, 코인·스탬프·대체 표시 |
 | 관련 기존 테스트 | 66 + 324 통과 |
 | 위젯 렌더링 스크린샷(테스트 내 캡처) | 원형 프레임 잘림 없음, 밝은 종이·어두운 남색 배경 모두 식별, 32px 스탬프 구분 가능 |
-| 전체 `flutter test` (최종 1회, 571초) | **3402 통과, 4 실패.** 4건 모두 작업 전 HEAD `3d0f852`(별도 worktree)에서 똑같이 실패 — 이번 작업과 무관: `audit_fix_d4_d5_test` D5와 `final_small_pass_test` 17(사건 데이터 지문: 직전 커밋 `3d0f852`의 런던 Case 03 선택지 메모가 바꿈), `season_planner_test` 2건(이전 기록에도 있던 기존 실패). 손대지 않음 |
+| 전체 `flutter test` (최종 1회, 571초) | **3402 통과, 4 실패.** 4건 모두 작업 전 HEAD `988daae`(별도 worktree)에서 똑같이 실패 — 이번 작업과 무관: `audit_fix_d4_d5_test` D5와 `final_small_pass_test` 17(사건 데이터 지문: 직전 커밋 `988daae`의 런던 Case 03 선택지 메모가 바꿈), `season_planner_test` 2건(이전 기록에도 있던 기존 실패). 손대지 않음 |
 | 실제 아이폰 | **확인하지 않음** |
 
 ### 실제 아이폰에서 확인할 것

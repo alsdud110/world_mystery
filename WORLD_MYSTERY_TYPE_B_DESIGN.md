@@ -1,7 +1,7 @@
 # World Mystery — TYPE B Design
 
 > 상태: **설계 확정(Phase 1)**. 이 문서의 내용 중 무엇이 실제로 구현되었는지는 `WORLD_MYSTERY_TYPE_B_IMPLEMENTATION.md`가 기준이다.
-> 근거 자료: 제품 감사(2026-10-12, 문서는 2026-10-28 정리 시 삭제 — git 이력 참조), `PROJECT_CONTEXT.md`, Case 01~12 데이터(`lib/data/mock/season1/`), HEAD `52f24c0` (감사 이후 소스 변경 없음 확인).
+> 근거 자료: 제품 감사(2026-10-12, 문서는 2026-10-28 정리 시 삭제 — git 이력 참조), `PROJECT_CONTEXT.md`, Case 01~12 데이터(`lib/data/mock/season1/`), HEAD `0c57cb7` (감사 이후 소스 변경 없음 확인).
 
 ---
 

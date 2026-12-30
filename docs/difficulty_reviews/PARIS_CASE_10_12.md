@@ -5,7 +5,7 @@
 > - Case 11 *The Unwritten Hour*
 > - Case 12 *The Clockmaker's Truth*
 >
-> 작업은 2026-10-27에 로컬 `main`에서 했다. PART 7C 커밋 `98bae78` 다음에 이어서 작업했다.
+> 작업은 2026-10-27에 로컬 `main`에서 했다. PART 7C 커밋 `8df2242` 다음에 이어서 작업했다.
 >
 > 기준 문서:
 > - `docs/SEASON2_PARIS_STORY_BIBLE.md` v2.0: §2(최종 진실), §2.6(Big Ben 이중 잠금), §3(인물), §6 Case 10 v1.9 · Case 11·12 v2.0, §8(공개 단계)
@@ -728,6 +728,6 @@
 
 ## 부록 B. 재현 방법
 
-- 원본은 `lib/data/mock/season2/difficulty/ep10_levels.dart`~`ep12_levels.dart`(공통 빌더는 `difficulty/level_words.dart`)이고, `season2_difficulty.dart`에 연결돼 있다. (PART 7D 당시 원본은 `season2_levels_10_12.dart` 한 파일이었고, 2026-10-27 Case별로 분리, `77e65d2`, 내용 불변.)
+- 원본은 `lib/data/mock/season2/difficulty/ep10_levels.dart`~`ep12_levels.dart`(공통 빌더는 `difficulty/level_words.dart`)이고, `season2_difficulty.dart`에 연결돼 있다. (PART 7D 당시 원본은 `season2_levels_10_12.dart` 한 파일이었고, 2026-10-27 Case별로 분리, `f87d749`, 내용 불변.)
 - 부록 A와 §D 통계는 `DifficultyContent.episodeAt`·`SeasonCatalog`의 실제 적용 결과에서 뽑았다. 위치 체계는 테스트의 `fields()`와 같다.
 - 개발자 모드에서 확인하려면: Game Master → START DEVELOPER MODE → TEST LEVEL → Paris Case 10~12.

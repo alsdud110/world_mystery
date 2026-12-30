@@ -1,7 +1,7 @@
 # World Mystery — 이미지 용량 전수조사 및 최적화 계획 (PART 5E-5)
 
 - 조사일: 2026-11-03
-- 기준 커밋: `fe99d3a` (AAB v0.1.0+1, release, upload key 서명)
+- 기준 커밋: `fb44700` (AAB v0.1.0+1, release, upload key 서명)
 - 성격: **조사·계획 전용.** 이 문서 작성 시점에 이미지·코드·pubspec·정책 파일은 바뀌지 않았다.
 - 용도: 나중에 이미지 최적화(PART 5E-6)를 할 때 **이 문서를 기준으로 작업한다.** 작업 전에 "현재 상태 재측정"(§9)부터 해서 숫자가 그대로인지 확인한다. 시즌·이미지가 추가됐다면 표의 숫자는 낡은 것이다.
 
@@ -242,7 +242,7 @@ TOP 30 권장 해상도: **전부 현재 유지** (확대되는 퍼즐 그림, �
 1. **정책 v3** — `tool/asset_optimizer/image_policy.json`: kind별 lossy 단계 추가, puzzle 게이트 현실화, §8 보호 목록은 높은 품질 고정, glyph·exact 유지. `policyVersion` 3, notes 갱신. 관련 테스트 `test/asset_optimizer/asset_optimizer_test.dart`.
 2. **원본 확보** — `content_pipeline/asset_originals/`는 없음(.gitignore 대상).
    - lossless 파일 = 원본과 동일.
-   - 커밋 `0b5b429` 이전 PNG는 git 이력에서 복원 가능(ledger의 source sha256으로 대조).
+   - 커밋 `c06a5d6` 이전 PNG는 git 이력에서 복원 가능(ledger의 source sha256으로 대조).
    - New York·Rome 일부 원본 존재 여부 UNVERIFIED. 없으면 lossy 재인코딩(세대 손실) 감수.
 3. **재인코딩** — 기존 `optimize_assets.dart` 파이프라인 사용, `-m 6`, ledger `optimized_assets.json` 갱신.
 4. **검수** — 보호 세트 `compare_sheet` 3배 확대 확인, iPhone·Android 실기기 각 1대.

@@ -1,8 +1,8 @@
 # Paris Case 01–03 — 난이도별 영어 콘텐츠 검토 보고서 (Difficulty PART 7A)
 
-- 작성: 2026-10-27 · 브랜치 `feat/difficulty-paris-01-03` · 기반 커밋 `b6fb71e`(PART 5)
+- 작성: 2026-10-27 · 브랜치 `feat/difficulty-paris-01-03` · 기반 커밋 `7a77c3e`(PART 5)
 - 범위: Season 2 *Paris Stands Still*의 Case 01 *The Ticking Watch*, Case 02 *The Vanishing Painter*, Case 03 *The Tower's Secret* — Rookie 검토 + Junior·Master 전체 작성
-- 콘텐츠 원본: `lib/data/mock/season2/difficulty/ep01_levels.dart`~`ep03_levels.dart` (Case별 Rookie 패치·Junior·Master 사건 JSON 패치·장면 문장·학습 표현; 학습 헬퍼 `levelObjectiveWith`는 `difficulty/level_words.dart`). 등록: `lib/data/mock/season2/season2_difficulty.dart` (`season2CasePatches`, `season2Variants`, 완료 표시 `season2WrittenLevels`). PART 7A 당시에는 모두 `season2_difficulty.dart` 한 파일에 있었고, 2026-10-27 Case별로 분리(`77e65d2`, 내용 불변).
+- 콘텐츠 원본: `lib/data/mock/season2/difficulty/ep01_levels.dart`~`ep03_levels.dart` (Case별 Rookie 패치·Junior·Master 사건 JSON 패치·장면 문장·학습 표현; 학습 헬퍼 `levelObjectiveWith`는 `difficulty/level_words.dart`). 등록: `lib/data/mock/season2/season2_difficulty.dart` (`season2CasePatches`, `season2Variants`, 완료 표시 `season2WrittenLevels`). PART 7A 당시에는 모두 `season2_difficulty.dart` 한 파일에 있었고, 2026-10-27 Case별로 분리(`f87d749`, 내용 불변).
 - 검증: `test/difficulty_paris_7a_test.dart`(26), 기존 전체 회귀 포함 2,386 통과
 - 이 문서 끝의 **부록 A**는 실제 적용된 콘텐츠에서 자동 추출한 *모든* Rookie/Junior/Master 문장 표다(재현 방법은 부록 B).
 

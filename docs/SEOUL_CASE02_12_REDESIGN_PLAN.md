@@ -1,6 +1,6 @@
 # Seoul Case 02~12 — 전면 품질 개선 설계 (PART 0, 독립 사건 정정판)
 
-- 작성: 2026-11-09 · 근거 문서: `docs/SEOUL_CASE02_12_FULL_AUDIT.md`(보존, 수정 안 함) · 기준: `main` 5c870fd + 작업 트리(미커밋 Case 01 V4 등)
+- 작성: 2026-11-09 · 근거 문서: `docs/SEOUL_CASE02_12_FULL_AUDIT.md`(보존, 수정 안 함) · 기준: `main` cfcc584 + 작업 트리(미커밋 Case 01 V4 등)
 - **정정판:** 같은 날 사용자 지시에 따라 "Seoul Case 01~12는 서로 독립적인 역사 탐정 사건"으로 다시 썼다. 이전 판에 있던 시즌 공통 연결(시대 이동 규칙, 지키미 가족, 쪽지 상자, 분이 편지의 시즌 증거화)은 모두 철회하고 이 문서에서 지웠다(§I-0).
 - 이번 단계는 **설계만** 했다. 게임 코드·콘텐츠·이미지 수정, R2 업로드, 커밋·푸시는 하지 않았다. Case 01 V4는 건드리지 않는다.
 - "어린이 플레이 시뮬레이션"은 **설계 검토**이고 실제 어린이 테스트가 아니다. 생성기와 테스트도 돌리지 않았다.
@@ -181,7 +181,7 @@ C10 시계 모순 해결, C12 외부 의존 제거, 정답 선공개 방지, 단
 
 ## Seoul Case 02–12 재설계 — 엔진·저장·테스트·에셋 영향 참조서
 
-읽기 전용 코드 분석이다(2026-11-09, main 5c870fd + 작업 트리의 미커밋 Seoul 변경 포함). 감사 문서 PART 5-C(`docs/SEOUL_CASE02_12_FULL_AUDIT.md:1603-`)의 사실을 다시 확인해서 썼다. 줄 번호가 달라진 곳은 이 문서의 번호를 따른다.
+읽기 전용 코드 분석이다(2026-11-09, main cfcc584 + 작업 트리의 미커밋 Seoul 변경 포함). 감사 문서 PART 5-C(`docs/SEOUL_CASE02_12_FULL_AUDIT.md:1603-`)의 사실을 다시 확인해서 썼다. 줄 번호가 달라진 곳은 이 문서의 번호를 따른다.
 
 **한 줄 요약**
 - 코드 변경 없이 되는 것: timeline 미끼·고정 카드, order_sequence 미끼, 앞 Case 증거 제시(Final talk), 앞 Case 증거 recall(미션만), Final을 "증거 대화 → 자물쇠" 두 단계로 만들기, 단어 입력 다중 정답.
@@ -3733,15 +3733,15 @@ HAESU "I only counted a candle, sir." / KIM GU "Small things keep big things saf
 |---|---|---|---|---|
 | 1 | `time_code_question_test` "only Case 12's train time" | Seoul에 시각 입력(C06 M3, C09 M1)이 생긴 뒤 갱신 안 된 기대값 | 런던은 ep12_m2 하나, Seoul은 두 개를 명시하고 **게임의 모든 시각 입력**에 HH:MM 검사 적용(검사 범위 확대) | 오래된 기대값 |
 | 2 | `case_talk_test` "only Case 11's final is played as a case talk" | Seoul 대화형 Final 추가 | 손으로 만든 시즌은 파리 C11만, Seoul은 C04·C06·C07·C09·C10 Final을 정확히 명시 | 오래된 기대값 |
-| 3 | `single_detective_test` "no network package" | 2026-11-06 커밋(5c1a6b0)의 R2 시즌 팩 다운로드가 `dart:io` HttpClient 사용 | 네트워크 코드는 `season_pack_downloads/storage` 두 파일에서만 허용, 그 외 전부 금지 유지, 다운로드는 HTTPS만이라는 검사 추가 | 오래된 기대값(제품 결정 반영) |
+| 3 | `single_detective_test` "no network package" | 2026-11-06 커밋(41b5f4e)의 R2 시즌 팩 다운로드가 `dart:io` HttpClient 사용 | 네트워크 코드는 `season_pack_downloads/storage` 두 파일에서만 허용, 그 외 전부 금지 유지, 다운로드는 HTTPS만이라는 검사 추가 | 오래된 기대값(제품 결정 반영) |
 | 4 | `world_map_test` "CONTINUE comes back, nothing changed" | 메뉴가 코인을 보여 주면서 첫 지갑(시작 코인)이 처음 읽힐 때 저장됨. World Map 왕복이 바꾼 것이 아님 | 스냅샷 전에 지갑을 만들어 **왕복 자체가 아무것도 쓰지 않음**을 그대로 검증 | 테스트 준비 순서 |
 | 5 | `world_archive_test` "the map menu opens the archives" | 2026-11-03 메뉴 개편(6개 항목)에서 지도 메뉴의 World Archive가 빠짐. 아카이브는 World Map 헤더에 있음 | 실제 경로(지도 메뉴 → World Map → 헤더 아카이브)로 갱신 | 오래된 기대값 |
 | 6 | `visual_placeholders_test` "every symbol has a glyph" | **제품 결함**: C04 증거 아이콘 `palace`에 그림 글리프가 없어 글자 "P"로 표시 | `InkGlyph.palace`(한국 전각: 들린 처마, 기둥 셋, 기단) 추가, 렌더링 확인 | 제품 수정 |
-| 7–9 | `icon_upgrade_test` 3건 | (a) **제품 결함**: Seoul 증거 48개 중 45개가 그림·문서 등록 없이 선 아이콘으로만 표시 (b) 런던 지도 조각 5개가 승인된 커밋(3c7e9b7)에서 그림으로 바뀜 (c) R2 팩 전환 뒤 "번들" 판정이 pubspec만 봄 | (a) Seoul 48개 모두 등록: 그림 7(기존 사건 그림), 문서 41(쪽지·편지·장부·지도·보고서 등 종류별). **C09 경찰 보고서가 책상 열쇠 그림으로 나오던 오류**도 manifest subject를 고쳐 얇은 종이 그림으로 바로잡음 (b) 지도 조각은 그림, 까마귀가 그림에 남아 있음을 확인 (c) `shippedAssets()`(앱 번들 + 시즌 팩)로 판정 | 제품 수정 + 오래된 기대값 |
+| 7–9 | `icon_upgrade_test` 3건 | (a) **제품 결함**: Seoul 증거 48개 중 45개가 그림·문서 등록 없이 선 아이콘으로만 표시 (b) 런던 지도 조각 5개가 승인된 커밋(05281af)에서 그림으로 바뀜 (c) R2 팩 전환 뒤 "번들" 판정이 pubspec만 봄 | (a) Seoul 48개 모두 등록: 그림 7(기존 사건 그림), 문서 41(쪽지·편지·장부·지도·보고서 등 종류별). **C09 경찰 보고서가 책상 열쇠 그림으로 나오던 오류**도 manifest subject를 고쳐 얇은 종이 그림으로 바로잡음 (b) 지도 조각은 그림, 까마귀가 그림에 남아 있음을 확인 (c) `shippedAssets()`(앱 번들 + 시즌 팩)로 판정 | 제품 수정 + 오래된 기대값 |
 | 10 | `asset_optimizer_test` "every bundled picture is recorded" | 앱 동봉 Seoul WebP 8개가 최적화 원장에 기록 없음 | 7개는 원본 PNG(raw 3개, 손실 없는 디코딩 4개, 새 그림 1개)로 `optimize_assets --apply --only` 실행 → 원장 기록·품질 게이트 통과(PSNR 46~99). 다시 인코딩한 그림은 기존과 동일(PSNR 120)하거나 원본에 더 가까움. **`season5_prologue_night.webp`는 R2에 올라간 팩(v3fc49c8)의 파일이기도 해 다시 인코딩하면 팩 버전이 바뀐다** → 원본 바이트로 되돌리고, 테스트 제목이 말하는 "lossy original never re-encoded"를 구현: 기록 없는 WebP는 **팩 manifest의 SHA-256과 바이트가 같을 때만** 허용 | 원장 정리 + 검사 구현 |
 | 11 | `puzzle_rules_test` "no plan uses the timeline's own keys" | 2026-11-04 테스트가 plan에 timeline이 들어오기 전 전제. 2026-11-06부터 plan schema가 `play.timeline`을 공식으로 읽음 | 원래 걱정(레벨 도구가 timeline 키를 글로 읽는 것)을 직접 검증: 카드 제목·내용·관계 문장은 레벨 글, id·시각·카드 참조는 절대 글이 아님 | 오래된 전제 |
 | 12 | `s9_ep01_test` "the catalog is as it was" | Seoul 시즌 채택(2026-11-05) | 카탈로그 5시즌 명시 + 샌드박스(s9) 시즌이 게임에 없음 검사 | 오래된 기대값 |
-| 13 | `season_content_test` "a case mixes puzzle types" | 런던 C10 M1이 실기기 피드백(3c7e9b7)에서 그림 고르기가 되어 유형이 2개(그림 고르기 2, 순서 2) | **런던 콘텐츠를 바꾸지 않고** C10만 지금 구성을 정확히 고정(더 바뀌면 실패), 다른 Case는 규칙 그대로. 런던 C10 퍼즐 다양성은 **사용자 결정이 필요한 열린 항목**으로 남김 | 예외 고정(보고) |
+| 13 | `season_content_test` "a case mixes puzzle types" | 런던 C10 M1이 실기기 피드백(05281af)에서 그림 고르기가 되어 유형이 2개(그림 고르기 2, 순서 2) | **런던 콘텐츠를 바꾸지 않고** C10만 지금 구성을 정확히 고정(더 바뀌면 실패), 다른 Case는 규칙 그대로. 런던 C10 퍼즐 다양성은 **사용자 결정이 필요한 열린 항목**으로 남김 | 예외 고정(보고) |
 
 ## 2. UX 개선
 - **단어 풀이 "Words" 링크:** 단어는 계속 표시 없이 영어를 먼저 읽게 두고(기존 원칙), **Reread Letter 시트 안**, **Talk log 시트 안**, Final 화면(모든 Final 퍼즐 공통 영역, 스크롤되는 화면)에 "Words" 링크를 넣었다. (처음에는 퍼즐 화면 링크 줄과 대화 패널에 넣었으나, 320폭에서 링크 줄이 두 줄이 되어 고정 높이 화면이 11px 넘쳐 시트 안으로 옮겼다.) 그 화면에서 이미 읽은 글의 단어 목록이 열리고, 뜻은 탭해야 보인다. 단어가 없으면 링크가 없다. 기존 `showTalkWords` 시트를 재사용했다(새 화면 없음). 스크린리더용 힌트("Shows N words to look up"). 테스트 `test/words_link_test.dart`.

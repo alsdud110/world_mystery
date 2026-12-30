@@ -1,6 +1,6 @@
 # Seoul (Season 5) ROOKIE 전수조사
 
-- 작성: 2026-11-06 · 기준: `main` 28825ff + **작업 트리의 미커밋 Case 01 변경**(plan·levels·generated, `scene_deduction.dart`) — Case 01은 이미 진행 중인 ROOKIE 축약본을 기준으로 봤다.
+- 작성: 2026-11-06 · 기준: `main` d6f8b28 + **작업 트리의 미커밋 Case 01 변경**(plan·levels·generated, `scene_deduction.dart`) — Case 01은 이미 진행 중인 ROOKIE 축약본을 기준으로 봤다.
 - 범위: `s5_seoul` Case 01~12, 48 미션(M1·M2·M3·Final). 조사·보고만 했고 코드·콘텐츠는 바꾸지 않았다.
 - 원본: `content_pipeline/seasons/s5_seoul/cases/s5_epNN/case.plan.json`(ROOKIE 문구 = plan 문구), `levels.json`(JUNIOR/MASTER = `lines[].junior/master`), ROOKIE 단어 풀이 = `lib/data/generated/s5_seoul/s5_epNN.g.dart`의 `glossary`.
 - 대상 독자: 한글을 아는 8~12세 한국 어린이. 그래서 한글 조합 자체는 쉬운 부분이고, **영어 설명을 읽어 내는 일**이 난이도를 정한다고 보고 판정했다.

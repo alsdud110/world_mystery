@@ -1,6 +1,6 @@
 # World Mystery — 정식 출시 준비도 감사
 
-> 감사일: 2026-11-02 · 기준 커밋: `acf8a25` (main, 작업 트리 깨끗함)
+> 감사일: 2026-11-02 · 기준 커밋: `6ef347b` (main, 작업 트리 깨끗함)
 > 방식: **읽기 전용.** 코드·에셋·설정·테스트는 바꾸지 않았다. 실행한 것은 `flutter test`(전체)와 `flutter analyze`뿐이며 로그는 프로젝트 밖(임시 폴더)에 남겼다.
 > 환경: Windows 11, Flutter 3.47.2 stable. **iOS 빌드·시뮬레이터·실기기, Android 실기기, 릴리스 빌드는 이 감사에서 실행하지 못했다.**
 > 표기: ✅ 근거로 확인 · ⚠️ 일부 확인/위험 · ❌ 미비 · 🔍 **별도 확인 필요**(코드로 판정 불가: 스토어 계정·콘솔·실기기·법무)
@@ -269,7 +269,7 @@
 | `test/season_planner/season_planner_test.dart` | English heuristics only warn, and say they are heuristics | 같은 원인(`generator` 오류 8건) |
 
 > **후속 조치(2026-11-02, 감사 후):** 4건 모두 해결(T8 완료).
-> - 해시 2건: 원인은 커밋 3d0f852(Case 03 M2 스케치에 `note` 추가). `note`를 빼고 계산하면 기존 기준값과 정확히 일치함을 확인한 뒤, 이전 값을 주석으로 남기고 기준값을 갱신.
+> - 해시 2건: 원인은 커밋 988daae(Case 03 M2 스케치에 `note` 추가). `note`를 빼고 계산하면 기존 기준값과 정확히 일치함을 확인한 뒤, 이전 값을 주석으로 남기고 기준값을 갱신.
 > - 기획 도구 2건: 테스트가 계획서 문장만 바꾸고 `levels.json`은 그대로 둬서 생성기의 난이도 문장 검사(`level_missing`/`level_stale`)가 오류를 냄. 계획서와 `levels.json`을 함께 고치는 `editCase` 도우미로 테스트 픽스처를 바로잡음(검사 기준은 그대로).
 > - 해당 3개 파일 77개 테스트 통과, `flutter analyze` 이슈 0.
 

@@ -41,7 +41,7 @@ WebP 설정 (`pipeline_state.json` optimized): 장면 `-q 88~95 -sharp_yuv`, 문
 
 - `flutter analyze`, `test/generated_seasons_test.dart`: 통과 (315개, factory).
 - 전체 `flutter test`: 통과 4,437 / 건너뜀 7 / 실패 1. `flutter analyze`: 문제 없음.
-- 남은 실패 1개는 카이로와 무관: `single_detective_test` (HttpClient, 커밋 6c732c5 업데이트 팝업).
+- 남은 실패 1개는 카이로와 무관: `single_detective_test` (HttpClient, 커밋 ec61638 업데이트 팝업).
 - 학습 표현 12개(10개 미션)를 세 레벨 화면 문장에 실제로 있는 구절로 바꿈 (`difficulty_content_test` 36).
 
 ## 확인 안 한 것

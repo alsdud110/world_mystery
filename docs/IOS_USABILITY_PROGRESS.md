@@ -1,7 +1,7 @@
 # World Mystery — iOS 사용성 개선 진행 기록
 
 - 기준: `/mobile-ios-design` 앱 전체 감사 결과(2026-11-02)
-- 작업일: 2026-11-02, 기준 커밋 `d9bb7ee`(작업 중 들어온 프롤로그 커밋 3개는 이번 변경 파일과 겹치지 않음)
+- 작업일: 2026-11-02, 기준 커밋 `32dd69e`(작업 중 들어온 프롤로그 커밋 3개는 이번 변경 파일과 겹치지 않음)
 - 범위: iOS 뒤로 가기 스와이프, iOS 막다른 화면(세계지도·스토리 인트로), iPad 방향 설정, 읽기 글자 확대 상한
 - 바꾸지 않은 것: 스토리·퍼즐·정답, 미션 ID, 저장 데이터 형식, 사운드, 라우트 구조와 페이드 전환
 
@@ -63,7 +63,7 @@ Flutter의 iOS 스와이프는 `CupertinoPageRoute`가 제공한다. `ModalRoute
 | [test/world_map_test.dart](../test/world_map_test.dart)(메뉴 테스트 추가) + [test/map_menu_sheet_test.dart](../test/map_menu_sheet_test.dart) | 33/33 통과 |
 | [test/reading_text_scale_test.dart](../test/reading_text_scale_test.dart)(신규): 320×568 ~ 390×844, 시스템 글자 1.0/1.5/2.0 | 8/8 통과 |
 | 관련 회귀 15개 파일(상태바, 레이아웃, 사건 파일, How to Play, 노트북 증거 등) | 245/245 통과 |
-| 전체 `flutter test` | 3,452 통과 / 4 실패. 4개 모두 기존 실패(`d9bb7ee` 원본에서도 똑같이 실패): `audit_fix_d4_d5_test` D5, `final_small_pass_test` 17번, `season_planner_test` 2개 |
+| 전체 `flutter test` | 3,452 통과 / 4 실패. 4개 모두 기존 실패(`32dd69e` 원본에서도 똑같이 실패): `audit_fix_d4_d5_test` D5, `final_small_pass_test` 17번, `season_planner_test` 2개 |
 
 ### iOS 기기에서 확인할 것
 

@@ -75,7 +75,7 @@
    - 시즌 목록을 3개(London·Paris·Rome)로 고정한 테스트 11건 → 뉴욕 포함으로 갱신(world_map, rome_integration, season_presentation ×2, scene_place, paris_map, s9_ep01, multi_season ×2, world_archive ×2). world_archive의 가상 '4번째 시즌' 픽스처는 5번째로 옮기고 실제 SEASON FOUR 확인 추가. world_map 새 탐정 상태에 `newyork: locked`(로마가 잠금) 추가.
    - case_shortcuts 2건: 시즌 4개로 Game Master 목록이 길어져 ep12 행이 화면 밖에 빌드된 채 탭됨 → 탭 전 `ensureVisible`.
    - 위 표의 플랜 문제 2건(difficulty_content, visual_placeholders).
-   - season_planner_test 2건: **HEAD(c542af1)의 깨끗한 워크트리에서도 같은 2건 실패** → 이번 작업과 무관한 기존 실패, 수정하지 않음.
+   - season_planner_test 2건: **HEAD(b476e91)의 깨끗한 워크트리에서도 같은 2건 실패** → 이번 작업과 무관한 기존 실패, 수정하지 않음.
 5. 플랜 수정 후 `run` 다시: exit 0 (analyze No issues, generated_seasons_test +139 통과).
 6. 전체 `flutter test` 2차: **+3328 / -2** — 남은 2건은 위 기존 season_planner_test 실패뿐.
 

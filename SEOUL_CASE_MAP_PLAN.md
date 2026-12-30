@@ -1,6 +1,6 @@
 # 서울 시즌 Case별 Mission Map 계획 (PART 0)
 
-작성일: 2026-11-06 · 기준 커밋: `58c75d5` · 상태: PART 0~3 완료. 결과와 인계는 §11~§13.
+작성일: 2026-11-06 · 기준 커밋: `daec035` · 상태: PART 0~3 완료. 결과와 인계는 §11~§13.
 
 ## 0. 결론
 
@@ -398,7 +398,7 @@ PART 1은 다음 순서로 바로 시작한다.
 - `flutter analyze`: 문제 없음
 - 신규 `test/seoul_case_maps_test.dart`: 13건 통과
 - 전체 `flutter test`: 통과 3,925건, 건너뜀 7건, 실패 17건
-- 실패 17건은 변경 전 코드(`2f1dd92`)에서 같은 파일을 실행한 결과와 목록이 일치한다. 이번 변경으로 새로 생긴 실패는 없다.
+- 실패 17건은 변경 전 코드(`479c995`)에서 같은 파일을 실행한 결과와 목록이 일치한다. 이번 변경으로 새로 생긴 실패는 없다.
 
 ## 12. PART 2 결과와 PART 3 인계
 
@@ -518,7 +518,7 @@ PART 1은 다음 순서로 바로 시작한다.
 - `seoul_case_maps_test`: 30건 통과(Case 06~09 지도, 미션 연결, 파일 해시, Case 10~12 폴백, 긴 이름 포함)
 - 지도 회귀 묶음(기존 시즌 지도, 생성기, 팩, 자산 파이프라인, 시즌 팩토리): 386건 중 383건 통과, 3건 실패
   - 1건은 신규 테스트의 문제였고, 수정 후 `seoul_case_maps_test`만 다시 실행해 통과했다.
-  - 2건은 기존 실패다. 변경 전 커밋 `27c05c5`에서도 같은 테스트가 실패한다: `world_map_test`의 "the case map's menu leaves to the World Map"(지갑 저장 키), `season_factory_test`의 "the opening's city at night"(Rome 계획 파일의 줄바꿈).
+  - 2건은 기존 실패다. 변경 전 커밋 `32a0297`에서도 같은 테스트가 실패한다: `world_map_test`의 "the case map's menu leaves to the World Map"(지갑 저장 키), `season_factory_test`의 "the opening's city at night"(Rome 계획 파일의 줄바꿈).
 - 390×844, 320×568 렌더링과 좌표 오버레이를 Case별 진행 단계(미션 1~3 해결)로 눈으로 확인했다.
 - 전체 `flutter test`는 지시대로 실행하지 않았다. 실기기도 확인하지 않았다.
 
@@ -631,7 +631,7 @@ Case 01 `palace_map.webp`, Case 02~12 `case_02_map.webp`~`case_12_map.webp`. 시
 - `seoul_case_maps_test`: 37건 통과
 - 지도 회귀 묶음: 595건 통과, 1건 실패(`world_map_test` 지갑 저장 키, 기존)
 - 전체 `flutter test -j 2`: 통과 3,952 / 건너뜀 7 / 실패 14, 15분 35초, 메모리 중단 없음
-- 실패 14건을 변경 전 `2f1dd92`에서 같은 파일로 다시 실행: 같은 14건 실패. **신규 실패 0건.** (기준선 17건 중 3건은 현재 통과)
+- 실패 14건을 변경 전 `479c995`에서 같은 파일로 다시 실행: 같은 14건 실패. **신규 실패 0건.** (기준선 17건 중 3건은 현재 통과)
 
 ### R2 업로드: 완료
 

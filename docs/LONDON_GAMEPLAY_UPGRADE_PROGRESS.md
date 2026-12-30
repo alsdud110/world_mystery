@@ -1,6 +1,6 @@
 # London Case 02–12 gameplay upgrade — progress
 
-> Started 2026-10-30 from `c662fbb` (main, working tree clean). Image budget
+> Started 2026-10-30 from `3e78844` (main, working tree clean). Image budget
 > approved by the user: **$2.00, at most 30 API calls** (gpt-image, one call
 > at a time, each picture looked at before the next).
 > Source of the plan: `docs/LONDON_GAMEPLAY_AUDIT.md`, checked against the code.
@@ -116,11 +116,11 @@
 - Full `flutter test` (run twice: the first found 6 tests pinning the old
   play, fixed): **3390 passed, 2 failed**. The 2 are
   `season_planner_test.dart` ("a hint that says the answer is a WARNING…",
-  "English heuristics only warn…"), failing the same way at `c662fbb`
+  "English heuristics only warn…"), failing the same way at `3e78844`
   (checked in a separate worktree): not from this work.
 - Images: **9 calls, $0.3855 from usage** (`qa/london_upgrade/image_manifest.json`
   totals; budget $2.00 / 30 calls). The running "spent so far" lines above
-  and commit 45a639e's message over-counted (they said up to 11 calls /
+  and commit ec78b08's message over-counted (they said up to 11 calls /
   $0.47): the manifest is the record. 8 calls are in the game (13 files: the
   sheets cut into cards); the ravens' sheet is not. Sources and the
   manifest stay in `qa/london_upgrade/` (gitignored).

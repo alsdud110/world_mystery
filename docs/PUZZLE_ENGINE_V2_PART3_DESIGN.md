@@ -6,7 +6,7 @@
 
 ## 0. 선행 확인 — Historical Fiction Mystery PART 1·2 상태
 
-- PART 1·2 코드가 작업 트리에 그대로 있다(커밋 전, 변경 25개 파일). 마지막 커밋은 `ba79290`.
+- PART 1·2 코드가 작업 트리에 그대로 있다(커밋 전, 변경 25개 파일). 마지막 커밋은 `90d521d`.
 - `flutter analyze`: No issues found **[확인, 이번 실행]**.
 - `test/season_gen/history_dossier_test.dart` 42개 + `test/history_reveal_ui_test.dart` 7개 = **49개 통과 [확인, 이번 실행]**.
 - 결론: PART 2는 보고서(`docs/HISTORICAL_FICTION_MYSTERY_PART2_REPORT.md`)대로 완료 상태다. 이 설계는 그 위에 얹는다.

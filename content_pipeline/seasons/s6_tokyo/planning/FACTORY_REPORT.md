@@ -47,7 +47,7 @@ WebP 설정 (`pipeline_state.json`의 `optimized`, cwebp 1.6.0, policy v2):
 | `flutter test test/generated_seasons_test.dart` | **257 통과, 0 실패** (도쿄 Rookie/Junior/Master 전체 플레이, 탐색 6장면 × 폰 4종) |
 | `asset_pipeline.dart --doctor` | 97장 기록대로 |
 | `asset_size_report.dart` | 경고 1(기존, 1200 KB 넘는 런던 파일들; 도쿄 아님) |
-| `flutter test test/asset_optimizer test/asset_bundle_decode_test.dart` | 22 통과, 1 실패 — `assets/shared/symbols/mark_gear·mark_key·sun_token.webp`가 optimizer 기록에 없음. 커밋 d839edb(런던 보드 글리프)에서 온 파일이라 도쿄와 무관, 이번에 손대지 않음 |
+| `flutter test test/asset_optimizer test/asset_bundle_decode_test.dart` | 22 통과, 1 실패 — `assets/shared/symbols/mark_gear·mark_key·sun_token.webp`가 optimizer 기록에 없음. 커밋 e60ee14(런던 보드 글리프)에서 온 파일이라 도쿄와 무관, 이번에 손대지 않음 |
 | 전체 `flutter test` | §6 참고 |
 
 이번 세션에서 고친 것 (팩토리 run 25→35회):

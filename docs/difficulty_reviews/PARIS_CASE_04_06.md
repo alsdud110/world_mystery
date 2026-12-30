@@ -1,7 +1,7 @@
 # Paris Case 04~06 — 난이도별 영어 콘텐츠 검토 보고서 (PART 7B)
 
 > Season 2 *Paris Stands Still*, Case 04 *The River's Secret* · Case 05 *The Silent Workshop* · Case 06 *The Letter That Never Arrived*.
-> 작업: 2026-10-27, 로컬 `main`(시작 HEAD `611c5ea`, 사용자 승인 후 `origin/main`으로 fast-forward). 기준 문서: `docs/SEASON2_PARIS_STORY_BIBLE.md`(§1 정사, §6 Case 06 v1.4, §7 회수표, §8 공개 단계, §9 인과), PART 7A 보고서 `PARIS_CASE_01_03.md`.
+> 작업: 2026-10-27, 로컬 `main`(시작 HEAD `9147f58`, 사용자 승인 후 `origin/main`으로 fast-forward). 기준 문서: `docs/SEASON2_PARIS_STORY_BIBLE.md`(§1 정사, §6 Case 06 v1.4, §7 회수표, §8 공개 단계, §9 인과), PART 7A 보고서 `PARIS_CASE_01_03.md`.
 > 영어 원문 전체는 **부록 A**(실제 적용 데이터에서 자동 추출)에 있다. 본문 표는 대표 문장이다.
 
 ## 0. 결과 요약
@@ -221,7 +221,7 @@
 
 ## K. PART 7C 인수인계 (Case 07~09)
 
-- 같은 방식: 새 파일 `lib/data/mock/season2/season2_levels_07_09.dart`(사건 패치·장면 빌더·학습 표현)를 만들고, `season2_difficulty.dart`에서 패치·`season2WrittenLevels`·`season2SameAtEveryLevel`·`season2Variants`(표·learning)에 연결한다. (7C·7D의 묶음 파일은 2026-10-27 Case별 `difficulty/epNN_levels.dart`로 분리됐다, `77e65d2`.)
+- 같은 방식: 새 파일 `lib/data/mock/season2/season2_levels_07_09.dart`(사건 패치·장면 빌더·학습 표현)를 만들고, `season2_difficulty.dart`에서 패치·`season2WrittenLevels`·`season2SameAtEveryLevel`·`season2Variants`(표·learning)에 연결한다. (7C·7D의 묶음 파일은 2026-10-27 Case별 `difficulty/epNN_levels.dart`로 분리됐다, `f87d749`.)
 - 먼저 `season2StructureOf`에 구조 추출을 추가해야 하는 장면: Case 07 `flyRails`·`lightTables`(+ EasySteps M1·M2·Final — EasySteps 구조 검사는 이번에 추가됨), Case 08 `cornerChoices`·`morningSketches`·`tornSlips`·`tornHours`, Case 09 `trialMaps`·`gearBoards`·`makerMarks`·`towerTests`. `DrawnPanel`이 쓰는 `AmendmentSlip`·`CueCard`·`MorningSketch`·`TornForm`·`TrialMapPaper` 등은 `_drawn`이 아직 객체 동일성으로만 비교한다. 그러니 변형에서 같은 객체를 공유하거나 `_drawn`에 추가해야 한다.
 - 이번에 남긴 7B 테스트의 `keptAtEveryLevel`·`unreachable()` 방식을 그대로 쓴다. Case 07 Final(very easy)도 옛 오답 맵이 도달 불가인지 먼저 확인한다.
 - 바이블 고정: Case 07 확정 명세 v1.5(수정 슬립, 이름·이니셜 없음, CURTAIN UP 4:00→3:00, ABBESSES, `P. KNEW THE BAG.`), Case 08 v1.6, Case 09 v1.7. Case 06 끝 질문 `What is in File 3–4 of the opera archive?`는 Case 07 시작과 이어진다.
@@ -510,7 +510,7 @@
 
 ## 부록 B. 재현 방법
 
-- 원본: `lib/data/mock/season2/difficulty/ep04_levels.dart`~`ep06_levels.dart`(Case별 Rookie 패치 `rookie04`~`rookie06`, Junior·Master 사건 패치 `junior04`~`master06`, 장면 `juniorScenes04`/`masterScenes04` 등, 모든 난이도 동일 장면 `sameAtEveryLevel04` 등, 학습 표현 `juniorLearning04` 등, glossary). 공통 빌더 `retold`·`StepWords`·`levelObjective`: `difficulty/level_words.dart`. 연결: `season2_difficulty.dart`. (PART 7B 당시 원본은 `season2_levels_04_06.dart` 한 파일이었고, 2026-10-27 Case별로 분리, `77e65d2`, 내용 불변.)
+- 원본: `lib/data/mock/season2/difficulty/ep04_levels.dart`~`ep06_levels.dart`(Case별 Rookie 패치 `rookie04`~`rookie06`, Junior·Master 사건 패치 `junior04`~`master06`, 장면 `juniorScenes04`/`masterScenes04` 등, 모든 난이도 동일 장면 `sameAtEveryLevel04` 등, 학습 표현 `juniorLearning04` 등, glossary). 공통 빌더 `retold`·`StepWords`·`levelObjective`: `difficulty/level_words.dart`. 연결: `season2_difficulty.dart`. (PART 7B 당시 원본은 `season2_levels_04_06.dart` 한 파일이었고, 2026-10-27 Case별로 분리, `f87d749`, 내용 불변.)
 - 적용 결과: `DifficultyContent.episodeAt(<기준 사건>, Difficulty.junior|master)` → 미션별 `SeasonCatalog.easySteps(m)`·`keeperHut(m)` 등.
 - 확인: `DifficultyContent.missingAt('s2_ep05', Difficulty.master)`(빈 목록), `DifficultyContent.problems()`(빈 목록).
 - 부록 A와 §D 통계는 위 API로 세 Case의 세 난이도 문장을 같은 위치끼리 뽑은 것이다. 위치 체계는 테스트의 `fields()`·`sceneWords()`와 같다.

@@ -1,6 +1,6 @@
 # London Case 01~03 — 난이도별 영어 콘텐츠 검토 보고서 (PART 6A)
 
-> 작성 2026-10-27 · 브랜치 `feat/difficulty-london-01-03` · 기준 커밋 PART 5 `b6fb71e`
+> 작성 2026-10-27 · 브랜치 `feat/difficulty-london-01-03` · 기준 커밋 PART 5 `7a77c3e`
 > 대상: London Season 1 Case 01(The Missing Crown) · Case 02(The Silent Clock) · Case 03(The Vanishing Painting)
 > 원칙: **영어 난이도만 바뀌고 사건·정답·순서·단서·증거·보상은 모두 같다.** Master는 영어가 어려운 것이지 퍼즐이 어려운 것이 아니다.
 

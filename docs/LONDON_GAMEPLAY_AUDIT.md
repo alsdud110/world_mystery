@@ -1,6 +1,6 @@
 # London (Season 1) 게임성 전수조사 및 개선안
 
-> 작성일: 2026-10-30 · 기준 커밋: `eb420a9` (main, clean)
+> 작성일: 2026-10-30 · 기준 커밋: `36c2990` (main, clean)
 > 범위: Season 1 London · Season 2 Paris · Season 3 Rome · Season 4 New York의 모든 Case / Mission / Final (총 194개 퍼즐)
 > 성격: **조사·제안 문서**. 이 문서를 쓰는 동안 코드, 퍼즐 데이터, 이미지, 테스트는 수정하지 않았다. Season Factory, `flutter test`, `flutter analyze`는 실행하지 않았다.
 >

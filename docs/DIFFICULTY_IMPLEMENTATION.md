@@ -5,7 +5,7 @@
 > 코드와 이 문서가 다르면 **코드가 source of truth**다. 다르다는 사실을 발견하면 이 문서를 고치고 그 사실을 작업 이력에 남긴다.
 >
 > 표기: **[확인]** = 코드에서 직접 확인한 사실(경로:줄) / **[추정]** = 코드에서 추론한 내용(구현 전 재확인 필요) / **[제안]** = 이 문서가 제안하는 설계 / **[미결정]** = 사용자 결정 필요.
-> 줄 번호는 2026-10-27, HEAD `0cdbe8a` 기준이다. 코드가 바뀌면 어긋날 수 있으므로 심볼 이름으로 다시 찾는다.
+> 줄 번호는 2026-10-27, HEAD `514300d` 기준이다. 코드가 바뀌면 어긋날 수 있으므로 심볼 이름으로 다시 찾는다.
 
 ---
 
@@ -48,7 +48,7 @@
 ## B. 현재 프로젝트 구조 (2026-10-27 조사)
 
 ### B-0. 저장소 상태
-- [확인] 브랜치 `main`, HEAD `0cdbe8afb4fab91601dae67a0e65c573d441d409` ("시즌2 미션 6개 초간단 버전…").
+- [확인] 브랜치 `main`, HEAD `514300d56b5a37685ffcaaf7b37b270380cc6b91` ("시즌2 미션 6개 초간단 버전…").
 - [확인] 미커밋 변경: `.claude/settings.json`(untracked) 하나뿐. 난이도 작업과 무관 — 커밋에 포함하지 않는다.
 - [확인] 코드에 난이도 개념이 전혀 없다. `lib/`에서 difficulty/rookie/junior 검색 결과 0건("Master"는 Game Master·Master Detective 배지·스토리 문장뿐).
 - [확인] `rig`(OpenRig CLI)는 이 PC에 설치되어 있지 않다 — 작업 기록은 이 문서와 git 커밋으로 남긴다.
@@ -317,8 +317,8 @@ enum Difficulty {
 | PART 3 | 시즌 난이도 변경 및 초기화 정책 | **COMPLETED** (2026-10-27) |
 | PART 4 | 개발자 모드 개선 | **COMPLETED** (2026-10-27) |
 | PART 5 | 난이도별 영어 콘텐츠 시스템 | **COMPLETED** (2026-10-27) |
-| PART 6 | London Season 1 콘텐츠 적용 (Case 단위 세분 가능) | **COMPLETE** — 6A(01~03) `7bfa4a7` · 6B(04~06) `7038d4b` · 6C(07~09) `e89a342` · 6D(10~12) — 미지원 1곳: Case 06 M1 증인 대화(`DialogueScene` 구조 검사 없음) |
-| PART 7 | Paris Season 2 콘텐츠 적용 및 최종 검증 (Case 단위 세분 가능) | **COMPLETED** (Case 01~12) — 7A(Case 01~03, `f048688`, main 병합 `6fd8dbb`) · 7B(Case 04~06, `19f924d`) · 7C(Case 07~09, `98bae78`) · 7D(Case 10~12 + 시즌 전체 검증, `85d0461`). Paris 프롤로그·시즌 문구(`s2_paris`)는 범위 밖(기준본) |
+| PART 6 | London Season 1 콘텐츠 적용 (Case 단위 세분 가능) | **COMPLETE** — 6A(01~03) `1f6f912` · 6B(04~06) `e6c6ee1` · 6C(07~09) `c66ff26` · 6D(10~12) — 미지원 1곳: Case 06 M1 증인 대화(`DialogueScene` 구조 검사 없음) |
+| PART 7 | Paris Season 2 콘텐츠 적용 및 최종 검증 (Case 단위 세분 가능) | **COMPLETED** (Case 01~12) — 7A(Case 01~03, `b9a5d98`, main 병합 `8df2d2c`) · 7B(Case 04~06, `61f5c43`) · 7C(Case 07~09, `8df2242`) · 7D(Case 10~12 + 시즌 전체 검증, `ff3a280`). Paris 프롤로그·시즌 문구(`s2_paris`)는 범위 밖(기준본) |
 
 상태 값: NOT STARTED / IN PROGRESS / COMPLETED / BLOCKED. 테스트 실패나 미해결 문제가 있으면 COMPLETED로 바꾸지 않는다.
 
@@ -340,12 +340,12 @@ enum Difficulty {
 - **구현 내용**: 코드 수정 없음. 프로필·저장·마이그레이션·시즌 해금·개발자 도구·콘텐츠·힌트·글로서리 구조 조사(섹션 B), 설계(섹션 C·D), PART 계획(E), 인수인계(G), 콘텐츠 진행표(H) 작성. `PROJECT_CONTEXT.md`에 난이도 시스템 섹션 추가.
 - **변경 파일**: `docs/DIFFICULTY_IMPLEMENTATION.md`(신규), `PROJECT_CONTEXT.md`(섹션 추가·Next Goal 한 줄·Change Log 한 줄)
 - **테스트 결과**: 실행하지 않음(문서만 변경, Dart 소스·테스트 무변경). `flutter analyze`도 실행하지 않음.
-- **커밋 해시**: `042afac9e5142bd0bc9c4c880012255cafcf851b` ("난이도 시스템 PART 0: 조사 및 설계 인수인계 문서") — PART 1 커밋에서 기록.
+- **커밋 해시**: `39fb82503cef1bf19c24e1c541e8ed591982d2ad` ("난이도 시스템 PART 0: 조사 및 설계 인수인계 문서") — PART 1 커밋에서 기록.
 - **남은 위험**: 섹션 I(미결정 사항)와 D의 [추정] 항목. 특히 base = Rookie 결정(Q1)이 PART 5 이전에 필요.
 
 ### PART 1 — 난이도 모델 및 저장 구조
 - **작업 날짜**: 2026-10-27
-- **시작 상태**: 브랜치 `main`, HEAD `042afac`(PART 0), 미커밋 `.claude/settings.json`만(커밋하지 않음). 문서 B의 경로·줄 번호와 코드가 일치함을 확인(차이 없음).
+- **시작 상태**: 브랜치 `main`, HEAD `39fb825`(PART 0), 미커밋 `.claude/settings.json`만(커밋하지 않음). 문서 B의 경로·줄 번호와 코드가 일치함을 확인(차이 없음).
 - **구현 내용**:
   - `Difficulty` enum(D-1): 저장 식별자(`storageId`)와 표시 이름(`label`) 분리, `parse`(→ rookie)/`tryParse`(→ null).
   - 프로필 기본 난이도(D-2): `DetectiveProfile.difficulty`, JSON `difficulty`, `copyWith`, `setDifficulty`, `createDetective`의 선택 인자(UI 미연결).
@@ -359,7 +359,7 @@ enum Difficulty {
   - `flutter test test/difficulty_persistence_test.dart` → **21 passed**. 검증: enum 직렬화·모르는 값, 난이도 없는 옛 프로필 → rookie·다른 필드 불변, rookie/junior/master 프로필, 모르는 문자열, 옛 시즌 기록(고정 전 JSON 모양 유지), 시즌 난이도 없음 → 프로필 따름, London junior/Paris master 독립, 프로필 변경 후 시즌 고정값 유지, 저장·복원 5회 반복 동일, 앱 재시작 후 동일, 고정해도 진행·해결·해금 불변, 조회는 저장하지 않음, 같은 값 고정은 쓰기 없음, NEW ADVENTURE 난이도 유지, createDetective 기본 rookie/지정값.
   - `flutter analyze` → **No issues found**.
   - 전체 `flutter test` → **2277 passed, 0 failed, 0 skipped**(약 4분 6초). 기존 테스트 수정·삭제·skip 없음.
-- **커밋 해시**: `8c9b4c84cb5191178c3dc8aef6b7c152627daea2` (`feat: add difficulty model and persistence`) — PART 2 커밋에서 기록.
+- **커밋 해시**: `bc76d0b24ed8749e1db62b412ba0957db8c99b2d` (`feat: add difficulty model and persistence`) — PART 2 커밋에서 기록.
 - **남은 위험**:
   - 다른(선택되지 않은) 시즌의 `seasonDifficultyProvider`는 저장소 값을 읽어 자동 갱신되지 않음(D-3) — PART 3에서 다른 시즌 기록을 바꾸면 invalidate 필요.
   - 이전 빌드로 다운그레이드 후 프로필을 다시 저장하면 `difficulty`가 사라짐 → rookie로 읽힘(허용, D-8).
@@ -367,7 +367,7 @@ enum Difficulty {
 
 ### PART 2 — 프로필 생성 난이도 선택 UI
 - **작업 날짜**: 2026-10-27
-- **시작 상태**: `main`, HEAD `8c9b4c8`(PART 1), 미커밋 `.claude/settings.json`만(커밋하지 않음).
+- **시작 상태**: `main`, HEAD `bc76d0b`(PART 1), 미커밋 `.claude/settings.json`만(커밋하지 않음).
 - **구현 내용**:
   - CREATE YOUR DETECTIVE(`/register`) 폼 안, 이름 줄 아래에 **CHOOSE YOUR LEVEL** + 세로 카드 3개(ROOKIE / JUNIOR / MASTER, 각 카드에 `Difficulty.blurb`). 별도 BottomSheet·새 화면·이미지·사운드 없음(선택 시 기존 UI 탭 소리 `TapRole.select`만 — 아바타 카드와 동일).
   - 위젯 `DifficultyChoice` / `_DifficultyCard`(`lib/features/onboarding/detective_form.dart`, `AvatarChoice` 옆): 카드 전체가 탭 대상(`HitTestBehavior.opaque`, 최소 높이 `kMinInteractiveDimension` 48). 선택 = antique gold(`AppColors.gold`) 2px 테두리 + 밝은 종이 + 금색 원 안의 체크(`InkGlyph.check`, `goldDeep`), 비선택 = 옅은 테두리 + 빈 원 → **색만으로 구분하지 않음**. 글자: 이름 `AppText.mark`, 설명 `AppText.caption`(토큰만 사용).
@@ -384,7 +384,7 @@ enum Difficulty {
   - `flutter test test/difficulty_selection_test.dart` → **15 passed**(표시·Rookie 기본·Junior/Master 선택·선택 해제·카드 모서리 탭·세 난이도 각각 생성·저장·재시작 복원·이름/아바타 저장·`/detective`에 난이도 UI 없음·6개 크기·키보드·난이도 없는 기존 프로필 호환(읽기만으로 레코드 재작성 없음))
   - `flutter analyze` → **No issues found**
   - 전체 `flutter test` → **2292 passed, 0 failed, 0 skipped**(약 4분). 기존 테스트 수정·삭제·skip 없음.
-- **커밋 해시**: `0da1dac7375008f83039713f21e892e2fee47f40` (`feat: add difficulty selection to detective profile`) — PART 3 커밋에서 기록.
+- **커밋 해시**: `030eaeae74dc372730bbf14e7b1c22a562a5c1de` (`feat: add difficulty selection to detective profile`) — PART 3 커밋에서 기록.
 - **PART 3에서 바뀐 점(참고)**: 이 PART의 "`/detective`에 난이도 UI 없음" 테스트는 PART 3 요구(설정 화면에서 난이도 변경)에 맞춰 "시즌 시작 전 자유 변경" 테스트로 갱신됨.
 - **남은 위험·미해결**:
   - 360×640 같은 작은 화면에서는 Junior·Master 카드가 첫 화면 아래에 있어 스크롤해야 보인다(Rookie 카드 일부와 고정 버튼은 보임). 아이가 다른 난이도를 못 보고 Rookie로 시작할 수 있음 — 기본값이 Rookie라 진행에는 문제없고, PART 3에서 `/detective`로 바꿀 수 있게 된다. 실제 플레이테스트에서 관찰 필요.
@@ -393,7 +393,7 @@ enum Difficulty {
 
 ### PART 3 — 시즌 난이도 변경 및 초기화 정책
 - **작업 날짜**: 2026-10-27
-- **시작 상태**: `main`, HEAD `0da1dac`(PART 2), 미커밋 `.claude/settings.json`만(커밋하지 않음).
+- **시작 상태**: `main`, HEAD `030eaea`(PART 2), 미커밋 `.claude/settings.json`만(커밋하지 않음).
 - **승인 정책**(사용자 최종 승인, I의 Q3·Q6·Q7·Q9): 코인·구매 힌트 유지 + 중복 지급 금지 / Paris 완료 후 안내 생략 / Case 01 인트로 최초 진입 시 고정 / 기존 진행 데이터까지 고려한 진행 중 판정.
 - **구현 내용**:
   - **시즌 상태·난이도 판정** `SeasonLevel.of`(`game_providers.dart`): 완료 = 시즌 마지막 사건 해결 + 계획 사건 수 충족(다음 시즌 해금과 같은 규칙) / 진행 중 = 기록에 난이도 고정됨 **또는**(기존 사용자) 해결 사건·인트로 본 사건·해결 미션이 하나라도 있음 / 그 외 시작 전(프롤로그만 본 상태 포함). 난이도 = 고정값 ?? (시작 전이면 프로필 난이도, 아니면 **Rookie** — 기존 진행분은 유일한 영어였던 base로 플레이된 것). `seasonLevelProvider(seasonId)`(읽기 전용, 저장 없음), `seasonDifficultyProvider`는 이것을 사용(PART 1의 "고정값 ?? 프로필"에서 변경), `levelSeasonProvider`(난이도 변경이 적용될 시즌 = 플레이 중 시즌, 완료됐으면 다음 시즌, 마지막 시즌 완료면 null), `nextLevelQuestionProvider`(완료 안내 조건), `seasonSavesRevisionProvider`(다른 시즌 저장을 바꾼 뒤 다시 읽게 하는 카운터).
@@ -420,7 +420,7 @@ enum Difficulty {
   - `flutter analyze` → **No issues found**
   - 전체 `flutter test` → **2322 passed, 0 failed, 0 skipped**(약 4분 43초). 기존 테스트 삭제·skip 없음(갱신 2개는 위에 기록).
   - 스크린샷(`LM_SCREENSHOTS`, 실제 폰트) 360×640·390×844: 재시작 확인창, 완료 안내, 난이도 선택 대화상자 — 잘림·가림 없음 육안 확인.
-- **커밋 해시**: `19c18015c46a2dc05e926bd62ead1b86c27446f7` (`feat: enforce season difficulty change policy`) — PART 4 커밋에서 기록.
+- **커밋 해시**: `e4844e39b240c57d75327e19ff322f7fa0bbb31e` (`feat: enforce season difficulty change policy`) — PART 4 커밋에서 기록.
 - **PART 4에서 해결**: "운영자 도구로 인트로에 들어가면 실제 사용자 시즌 난이도가 고정됨" 위험 → 테스트 도구가 개발자 테스트 세션에서만 동작하도록 격리(PART 4 항목).
 - **남은 위험**:
   - 운영자 도구(사건 바로가기·CASE NN부터)로 인트로에 들어가면 **실제 사용자 시즌 난이도가 고정**된다(현재 개발 상태가 일반 데이터와 분리되어 있지 않음) — PART 4에서 격리로 해결 대상.
@@ -432,7 +432,7 @@ enum Difficulty {
 
 ### PART 4 — 개발자 모드 개선 (테스트 세션 격리)
 - **작업 날짜**: 2026-10-27
-- **시작 상태**: `main`, HEAD `19c1801`(PART 3), 미커밋 `.claude/settings.json`만(커밋하지 않음). G의 조사 내용을 코드로 재확인: `SharedPreferences.getInstance()`는 `main.dart` 한 곳뿐이고 모든 저장(진행·시즌·지갑·프로필 `ProfileStore`·How to Play·소리)은 `sharedPreferencesProvider`를 거친다. 라우터는 컨테이너의 `routerProvider`가 만든다.
+- **시작 상태**: `main`, HEAD `e4844e3`(PART 3), 미커밋 `.claude/settings.json`만(커밋하지 않음). G의 조사 내용을 코드로 재확인: `SharedPreferences.getInstance()`는 `main.dart` 한 곳뿐이고 모든 저장(진행·시즌·지갑·프로필 `ProfileStore`·How to Play·소리)은 `sharedPreferencesProvider`를 거친다. 라우터는 컨테이너의 `routerProvider`가 만든다.
 - **개발자 세션 생성 방식** — `DevSessionHost`(`lib/features/game_master/dev_session.dart`), `DeviceDetectiveGate`가 기존 `ProviderScope` 대신 사용:
   - **플레이어 컨테이너**: 호스트가 한 번 만들어 앱 실행 내내 유지(`UncontrolledProviderScope`). 개발자 모드 동안 화면에서만 빠지고 폐기되지 않음 → 나오면 같은 컨테이너·같은 라우터(떠난 Game Master 페이지)·같은 상태로 복귀. 재구성·재초기화 없음.
   - **테스트 컨테이너**: 진입할 때마다 **부모 없는 새 `ProviderContainer`** — 플레이어 Provider로 되돌아갈 경로가 구조적으로 없음(일부 override 방식의 위험 제거). 저장소는 `MemoryPreferences`(신규, `lib/data/repositories/memory_preferences.dart`, `SharedPreferences` 인터페이스의 메모리 구현)로 override → 진행·시즌·시즌 난이도·완료 안내·지갑·보상 기록·구매 힌트·퍼즐 상태·프로필·How to Play·저널까지 **모두 메모리**. 플레이어 쪽에서 읽어 복사하는 것은 콘텐츠·지도·출시 여부·빌드 플래그(`allEpisodesProvider`, `episodeRepositoryProvider`, `seasonMapsProvider`, `seasonReleasedProvider`, `operatorToolsAvailableProvider`)와 기기 소리 설정 값뿐(쓰기 없음). 오디오는 기기에 하나(플레이어의 `audioServiceProvider` 인스턴스 공유 — 화면에 있는 쪽이 장면을 정함).
@@ -453,7 +453,7 @@ enum Difficulty {
   - `test/developer_session_test.dart` **9 passed** — 요청 1~37 대응: 프로필 격리(TESTER/BOY/Rookie, 종료 후 KIM/GIRL/Junior·이름 표시 복원), 진행 격리(London·Paris Case, 미션·Final, 증거, 코인, 힌트 구매, 시즌 완료, 실제 데이터 불변), 재진입 초기화(첫 상태·진행 후 종료·재진입 시 Mission 1부터·같은 세션 페이지 이동/rebuild 유지·앱 재시작 시 세션 없음), 난이도(Rookie 기본·Junior·Master, 진행 중 Case 재시작·Mission 1부터, 확인창 없음, 실제 난이도 유지), 스냅샷 바이트 동일(How to Play 포함), 기존 도구(CASE NN부터·바로가기·처음부터·OPERATOR MODE를 테스트 세션에서), 플레이어 Game Master에는 도구 없음·함수 호출 거부, NEW ADVENTURE·다음 플레이어 초기화 동작 유지, 시스템 Back으로 종료, 탐정 없는 기기에서 진입.
   - `flutter analyze` → **No issues found**
   - 전체 `flutter test` → **2331 passed, 0 failed, 0 skipped**(약 4분 8초). **기존 테스트 수정·삭제·skip 없음.**
-- **커밋 해시**: `1f144ed6130899375bdc1c21033f4347da0b8904` (`feat: isolate and reset developer test sessions`) — PART 5 커밋에서 기록. 이후 정책 승인(Q1·Q2·Q8) 문서 커밋 `6c99c63`("파트4 정책 설정", 사용자 커밋).
+- **커밋 해시**: `9ea4e72568e718d4073102515b7569a150a87766` (`feat: isolate and reset developer test sessions`) — PART 5 커밋에서 기록. 이후 정책 승인(Q1·Q2·Q8) 문서 커밋 `28a5372`("파트4 정책 설정", 사용자 커밋).
 - **남은 위험·미해결**:
   - 기존 도구 UI 테스트(`playtest_tools_test`, `case_shortcuts_test`, `operator_access_test` 등)는 호스트 없이 실행되어 **예전처럼 그 컨테이너의 저장소에 쓰는 동작**을 검사한다(앱에는 항상 호스트가 있어 플레이어 세션에서는 도구가 보이지도 동작하지도 않음). 호스트가 있는 실제 구성은 `developer_session_test`가 검사.
   - 테스트 세션의 소리 켜기/끄기는 메모리 설정만 바뀌고, 공유 오디오는 플레이어의 소리 설정을 따른다(기기 설정 공유 — 의도).
@@ -462,7 +462,7 @@ enum Difficulty {
 
 ### PART 5 — 난이도별 영어 콘텐츠 선택 엔진
 - **작업 날짜**: 2026-10-27
-- **시작 상태**: `main`, HEAD `6c99c63`(Q1·Q2·Q8 승인 문서), 미커밋 `.claude/settings.json`만(커밋하지 않음). 문서와 코드 대조: 정적 조회는 "약 112곳"이 아니라 **`SeasonCatalog`의 미션별 표 조회 53개 메서드**(한 파일 `lib/data/mock/season_catalog.dart`)를 화면 쪽이 호출하는 구조 — 공통 진입점은 이 53개 메서드. 앱 코드에서 `SeasonCatalog`를 우회하는 조회(`clockPuzzleOf`, `learningOf`, `discoveryOf`)는 **테스트에서만** 쓰임(기준본 확인용, 그대로 둠).
+- **시작 상태**: `main`, HEAD `28a5372`(Q1·Q2·Q8 승인 문서), 미커밋 `.claude/settings.json`만(커밋하지 않음). 문서와 코드 대조: 정적 조회는 "약 112곳"이 아니라 **`SeasonCatalog`의 미션별 표 조회 53개 메서드**(한 파일 `lib/data/mock/season_catalog.dart`)를 화면 쪽이 호출하는 구조 — 공통 진입점은 이 53개 메서드. 앱 코드에서 `SeasonCatalog`를 우회하는 조회(`clockPuzzleOf`, `learningOf`, `discoveryOf`)는 **테스트에서만** 쓰임(기준본 확인용, 그대로 둠).
 - **콘텐츠 경로 조사 결과**:
   - Map(JSON) 콘텐츠: 사건·미션·선택지·단서·증거·힌트·오답 줄·스토리·편지·전환 문장 = `season{1,2}/episodeNN_mock.dart` → `MockEpisodeRepository.bundled()` → `main.dart`에서 `allEpisodesProvider`로 미리 로드 → 화면은 `episodeCatalogProvider`/`currentEpisodeProvider`(사건 파일·지도·미션·Final·Story·Notebook·Case Closed·부모 보고서 `DetectiveReport.from(currentEpisode)`)로 읽음.
   - Dart 객체 콘텐츠: 퍼즐·대화·EasySteps·Discovery(Season 1)·학습 설계 등 53개 표(`SeasonContent.missionTables`) → `SeasonCatalog.xxx(Mission m)`.
@@ -494,7 +494,7 @@ enum Difficulty {
   - `test/difficulty_content_test.dart` **29 passed** — 요청 A~G 1~39 대응 + 완료 검증 + 실제 화면(Case 02 M1 시계 퍼즐이 세 난이도 각각의 문장으로 표시).
   - `flutter analyze` → **No issues found**
   - 전체 `flutter test` → **2360 passed, 0 failed, 0 skipped**(약 4분 23초). **기존 테스트 수정·삭제·skip 없음**(기존 FNV 해시·개인화 줄·학습 표현·Discovery·Paris UX 테스트 모두 그대로 통과).
-- **커밋 해시**: `b6fb71ea63ccdd1f1bcf9b909741a26de1ee1556` (`feat: add difficulty-aware content architecture`) — PART 6A/7A 통합 때 기록.
+- **커밋 해시**: `7a77c3ef3f05353344d01e717c5f5b1d81eef513` (`feat: add difficulty-aware content architecture`) — PART 6A/7A 통합 때 기록.
 - **남은 위험·미해결**:
   - 구조 검사(`structureOf`)가 있는 객체 종류는 3개뿐 — 다른 종류(대화·EasySteps·Paris 장면 등)에 난이도 객체를 넣으면 `problems()`가 오류를 내므로 PART 6~7에서 종류별로 구조 추출(정답·단계 수·선택지 수/순서)을 먼저 추가해야 한다. 특히 `StationClocksScene` 같은 Paris 장면은 텍스트와 정답 데이터(시계 시각 등)가 한 객체에 섞여 있고 `copyWith`가 없어, 변형을 만들 때 구조 필드를 그대로 옮겨 써야 한다.
   - 사건/증거 ID 기준 표·시즌 프롤로그·위젯 하드코딩 문구는 난이도 비대상(위 조사 결과).
@@ -504,7 +504,7 @@ enum Difficulty {
 <!-- PART 6 이후 작업자는 아래에 같은 형식으로 추가한다 -->
 
 ### PART 6A — London Cases 01~03 영어 콘텐츠 (London 담당)
-- **작업 날짜**: 2026-10-27 · 브랜치 `feat/difficulty-london-01-03`(별도 git worktree `london_mystery_l0103`, Paris 세션과 병렬) · 기준 PART 5 `b6fb71e`
+- **작업 날짜**: 2026-10-27 · 브랜치 `feat/difficulty-london-01-03`(별도 git worktree `london_mystery_l0103`, Paris 세션과 병렬) · 기준 PART 5 `7a77c3e`
 - **상세 검토 보고서**: `docs/difficulty_reviews/LONDON_CASE_01_03.md`(문장 비교 원문, 힌트·학습 표현 표, 정답 노출 점검, 의도적 동일 목록, 남은 문제)
 - **콘텐츠**: `lib/data/mock/season1/difficulty/ep01_levels.dart`·`ep02_levels.dart`·`ep03_levels.dart`(사건별), `season1_difficulty.dart`는 조립만(`season1Variants`는 `const` → `final` — 장면 객체를 기준본 `copyWith`로 만듦), `season1WrittenLevels` → `season_catalog.dart`의 `writtenLevels`. ep01~03 = {rookie, junior, master}, `missingAt` 빈 목록.
 - **Rookie**: 기준본 유지 원칙, 4곳만 Rookie 패치(ep01 intro 5행·final story, ep02 final 편지 끝 2행, ep03 M3 Tip 2). 기준 JSON 불변 → 해시 테스트 갱신 없음. `ep02_m1`은 PART 5 테스트(TESTER Rookie = 기준본) 때문에 Rookie 패치 없음.
@@ -515,7 +515,7 @@ enum Difficulty {
 - **남은 위험**: 사람(원어민) 검토·실기기·360×640/글자 1.3배 화면 확인 없음. Case 04+는 아직 기준본이라 Junior/Master 시즌에서 문체 차이(사실은 일치). 새 어휘 glossary 자동 검사 없음. 자세한 것은 보고서 10절.
 
 ### PART 7A — Paris Cases 01~03 영어 콘텐츠 (브랜치 `feat/difficulty-paris-01-03`)
-- **작업 날짜**: 2026-10-27 · 기반 `b6fb71e`(PART 5) · London PART 6과 병렬(별도 worktree). 상세 검토 보고서(실제 영어 원문·전체 문장 표): **`docs/difficulty_reviews/PARIS_CASE_01_03.md`**.
+- **작업 날짜**: 2026-10-27 · 기반 `7a77c3e`(PART 5) · London PART 6과 병렬(별도 worktree). 상세 검토 보고서(실제 영어 원문·전체 문장 표): **`docs/difficulty_reviews/PARIS_CASE_01_03.md`**.
 - **결과**: `s2_ep01`~`s2_ep03`를 Rookie(검토)·Junior·Master로 `season2WrittenLevels`에 등록, `missingAt` 모두 빈 목록, `problems()` 빈 목록. Rookie = 기준본 문장 유지 + glossary만 추가(문장 변경 없음 → 기존 사용자 화면 불변). Junior·Master = 사건 파일·모든 미션 텍스트·오답 줄·단서/증거 설명·장면 문장·학습 표현. PART 5 샘플(`s2_ep01_m1`) 유지.
 - **엔진 변경(최소)**: 새 파일 `lib/data/mock/season2/season2_structures.dart`(장면 10종 구조 추출 — 좌표는 전체 정밀도), `DifficultyContent.structureOf`가 먼저 `season2StructureOf`를 보도록 한 줄, `season2Content`에 `writtenLevels` 한 줄. `season2CasePatches`·`season2Variants`는 `const` → `final`(장면 빌더가 기준 객체를 복사).
 - **의도적으로 모든 난이도 동일**: 조작 안내, 퍼즐 자료 문서(역 안내문·직원 메모 순서 줄·화가 메모 머리글·점검 메모·시간 카드·기록/노선판/증거판), 화가의 인용, 명판, 증거 이름·글귀, 선택지 라벨. 장면 5종(`canvases`·`records`·`lifts`·`dialLocks`·`evidenceBoards`)은 기준 객체 그대로(`season2SameAtEveryLevel`). 줄 단위 목록은 테스트 `keptAtEveryLevel`이 고정.
@@ -524,14 +524,14 @@ enum Difficulty {
 - **PART 7B 시작점**: Case 04~06. 같은 파일에 추가, 새 장면 종류마다 `season2StructureOf`에 구조 추출 먼저(EasySteps 포함). 보고서 §16 참고.
 
 ### PART 6A / 7A 통합 (main)
-- **작업 날짜**: 2026-10-27 · 통합 전 main `b6fb71e`(PART 5) → 백업 브랜치 `backup/main-before-6a-7a`.
-- **순서**: London `7bfa4a7` → main(merge `908c7eb`, 충돌 없음) → Paris `f048688`(로컬 `origin/feat/difficulty-paris-01-03`) → main(merge `6fd8dbb`).
+- **작업 날짜**: 2026-10-27 · 통합 전 main `7a77c3e`(PART 5) → 백업 브랜치 `backup/main-before-6a-7a`.
+- **순서**: London `1f6f912` → main(merge `7456d6b`, 충돌 없음) → Paris `b9a5d98`(로컬 `origin/feat/difficulty-paris-01-03`) → main(merge `8df2d2c`).
 - **충돌**: 이 문서 F 섹션 한 곳(두 세션이 같은 위치에 PART 6A·7A 항목을 추가) → 두 항목 모두 유지(6A, 7A 순). 코드는 자동 병합: `difficulty_content.dart` = London 장면 구조 검사 5종 + Paris `season2StructureOf` 우선 조회(타입 겹침 없음 확인), `season_catalog.dart` = `season1WrittenLevels` + `season2WrittenLevels`, `PROJECT_CONTEXT.md` 자동 병합.
 - **검증**: `flutter analyze` No issues · 전체 `flutter test` **2416 passed, 0 failed**(4분 7초) = PART 5 2360 + London 30 + Paris 26. 테스트 삭제·skip 없음. push 없음.
 
 
 ### PART 7B — Paris Cases 04~06 영어 콘텐츠 (main)
-- **작업 날짜**: 2026-10-27 · 로컬 `main` 직접(병렬 개발 중단 — 사용자 지시). 시작 시 로컬 main이 `b6fb71e`라 `origin/main` `611c5ea`로 fast-forward(사용자 승인). 상세 검토 보고서: **`docs/difficulty_reviews/PARIS_CASE_04_06.md`**(사건별 조사, A/B/C 분류, 실제 영어 원문 전체 표, 스토리 보호, 구조 검사, 학습 표현, 남은 위험).
+- **작업 날짜**: 2026-10-27 · 로컬 `main` 직접(병렬 개발 중단 — 사용자 지시). 시작 시 로컬 main이 `7a77c3e`라 `origin/main` `9147f58`로 fast-forward(사용자 승인). 상세 검토 보고서: **`docs/difficulty_reviews/PARIS_CASE_04_06.md`**(사건별 조사, A/B/C 분류, 실제 영어 원문 전체 표, 스토리 보호, 구조 검사, 학습 표현, 남은 위험).
 - **결과**: `s2_ep04`~`s2_ep06`를 Rookie·Junior·Master로 `season2WrittenLevels`에 등록. `missingAt` 모두 빈 목록, `problems()` 빈 목록. Rookie = 기준본 + glossary + Rookie 패치 2줄(Case 05 M1 story[0], M3 증거 설명 — 기준 JSON 불변). Junior·Master = 사건 파일·모든 미션 텍스트·오답 줄·단서/증거 설명, 장면 문장 5종(`riverMarks`·`keeperHuts`·`quayBoxes`·`clockWalls`·`archives`), EasySteps 3개(Case 04 Final, Case 05 M3·Final — say·무료 힌트·오답 줄·tell·done), 학습 표현 12개, glossary.
 - **파일**: 콘텐츠 `lib/data/mock/season2/season2_levels_04_06.dart`(신규, 지금은 `season2/difficulty/ep04_levels.dart`~`ep06_levels.dart`로 분리 — F의 *Paris 난이도 파일 Case별 분리*), 연결 `season2_difficulty.dart`(패치·writtenLevels·`season2SameAtEveryLevel`·variants), 구조 검사 `season2_structures.dart`(장면 11종 + `EasyStepsScene`·패널 7종). 엔진(`difficulty_content.dart`)·모델·화면 코드는 수정하지 않음.
 - **의도적으로 모든 난이도 동일**: 퍼즐 문서(명판 뒷면·장부·라벨·거리 책자·쪽지·수리 카드·영수증·슬립·꼬리표·짐꾼 쪽지·편지), 바이블 v1.4 확정 대사(`Wait! It wasn't stolen.`, `Someone kept it safe.`, `We found our next clue!`, `The mystery continues at the opera house!`), Case 05·06 끝 질문, 선택지 라벨, 조작 안내. 장면 6종(`streetBooks`·`markCompares`·`postTrails`·`holdRacks`·`planRoutes`·`letterMaps`)은 기준 객체 그대로. very easy 전환으로 **화면에 나올 수 없는 옛 오답 줄 36개**(`s2_ep04_final`·`s2_ep05_final` feedback, `s2_ep05_m3` 선택지 오답)는 기준본 유지 — 테스트 `unreachable()`에 명시.
@@ -540,14 +540,14 @@ enum Difficulty {
 - **PART 7C 시작점**: Case 07~09. `season2_levels_07_09.dart` 추가(지금은 `difficulty/ep07_levels.dart`~`ep09_levels.dart`), 새 장면(`flyRails`·`lightTables`·`cornerChoices`·`morningSketches`·`tornSlips`·`tornHours`·`trialMaps`·`gearBoards`·`makerMarks`·`towerTests`)마다 `season2StructureOf` 먼저. EasySteps 구조 검사는 이번에 추가됨(`DrawnPanel`의 새 문서 종류는 `_drawn`에 추가하거나 같은 객체 공유). 보고서 K절.
 
 
-### PART 7C — Paris Cases 07~09 영어 콘텐츠 (main, `98bae78`)
-- **작업 날짜**: 2026-10-27 · 시작 HEAD `19f924d`. 상세 검토 보고서: **`docs/difficulty_reviews/PARIS_CASE_07_09.md`**.
+### PART 7C — Paris Cases 07~09 영어 콘텐츠 (main, `8df2242`)
+- **작업 날짜**: 2026-10-27 · 시작 HEAD `61f5c43`. 상세 검토 보고서: **`docs/difficulty_reviews/PARIS_CASE_07_09.md`**.
 - **결과**: `s2_ep07`~`s2_ep09` 세 난이도 `writtenLevels`, `missingAt`·`problems()` 빈 목록. Rookie = 기준본 + glossary + 패치 1줄(Case 09 M3 `mended` → `fixed`). Junior·Master = 사건·미션 전 문장(회상 제목·안내·오답 줄, 최종 보드 오답 18개 포함), 장면 7종(`morningSketches`·`tornSlips`·`tornHours`·`trialMaps`·`gearBoards`·`makerMarks`·`towerTests`), EasySteps 3개(Case 07 M1·M2·Final), 학습 표현 12개.
 - **엔진 최소 확장**: `DifficultyContent`가 회상 오답 줄 `recall.feedback`(증거 id 키, 키는 불변·검사)을 패치(Case 08 M1·M3 화면에 실제로 나옴). 구조 검사 10종 추가(`FlyRail`·`LightTable`·`CornerChoice`·`MorningSketches`·`TornSlip`·`TornHour`·`TrialMap`·`GearBoard`·`MakerMarks`·`TowerTest`). 7B의 `_steps` 헬퍼를 공개 이름 `retold`로(동작 불변, 지금은 `season2/difficulty/level_words.dart`).
 - **모든 난이도 동일**: 퍼즐 문서(FILE 3/4·Lighting Book·큐 카드·Painted Street·수정 슬립·스케치 메모·꼬리표·쪽지·증거 목록·작은 파리/톱니판 글·노트 표식·시험 카드), 보드 질문·결론, 장면 3종(`flyRails`·`lightTables`·`cornerChoices`). 도달 불가 옛 오답 줄 15개(Case 07 very easy)는 기준본 유지(`unreachable()`).
 - **테스트**: 신규 `test/difficulty_paris_7c_test.dart` 30개. 기존 테스트 수정(의도적): 7A·7B의 "written = 정확히 그때까지" 단언 → 자기 사건 포함 확인(전체 집합은 최신 PART 테스트가 고정), 7B의 "Case 07 미작성" 단언 제거. 관련 회귀 286개, analyze 0, 전체 **2476 passed / 0 failed / 0 skipped**(5분 16초).
 
-### PART 7D — Paris Cases 10~12 영어 콘텐츠 + 시즌 전체 검증 (main, `85d0461`)
+### PART 7D — Paris Cases 10~12 영어 콘텐츠 + 시즌 전체 검증 (main, `ff3a280`)
 - **작업 날짜**: 2026-10-27 · 7C 직후. 상세 검토 보고서: **`docs/difficulty_reviews/PARIS_CASE_10_12.md`**.
 - **결과**: `s2_ep10`~`s2_ep12` 세 난이도 `writtenLevels` → **Paris Case 01~12 전부 세 난이도 작성 완료**. Rookie = 기준본(v2.0 어린이용) + glossary. Junior·Master = 사건·미션 전 문장, Case 10 장면 4종, 대화 7개(Victor·Émile 대사·질문·제시·오답·정답 안내), EasySteps 7개, 결말 11줄, 학습 표현 12개.
 - **구조 검사 7종 추가**: `DrumTapeScene`·`CityClocksScene`·`ShadowCheckScene`·`HourRecordScene`·`TalkScene`(대사 묶음마다 줄 수·화자·표정, 질문·제시 id·필요·accepted·choices·finishWhen·answer — 대화 저장값이 줄 번호라서)·`TalkMission`·`List<EndingLine>`.
@@ -558,15 +558,15 @@ enum Difficulty {
 - **발견(수정 안 함)**: 기준 학습 설계 `s2_ep10_m2`가 `isHonest`가 아님(exposure 의존 + comprehension 수준) — 결정 필요.
 
 ### PART 6B·6C·6D — London Cases 04~12 영어 콘텐츠 (main)
-- **작업 날짜**: 2026-10-27 · 시작 HEAD `26d837d`. 커밋: 6B `7038d4b` · 6C `e89a342` · 6D(이 문서 갱신 포함).
+- **작업 날짜**: 2026-10-27 · 시작 HEAD `92cba47`. 커밋: 6B `e6c6ee1` · 6C `c66ff26` · 6D(이 문서 갱신 포함).
 - **결과**: `lib/data/mock/season1/difficulty/ep04_levels.dart`~`ep12_levels.dart`(사건 텍스트 패치, Discovery 27×2, 학습 표현 36×2), `season1_difficulty.dart`에 등록. Rookie = 기준본(패치 없음). Junior·Master = synopsis·intro·caseSummary·hook·glossary, 모든 미션 story·letterIntro·letter·question·prompt·hints·successMessage·transition, 옵션 오답 줄·오답 줄 값·orderFeedback·단서 note·증거 description. 정답·선택지 id/이름/순서·힌트 수·단서 제목·증거 이름/글귀·구조 불변. 엔진·모델·UI 수정 없음.
 - **모든 난이도 동일(퍼즐 자료·조작 안내)**: ep04 m1·m2 letter, final prompt / ep05 m3 prompt, final question / ep06 m2 prompt, m3 letter / ep07 m1·m3·final letter / ep08 m1·m3 letter, m2 prompt / ep09 m2·final prompt, final letter / ep10 final question / ep11 m2 letter·prompt, m3 letter / ep12 m2 letter, m3 prompt. 그 밖의 핵심 문장(where trains never sleep, the colour of my hat, I was never in Gallery 8, whose key you used, the station that never sleeps, after the train from Edinburgh, the platform whose clock is small and red, PARIS. 등)은 바뀐 문장 안에 그대로 유지 — 테스트가 고정.
 - **미지원**: Case 06 M1 증인 대화(`dialogues/ep06_m1`, `DialogueScene`) — `structureOf`에 없음(기존 테스트가 미지원으로 고정), 엔진 확장 금지 지시로 기준본 대사 유지. 따라서 ep06 `writtenLevels` = {rookie}, `missingAt` = [`dialogues/ep06_m1`]. M1 편지(증언 기록)는 대화와 같은 사실로 작성.
 - **테스트**: 신규 `test/difficulty_london_levels.dart`(6A 검사를 사건 목록으로 일반화) + `difficulty_london_6b/6c/6d_test.dart`(사건별 추리 보호 × 3난이도, 시즌 전체 누락 검사). 기존 수정 1곳(의도적): `difficulty_content_test.dart` Coverage의 "ep04 미작성" 전제 → ep06 대화 누락으로 같은 규칙 검증. `flutter analyze` No issues · 전체 `flutter test` **2573 passed / 0 failed**(4분 33초).
 - **남은 위험**: 원어민 검토·실기기 화면 확인 없음, 새 어휘 glossary 자동 검사 없음, Case 06 M1 대화는 세 난이도 모두 기준본 문체.
 
-### Paris 난이도 파일 Case별 분리 (main, `77e65d2`)
-- **작업 날짜**: 2026-10-27 · 시작 HEAD `c4484a7`. 파일 구조만 변경 — 영어 문장·glossary·학습 표현·퍼즐·정답·엔진·UI 변경 없음.
+### Paris 난이도 파일 Case별 분리 (main, `f87d749`)
+- **작업 날짜**: 2026-10-27 · 시작 HEAD `54bd1f1`. 파일 구조만 변경 — 영어 문장·glossary·학습 표현·퍼즐·정답·엔진·UI 변경 없음.
 - **구조**: London과 같은 `lib/data/mock/season2/difficulty/ep01_levels.dart`~`ep12_levels.dart`(Case마다 `rookieNN`·`juniorNN`·`masterNN` 패치, 장면 `juniorScenesNN`/`masterScenesNN`, 모든 난이도 동일 장면 `sameAtEveryLevelNN`(04~08만), 학습 표현 `juniorLearningNN`/`masterLearningNN`, 그 Case 전용 상수·빌더). `season2_difficulty.dart`는 등록만(`season2CasePatches`·`season2WrittenLevels`·`season2SameAtEveryLevel`·`season2Variants`, 키·타입·fallback 동일). 삭제: `season2_levels_04_06.dart`·`season2_levels_07_09.dart`·`season2_levels_10_12.dart`.
 - **공통 파일** `difficulty/level_words.dart`(여러 Case가 실제로 같이 쓰는 것만, 본문 불변): `retold`·`StepWords`(Case 04·05·07·11·12), 학습 헬퍼 `levelObjectiveWith`(01~03의 `_learn`)·`levelObjective`(04~12 묶음마다 같던 `_learn` 복사본 하나로), Case 11·12의 대화 빌더 `retoldTalk`·`retoldMission`·`talkWordsOnly`(옛 `_talk`·`_mission`·`_only`)와 상수 `hidThePage`.
 - **동일성 검증**: 변경 전후 덤프(패치 12×3, writtenLevels, sameAtEveryLevel, 변형 표 항목 104×2의 구조 문자열과 학습 메타데이터, 키 순서 포함) 동일. 소스의 문자열 리터럴 6,086개 다중집합 동일(차이는 import 경로뿐).
@@ -577,9 +577,9 @@ enum Difficulty {
 ## G. 다음 세션 인수인계
 
 ### 현재 완료된 PART
-**PART 0**(`042afac`), **PART 1**(`8c9b4c8`), **PART 2**(`0da1dac`), **PART 3**(`19c1801`), **PART 4**(`1f144ed`), 정책 승인 문서(`6c99c63`), **PART 5**(난이도별 콘텐츠 엔진, 커밋 `feat: add difficulty-aware content architecture` — 해시는 `git log --oneline --grep "difficulty-aware content"`).
-PART 5 = `b6fb71e`. **PART 6A**(London Case 01~03, `7bfa4a7`) · **PART 7A**(Paris Case 01~03, `f048688`) — 둘 다 main 통합(`6fd8dbb`, F의 *PART 6A / 7A 통합*).
-**PART 7B**(Paris Case 04~06, `19f924d`) · **PART 7C**(Case 07~09, `98bae78`) · **PART 7D**(Case 10~12 + 시즌 전체 검증, `85d0461`) — F의 각 항목.
+**PART 0**(`39fb825`), **PART 1**(`bc76d0b`), **PART 2**(`030eaea`), **PART 3**(`e4844e3`), **PART 4**(`9ea4e72`), 정책 승인 문서(`28a5372`), **PART 5**(난이도별 콘텐츠 엔진, 커밋 `feat: add difficulty-aware content architecture` — 해시는 `git log --oneline --grep "difficulty-aware content"`).
+PART 5 = `7a77c3e`. **PART 6A**(London Case 01~03, `1f6f912`) · **PART 7A**(Paris Case 01~03, `b9a5d98`) — 둘 다 main 통합(`8df2d2c`, F의 *PART 6A / 7A 통합*).
+**PART 7B**(Paris Case 04~06, `61f5c43`) · **PART 7C**(Case 07~09, `8df2242`) · **PART 7D**(Case 10~12 + 시즌 전체 검증, `ff3a280`) — F의 각 항목.
 지금 상태: **London `ep01`~`ep12`**(Case 06 M1 대화 제외, PART 6A~6D), **Paris `s2_ep01`~`s2_ep12` 전부**는 세 난이도 작성 완료(`writtenLevels`). 두 시즌의 프롤로그·시즌 문구는 기준본(Rookie)으로 대체된다.
 
 ### 다음 PART
@@ -686,12 +686,12 @@ Rookie 열은 base를 그대로 쓰면 `base`, 별도 Rookie 패치를 두면 `�
 | Case 01 | `ep01` | ✓ (일부 Rookie 패치) | ✓ | ✓ | PART 6A | 미션 5 + Final, 개인화 줄 있음. 장면 4종 변형 |
 | Case 02 | `ep02` | ✓ (일부 Rookie 패치) | ✓ | ✓ | PART 6A | 8:17 → 9:17 보호. PART 5 샘플 M1 완성 |
 | Case 03 | `ep03` | ✓ (일부 Rookie 패치) | ✓ | ✓ | PART 6A | trains and smoke / Red Button(→08). 수색 장면 변형 |
-| Case 04 | `ep04` | ✓ (base) | ✓ | ✓ | 6B `7038d4b` | Platform 4(→12), RAVEN |
-| Case 05 | `ep05` | ✓ (base) | ✓ | ✓ | 6B `7038d4b` | 745 순서 질문 |
-| Case 06 | `ep06` | ✓ (base) | 패치 적용(M1 대화 제외) | 패치 적용(M1 대화 제외) | 6B `7038d4b` | grey/hat/card 금지어 |
-| Case 07 | `ep07` | ✓ (base) | ✓ | ✓ | 6C `e89a342` | "old gate" 노출 금지 |
-| Case 08 | `ep08` | ✓ (base) | ✓ | ✓ | 6C `e89a342` | button/coat/red 금지어 |
-| Case 09 | `ep09` | ✓ (base) | ✓ | ✓ | 6C `e89a342` | whose 구문이 퍼즐 |
+| Case 04 | `ep04` | ✓ (base) | ✓ | ✓ | 6B `e6c6ee1` | Platform 4(→12), RAVEN |
+| Case 05 | `ep05` | ✓ (base) | ✓ | ✓ | 6B `e6c6ee1` | 745 순서 질문 |
+| Case 06 | `ep06` | ✓ (base) | 패치 적용(M1 대화 제외) | 패치 적용(M1 대화 제외) | 6B `e6c6ee1` | grey/hat/card 금지어 |
+| Case 07 | `ep07` | ✓ (base) | ✓ | ✓ | 6C `c66ff26` | "old gate" 노출 금지 |
+| Case 08 | `ep08` | ✓ (base) | ✓ | ✓ | 6C `c66ff26` | button/coat/red 금지어 |
+| Case 09 | `ep09` | ✓ (base) | ✓ | ✓ | 6C `c66ff26` | whose 구문이 퍼즐 |
 | Case 10 | `ep10` | ✓ (base) | ✓ | ✓ | 6D | TOWER + BRIDGE |
 | Case 11 | `ep11` | ✓ (base) | ✓ | ✓ | 6D | never sleeps(→04) |
 | Case 12 | `ep12` | ✓ (base) | ✓ | ✓ | 6D | after/whose 재사용, PARIS. |

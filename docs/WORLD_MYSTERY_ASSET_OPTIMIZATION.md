@@ -1,6 +1,6 @@
 # World Mystery — 에셋 최적화 및 신규 시즌 자동 최적화 결과
 
-> 작업일: 2026-11-02 · 기준 커밋: `b486d94` (main) · 커밋·푸시하지 않음
+> 작업일: 2026-11-02 · 기준 커밋: `7dde9c3` (main) · 커밋·푸시하지 않음
 > 환경: Windows 11, Flutter 3.47.2, Dart(`package:image` 4.7.2), Google libwebp **cwebp 1.6.0**
 > 외부 이미지 생성 API 호출: **0회** · 신규 이미지 생성: **없음** · 4개 시즌 콘텐츠·퍼즐·문장 변경: **없음**
 > 도구 사용법: `tool/asset_optimizer/README.md` · 파이프라인: `tool/asset_pipeline/README.md` "The game's WebP"
@@ -42,7 +42,7 @@
 | Android AAB | 측정 불가(빌드 기록 없음) | profile AAB 365.1 MB (기기별 다운로드 추정 약 348–352 MB) | 비교 불가 |
 
 - 프로젝트와 번들의 차이(약 18 MB): 번들에 들어가지 않는 브랜딩 원본(앱 아이콘 소스 등)과 `assets/images/case01/symbols/original/`(납품 원본 4개). 이번 작업은 **번들 대상만** 변환했다.
-- 원본 PNG 468개(1,020.5 MB)는 `content_pipeline/asset_originals/`에 같은 경로로 보관(앱·Git 제외, `.gitignore`에 추가). 기존 PNG는 커밋 `b486d94`까지의 Git 기록에도 그대로 있다.
+- 원본 PNG 468개(1,020.5 MB)는 `content_pipeline/asset_originals/`에 같은 경로로 보관(앱·Git 제외, `.gitignore`에 추가). 기존 PNG는 커밋 `7dde9c3`까지의 Git 기록에도 그대로 있다.
 
 ## B. 이미지 최적화 결과
 

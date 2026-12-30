@@ -1,6 +1,6 @@
 # Seoul Case 01 V4 — The King's Secret Letters (최종 설계 + 구현 기록)
 
-작성 2026-11-07. 이 문서는 V3(`SEOUL_CASE01_V3_GAME_DESIGN.md`, 미적용)와 현재 게임의 Case 01(네 묶음, `0fba989`·`5c870fd`)을 대체한다. V3는 참고만 했다.
+작성 2026-11-07. 이 문서는 V3(`SEOUL_CASE01_V3_GAME_DESIGN.md`, 미적용)와 현재 게임의 Case 01(네 묶음, `f22ba1e`·`cfcc584`)을 대체한다. V3는 참고만 했다.
 
 목차: 1 확정 스토리 · 2 Intro~Ending 대사 · 3 퍼즐 상세 · 4 인과관계 검증 · 5 이미지·오디오 · 6 구현 범위 · 7 역사 검증 · 8 테스트 결과 · 9 남은 문제 · 10 PART별 진행
 
